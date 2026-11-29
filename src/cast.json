@@ -303,5 +303,11 @@
     "voice": "Wendell - Grizzley troll character",
     "voice_id": "m2FyY53BxwLLDu7VNDFb",
     "note": "Small green gremlin that eats car value (fin05). Drawn custom (Gremlin in fin05/kit)."
+  },
+  "tick": {
+    "name": "Tick – countdown-clock hype man (fake urgency, fin06)",
+    "voice": "Ed - Late Night Announcer",
+    "voice_id": "dHd5gvgSOzSfduK4CvEg",
+    "look": null
   }
 }
