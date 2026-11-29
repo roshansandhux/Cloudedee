@@ -9,6 +9,7 @@ import {ShortCta, ctaFrames} from './components/ShortCta';
 import {Thumbnail, THUMBS} from './episodes/fin02/thumbs';
 import {Thumbnail3, THUMBS3} from './episodes/fin03/thumbs';
 import {Thumbnail4, THUMBS4} from './episodes/fin04/thumbs';
+import {Thumbnail5, THUMBS5} from './episodes/fin05/thumbs';
 import {BRAND_STILLS} from './brand/Brand';
 import {EPISODES} from './episodes/registry';
 import {SHORTS} from './shorts';
@@ -56,6 +57,9 @@ export const Root: React.FC = () => (
     ))}
     {THUMBS.map((t) => (
       <Still key={t.id} id={t.id} component={Thumbnail} defaultProps={{variant: t.variant}} width={1920} height={1080} />
+    ))}
+    {THUMBS5.map((t) => (
+      <Still key={t.id} id={t.id} component={Thumbnail5} defaultProps={{variant: t.variant}} width={1920} height={1080} />
     ))}
     {THUMBS4.map((t) => (
       <Still key={t.id} id={t.id} component={Thumbnail4} defaultProps={{variant: t.variant}} width={1920} height={1080} />
