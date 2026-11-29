@@ -76,6 +76,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `tyler` | Tyler – bro with the $1,000/mo truck "The Beast" (fin05) | blue hoodie, red cap, swoop hair, girth 1.15 | Chadwitch – The Ultimate Bro | `eadgjmk4R4uojdsheG9t` |
 | `vinny` | Vinny – smooth car salesman, Vinny's Value Motors (fin05) | cream coat, red tie, mustache, black swoop | Money Mike | `0CMJAmlZa2gMxKuJObfG` |
 | `gremlin` | The Depreciation Gremlin – eats car value (fin05) | small green creature, huge teeth (`Gremlin` in fin05/kit, not a rig) | Wendell – Grizzly troll | `m2FyY53BxwLLDu7VNDFb` |
+| `tick` | Tick – countdown-clock hype man, fake urgency (fin06) | red alarm clock with bells, digital display face, clock-hand arms (`Tick` in fin06/kit, not a rig) | Ed – Late Night Announcer | `dHd5gvgSOzSfduK4CvEg` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -212,6 +213,17 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Locations used: Tyler's driveway (night + morning), neon garage studio, Vinny's showroom, sunset highway + stretch limo, LOAN-A-RAMA drive-thru,
   car lot at dusk, underwater, gas station at sunset, observatory, Ruth's street, driving school lot, lease-go-round carousel, car wash. No tease.
 - fin05 used ≈ 11k ElevenLabs credits (95 + 14 Shorts lines + cta3).
+
+### fin06 – "Why Americans Spent $13.1 Billion on Black Friday" (11:00) + Shorts fin06s1 (fake "was" price), fin06s2 ("I saved $400!")
+- Owner gave title, thumbnail text ("$13.1B IN ONE DAY") and the opening hook (used word for word). Thumbnails made (3).
+- Neon look continued. Finn: orange jacket + cyan beanie (`FINN_06`); Ruth in purple (`RUTH_06`). Shorts reuse `cta3` (copied wav).
+- New character: **Tick** (countdown clock, fake urgency: "Nobody… respects… the timer", "I always come back").
+  Tyler camped 4 days at Mega Mart for lavender detergent, bought a llama lamp + heated toilet seat (he rents), returned $900 of stuff.
+  Ruth: 42 rolls of paper towels, tiny calculator ("the cashiers fear me"), coffee-price notebook since 1982. Mr. Swipe runs "Pay Later Land".
+- Locations used: Mega Mart lot pre-dawn, neon garage (Black Friday mode + "DEAL CHECK"), 1960s Philly street (sepia), stadium scoreboard,
+  Ruth's pantry, noir detective office, "Deal or Doom" game show, online checkout screen, warehouse club, library nook, BNPL carnival,
+  Tyler's box room, returns desk. No tease.
+- fin06 used ≈ 11.4k ElevenLabs credits (97 + 13 Shorts lines); ≈ 4.8k left until the Dec 2026 reset.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
