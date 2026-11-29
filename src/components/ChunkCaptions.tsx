@@ -20,6 +20,7 @@ const COLORS: Record<string, string> = {
   tyler: '#9fd0ff',
   vinny: '#ffc98a',
   gremlin: '#b6f08a',
+  tick: '#ff9b9b',
   narrator: '#fff3c4',
 };
 
