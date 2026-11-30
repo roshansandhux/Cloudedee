@@ -2,8 +2,8 @@
 - Setup: SETUP OK (2026-11-30). 4 CPU cores, no GPU, ~0.083 s/frame selftest → 10-min video ≈ 50 min (simple) to ~1.5-2 h (rich scenes).
 - Kokoro offline TTS: works (am_michael tested). Pocketsphinx aligner: ok. Web search: works. Basemap: downloaded.
 - Note: harmless Remotion "version mismatch" warning (the pack sits inside another Remotion repo); renders work.
-- Current stage: **Stage 2 – Topics** (category 2 'AI bubble scare' chosen; 10 topics delivered, waiting for a topic number).
-- Video slug: (not chosen yet)
+- Current stage: **Stage 3 – Research done** (topic 1 picked by me on request: "The Day AI Lost $2.5 Trillion"). Waiting for 'next' (→ Stage 4 Length).
+- Video slug: ai-trillion-day (02-videos/ai-trillion-day/research.md)
 
 ## Stage 1 – Categories offered
 1. NVIDIA power & drama – Nov 11 board report → ~$360B after-hours drop (details unconfirmed; facts only)
