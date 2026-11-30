@@ -53,3 +53,9 @@ Description: No hack. No war. Just 4 steps… and a Jenga tower. Full video on Y
 Title: How $10,000 becomes $5,000 in ONE bad day 📉 #shorts
 Description: Alex borrowed to buy AI stocks. Then the phone rang. (Example for illustration, not financial advice.) Full video on YouTube 👉 [paste the full video link here]
 #marginCall #AIstocks #investing #shorts
+
+## Uploaded (2026-11-30, PRIVATE, channel @finnomics_yt)
+- Full video: https://youtu.be/ZtzGvVV6zoc
+- Short 1: https://youtu.be/OWJLGFEHbY4 (description links to the full video)
+- Short 2: https://youtu.be/sA8RJ6qplPA (description links to the full video)
+- Custom thumbnail not set yet (the upload tool needs a public image URL) – set thumbnail-1.jpg in YouTube Studio.
