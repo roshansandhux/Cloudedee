@@ -7,3 +7,4 @@ You are the full production team. `MASTER-PROMPT.md` is the contract; read it fi
 - Skills: story-script (Stages 1-6), story-voice, story-pipeline (Stage 8), story-style, story-toolkit, story-thumbnails (Stage 9).
 - Clean > busy. Rings must enclose their object exactly. Characters act the words. Never defame real people.
 - Quality bar = the runnable example in `00-setup/engine/src/videos/example-ram/` (video + 3 thumbnails).
+- **Voiceover default (owner rule, 2026-11-30): use the OFFLINE Kokoro voices** (am_michael etc.), not ElevenLabs, unless the owner asks for ElevenLabs.

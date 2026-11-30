@@ -40,3 +40,16 @@ thumbnail-1.jpg "−$2.5 TRILLION" · thumbnail-2.jpg "BUBBLE POPPED?" · thumbn
 
 ## Credits
 Animation, voice (offline AI voice am_michael / Kokoro), music-free sound design: generated in code. No stock footage. No real-person likenesses drawn.
+
+## Shorts (9:16, each ends with "watch the full video on YouTube – link in the description")
+Voice: ElevenLabs "Jeffery S" (one-time; default from now on = offline Kokoro voices).
+
+### Short 1 – ai-trillion-day-short1.mp4 (~66 s)
+Title: How AI lost $2.5 TRILLION in one day 😳 #shorts
+Description: No hack. No war. Just 4 steps… and a Jenga tower. Full video on YouTube 👉 [paste the full video link here]
+#AI #Nvidia #StockMarket #shorts
+
+### Short 2 – ai-trillion-day-short2.mp4 (~62 s)
+Title: How $10,000 becomes $5,000 in ONE bad day 📉 #shorts
+Description: Alex borrowed to buy AI stocks. Then the phone rang. (Example for illustration, not financial advice.) Full video on YouTube 👉 [paste the full video link here]
+#marginCall #AIstocks #investing #shorts

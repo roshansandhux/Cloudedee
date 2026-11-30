@@ -9,6 +9,7 @@ import { ExThumb1, ExThumb2, ExThumb3 } from "./videos/example-ram/Thumbs";
 import { TrillionVideo, DURATION as TR_DUR } from "./videos/ai-trillion-day/Video";
 import { UsaPlate } from "./videos/ai-trillion-day/UsaMap";
 import { Thumb1 as TrThumb1, Thumb2 as TrThumb2, Thumb3 as TrThumb3 } from "./videos/ai-trillion-day/Thumbs";
+import { Short1 as TrShort1, Short2 as TrShort2, S1_DUR, S2_DUR } from "./videos/ai-trillion-day/Shorts";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -24,4 +25,6 @@ export const Root: React.FC = () => <>
   <Composition id="TrThumb1" component={TrThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="TrThumb2" component={TrThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="TrThumb3" component={TrThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="AiTrillionShort1" component={TrShort1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(S1_DUR * 30)} />
+  <Composition id="AiTrillionShort2" component={TrShort2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(S2_DUR * 30)} />
 </>;
