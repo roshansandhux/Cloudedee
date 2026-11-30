@@ -8,3 +8,4 @@ You are the full production team. `MASTER-PROMPT.md` is the contract; read it fi
 - Clean > busy. Rings must enclose their object exactly. Characters act the words. Never defame real people.
 - Quality bar = the runnable example in `00-setup/engine/src/videos/example-ram/` (video + 3 thumbnails).
 - **Voiceover default (owner rule, 2026-11-30): use the OFFLINE Kokoro voices** (am_michael etc.), not ElevenLabs, unless the owner asks for ElevenLabs.
+- **Background music (owner rule, 2026-11-30): every video AND Short gets copyright-free background music** that fits the mood (tense for crashes, upbeat for wins). Make it ourselves in code (synthesised, like the SFX in `00-setup/tools/make_sfx_stick.py`), never downloaded. Keep it quiet (about -28 dB under the voice), duck it under speech, fade in/out. This overrides the old "no music beds" rule in story-style.

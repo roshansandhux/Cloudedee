@@ -10,7 +10,7 @@ Must feel the same every video:
 
 Bans: cluttered frames ("khichdi"), rings that don't enclose their object, generic flat backgrounds, Minecraft-like blocky
 scenes, stick figures inside charts unless the script needs a character there, random camera shake, music beds, stock emoji,
-text in more than 2 fonts per frame, more than 2 annotations at once.
+text in more than 2 fonts per frame, more than 2 annotations at once. (UPDATE 2026-11-30: owner wants quiet self-made background music in every video – see CLAUDE.md.)
 
 Tokens: ink #17110d · accents green #76ff3a, cyan #47d7ff, red #ff3b30, gold #ffc23d, violet #9b6bff · tag box rgba(12,12,16,.82)
 with a 7 px accent bar · fonts Kalam 700 (tags, labels, captions), Montserrat 800/900 (UI, numbers), Anton (thumbnails).
