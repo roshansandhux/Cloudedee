@@ -1,0 +1,7 @@
+00-setup/engine/node_modules/
+00-setup/engine/public/sfx/
+01-assets/tts/
+01-assets/maps/
+99-exports/*
+!99-exports/.keep
+00-setup/SETUP-OK
