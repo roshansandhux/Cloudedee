@@ -3,7 +3,7 @@
 - Kokoro offline TTS: works (am_michael tested). Pocketsphinx aligner: ok. Web search: works. Basemap: downloaded.
 - Note: harmless Remotion "version mismatch" warning (the pack sits inside another Remotion repo); renders work.
 - Length: 12 min (~1,800 words), owner asked for 10–15 min.
-- Current stage: **Stage 8 – Video rendering** (owner said: do everything without asking, deliver final video). Voice: Kokoro am_michael ×1.08 (11:26). Then Stage 9 thumbnails (3, done in Thumbs.tsx).
+- Current stage: **DONE – delivered** 99-exports/ai-trillion-day.mp4 (11:28, 1080p) + 3 thumbnails + youtube.md. Next: Stage 10 revisions if the owner asks.
 - Topic: "The Day AI Lost $2.5 Trillion" (topic 1, picked by me on request).
 - Video slug: ai-trillion-day (02-videos/ai-trillion-day/research.md)
 
