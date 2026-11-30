@@ -6,3 +6,4 @@
 !99-exports/.keep
 00-setup/SETUP-OK
 00-setup/engine/public/*/mix.wav
+00-setup/engine/public/*/vo.wav
