@@ -2,7 +2,7 @@
 - Setup: SETUP OK (2026-11-30). 4 CPU cores, no GPU, ~0.083 s/frame selftest → 10-min video ≈ 50 min (simple) to ~1.5-2 h (rich scenes).
 - Kokoro offline TTS: works (am_michael tested). Pocketsphinx aligner: ok. Web search: works. Basemap: downloaded.
 - Note: harmless Remotion "version mismatch" warning (the pack sits inside another Remotion repo); renders work.
-- Current stage: **Stage 1 – Categories** (delivered 2026-11-30, waiting for the viewer's category number).
+- Current stage: **Stage 2 – Topics** (category 2 'AI bubble scare' chosen; 10 topics delivered, waiting for a topic number).
 - Video slug: (not chosen yet)
 
 ## Stage 1 – Categories offered
@@ -15,3 +15,15 @@
 7. AI & tech layoffs – 200k+ in 2026, ~36% blamed on AI
 8. Big Tech earnings shocks – Alphabet −13% (~$497B, Oct 29), Intel −25% premarket
 9. CEO life stories – Jensen Huang, Lisa Su, Sam Altman… (sourced bios only)
+
+## Stage 2 – Topics (category 2: The AI bubble scare)
+1. The Day AI Lost $2.3 Trillion (Nov 5)
+2. Is the AI Boom Already Over?
+3. The $740 Billion Bet (Big Tech capex)
+4. Why Meta Is Burning Cash on AI
+5. The AI Debt Trap (Meta/Oracle borrowing)
+6. 600,000 NVIDIA Chips Stuck in Hong Kong
+7. Dot-com 2000 vs AI 2026
+8. Qualcomm & Arm: the chip stocks that broke first
+9. Who Gets Hurt If the AI Bubble Pops?
+10. Why Google's Boss Says Spending More Is Safer
