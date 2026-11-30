@@ -1,0 +1,42 @@
+# The Day AI Lost $2.5 Trillion – YouTube pack
+
+## Title
+The Day AI Lost $2.5 Trillion
+
+Backup titles: "Is the AI Bubble Popping? What Really Happened on Nov 5" · "How AI Stocks Lost $2.5 Trillion in One Day" · "Who Pays for AI? The $2.5 Trillion Crash Explained"
+
+## Description
+On Thursday, November 5, 2026, about $2.5 trillion of stock value disappeared in a single trading session. Nvidia fell 9.3%, AMD about 17%, and the Nasdaq-100 had its worst day since March 2020.
+What happened? An expensive AI bill, an election that put data centers on the ballot, a weak Qualcomm report, a lot of borrowed money – and then Nvidia's CEO stepped down and came back 11 days later.
+In this video: the timeline, the numbers, margin calls explained in 30 seconds, and the real question behind the crash: who is going to pay for all of this?
+
+⏱️ Chapters
+0:00 $2.5 trillion gone in one day
+0:28 The AI party
+0:58 The bill: $720–815B
+1:51 Oracle: the first crack
+2:11 Election night: data centers on the ballot
+3:03 Qualcomm's phone problem
+3:55 Crash day: Nov 5
+5:05 Why so fast? Borrowed money
+6:23 The worst week since 2020
+6:54 The Nvidia CEO twist
+8:09 Where we are now
+8:40 Why you should care
+9:28 Bubble or not?
+10:26 What to watch next
+10:52 Who pays?
+
+Sources: CNN (Nov 5 & 6, 2026), Reuters (Qualcomm results; S&P 500 losses), Axios, Yahoo Finance, Motley Fool (AMD, Meta), Nvidia investor relations & SEC 8-K filings (Nov 12 & Nov 23, 2026), Counterpoint Research, company filings. Index path chart and leverage example are illustrations.
+For information and education only – not financial advice.
+
+#AI #Nvidia #StockMarket #AIBubble #Nasdaq #TechNews
+
+## Tags
+ai bubble, ai stocks crash, nvidia stock, nasdaq crash, november 5 2026, tech selloff, 2.5 trillion, jensen huang, amd stock, qualcomm, oracle debt, meta capex, data centers, margin call explained, stock market explained, tech news
+
+## Thumbnails
+thumbnail-1.jpg "−$2.5 TRILLION" · thumbnail-2.jpg "BUBBLE POPPED?" · thumbnail-3.jpg "WHO PAYS FOR AI?"
+
+## Credits
+Animation, voice (offline AI voice am_michael / Kokoro), music-free sound design: generated in code. No stock footage. No real-person likenesses drawn.

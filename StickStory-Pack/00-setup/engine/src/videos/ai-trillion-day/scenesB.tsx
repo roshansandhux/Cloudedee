@@ -182,8 +182,8 @@ export const Leverage: React.FC = () => {
     {s >= T(56) && s < T(58) && <Tag x={70} y={80} text="LEVERAGE" sub="= INVESTING WITH LOANS" t={W(56, "leverage")} cps={22} color={C.gold} size={44} />}
     {s >= T(57) && s < T(58) && <Slam x={500} y={190} t={W(57, "twice")} text="2× GAINS" color={C.green} size={110} />}
     {s >= T(60) && s < T(61) && <Slam x={960} y={160} t={W(60, "margin call")} text="MARGIN CALL" size={120} />}
-    {s >= T(61) && s < T(62) && <Label x={960} y={140} t={T(61) + 0.2} center text="sell → price ↓ → more calls → sell…" size={54} />}
-    {s >= T(62) && s < T(63) && <Label x={960} y={140} t={T(62) + 0.1} center text="a loop that feeds itself" size={60} color={C.red} />}
+    {s >= T(61) && s < T(62) && <Label x={960} y={960} t={T(61) + 0.2} center text="sell → price ↓ → more calls → sell…" size={54} />}
+    {s >= T(62) && s < T(63) && <Label x={960} y={960} t={T(62) + 0.1} center text="a loop that feeds itself" size={60} color={C.red} />}
     {s >= T(63) && <div style={{ position: "absolute", left: 1080, top: 220, width: 700, padding: 30, background: "#f4f0e6", border: "8px solid #17110d", transform: `rotate(3deg) scale(${prog(s, T(63), 0.4, Easing.out(Easing.back(1.5)))})`, fontFamily: S.bold, color: INK }}>
       <div style={{ fontWeight: 900, fontSize: 34, borderBottom: "4px solid #17110d", paddingBottom: 8 }}>CNN · NOV 6, 2026</div>
       <div style={{ fontFamily: S.hand, fontWeight: 700, fontSize: 40, marginTop: 14 }}>Investors who borrowed heavily to bet on the boom were under pressure to sell.</div></div>}
@@ -268,7 +268,7 @@ const MonthRed: React.FC = () => { const { s } = useSec(); const t = T(84);
     </div>
     <Tag x={1000} y={260} text="NASDAQ −7.28%" sub="NOVEMBER, BEFORE BLACK FRIDAY" t={W(84, "nasdaq")} cps={22} color={C.red} size={48} />
     <Tag x={1000} y={430} text="S&P 500 −5.24%" t={W(84, "five hundred")} cps={22} color={C.red} size={48} />
-    {s > T(85) && <Slam x={1350} y={680} t={T(85) + 0.2} text="WORST NOVEMBER SINCE 2008?" size={62} color={C.gold} rot={-3} />}
+    {s > T(85) && <Slam x={1420} y={680} t={T(85) + 0.2} text="WORST NOVEMBER SINCE 2008?" size={54} color={C.gold} rot={-3} />}
     {s > T(86) && <Label x={1350} y={800} t={T(86) + 0.2} center text="…and the big questions are still open" size={44} />}
   </AbsoluteFill>; };
 
@@ -419,7 +419,7 @@ export const Bubble: React.FC = () => {
         {s > T(96) && <Label x={70} y={480} t={T(96) + 0.3} text={'"priced for perfection"'} size={48} color={C.gold} />}</>}
       {s > T(97) && s < T(99) && <><Tag x={1240} y={200} text="STILL VERY PROFITABLE" t={W(97, "money")} cps={26} color={C.green} size={36} /><Tag x={1240} y={290} text="AMD SALES +45%" t={W(97, "amd")} cps={26} color={C.green} size={36} /><Tag x={1240} y={380} text="QCOM DATA CENTER: BEAT" t={W(97, "qualcomm")} cps={26} color={C.green} size={36} />
         {s > T(98) && <Label x={1240} y={480} t={T(98) + 0.2} text="correction ≠ collapse" size={52} color={C.gold} />}</>}
-      {s > T(101) && <Label x={960} y={560} t={T(101) + 0.3} center text="real technology + too-high prices: both can be true" size={52} color={C.gold} />}
+      {s > T(101) && <Label x={960} y={985} t={T(101) + 0.3} center text="real technology + too-high prices: both can be true" size={52} color={C.gold} />}
     </>}
     {flash && <DotCom />}
   </AbsoluteFill>;

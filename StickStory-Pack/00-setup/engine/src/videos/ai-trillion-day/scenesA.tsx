@@ -288,7 +288,7 @@ export const Club: React.FC<{ mode: "party" | "crack" | "fall" }> = ({ mode }) =
       {s > T(10) && s < T(11) && <Tag x={620} y={470} text="NASDAQ RECORD HIGH" t={T(10) + 0.3} cps={22} color={C.green} size={44} />}
       {s > T(10) && s < T(11) && <svg width={1920} height={1080} style={{ position: "absolute" }}>{Array.from({ length: 50 }, (_, i) => { const u = (s - T(10)) * (0.5 + rnd(`c${i}`) * 0.6); return <rect key={i} x={rnd(`x${i}`) * 1920} y={-40 + u * 900} width={14} height={8} fill={["#ffc23d", "#76ff3a", "#47d7ff", "#ff4fa3"][i % 4]} transform={`rotate(${u * 600 + i * 40} ${rnd(`x${i}`) * 1920} ${-40 + u * 900})`} />; })}</svg>}
     </>}
-    {mode === "crack" && <><Tag x={70} y={80} text="THE FIRST CRACK" t={t0 + 0.2} cps={20} color={C.red} size={40} /><Label x={960} y={200} t={W(24, "nobody")} center text="(almost nobody looked down)" size={46} /></>}
+    {mode === "crack" && <><Tag x={70} y={80} text="THE FIRST CRACK" t={t0 + 0.2} cps={20} color={C.red} size={40} /><Label x={960} y={960} t={W(24, "nobody")} center text="(almost nobody looked down)" size={46} /></>}
     {mode === "fall" && <Tag x={70} y={80} text="ONE TRIP…" sub="EVERYONE FALLS" t={t0 + 0.2} cps={20} color={C.red} size={40} />}
   </AbsoluteFill>;
 };
