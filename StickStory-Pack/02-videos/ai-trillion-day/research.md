@@ -82,3 +82,9 @@ on 23 Nov a rebound came (Nvidia +31%, Nasdaq +6.5%). November still heads for t
 - https://ceoeconomy.com/article/sp500-best-week-since-april-2025-november-still-down
 - https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/
 - https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm
+
+## Added for script
+- Nvidia first company worth $5 trillion – 29 Oct 2025 (Reuters/CNBC, widely reported).
+- Leverage example ($10k own + $10k loan, −25%) is illustrative maths, not data.
+- Amazon fell >90% peak-to-trough in the dot-com crash (Dec 1999 ≈ $107 → Sep 2001 ≈ $6).
+- "$100M+ per second": $2.5T ÷ 23,400 s (6.5 h) ≈ $107M.

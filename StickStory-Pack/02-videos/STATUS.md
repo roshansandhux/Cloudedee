@@ -2,7 +2,8 @@
 - Setup: SETUP OK (2026-11-30). 4 CPU cores, no GPU, ~0.083 s/frame selftest → 10-min video ≈ 50 min (simple) to ~1.5-2 h (rich scenes).
 - Kokoro offline TTS: works (am_michael tested). Pocketsphinx aligner: ok. Web search: works. Basemap: downloaded.
 - Note: harmless Remotion "version mismatch" warning (the pack sits inside another Remotion repo); renders work.
-- Current stage: **Stage 4 – Length done**: 12 min (~1,800 words, ±5%), owner asked for 10–15 min. Waiting for 'next' (→ Stage 5 Script).
+- Length: 12 min (~1,800 words), owner asked for 10–15 min.
+- Current stage: **Stage 5 – Script done** (ai-trillion-day/script.md + script_spoken.txt, ≈1,745 spoken words). Asked: voice it with Kokoro? Waiting for 'next' (→ Stage 6 Material list).
 - Topic: "The Day AI Lost $2.5 Trillion" (topic 1, picked by me on request).
 - Video slug: ai-trillion-day (02-videos/ai-trillion-day/research.md)
 

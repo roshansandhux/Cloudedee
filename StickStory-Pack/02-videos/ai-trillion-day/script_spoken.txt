@@ -1,0 +1,225 @@
+Thursday, November fifth. Nine thirty in the morning, New York.
+
+By four in the afternoon, about two and a half trillion dollars was gone.
+
+No hack. No war. No bankruptcy.
+
+Just millions of people pressing the same button at the same time. Sell.
+
+So what really happened? Was this the moment the AI bubble finally popped? Or just a very, very expensive panic?
+
+To find out, we have to go back to the party before the crash.
+
+For three years, AI was the hottest trade on the planet.
+
+Every time a company said "AI" on an earnings call, its stock jumped.
+
+The biggest winner was Nvidia, the company that makes the chips AI runs on.
+
+In October twenty twenty-five, it became the first company ever worth five trillion dollars.
+
+On October sixth, the Nasdaq closed at a record high. Everyone was rich. Everyone was a genius.
+
+But under the party, something was getting heavier. The bill.
+
+To run AI, you need data centers. Giant buildings full of chips, cooling and power lines.
+
+And they are not cheap.
+
+This year, the biggest tech companies are expected to spend somewhere between seven hundred twenty billion dollars and eight hundred fifteen billion dollars on AI. In one year.
+
+Meta alone planned one hundred thirty-five billion dollars to one hundred forty-five billion dollars. More than double what it spent last year.
+
+And in its last quarter, Meta's free cash flow, the money left after paying for everything, went negative. Minus two point one billion dollars.
+
+So where does the rest of the money come from?
+
+Borrowing.
+
+Microsoft, Alphabet, Amazon, Meta and Oracle raised about three hundred twenty-six billion dollars of new debt this year. About triple the year before.
+
+Oracle is the extreme case.
+
+On November second, it announced a twenty billion dollars raise. Half new shares. Half new debt.
+
+Its credit rating was already just one step above junk.
+
+The next day, Oracle's stock fell about nine percent.
+
+That was the first crack. Almost nobody looked down.
+
+Then came Tuesday, November third. The midterm elections.
+
+And here is the part most people missed.
+
+Data centers were on the ballot.
+
+These giant AI buildings use huge amounts of electricity and water. And in some states, voters were tired of paying the price.
+
+In Texas, Democrat Gina Hinojosa won the race for governor.
+
+She had campaigned on temporarily halting new data center construction, and rolling back some tax breaks for the companies building them.
+
+New governors in Ohio and Georgia had also campaigned partly on pausing data centers.
+
+Texas is one of the biggest data center states in America.
+
+For investors, the message was simple. The buildings the whole AI boom needs might suddenly get harder to build.
+
+But politics alone didn't break the market. It needed one more push.
+
+Wednesday evening, November fourth. Qualcomm reports its results.
+
+Qualcomm makes the chips inside a huge number of the world's Android phones.
+
+And the phone business looked ugly. Sales of its phone chips fell twenty-six percent, to five point one four billion dollars. Analysts had expected more.
+
+Why?
+
+Partly because of the memory crisis. Memory got so expensive that phone makers built fewer phones.
+
+Global smartphone shipments in the September quarter fell twenty percent, to a fourteen-year low, according to Counterpoint Research.
+
+On top of that, Apple is moving to its own modem chips.
+
+One Bernstein analyst called the margin outlook, quote, "lousy".
+
+The stock dropped after hours. And traders went to bed with two worries. Politics. And chips.
+
+Thursday, November fifth. The opening bell.
+
+The selling starts in chips. And it does not stop.
+
+Nvidia, down nine point three percent. In a single day, its gains for the whole year were gone.
+
+AMD, down about seventeen percent. Even though its last quarter was strong, with sales up forty-five percent, to thirteen point four billion dollars.
+
+An index of chip stocks, down twelve point three percent.
+
+Now here is the strange part. The big cloud companies, Microsoft, Alphabet, Amazon and Meta, only fell two percent to four percent.
+
+Why? Because they can choose where to build. Chipmakers can't choose where their buyers build.
+
+By the close, the Nasdaq one hundred was down six point three six percent. Its worst day since March twenty twenty, the start of Covid.
+
+About two and a half trillion dollars, gone in one session. Count all of the S and P five hundred, and Reuters put the loss at around three trillion dollars.
+
+Spread over the six and a half hours the market was open, that's more than one hundred million dollars disappearing every second.
+
+But wait. A six percent crash because of one election and one phone report? That seems too big.
+
+It was. And the reason is borrowed money.
+
+Lots of investors had bet on AI with loans. That's called leverage.
+
+On the way up, leverage feels amazing. Borrow, buy, the stock rises, and you win twice as much.
+
+Here's a simple example. You have ten thousand dollars. You borrow another ten thousand dollars. You buy twenty thousand dollars of chip stocks.
+
+Now the stocks fall twenty-five percent. You hold fifteen thousand dollars, but you still owe ten thousand dollars. Your own money just went from ten thousand dollars to five thousand dollars. Half of it, gone, from a twenty-five percent drop.
+
+On the way down, it's brutal. When your stocks fall, your lender wants more money. Right now. That's called a margin call.
+
+If you can't pay, you have to sell. Selling pushes prices lower. Lower prices trigger more margin calls. Which force more selling.
+
+It's a loop that feeds itself.
+
+CNN reported exactly this. Investors who had borrowed heavily to bet on the boom were under pressure to sell.
+
+It's like a packed dance floor. One person trips, and everyone falls on top of each other.
+
+And it didn't end that Thursday.
+
+Two weeks later, from November sixteenth to the twentieth, came the worst week.
+
+The Nasdaq one hundred fell ten point four percent in five days. Its worst week since March twenty twenty.
+
+For a moment during trading, it even touched bear market territory. That means twenty percent below the top.
+
+Nvidia lost about twenty-three percent that week. Its worst week since October two thousand and eight, the global financial crisis.
+
+But Nvidia had a problem nobody else had.
+
+On November twelfth, Nvidia announced that Jensen Huang was stepping down as CEO.
+
+Huang co-founded Nvidia in nineteen ninety-three and led it for more than thirty years.
+
+Chief financial officer Colette Kress became interim CEO. And the board named Harvey Jones as its first-ever chair.
+
+Imagine the most important company of the AI boom losing its famous leader. In the middle of a crash.
+
+Investors hate uncertainty. And this was about as uncertain as it gets.
+
+Then, on Monday, November twenty-third, eleven days after he left, the board voted unanimously to bring him back. As CEO, president and board member, effective immediately.
+
+The board also said an independent investigation will continue until it's finished.
+
+The market's reaction? Nvidia jumped about thirty-one percent in a single day.
+
+The Nasdaq rose six point five percent. The S and P five hundred rose four point seven percent. Their best days since April twenty twenty-five.
+
+So within three weeks, Nvidia had its worst week since two thousand and eight, and a giant one-day comeback.
+
+So is everything fine now? Not really.
+
+The rally faded within days.
+
+On November twenty-fifth, the S and P five hundred was still eight point one percent below its record.
+
+For the month, going into Black Friday, the Nasdaq was down seven point two eight percent. The S and P five hundred, down five point two four percent.
+
+If that holds, it will be the worst November for both since two thousand and eight.
+
+And the big questions behind the crash haven't gone away.
+
+You might be thinking: I don't own any Nvidia. Why should I care?
+
+Because there's a good chance you do, without knowing it.
+
+If you have a retirement account or an index fund, a big slice of it is usually the same handful of tech giants. When they fall, your savings feel it too.
+
+And it goes beyond stocks. Data centers create construction jobs, and they buy huge amounts of power, chips and memory.
+
+That's also why memory prices have shot up. AI data centers buy so much memory that phones and PCs get what's left, at higher prices.
+
+And in some places, people worry those buildings push up local electricity bills. That's exactly the fight that showed up at the ballot box.
+
+So whether AI booms or busts, it's already in your wallet.
+
+So, is this the AI bubble popping? Let's look at both sides.
+
+The worried side says: these companies are spending hundreds of billions before AI earns hundreds of billions. Cash flow is turning negative. Debt is piling up.
+
+And if one election can shake trillions off the market, prices were priced for perfection.
+
+The calm side says: these companies still make a lot of money. AMD's sales grew forty-five percent. Qualcomm's data center business beat expectations. Demand for AI chips is still very real.
+
+And a correction is not a collapse.
+
+Remember the dot-com crash in two thousand? The internet didn't disappear. But a lot of internet companies did.
+
+Even Amazon survived, but its stock lost more than ninety percent on the way down.
+
+That's the real lesson. A technology can be real, and the prices can still be too high. Both can be true at the same time.
+
+So what should you watch next?
+
+One. Debt. If companies keep borrowing to build, watch Oracle and Meta. Their credit ratings are the warning light.
+
+Two. Politics. If more states pause data centers, the building slows down. Watch Texas.
+
+Three. Nvidia. The investigation isn't over yet.
+
+And four, the boring one. Profits. Sooner or later, AI has to pay for itself.
+
+On November fifth, two and a half trillion dollars disappeared in one day.
+
+It wasn't one villain. It was a stack. A huge bill, an election, a weak phone report, and a lot of borrowed money. Pull one block, and the whole tower shook.
+
+The AI boom isn't over. But for the first time, the market asked the question everyone had been avoiding.
+
+Who is going to pay for all of this?
+
+If this helped you understand the crash, subscribe. This story is far from finished.
+
+This video is for information only, not financial advice.
