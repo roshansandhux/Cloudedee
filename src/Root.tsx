@@ -9,6 +9,7 @@ import {EPISODES} from './episodes/registry';
 import {SHORTS} from './shorts';
 import {CAST} from './cast';
 import {Test3D, test3dDuration} from './three/Test3D';
+import {FedThumb, FED_VARIANTS} from './thumbs/FedThumb';
 
 const ShortComp: React.FC<{episodeId: string; from: number; hook?: string}> = ({episodeId, from, hook}) => (
   <ClipPlayer episodeId={episodeId} from={from}>
@@ -37,6 +38,9 @@ export const Root: React.FC = () => (
       />
     ))}
     <Composition id="Test3D" component={Test3D} durationInFrames={test3dDuration()} fps={FPS} width={1920} height={1080} />
+    {FED_VARIANTS.map((_, i) => (
+      <Still key={`fed${i}`} id={`FedThumb-${i + 1}`} component={FedThumb} defaultProps={{variant: i}} width={1280} height={720} />
+    ))}
     {Object.keys(CAST)
       .filter((who) => CAST[who].look)
       .map((who) => (
