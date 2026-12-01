@@ -233,8 +233,8 @@ export const TrainScene: React.FC = () => {
   for (let i = 0; i < 3; i++) if (f >= stops[i] + 20) tx = interpolate(f, [stops[i] + 20, stops[i + 1]], [xs[i], xs[i + 1]], clamp);
   const fixed = f >= stops[3];
   let cam = camKeys(f, [
-    {f: 0, cam: {x: 600, y: 600, zoom: 1.2}},
-    ...stops.map((st, i) => ({f: st, cam: {x: Math.min(1500, Math.max(500, xs[i])), y: 620, zoom: 1.35}, ease: Easing.inOut(Easing.cubic)})),
+    {f: 0, cam: {x: 800, y: 600, zoom: 1.2}},
+    ...stops.map((st, i) => ({f: st, cam: {x: Math.min(1200, Math.max(720, xs[i])), y: 620, zoom: 1.35}, ease: Easing.inOut(Easing.cubic)})),
     {f: stops[3] + 90, cam: {x: 960, y: 560, zoom: 1.0}},
   ]);
   cam = drift(cam, f, 0.4);
@@ -477,7 +477,8 @@ export const ListScene: React.FC = () => {
   let cam = camKeys(f, [
     {f: 0, cam: {x: 760, y: 560, zoom: 1.4}},
     {f: list, cam: {x: 1060, y: 520, zoom: 1.0}, ease: Easing.out(Easing.cubic)},
-    {f: s.at('r704'), cam: {x: 1450, y: 560, zoom: 1.5}, ease: Easing.out(Easing.cubic)},
+    {f: s.at('r704') - 10, cam: {x: 1060, y: 520, zoom: 1.0}},
+    {f: s.at('r704') + 20, cam: {x: 1300, y: 540, zoom: 1.2}, ease: Easing.out(Easing.cubic)},
   ]);
   cam = drift(cam, f, 0.4);
   return (

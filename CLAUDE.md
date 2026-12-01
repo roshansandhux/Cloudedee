@@ -77,6 +77,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `vinny` | Vinny – smooth car salesman, Vinny's Value Motors (fin05) | cream coat, red tie, mustache, black swoop | Money Mike | `0CMJAmlZa2gMxKuJObfG` |
 | `gremlin` | The Depreciation Gremlin – eats car value (fin05) | small green creature, huge teeth (`Gremlin` in fin05/kit, not a rig) | Wendell – Grizzly troll | `m2FyY53BxwLLDu7VNDFb` |
 | `tick` | Tick – countdown-clock hype man, fake urgency (fin06) | red alarm clock with bells, digital display face, clock-hand arms (`Tick` in fin06/kit, not a rig) | Ed – Late Night Announcer | `dHd5gvgSOzSfduK4CvEg` |
+| `thermo` | Thermo – the Fed's thermostat, turns rates up to cool inflation (fin07) | round wall thermostat, needle dial face, legs, THE FED badge (`Thermo` in fin07/kit, not a rig) | offline Kokoro am_onyx | `kokoro:am_onyx` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -224,6 +225,14 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
   Ruth's pantry, noir detective office, "Deal or Doom" game show, online checkout screen, warehouse club, library nook, BNPL carnival,
   Tyler's box room, returns desk. No tease.
 - fin06 used ≈ 11.4k ElevenLabs credits (97 + 13 Shorts lines); ≈ 4.8k left until the Dec 2026 reset.
+
+### fin07 – "The Fed Is RAISING Rates in December — Here's What It Costs YOU" (10:17) + Shorts fin07s1 (snowflake vs avalanche), fin07s2 (Grandma's 3 moves)
+- **First episode with OFFLINE voices** (scripts/kokoro-voices.py → episodes/<ep>/raw → npm run voices:import): Finn am_michael ×1.08, Tyler am_adam,
+  Swipe bm_george, Ruth af_heart, Thermo am_onyx. Shorts CTA line is `cta4` (offline Finn). 0 ElevenLabs credits.
+- Finn's winter look: red jacket, white beanie, cyan scarf (`FINN_07`); Ruth in green (`RUTH_07`). New character **Thermo** (the Fed thermostat).
+- Key gag: "the hike is a snowflake, the interest you already pay is the avalanche" ($1.39/mo vs $108/mo). Tyler pays his card in full; Swipe cries.
+- Locations used: snowy holiday shopping street (night), neon garage (holiday lights), log cabin with fireplace, advent-calendar wall, model-town
+  rate train, gift-wrap station, snowy house street (sunset), winter tire shop + snowman, ice savings vault, Santa-style workshop "nice list". No tease.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

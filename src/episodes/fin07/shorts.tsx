@@ -29,12 +29,12 @@ export const ShortSnow: React.FC = () => {
   if (f >= cta) return <CtaEnd t={f - cta} look={FINN_07} />;
   const avaP = ramp(f, ava, ava + 40);
   let cam = camKeys(f, [
-    {f: 0, cam: {x: 1000, y: 520, zoom: 1.5}},
-    {f: s.at('f751'), cam: {x: 760, y: 540, zoom: 1.5}, ease: Easing.out(Easing.cubic)},
-    {f: s.at('t752'), cam: {x: 1000, y: 520, zoom: 1.6}, ease: Easing.out(Easing.back(1.3))},
-    {f: big, cam: {x: 860, y: 540, zoom: 1.3}, ease: Easing.out(Easing.cubic)},
-    {f: s.at('t753'), cam: {x: 1000, y: 520, zoom: 1.6}},
-    {f: s.at('f755'), cam: {x: 760, y: 540, zoom: 1.5}},
+    {f: 0, cam: {x: 870, y: 520, zoom: 1.5}},
+    {f: s.at('f751'), cam: {x: 870, y: 540, zoom: 1.5}, ease: Easing.out(Easing.cubic)},
+    {f: s.at('t752'), cam: {x: 870, y: 520, zoom: 1.6}, ease: Easing.out(Easing.back(1.3))},
+    {f: big, cam: {x: 870, y: 540, zoom: 1.3}, ease: Easing.out(Easing.cubic)},
+    {f: s.at('t753'), cam: {x: 870, y: 520, zoom: 1.6}},
+    {f: s.at('f755'), cam: {x: 870, y: 540, zoom: 1.5}},
   ]);
   cam = shake(cam, f, ava, 24, 12);
   cam = drift(cam, f, 0.5);
@@ -45,8 +45,8 @@ export const ShortSnow: React.FC = () => {
       rim="#c8ffd8"
       set={<WrapStation frame={f} />}
       actors={[
-        {who: 'tyler', look: TYLER, x: 1000, y: 900, facing: -1, pose: f < small ? 'shrug' : f < big ? 'up' : 'facepalm', mood: f < small ? 'worried' : f < big ? 'happy' : 'surprised'},
-        {who: 'finn', look: FINN_07, x: 740, y: 900, facing: 1, pose: f < big ? 'point' : f < fix ? 'hips' : 'think'},
+        {who: 'tyler', look: TYLER, x: 970, y: 900, facing: -1, pose: f < small ? 'shrug' : f < big ? 'up' : 'facepalm', mood: f < small ? 'worried' : f < big ? 'happy' : 'surprised'},
+        {who: 'finn', look: FINN_07, x: 770, y: 900, facing: 1, pose: f < big ? 'point' : f < fix ? 'hips' : 'think'},
       ]}
       front={
         <>
@@ -84,11 +84,11 @@ export const ShortRuth: React.FC = () => {
   if (f >= cta) return <CtaEnd t={f - cta} look={FINN_07} />;
   const elapsed = Math.min(27, Math.floor((f - timer) / 30));
   let cam = camKeys(f, [
-    {f: 0, cam: {x: 760, y: 540, zoom: 1.5}},
-    {f: s.at('r761'), cam: {x: 1050, y: 520, zoom: 1.6}, ease: Easing.out(Easing.cubic)},
-    {f: s.at('f762'), cam: {x: 760, y: 540, zoom: 1.5}},
-    {f: s.at('r765'), cam: {x: 1050, y: 520, zoom: 1.6}},
-    {f: done, cam: {x: 900, y: 540, zoom: 1.3}},
+    {f: 0, cam: {x: 860, y: 540, zoom: 1.5}},
+    {f: s.at('r761'), cam: {x: 860, y: 520, zoom: 1.6}, ease: Easing.out(Easing.cubic)},
+    {f: s.at('f762'), cam: {x: 860, y: 540, zoom: 1.5}},
+    {f: s.at('r765'), cam: {x: 860, y: 520, zoom: 1.6}},
+    {f: done, cam: {x: 860, y: 540, zoom: 1.3}},
   ]);
   cam = drift(cam, f, 0.5);
   const curMove = MOVES.findIndex(([c], i) => f >= s.cue(c) && (i === 2 ? f < s.at('f762') : f < s.cue(MOVES[i + 1][0])));
@@ -99,7 +99,7 @@ export const ShortRuth: React.FC = () => {
       rim="#ffd0c0"
       set={<Workshop frame={f} />}
       actors={[
-        {who: 'ruth', look: RUTH_07, x: 1050, y: 900, facing: -1, pose: curMove >= 0 ? 'point' : f >= done ? ['down', 'up'] : 'hips', mood: 'smug'},
+        {who: 'ruth', look: RUTH_07, x: 980, y: 900, facing: -1, pose: curMove >= 0 ? 'point' : f >= done ? ['down', 'up'] : 'hips', mood: 'smug'},
         {who: 'finn', look: FINN_07, x: 740, y: 900, facing: 1, pose: f < s.at('r761') ? 'point' : f >= done ? 'up' : 'think', mood: f >= done ? 'happy' : undefined},
       ]}
       front={<Sparkles x={1050} y={420} t={f - done} />}
@@ -107,7 +107,7 @@ export const ShortRuth: React.FC = () => {
         <>
           <Hook text="⏱️ Rate hike Dec 9: Grandma's 60-second plan" f={f} until={timer} color={NEON.gold} />
           {f >= timer && f < cta && (
-            <div style={{position: 'absolute', left: 1700, top: 120, transform: 'translate(-50%,-50%)', fontFamily: FONT, fontWeight: 700, fontSize: 70, color: f >= done ? NEON.lime : '#fff', background: '#17110d', border: `6px solid ${f >= done ? NEON.lime : NEON.red}`, borderRadius: 18, padding: '6px 24px'}}>
+            <div style={{position: 'absolute', left: '50%', top: '30%', transform: 'translate(-50%,-50%)', fontFamily: FONT, fontWeight: 700, fontSize: 70, color: f >= done ? NEON.lime : '#fff', background: '#17110d', border: `6px solid ${f >= done ? NEON.lime : NEON.red}`, borderRadius: 18, padding: '6px 24px'}}>
               0:{String(f >= done ? 28 : Math.max(0, elapsed)).padStart(2, '0')}
             </div>
           )}
