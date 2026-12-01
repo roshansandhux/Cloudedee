@@ -1,64 +1,69 @@
-// fin10 thumbnails – 3 NEW styles (thumbnail-variety rule): 1 comic-book panel, 2 movie poster, 3 roller-coaster chart.
-// Cartoon caricature of the Nvidia CEO with a sly "mastermind" grin (satire, no claims), Finn half body, ≤3 words, FINNOMICS badge,
-// nothing important bottom-right.
+// fin10 thumbnails – "PaperBillions formula" (owner request, 2026-12-01): TOP text only, 2–3 heavy white caps words with ONE red word
+// (red text or white on a red box), one giant caricature with an extreme emotion acting out a one-picture metaphor, dark cinematic
+// background with a strong colour glow. Drawn in code (series rule), Finn always present (half body), FINNOMICS badge, nothing
+// important bottom-right. CEO = cartoon caricature (satire, no claims).
 import React from 'react';
 import {AbsoluteFill, random} from 'remotion';
 import {Character, P2} from '../../styles/stickstory/rig2';
 import '../ai-trillion-day/scenesA';
 import {Chip} from '../ai-trillion-day/kit';
-import {CEO, FINN, G, GOLD, INK, RED} from './kit';
+import {CEO, CEO_YOUNG, FINN, G, INK} from './kit';
 
-const Badge: React.FC<{dark?: boolean}> = ({dark}) => <div style={{position: 'absolute', left: 36, top: 30, padding: '8px 22px', background: dark ? '#17110d' : '#ffe600', border: `6px solid ${dark ? '#ffe600' : '#17110d'}`, borderRadius: 14, fontFamily: 'Montserrat', fontWeight: 900, fontSize: 40, color: dark ? '#ffe600' : '#17110d', transform: 'rotate(-3deg)', zIndex: 5}}>FINNOMICS</div>;
-/** mastermind add-ons drawn over the caricature's face (head space: neck at 0,0; head centre at 0,-0.86R) */
-const Mastermind: React.FC<{R: number}> = ({R}) => <g transform={`translate(0 ${-R * 0.86})`} stroke={INK} strokeLinecap="round">
-  {[-1, 1].map((sd) => <path key={sd} d={`M${sd * R * 0.62},${-R * 0.42} L${sd * R * 0.12},${-R * 0.26}`} strokeWidth={R * 0.09} />)}
-  <path d={`M${-R * 0.42},${R * 0.36} Q0,${R * 0.62} ${R * 0.48},${R * 0.26}`} fill="none" strokeWidth={R * 0.07} />
-  <path d={`M${-R * 0.36},${R * 0.38} Q0,${R * 0.55} ${R * 0.42},${R * 0.3} L${R * 0.38},${R * 0.36} Q0,${R * 0.5} ${-R * 0.32},${R * 0.42}Z`} fill="#fff" strokeWidth={R * 0.03} />
-  {[-1, 1].map((sd) => <rect key={sd} x={sd * R * 0.36 - R * 0.3} y={-R * 0.22} width={R * 0.6} height={R * 0.2} fill="rgba(255,60,40,0.35)" stroke="none" />)}
-</g>;
-const Ceo: React.FC<{R: number; pose: any}> = ({R, pose}) => <g><Character id={`ceo${R}`} x={0} y={0} R={R} L={CEO} pose={{...pose, dx: 0, dy: 0}} expr={{e: 'smirk', at: -9}} rim="#ff3b30" /><Mastermind R={R} /></g>;
+const RED = '#e8262e';
+/** top headline: parts = [text, 'w' | 'r' | 'box'] */
+export const TopText: React.FC<{parts: [string, 'w' | 'r' | 'box'][]; size?: number}> = ({parts, size = 150}) => <div style={{position: 'absolute', left: 0, right: 0, top: 18, textAlign: 'center', whiteSpace: 'nowrap', zIndex: 4}}>
+  {parts.map(([t, k], i) => <span key={i} style={{display: 'inline-block', margin: `0 ${size * 0.12}px`, padding: k === 'box' ? `0 ${size * 0.12}px` : 0, background: k === 'box' ? RED : undefined, borderRadius: 8,
+    fontFamily: 'Montserrat, Arial Black, sans-serif', fontWeight: 900, fontSize: size, lineHeight: 1.12, letterSpacing: -1, color: k === 'r' ? RED : '#fff',
+    WebkitTextStroke: k === 'box' ? undefined : `${size * 0.055}px #000`, paintOrder: 'stroke fill', textShadow: `0 ${size * 0.05}px ${size * 0.08}px rgba(0,0,0,0.7)`}}>{t}</span>)}
+</div>;
+const Badge: React.FC = () => <div style={{position: 'absolute', left: 30, bottom: 26, padding: '6px 18px', background: '#ffe600', border: '5px solid #17110d', borderRadius: 12, fontFamily: 'Montserrat', fontWeight: 900, fontSize: 32, color: '#17110d', zIndex: 5}}>FINNOMICS</div>;
+const Glow: React.FC<{c: string; x: number; y: number; r: number; o?: number}> = ({c, x, y, r, o = 0.5}) => <circle cx={x} cy={y} r={r} fill={c} opacity={o} style={{filter: `blur(${r * 0.35}px)`}} />;
+const Drops: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => <g transform={`translate(${x} ${y}) scale(${s})`} fill="#bfe8ff" stroke={INK} strokeWidth={4}>{[[0, 0], [70, 50], [-40, 90]].map(([a, b], i) => <path key={i} d={`M${a},${b} q-16,30 0,40 q16,-10 0,-40Z`} />)}</g>;
+const Smoke: React.FC<{c: string; seed: string}> = ({c, seed}) => <>{Array.from({length: 14}, (_, i) => <circle key={i} cx={random(seed + i) * 1920} cy={700 + random(seed + 'y' + i) * 500} r={160 + random(seed + 'r' + i) * 220} fill={c} opacity={0.16} style={{filter: 'blur(50px)'}} />)}</>;
 
-// ---------- 1. COMIC BOOK PANEL ----------
-export const Thumb1: React.FC = () => <AbsoluteFill style={{background: '#fff'}}>
+// ---------- 1. "HE HAD 30 DAYS" – young CEO sweating, clutching the last glowing chip over a cracked, empty piggy bank ----------
+export const Thumb1: React.FC = () => <AbsoluteFill style={{background: 'radial-gradient(ellipse at 55% 60%, #3a0a0c 0%, #0c0203 75%)'}}>
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
-    <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="6" fill="#ffcf3a" /></pattern><pattern id="dots2" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="4" fill="#4fb0ff" /></pattern></defs>
-    <path d="M20,20 L1060,20 L900,1060 L20,1060Z" fill="#ffe680" stroke="#111" strokeWidth={14} /><path d="M20,20 L1060,20 L900,1060 L20,1060Z" fill="url(#dots)" opacity={0.6} />
-    <path d="M1090,20 L1900,20 L1900,1060 L930,1060Z" fill="#cfe8ff" stroke="#111" strokeWidth={14} /><path d="M1090,20 L1900,20 L1900,1060 L930,1060Z" fill="url(#dots2)" opacity={0.5} />
-    {Array.from({length: 18}, (_, i) => <path key={i} d={`M1450,520 L${1450 + Math.cos(i * 0.35) * 900},${520 + Math.sin(i * 0.35) * 900}`} stroke="#fff" strokeWidth={18} opacity={0.5} />)}
-    <g transform="translate(1460 760)"><Ceo R={210} pose={P2.think} /></g>
-    <g transform="translate(470 780)"><Character id="k1" x={0} y={0} R={190} L={FINN} pose={{...P2.recoil, dx: 0, dy: 0}} expr={{e: 'shock', at: -9}} sweat /></g>
-    <g transform="translate(860 300) rotate(-8)"><path d="M-200,0 L-120,-60 L-90,-150 L-10,-80 L90,-160 L110,-60 L220,-40 L130,20 L190,120 L60,80 L-20,170 L-60,70 L-190,90 L-110,20Z" fill={RED} stroke="#111" strokeWidth={10} /><text y={28} textAnchor="middle" fontFamily="Anton, Impact" fontSize={96} fill="#fff" stroke="#111" strokeWidth={5} paintOrder="stroke">$5T!</text></g>
+    <Smoke c="#ff3b30" seed="a" /><Glow c="#ff3b30" x={1000} y={640} r={420} o={0.35} />
+    <g transform="translate(1560 900)" stroke={INK} strokeWidth={10}><ellipse rx={300} ry={210} fill="#ff9ec0" /><circle cx={270} cy={-50} r={90} fill="#ffb3cf" /><path d="M-60,-210 L-20,-60 L-80,40 L-20,200 M120,-190 L80,-40 L150,60" stroke="#5a0a1a" strokeWidth={12} fill="none" />
+      <text x={-40} y={60} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={110} fill="#5a0a1a" stroke="none">$0</text></g>
+    <g transform="translate(1000 1010)"><Character id="h1" x={0} y={0} R={280} L={CEO_YOUNG} pose={{...P2.recoil, dx: 0, dy: 0, lean: -4}} expr={{e: 'shock', at: -9}} sweat rim="#ff6a4a" /></g>
+    <Drops x={640} y={300} s={1.3} /><Drops x={1320} y={260} s={1.1} />
+    <g transform="translate(1520 470) rotate(12)" style={{filter: `drop-shadow(0 0 40px ${G})`}}><Chip w={230} color={G} label="LAST CHIP" /></g>
+    <g transform="translate(300 860)" style={{filter: 'drop-shadow(0 0 24px #47d7ff)'}}><Character id="h1f" x={0} y={0} R={150} L={FINN} pose={{...P2.headGrab, dx: 0, dy: 0}} expr={{e: 'shock', at: -9}} sweat /></g>
   </svg>
-  <div style={{position: 'absolute', left: 1120, top: 60, padding: '14px 30px', background: '#fff', border: '8px solid #111', borderRadius: 30, fontFamily: 'Anton, Impact, sans-serif', fontSize: 92, color: '#111', transform: 'rotate(3deg)'}}>FROM A DINER?!</div>
+  <TopText parts={[['HE HAD', 'w'], ['30 DAYS', 'box']]} />
   <Badge />
 </AbsoluteFill>;
 
-// ---------- 2. MOVIE POSTER ----------
-export const Thumb2: React.FC = () => <AbsoluteFill style={{background: 'radial-gradient(ellipse at 60% 40%, #3a0606 0%, #0a0202 70%)'}}>
+// ---------- 2. "NVIDIA WON" – CEO caricature lounging smugly on a mountain of glowing GPUs, $5T sign ----------
+export const Thumb2: React.FC = () => <AbsoluteFill style={{background: 'radial-gradient(ellipse at 55% 55%, #0f3a14 0%, #020803 75%)'}}>
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
-    {Array.from({length: 60}, (_, i) => <rect key={i} x={random('x' + i) * 1920} y={random('y' + i) * 1080} width={2} height={20 + random('h' + i) * 60} fill="#ff6a4a" opacity={0.15} />)}
-    <g opacity={0.35}>{Array.from({length: 7}, (_, i) => <g key={i} transform={`translate(${1100 + i * 120} ${900 - i * 40})`}><rect x={-40} y={-260 + i * 10} width={80} height={260 - i * 10} fill={G} /></g>)}</g>
-    <g transform="translate(1320 1000)" style={{filter: 'drop-shadow(0 0 40px #ff3b30)'}}><Ceo R={250} pose={P2.think} /></g>
-    <g transform="translate(380 820)" style={{filter: 'drop-shadow(0 0 24px #76ff3a)'}}><Character id="k2" x={0} y={0} R={160} L={FINN} pose={{...P2.point, dx: 0, dy: 0}} expr={{e: 'worried', at: -9}} sweat /></g>
-    <g transform="translate(800 480) rotate(-12)" style={{filter: `drop-shadow(0 0 20px ${G})`}}><Chip w={130} color={G} label="GPU" /></g>
+    <Smoke c="#76ff3a" seed="b" /><Glow c={G} x={1000} y={800} r={520} o={0.3} />
+    {Array.from({length: 26}, (_, i) => { const row = Math.floor(i / 7); const x = 560 + (i % 7) * 140 + row * 70 - (row % 2) * 30; const y = 1060 - row * 110; return <g key={i} transform={`translate(${x} ${y}) rotate(${(i % 3) * 6 - 6})`} stroke={INK} strokeWidth={6} style={{filter: `drop-shadow(0 0 12px ${G})`}}><rect x={-80} y={-50} width={160} height={100} rx={10} fill="#1a1d24" /><circle cx={-30} cy={0} r={30} fill="#2a2e38" /><circle cx={35} cy={0} r={30} fill="#2a2e38" /><rect x={-70} y={36} width={140} height={10} fill={G} strokeWidth={0} /></g>; })}
+    <g transform="translate(1040 900)"><Character id="h2" x={0} y={0} R={270} L={CEO} pose={{...P2.sit, ls: 120, le: -60, rs: 40, re: -100, dx: 0, dy: 0, tilt: -6}} expr={{e: 'laugh', at: -9}} rim="#b6ff8a" /></g>
+    <g transform="translate(1600 300) rotate(8)" stroke={INK} strokeWidth={8}><rect x={-170} y={-80} width={340} height={160} rx={18} fill={G} /><text y={40} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={110} fill="#0a1a0a" stroke="none">$5T</text></g>
+    <g transform="translate(300 880)" style={{filter: 'drop-shadow(0 0 24px #ffd84a)'}}><Character id="h2f" x={0} y={0} R={150} L={FINN} pose={{...P2.point, dx: 0, dy: 0}} expr={{e: 'shock', at: -9}} /></g>
   </svg>
-  <div style={{position: 'absolute', left: 70, top: 300, fontFamily: 'Anton, Impact, sans-serif', fontSize: 56, letterSpacing: 18, color: '#ffd0c0', textShadow: '0 0 20px #ff3b30'}}>1993 — 2026</div>
-  <div style={{position: 'absolute', left: 50, top: 110, fontFamily: 'Anton, Impact, sans-serif', fontSize: 190, lineHeight: 0.9, color: '#fff', textShadow: '0 0 30px #ff3b30, 0 8px 0 #000'}}>RISE <span style={{color: RED}}>&amp;</span> FALL</div>
-  <Badge dark />
+  <TopText parts={[['FROM A', 'w'], ['DINER?', 'r']]} size={160} />
+  <Badge />
 </AbsoluteFill>;
 
-// ---------- 3. ROLLER-COASTER CHART ----------
-export const Thumb3: React.FC = () => <AbsoluteFill style={{background: 'linear-gradient(#ffcf3a 0%, #ff9a3c 100%)'}}>
+// ---------- 3. "−$589 BILLION" – CEO caricature clinging to a GPU rocket that's cracking and falling into red lava ----------
+export const Thumb3: React.FC = () => <AbsoluteFill style={{background: 'linear-gradient(#1a0606 0%, #3a0a06 55%, #8a1a06 100%)'}}>
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
-    {Array.from({length: 14}, (_, i) => <path key={i} d={`M0,${i * 80} H1920`} stroke="#fff" strokeWidth={3} opacity={0.25} />)}
-    <path d="M-20,980 C200,960 260,700 380,760 S560,980 700,700 S860,250 1000,330 S1140,760 1260,600 S1440,300 1600,320 S1780,640 1960,600" fill="none" stroke="#111" strokeWidth={34} strokeLinecap="round" />
-    <path d="M-20,980 C200,960 260,700 380,760 S560,980 700,700 S860,250 1000,330 S1140,760 1260,600 S1440,300 1600,320 S1780,640 1960,600" fill="none" stroke={G} strokeWidth={18} strokeLinecap="round" />
-    {Array.from({length: 24}, (_, i) => <path key={i} d={`M${i * 82},1080 L${i * 82},${980 - Math.sin(i * 0.5) * 200}`} stroke="#6a3a10" strokeWidth={8} opacity={0.35} />)}
-    <g transform="translate(1600 310) rotate(4)" stroke="#111" strokeWidth={8}><rect x={-150} y={-70} width={300} height={90} rx={16} fill={RED} /><circle cx={-90} cy={30} r={26} fill="#333" /><circle cx={90} cy={30} r={26} fill="#333" /></g>
-    <g transform="translate(1600 262)"><Ceo R={74} pose={P2.armsUp} /></g>
-    {[['$12', 1000, 290], ['$5T', 1360, 200]].map(([t, x, y]) => <text key={t} x={x as number} y={y as number} textAnchor="middle" fontFamily="Anton, Impact" fontSize={84} fill="#fff" stroke="#111" strokeWidth={8} paintOrder="stroke">{t}</text>)}
-    <g transform="translate(520 840)"><Character id="k3" x={0} y={0} R={200} L={FINN} pose={{...P2.headGrab, dx: 0, dy: 0}} expr={{e: 'shock', at: -9}} sweat /></g>
+    <Smoke c="#ff6a1a" seed="c" />
+    {Array.from({length: 9}, (_, i) => <path key={i} d={`M${i * 240 - 100},1080 Q${i * 240 + 20},${880 + (i % 3) * 40} ${i * 240 + 140},1080Z`} fill={i % 2 ? '#ff5a10' : '#ffa030'} style={{filter: 'drop-shadow(0 0 30px #ff5a10)'}} />)}
+    <Glow c="#ff5a10" x={960} y={1000} r={600} o={0.4} />
+    <g transform="translate(1640 470) rotate(24) scale(0.8)" stroke={INK} strokeWidth={12} strokeLinejoin="round">
+      <path d="M0,-380 Q170,-150 130,260 L-130,260 Q-170,-150 0,-380Z" fill="#eef2f7" /><circle cy={-90} r={72} fill="#1a1d24" /><text y={-70} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={54} fill={G} stroke="none">NV</text>
+      <path d="M-40,-300 L20,-160 L-30,-40 L40,120 L-10,260" stroke="#e8262e" strokeWidth={14} fill="none" />
+      <path d="M-130,140 L-240,300 L-130,260Z M130,140 L240,300 L130,260Z" fill={G} />
+      {[0, 1, 2].map((i) => <path key={i} d={`M${-60 + i * 60},270 l${-10 + i * 10},${140 + i * 30}`} stroke="#555" strokeWidth={30} strokeLinecap="round" opacity={0.6} />)}</g>
+    <g transform="translate(1180 960)"><Character id="h3" x={0} y={0} R={240} L={CEO} pose={{...P2.headGrab, dx: 0, dy: 0, lean: 6}} expr={{e: 'shock', at: -9}} sweat rim="#ff8a4a" /></g>
+    <Drops x={860} y={360} s={1.2} />
+    <g transform="translate(320 880)" style={{filter: 'drop-shadow(0 0 24px #47d7ff)'}}><Character id="h3f" x={0} y={0} R={150} L={FINN} pose={{...P2.recoil, dx: 0, dy: 0}} expr={{e: 'shock', at: -9}} sweat /></g>
   </svg>
-  <div style={{position: 'absolute', left: 860, top: 640, fontFamily: 'Anton, Impact, sans-serif', fontSize: 170, lineHeight: 0.95, color: '#fff', WebkitTextStroke: '10px #111', paintOrder: 'stroke fill', transform: 'rotate(-5deg)'}}>WILD RIDE</div>
+  <TopText parts={[['-$589 BILLION', 'r'], ['IN 1 DAY', 'w']]} size={130} />
   <Badge />
 </AbsoluteFill>;
