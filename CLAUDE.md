@@ -33,6 +33,14 @@ Claude is writer, director, animator, editor and sound designer.
 - **Length: 10:00 MINIMUM (owner's rule from fin05 on).** fin03 had 8.2k dialogue chars → 9:07, fin04 7.6k → 8:50, so write
   ≥ 9,500 characters of dialogue (≈ 100–110 lines) plus visual beats, and check `node scripts/timings.mjs <ep>` shows ≥ 10:00
   BEFORE generating voices (it estimates unvoiced lines); add lines/chapters if short. A chapter chip in the top-left names each chapter.
+- **Owner rules (2026-12-01, after fin07):**
+  1. **Voices must match the character's age/type.** Finn is a 14-year-old BOY → use a boy-sounding offline voice (Kokoro voice pitched up
+     ≈ +22% with ffmpeg `asetrate=24000*1.22,aresample=24000,atempo=0.82`; samples in deliverables/voice-samples/finn-boy-voice-1..3.mp3,
+     default = sample 1 = am_puck) – never a grown-man voice for Finn. Adults keep adult voices.
+  2. **No missing characters:** every character who speaks must be ON SCREEN while speaking (in frame, not cut off, not appearing late),
+     and characters must not vanish mid-scene. Check this in the stills before rendering.
+  3. **Thumbnails:** show the boy higher, from head down to the stomach (half body), not just a giant cropped head (fin07 thumbs = reference:
+     `scale(2.4)`, feet ≈ y 1380).
 - Comedy every 20–30 s; motion graphics everywhere (panels, charts that draw themselves, big kinetic numbers, receipts,
   counters, stamps, confetti). Recurring: Mr. Swipe (villain), Grandma Ruth (smart one), "not financial advice – I'm 14", moth in the piggy bank.
 - All money facts must be correct – check the maths (python) and list sources at the top of script.ts.

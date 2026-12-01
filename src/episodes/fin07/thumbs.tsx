@@ -25,13 +25,13 @@ export const Thumbnail7: React.FC<{variant: number}> = ({variant}) => {
           <Bg inner="#ffb35a" outer="#5a0a1a" cx={1350} cy={520} />
           <Flakes />
           <g filter="url(#sticker)"><Thermo x={1400} y={560} s={1.25} frame={10} level={0.98} mood="sweat" talk={0.6} /></g>
-          <g filter="url(#sticker)" transform="translate(560 1800) scale(3.4)">
+          <g filter="url(#sticker)" transform="translate(620 1380) scale(2.4)">
             <Character uid="t71" look={FINN_07} frame={0} mood="surprised" talk={1} facing={1} pose={['down', 'facepalm']} />
           </g>
           <Arrow x1={900} y1={880} x2={1180} y2={640} bend={-80} />
         </svg>
         <Badge />
-        <div style={{position: 'absolute', left: 60, top: 120}}>
+        <div style={{position: 'absolute', left: 60, top: 90}}>
           <Word size={200} color="#ffe600" rot={-6}>DEC 9</Word>
           <Word size={130} color="#fff" rot={-6} style={{marginTop: -6}}>HIKE ❄️</Word>
         </div>
@@ -46,7 +46,7 @@ export const Thumbnail7: React.FC<{variant: number}> = ({variant}) => {
           <Bg inner="#4fd8ff" outer="#140a40" cx={1300} cy={520} />
           <Flakes />
           <g filter="url(#sticker)"><SwipeCard x={1420} y={700} s={2.1} frame={12} talk={0.8} mood="evil" arms="rub" hat="tophat" /></g>
-          <g filter="url(#sticker)" transform="translate(560 1780) scale(3.3)">
+          <g filter="url(#sticker)" transform="translate(560 1380) scale(2.4)">
             <Character uid="t72" look={TYLER} frame={0} mood="scared" talk={1} facing={1} pose={['down', 'facepalm']} />
           </g>
         </svg>
@@ -64,7 +64,7 @@ export const Thumbnail7: React.FC<{variant: number}> = ({variant}) => {
         <Defs />
         <Bg inner="#b6ff4a" outer="#0c3a2a" cx={1300} cy={520} />
         <Flakes />
-        <g filter="url(#sticker)" transform="translate(1420 1620) scale(3.0)">
+        <g filter="url(#sticker)" transform="translate(1440 1380) scale(2.4)">
           <Character uid="t73" look={FINN_07} frame={0} mood="surprised" talk={0.6} facing={-1} pose={['down', 'point']} />
         </g>
         <g transform="translate(520 640) rotate(-6)" filter="url(#sticker)">
