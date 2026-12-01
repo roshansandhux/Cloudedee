@@ -37,6 +37,7 @@ Claude is writer, director, animator, editor and sound designer.
 - **Lip-sync (owner rule, 2026-12-01): every speaking character's mouth must move while they talk** (also in the StickStory style – see StickStory-Pack/CLAUDE.md).
 - **Shorts end card (owner rule, 2026-12-01): no thumbnail image of the full video at the end of Shorts** – CTA text + Finn + YouTube button only.
 - **Uploading (owner rule, 2026-12-01): do NOT upload anything to YouTube/Instagram unless the owner explicitly asks for that specific upload.** Deliver the files; the owner uploads.
+- **Instagram daily (owner order, 2026-12-01): every day 2 Reels + 2 image posts, AUTO-published at 7:00 AM Toronto, no permission needed** (exception to the rule above for these daily items). Follow `StickStory-Pack/02-videos/insta-daily/PLAYBOOK.md`; topics tracked in `ledger.json` (never repeat).
 - **Owner rules (2026-12-01, after fin07):**
   1. **Voices must match the character's age/type.** Finn is a 14-year-old BOY → use a boy-sounding offline voice (Kokoro voice pitched up
      ≈ +22% with ffmpeg `asetrate=24000*1.22,aresample=24000,atempo=0.82`; samples in deliverables/voice-samples/finn-boy-voice-1..3.mp3,

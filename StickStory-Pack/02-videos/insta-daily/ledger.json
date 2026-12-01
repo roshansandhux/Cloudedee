@@ -1,0 +1,8 @@
+{
+ "note": "Every Instagram item ever made. Check before picking a topic: never repeat a topic, hook, main number or visual metaphor. status: queued|published|failed",
+ "already_on_page_before_daily": ["inflation melting $100 + rule of 72", "shrinkflation unit price", "car dealer monthly-payment question", "grandma pays herself a car payment", "fake Black Friday 'was' price anchors", "Black Friday 'I saved $400'", "Fed rate hike snowflake vs card interest avalanche", "Grandma's 3 moves before a Fed hike", "start investing at 25 vs 35", "Canada TFSA cheat code", "credit card minimum payment latte $6->$14", "banks call grandma a deadbeat (pays in full)", "Nvidia $1,000 in 1999", "Nvidia started at Denny's", "Christmas $1T spending"],
+ "items": [
+  {"id": "r001", "kind": "reel", "topic": "subscription creep ($86 guessed vs $219 real, search 'monthly', cancel, trial reminder)", "status": "published", "published": "2026-12-01", "permalink": "https://www.instagram.com/reel/DgbMYwbRsEo/", "media_id": "18223932418356098"},
+  {"id": "p001", "kind": "post", "topic": "50/30/20 budget rule ($2,000 -> 1,000/600/400)", "status": "published", "published": "2026-12-01", "permalink": "https://www.instagram.com/p/DgbMLTdodmZ/", "media_id": "18152259790602498"}
+ ]
+}

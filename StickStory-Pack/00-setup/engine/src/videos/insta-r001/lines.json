@@ -1,0 +1,68 @@
+{
+"duration": 42.55,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.3,
+"t2": 3.622,
+"text": "Quick question. How much do you spend on subscriptions every month?"
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.882,
+"t2": 6.317,
+"text": "Most people guess about eighty six dollars."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 6.577,
+"t2": 12.226,
+"text": "In one big survey, the real average was two hundred nineteen dollars. Every. Single. Month."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 12.486,
+"t2": 16.733,
+"text": "That's two thousand six hundred twenty eight dollars a year! For apps I forgot I had!"
+},
+{
+"id": "r02",
+"who": "ruth",
+"t": 16.993,
+"t2": 22.39,
+"text": "Free trials turn into paid plans, and prices go up quietly. That's subscription creep."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 22.65,
+"t2": 27.174,
+"text": "Here's the fix. Open your bank app, search the word monthly, and list every subscription."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 27.434,
+"t2": 30.835,
+"text": "Didn't use it last month? Cancel it. You can always sign up again."
+},
+{
+"id": "r03",
+"who": "ruth",
+"t": 31.095,
+"t2": 34.355,
+"text": "And set a reminder one day before every free trial ends."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 35.115,
+"t2": 39.892,
+"text": "Follow Finnomics for a new money tip every day! Not financial advice. I'm fourteen."
+}
+]
+}
