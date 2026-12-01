@@ -1,0 +1,75 @@
+{
+"duration": 54.34,
+"lines": [
+{
+"id": "f1b1",
+"who": "finn",
+"t": 0.3,
+"t2": 4.303,
+"text": "The most valuable company in the world started in a booth at a Denny's diner."
+},
+{
+"id": "g1b1",
+"who": "gigi",
+"t": 4.563,
+"t2": 10.199,
+"text": "Nineteen ninety three. Three engineers, lots of coffee, one idea: better 3D graphics."
+},
+{
+"id": "f1b1b",
+"who": "finn",
+"t": 10.459,
+"t2": 16.583,
+"text": "Fun fact: the CEO worked at Denny's as a teenager, washing dishes. Then he started a company in one of its booths."
+},
+{
+"id": "f1b2",
+"who": "finn",
+"t": 16.843,
+"t2": 23.289,
+"text": "Their first chip flopped. A big Sega deal fell apart. By nineteen ninety seven they had about one month of payroll left."
+},
+{
+"id": "g1b2",
+"who": "gigi",
+"t": 23.549,
+"t2": 27.25,
+"text": "Then the next chip sold over a million units in four months. Saved!"
+},
+{
+"id": "f1b3",
+"who": "finn",
+"t": 27.51,
+"t2": 34.124,
+"text": "Thirty two years later, in October twenty twenty five, Nvidia became the first company ever worth five trillion dollars."
+},
+{
+"id": "g1b3",
+"who": "gigi",
+"t": 34.384,
+"t2": 39.042,
+"text": "From a diner booth to the top of the world. And yes, they refilled the coffee a lot."
+},
+{
+"id": "t1b1",
+"who": "tyler",
+"t": 39.303,
+"t2": 42.166,
+"text": "Wait, so the diner coffee was worth five trillion dollars?"
+},
+{
+"id": "r1b1",
+"who": "ruth",
+"t": 42.426,
+"t2": 46.199,
+"text": "So the next time your plan flops, order another coffee and try again."
+},
+{
+"id": "cta10",
+"who": "finn",
+"t": 46.959,
+"t2": 51.476,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}

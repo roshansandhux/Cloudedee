@@ -1,0 +1,75 @@
+{
+"duration": 52.08,
+"lines": [
+{
+"id": "f1a1",
+"who": "finn",
+"t": 0.3,
+"t2": 5.999,
+"text": "If you put one thousand dollars in Nvidia in nineteen ninety nine, you'd have about six million dollars today."
+},
+{
+"id": "t1a1",
+"who": "tyler",
+"t": 6.259,
+"t2": 7.997,
+"text": "Six million! Where's my time machine?"
+},
+{
+"id": "f1a2",
+"who": "finn",
+"t": 8.257,
+"t2": 12.498,
+"text": "Wait. To get it, you had to survive this. Twenty eighteen: down about fifty percent."
+},
+{
+"id": "f1a3",
+"who": "finn",
+"t": 12.758,
+"t2": 19.192,
+"text": "Twenty twenty five: down seventeen percent in one day. Five hundred eighty nine billion dollars gone. A US record."
+},
+{
+"id": "f1a4",
+"who": "finn",
+"t": 19.452,
+"t2": 23.284,
+"text": "November twenty twenty six: down about twenty five percent in one month."
+},
+{
+"id": "t1a2",
+"who": "tyler",
+"t": 23.544,
+"t2": 27.436,
+"text": "Bro, I would've sold at the first crash. Instantly. With my eyes closed."
+},
+{
+"id": "r1a1",
+"who": "ruth",
+"t": 27.696,
+"t2": 32.615,
+"text": "Most people sell in a panic on the worst day. That's how six million becomes six hundred."
+},
+{
+"id": "f1a5",
+"who": "finn",
+"t": 32.875,
+"t2": 38.296,
+"text": "The secret isn't picking the magic stock. It's starting early and not panicking. Index funds help with that."
+},
+{
+"id": "r1a2",
+"who": "ruth",
+"t": 38.556,
+"t2": 43.946,
+"text": "And never with borrowed money. A crash on borrowed money doesn't just hurt. It ends the game."
+},
+{
+"id": "cta10",
+"who": "finn",
+"t": 44.706,
+"t2": 49.223,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}
