@@ -309,5 +309,11 @@
     "voice": "Ed - Late Night Announcer",
     "voice_id": "dHd5gvgSOzSfduK4CvEg",
     "look": null
+  },
+  "thermo": {
+    "name": "Thermo – the Fed's thermostat, turns rates up to cool inflation (fin07)",
+    "voice": "offline Kokoro am_onyx",
+    "voice_id": "kokoro:am_onyx",
+    "look": null
   }
 }
