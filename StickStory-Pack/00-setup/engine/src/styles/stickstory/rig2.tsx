@@ -45,8 +45,8 @@ const Hand: React.FC<{ x: number; y: number; ang: number; k: number; shape: Hand
   </g>;
 
 /** (x,y) = base of the neck in parent coords; R = head radius. clipY: hide the torso below this parent-y (desk edge) while arms/hands stay visible. */
-export const Character: React.FC<{ x: number; y: number; R?: number; L: Look2; pose: Pose2; impact?: number; expr: { e: Expr; at: number }; talk?: number; sweat?: boolean; clipY?: number; rim?: string; prop?: React.ReactNode; id: string }> =
-  ({ x, y, R = 100, L, pose, impact = 0, expr, talk = 0, sweat, clipY, rim = "#8cf2ff", prop, id }) => {
+export const Character: React.FC<{ x: number; y: number; R?: number; L: Look2; pose: Pose2; impact?: number; expr: { e: Expr; at: number }; talk?: number; sweat?: boolean; clipY?: number; rim?: string; prop?: React.ReactNode; id: string; hat?: (R: number) => React.ReactNode }> =
+  ({ x, y, R = 100, L, pose, impact = 0, expr, talk = 0, sweat, clipY, rim = "#8cf2ff", prop, id, hat }) => {
     const { f, s } = useSec(); const k = R / 100; const skin = L.skin ?? SKIN; const [hc, hd, hl] = L.hoodie;
     const e = expr.e; const blink = ((f + 41) % 101) < 3 && !["happy", "laugh", "shock"].includes(e);
     const pop = interpolate(s, [expr.at, expr.at + 0.07, expr.at + 0.25], [1, 1.06, 1], clamp);
@@ -117,6 +117,7 @@ export const Character: React.FC<{ x: number; y: number; R?: number; L: Look2; p
           {L.glasses === "rect" && <g fill="rgba(200,230,255,0.12)" stroke={S.ink} strokeWidth={4 * k}><rect x={-R * 0.36 - 32 * k} y={-24 * k} width={64 * k} height={40 * k} rx={6 * k} /><rect x={R * 0.36 - 32 * k} y={-24 * k} width={64 * k} height={40 * k} rx={6 * k} /><line x1={-R * 0.36 + 32 * k} y1={-8 * k} x2={R * 0.36 - 32 * k} y2={-8 * k} /></g>}
           {L.glasses === "sun" && <g><path d={`M${-R * 0.36 - 32 * k},${-20 * k} h${64 * k} q0,${36 * k} ${-32 * k},${36 * k} q${-32 * k},0 ${-32 * k},${-36 * k}Z M${R * 0.36 - 32 * k},${-20 * k} h${64 * k} q0,${36 * k} ${-32 * k},${36 * k} q${-32 * k},0 ${-32 * k},${-36 * k}Z`} fill="#0e0e12" stroke={S.ink} strokeWidth={4 * k} /><line x1={-R * 0.36 + 32 * k} y1={-16 * k} x2={R * 0.36 - 32 * k} y2={-16 * k} stroke={S.ink} strokeWidth={5 * k} /><path d={`M${-R * 0.36 - 20 * k},${-12 * k} l${18 * k},0`} stroke="rgba(255,255,255,0.55)" strokeWidth={4 * k} /></g>}
           <Hair L={L} k={k} R={R} bounce={hairBounce} />
+          {hat && hat(R)}
           {sweat && [0, 1].map((i) => { const ph = (s * 1.2 + i * 0.5) % 1; return <path key={i} d={`M0,0 Q${-11 * k},${17 * k} 0,${26 * k} Q${11 * k},${17 * k} 0,0Z`} transform={`translate(${(R * 0.8 + i * 16 * k) * (i ? 1 : -1)},${-R * 0.5 + ph * 64 * k})`} fill="#a9ddff" stroke={S.ink} strokeWidth={3 * k} opacity={1 - ph * 0.6} />; })}
           {e === "shock" && [0, 1, 2].map((i) => <path key={i} d={`M${(R * 1.15 + i * 4 * k)},${(-R * 0.6 + i * 22 * k)} l${18 * k},${-6 * k}`} stroke={S.ink} strokeWidth={5 * k} strokeLinecap="round" opacity={interpolate(s, [expr.at, expr.at + 0.1], [0, 1], clamp)} />)}
         </g>

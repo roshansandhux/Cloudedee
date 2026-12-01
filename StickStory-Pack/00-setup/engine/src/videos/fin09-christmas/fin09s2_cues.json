@@ -1,0 +1,82 @@
+{
+"duration": 51.38,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -38,
+"loop": true
+},
+{
+"t": 0.15,
+"name": "sparkle",
+"gain": -18
+},
+{
+"t": 0.5,
+"name": "pop",
+"gain": -26
+},
+{
+"t": 3.313,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 9.112,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 13.585,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 18.189,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 18.389,
+"name": "pop",
+"gain": -26
+},
+{
+"t": 19.226,
+"name": "boing",
+"gain": -17
+},
+{
+"t": 21.904,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 24.589,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 31.439,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 35.464,
+"name": "pop",
+"gain": -26
+},
+{
+"t": 38.096,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 43.703,
+"name": "whip",
+"gain": -15
+}
+],
+"ticks": []
+}

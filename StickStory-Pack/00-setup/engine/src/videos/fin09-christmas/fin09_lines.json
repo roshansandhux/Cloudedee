@@ -1,0 +1,768 @@
+{
+"duration": 610.66,
+"lines": [
+{
+"id": "t901",
+"who": "tyler",
+"t": 0.4,
+"t2": 6.733,
+"text": "Finn! Look up! Forty thousand lights, a twelve foot inflatable Santa, and a reindeer that sings. I call it: Tyler Town."
+},
+{
+"id": "f901",
+"who": "finn",
+"t": 6.933,
+"t2": 10.345,
+"text": "Tyler, it's December first. How much did Tyler Town cost?"
+},
+{
+"id": "t902",
+"who": "tyler",
+"t": 10.545,
+"t2": 15.336,
+"text": "Bro, Christmas is about love. Not money. Also, I may have put the whole thing on a credit card."
+},
+{
+"id": "f902",
+"who": "finn",
+"t": 15.536,
+"t2": 16.754,
+"text": "And the electric bill?"
+},
+{
+"id": "t903",
+"who": "tyler",
+"t": 16.954,
+"t2": 21.605,
+"text": "The power company sent me a Christmas card. Handwritten. They said, thank you for everything."
+},
+{
+"id": "f903",
+"who": "finn",
+"t": 21.805,
+"t2": 28.201,
+"text": "Okay. Tyler is not alone. This year, Americans are expected to spend more than one trillion dollars in just two months."
+},
+{
+"id": "f904",
+"who": "finn",
+"t": 28.401,
+"t2": 35.022,
+"text": "One trillion! So where does all that money actually go? And how much of it is still going to be on a credit card next summer? Let's find out."
+},
+{
+"id": "f905",
+"who": "finn",
+"t": 37.822,
+"t2": 43.959,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics, where we turn scary money news into stuff you can actually use."
+},
+{
+"id": "f906",
+"who": "finn",
+"t": 44.159,
+"t2": 49.878,
+"text": "My piggy bank's moth is wearing a tiny Santa hat. He's saving for a gift. So far he has one crumb."
+},
+{
+"id": "f907",
+"who": "finn",
+"t": 50.078,
+"t2": 55.793,
+"text": "Quick reminder: this is not financial advice. I'm literally fourteen. I still get socks and say thank you."
+},
+{
+"id": "f908",
+"who": "finn",
+"t": 55.993,
+"t2": 62.812,
+"text": "Today: how big a trillion really is, where it goes, the debt hangover, the return pile, the scams, and Grandma's secret Christmas club."
+},
+{
+"id": "f909",
+"who": "finn",
+"t": 63.712,
+"t2": 72.304,
+"text": "The National Retail Federation, the big group that tracks stores, says holiday sales in November and December should hit one point zero one three trillion dollars."
+},
+{
+"id": "f910",
+"who": "finn",
+"t": 72.504,
+"t2": 75.839,
+"text": "That's up four point two percent from last year. Bigger than ever."
+},
+{
+"id": "f910b",
+"who": "finn",
+"t": 76.039,
+"t2": 83.056,
+"text": "Remember, a lot of that growth is just prices going up. If a toy costs more, the trillion gets bigger even if you buy the same toy."
+},
+{
+"id": "r9x1",
+"who": "ruth",
+"t": 83.256,
+"t2": 88.952,
+"text": "When I was your age, a whole Christmas cost what your sneakers cost. And we were thrilled with an orange."
+},
+{
+"id": "f911",
+"who": "finn",
+"t": 89.152,
+"t2": 92.041,
+"text": "But a trillion is hard to picture. So let's break it."
+},
+{
+"id": "f912",
+"who": "finn",
+"t": 92.241,
+"t2": 100.45,
+"text": "Two months is about sixty one days. Divide a trillion by that, and Americans spend about one hundred ninety two thousand dollars. Every. Single. Second."
+},
+{
+"id": "f913",
+"who": "finn",
+"t": 100.65,
+"t2": 104.852,
+"text": "In the time I said that sentence, someone bought a car's worth of wrapping paper."
+},
+{
+"id": "f914",
+"who": "finn",
+"t": 105.052,
+"t2": 113.016,
+"text": "Now stack a trillion one dollar bills. Each bill is about a tenth of a millimeter thick. The stack would be about one hundred nine thousand kilometers tall."
+},
+{
+"id": "f915",
+"who": "finn",
+"t": 113.216,
+"t2": 118.124,
+"text": "That's like wrapping it around the whole Earth almost three times. Like the biggest ribbon in history."
+},
+{
+"id": "j901",
+"who": "jingles",
+"t": 119.024,
+"t2": 126.966,
+"text": "Jingles here, North Pole accounting. I did the per-person math. Split one trillion across about three hundred forty two million Americans."
+},
+{
+"id": "j902",
+"who": "jingles",
+"t": 127.166,
+"t2": 134.515,
+"text": "That's around two thousand nine hundred sixty four dollars for every person in the country. Including babies. Babies are terrible at budgeting."
+},
+{
+"id": "f916",
+"who": "finn",
+"t": 134.715,
+"t2": 140.3,
+"text": "Wait, three thousand dollars each? I don't spend three thousand dollars a year. I spend three dollars on gum."
+},
+{
+"id": "j9x1",
+"who": "jingles",
+"t": 140.5,
+"t2": 148.679,
+"text": "Relax, kid. That's an average. Some people spend way more, some way less. Averages are like fruitcake. Nobody actually eats the average slice."
+},
+{
+"id": "f916b",
+"who": "finn",
+"t": 148.879,
+"t2": 155.034,
+"text": "Still, it tells us something. Christmas is not a little treat anymore. It's one of the biggest money events of the whole year."
+},
+{
+"id": "f917",
+"who": "finn",
+"t": 155.934,
+"t2": 160.29,
+"text": "Here's the twist most headlines skip. That trillion is not all Christmas presents."
+},
+{
+"id": "f918",
+"who": "finn",
+"t": 160.49,
+"t2": 169.062,
+"text": "The National Retail Federation counts all store sales in November and December. Groceries. Clothes. Toilet paper. Your mom's emergency batteries."
+},
+{
+"id": "f919",
+"who": "finn",
+"t": 169.262,
+"t2": 176.518,
+"text": "It does not count car dealers, gas stations or restaurants. So it's everything you buy in stores, during the two busiest months of the year."
+},
+{
+"id": "j903",
+"who": "jingles",
+"t": 176.718,
+"t2": 182.831,
+"text": "So the trillion is the whole shopping cart. Turkey, tape, trees, and twelve rolls of tape you forget you already own."
+},
+{
+"id": "f920",
+"who": "finn",
+"t": 183.031,
+"t2": 189.389,
+"text": "Exactly. Christmas just makes the cart a lot heavier. People buy more food, more decorations, and a lot more gifts."
+},
+{
+"id": "f921",
+"who": "finn",
+"t": 189.589,
+"t2": 196.144,
+"text": "And fifty six percent of shoppers say the economy is affecting how they spend this year. Prices are higher, so people feel it."
+},
+{
+"id": "f921b",
+"who": "finn",
+"t": 196.344,
+"t2": 204.071,
+"text": "For stores, these two months are huge. Some shops make a big part of their whole year's sales right here. That's why every ad is screaming at you right now."
+},
+{
+"id": "f922",
+"who": "finn",
+"t": 204.971,
+"t2": 212.34,
+"text": "So where do people shop? Adobe tracks online sales, and it expects two hundred seventy five point one billion dollars online this season."
+},
+{
+"id": "f923",
+"who": "finn",
+"t": 212.54,
+"t2": 217.547,
+"text": "That's about twenty seven percent of the trillion, bought from a couch, in pajamas, at two in the morning."
+},
+{
+"id": "t904",
+"who": "tyler",
+"t": 217.747,
+"t2": 221.706,
+"text": "That's me. I'm the pajamas. I bought a heated blanket for my heated blanket."
+},
+{
+"id": "f924",
+"who": "finn",
+"t": 221.906,
+"t2": 228.188,
+"text": "Black Friday alone did thirteen point one billion online. Cyber Monday is expected to pass fifteen billion."
+},
+{
+"id": "f925",
+"who": "finn",
+"t": 228.388,
+"t2": 235.678,
+"text": "And forty three percent of shoppers start before November. So for some families, Christmas shopping starts while Halloween candy is still in the bowl."
+},
+{
+"id": "t9x1",
+"who": "tyler",
+"t": 235.878,
+"t2": 241.429,
+"text": "I started in July. I bought a Christmas sweater in a heat wave. I sweated in it at a barbecue. No regrets."
+},
+{
+"id": "f925b",
+"who": "finn",
+"t": 241.629,
+"t2": 249.629,
+"text": "Starting early is actually smart. Not because of the sweater. Because spreading purchases out means you can pay cash instead of one giant credit card bill."
+},
+{
+"id": "f926",
+"who": "finn",
+"t": 250.529,
+"t2": 258.016,
+"text": "What do people actually want? The top answer is gift cards. Forty seven percent of shoppers want one. Clothing is next at forty four percent."
+},
+{
+"id": "r901",
+"who": "ruth",
+"t": 258.216,
+"t2": 261.796,
+"text": "Gift cards. In my day we called that money with extra steps."
+},
+{
+"id": "f927",
+"who": "finn",
+"t": 261.996,
+"t2": 268.287,
+"text": "Grandma has a point. A Bankrate survey found forty three percent of Americans have at least one unused gift card."
+},
+{
+"id": "f928",
+"who": "finn",
+"t": 268.487,
+"t2": 275.45,
+"text": "The average unused amount? Two hundred forty four dollars. Across the country that's about twenty seven billion dollars sitting in drawers."
+},
+{
+"id": "r902",
+"who": "ruth",
+"t": 275.65,
+"t2": 282.012,
+"text": "I have one for a video rental store. It closed in two thousand ten. I'm keeping it. It might come back."
+},
+{
+"id": "f929",
+"who": "finn",
+"t": 282.212,
+"t2": 283.869,
+"text": "Grandma, it is not coming back."
+},
+{
+"id": "r903",
+"who": "ruth",
+"t": 284.069,
+"t2": 286.321,
+"text": "Neither is your allowance if you keep talking."
+},
+{
+"id": "f930",
+"who": "finn",
+"t": 286.521,
+"t2": 292.338,
+"text": "Lesson: if you get a gift card, use it in January. A gift card in a drawer is a gift to the store, not to you."
+},
+{
+"id": "s901",
+"who": "swipe",
+"t": 293.238,
+"t2": 299.67,
+"text": "Ho ho ho! Did somebody say presents? Put them all on me. Mister Swipe. Merry Christmas, now pay later!"
+},
+{
+"id": "f931",
+"who": "finn",
+"t": 299.87,
+"t2": 302.053,
+"text": "Oh no. Mister Swipe in a Santa suit."
+},
+{
+"id": "s902",
+"who": "swipe",
+"t": 302.253,
+"t2": 307.213,
+"text": "It's festive! Everybody deserves the perfect gift. And I deserve the interest."
+},
+{
+"id": "f932",
+"who": "finn",
+"t": 307.413,
+"t2": 316.317,
+"text": "Here's the scary part. LendingTree found thirty seven percent of Americans took on holiday debt last season. The average was one thousand two hundred twenty three dollars."
+},
+{
+"id": "f933",
+"who": "finn",
+"t": 316.517,
+"t2": 321.331,
+"text": "And credit cards that carry a balance charge about twenty two percent interest right now."
+},
+{
+"id": "f934",
+"who": "finn",
+"t": 321.531,
+"t2": 326.631,
+"text": "So let's do the math. You owe one thousand two hundred twenty three dollars. You pay fifty dollars a month."
+},
+{
+"id": "f935",
+"who": "finn",
+"t": 326.831,
+"t2": 332.975,
+"text": "It takes thirty three months to pay off. Almost three years. And you pay about four hundred twenty five dollars in interest."
+},
+{
+"id": "s903",
+"who": "swipe",
+"t": 333.175,
+"t2": 340.011,
+"text": "Which means the sweater you bought this Christmas is still being paid off two Christmases from now. Isn't that magical?"
+},
+{
+"id": "f936",
+"who": "finn",
+"t": 340.211,
+"t2": 343.038,
+"text": "That's not magic. That's a gift that keeps on billing."
+},
+{
+"id": "t905",
+"who": "tyler",
+"t": 343.238,
+"t2": 346.619,
+"text": "Wait. So Tyler Town is going to be paid off in, like, three Christmases?"
+},
+{
+"id": "s904",
+"who": "swipe",
+"t": 346.819,
+"t2": 350.176,
+"text": "Four, if you only pay the minimum. I love you, Tyler."
+},
+{
+"id": "t906",
+"who": "tyler",
+"t": 350.376,
+"t2": 351.425,
+"text": "Bro. That is creepy."
+},
+{
+"id": "f937",
+"who": "finn",
+"t": 351.625,
+"t2": 358.509,
+"text": "Buy now pay later is the same trap with a bow on it. Four small payments feel easy, until you have six of them due in January."
+},
+{
+"id": "s9x1",
+"who": "swipe",
+"t": 358.709,
+"t2": 363.858,
+"text": "Pay in four, pay in five, pay in forty! Every payment is a tiny Christmas!"
+},
+{
+"id": "f937b",
+"who": "finn",
+"t": 364.058,
+"t2": 371.03,
+"text": "He's not wrong that it feels tiny. That's exactly the problem. Twenty dollars here and thirty there, and suddenly January is a monster."
+},
+{
+"id": "f938",
+"who": "finn",
+"t": 371.93,
+"t2": 380.07,
+"text": "Then comes the return pile. The National Retail Federation estimated about seventeen percent of holiday sales would come back as returns last year."
+},
+{
+"id": "f939",
+"who": "finn",
+"t": 380.27,
+"t2": 384.385,
+"text": "And eighty two percent of people who return unwanted gifts do it within a month."
+},
+{
+"id": "j904",
+"who": "jingles",
+"t": 384.585,
+"t2": 389.667,
+"text": "Seventeen percent. That's like making a cake and throwing away a whole slice before anybody eats."
+},
+{
+"id": "t907",
+"who": "tyler",
+"t": 389.867,
+"t2": 395.076,
+"text": "I returned a robot vacuum my aunt gave me. It was scared of my carpet. It just cried in the corner."
+},
+{
+"id": "f940",
+"who": "finn",
+"t": 395.276,
+"t2": 401.878,
+"text": "Returns cost stores billions to ship, check and restock. And guess who pays for that in the end? Everyone, through higher prices."
+},
+{
+"id": "f941",
+"who": "finn",
+"t": 402.078,
+"t2": 407.399,
+"text": "So a simple trick: ask people what they want. Or give an experience. Nobody returns a pizza night."
+},
+{
+"id": "r9x2",
+"who": "ruth",
+"t": 407.599,
+"t2": 414.447,
+"text": "I give every grandchild the same thing: a crisp twenty, a card, and a hug. Zero returns in forty years."
+},
+{
+"id": "f941c",
+"who": "finn",
+"t": 414.647,
+"t2": 417.891,
+"text": "And the card always says, invest half. I have it framed."
+},
+{
+"id": "f942",
+"who": "finn",
+"t": 418.791,
+"t2": 428.196,
+"text": "Now the dark side of the holidays: scams. Americans reported losing a record fifteen point nine billion dollars to fraud in twenty twenty five. That's the Federal Trade Commission."
+},
+{
+"id": "j905",
+"who": "jingles",
+"t": 428.396,
+"t2": 431.652,
+"text": "North Pole security alert! Three tricks we see every December."
+},
+{
+"id": "j906",
+"who": "jingles",
+"t": 431.852,
+"t2": 438.029,
+"text": "One: a text says your package is stuck. Click this link and pay a small fee. Real delivery companies don't do that."
+},
+{
+"id": "j907",
+"who": "jingles",
+"t": 438.229,
+"t2": 444.776,
+"text": "Two: a deal that is way too good. A brand new game console for forty nine dollars, from a site that was made yesterday."
+},
+{
+"id": "j908",
+"who": "jingles",
+"t": 444.976,
+"t2": 453.164,
+"text": "Three: someone asks you to pay with gift cards. The FTC says it plainly: anyone who demands payment in gift cards is a scammer. Every time."
+},
+{
+"id": "f943",
+"who": "finn",
+"t": 453.364,
+"t2": 459.712,
+"text": "So: don't click links in surprise texts. Go to the store's real app yourself. And if it feels rushed, it's probably a trap."
+},
+{
+"id": "r904",
+"who": "ruth",
+"t": 459.912,
+"t2": 465.734,
+"text": "And if someone calls saying they're your grandson and need gift cards, hang up and call your real grandson."
+},
+{
+"id": "f944",
+"who": "finn",
+"t": 465.934,
+"t2": 468.331,
+"text": "Grandma, I would never ask for gift cards."
+},
+{
+"id": "r905",
+"who": "ruth",
+"t": 468.531,
+"t2": 470.798,
+"text": "I know. You'd ask for cash. You're smart."
+},
+{
+"id": "f945",
+"who": "finn",
+"t": 471.698,
+"t2": 476.882,
+"text": "Okay, so how do you do Christmas without the debt hangover? Grandma Ruth has done it for fifty years."
+},
+{
+"id": "r906",
+"who": "ruth",
+"t": 477.082,
+"t2": 483.063,
+"text": "It's called a Christmas club. Banks used to offer them. You put a little money away every week, all year long."
+},
+{
+"id": "r907",
+"who": "ruth",
+"t": 483.263,
+"t2": 488.637,
+"text": "When December comes, the money is already there. No interest. No stress. No Mister Swipe."
+},
+{
+"id": "s905",
+"who": "swipe",
+"t": 488.837,
+"t2": 489.461,
+"text": "Rude."
+},
+{
+"id": "f946",
+"who": "finn",
+"t": 489.661,
+"t2": 498.125,
+"text": "Let's do the math again. If the average holiday debt is one thousand two hundred twenty three dollars, that's about one hundred two dollars a month if you start in January."
+},
+{
+"id": "f947",
+"who": "finn",
+"t": 498.325,
+"t2": 504.382,
+"text": "Or about twenty four dollars a week. And instead of paying interest, a high-yield savings account could even pay you a little."
+},
+{
+"id": "j9x2",
+"who": "jingles",
+"t": 504.582,
+"t2": 512.076,
+"text": "At the North Pole we call it the elf envelope system. Every elf gets an envelope for each person. When it's empty, shopping is done."
+},
+{
+"id": "f947b",
+"who": "finn",
+"t": 512.276,
+"t2": 519.916,
+"text": "That works with an app too. Make a little budget for each person. When it hits zero, you switch to homemade cards. Grandmas love homemade cards."
+},
+{
+"id": "r908",
+"who": "ruth",
+"t": 520.116,
+"t2": 526.652,
+"text": "I also make a list. Names, a budget for each, and I check it twice. Somebody famous does that, I hear."
+},
+{
+"id": "f948",
+"who": "finn",
+"t": 526.852,
+"t2": 528.314,
+"text": "Grandma, are you Santa?"
+},
+{
+"id": "r909",
+"who": "ruth",
+"t": 528.514,
+"t2": 531.336,
+"text": "I'm better. I don't need reindeer. I have coupons."
+},
+{
+"id": "t908",
+"who": "tyler",
+"t": 531.536,
+"t2": 534.256,
+"text": "Okay, Grandma Ruth, how do I fix Tyler Town?"
+},
+{
+"id": "r910",
+"who": "ruth",
+"t": 534.456,
+"t2": 540.873,
+"text": "Sweetie, unplug the singing reindeer. Pay that card down fast. And next year, start your club in January."
+},
+{
+"id": "t909",
+"who": "tyler",
+"t": 541.073,
+"t2": 542.88,
+"text": "Unplug Rudolph? That's so cold."
+},
+{
+"id": "r911",
+"who": "ruth",
+"t": 543.08,
+"t2": 544.303,
+"text": "So is your bank account."
+},
+{
+"id": "f949",
+"who": "finn",
+"t": 545.203,
+"t2": 548.974,
+"text": "Let's wrap this up like a present. Six rules for a smart Christmas."
+},
+{
+"id": "f950",
+"who": "finn",
+"t": 549.174,
+"t2": 552.116,
+"text": "One. Pick a total number before you shop. Not after."
+},
+{
+"id": "f951",
+"who": "finn",
+"t": 552.316,
+"t2": 556.606,
+"text": "Two. If you can't pay the card in full in January, you can't afford it in December."
+},
+{
+"id": "f952",
+"who": "finn",
+"t": 556.806,
+"t2": 560.523,
+"text": "Three. Be careful with buy now pay later. Small payments add up fast."
+},
+{
+"id": "f953",
+"who": "finn",
+"t": 560.723,
+"t2": 563.759,
+"text": "Four. Use your gift cards. Don't donate them to the store."
+},
+{
+"id": "f954",
+"who": "finn",
+"t": 563.959,
+"t2": 568.188,
+"text": "Five. Never pay anyone with gift cards, and never click a surprise package link."
+},
+{
+"id": "f955",
+"who": "finn",
+"t": 568.388,
+"t2": 572.609,
+"text": "Six. Start a Christmas fund in January. Future you will feel like a genius."
+},
+{
+"id": "f956",
+"who": "finn",
+"t": 572.809,
+"t2": 580.615,
+"text": "The trillion dollar Christmas isn't evil. Buying gifts for people you love is awesome. The trick is making sure January you isn't paying for December you."
+},
+{
+"id": "t910",
+"who": "tyler",
+"t": 581.615,
+"t2": 584.508,
+"text": "Finn! I did it! I unplugged half the lights and made a budget!"
+},
+{
+"id": "f957",
+"who": "finn",
+"t": 584.708,
+"t2": 587.168,
+"text": "Tyler, I'm proud of you. What's that new sign?"
+},
+{
+"id": "t911",
+"who": "tyler",
+"t": 587.368,
+"t2": 589.884,
+"text": "Tyler Town. Now Debt Free by Easter. Probably."
+},
+{
+"id": "j909",
+"who": "jingles",
+"t": 590.084,
+"t2": 591.644,
+"text": "I'll put that in the books. Nice list."
+},
+{
+"id": "s906",
+"who": "swipe",
+"t": 591.844,
+"t2": 596.144,
+"text": "Fine. I'll go spend Christmas at the mall. Alone. With my interest."
+},
+{
+"id": "f958",
+"who": "finn",
+"t": 596.344,
+"t2": 601.432,
+"text": "And my moth finally bought his gift. One crumb. Paid in cash. No interest. Legend."
+},
+{
+"id": "f959",
+"who": "finn",
+"t": 602.032,
+"t2": 609.259,
+"text": "If this saved you even one dollar, hit like and subscribe to Finnomics. Merry Christmas, happy holidays, and I'll see you in the next one."
+}
+]
+}
