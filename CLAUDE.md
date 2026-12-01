@@ -34,6 +34,7 @@ Claude is writer, director, animator, editor and sound designer.
   ≥ 9,500 characters of dialogue (≈ 100–110 lines) plus visual beats, and check `node scripts/timings.mjs <ep>` shows ≥ 10:00
   BEFORE generating voices (it estimates unvoiced lines); add lines/chapters if short. A chapter chip in the top-left names each chapter.
 - **STYLE CHANGE (owner, 2026-12-01): from fin08 on, make Finnomics videos in the StickStory-Pack documentary style** (like `StickStory-Pack/02-videos/ai-trillion-day`), Finn as on-screen host/narrator with the boy voice, self-made background music the owner picks (deliverables/music-samples). See StickStory-Pack/CLAUDE.md.
+- **Shorts end card (owner rule, 2026-12-01): no thumbnail image of the full video at the end of Shorts** – CTA text + Finn + YouTube button only.
 - **Uploading (owner rule, 2026-12-01): do NOT upload anything to YouTube/Instagram unless the owner explicitly asks for that specific upload.** Deliver the files; the owner uploads.
 - **Owner rules (2026-12-01, after fin07):**
   1. **Voices must match the character's age/type.** Finn is a 14-year-old BOY → use a boy-sounding offline voice (Kokoro voice pitched up
