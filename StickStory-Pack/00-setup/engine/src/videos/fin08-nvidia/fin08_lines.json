@@ -1,0 +1,642 @@
+{
+"duration": 616.6,
+"lines": [
+{
+"id": "t801",
+"who": "tyler",
+"t": 0.4,
+"t2": 6.67,
+"text": "Bro. Welcome to my shrine. Graphics card posters, a leather jacket, and my proudest investment: Nvidia stock."
+},
+{
+"id": "f801",
+"who": "finn",
+"t": 6.9,
+"t2": 8.5,
+"text": "Tyler, when did you buy it?"
+},
+{
+"id": "t802",
+"who": "tyler",
+"t": 8.77,
+"t2": 14.33,
+"text": "October sixth. The very top. Two hundred thirty nine dollars a share. I have great timing. Like, legendary."
+},
+{
+"id": "f802",
+"who": "finn",
+"t": 14.6,
+"t2": 19.57,
+"text": "Tyler, it closed November at one hundred fifty two. That is about thirty six percent down."
+},
+{
+"id": "t803",
+"who": "tyler",
+"t": 19.83,
+"t2": 23.9,
+"text": "I am not crying. My graphics card is just running really hot near my eyes."
+},
+{
+"id": "f803",
+"who": "finn",
+"t": 24.13,
+"t2": 35.4,
+"text": "Nvidia, the company that makes the chips almost all of AI runs on, just lost about twenty five percent in one month. Its CEO quit, came back eleven days later, and on Thursday he testifies before the Senate."
+},
+{
+"id": "f804",
+"who": "finn",
+"t": 35.63,
+"t2": 40.23,
+"text": "So what is really going on? And is this a bargain, or a warning sign? Let us find out."
+},
+{
+"id": "f805",
+"who": "finn",
+"t": 44.37,
+"t2": 50.67,
+"text": "Welcome to Finnomics! Today the garage is glowing green, because we are talking about the most famous chip company on Earth."
+},
+{
+"id": "f806",
+"who": "finn",
+"t": 50.9,
+"t2": 55.9,
+"text": "My moth tried to buy one share. He had zero dollars. The broker said, nice try, buddy."
+},
+{
+"id": "f8b1",
+"who": "finn",
+"t": 56.17,
+"t2": 61.1,
+"text": "He is now saving up. Current savings: one crumb. He says it is a long term investment."
+},
+{
+"id": "f807",
+"who": "finn",
+"t": 61.33,
+"t2": 67.63,
+"text": "Reminder: this is not financial advice. I am fourteen. The only stock I own is a stock of instant noodles."
+},
+{
+"id": "f808",
+"who": "finn",
+"t": 67.9,
+"t2": 75.27,
+"text": "Today: what Nvidia does, how the crash happened, the leadership drama, what the Senate wants to know, and how to think about bargain or warning sign."
+},
+{
+"id": "f809",
+"who": "finn",
+"t": 77.33,
+"t2": 85.8,
+"text": "First: what does Nvidia actually do? It designs the super powerful chips that train and run AI. Every chatbot, every AI image, needs mountains of them."
+},
+{
+"id": "g801",
+"who": "gigi",
+"t": 86.07,
+"t2": 93.93,
+"text": "Hi! I am Gigi, a graphics chip. I used to make video games look pretty. Now I do maths for robots. A LOT of maths."
+},
+{
+"id": "f8a1",
+"who": "finn",
+"t": 94.2,
+"t2": 102.87,
+"text": "Nvidia started in nineteen ninety three making graphics chips for video games. Then people realised those same chips are amazing at the kind of maths AI needs."
+},
+{
+"id": "g805",
+"who": "gigi",
+"t": 103.1,
+"t2": 109.0,
+"text": "One day I was rendering dragons. The next day everyone wanted me to write their homework. Career change!"
+},
+{
+"id": "f810",
+"who": "finn",
+"t": 109.23,
+"t2": 117.5,
+"text": "And business is wild. In its last quarter, Nvidia made one hundred fifteen point eight billion dollars in revenue. That is more than double a year earlier."
+},
+{
+"id": "f811",
+"who": "finn",
+"t": 117.73,
+"t2": 123.5,
+"text": "About one hundred seven billion of that came from data centers, the giant buildings full of chips for AI."
+},
+{
+"id": "g802",
+"who": "gigi",
+"t": 123.73,
+"t2": 129.73,
+"text": "And next quarter they expect around one hundred thirty billion. I am basically the most popular kid at school."
+},
+{
+"id": "f8b2",
+"who": "finn",
+"t": 129.97,
+"t2": 137.7,
+"text": "To compare: a big famous restaurant chain might make a few billion dollars in a whole year. Nvidia made over a hundred billion in three months."
+},
+{
+"id": "f812",
+"who": "finn",
+"t": 137.93,
+"t2": 142.8,
+"text": "So here is the weird part. Sales doubled. And the stock still crashed. How does that happen?"
+},
+{
+"id": "f813",
+"who": "finn",
+"t": 144.87,
+"t2": 151.87,
+"text": "Hop in. This roller coaster is Nvidia\u2019s stock price. October sixth: the record. About two hundred thirty nine dollars a share."
+},
+{
+"id": "t804",
+"who": "tyler",
+"t": 152.1,
+"t2": 154.63,
+"text": "That is where I got on! The view is amazing up here!"
+},
+{
+"id": "f814",
+"who": "finn",
+"t": 154.9,
+"t2": 158.5,
+"text": "End of October: about two hundred five. Then November happened."
+},
+{
+"id": "f815",
+"who": "finn",
+"t": 158.73,
+"t2": 163.7,
+"text": "November fifth: the big AI selloff. Nvidia fell more than nine percent in one day."
+},
+{
+"id": "f816",
+"who": "finn",
+"t": 163.97,
+"t2": 171.17,
+"text": "November twentieth: another fourteen percent in a single day, down to about one hundred twenty five dollars. The lowest close of the year."
+},
+{
+"id": "t805",
+"who": "tyler",
+"t": 171.43,
+"t2": 173.53,
+"text": "I left my stomach somewhere around one eighty!"
+},
+{
+"id": "f8a2",
+"who": "finn",
+"t": 173.77,
+"t2": 180.47,
+"text": "For a company that big, a fourteen percent drop in one day means many billions of dollars of value disappearing before lunch."
+},
+{
+"id": "f817",
+"who": "finn",
+"t": 180.73,
+"t2": 189.8,
+"text": "Then it bounced. By the end of November it was back to about one hundred fifty two. But for the whole month, that is minus twenty five and a half percent. Its worst month since twenty twenty two."
+},
+{
+"id": "f818",
+"who": "finn",
+"t": 190.07,
+"t2": 194.17,
+"text": "And compared to the October record, it is still about thirty six percent lower."
+},
+{
+"id": "t811",
+"who": "tyler",
+"t": 194.4,
+"t2": 197.6,
+"text": "So if I had bought at the bottom on November twentieth, I would be up?"
+},
+{
+"id": "f8b3",
+"who": "finn",
+"t": 197.83,
+"t2": 204.53,
+"text": "About twenty one percent from that low, yes. But nobody rings a bell at the bottom. That is the whole problem with timing the market."
+},
+{
+"id": "f819",
+"who": "finn",
+"t": 206.57,
+"t2": 214.87,
+"text": "Now the drama. Picture Nvidia as a giant ship. For more than thirty years, one captain: co-founder Jensen Huang, famous for his black leather jacket."
+},
+{
+"id": "f820",
+"who": "finn",
+"t": 215.1,
+"t2": 223.13,
+"text": "On November twelfth, Nvidia announced he was stepping down. The board chair said it was because of personal behavior that broke the company\u2019s code of conduct."
+},
+{
+"id": "f821",
+"who": "finn",
+"t": 223.4,
+"t2": 231.27,
+"text": "The finance chief, Colette Kress, took the wheel as interim CEO. And investors did what investors do when a ship loses its captain in a storm."
+},
+{
+"id": "t806",
+"who": "tyler",
+"t": 231.53,
+"t2": 232.0,
+"text": "Panic?"
+},
+{
+"id": "f822",
+"who": "finn",
+"t": 232.23,
+"t2": 232.8,
+"text": "Panic."
+},
+{
+"id": "t808",
+"who": "tyler",
+"t": 233.03,
+"t2": 237.83,
+"text": "Bro, I would also panic if my captain jumped off the boat. Mostly because I cannot swim."
+},
+{
+"id": "f823",
+"who": "finn",
+"t": 238.07,
+"t2": 246.5,
+"text": "Then, on November twenty third, eleven days later, the board voted unanimously to bring him back as CEO. The stock jumped about thirty one percent that day."
+},
+{
+"id": "f824",
+"who": "finn",
+"t": 246.73,
+"t2": 252.27,
+"text": "But the story is not over. An independent investigation is still going, and Congress has questions."
+},
+{
+"id": "t810",
+"who": "tyler",
+"t": 252.5,
+"t2": 257.47,
+"text": "So the captain is back, but the coast guard still wants to talk to him. Got it. Very normal boat."
+},
+{
+"id": "f825",
+"who": "finn",
+"t": 259.5,
+"t2": 267.0,
+"text": "Why does Congress care about a chip company? Because AI chips are like the queen on a chessboard. Whoever has the best ones has a huge advantage."
+},
+{
+"id": "f826",
+"who": "finn",
+"t": 267.23,
+"t2": 274.57,
+"text": "So the United States has export controls. Rules that say the most advanced chips cannot be sold to certain countries, especially China."
+},
+{
+"id": "g803",
+"who": "gigi",
+"t": 274.8,
+"t2": 278.63,
+"text": "I am not allowed to travel. My passport just says, absolutely not."
+},
+{
+"id": "f827",
+"who": "finn",
+"t": 278.9,
+"t2": 288.33,
+"text": "Lawmakers want to know if any of these chips slipped past the rules, and whether any secrets leaked. Some of them raised concerns about a woman they allege is linked to Chinese intelligence."
+},
+{
+"id": "f828",
+"who": "finn",
+"t": 288.57,
+"t2": 295.7,
+"text": "China denies it. And Nvidia\u2019s board says it has no reason to believe national security or company secrets were compromised."
+},
+{
+"id": "f8a3",
+"who": "finn",
+"t": 295.97,
+"t2": 305.9,
+"text": "And here is a money detail. Nvidia\u2019s own forecast for next quarter already assumes zero data center chip sales to China. So investors are watching whether the rules get even tighter."
+},
+{
+"id": "f829",
+"who": "finn",
+"t": 306.13,
+"t2": 310.8,
+"text": "So these are questions, not answers. And on Thursday, the questions get asked out loud."
+},
+{
+"id": "g806",
+"who": "gigi",
+"t": 311.03,
+"t2": 319.33,
+"text": "I just want everyone to know: I am a very good chip. I do my maths and I go where I am allowed. Mostly data centers in sunny places."
+},
+{
+"id": "f830",
+"who": "finn",
+"t": 321.37,
+"t2": 328.07,
+"text": "Here is the room. Thursday, December third, ten a m Eastern. The Senate Banking Committee. One witness: the Nvidia CEO."
+},
+{
+"id": "f831",
+"who": "finn",
+"t": 328.33,
+"t2": 335.9,
+"text": "The hearing is called \"Protecting America\u2019s AI Advantage.\" It is about export controls, and whether advanced chips ended up where they should not."
+},
+{
+"id": "f832",
+"who": "finn",
+"t": 336.17,
+"t2": 342.17,
+"text": "Before that, he has closed door meetings with House committees. But Thursday is the part the public can actually watch."
+},
+{
+"id": "t809",
+"who": "tyler",
+"t": 342.43,
+"t2": 346.3,
+"text": "Can I go? I have a leather jacket. I could sit in the back and look important."
+},
+{
+"id": "f8a4",
+"who": "finn",
+"t": 346.53,
+"t2": 349.4,
+"text": "Tyler, you can watch the stream. Like everyone else."
+},
+{
+"id": "f833",
+"who": "finn",
+"t": 349.67,
+"t2": 355.7,
+"text": "One senator, Elizabeth Warren, said bringing him back does not change that he and the board still owe Congress answers."
+},
+{
+"id": "r801",
+"who": "ruth",
+"t": 355.97,
+"t2": 360.47,
+"text": "Ooh, a hearing. I am bringing popcorn and my reading glasses. The good ones."
+},
+{
+"id": "f834",
+"who": "finn",
+"t": 360.73,
+"t2": 370.33,
+"text": "Here is what to watch. One: does he explain how Nvidia checks where its chips end up? Two: any new rules or limits on sales? Three: does anything new come out about the investigation?"
+},
+{
+"id": "f835",
+"who": "finn",
+"t": 370.6,
+"t2": 375.17,
+"text": "Because for investors, the scariest thing is not bad news. It is surprise news."
+},
+{
+"id": "r807",
+"who": "ruth",
+"t": 375.43,
+"t2": 382.53,
+"text": "Surprise news is like a surprise visit from your mother-in-law. Nobody likes it, and everybody suddenly cleans the house."
+},
+{
+"id": "f836",
+"who": "finn",
+"t": 384.6,
+"t2": 390.03,
+"text": "But here is the thing. The drama is not the only storm. Look at the weather map for all AI stocks."
+},
+{
+"id": "f837",
+"who": "finn",
+"t": 390.27,
+"t2": 397.63,
+"text": "Storm one: fears of an AI bubble. Companies are spending hundreds of billions on chips, and investors worry the profits will not keep up."
+},
+{
+"id": "f838",
+"who": "finn",
+"t": 397.87,
+"t2": 405.03,
+"text": "Storm two: the Fed is expected to raise interest rates again on December ninth. Higher rates usually hurt fast growing stocks the most."
+},
+{
+"id": "h801",
+"who": "thermo",
+"t": 405.3,
+"t2": 410.9,
+"text": "Sorry. It is cold outside, but the prices inside are still too hot. I have to turn the dial."
+},
+{
+"id": "f839",
+"who": "finn",
+"t": 411.17,
+"t2": 418.37,
+"text": "Storm three: borrowed money. When prices drop, people who bought with loans get forced to sell. That pushes prices down even faster."
+},
+{
+"id": "g804",
+"who": "gigi",
+"t": 418.6,
+"t2": 423.63,
+"text": "So it is not all my fault? Oh thank goodness. I was going to go cry in the cooling fans."
+},
+{
+"id": "f840",
+"who": "finn",
+"t": 423.87,
+"t2": 432.5,
+"text": "Right. A great company and a great stock price are two different things. You can sell amazing lemonade, but if you charged two hundred dollars a cup, the price can still fall."
+},
+{
+"id": "s801",
+"who": "swipe",
+"t": 434.57,
+"t2": 444.03,
+"text": "Welcome to Bargain or Bomb! The game where you guess if a falling stock is a sale or a trap! And if you need money to play, I have a lovely loan for you!"
+},
+{
+"id": "f841",
+"who": "finn",
+"t": 444.27,
+"t2": 449.03,
+"text": "No loans, Mr. Swipe. Okay, let us look at both sides. The bargain side first."
+},
+{
+"id": "f842",
+"who": "finn",
+"t": 449.3,
+"t2": 456.97,
+"text": "Revenue more than doubled. The company expects even more next quarter. And on average, Wall Street analysts still think the price will be higher in a year."
+},
+{
+"id": "f843",
+"who": "finn",
+"t": 457.2,
+"t2": 466.1,
+"text": "Now the warning side. Analysts already cut those targets a lot. The leadership questions are not settled. And if AI spending slows down, chip sales could too."
+},
+{
+"id": "f8a5",
+"who": "finn",
+"t": 466.37,
+"t2": 476.63,
+"text": "And remember: a stock is not cheap just because it fell. It is only a bargain if the price is low compared to the profits the company will make in the future. And the future is the part nobody can see."
+},
+{
+"id": "s802",
+"who": "swipe",
+"t": 476.87,
+"t2": 482.13,
+"text": "So what is it, kid? Bargain or bomb? The audience is waiting! Lock in your answer!"
+},
+{
+"id": "f844",
+"who": "finn",
+"t": 482.37,
+"t2": 489.27,
+"text": "Honestly? Nobody knows. Not me, not analysts, not a credit card with a mustache. Anyone who says they are sure is selling something."
+},
+{
+"id": "s803",
+"who": "swipe",
+"t": 489.5,
+"t2": 491.4,
+"text": "Rude. Accurate, but rude."
+},
+{
+"id": "f8b4",
+"who": "finn",
+"t": 491.67,
+"t2": 500.23,
+"text": "If you ever feel sure about one stock, ask yourself one question: what would I do if it dropped another thirty percent tomorrow? If the answer is panic, it is too big a bet."
+},
+{
+"id": "f845",
+"who": "finn",
+"t": 502.3,
+"t2": 507.77,
+"text": "So what should a normal person do when a famous stock crashes? I asked the smartest investor I know."
+},
+{
+"id": "r802",
+"who": "ruth",
+"t": 508.03,
+"t2": 514.9,
+"text": "Rule one, sugar: never put money in one single stock if you need that money soon. Rent money is not gambling money."
+},
+{
+"id": "r803",
+"who": "ruth",
+"t": 515.17,
+"t2": 521.0,
+"text": "Rule two: never buy stocks with borrowed money. That is how a bad day turns into a disaster."
+},
+{
+"id": "r804",
+"who": "ruth",
+"t": 521.27,
+"t2": 529.7,
+"text": "Rule three: if you own an index fund that follows the whole market, you probably already own a slice of Nvidia. No drama needed."
+},
+{
+"id": "r805",
+"who": "ruth",
+"t": 529.93,
+"t2": 537.97,
+"text": "And rule four: think in years, not days. You plant a seed, you water it, and you do not dig it up every morning to check if it is growing."
+},
+{
+"id": "f8a6",
+"who": "finn",
+"t": 538.23,
+"t2": 548.03,
+"text": "That is called dollar cost averaging. You invest the same small amount every month. When prices are high you buy a little less, when prices are low you buy a little more. No crystal ball needed."
+},
+{
+"id": "f846",
+"who": "finn",
+"t": 548.3,
+"t2": 550.87,
+"text": "Grandma, how did you handle crashes in the past?"
+},
+{
+"id": "r806",
+"who": "ruth",
+"t": 551.1,
+"t2": 556.97,
+"text": "I turned off the news, made a pie, and kept investing a little every month. The pie helped the most."
+},
+{
+"id": "f8a7",
+"who": "finn",
+"t": 557.23,
+"t2": 564.87,
+"text": "So the plan is: diversify, never borrow to invest, think long term, and keep some pie money. That last one is Grandma\u2019s rule, not mine."
+},
+{
+"id": "f847",
+"who": "finn",
+"t": 566.9,
+"t2": 573.07,
+"text": "Quick recap. Nvidia lost about twenty five percent in November and is about thirty six percent below its record."
+},
+{
+"id": "f848",
+"who": "finn",
+"t": 573.33,
+"t2": 581.57,
+"text": "The business is still growing fast. But the CEO drama, the export control questions, AI bubble fears and rising rates all hit the stock at once."
+},
+{
+"id": "f849",
+"who": "finn",
+"t": 581.83,
+"t2": 589.47,
+"text": "On Thursday, the Senate asks its questions in public. Watch for answers about chips and China, and any surprises about the investigation."
+},
+{
+"id": "f850",
+"who": "finn",
+"t": 589.73,
+"t2": 594.87,
+"text": "And bargain or warning sign? Nobody knows for sure. So follow Grandma\u2019s rules, not the hype."
+},
+{
+"id": "t807",
+"who": "tyler",
+"t": 596.9,
+"t2": 604.3,
+"text": "Okay. New plan. I am not panic selling, and I am not borrowing money to buy more. I am just\u2026 holding. And maybe buying an index fund."
+},
+{
+"id": "s804",
+"who": "swipe",
+"t": 604.53,
+"t2": 609.13,
+"text": "No loan? No panic? This is the worst stock market crash of my life!"
+},
+{
+"id": "f851",
+"who": "finn",
+"t": 609.37,
+"t2": 614.47,
+"text": "If this helped, hit subscribe, and send it to the friend who bought at the very top. We all have one."
+}
+]
+}

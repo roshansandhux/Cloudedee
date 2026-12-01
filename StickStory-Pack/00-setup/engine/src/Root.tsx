@@ -10,6 +10,9 @@ import { TrillionVideo, DURATION as TR_DUR } from "./videos/ai-trillion-day/Vide
 import { UsaPlate } from "./videos/ai-trillion-day/UsaMap";
 import { Thumb1 as TrThumb1, Thumb2 as TrThumb2, Thumb3 as TrThumb3 } from "./videos/ai-trillion-day/Thumbs";
 import { Short1 as TrShort1, Short2 as TrShort2, S1_DUR, S2_DUR } from "./videos/ai-trillion-day/Shorts";
+import { Fin08Video, DURATION as F8_DUR } from "./videos/fin08-nvidia/Video";
+import { Short1 as F8S1, Short2 as F8S2, S1_DUR as F8S1_DUR, S2_DUR as F8S2_DUR } from "./videos/fin08-nvidia/Shorts";
+import { Thumb1 as F8T1, Thumb2 as F8T2, Thumb3 as F8T3 } from "./videos/fin08-nvidia/Thumbs";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -27,4 +30,10 @@ export const Root: React.FC = () => <>
   <Composition id="TrThumb3" component={TrThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="AiTrillionShort1" component={TrShort1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(S1_DUR * 30)} />
   <Composition id="AiTrillionShort2" component={TrShort2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(S2_DUR * 30)} />
+  <Composition id="Fin08Nvidia" component={Fin08Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F8_DUR * 30)} />
+  <Composition id="Fin08Short1" component={F8S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F8S1_DUR * 30)} />
+  <Composition id="Fin08Short2" component={F8S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F8S2_DUR * 30)} />
+  <Composition id="Fin08Thumb1" component={F8T1} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin08Thumb2" component={F8T2} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin08Thumb3" component={F8T3} width={1920} height={1080} fps={30} durationInFrames={1} />
 </>;

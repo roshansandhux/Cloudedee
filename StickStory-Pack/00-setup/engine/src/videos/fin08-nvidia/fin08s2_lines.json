@@ -1,0 +1,75 @@
+{
+"duration": 50.7,
+"lines": [
+{
+"id": "r851",
+"who": "ruth",
+"t": 0.3,
+"t2": 9.57,
+"text": "Finn, honey, pass the popcorn. Thursday at ten, the Nvidia CEO goes in front of the Senate. I have not been this excited since bingo night."
+},
+{
+"id": "f861",
+"who": "finn",
+"t": 9.8,
+"t2": 15.27,
+"text": "Grandma, it is a hearing about export controls. Rules about which AI chips can be sold to China."
+},
+{
+"id": "r852",
+"who": "ruth",
+"t": 15.5,
+"t2": 20.2,
+"text": "Exactly. Drama with a lesson. My favourite kind. Tell them what to watch."
+},
+{
+"id": "f862",
+"who": "finn",
+"t": 20.43,
+"t2": 23.9,
+"text": "One: does he explain how Nvidia checks where its chips end up?"
+},
+{
+"id": "f863",
+"who": "finn",
+"t": 24.17,
+"t2": 26.93,
+"text": "Two: any talk of new, tighter rules on chip sales?"
+},
+{
+"id": "f864",
+"who": "finn",
+"t": 27.17,
+"t2": 30.6,
+"text": "Three: anything new about the investigation into his conduct."
+},
+{
+"id": "r853",
+"who": "ruth",
+"t": 30.87,
+"t2": 37.33,
+"text": "And rule number four, from me: whatever happens, do not panic sell, and never buy stocks with borrowed money."
+},
+{
+"id": "f865",
+"who": "finn",
+"t": 37.6,
+"t2": 40.73,
+"text": "Grandma, that is not a thing to watch. That is a life rule."
+},
+{
+"id": "r854",
+"who": "ruth",
+"t": 41.0,
+"t2": 42.9,
+"text": "Same thing, sugar. More popcorn?"
+},
+{
+"id": "cta5",
+"who": "finn",
+"t": 43.97,
+"t2": 49.27,
+"text": "Want the full story? Watch the full video on YouTube! The link is in the description and in my bio!"
+}
+]
+}
