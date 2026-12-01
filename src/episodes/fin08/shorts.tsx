@@ -25,12 +25,12 @@ export const ShortGigi: React.FC = () => {
   const cta = s.cue('cta');
   if (f >= cta) return <CtaEnd t={f - cta} look={FINN_08} />;
   let cam = camKeys(f, [
-    {f: 0, cam: {x: 1060, y: 520, zoom: 1.5}},
-    {f: s.at('f851'), cam: {x: 860, y: 540, zoom: 1.45}, ease: Easing.out(Easing.cubic)},
-    {f: s.at('g852'), cam: {x: 1060, y: 520, zoom: 1.55}},
-    {f: s.at('f852'), cam: {x: 860, y: 540, zoom: 1.45}},
-    {f: s.at('g853'), cam: {x: 1000, y: 520, zoom: 1.5}},
-    {f: s.at('f854'), cam: {x: 860, y: 540, zoom: 1.45}},
+    {f: 0, cam: {x: 940, y: 520, zoom: 1.5}},
+    {f: s.at('f851'), cam: {x: 940, y: 540, zoom: 1.45}, ease: Easing.out(Easing.cubic)},
+    {f: s.at('g852'), cam: {x: 940, y: 520, zoom: 1.55}},
+    {f: s.at('f852'), cam: {x: 940, y: 540, zoom: 1.45}},
+    {f: s.at('g853'), cam: {x: 940, y: 520, zoom: 1.5}},
+    {f: s.at('f854'), cam: {x: 940, y: 540, zoom: 1.45}},
   ]);
   cam = shake(cam, f, drop, 20, 10);
   cam = drift(cam, f, 0.5);
@@ -40,8 +40,8 @@ export const ShortGigi: React.FC = () => {
       vcam={cam}
       rim="#b6ff8a"
       set={<ChipCity frame={f} />}
-      actors={[{who: 'finn', look: FINN_08, x: 760, y: 900, facing: 1, pose: f < drop ? 'cross' : f < storm ? 'point' : 'think', mood: f >= storm ? 'worried' : 'smug'}]}
-      front={<><Gigi x={1080} y={640} s={0.62} frame={f} talk={s.mouth('gigi')} mood={f >= drop && f < s.at('g853') ? 'shock' : 'happy'} /><Sparkles x={1080} y={460} t={f - rev} /></>}
+      actors={[{who: 'finn', look: FINN_08, x: 820, y: 900, facing: 1, pose: f < drop ? 'cross' : f < storm ? 'point' : 'think', mood: f >= storm ? 'worried' : 'smug'}]}
+      front={<><Gigi x={1070} y={640} s={0.62} frame={f} talk={s.mouth('gigi')} mood={f >= drop && f < s.at('g853') ? 'shock' : 'happy'} /><Sparkles x={1070} y={460} t={f - rev} /></>}
       overlay={
         <>
           <Hook text="💚 Sales doubled… so why did the stock crash?" f={f} until={rev} />
@@ -66,13 +66,13 @@ export const ShortWatch: React.FC = () => {
   const cta = s.cue('cta');
   if (f >= cta) return <CtaEnd t={f - cta} look={FINN_08} />;
   let cam = camKeys(f, [
-    {f: 0, cam: {x: 1060, y: 600, zoom: 1.5}},
-    {f: s.at('f861'), cam: {x: 880, y: 620, zoom: 1.5}, ease: Easing.out(Easing.cubic)},
-    {f: s.at('r852'), cam: {x: 1060, y: 600, zoom: 1.5}},
-    {f: s.at('f862'), cam: {x: 880, y: 620, zoom: 1.45}},
-    {f: s.at('r853'), cam: {x: 1060, y: 600, zoom: 1.5}},
-    {f: s.at('f865'), cam: {x: 900, y: 620, zoom: 1.45}},
-    {f: s.at('r854'), cam: {x: 1060, y: 600, zoom: 1.5}},
+    {f: 0, cam: {x: 950, y: 600, zoom: 1.5}},
+    {f: s.at('f861'), cam: {x: 950, y: 620, zoom: 1.5}, ease: Easing.out(Easing.cubic)},
+    {f: s.at('r852'), cam: {x: 950, y: 600, zoom: 1.5}},
+    {f: s.at('f862'), cam: {x: 950, y: 620, zoom: 1.45}},
+    {f: s.at('r853'), cam: {x: 950, y: 600, zoom: 1.5}},
+    {f: s.at('f865'), cam: {x: 950, y: 620, zoom: 1.45}},
+    {f: s.at('r854'), cam: {x: 950, y: 600, zoom: 1.5}},
   ]);
   cam = drift(cam, f, 0.5);
   const shown = WATCH.filter(([c]) => f >= s.cue(c));
@@ -81,12 +81,11 @@ export const ShortWatch: React.FC = () => {
       cam={cam}
       vcam={cam}
       rim="#ffd8b0"
-      set={<HearingRoom frame={f} />}
+      set={<><HearingRoom frame={f} /><g transform="translate(950 860)"><JacketChair x={0} y={0} s={0.42} label="WITNESS" /></g></>}
       actors={[
         {who: 'finn', look: FINN_08, x: 800, y: 980, facing: 1, pose: f < s.at('f862') ? 'think' : 'point', z: 3},
-        {who: 'ruth', look: RUTH_08, x: 1100, y: 980, facing: -1, pose: ['down', 'up'], mood: 'happy', z: 3, holding: <g><path d="M -40 -10 L 40 -10 L 30 50 L -30 50 Z" fill="#e5302f" stroke="#2b2333" strokeWidth={4} /><circle cx={-14} cy={-14} r={12} fill="#fff6d0" /><circle cx={10} cy={-18} r={12} fill="#fff6d0" /></g>},
+        {who: 'ruth', look: RUTH_08, x: 1110, y: 980, facing: -1, pose: ['down', 'up'], mood: 'happy', z: 3, holding: <g><path d="M -40 -10 L 40 -10 L 30 50 L -30 50 Z" fill="#e5302f" stroke="#2b2333" strokeWidth={4} /><circle cx={-14} cy={-14} r={12} fill="#fff6d0" /><circle cx={10} cy={-18} r={12} fill="#fff6d0" /></g>},
       ]}
-      front={<g transform="translate(960 900)"><JacketChair x={0} y={0} s={0.6} label="WITNESS" /></g>}
       overlay={
         <>
           <Hook text="🏛️ Nvidia CEO vs the Senate: what to watch" f={f} until={s.at('f861')} color={NEON.gold} />

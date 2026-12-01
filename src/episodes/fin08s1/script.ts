@@ -22,6 +22,8 @@ export const s1 = [
   sfx('rumble'),
   wait(0.4),
   say('g853', 'gigi', 'So I am a straight A student with a very messy group project.'),
+  say('g854', 'gigi', 'Fine. I will be in the corner, doing maths about my feelings.'),
+  wait(0.5),
   say('f854', 'finn', 'Exactly. And on Thursday, the CEO answers questions in front of the Senate.', {mood: 'determined'}),
   cue('senate'),
   sfx('knock'),

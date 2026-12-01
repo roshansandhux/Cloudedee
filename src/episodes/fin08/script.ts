@@ -45,9 +45,10 @@ export const sIntro = [
   cue('moth'),
   sfx('squeak'),
   say('f806', 'finn', 'My moth tried to buy one share. He had zero dollars. The broker said, nice try, buddy.', {mood: 'smug'}),
+  say('f8b1', 'finn', 'He is now saving up. Current savings: one crumb. He says it is a long term investment.', {mood: 'smug'}),
   say('f807', 'finn', 'Reminder: this is not financial advice. I am fourteen. The only stock I own is a stock of instant noodles.', {mood: 'neutral'}),
   say('f808', 'finn', 'Today: what Nvidia does, how the crash happened, the leadership drama, what the Senate wants to know, and how to think about bargain or warning sign.', {mood: 'determined'}),
-  wait(0.4),
+  wait(0.9),
 ];
 
 // 3 – What is Nvidia? Inside a giant glowing chip city, meet Gigi the GPU
@@ -65,8 +66,9 @@ export const sWhat = [
   sfx('ding'),
   say('f811', 'finn', 'About one hundred seven billion of that came from data centers, the giant buildings full of chips for AI.', {mood: 'neutral'}),
   say('g802', 'gigi', 'And next quarter they expect around one hundred thirty billion. I am basically the most popular kid at school.'),
+  say('f8b2', 'finn', 'To compare: a big famous restaurant chain might make a few billion dollars in a whole year. Nvidia made over a hundred billion in three months.', {mood: 'surprised'}),
   say('f812', 'finn', 'So here is the weird part. Sales doubled. And the stock still crashed. How does that happen?', {mood: 'confused'}),
-  wait(0.4),
+  wait(0.9),
 ];
 
 // 4 – The crash in numbers: night-time roller coaster
@@ -90,7 +92,9 @@ export const sCrash = [
   cue('month'),
   sfx('ding'),
   say('f818', 'finn', 'And compared to the October record, it is still about thirty six percent lower.', {mood: 'neutral'}),
-  wait(0.4),
+  say('t811', 'tyler', 'So if I had bought at the bottom on November twentieth, I would be up?'),
+  say('f8b3', 'finn', 'About twenty one percent from that low, yes. But nobody rings a bell at the bottom. That is the whole problem with timing the market.', {mood: 'smug'}),
+  wait(0.9),
 ];
 
 // 5 – The leadership crisis: a ship in a storm
@@ -113,7 +117,7 @@ export const sShip = [
   sfx('tada', {vol: 0.4}),
   say('f824', 'finn', 'But the story is not over. An independent investigation is still going, and Congress has questions.', {mood: 'determined'}),
   say('t810', 'tyler', 'So the captain is back, but the coast guard still wants to talk to him. Got it. Very normal boat.'),
-  wait(0.4),
+  wait(0.9),
 ];
 
 // 6 – Why Congress cares: a giant chessboard with chips and borders
@@ -131,7 +135,8 @@ export const sChess = [
   say('f828', 'finn', 'China denies it. And Nvidia’s board says it has no reason to believe national security or company secrets were compromised.', {mood: 'neutral'}),
   say('f8a3', 'finn', 'And here is a money detail. Nvidia\u2019s own forecast for next quarter already assumes zero data center chip sales to China. So investors are watching whether the rules get even tighter.', {mood: 'determined'}),
   say('f829', 'finn', 'So these are questions, not answers. And on Thursday, the questions get asked out loud.', {mood: 'determined'}),
-  wait(0.4),
+  say('g806', 'gigi', 'I just want everyone to know: I am a very good chip. I do my maths and I go where I am allowed. Mostly data centers in sunny places.'),
+  wait(0.9),
 ];
 
 // 7 – Hearing preview: a Senate hearing room (generic, nobody real drawn)
@@ -153,7 +158,8 @@ export const sHearing = [
   cue('watch'),
   sfx('pop'),
   say('f835', 'finn', 'Because for investors, the scariest thing is not bad news. It is surprise news.', {mood: 'smug'}),
-  wait(0.4),
+  say('r807', 'ruth', 'Surprise news is like a surprise visit from your mother-in-law. Nobody likes it, and everybody suddenly cleans the house.'),
+  wait(0.9),
 ];
 
 // 8 – It's not only the drama: the weather station
@@ -171,7 +177,7 @@ export const sWeather = [
   say('f839', 'finn', 'Storm three: borrowed money. When prices drop, people who bought with loans get forced to sell. That pushes prices down even faster.', {mood: 'determined'}),
   say('g804', 'gigi', 'So it is not all my fault? Oh thank goodness. I was going to go cry in the cooling fans.'),
   say('f840', 'finn', 'Right. A great company and a great stock price are two different things. You can sell amazing lemonade, but if you charged two hundred dollars a cup, the price can still fall.', {mood: 'smug'}),
-  wait(0.4),
+  wait(0.9),
 ];
 
 // 9 – Bargain or warning sign? Mr. Swipe's game show
@@ -193,7 +199,8 @@ export const sShow = [
   say('f844', 'finn', 'Honestly? Nobody knows. Not me, not analysts, not a credit card with a mustache. Anyone who says they are sure is selling something.', {mood: 'determined'}),
   sfx('sadTrombone', {vol: 0.5}),
   say('s803', 'swipe', 'Rude. Accurate, but rude.'),
-  wait(0.4),
+  say('f8b4', 'finn', 'If you ever feel sure about one stock, ask yourself one question: what would I do if it dropped another thirty percent tomorrow? If the answer is panic, it is too big a bet.', {mood: 'determined'}),
+  wait(0.9),
 ];
 
 // 10 – Grandma Ruth's rules for scary headlines: her greenhouse
@@ -213,7 +220,7 @@ export const sRuth = [
   say('f846', 'finn', 'Grandma, how did you handle crashes in the past?', {mood: 'neutral'}),
   say('r806', 'ruth', 'I turned off the news, made a pie, and kept investing a little every month. The pie helped the most.'),
   say('f8a7', 'finn', 'So the plan is: diversify, never borrow to invest, think long term, and keep some pie money. That last one is Grandma\u2019s rule, not mine.', {mood: 'smug'}),
-  wait(0.4),
+  wait(0.9),
 ];
 
 // 11 – Recap on the studio screen
@@ -224,7 +231,7 @@ export const sRecap = [
   say('f848', 'finn', 'The business is still growing fast. But the CEO drama, the export control questions, AI bubble fears and rising rates all hit the stock at once.', {mood: 'neutral'}),
   say('f849', 'finn', 'On Thursday, the Senate asks its questions in public. Watch for answers about chips and China, and any surprises about the investigation.', {mood: 'determined'}),
   say('f850', 'finn', 'And bargain or warning sign? Nobody knows for sure. So follow Grandma’s rules, not the hype.', {mood: 'smug'}),
-  wait(0.4),
+  wait(0.9),
 ];
 
 // 12 – Outro: back in Tyler's shrine

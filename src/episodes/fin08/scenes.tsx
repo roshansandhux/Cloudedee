@@ -45,7 +45,7 @@ export const ColdOpen: React.FC = () => {
       front={<>{f >= s.at('t803') && f < hook && <SweatDrop x={900} y={440} t={(f - s.at('t803')) % 40} />}</>}
       overlay={
         <>
-          <NeonTag t={f - s.at('t802') - 20} dur={app - s.at('t802')} text="BOUGHT AT $239 (THE TOP) 🫠" x="64%" y="20%" color={NEON.gold} size={58} rot={-4} />
+          <NeonTag t={f - s.at('t802') - 20} dur={app - s.at('t802')} text="BOUGHT AT $239 (THE TOP) 🫠" x="64%" y="34%" color={NEON.gold} size={58} rot={-4} />
           <NeonStat t={f - s.at('f802') - 10} dur={hook - s.at('f802')} text="$152 · −36%" sub="from the October record" x="66%" y="20%" size={130} color={NEON.red} />
           <NeonStat t={f - hook - 10} dur={s.at('f804') - hook} text="−25% IN NOVEMBER" sub="CEO out → back · Senate on Thursday" x="66%" y="20%" size={110} color={NEON.red} />
           <NeonTag t={f - s.at('f804') - 10} dur={title.start - s.at('f804')} text="BARGAIN 🤑 or WARNING ⚠️ ?" x="64%" y="22%" color={G} size={62} rot={-4} />
@@ -162,12 +162,10 @@ export const CrashScene: React.FC = () => {
     : interpolate(f, [bottom, month], [0.66, 0.78], clamp);
   const [cx, cy] = coasterPt(u);
   let cam = camKeys(f, [
-    {f: 0, cam: {x: 600, y: 540, zoom: 1.2}},
-    {f: top, cam: {x: Math.max(720, cx), y: 460, zoom: 1.3}},
-    {f: drop + 30, cam: {x: 900, y: 560, zoom: 1.15}},
-    {f: bottom, cam: {x: 1180, y: 640, zoom: 1.3}},
+    {f: 0, cam: {x: 760, y: 500, zoom: 1.15}},
     {f: month, cam: {x: 960, y: 540, zoom: 1.0}},
   ]);
+  if (f < month) cam = {...cam, x: Math.min(1200, Math.max(760, cx)), y: Math.min(600, Math.max(380, cy - 160)), zoom: 1.15};
   cam = shake(cam, f, bottom, 18, 12);
   cam = drift(cam, f, 0.4);
   const car = (
