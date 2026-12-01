@@ -315,5 +315,11 @@
     "voice": "offline Kokoro am_onyx",
     "voice_id": "kokoro:am_onyx",
     "look": null
+  },
+  "gigi": {
+    "name": "Gigi the GPU – bubbly graphics chip, explains AI chips (fin08)",
+    "voice": "offline Kokoro af_bella",
+    "voice_id": "kokoro:af_bella",
+    "look": null
   }
 }

@@ -1,0 +1,33 @@
+// fin08s1 – Short: "Nvidia made $115.8B in 3 months… so why did the stock crash?" Offline voices (Finn = boy voice); ends with cta5.
+import {beat, cue, music, say, sfx, wait} from '../../engine/timeline';
+
+export const s1 = [
+  music('tension', {vol: 0.26}),
+  wait(0.3),
+  say('g851', 'gigi', 'Guess what? My company just made one hundred fifteen point eight billion dollars in three months. That is double last year!'),
+  cue('rev'),
+  sfx('tada', {vol: 0.4}),
+  wait(0.4),
+  say('f851', 'finn', 'Amazing. And the stock fell about twenty five percent in November.', {mood: 'smug'}),
+  cue('drop'),
+  sfx('slideDown'),
+  wait(0.4),
+  say('g852', 'gigi', 'What? Why? I did my homework! I did EVERYONE’s homework!'),
+  say('f852', 'finn', 'Because a great company and a great stock price are not the same thing. The price already expected amazing news.', {mood: 'neutral'}),
+  cue('expect'),
+  sfx('ding'),
+  wait(0.3),
+  say('f853', 'finn', 'Then the CEO stepped down, came back eleven days later, Congress started asking about chips and China, and AI bubble fears hit everything at once.', {mood: 'worried'}),
+  cue('storm'),
+  sfx('rumble'),
+  wait(0.4),
+  say('g853', 'gigi', 'So I am a straight A student with a very messy group project.'),
+  say('f854', 'finn', 'Exactly. And on Thursday, the CEO answers questions in front of the Senate.', {mood: 'determined'}),
+  cue('senate'),
+  sfx('knock'),
+  wait(1.0),
+  cue('cta'),
+  sfx('pop'),
+  say('cta5', 'finn', 'Want the full story? Watch the full video on YouTube! The link is in the description and in my bio!', {mood: 'happy'}),
+  beat('end', 1.0),
+];

@@ -22,6 +22,7 @@ const COLORS: Record<string, string> = {
   gremlin: '#b6f08a',
   tick: '#ff9b9b',
   thermo: '#ffb36b',
+  gigi: '#b6ff4a',
   narrator: '#fff3c4',
 };
 

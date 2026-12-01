@@ -12,6 +12,7 @@ import {Thumbnail4, THUMBS4} from './episodes/fin04/thumbs';
 import {Thumbnail5, THUMBS5} from './episodes/fin05/thumbs';
 import {Thumbnail6, THUMBS6} from './episodes/fin06/thumbs';
 import {Thumbnail7, THUMBS7} from './episodes/fin07/thumbs';
+import {Thumbnail8, THUMBS8} from './episodes/fin08/thumbs';
 import {BRAND_STILLS} from './brand/Brand';
 import {EPISODES} from './episodes/registry';
 import {SHORTS} from './shorts';
@@ -65,6 +66,9 @@ export const Root: React.FC = () => (
     ))}
     {THUMBS7.map((t) => (
       <Still key={t.id} id={t.id} component={Thumbnail7} defaultProps={{variant: t.variant}} width={1920} height={1080} />
+    ))}
+    {THUMBS8.map((t) => (
+      <Still key={t.id} id={t.id} component={Thumbnail8} defaultProps={{variant: t.variant}} width={1920} height={1080} />
     ))}
     {THUMBS5.map((t) => (
       <Still key={t.id} id={t.id} component={Thumbnail5} defaultProps={{variant: t.variant}} width={1920} height={1080} />

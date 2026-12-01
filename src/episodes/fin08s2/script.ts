@@ -1,0 +1,33 @@
+// fin08s2 – Short: "Nvidia CEO vs the Senate on Thursday: 3 things to watch" (Finn + Grandma Ruth with popcorn). Ends with cta5.
+import {beat, cue, music, say, sfx, wait} from '../../engine/timeline';
+
+export const s2 = [
+  music('silly', {vol: 0.26}),
+  wait(0.3),
+  say('r851', 'ruth', 'Finn, honey, pass the popcorn. Thursday at ten, the Nvidia CEO goes in front of the Senate. I have not been this excited since bingo night.'),
+  cue('popcorn'),
+  sfx('pop'),
+  say('f861', 'finn', 'Grandma, it is a hearing about export controls. Rules about which AI chips can be sold to China.', {mood: 'neutral'}),
+  cue('rules'),
+  sfx('click'),
+  say('r852', 'ruth', 'Exactly. Drama with a lesson. My favourite kind. Tell them what to watch.'),
+  say('f862', 'finn', 'One: does he explain how Nvidia checks where its chips end up?', {mood: 'determined'}),
+  cue('w1'),
+  sfx('ding'),
+  say('f863', 'finn', 'Two: any talk of new, tighter rules on chip sales?', {mood: 'determined'}),
+  cue('w2'),
+  sfx('ding'),
+  say('f864', 'finn', 'Three: anything new about the investigation into his conduct.', {mood: 'determined'}),
+  cue('w3'),
+  sfx('ding'),
+  say('r853', 'ruth', 'And rule number four, from me: whatever happens, do not panic sell, and never buy stocks with borrowed money.'),
+  cue('rule'),
+  sfx('tada', {vol: 0.4}),
+  say('f865', 'finn', 'Grandma, that is not a thing to watch. That is a life rule.', {mood: 'smug'}),
+  say('r854', 'ruth', 'Same thing, sugar. More popcorn?'),
+  wait(0.8),
+  cue('cta'),
+  sfx('pop'),
+  say('cta5', 'finn', 'Want the full story? Watch the full video on YouTube! The link is in the description and in my bio!', {mood: 'happy'}),
+  beat('end', 1.0),
+];

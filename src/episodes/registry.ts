@@ -19,8 +19,11 @@ import {fin06s2} from './fin06s2';
 import {fin07} from './fin07';
 import {fin07s1} from './fin07s1';
 import {fin07s2} from './fin07s2';
+import {fin08} from './fin08';
+import {fin08s1} from './fin08s1';
+import {fin08s2} from './fin08s2';
 
-export const EPISODES: EpisodeDef[] = [ep00, ep01, fin01, fin02, fin03, fin03s1, fin03s2, fin04, fin04s1, fin04s2, fin05, fin05s1, fin05s2, fin06, fin06s1, fin06s2, fin07, fin07s1, fin07s2];
+export const EPISODES: EpisodeDef[] = [ep00, ep01, fin01, fin02, fin03, fin03s1, fin03s2, fin04, fin04s1, fin04s2, fin05, fin05s1, fin05s2, fin06, fin06s1, fin06s2, fin07, fin07s1, fin07s2, fin08, fin08s1, fin08s2];
 
 export const getEpisode = (id: string) => {
   const ep = EPISODES.find((e) => e.id === id);

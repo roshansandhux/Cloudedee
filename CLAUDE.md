@@ -36,7 +36,7 @@ Claude is writer, director, animator, editor and sound designer.
 - **Owner rules (2026-12-01, after fin07):**
   1. **Voices must match the character's age/type.** Finn is a 14-year-old BOY → use a boy-sounding offline voice (Kokoro voice pitched up
      ≈ +22% with ffmpeg `asetrate=24000*1.22,aresample=24000,atempo=0.82`; samples in deliverables/voice-samples/finn-boy-voice-1..3.mp3,
-     default = sample 1 = am_puck) – never a grown-man voice for Finn. Adults keep adult voices.
+     OWNER PICKED sample 2 = am_echo, speed 1.08, pitched +22%) – never a grown-man voice for Finn. Adults keep adult voices.
   2. **No missing characters:** every character who speaks must be ON SCREEN while speaking (in frame, not cut off, not appearing late),
      and characters must not vanish mid-scene. Check this in the stills before rendering.
   3. **Thumbnails:** show the boy higher, from head down to the stomach (half body), not just a giant cropped head (fin07 thumbs = reference:
