@@ -1,0 +1,75 @@
+{
+"duration": 54.85,
+"lines": [
+{
+"id": "f2b1",
+"who": "finn",
+"t": 0.3,
+"t2": 4.462,
+"text": "In the year two thousand, this company was the most valuable company in the world."
+},
+{
+"id": "f2b2",
+"who": "finn",
+"t": 4.722,
+"t2": 11.522,
+"text": "Cisco made the equipment the internet ran on. Kind of like Nvidia today. It hit around five hundred fifty five billion dollars."
+},
+{
+"id": "t2b1",
+"who": "tyler",
+"t": 11.782,
+"t2": 13.625,
+"text": "So everyone who bought it got rich, right?"
+},
+{
+"id": "f2b3",
+"who": "finn",
+"t": 13.885,
+"t2": 19.405,
+"text": "Nope. The stock fell around eighty five percent. And it took about twenty five years to get back to its old high."
+},
+{
+"id": "t2b2",
+"who": "tyler",
+"t": 19.665,
+"t2": 24.631,
+"text": "Twenty five years? If I bought at the top, I'd get my money back when I'm basically a grandpa."
+},
+{
+"id": "r2b1",
+"who": "ruth",
+"t": 24.891,
+"t2": 29.451,
+"text": "The internet was real. The price was not. Great company, terrible price."
+},
+{
+"id": "f2b5",
+"who": "finn",
+"t": 29.711,
+"t2": 36.071,
+"text": "And remember: when a stock falls eighty five percent, it has to go up more than five hundred percent just to get back to even."
+},
+{
+"id": "f2b4",
+"who": "finn",
+"t": 36.331,
+"t2": 40.929,
+"text": "That's the AI question today. Not is AI real, but are we paying too much for it?"
+},
+{
+"id": "r2b2",
+"who": "ruth",
+"t": 41.189,
+"t2": 46.71,
+"text": "So own lots of companies, not just the hottest one. Then one bubble can't sink your whole boat."
+},
+{
+"id": "cta11",
+"who": "finn",
+"t": 47.47,
+"t2": 51.987,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}

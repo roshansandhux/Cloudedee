@@ -1,0 +1,635 @@
+{
+"duration": 605.17,
+"lines": [
+{
+"id": "f201",
+"who": "finn",
+"t": 0.4,
+"t2": 7.998,
+"text": "This is the biggest bet in the history of money. Tech companies are pouring around seven hundred thirty billion dollars into AI in just one year."
+},
+{
+"id": "b201",
+"who": "bubbles",
+"t": 8.198,
+"t2": 14.489,
+"text": "Hi! I'm Bubbles. Everyone keeps blowing into me. I've never been this big. I feel amazing. Slightly tight, but amazing."
+},
+{
+"id": "f202",
+"who": "finn",
+"t": 14.689,
+"t2": 22.259,
+"text": "And one AI company alone has signed deals worth around one trillion dollars. So here's the question everyone on Wall Street is asking."
+},
+{
+"id": "f203",
+"who": "finn",
+"t": 22.459,
+"t2": 27.928,
+"text": "Is this the future of the world? Or is it a bubble that's about to pop? And if it pops, what happens to your money?"
+},
+{
+"id": "b202",
+"who": "bubbles",
+"t": 28.128,
+"t2": 32.215,
+"text": "Pop? Me? Please. I'm a very responsible bubble. Who's holding that pin?"
+},
+{
+"id": "f204",
+"who": "finn",
+"t": 33.815,
+"t2": 42.935,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. My moth piggy bank is one hundred percent cash. Zero percent AI."
+},
+{
+"id": "f205",
+"who": "finn",
+"t": 43.135,
+"t2": 48.999,
+"text": "Today we follow the money. Who's spending it, who's borrowing it, who's earning it, and what history says happens next."
+},
+{
+"id": "f206",
+"who": "finn",
+"t": 49.999,
+"t2": 54.014,
+"text": "Chapter one: what even is a bubble? Let's start with Tyler's lemonade stand."
+},
+{
+"id": "t201",
+"who": "tyler",
+"t": 54.214,
+"t2": 58.29,
+"text": "Bro, welcome to Tyler's Lemonade. One cup, one dollar. Business is great."
+},
+{
+"id": "f207",
+"who": "finn",
+"t": 58.49,
+"t2": 64.788,
+"text": "Then everyone hears lemonade is the future. People line up to buy a piece of Tyler's stand. Not the lemonade. The stand."
+},
+{
+"id": "t202",
+"who": "tyler",
+"t": 64.988,
+"t2": 71.172,
+"text": "Someone offered me fifty dollars for one percent of my stand. Then a hundred. Then a thousand. I'm a lemon billionaire!"
+},
+{
+"id": "f208",
+"who": "finn",
+"t": 71.372,
+"t2": 78.469,
+"text": "But the stand still only sells a few cups a day. The price people pay for the business went way higher than the money the business actually makes."
+},
+{
+"id": "f209",
+"who": "finn",
+"t": 78.669,
+"t2": 86.657,
+"text": "That's a bubble. Prices go up because people expect prices to go up. Until one day, everyone asks: wait, how much lemonade are we actually selling?"
+},
+{
+"id": "r201",
+"who": "ruth",
+"t": 86.857,
+"t2": 95.487,
+"text": "I saw this in nineteen ninety nine. Everyone's nephew was a stock genius. Then, poof. The geniuses went back to delivering pizza."
+},
+{
+"id": "f210",
+"who": "finn",
+"t": 96.487,
+"t2": 106.212,
+"text": "Chapter two: the spending. Amazon, Microsoft, Google's parent Alphabet and Meta are expected to spend around seven hundred twenty to seven hundred forty billion dollars this year."
+},
+{
+"id": "f211",
+"who": "finn",
+"t": 106.412,
+"t2": 110.651,
+"text": "Last year it was about four hundred ten billion. So in one year it almost doubled."
+},
+{
+"id": "f212",
+"who": "finn",
+"t": 110.851,
+"t2": 118.199,
+"text": "Let's do the math. Seven hundred thirty billion divided by three hundred sixty five days is about two billion dollars. Every. Single. Day."
+},
+{
+"id": "t203",
+"who": "tyler",
+"t": 118.399,
+"t2": 122.368,
+"text": "Two billion a day? I spend twelve dollars a day and I'm already broke by lunch."
+},
+{
+"id": "f213",
+"who": "finn",
+"t": 122.568,
+"t2": 130.103,
+"text": "Most of it goes into data centers. Giant buildings full of computer chips that train and run AI. Some are as big as many football fields."
+},
+{
+"id": "g201",
+"who": "gigi",
+"t": 130.303,
+"t2": 138.339,
+"text": "Hi, it's Gigi the GPU again! My cousins live in those buildings. Thousands and thousands of us, doing math all day and night."
+},
+{
+"id": "f214",
+"who": "finn",
+"t": 138.539,
+"t2": 146.257,
+"text": "And those buildings need huge amounts of electricity, cooling, land and chips. All of that costs money before a single dollar of profit comes back."
+},
+{
+"id": "f215",
+"who": "finn",
+"t": 147.257,
+"t2": 155.363,
+"text": "Chapter three: the trillion dollar promises. OpenAI, the company behind ChatGPT, signed deals to buy massive amounts of computing power."
+},
+{
+"id": "f216",
+"who": "finn",
+"t": 155.563,
+"t2": 164.269,
+"text": "Oracle: about three hundred billion dollars over five years, starting in twenty twenty seven. Plus deals with Microsoft, Amazon, AMD, Broadcom and Nvidia."
+},
+{
+"id": "f217",
+"who": "finn",
+"t": 164.469,
+"t2": 170.234,
+"text": "Added together, these deals are worth around one trillion dollars. That's more than most countries make in a whole year."
+},
+{
+"id": "b203",
+"who": "bubbles",
+"t": 170.434,
+"t2": 175.854,
+"text": "A trillion dollars of promises! I can feel myself growing. Is it hot in here, or is it just me?"
+},
+{
+"id": "f218",
+"who": "finn",
+"t": 176.054,
+"t2": 182.104,
+"text": "The key word is promises. These are commitments to pay over many years. The money mostly has to come from future growth."
+},
+{
+"id": "f219",
+"who": "finn",
+"t": 183.104,
+"t2": 187.355,
+"text": "Chapter four: the money circle. This is the part that makes some experts nervous."
+},
+{
+"id": "f220",
+"who": "finn",
+"t": 187.555,
+"t2": 196.41,
+"text": "Nvidia agreed to invest up to one hundred billion dollars in OpenAI. And OpenAI plans to use money like that to buy, guess what, Nvidia chips."
+},
+{
+"id": "t204",
+"who": "tyler",
+"t": 196.61,
+"t2": 201.701,
+"text": "Wait. So Nvidia gives OpenAI money, and OpenAI gives the money back to Nvidia?"
+},
+{
+"id": "f221",
+"who": "finn",
+"t": 201.901,
+"t2": 209.194,
+"text": "Kind of. Imagine I give you ten dollars, and you use it to buy my pizza. My pizza sales go up. But did anyone new actually want pizza?"
+},
+{
+"id": "t205",
+"who": "tyler",
+"t": 209.394,
+"t2": 210.749,
+"text": "Bro, I always want pizza."
+},
+{
+"id": "f222",
+"who": "finn",
+"t": 210.949,
+"t2": 219.255,
+"text": "Critics call these circular deals. Money goes around in a loop, and every company's sales look bigger. Supporters say it's normal for partners to invest in each other."
+},
+{
+"id": "r202",
+"who": "ruth",
+"t": 219.455,
+"t2": 225.614,
+"text": "In my day we called that two friends paying each other compliments. It feels nice, but it doesn't pay the rent."
+},
+{
+"id": "g202",
+"who": "gigi",
+"t": 225.814,
+"t2": 233.038,
+"text": "To be fair, the chips are real. I'm real! I do real math. The question is whether people will pay enough for the answers."
+},
+{
+"id": "f223",
+"who": "finn",
+"t": 234.038,
+"t2": 236.984,
+"text": "Chapter five: the revenue gap. Here's the scary math."
+},
+{
+"id": "f224",
+"who": "finn",
+"t": 237.184,
+"t2": 243.924,
+"text": "In the third quarter of this year, OpenAI brought in about ten billion dollars in revenue. That's up fifty percent. Great!"
+},
+{
+"id": "f225",
+"who": "finn",
+"t": 244.124,
+"t2": 250.885,
+"text": "But in the same three months, its operating loss was about ten point nine billion dollars. It spent more than it earned. A lot more."
+},
+{
+"id": "t206",
+"who": "tyler",
+"t": 251.085,
+"t2": 255.111,
+"text": "So it's like my lemonade stand, but I pay two dollars for every one dollar cup?"
+},
+{
+"id": "f226",
+"who": "finn",
+"t": 255.311,
+"t2": 262.601,
+"text": "Exactly. That can work for a while if you're growing super fast and investors keep giving you money. But investors are starting to ask questions."
+},
+{
+"id": "f227",
+"who": "finn",
+"t": 262.801,
+"t2": 272.154,
+"text": "This week, reports said OpenAI cut its fundraising target from thirty billion dollars to up to twenty billion, at a lower valuation of one point two five trillion."
+},
+{
+"id": "b204",
+"who": "bubbles",
+"t": 272.354,
+"t2": 277.362,
+"text": "Lower valuation? Who said lower? I didn't hear that. La la la. Still huge. Still shiny."
+},
+{
+"id": "f228",
+"who": "finn",
+"t": 277.562,
+"t2": 288.964,
+"text": "To be fair, AI revenue is growing fast. Its rival Anthropic just went public and reported almost seventeen billion dollars in quarterly revenue. The money is real. The question is whether it's enough, fast enough."
+},
+{
+"id": "s201",
+"who": "swipe",
+"t": 289.964,
+"t2": 296.58,
+"text": "Did someone say they need money? Mister Swipe, at your service. Data center on credit? Sign right here."
+},
+{
+"id": "f229",
+"who": "finn",
+"t": 296.78,
+"t2": 303.466,
+"text": "Chapter six: the debt. Mister Swipe is excited for a reason. A lot of this AI building is paid for with borrowed money."
+},
+{
+"id": "f230",
+"who": "finn",
+"t": 303.666,
+"t2": 311.576,
+"text": "In twenty twenty five, the biggest tech companies sold about one hundred twenty one billion dollars of bonds. In twenty twenty it was about forty billion."
+},
+{
+"id": "f231",
+"who": "finn",
+"t": 311.776,
+"t2": 317.827,
+"text": "A bond is basically an IOU. Investors lend the company money, and the company pays it back later with interest."
+},
+{
+"id": "f232",
+"who": "finn",
+"t": 318.027,
+"t2": 324.545,
+"text": "Morgan Stanley estimated these companies could borrow up to about four hundred billion dollars in bonds this year alone."
+},
+{
+"id": "f233",
+"who": "finn",
+"t": 324.745,
+"t2": 333.877,
+"text": "Some deals are even kept off the company's own books. Meta's giant Louisiana data center was financed with about twenty seven billion dollars through a separate partnership."
+},
+{
+"id": "s202",
+"who": "swipe",
+"t": 334.077,
+"t2": 338.998,
+"text": "Off the books! My favorite place. Like a secret snack drawer, but for billions."
+},
+{
+"id": "r203",
+"who": "ruth",
+"t": 339.198,
+"t2": 349.844,
+"text": "Borrowing isn't evil. Banks build bridges with it. But borrowed money only works if the thing you build earns more than the interest. Otherwise you're just renting a dream."
+},
+{
+"id": "f234",
+"who": "finn",
+"t": 350.844,
+"t2": 358.134,
+"text": "Chapter seven: is AI actually making companies money? A twenty twenty five MIT study looked at company AI projects."
+},
+{
+"id": "f235",
+"who": "finn",
+"t": 358.334,
+"t2": 366.406,
+"text": "It found that about ninety five percent of company AI pilot projects showed no measurable profit impact. Only about five percent really paid off."
+},
+{
+"id": "t207",
+"who": "tyler",
+"t": 366.606,
+"t2": 370.992,
+"text": "Ninety five percent? That's my New Year's resolutions success rate. But backwards."
+},
+{
+"id": "f236",
+"who": "finn",
+"t": 371.192,
+"t2": 378.963,
+"text": "That doesn't mean AI is useless. Lots of people use it every day. It means turning cool AI into real profit is harder than the hype says."
+},
+{
+"id": "g203",
+"who": "gigi",
+"t": 379.163,
+"t2": 385.173,
+"text": "It's like having a super fast calculator. Super cool. But you still need to know what problem to solve."
+},
+{
+"id": "f237",
+"who": "finn",
+"t": 386.173,
+"t2": 389.791,
+"text": "Chapter eight: the first crack. November fifth, twenty twenty six."
+},
+{
+"id": "f238",
+"who": "finn",
+"t": 389.991,
+"t2": 398.978,
+"text": "AI stocks crashed. The S and P five hundred fell four point four percent, its worst day since April twenty twenty five. The Nasdaq fell five point five percent."
+},
+{
+"id": "f239",
+"who": "finn",
+"t": 399.178,
+"t2": 407.044,
+"text": "Nvidia dropped about nine percent in one day. And the biggest one hundred stocks on the Nasdaq lost around two and a half trillion dollars in value."
+},
+{
+"id": "b205",
+"who": "bubbles",
+"t": 407.244,
+"t2": 411.012,
+"text": "Ow. That pinched. I'm fine. I'm totally fine. Is something leaking?"
+},
+{
+"id": "f240",
+"who": "finn",
+"t": 411.212,
+"t2": 418.268,
+"text": "Why? Investors started worrying about the cost of all these data centers, the borrowing, and whether the AI money will come in fast enough."
+},
+{
+"id": "t208",
+"who": "tyler",
+"t": 418.468,
+"t2": 426.024,
+"text": "I sold everything that day. Then it went up a little. Then I bought back in. Then it went down. I'm basically a yo yo with a brokerage account."
+},
+{
+"id": "r204",
+"who": "ruth",
+"t": 426.224,
+"t2": 429.862,
+"text": "Sweetie, panic is the most expensive emotion in the stock market."
+},
+{
+"id": "f241",
+"who": "finn",
+"t": 430.862,
+"t2": 436.145,
+"text": "Chapter nine: history. Has this happened before? Yes. Let's time travel to the year two thousand."
+},
+{
+"id": "f242",
+"who": "finn",
+"t": 436.345,
+"t2": 444.97,
+"text": "The internet was the hot new thing. Every company with dot com in its name shot up. The Nasdaq hit a record of about five thousand forty eight in March two thousand."
+},
+{
+"id": "f243",
+"who": "finn",
+"t": 445.17,
+"t2": 449.476,
+"text": "Then it fell about seventy eight percent over the next two and a half years. Seventy eight!"
+},
+{
+"id": "f244",
+"who": "finn",
+"t": 449.676,
+"t2": 459.936,
+"text": "Cisco made the equipment the internet ran on. Kind of like Nvidia today. In March two thousand, it became the most valuable company in the world, at around five hundred fifty five billion dollars."
+},
+{
+"id": "f245",
+"who": "finn",
+"t": 460.136,
+"t2": 465.803,
+"text": "Then its stock fell around eighty five percent. And it took about twenty five years just to get back to its old high."
+},
+{
+"id": "t209",
+"who": "tyler",
+"t": 466.003,
+"t2": 469.597,
+"text": "Twenty five years? I'd be like, forty seven. That's basically a fossil."
+},
+{
+"id": "r205",
+"who": "ruth",
+"t": 469.797,
+"t2": 471.555,
+"text": "Watch it. I'm older than Cisco."
+},
+{
+"id": "f246",
+"who": "finn",
+"t": 471.755,
+"t2": 478.961,
+"text": "Here's the twist. The internet was real! It changed everything. The bubble was not the technology. The bubble was the price people paid for it."
+},
+{
+"id": "f247",
+"who": "finn",
+"t": 479.161,
+"t2": 488.616,
+"text": "Also, when something falls seventy eight percent, it needs to go up about three hundred fifty five percent just to get back to where it was. That's why big crashes take so long to heal."
+},
+{
+"id": "f248",
+"who": "finn",
+"t": 489.616,
+"t2": 494.293,
+"text": "Chapter ten: the other side. It's only fair to say not everyone thinks this is a bubble."
+},
+{
+"id": "f249",
+"who": "finn",
+"t": 494.493,
+"t2": 504.34,
+"text": "Supporters say AI is already used by hundreds of millions of people, revenue is growing super fast, and the giant companies paying for it make huge profits from other businesses."
+},
+{
+"id": "g204",
+"who": "gigi",
+"t": 504.54,
+"t2": 513.742,
+"text": "Plus, unlike some dot com companies, Big Tech actually has real money coming in. Google still sells ads. Amazon still sells everything."
+},
+{
+"id": "f250",
+"who": "finn",
+"t": 513.942,
+"t2": 522.043,
+"text": "So maybe it's a bubble. Maybe it's the start of something huge. Maybe it's both, like the internet was. Nobody knows for sure. Anyone who says they do is guessing."
+},
+{
+"id": "b206",
+"who": "bubbles",
+"t": 522.243,
+"t2": 526.334,
+"text": "Finally, some respect! I contain multitudes. And air. Mostly air."
+},
+{
+"id": "f251",
+"who": "finn",
+"t": 527.334,
+"t2": 531.401,
+"text": "Chapter eleven: what does this mean for you? Even if you don't own a single tech stock."
+},
+{
+"id": "f252",
+"who": "finn",
+"t": 531.601,
+"t2": 539.495,
+"text": "If you have a retirement account or an index fund, you probably own a lot of these companies already. Tech is now a huge part of the stock market."
+},
+{
+"id": "r206",
+"who": "ruth",
+"t": 539.695,
+"t2": 547.608,
+"text": "Rule one: don't put all your eggs in one shiny basket. Spread your money across lots of companies and different kinds of investments."
+},
+{
+"id": "f253",
+"who": "finn",
+"t": 547.808,
+"t2": 553.262,
+"text": "Rule two: never buy hype with borrowed money. Bubbles pop hardest on people who borrowed to ride them."
+},
+{
+"id": "s203",
+"who": "swipe",
+"t": 553.462,
+"t2": 556.356,
+"text": "Boo. Rule two is my least favorite rule."
+},
+{
+"id": "f254",
+"who": "finn",
+"t": 556.556,
+"t2": 562.059,
+"text": "Rule three: keep an emergency fund in cash, so a crash never forces you to sell at the worst moment."
+},
+{
+"id": "t210",
+"who": "tyler",
+"t": 562.259,
+"t2": 566.528,
+"text": "Rule four: don't buy something just because your cousin's group chat said it's going to the moon."
+},
+{
+"id": "f255",
+"who": "finn",
+"t": 566.728,
+"t2": 568.743,
+"text": "Tyler, that's actually a great rule."
+},
+{
+"id": "t211",
+"who": "tyler",
+"t": 568.943,
+"t2": 570.954,
+"text": "I learned it the hard way. Three times."
+},
+{
+"id": "r207",
+"who": "ruth",
+"t": 571.154,
+"t2": 578.2,
+"text": "Rule five: if you invest for the long run, keep going through the ups and downs. Time is more powerful than timing."
+},
+{
+"id": "f256",
+"who": "finn",
+"t": 579.2,
+"t2": 586.421,
+"text": "So, is AI a bubble? Maybe. Is AI real? Definitely. The trick is to enjoy the future without betting your rent money on it."
+},
+{
+"id": "b207",
+"who": "bubbles",
+"t": 586.621,
+"t2": 591.343,
+"text": "Thank you, Finn. I think I'll just float gently for a while. Nobody bring a pin, please."
+},
+{
+"id": "f257",
+"who": "finn",
+"t": 591.543,
+"t2": 598.412,
+"text": "And my moth? He looked at the AI bubble, looked at his one crumb, and decided to diversify. Now he has two crumbs. Legend."
+},
+{
+"id": "f258",
+"who": "finn",
+"t": 598.612,
+"t2": 603.772,
+"text": "If this made you smarter about money, hit like and subscribe to Finnomics. See you in the next one."
+}
+]
+}

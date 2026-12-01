@@ -1,0 +1,75 @@
+{
+"duration": 54.81,
+"lines": [
+{
+"id": "f2a1",
+"who": "finn",
+"t": 0.3,
+"t2": 4.546,
+"text": "Here's the weirdest money trick in AI right now. Watch the money go in a circle."
+},
+{
+"id": "f2a2",
+"who": "finn",
+"t": 4.806,
+"t2": 9.255,
+"text": "Nvidia agreed to invest up to one hundred billion dollars in OpenAI."
+},
+{
+"id": "f2a3",
+"who": "finn",
+"t": 9.515,
+"t2": 14.951,
+"text": "And OpenAI plans to use money like that to buy Nvidia chips. So Nvidia's sales go up."
+},
+{
+"id": "t2a1",
+"who": "tyler",
+"t": 15.211,
+"t2": 19.549,
+"text": "Wait. So they're paying each other? That's like me buying my own lemonade to look popular."
+},
+{
+"id": "f2a4",
+"who": "finn",
+"t": 19.809,
+"t2": 24.6,
+"text": "Critics call it circular deals. Supporters say partners invest in each other all the time."
+},
+{
+"id": "r2a1",
+"who": "ruth",
+"t": 24.86,
+"t2": 30.611,
+"text": "Either way, the real question is simple. Will regular customers pay enough to keep the circle spinning?"
+},
+{
+"id": "f2a5",
+"who": "finn",
+"t": 30.871,
+"t2": 36.121,
+"text": "Because OpenAI made about ten billion last quarter, but lost about ten point nine billion."
+},
+{
+"id": "t2a2",
+"who": "tyler",
+"t": 36.381,
+"t2": 41.009,
+"text": "So the circle is spinning, but the snack bar is losing money? Bro, that's my whole budget."
+},
+{
+"id": "f2a6",
+"who": "finn",
+"t": 41.269,
+"t2": 46.674,
+"text": "Exactly. A circle of money can look amazing, until someone outside the circle has to pay the bill."
+},
+{
+"id": "cta11",
+"who": "finn",
+"t": 47.434,
+"t2": 51.951,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}

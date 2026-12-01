@@ -3,7 +3,7 @@
 import React from "react";
 
 export type CaricExpr = "panic" | "grin" | "smug" | "shock";
-export type CaricLook = { hair: string; hairHi: string; skin: [string, string, string]; jacket: string; jacketHi: string; shirt?: string; glasses?: boolean; style?: "swept" | "spiky" | "neat"; age?: number };
+export type CaricLook = { hair: string; hairHi: string; skin: [string, string, string]; jacket: string; jacketHi: string; shirt?: string; glasses?: boolean; style?: "swept" | "spiky" | "neat" | "bald"; age?: number };
 const INK = "#1a1216";
 
 const Drop: React.FC<{ x: number; y: number; s: number; r?: number }> = ({ x, y, s, r = 0 }) =>
@@ -36,7 +36,7 @@ export const Caricature: React.FC<{ id: string; R?: number; L: CaricLook; e: Car
       <path d={`M${R * 0.72},${-R * 0.62} A${R},${R * 0.96} 0 0 1 ${R * 0.62},${R * 0.74}`} fill="none" stroke={rim} strokeWidth={14 * k} strokeLinecap="round" opacity={0.85} />
       <ellipse cx={-R * 0.45} cy={-R * 0.55} rx={R * 0.22} ry={R * 0.1} fill="#fff" opacity={0.35} transform={`rotate(-30 ${-R * 0.45} ${-R * 0.55})`} />
       {/* hair */}
-      {L.style === "spiky" ? <path d={`M${-R * 0.98},${-R * 0.15} L${-R * 1.05},${-R * 0.75} L${-R * 0.7},${-R * 0.65} L${-R * 0.6},${-R * 1.2} L${-R * 0.25},${-R * 0.85} L${-R * 0.05},${-R * 1.3} L${R * 0.2},${-R * 0.88} L${R * 0.55},${-R * 1.2} L${R * 0.62},${-R * 0.7} L${R * 1.05},${-R * 0.72} L${R * 0.95},${-R * 0.15} Q${R * 0.6},${-R * 0.62} 0,${-R * 0.6} Q${-R * 0.6},${-R * 0.62} ${-R * 0.98},${-R * 0.15}Z`} fill={`url(#hr${id})`} stroke={INK} strokeWidth={10 * k} strokeLinejoin="round" />
+      {L.style === "bald" ? <g><path d={`M${-R * 0.98},${-R * 0.05} Q${-R * 1.0},${-R * 0.35} ${-R * 0.86},${-R * 0.42} L${-R * 0.8},${R * 0.05}Z M${R * 0.98},${-R * 0.05} Q${R * 1.0},${-R * 0.35} ${R * 0.86},${-R * 0.42} L${R * 0.8},${R * 0.05}Z`} fill={L.hair} stroke={INK} strokeWidth={8 * k} /><ellipse cx={-R * 0.2} cy={-R * 0.72} rx={R * 0.3} ry={R * 0.12} fill="#fff" opacity={0.45} /></g> : L.style === "spiky" ? <path d={`M${-R * 0.98},${-R * 0.15} L${-R * 1.05},${-R * 0.75} L${-R * 0.7},${-R * 0.65} L${-R * 0.6},${-R * 1.2} L${-R * 0.25},${-R * 0.85} L${-R * 0.05},${-R * 1.3} L${R * 0.2},${-R * 0.88} L${R * 0.55},${-R * 1.2} L${R * 0.62},${-R * 0.7} L${R * 1.05},${-R * 0.72} L${R * 0.95},${-R * 0.15} Q${R * 0.6},${-R * 0.62} 0,${-R * 0.6} Q${-R * 0.6},${-R * 0.62} ${-R * 0.98},${-R * 0.15}Z`} fill={`url(#hr${id})`} stroke={INK} strokeWidth={10 * k} strokeLinejoin="round" />
         : <g>
           <path d={`M${-R * 1.02},${R * 0.05} Q${-R * 1.12},${-R * 0.85} ${-R * 0.35},${-R * 1.08} Q${R * 0.35},${-R * 1.28} ${R * 0.95},${-R * 0.78} Q${R * 1.18},${-R * 0.4} ${R * 1.02},${R * 0.05} Q${R * 0.92},${-R * 0.42} ${R * 0.55},${-R * 0.5} Q${R * 0.1},${-R * 0.28} ${-R * 0.35},${-R * 0.5} Q${-R * 0.82},${-R * 0.5} ${-R * 1.02},${R * 0.05}Z`} fill={`url(#hr${id})`} stroke={INK} strokeWidth={10 * k} strokeLinejoin="round" />
           {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${-R * 0.75 + i * R * 0.32},${-R * 0.62 - (i % 2) * R * 0.05} Q${-R * 0.55 + i * R * 0.34},${-R * 1.0} ${-R * 0.1 + i * R * 0.3},${-R * 1.02 + i * R * 0.06}`} fill="none" stroke={i % 2 ? L.hairHi : "rgba(255,255,255,0.55)"} strokeWidth={8 * k} strokeLinecap="round" />)}
