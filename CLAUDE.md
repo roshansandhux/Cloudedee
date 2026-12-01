@@ -48,6 +48,7 @@ Claude is writer, director, animator, editor and sound designer.
 - Comedy every 20–30 s; motion graphics everywhere (panels, charts that draw themselves, big kinetic numbers, receipts,
   counters, stamps, confetti). Recurring: Mr. Swipe (villain), Grandma Ruth (smart one), "not financial advice – I'm 14", moth in the piggy bank.
 - All money facts must be correct – check the maths (python) and list sources at the top of script.ts.
+- **Thumbnail variety (owner rule, 2026-12-01): every episode's thumbnails must use DIFFERENT layouts/styles – never the same template across episodes or within one episode (YouTube "repetitive content" risk).** Rotate between e.g. split screen, marker-on-paper/notebook, bright daylight scene, dark neon, comic panel, photo-studio backdrop, big-number poster; change background, colour palette, title font/placement, Finn's pose/side. Keep only the constants: Finn half body, ≤3 words, FINNOMICS badge, nothing important bottom-right. fin09 = reference for 3 different styles.
 - **Thumbnail rules (high CTR, see src/episodes/fin02/thumbs.tsx):** one giant emotional face (≥35% of frame), ≤3 big words that
   DON'T repeat the title, complementary colours, white sticker outline (`#sticker` filter), red arrow/circle on the key object,
   curiosity gap, small FINNOMICS badge top-left, nothing important bottom-right (video length box). Check at 360 px wide.
