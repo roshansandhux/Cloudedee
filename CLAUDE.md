@@ -90,6 +90,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `gremlin` | The Depreciation Gremlin – eats car value (fin05) | small green creature, huge teeth (`Gremlin` in fin05/kit, not a rig) | Wendell – Grizzly troll | `m2FyY53BxwLLDu7VNDFb` |
 | `tick` | Tick – countdown-clock hype man, fake urgency (fin06) | red alarm clock with bells, digital display face, clock-hand arms (`Tick` in fin06/kit, not a rig) | Ed – Late Night Announcer | `dHd5gvgSOzSfduK4CvEg` |
 | `thermo` | Thermo – the Fed's thermostat, turns rates up to cool inflation (fin07) | round wall thermostat, needle dial face, legs, THE FED badge (`Thermo` in fin07/kit, not a rig) | offline Kokoro am_onyx | `kokoro:am_onyx` |
+| `jingles` | Jingles – North Pole accounting elf (fin09) | rig2 green jacket, ginger side hair, rect glasses, elf hat | offline Kokoro am_puck | `kokoro:am_puck` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -245,6 +246,14 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Key gag: "the hike is a snowflake, the interest you already pay is the avalanche" ($1.39/mo vs $108/mo). Tyler pays his card in full; Swipe cries.
 - Locations used: snowy holiday shopping street (night), neon garage (holiday lights), log cabin with fireplace, advent-calendar wall, model-town
   rate train, gift-wrap station, snowy house street (sunset), winter tire shop + snowman, ice savings vault, Santa-style workshop "nice list". No tease.
+
+### fin09 – "Christmas Will Cost Americans $1 TRILLION — Where Does It All Go?" (10:11, StickStory style) + Shorts fin09s1 (4 Christmas scams), fin09s2 (cost of being Santa)
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin09-christmas (script/voices/mix in StickStory-Pack/02-videos/fin09-christmas). Offline voices; Finn boy voice.
+- Christmas looks: Finn red hoodie + Santa hat; Tyler green (beanie); Ruth purple. rig2 Character now takes `hat={(R)=>…}` (santaHat, elfHat, beanie in fin09 kit).
+- New character **Jingles** – North Pole accounting elf (rig2 JINGLES look + elfHat, Kokoro am_puck ×1.08 pitched +6%): "babies are terrible at budgeting", elf envelope system, scam security alerts.
+- Tyler Town (40,000 lights + singing reindeer on a card → unplugged half, "debt free by Easter, probably"). Mr. Swipe in a Santa suit ("a gift that keeps on billing"), leaves for the mall.
+- Ruth: video-rental gift card from 2010 ("it might come back"), Christmas club since forever, crisp $20 + "invest half" card, "I don't need reindeer, I have coupons". Moth bought his gift: 1 crumb, cash.
+- New music: festive_bells (tools/make_music_xmas.py, original melody). Locations: Tyler Town night + sunset, fireplace studio, North Pole accounting, giant cart supermarket, 2 a.m. couch, Ruth's kitchen, Swipe's PAY LATER sleigh, returns warehouse, North Pole security room, Ruth's living room. No tease.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
