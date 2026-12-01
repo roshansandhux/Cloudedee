@@ -256,6 +256,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Ruth: video-rental gift card from 2010 ("it might come back"), Christmas club since forever, crisp $20 + "invest half" card, "I don't need reindeer, I have coupons". Moth bought his gift: 1 crumb, cash.
 - New music: festive_bells (tools/make_music_xmas.py, original melody). Locations: Tyler Town night + sunset, fireplace studio, North Pole accounting, giant cart supermarket, 2 a.m. couch, Ruth's kitchen, Swipe's PAY LATER sleigh, returns warehouse, North Pole security room, Ruth's living room. No tease.
 
+### fin10 – "Nvidia: From Denny's Booth to $5 TRILLION (and Back Down?)" (10:41, StickStory style, NO captions – owner request) + Shorts fin10s1 ($1,000 in 1999), fin10s2 (Denny's booth)
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin10-nvidia-history. **New smooth lip-sync:** assemble.py writes <name>_env.json (per-frame voice loudness, fast open/soft close); kit `useTalkT(track, who)` drives the mouth from it – reuse for every future video.
+- No captions (owner, fin10); documentary devices instead: ChapterCard (big year + title → corner chip) and a running 1993→2026 TimelineBar.
+- Finn's look: navy bomber + green tee. **Nvidia CEO shown as a cartoon caricature** (grey swept hair, rect glasses, black leather jacket – kit `CEO`), non-speaking, neutral acting in the video; "mastermind grin" only on thumbnails (owner OK'd grin instead of "evil"). Founders shown as generic cartoons.
+- Gigi the GPU (fin08) narrates parts; Tyler's microwave "time machine"; Ruth's bread machine & "coupons company"; Swipe: "put the next deal on a card – not with that attitude".
+- Thumbnail styles used: comic-book panel, movie poster, roller-coaster chart. Music: epic_tension (main), dark_news (s1), curious_explainer (s2).
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
