@@ -32,7 +32,6 @@ Simple search titles (owner asked for titles people actually search):
 1. Why Are Phones So Expensive Now? · 2. Why Is RAM So Expensive? · 3. Why Is Apple Raising Prices? · 4. Why Is My Electric Bill So High? (AI Data Centers)
 5. Why Are PC Parts So Expensive in 2026? · 6. Will Phones Get More Expensive in 2027? · 7. Why Are Cheap Phones Disappearing?
 8. Why Are Consoles So Expensive Now? · 9. Is AI Making Everything More Expensive? · 10. Is Now a Bad Time to Buy a Laptop?
-- **Current stage: Stage 2 – waiting for the owner's topic pick.**
 
 ## Stage 2 (redo) – owner: "we are finance economics channel" → finance/economics topics, simple search titles, documentary style
 1. Why Can't Young People Afford a House? · 2. Why Is Gold So Expensive Right Now? · 3. Is a Recession Coming in 2027?
@@ -40,4 +39,6 @@ Simple search titles (owner asked for titles people actually search):
 7. Who Really Pays for Tariffs? · 8. How Do Banks Create Money Out of Nothing? · 9. How the 2008 Crash Happened
 10. Why Do Billionaires Pay Less Tax Than You?
 - Excluded (already made): credit cards, getting rich, inflation, car payments, Black Friday, Fed rates, Nvidia, Christmas spending, AI bubble, athletes broke.
-- **Current stage: Stage 2 – waiting for the owner's topic pick.**
+
+## Stage 3 – Research: topic 7 "Who Really Pays for Tariffs?" (slug fin13-tariffs) → 02-videos/fin13-tariffs/research.md
+- **Current stage: Stage 3 done – waiting for "next" (Stage 4 Length).**
