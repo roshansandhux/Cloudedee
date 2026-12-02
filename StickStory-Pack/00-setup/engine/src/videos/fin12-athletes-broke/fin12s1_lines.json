@@ -1,0 +1,68 @@
+{
+"duration": 53.7,
+"lines": [
+{
+"id": "f3a1",
+"who": "finn",
+"t": 0.3,
+"t2": 6.324,
+"text": "You've probably heard that seventy eight percent of NFL players go broke within two years. That number is everywhere."
+},
+{
+"id": "f3a2",
+"who": "finn",
+"t": 6.584,
+"t2": 12.232,
+"text": "But it came from a two thousand nine magazine article that mixed bankruptcy with vague financial stress."
+},
+{
+"id": "t3a1",
+"who": "tyler",
+"t": 12.491,
+"t2": 16.475,
+"text": "Bro, by that rule, I'm financially stressed every time I order fries."
+},
+{
+"id": "f3a3",
+"who": "finn",
+"t": 16.735,
+"t2": 25.01,
+"text": "Real researchers checked court records for about two thousand players. About two percent went bankrupt after two years, and about one in six after twelve years."
+},
+{
+"id": "r3a1",
+"who": "ruth",
+"t": 25.27,
+"t2": 30.659,
+"text": "Still scary. But true numbers beat scary numbers. Always check where a statistic comes from."
+},
+{
+"id": "f3a4",
+"who": "finn",
+"t": 30.919,
+"t2": 36.039,
+"text": "And the twist: earning more didn't protect them much. It's not about how much you make. It's how much you keep."
+},
+{
+"id": "t3a2",
+"who": "tyler",
+"t": 36.299,
+"t2": 41.087,
+"text": "So a million dollars can still go broke, but my twelve dollars is safe? Finally, I'm winning."
+},
+{
+"id": "f3a5",
+"who": "finn",
+"t": 41.347,
+"t2": 45.565,
+"text": "Your twelve dollars is safe from bankruptcy, Tyler. Not from the snack machine."
+},
+{
+"id": "cta12",
+"who": "finn",
+"t": 46.325,
+"t2": 50.842,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}

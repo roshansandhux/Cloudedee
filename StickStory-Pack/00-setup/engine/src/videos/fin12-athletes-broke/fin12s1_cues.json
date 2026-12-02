@@ -1,0 +1,47 @@
+{
+"duration": 53.7,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -38,
+"loop": true
+},
+{
+"t": 0.2,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 0.5,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 9.788,
+"name": "error",
+"gain": -16
+},
+{
+"t": 20.045,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 25.27,
+"name": "sparkle",
+"gain": -18
+},
+{
+"t": 31.119,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 46.025000000000006,
+"name": "whip",
+"gain": -15
+}
+],
+"ticks": []
+}
