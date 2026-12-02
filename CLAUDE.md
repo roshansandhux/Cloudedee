@@ -93,6 +93,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `tick` | Tick – countdown-clock hype man, fake urgency (fin06) | red alarm clock with bells, digital display face, clock-hand arms (`Tick` in fin06/kit, not a rig) | Ed – Late Night Announcer | `dHd5gvgSOzSfduK4CvEg` |
 | `thermo` | Thermo – the Fed's thermostat, turns rates up to cool inflation (fin07) | round wall thermostat, needle dial face, legs, THE FED badge (`Thermo` in fin07/kit, not a rig) | offline Kokoro am_onyx | `kokoro:am_onyx` |
 | `jingles` | Jingles – North Pole accounting elf (fin09) | rig2 green jacket, ginger side hair, rect glasses, elf hat | offline Kokoro am_puck | `kokoro:am_puck` |
+| `bubbles` | Bubbles – the AI bubble (fin11) | iridescent soap bubble, "AI" on belly, big eyes (`Bubbles` in fin11 kit, not a rig) | offline Kokoro bm_fable ×1.12 +8% | `kokoro:bm_fable` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -263,6 +264,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Finn's look: navy bomber + green tee. **Nvidia CEO shown as a cartoon caricature** (grey swept hair, rect glasses, black leather jacket – kit `CEO`), non-speaking, neutral acting in the video; "mastermind grin" only on thumbnails (owner OK'd grin instead of "evil"). Founders shown as generic cartoons.
 - Gigi the GPU (fin08) narrates parts; Tyler's microwave "time machine"; Ruth's bread machine & "coupons company"; Swipe: "put the next deal on a card – not with that attitude".
 - Thumbnail styles used: comic-book panel, movie poster, roller-coaster chart. Music: epic_tension (main), dark_news (s1), curious_explainer (s2).
+
+### fin11 – "How a $1 TRILLION Bet on AI Could Go Wrong" (10:05, PaperBillions format: opens on the thumbnail scene, no captions) + Shorts fin11s1 (money circle), fin11s2 (Cisco 2000)
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin11-ai-bubble. New character **Bubbles** (the AI bubble – iridescent soap bubble with "AI" on its belly, Kokoro bm_fable ×1.12 pitched +8%): "slightly tight, but amazing", "who's holding that pin?", leaks on Nov 5, floats away at the end. Generic **Tech Boss** (bald, black turtleneck, NOT a real person) pumps the bubble.
+- Looks: Finn orange hoodie + teal tee; Tyler lemon-yellow (lemonade stand where people buy "1% of the stand" for $1,000); Ruth plum. Gigi the GPU + Mr. Swipe (IOU vault, "off the books = my favorite place") return.
+- Thumbnail caricature component `styles/stickstory/caricature.tsx` (detailed big head; styles swept/spiky/bald) – use for all PaperBillions-style thumbnails. Music: dark_news (main), tech_pulse (s1), epic_tension (s2).
+- Locations: data-center skyline (open), studio, sunny lemonade street, money-hose night, contract room, money-circle + pizza kitchen, seesaw room, IOU vault, 100 light bulbs, red trading floor, 2000 dot-com office, balance scale, Ruth's fridge, sunset hill. Moth "diversified": two crumbs.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
