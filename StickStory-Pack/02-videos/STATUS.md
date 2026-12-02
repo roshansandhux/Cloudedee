@@ -28,4 +28,8 @@
 8. Why Game Consoles Get MORE Expensive With Age Now
 9. How Samsung Stock Jumped 53% While You Paid More
 10. The Hidden AI Tax on Everything You Buy in 2026
+Simple search titles (owner asked for titles people actually search):
+1. Why Are Phones So Expensive Now? · 2. Why Is RAM So Expensive? · 3. Why Is Apple Raising Prices? · 4. Why Is My Electric Bill So High? (AI Data Centers)
+5. Why Are PC Parts So Expensive in 2026? · 6. Will Phones Get More Expensive in 2027? · 7. Why Are Cheap Phones Disappearing?
+8. Why Are Consoles So Expensive Now? · 9. Is AI Making Everything More Expensive? · 10. Is Now a Bad Time to Buy a Laptop?
 - **Current stage: Stage 2 – waiting for the owner's topic pick.**
