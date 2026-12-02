@@ -27,3 +27,8 @@ fin13-tariffs | 5-6 | appliance store 2018 · sepia 1930 harbour | washer+dryer 
 fin13-tariffs | 7-9 | purple gauge stage · checkout lane · courthouse steps | gauge + money tower · receipt + bar + shrinking boxes · 6–3 + flying refund check | 16% gauge, $195B tower, ½–⅔ bar, refund → importer, $173B | glides | Swipe, Tag 12.5% | gauge, stacked money, bar
 fin13-tariffs | 10-12 | balance-scale room · kitchen table · sunset toy-shop street | FOR/AGAINST scale · $570 + 5 rules · shop | scale tips with labels, rule cards pop | static/glides | moth pays in dust | balance scale
 Topics already made: … · Who Really Pays for Tariffs? (fin13)
+fin14-gold | 1-3 | night gold roller coaster · gold studio · museum → soccer field | Goldie riding the price track · agenda · display case / 22 m cube | coaster ride + −37% slam, cube pops on field | push to Goldie → back | Finn black bomber, Tyler teal, Goldie (new) | price coaster
+fin14-gold | 4-6 | rocket launch pad · sunrise summit · bank lobby | 4 fuel tanks + rocket · line chart + selfie · seesaw GOLD 0% vs BOND | rocket lifts, chart draws to peak then −10%, seesaw tips | glides | Ruth rose-violet | line chart, seesaw
+fin14-gold | 7-9 | gym · red sell-off ATM · exit door · sepia 1980 room | flexing dollar · coins out of ATM · stampede · two crash charts + sock drawer | dollar flex, coins fall, crowd exits | glides | Swipe | 2 line charts
+fin14-gold | 10-12 | Gold & Pawn shop · vault / pie kitchen / spotlight · park + turtle · sunset porch | coin price counter, 400 tacos · 321 t, pie slice · 5 rule cards | price counter, taco burst, rule pops | glides | moth with gold button | pie
+Topics already made: … · Why Gold Crashed After Hitting $5,600 (fin14)

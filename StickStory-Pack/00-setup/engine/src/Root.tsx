@@ -18,6 +18,9 @@ import { Thumb1 as F12T1, Thumb2 as F12T2, Thumb3 as F12T3, Thumb4 as F12T4 } fr
 import { Fin13Video, DURATION as F13_DUR } from "./videos/fin13-tariffs/Video";
 import { Short1 as F13S1, Short2 as F13S2, S1_DUR as F13S1_DUR, S2_DUR as F13S2_DUR } from "./videos/fin13-tariffs/Shorts";
 import { Thumb1 as F13T1, Thumb2 as F13T2, Thumb3 as F13T3 } from "./videos/fin13-tariffs/Thumbs";
+import { Fin14Video, DURATION as F14_DUR } from "./videos/fin14-gold/Video";
+import { Short1 as F14S1, Short2 as F14S2, S1_DUR as F14S1_DUR, S2_DUR as F14S2_DUR } from "./videos/fin14-gold/Shorts";
+import { Thumb1 as F14T1, Thumb2 as F14T2, Thumb3 as F14T3 } from "./videos/fin14-gold/Thumbs";
 import { Fin11Video, DURATION as F11_DUR } from "./videos/fin11-ai-bubble/Video";
 import { Short1 as F11S1, Short2 as F11S2, S1_DUR as F11S1_DUR, S2_DUR as F11S2_DUR } from "./videos/fin11-ai-bubble/Shorts";
 import { Thumb1 as F11T1, Thumb2 as F11T2, Thumb3 as F11T3, ThumbAI3 as F11TA3 } from "./videos/fin11-ai-bubble/Thumbs";
@@ -58,6 +61,12 @@ export const Root: React.FC = () => <>
   <Composition id="Fin13Thumb1" component={F13T1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin13Thumb2" component={F13T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin13Thumb3" component={F13T3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin14Gold" component={Fin14Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F14_DUR * 30)} />
+  <Composition id="Fin14Short1" component={F14S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F14S1_DUR * 30)} />
+  <Composition id="Fin14Short2" component={F14S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F14S2_DUR * 30)} />
+  <Composition id="Fin14Thumb1" component={F14T1} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin14Thumb2" component={F14T2} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin14Thumb3" component={F14T3} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin11AiBubble" component={Fin11Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F11_DUR * 30)} />
   <Composition id="Fin11Short1" component={F11S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F11S1_DUR * 30)} />
   <Composition id="Fin11Short2" component={F11S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F11S2_DUR * 30)} />

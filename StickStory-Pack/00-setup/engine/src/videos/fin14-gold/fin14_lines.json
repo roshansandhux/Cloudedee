@@ -1,0 +1,684 @@
+{
+"duration": 610.48,
+"lines": [
+{
+"id": "f501",
+"who": "finn",
+"t": 0.4,
+"t2": 7.339,
+"text": "In January, gold hit about five thousand six hundred dollars an ounce. The highest price in history. People were lining up to buy it."
+},
+{
+"id": "o501",
+"who": "goldie",
+"t": 7.539,
+"t2": 12.302,
+"text": "Darling, I'm gold. I've been fabulous for five thousand years. I simply do not go down."
+},
+{
+"id": "f502",
+"who": "finn",
+"t": 12.502,
+"t2": 19.282,
+"text": "By late November, gold had dropped below three thousand five hundred dollars. That's about thirty seven percent gone, in ten months."
+},
+{
+"id": "t501",
+"who": "tyler",
+"t": 19.482,
+"t2": 25.424,
+"text": "Bro, I bought a gold coin in January. At the very top. I told everyone it was the safest thing in the world."
+},
+{
+"id": "o502",
+"who": "goldie",
+"t": 25.624,
+"t2": 28.566,
+"text": "I am safe. I'm just taking a little nap. On the way down."
+},
+{
+"id": "f503",
+"who": "finn",
+"t": 28.766,
+"t2": 34.082,
+"text": "So how does the safest thing in the world lose more than a third of its price? Today, we follow the gold."
+},
+{
+"id": "f504",
+"who": "finn",
+"t": 35.682,
+"t2": 44.182,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. My moth piggy bank contains zero gold. One button, though."
+},
+{
+"id": "f505",
+"who": "finn",
+"t": 44.382,
+"t2": 53.864,
+"text": "Today: what makes gold valuable at all, the crazy rocket ride to the top, the day it cracked, the four reasons it fell, what history says, the FOMO trap, and what it all means for your money."
+},
+{
+"id": "f506",
+"who": "finn",
+"t": 54.864,
+"t2": 61.52,
+"text": "Chapter one: why is a shiny rock worth so much? Gold doesn't rust, it's rare, and humans have loved it for thousands of years."
+},
+{
+"id": "f507",
+"who": "finn",
+"t": 61.72,
+"t2": 71.157,
+"text": "Here's a fun fact. All the gold ever mined in human history is about two hundred sixteen thousand tonnes. Melt it into one cube, and each side would be only about twenty two meters."
+},
+{
+"id": "o503",
+"who": "goldie",
+"t": 71.357,
+"t2": 75.203,
+"text": "Small, but iconic. Like a diamond, but heavier. And with better manners."
+},
+{
+"id": "t502",
+"who": "tyler",
+"t": 75.403,
+"t2": 78.451,
+"text": "Wait. All the gold in the world fits on like, one soccer field?"
+},
+{
+"id": "f508",
+"who": "finn",
+"t": 78.651,
+"t2": 85.393,
+"text": "Pretty much. And here's the weird part. Gold doesn't pay you anything. No interest. No dividends. It just sits there, looking shiny."
+},
+{
+"id": "r501",
+"who": "ruth",
+"t": 85.593,
+"t2": 90.318,
+"text": "Like your uncle Gary at Thanksgiving. Very shiny shoes. Does absolutely nothing."
+},
+{
+"id": "f509",
+"who": "finn",
+"t": 90.518,
+"t2": 99.096,
+"text": "So gold is worth what people believe it's worth. When lots of people want it, the price flies. When they don't, it falls. And that's the whole story of twenty twenty six."
+},
+{
+"id": "t5x1",
+"who": "tyler",
+"t": 99.296,
+"t2": 103.101,
+"text": "So gold is like a sneaker drop. It's worth a lot because everyone wants it."
+},
+{
+"id": "f5x1",
+"who": "finn",
+"t": 103.301,
+"t2": 108.462,
+"text": "Kind of! Except people have wanted gold for five thousand years. Sneakers usually last one summer."
+},
+{
+"id": "f510",
+"who": "finn",
+"t": 109.461,
+"t2": 113.971,
+"text": "Chapter two: the rocket ride. For years before the crash, gold went up, and up, and up."
+},
+{
+"id": "f511",
+"who": "finn",
+"t": 114.171,
+"t2": 124.632,
+"text": "Rocket fuel number one: central banks. Those are the big banks that run a country's money. In twenty twenty four, they bought more than a thousand tonnes of gold. In twenty twenty five, another eight hundred sixty."
+},
+{
+"id": "o504",
+"who": "goldie",
+"t": 124.832,
+"t2": 129.139,
+"text": "Governments, darling. Governments were buying me. I was trending at the highest level."
+},
+{
+"id": "f512",
+"who": "finn",
+"t": 129.339,
+"t2": 137.812,
+"text": "Rocket fuel number two: people expected interest rates to fall. When savings accounts pay less, a shiny rock that pays nothing looks a lot more attractive."
+},
+{
+"id": "f513",
+"who": "finn",
+"t": 138.012,
+"t2": 144.432,
+"text": "Rocket fuel number three: fear. Wars, trade fights, worries about the dollar. When people get scared, many run to gold."
+},
+{
+"id": "o5x1",
+"who": "goldie",
+"t": 144.632,
+"t2": 149.615,
+"text": "Fear is my favorite perfume, darling. Every time the news gets scary, my phone blows up."
+},
+{
+"id": "t503",
+"who": "tyler",
+"t": 149.815,
+"t2": 157.514,
+"text": "And rocket fuel number four: my whole feed. Every video said gold to the moon. A guy in a rented Lamborghini said it. So I believed him."
+},
+{
+"id": "r502",
+"who": "ruth",
+"t": 157.714,
+"t2": 163.192,
+"text": "Tyler, if someone has to rent a Lamborghini to give you advice, you should not rent your ears to him."
+},
+{
+"id": "f514",
+"who": "finn",
+"t": 163.392,
+"t2": 169.701,
+"text": "When a price goes up because people expect it to go up, that's called a hype cycle. It works great, right until it doesn't."
+},
+{
+"id": "f515",
+"who": "finn",
+"t": 170.701,
+"t2": 179.289,
+"text": "Chapter three: the top. On January twenty eighth and twenty ninth, twenty twenty six, gold touched about five thousand six hundred dollars an ounce. An all time record."
+},
+{
+"id": "t504",
+"who": "tyler",
+"t": 179.489,
+"t2": 183.033,
+"text": "That's the exact moment I bought. I even took a selfie with the receipt."
+},
+{
+"id": "f516",
+"who": "finn",
+"t": 183.233,
+"t2": 189.369,
+"text": "And then, the very next day, gold dropped around nine to ten percent. One of its biggest one day falls in decades."
+},
+{
+"id": "o505",
+"who": "goldie",
+"t": 189.569,
+"t2": 193.912,
+"text": "I slipped. Everyone slips. Even legends slip on a banana peel sometimes."
+},
+{
+"id": "f517",
+"who": "finn",
+"t": 194.112,
+"t2": 202.731,
+"text": "Gold bounced around for months after that. But the trend was down. By October it was around four thousand one hundred. By late November, under three thousand five hundred."
+},
+{
+"id": "t5x4",
+"who": "tyler",
+"t": 202.931,
+"t2": 208.727,
+"text": "I kept refreshing the price app. Every time I opened it, the number was smaller. I thought my phone was broken."
+},
+{
+"id": "r503",
+"who": "ruth",
+"t": 208.927,
+"t2": 211.444,
+"text": "That's not a nap, sweetie. That's hibernation."
+},
+{
+"id": "f518",
+"who": "finn",
+"t": 212.444,
+"t2": 217.093,
+"text": "Chapter four: why did it fall? Reason number one: interest rates went up instead of down."
+},
+{
+"id": "f519",
+"who": "finn",
+"t": 217.293,
+"t2": 226.783,
+"text": "Inflation came back. The Federal Reserve's favorite inflation measure hit about three point eight percent in October. So instead of cutting rates, the Fed started talking about raising them."
+},
+{
+"id": "f520",
+"who": "finn",
+"t": 226.983,
+"t2": 235.838,
+"text": "And remember, gold pays nothing. When a safe government bond pays you a solid return after inflation, holding a rock that pays zero suddenly feels expensive."
+},
+{
+"id": "o506",
+"who": "goldie",
+"t": 236.038,
+"t2": 238.677,
+"text": "Excuse me. I pay in beauty. I pay in sparkle."
+},
+{
+"id": "t505",
+"who": "tyler",
+"t": 238.877,
+"t2": 240.484,
+"text": "Can I pay my rent in sparkle?"
+},
+{
+"id": "r504",
+"who": "ruth",
+"t": 240.684,
+"t2": 244.666,
+"text": "No, sweetie. Your landlord only accepts dollars. And dirty looks."
+},
+{
+"id": "f521",
+"who": "finn",
+"t": 244.866,
+"t2": 253.433,
+"text": "Economists call this the opportunity cost. Every dollar sitting in gold is a dollar that isn't earning interest somewhere else. When interest is high, that cost gets big."
+},
+{
+"id": "f5x2",
+"who": "finn",
+"t": 253.633,
+"t2": 260.919,
+"text": "Think of it like this. If a bank pays you four or five percent for doing nothing, a rock that pays zero has to keep rising just to keep up."
+},
+{
+"id": "f522",
+"who": "finn",
+"t": 261.919,
+"t2": 269.392,
+"text": "Chapter five: three more reasons. Reason number two: a stronger dollar. In November, the dollar hit its highest level in about a year and a half."
+},
+{
+"id": "f523",
+"who": "finn",
+"t": 269.592,
+"t2": 276.543,
+"text": "Gold is priced in dollars. When the dollar gets stronger, gold gets more expensive for people in other countries, so they buy less."
+},
+{
+"id": "t5x2",
+"who": "tyler",
+"t": 276.743,
+"t2": 280.476,
+"text": "So when the dollar gets stronger, gold gets skipped. Like leg day. Got it."
+},
+{
+"id": "f524",
+"who": "finn",
+"t": 280.676,
+"t2": 290.326,
+"text": "Reason number three: forced selling. When the stock market dropped hard, some investors had to sell their gold to cover losses somewhere else. Gold became their emergency cash machine."
+},
+{
+"id": "s501",
+"who": "swipe",
+"t": 290.526,
+"t2": 296.653,
+"text": "Mister Swipe here! Lost money on gold? Buy more gold. On credit! What could possibly go wrong?"
+},
+{
+"id": "r505",
+"who": "ruth",
+"t": 296.853,
+"t2": 301.181,
+"text": "Everything, Mister Swipe. Everything could go wrong. That's your whole business model."
+},
+{
+"id": "f525",
+"who": "finn",
+"t": 301.381,
+"t2": 310.164,
+"text": "Reason number four: the hype ran out. Gold funds that people buy on the stock market saw big outflows. Money that rushed in on the way up rushed out on the way down."
+},
+{
+"id": "f5x5",
+"who": "finn",
+"t": 310.364,
+"t2": 315.959,
+"text": "When everybody tries to leave through the same door at the same time, prices can fall really, really fast."
+},
+{
+"id": "o507",
+"who": "goldie",
+"t": 316.159,
+"t2": 321.167,
+"text": "They said they loved me. They said forever. Then they saw a better interest rate and left me on read."
+},
+{
+"id": "f526",
+"who": "finn",
+"t": 322.167,
+"t2": 326.406,
+"text": "Chapter six: has this happened before? Oh yes. Let's go back to nineteen eighty."
+},
+{
+"id": "r506",
+"who": "ruth",
+"t": 326.606,
+"t2": 334.77,
+"text": "I remember it. Gold hit about eight hundred fifty dollars. Everybody said buy, buy, buy. So your grandpa and I bought one coin."
+},
+{
+"id": "f527",
+"who": "finn",
+"t": 334.97,
+"t2": 342.281,
+"text": "After that peak, gold fell for years. By nineteen ninety nine, it was around two hundred fifty dollars. That's a drop of about seventy percent."
+},
+{
+"id": "r507",
+"who": "ruth",
+"t": 342.481,
+"t2": 347.909,
+"text": "We kept that coin in a sock drawer for twenty years. It was the most expensive sock in America."
+},
+{
+"id": "f5x3",
+"who": "finn",
+"t": 348.109,
+"t2": 353.564,
+"text": "Meanwhile, money in a simple savings account or in bonds would have kept earning interest that whole time."
+},
+{
+"id": "f528",
+"who": "finn",
+"t": 353.764,
+"t2": 363.025,
+"text": "It happened again in twenty eleven. Gold hit about nineteen hundred dollars, then fell to around one thousand fifty by the end of twenty fifteen. About forty five percent down."
+},
+{
+"id": "t506",
+"who": "tyler",
+"t": 363.225,
+"t2": 367.378,
+"text": "So gold goes up like a rocket, and down like a rock. Literally. It is a rock."
+},
+{
+"id": "f529",
+"who": "finn",
+"t": 367.578,
+"t2": 377.658,
+"text": "And here's the part people forget. After the nineteen eighty top, gold needed decades to get back to that level, once you count inflation. Being right about gold can take a very, very long time."
+},
+{
+"id": "o508",
+"who": "goldie",
+"t": 377.858,
+"t2": 381.77,
+"text": "I'm not slow. I'm patient. There's a difference. Mostly in how long you cry."
+},
+{
+"id": "r5x2",
+"who": "ruth",
+"t": 381.97,
+"t2": 386.558,
+"text": "Patient? You sat in my sock drawer for twenty years, dear. I called that a timeout."
+},
+{
+"id": "f530",
+"who": "finn",
+"t": 387.558,
+"t2": 393.293,
+"text": "Chapter seven: the FOMO trap. FOMO means fear of missing out. And it's the most expensive feeling in money."
+},
+{
+"id": "f531",
+"who": "finn",
+"t": 393.493,
+"t2": 402.12,
+"text": "Tyler bought one gold coin for about five thousand six hundred dollars, near the very top. Plus a dealer markup, because coins usually cost more than the gold price."
+},
+{
+"id": "t507",
+"who": "tyler",
+"t": 402.32,
+"t2": 405.687,
+"text": "The guy said the markup was a loyalty bonus. For him, I think."
+},
+{
+"id": "f532",
+"who": "finn",
+"t": 405.887,
+"t2": 412.083,
+"text": "And when you sell, the dealer usually pays you a bit less than the gold price. So you lose a little going in, and a little going out."
+},
+{
+"id": "f533",
+"who": "finn",
+"t": 412.283,
+"t2": 419.954,
+"text": "Today, Tyler's coin is worth roughly three thousand five hundred dollars. He's down around two thousand dollars, before the dealer even takes a bite."
+},
+{
+"id": "t508",
+"who": "tyler",
+"t": 420.154,
+"t2": 425.425,
+"text": "Two thousand dollars! That's like four hundred tacos! I can see every single one of them. Waving goodbye."
+},
+{
+"id": "r508",
+"who": "ruth",
+"t": 425.625,
+"t2": 432.967,
+"text": "Rule of thumb, sweetie. When everyone at the barbershop is talking about something, the easy money is probably already gone."
+},
+{
+"id": "f534",
+"who": "finn",
+"t": 433.167,
+"t2": 439.976,
+"text": "Buying something just because its price went up is called chasing. And chasing usually means buying high, panicking, and selling low."
+},
+{
+"id": "r5x1",
+"who": "ruth",
+"t": 440.176,
+"t2": 447.276,
+"text": "The best time to buy an umbrella is when it's sunny, sweetie. Not in the storm, when everybody's fighting over the last one."
+},
+{
+"id": "f535",
+"who": "finn",
+"t": 448.276,
+"t2": 454.019,
+"text": "Chapter eight: so is gold a bad investment? Not exactly. To be fair, there are real reasons people own it."
+},
+{
+"id": "f536",
+"who": "finn",
+"t": 454.219,
+"t2": 461.887,
+"text": "Central banks are still buying. In the third quarter of twenty twenty six alone, they bought more than three hundred tonnes, even while the price was falling."
+},
+{
+"id": "f537",
+"who": "finn",
+"t": 462.087,
+"t2": 469.659,
+"text": "Gold can help when other things crash, or when people lose trust in money. That's why some investors keep a small slice of gold, just in case."
+},
+{
+"id": "f5x4",
+"who": "finn",
+"t": 469.859,
+"t2": 478.384,
+"text": "Some people also like that gold isn't a promise from any company or government. It's just a metal you can hold. That feels safe, even when the price jumps around."
+},
+{
+"id": "r509",
+"who": "ruth",
+"t": 478.584,
+"t2": 483.291,
+"text": "A small slice, like pie. Nobody should eat only pie. Trust me, I've tried."
+},
+{
+"id": "f538",
+"who": "finn",
+"t": 483.491,
+"t2": 489.361,
+"text": "The problem isn't gold. The problem is putting too much money into one thing, at the wrong time, for the wrong reason."
+},
+{
+"id": "o509",
+"who": "goldie",
+"t": 489.561,
+"t2": 493.65,
+"text": "Finally, someone gets me. I'm a supporting actor, darling. Not the whole movie."
+},
+{
+"id": "t509",
+"who": "tyler",
+"t": 493.85,
+"t2": 498.315,
+"text": "So I should have bought a little gold, slowly, and not my entire savings in one afternoon?"
+},
+{
+"id": "f539",
+"who": "finn",
+"t": 498.515,
+"t2": 503.848,
+"text": "Exactly. And that's a lesson that works for gold, for stocks, for crypto, and for basically everything."
+},
+{
+"id": "t5x5",
+"who": "tyler",
+"t": 504.048,
+"t2": 506.562,
+"text": "So basically, gold is the ketchup, not the burger."
+},
+{
+"id": "f5x6",
+"who": "finn",
+"t": 506.762,
+"t2": 511.034,
+"text": "Honestly? Perfect. A little makes things better. A whole bottle is a bad idea."
+},
+{
+"id": "f540",
+"who": "finn",
+"t": 512.034,
+"t2": 515.558,
+"text": "Chapter nine: what does this mean for you? Here are five simple rules."
+},
+{
+"id": "f541",
+"who": "finn",
+"t": 515.758,
+"t2": 522.86,
+"text": "Rule one: no single investment is completely safe. Not gold, not houses, not anything. Prices can fall, sometimes a lot."
+},
+{
+"id": "r510",
+"who": "ruth",
+"t": 523.06,
+"t2": 529.501,
+"text": "Rule two: spread it out. Different things, different baskets. If one basket drops, you still have breakfast."
+},
+{
+"id": "f542",
+"who": "finn",
+"t": 529.701,
+"t2": 534.921,
+"text": "Rule three: invest slowly, the same amount every month. Then you don't put everything in at the top."
+},
+{
+"id": "t510",
+"who": "tyler",
+"t": 535.121,
+"t2": 540.585,
+"text": "Rule four: never take money advice from a guy in a rented Lamborghini. I learned this one personally."
+},
+{
+"id": "f543",
+"who": "finn",
+"t": 540.785,
+"t2": 545.941,
+"text": "Rule five: know why you're buying. If your only reason is it went up, that's not a reason. That's a mood."
+},
+{
+"id": "s502",
+"who": "swipe",
+"t": 546.141,
+"t2": 550.841,
+"text": "Or! You could just buy whatever's trending, with my card! Trends are forever!"
+},
+{
+"id": "r511",
+"who": "ruth",
+"t": 551.041,
+"t2": 555.494,
+"text": "Mister Swipe, the only thing that's forever around here is your interest charges."
+},
+{
+"id": "f544",
+"who": "finn",
+"t": 555.694,
+"t2": 559.753,
+"text": "And remember: the time to learn about risk is before you invest, not after."
+},
+{
+"id": "t5x3",
+"who": "tyler",
+"t": 559.953,
+"t2": 564.018,
+"text": "Basically: be a turtle, not a Lamborghini. Slow, steady, and fully paid for."
+},
+{
+"id": "t511",
+"who": "tyler",
+"t": 565.018,
+"t2": 572.218,
+"text": "Okay. I'm keeping my coin, because selling now would lock in the loss. But from now on, I invest a little every month. Boring style."
+},
+{
+"id": "o510",
+"who": "goldie",
+"t": 572.418,
+"t2": 577.398,
+"text": "And I'll be here. Shiny. Patient. Possibly going up again someday. No promises, darling."
+},
+{
+"id": "f545",
+"who": "finn",
+"t": 577.598,
+"t2": 585.211,
+"text": "So why did gold crash? Rates went up, the dollar got strong, people needed cash, and the hype ran out. Even the safest thing in the world can fall."
+},
+{
+"id": "r512",
+"who": "ruth",
+"t": 585.411,
+"t2": 591.871,
+"text": "And our old coin from nineteen eighty? Still in the sock drawer. It's a family heirloom now. A very humble one."
+},
+{
+"id": "o5x2",
+"who": "goldie",
+"t": 592.071,
+"t2": 596.15,
+"text": "Humble? I'm in a sock drawer with a button and a moth. I've never been more relatable."
+},
+{
+"id": "f546",
+"who": "finn",
+"t": 596.35,
+"t2": 603.093,
+"text": "And my moth? He bought a gold button at the top. Now he's holding it for the long term. Very wise. Mostly because he can't lift it."
+},
+{
+"id": "f547",
+"who": "finn",
+"t": 603.293,
+"t2": 609.081,
+"text": "If this helped you understand gold and risk, hit like and subscribe to Finnomics. See you in the next one."
+}
+]
+}
