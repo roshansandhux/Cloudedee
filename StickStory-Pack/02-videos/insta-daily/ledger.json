@@ -40,29 +40,41 @@
    "id": "r002",
    "kind": "reel",
    "topic": "emergency fund $20/week = $1,040/yr, auto-transfer, sale isn't an emergency (car repair $500 hook)",
-   "status": "queued",
-   "date": "2026-12-02"
+   "status": "published",
+   "date": "2026-12-02",
+   "published": "2026-12-02",
+   "permalink": "https://www.instagram.com/reel/Dgc-Cb6BWWn/",
+   "media_id": "18124027432761262"
   },
   {
    "id": "p002",
    "kind": "post",
    "topic": "FICO credit score 5 parts 35/30/15/10/10 (notebook marker bars)",
-   "status": "queued",
-   "date": "2026-12-02"
+   "status": "published",
+   "date": "2026-12-02",
+   "published": "2026-12-02",
+   "permalink": "https://www.instagram.com/p/Dgc-HQRlLrq/",
+   "media_id": "18147264757615757"
   },
   {
    "id": "r003",
    "kind": "reel",
    "topic": "buy now pay later: 4 x $50 not cheaper, late fees, stacking plans (neon mall)",
-   "status": "queued",
-   "date": "2026-12-02"
+   "status": "published",
+   "date": "2026-12-02",
+   "published": "2026-12-02",
+   "permalink": "https://www.instagram.com/reel/Dgc-J8GhgE-/",
+   "media_id": "18014977877988616"
   },
   {
    "id": "p003",
    "kind": "post",
    "topic": "first paycheck gross vs net: FICA 6.2% + 1.45% on $300 = $22.95 (pay stub), Canada CPP/EI",
-   "status": "queued",
-   "date": "2026-12-02"
+   "status": "published",
+   "date": "2026-12-02",
+   "published": "2026-12-02",
+   "permalink": "https://www.instagram.com/p/Dgc-RG5oVML/",
+   "media_id": "18125355286962945"
   }
  ]
 }
