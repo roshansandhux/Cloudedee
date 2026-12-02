@@ -1,31 +1,18 @@
-# STATUS (Stick Story)
-- Setup: SETUP OK (2026-11-30). 4 CPU cores, no GPU, ~0.083 s/frame selftest → 10-min video ≈ 50 min (simple) to ~1.5-2 h (rich scenes).
-- Kokoro offline TTS: works (am_michael tested). Pocketsphinx aligner: ok. Web search: works. Basemap: downloaded.
-- Note: harmless Remotion "version mismatch" warning (the pack sits inside another Remotion repo); renders work.
-- Length: 12 min (~1,800 words), owner asked for 10–15 min.
-- Current stage: **DONE – delivered** 99-exports/ai-trillion-day.mp4 (11:28, 1080p) + 3 thumbnails + youtube.md. Next: Stage 10 revisions if the owner asks.
-- Topic: "The Day AI Lost $2.5 Trillion" (topic 1, picked by me on request).
-- Video slug: ai-trillion-day (02-videos/ai-trillion-day/research.md)
+# STATUS (Stick Story) – new cycle started 2026-12-02
+- Setup: SETUP OK (2026-12-02). 4 CPU cores, no GPU, ~0.15 s/frame (selftest incl. bundling) → 10-min video ≈ 45 min simple / ~90 min rich (chunked render_long.sh).
+- Self-test (99-exports/selftest.jpg), example still (example.jpg, frame 150) and ExThumb2 checked: clean.
+- Kokoro offline TTS: works (am_echo test, Finn boy voice = am_echo ×1.08 pitched +22%). Web search: works (newest results ≈ mid/late Nov 2026).
+- Uploaded zip (21 Nov original) = same pack; the 5 differing files are our newer versions (rig2 talk/hat, Root, ledger, CLAUDE.md, style skill) → kept ours.
+- Already made (don't repeat): RAM prices sample · AI $2.5T selloff day (ai-trillion-day) · fin08 Nvidia crash · fin09 Christmas $1T · fin10 Nvidia history · fin11 AI bubble · fin12 athletes broke.
+- **Current stage: Stage 1 – Categories (waiting for the owner's pick).**
 
-## Stage 1 – Categories offered
-1. NVIDIA power & drama – Nov 11 board report → ~$360B after-hours drop (details unconfirmed; facts only)
-2. The AI bubble scare – Nov 5: biggest tech selloff since Covid, $2.5–3T wiped
-3. RAM/memory crisis 2.0 – shortage to Q2 2027, PC DRAM +13–18% in Q4 (new angle vs the RAM sample)
-4. Chip war – new US rule (Nov 19), TSMC/Samsung pause China shipments
-5. AI model wars – OpenAI vs Anthropic vs Google, mid-Nov releases
-6. AI money & IPOs – Anthropic's IPO roadshow amid weak tech stocks
-7. AI & tech layoffs – 200k+ in 2026, ~36% blamed on AI
-8. Big Tech earnings shocks – Alphabet −13% (~$497B, Oct 29), Intel −25% premarket
-9. CEO life stories – Jensen Huang, Lisa Su, Sam Altman… (sourced bios only)
-
-## Stage 2 – Topics (category 2: The AI bubble scare)
-1. The Day AI Lost $2.3 Trillion (Nov 5)
-2. Is the AI Boom Already Over?
-3. The $740 Billion Bet (Big Tech capex)
-4. Why Meta Is Burning Cash on AI
-5. The AI Debt Trap (Meta/Oracle borrowing)
-6. 600,000 NVIDIA Chips Stuck in Hong Kong
-7. Dot-com 2000 vs AI 2026
-8. Qualcomm & Arm: the chip stocks that broke first
-9. Who Gets Hurt If the AI Bubble Pops?
-10. Why Google's Boss Says Spending More Is Safer
+## Stage 1 – Categories offered (2026-12-02)
+1. AI makes your gadgets pricier – phones/laptops/consoles up (DDR5 retail +8.6% Oct→Nov; Samsung Galaxy Book6 hike, Nov 7)
+2. The memory gold rush – DRAM revenue ≈ $200B in Q3 2026, +369% YoY (Counterpoint); Samsung stock +53% in 2026
+3. Chip war 2.0 – US rule from Nov 19: TSMC & Samsung pause advanced (≤16 nm) chips to China, even phone chips
+4. AI data centers vs your power bill – home electricity rising faster than average in 8 of 9 US data-center hubs; local backlash
+5. Tech layoffs in the AI era – ≈207k tech layoffs in 2026 (TrueUp); Nov: Canva 22%, Amazon, Block, Squarespace
+6. The AI price shock in apps & subscriptions – Apple/Microsoft hikes, ads in ChatGPT
+7. AI model wars & who pays – OpenAI vs Google vs Anthropic, Apple picked Google for Siri
+8. CEO life stories (sourced bios only, no Nvidia) – e.g. Lisa Su, Satya Nadella, Samsung's chairman
+9. Startup rise-and-fall stories – hyped startups that burned billions
