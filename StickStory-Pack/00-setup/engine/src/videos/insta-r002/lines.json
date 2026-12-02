@@ -1,0 +1,68 @@
+{
+"duration": 42.25,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.3,
+"t2": 4.019,
+"text": "Your car breaks down. The repair is five hundred dollars. Do you have it?"
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.279,
+"t2": 7.933,
+"text": "If not, it goes on a credit card, and the interest starts piling up."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 8.193,
+"t2": 12.522,
+"text": "That's why you need an emergency fund. Money that's only for surprises."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 12.782,
+"t2": 15.292,
+"text": "But I can't save a thousand dollars at once!"
+},
+{
+"id": "r02",
+"who": "ruth",
+"t": 15.552,
+"t2": 20.261,
+"text": "You don't have to. Twenty dollars a week is one thousand and forty dollars in a year."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 20.521,
+"t2": 22.923,
+"text": "Twenty a week? That's like two snacks and a drink!"
+},
+{
+"id": "r03",
+"who": "ruth",
+"t": 23.183,
+"t2": 28.857,
+"text": "Make it move automatically on payday, into a separate savings account. Out of sight, out of mind."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 29.117,
+"t2": 33.41,
+"text": "And only touch it for real emergencies. A sale is not an emergency."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 34.171,
+"t2": 39.589,
+"text": "Save this, and follow Finnomics for a new money tip every day! Not financial advice. I'm fourteen."
+}
+]
+}

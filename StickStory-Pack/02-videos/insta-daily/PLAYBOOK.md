@@ -25,6 +25,7 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 - Add the 4 items to ledger.json with `status: "queued"` before building. Ids continue: r002, r003… / p002, p003…
 
 ## 2. Reels (×2) – 30–50 s, 1080×1920, StickStory style
+- **Tools (since 2026-12-02):** audio = `python3 02-videos/insta-daily/build_audio.py <video folder> insta-rNNN <music.wav>` (script.py defines `R` and `cues(T, W)`, see insta-r002); shared Reel parts in `src/videos/insta-kit/kit.tsx` (Big, EndCard, usePop, mkTrack); check sheet = `bash 02-videos/insta-daily/sheet.sh InstaRNNN <out.jpg> <sec> <sec> …` (one 0.4-scale preview render, much faster than stills). Dry-run prints "failed" for unpublished items – that is normal.
 - Folder: `02-videos/insta-rNNN-<slug>/` with `script.py` (list `R` of `(id, who, text)`, sources on top, ≤ ~650 chars) and
   `build_audio.py` (copy r001's, change SLUG/cues/music). Voices = offline Kokoro: Finn `am_echo` ×1.08 pitched +22 % (owner pick),
   Ruth `af_heart` 0.95, Tyler `am_adam` 1.1, Swipe `bm_george` 1.0. Never ElevenLabs.

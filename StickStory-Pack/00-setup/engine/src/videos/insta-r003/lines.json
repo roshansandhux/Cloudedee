@@ -1,0 +1,61 @@
+{
+"duration": 36.08,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.3,
+"t2": 4.076,
+"text": "This hoodie is two hundred dollars. Or, four easy payments of fifty!"
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 4.336,
+"t2": 7.114,
+"text": "Fifty? Easy! I'll take it. And the shoes. And the headphones."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 7.374,
+"t2": 11.282,
+"text": "Here's the catch. Buy now, pay later splits the price. It doesn't make it cheaper."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.542,
+"t2": 16.137,
+"text": "Miss a payment and some apps charge a late fee. Longer plans can charge interest too."
+},
+{
+"id": "t02",
+"who": "tyler",
+"t": 16.397,
+"t2": 19.137,
+"text": "Wait. Hoodie, shoes, headphones, and that game from last week..."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 19.397,
+"t2": 23.068,
+"text": "That's four different payments every two weeks. That's how people lose track."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 23.328,
+"t2": 27.153,
+"text": "The rule: if you can't afford it today, splitting it into four won't change that."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 27.913,
+"t2": 33.419,
+"text": "Send this to a friend who loves pay later, and follow Finnomics! Not financial advice. I'm fourteen."
+}
+]
+}
