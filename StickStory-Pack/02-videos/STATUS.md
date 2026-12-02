@@ -50,3 +50,11 @@ Simple search titles (owner asked for titles people actually search):
 7. Would a 3-Day Work Week Make You Poorer? · 8. Why Iran's Money Is Almost Worthless · 9. Why Saving Accounts Pay More Than Ever (or not) · 10. Is a Recession Coming in 2027?
 - Owner picked 1 (gold) + "lower background music" → fin14-gold built end-to-end (10:10, 2 Shorts, 3 thumbs, music −12 dB).
 - **Current stage: fin14 delivered. Next: new topic on request.**
+
+## Next topics (2026-12-02 evening, YouTube + news check)
+- BIG NEWS: Warren Buffett died Dec 1 2026 at 96 (CNBC, CBC, Berkshire) – CNBC "Warren Buffett dead at 96" trending on YouTube.
+1. How Warren Buffett Turned $114 Into $150 Billion (tribute + lessons) · 2. Warren Buffett's Last Warning: "The Market Is a Casino"
+3. Why Nobody Is Buying Houses Right Now · 4. Why Bitcoin Lost Half Its Value · 5. What Is "Moneymaxxing"? (Gen Z)
+6. Why Hollywood Is Down to 4 Studios ($111B deal) · 7. Would a 3-Day Work Week Make You Poorer? · 8. Why Iran's Money Is Almost Worthless
+9. Is Your Savings Account Beating Inflation? · 10. Is a Recession Coming in 2027?
+- **Current stage: waiting for the owner's pick.**
