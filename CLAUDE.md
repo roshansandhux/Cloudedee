@@ -96,6 +96,8 @@ Claude is writer, director, animator, editor and sound designer.
 | `thermo` | Thermo – the Fed's thermostat, turns rates up to cool inflation (fin07) | round wall thermostat, needle dial face, legs, THE FED badge (`Thermo` in fin07/kit, not a rig) | offline Kokoro am_onyx | `kokoro:am_onyx` |
 | `jingles` | Jingles – North Pole accounting elf (fin09) | rig2 green jacket, ginger side hair, rect glasses, elf hat | offline Kokoro am_puck | `kokoro:am_puck` |
 | `bubbles` | Bubbles – the AI bubble (fin11) | iridescent soap bubble, "AI" on belly, big eyes (`Bubbles` in fin11 kit, not a rig) | offline Kokoro bm_fable ×1.12 +8% | `kokoro:bm_fable` |
+| `ray` | Ray Rocket – FICTIONAL NFL rookie #00 (fin12) | rig2 gold jersey, bald, gold earring (`RAY` in fin12 kit) | offline Kokoro am_fenrir ×1.04 | `kokoro:am_fenrir` |
+| `promise` | Mr. Promise – FICTIONAL shady adviser (fin12) | white suit, sunglasses, slick swoop, mustache (`PROMISE` in fin12 kit) | offline Kokoro am_eric | `kokoro:am_eric` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -272,6 +274,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Looks: Finn orange hoodie + teal tee; Tyler lemon-yellow (lemonade stand where people buy "1% of the stand" for $1,000); Ruth plum. Gigi the GPU + Mr. Swipe (IOU vault, "off the books = my favorite place") return.
 - Thumbnail caricature component `styles/stickstory/caricature.tsx` (detailed big head; styles swept/spiky/bald) – use for all PaperBillions-style thumbnails. Music: dark_news (main), tech_pulse (s1), epic_tension (s2).
 - Locations: data-center skyline (open), studio, sunny lemonade street, money-hose night, contract room, money-circle + pizza kitchen, seesaw room, IOU vault, 100 light bulbs, red trading floor, 2000 dot-com office, balance scale, Ruth's fridge, sunset hill. Moth "diversified": two crumbs.
+
+### fin12 – "Why 1 in 6 NFL Players Go Bankrupt After Making Millions" (10:17, PaperBillions format, no captions) + Shorts fin12s1 (78% myth), fin12s2 ($885K paycheck)
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin12-athletes-broke. **No real athletes** – fictional rookie **Ray Rocket** (#00, gold jersey, Kokoro am_fenrir ×1.04: "boat for the boat", "five-year contract wearing a fake mustache", "boring is the new flex") and fictional shady adviser **Mr. Promise** (white suit, sunglasses, Kokoro am_eric: "guaranteed! zero risk! don't read that part").
+- Myth-busting: SI 2009 "78%" vs NBER 15.7% bankruptcy by year 12. Ruth: "money doesn't make you good with money, habits do", giving budget ("love with a limit"), "pools don't have feelings". Tyler: 9 streaming services. Moth got a signed mini jersey.
+- Looks: Finn blue hoodie + gold print; Tyler grey; Ruth pink-red. Locations: night stadium + vortex, blue studio, magazine desk → court-record archive, locker room, career-clock scoreboard, mansion with two pools, front-door cousin queue, Mr. Promise's purple office, inside Ray's brain, sunny practice field, Scoop Shack ice-cream window, sunset stadium.
+- Music: epic_tension (main), lofi_chill (s1), curious_explainer (s2).
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
