@@ -10,3 +10,4 @@ deliverables/
 StickStory-Pack/00-setup/engine/public/*/*mix.wav
 StickStory-Pack/00-setup/engine/public/*/*vo.wav
 __pycache__/
+.claude/settings.local.json
