@@ -66,3 +66,13 @@ export const Thumb3: React.FC = () => <AbsoluteFill style={{background: 'radial-
   <TopText parts={[['WHO', 'w'], ['PAYS?', 'box']]} size={180} />
   <Badge />
 </AbsoluteFill>;
+
+// ---------- AI-art version (owner-supplied image, 2026-12-02): owner's AI background + our title, badge and Finn drawn in code ----------
+import {Img, staticFile} from 'remotion';
+export const ThumbAI3: React.FC = () => <AbsoluteFill style={{background: '#000'}}>
+  <Img src={staticFile('fin11-ai-bubble/ai_thumb3.jpg')} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover'}} />
+  <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 26%)'}} />
+  <svg width={1920} height={1080} style={{position: 'absolute'}}><FinnC e="shock" rim={GOLD} id="dfa3" /></svg>
+  <TopText parts={[['WHO', 'w'], ['PAYS?', 'box']]} size={180} />
+  <Badge />
+</AbsoluteFill>;
