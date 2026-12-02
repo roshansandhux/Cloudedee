@@ -99,6 +99,8 @@ Claude is writer, director, animator, editor and sound designer.
 | `bubbles` | Bubbles – the AI bubble (fin11) | iridescent soap bubble, "AI" on belly, big eyes (`Bubbles` in fin11 kit, not a rig) | offline Kokoro bm_fable ×1.12 +8% | `kokoro:bm_fable` |
 | `ray` | Ray Rocket – FICTIONAL NFL rookie #00 (fin12) | rig2 gold jersey, bald, gold earring (`RAY` in fin12 kit) | offline Kokoro am_fenrir ×1.04 | `kokoro:am_fenrir` |
 | `promise` | Mr. Promise – FICTIONAL shady adviser (fin12) | white suit, sunglasses, slick swoop, mustache (`PROMISE` in fin12 kit) | offline Kokoro am_eric | `kokoro:am_eric` |
+| `tag` | Tag – the tariff tag, smug talking price tag (fin13) | cardboard price tag with face, string loop, % on belly (`TagGuy` in fin13 kit, not a rig) | offline Kokoro bm_lewis ×1.08 +12% | `kokoro:bm_lewis` |
+| `carla` | Officer Carla – FICTIONAL US Customs officer (fin13) | rig2 navy uniform, dark bob, peaked cap (`CARLA` + `capHat` in fin13 kit) | offline Kokoro af_sarah | `kokoro:af_sarah` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -281,6 +283,14 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Myth-busting: SI 2009 "78%" vs NBER 15.7% bankruptcy by year 12. Ruth: "money doesn't make you good with money, habits do", giving budget ("love with a limit"), "pools don't have feelings". Tyler: 9 streaming services. Moth got a signed mini jersey.
 - Looks: Finn blue hoodie + gold print; Tyler grey; Ruth pink-red. Locations: night stadium + vortex, blue studio, magazine desk → court-record archive, locker room, career-clock scoreboard, mansion with two pools, front-door cousin queue, Mr. Promise's purple office, inside Ray's brain, sunny practice field, Scoop Shack ice-cream window, sunset stadium.
 - Music: epic_tension (main), lofi_chill (s1), curious_explainer (s2).
+
+### fin13 – "Who Really Pays for Tariffs?" (10:20, StickStory documentary format, no captions) + Shorts fin13s1 (dryer mystery), fin13s2 (refund twist)
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin13-tariffs (script/voices/mix in StickStory-Pack/02-videos/fin13-tariffs). Owner said "dont ask just make" → built all stages in one go.
+- New characters: **Tag** (tariff tag: "nothing personal", "I'm just a sticker", changed outfit to 12.5%, leaves on a pineapple) and **Officer Carla** (US Customs: "no duty, no toys", "my desk did not get any smaller", charged the moth a tariff, paid in dust).
+- Tyler opened **Tyler's Toy Shack** (imports 5,000 toy robots, $2 tariff each = $10,000; got the court refund, held a thank-you sale, now buys from a local toy maker). Ruth: knitted "sock with buttons" robot, "tariffs are like medicine". Swipe: "put it on the card".
+- Facts: NY Fed ~90% burden on US firms+consumers; 2.6% → 13% avg tariff 2025; ~16% effective (Yale); $195B FY25 / $173B FY26; SCOTUS 6-3 Feb 20 2026 (IEEPA), refunds to importers; Sec.122 10% Feb–Jul 24 → Sec.301 10/12.5% ~60 countries; washers/dryers +12% (2018); Smoot-Hawley 1930; ~$570/household 2026.
+- Looks: Finn red-orange track jacket + cream tee; Tyler purple; Ruth mustard. Locations: night container port, ember studio, customs gate, Pacific map, options stage, NY Fed green room, appliance store 2018, sepia 1930 harbour, purple gauge stage, checkout lane, courthouse steps, balance-scale room, kitchen table, sunset toy-shop street.
+- Thumbnails: words-behind-head (owner reference ZJhPjeZxL_I style, "WHO PAYS? / TARIFFS = YOU?"), PaperBillions "YOU PAY" + giant tag, split screen "THEM? / YOU?". Music: curious_explainer (main), tech_pulse (s1), lofi_chill (s2).
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

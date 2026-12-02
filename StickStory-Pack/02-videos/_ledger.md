@@ -21,3 +21,9 @@ ai-trillion-day | 11 | blue stage | AI bubble + balance scale | tags on each sid
 ai-trillion-day | 12 | dashboard | 4 warning lights | lights on per point | static | - | -
 ai-trillion-day | 13 | dark stage | jenga tower + receipt | block pull, WHO PAYS stamp, subscribe | static | - | -
 Topics already made: RAM prices 2026 (sample only) · The Day AI Lost $2.5 Trillion (Nov 2026 AI selloff)
+fin13-tariffs | 1 | night container port (cranes, ship PACIFIC STAR) | Finn left + talking tag + Tyler | stickers slap onto containers, top text WHO PAYS? | push to tag → back | Finn red track jacket, Tyler purple, Tag (new) | -
+fin13-tariffs | 2-4 | customs gate · Pacific map · options stage · green study room | booth + characters / map route / 3 option cards / pie + bars | $10×20% maths card, ship moves on route, 90% pie, 94→86% bars | glides to speakers | Officer Carla (new) | map: route; pie; bars
+fin13-tariffs | 5-6 | appliance store 2018 · sepia 1930 harbour | washer+dryer price tags · newspaper + boomerangs + bars | +12% counters, "made in USA" tag, imports −40% | glides | Ruth mustard | 2 bars
+fin13-tariffs | 7-9 | purple gauge stage · checkout lane · courthouse steps | gauge + money tower · receipt + bar + shrinking boxes · 6–3 + flying refund check | 16% gauge, $195B tower, ½–⅔ bar, refund → importer, $173B | glides | Swipe, Tag 12.5% | gauge, stacked money, bar
+fin13-tariffs | 10-12 | balance-scale room · kitchen table · sunset toy-shop street | FOR/AGAINST scale · $570 + 5 rules · shop | scale tips with labels, rule cards pop | static/glides | moth pays in dust | balance scale
+Topics already made: … · Who Really Pays for Tariffs? (fin13)

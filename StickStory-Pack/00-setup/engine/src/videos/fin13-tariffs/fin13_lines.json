@@ -1,0 +1,663 @@
+{
+"duration": 619.98,
+"lines": [
+{
+"id": "f401",
+"who": "finn",
+"t": 0.4,
+"t2": 7.521,
+"text": "Every time a new tariff starts, someone pays for it. Some people say other countries pay. Economists say it's mostly you. So who's right?"
+},
+{
+"id": "x401",
+"who": "tag",
+"t": 7.721,
+"t2": 16.325,
+"text": "Hello! I'm Tag, the tariff tag. I stick myself on things from other countries. And then? Things get a little more expensive. Nothing personal."
+},
+{
+"id": "f402",
+"who": "finn",
+"t": 16.525,
+"t2": 26.126,
+"text": "In twenty twenty five, the average tariff on things coming into America jumped from about two point six percent to about thirteen percent. Billions of dollars, every single month."
+},
+{
+"id": "t401",
+"who": "tyler",
+"t": 26.326,
+"t2": 30.284,
+"text": "Bro, I just opened a toy shop. Please tell me this has nothing to do with toys."
+},
+{
+"id": "f403",
+"who": "finn",
+"t": 30.484,
+"t2": 36.976,
+"text": "Tyler, it has everything to do with toys. Today, we follow one toy, one dollar at a time, and find out who really pays."
+},
+{
+"id": "x402",
+"who": "tag",
+"t": 37.176,
+"t2": 39.701,
+"text": "Spoiler. It's not me. I'm just a sticker."
+},
+{
+"id": "f404",
+"who": "finn",
+"t": 41.301,
+"t2": 49.369,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. My moth piggy bank imports nothing. Except dust."
+},
+{
+"id": "f405",
+"who": "finn",
+"t": 49.569,
+"t2": 59.452,
+"text": "Today: what a tariff actually is, the journey of one toy, the mystery of the washing machines, a famous mistake from nineteen thirty, the big Supreme Court twist, and what it all means for your wallet."
+},
+{
+"id": "f406",
+"who": "finn",
+"t": 60.452,
+"t2": 67.107,
+"text": "Chapter one: what is a tariff? A tariff is a tax on imports. That means things made in another country and brought into this one."
+},
+{
+"id": "f407",
+"who": "finn",
+"t": 67.307,
+"t2": 75.339,
+"text": "And here's the part most people miss. The foreign country doesn't send a check. The company bringing the goods in pays the tariff, right at the border, to US Customs."
+},
+{
+"id": "c401",
+"who": "carla",
+"t": 75.539,
+"t2": 82.891,
+"text": "Officer Carla, US Customs. When a container arrives, the importer owes the duty. No duty, no toys. That's the rule."
+},
+{
+"id": "t402",
+"who": "tyler",
+"t": 83.091,
+"t2": 86.517,
+"text": "Wait. The importer. That's me! I'm the importer! I owe the robot tax?"
+},
+{
+"id": "f408",
+"who": "finn",
+"t": 86.717,
+"t2": 95.205,
+"text": "Yep. Let's say Tyler buys a toy robot from a factory overseas for ten dollars. With a twenty percent tariff, Tyler pays two dollars at the border. Per robot."
+},
+{
+"id": "t403",
+"who": "tyler",
+"t": 95.405,
+"t2": 100.111,
+"text": "I ordered five thousand robots! That's ten thousand dollars before I sell a single one!"
+},
+{
+"id": "c402",
+"who": "carla",
+"t": 100.311,
+"t2": 104.947,
+"text": "Payment's due, sir. We take checks, wire transfers, and absolutely no robots."
+},
+{
+"id": "f409",
+"who": "finn",
+"t": 105.147,
+"t2": 111.516,
+"text": "So who actually wrote the check? Tyler. But the real question is who pays in the end. Because Tyler has three options."
+},
+{
+"id": "f410",
+"who": "finn",
+"t": 112.516,
+"t2": 121.182,
+"text": "Chapter two: the journey of one toy. Our robot starts in a factory far away, rides a giant ship across the Pacific, and lands at a busy port in Los Angeles."
+},
+{
+"id": "x403",
+"who": "tag",
+"t": 121.382,
+"t2": 125.36,
+"text": "And that's where I jump on! Like a surprise passenger. With a bill."
+},
+{
+"id": "f411",
+"who": "finn",
+"t": 125.56,
+"t2": 131.638,
+"text": "Now, someone has to eat that two dollars. Option one: the factory cuts its price, to keep Tyler as a customer."
+},
+{
+"id": "f412",
+"who": "finn",
+"t": 131.838,
+"t2": 139.283,
+"text": "Option two: Tyler eats it himself, and makes less profit on every robot. Option three: Tyler raises the price, and the shopper pays."
+},
+{
+"id": "r401",
+"who": "ruth",
+"t": 139.483,
+"t2": 145.126,
+"text": "Option four: Grandma doesn't buy the robot. She knits one. It's called a sock with buttons."
+},
+{
+"id": "f413",
+"who": "finn",
+"t": 145.326,
+"t2": 152.256,
+"text": "So what really happened with the twenty twenty five tariffs? Economists at the Federal Reserve Bank of New York checked the import data."
+},
+{
+"id": "f414",
+"who": "finn",
+"t": 152.456,
+"t2": 160.848,
+"text": "They found that about ninety percent of the cost landed on American companies and American shoppers. Foreign factories only cut their prices a tiny bit."
+},
+{
+"id": "t404",
+"who": "tyler",
+"t": 161.048,
+"t2": 164.06,
+"text": "Ninety percent? So the factory said: not my problem, bro?"
+},
+{
+"id": "f415",
+"who": "finn",
+"t": 164.26,
+"t2": 172.482,
+"text": "Pretty much. Over the year, the share paid by Americans moved from about ninety four percent to about eighty six. Still, the big majority stayed at home."
+},
+{
+"id": "x404",
+"who": "tag",
+"t": 172.682,
+"t2": 176.097,
+"text": "I told you. I don't travel well. I stay right here with you."
+},
+{
+"id": "f416",
+"who": "finn",
+"t": 177.097,
+"t2": 183.489,
+"text": "Chapter three: the mystery of the washing machines. In twenty eighteen, America put tariffs on imported washing machines."
+},
+{
+"id": "f417",
+"who": "finn",
+"t": 183.689,
+"t2": 189.798,
+"text": "Economists studied the prices. Washing machines got about twelve percent more expensive. That part makes sense."
+},
+{
+"id": "f418",
+"who": "finn",
+"t": 189.998,
+"t2": 196.451,
+"text": "But here's the weird part. Clothes dryers also got about twelve percent more expensive. And dryers didn't even have a tariff."
+},
+{
+"id": "r402",
+"who": "ruth",
+"t": 196.651,
+"t2": 204.459,
+"text": "Of course. Nobody buys a washer without a dryer. They're a couple. You tax one, the other one gets expensive out of sympathy."
+},
+{
+"id": "f419",
+"who": "finn",
+"t": 204.66,
+"t2": 214.703,
+"text": "Exactly. Stores sell them as a pair, so they raised both prices together. And companies that made washers at home raised their prices too, because the competition just got more expensive."
+},
+{
+"id": "t405",
+"who": "tyler",
+"t": 214.903,
+"t2": 218.204,
+"text": "Wait, so even stuff that's made here can get pricier? That's sneaky."
+},
+{
+"id": "f420",
+"who": "finn",
+"t": 218.404,
+"t2": 226.168,
+"text": "That's the hidden cost. A tariff can push up prices on things that never crossed a border. The study found shoppers paid more than the full tariff. Ouch."
+},
+{
+"id": "x405",
+"who": "tag",
+"t": 226.368,
+"t2": 230.974,
+"text": "I'm basically a celebrity. I don't even have to be there, and prices still go up."
+},
+{
+"id": "f421",
+"who": "finn",
+"t": 231.974,
+"t2": 238.629,
+"text": "Chapter four: the famous mistake. Let's go back to nineteen thirty. America passed a law called the Smoot Hawley Tariff Act."
+},
+{
+"id": "f422",
+"who": "finn",
+"t": 238.829,
+"t2": 246.023,
+"text": "It raised tariffs on more than twenty thousand kinds of goods. The goal was to protect American farms and factories during hard times."
+},
+{
+"id": "f423",
+"who": "finn",
+"t": 246.223,
+"t2": 253.896,
+"text": "But other countries got angry, and many put tariffs right back on American products. Farmers and factories suddenly had fewer customers abroad."
+},
+{
+"id": "r403",
+"who": "ruth",
+"t": 254.096,
+"t2": 261.076,
+"text": "My grandma used to say: if you throw a rock at your neighbor's window, don't be surprised when your own glass starts breaking."
+},
+{
+"id": "f424",
+"who": "finn",
+"t": 261.276,
+"t2": 270.862,
+"text": "In two years, America's imports fell by more than forty percent. To be fair, the Great Depression was the biggest reason. But most economists agree the tariff war made things worse."
+},
+{
+"id": "t406",
+"who": "tyler",
+"t": 271.062,
+"t2": 274.903,
+"text": "So tariffs are like a food fight. Everybody gets messy, and nobody eats."
+},
+{
+"id": "f425",
+"who": "finn",
+"t": 275.103,
+"t2": 281.854,
+"text": "That's actually not a bad way to say it. And it's why, after World War Two, countries spent decades bringing tariffs back down."
+},
+{
+"id": "f426",
+"who": "finn",
+"t": 282.854,
+"t2": 290.263,
+"text": "Chapter five: the big tariff year. Fast forward to twenty twenty five. America raised tariffs on goods from many countries, very quickly."
+},
+{
+"id": "f427",
+"who": "finn",
+"t": 290.463,
+"t2": 298.707,
+"text": "The tax people actually face on imported goods climbed to around sixteen percent. That's the highest since the nineteen thirties, according to the Yale Budget Lab."
+},
+{
+"id": "f428",
+"who": "finn",
+"t": 298.907,
+"t2": 305.268,
+"text": "And the government collected a record amount. Around one hundred ninety five billion dollars from tariffs in one fiscal year."
+},
+{
+"id": "x406",
+"who": "tag",
+"t": 305.468,
+"t2": 309.388,
+"text": "A record year for me! I would like a trophy. Shaped like a sticker."
+},
+{
+"id": "s401",
+"who": "swipe",
+"t": 309.588,
+"t2": 316.445,
+"text": "Mister Swipe here! Prices going up? Don't worry about it. Just put it on the card. Future you can figure it out!"
+},
+{
+"id": "r404",
+"who": "ruth",
+"t": 316.645,
+"t2": 320.507,
+"text": "Future you has enough problems, Mister Swipe. Don't send him your bills too."
+},
+{
+"id": "f429",
+"who": "finn",
+"t": 320.707,
+"t2": 328.083,
+"text": "Remember, all that money was paid by importers like Tyler. And as we saw, most of it ends up coming from American companies and families."
+},
+{
+"id": "t407",
+"who": "tyler",
+"t": 328.283,
+"t2": 333.308,
+"text": "So when the news says the government collected billions, part of those billions came out of my toy shop?"
+},
+{
+"id": "f430",
+"who": "finn",
+"t": 333.508,
+"t2": 338.002,
+"text": "Part of them, yes. And part of them came out of the pockets of the people buying your robots."
+},
+{
+"id": "f431",
+"who": "finn",
+"t": 339.002,
+"t2": 347.025,
+"text": "Chapter six: how a tariff sneaks onto your receipt. Most companies don't raise prices the very next day. They wait, they think, they check what everyone else does."
+},
+{
+"id": "f432",
+"who": "finn",
+"t": 347.225,
+"t2": 355.161,
+"text": "Studies differ, but roughly half to two thirds of the tariff cost seems to show up in the prices shoppers pay. Businesses eat the rest out of their profits."
+},
+{
+"id": "t408",
+"who": "tyler",
+"t": 355.361,
+"t2": 359.601,
+"text": "So I'm stuck in the middle. If I raise prices, kids are sad. If I don't, I'm sad."
+},
+{
+"id": "r405",
+"who": "ruth",
+"t": 359.801,
+"t2": 364.974,
+"text": "Welcome to business, sweetie. Everyone in the middle gets squeezed. That's why it's called the middle."
+},
+{
+"id": "f433",
+"who": "finn",
+"t": 365.174,
+"t2": 372.421,
+"text": "And companies get creative. Smaller boxes. Fewer extras. Cheaper materials. Or they buy from a different country with lower tariffs."
+},
+{
+"id": "x407",
+"who": "tag",
+"t": 372.621,
+"t2": 377.931,
+"text": "Some factories move to a new country to avoid me. Rude. I take it very personally."
+},
+{
+"id": "f434",
+"who": "finn",
+"t": 378.131,
+"t2": 384.729,
+"text": "Moving production costs money too, and it takes years. So in the short run, someone still pays. Usually a little bit of everyone."
+},
+{
+"id": "c403",
+"who": "carla",
+"t": 384.929,
+"t2": 392.04,
+"text": "And some people try to cheat by lying about where things come from. That's called smuggling. We catch a lot of it. Please don't do it."
+},
+{
+"id": "f435",
+"who": "finn",
+"t": 393.04,
+"t2": 399.417,
+"text": "Chapter seven: the big twist. In February twenty twenty six, the biggest of those tariffs went all the way to the Supreme Court."
+},
+{
+"id": "f436",
+"who": "finn",
+"t": 399.617,
+"t2": 408.384,
+"text": "On February twentieth, the court ruled six to three that the emergency law used for many of the twenty twenty five tariffs did not allow the president to set tariffs."
+},
+{
+"id": "t409",
+"who": "tyler",
+"t": 408.584,
+"t2": 412.246,
+"text": "Wait, so the tariffs were illegal? So I get my ten thousand dollars back?"
+},
+{
+"id": "f437",
+"who": "finn",
+"t": 412.446,
+"t2": 421.042,
+"text": "Courts ordered refunds, with interest. And here's the twist. Refunds go to the importer, the company that paid at the border. Not to the shoppers who paid higher prices."
+},
+{
+"id": "t410",
+"who": "tyler",
+"t": 421.242,
+"t2": 424.991,
+"text": "So I get a refund, but the kid who paid extra for a robot gets nothing?"
+},
+{
+"id": "r406",
+"who": "ruth",
+"t": 425.191,
+"t2": 429.716,
+"text": "Well, Tyler, you could always lower your prices to say thank you. Just a thought."
+},
+{
+"id": "t411",
+"who": "tyler",
+"t": 429.916,
+"t2": 433.086,
+"text": "I'll think about it. Okay, I thought about it. Robots are on sale."
+},
+{
+"id": "f438",
+"who": "finn",
+"t": 433.286,
+"t2": 441.83,
+"text": "Billions of dollars have been refunded so far. That's one reason tariff money in fiscal twenty twenty six fell to about one hundred seventy three billion dollars."
+},
+{
+"id": "x408",
+"who": "tag",
+"t": 442.03,
+"t2": 445.668,
+"text": "Did I leave? Oh, no, no, no. I just changed my outfit."
+},
+{
+"id": "f439",
+"who": "finn",
+"t": 445.868,
+"t2": 456.325,
+"text": "Right. Other laws can still be used for tariffs. A ten percent tariff came in for five months, and since July, new tariffs of ten or twelve and a half percent apply to imports from around sixty countries."
+},
+{
+"id": "c404",
+"who": "carla",
+"t": 456.525,
+"t2": 460.63,
+"text": "New rules, same paperwork. Trust me, my desk did not get any smaller."
+},
+{
+"id": "f440",
+"who": "finn",
+"t": 461.63,
+"t2": 466.558,
+"text": "Chapter eight: so why have tariffs at all? To be fair, there are real reasons people support them."
+},
+{
+"id": "f441",
+"who": "finn",
+"t": 466.758,
+"t2": 475.701,
+"text": "Supporters say tariffs can protect important industries, like steel or medicine, so a country doesn't depend too much on others. They can bring some factory jobs home."
+},
+{
+"id": "f442",
+"who": "finn",
+"t": 475.901,
+"t2": 482.486,
+"text": "They can also be used as a bargaining chip in trade talks. And they raise money for the government, without a new tax on paychecks."
+},
+{
+"id": "f443",
+"who": "finn",
+"t": 482.686,
+"t2": 490.426,
+"text": "Critics say the costs are high. Higher prices for families, other countries hitting back, and businesses that can't plan because the rules keep changing."
+},
+{
+"id": "r407",
+"who": "ruth",
+"t": 490.626,
+"t2": 496.095,
+"text": "So it's like medicine. A little might help in the right spot. Too much, and you feel worse than before."
+},
+{
+"id": "t412",
+"who": "tyler",
+"t": 496.295,
+"t2": 500.452,
+"text": "I just want to know what my robots will cost next month, bro. That's all I'm asking."
+},
+{
+"id": "f444",
+"who": "finn",
+"t": 500.652,
+"t2": 507.495,
+"text": "And that's a real cost too. When rules change fast, businesses wait instead of hiring or building. Uncertainty is expensive."
+},
+{
+"id": "f445",
+"who": "finn",
+"t": 507.695,
+"t2": 516.339,
+"text": "Economists still argue about the perfect amount. But they mostly agree on one thing: a tariff is a tax, and taxes are mostly paid by the people inside the country."
+},
+{
+"id": "f446",
+"who": "finn",
+"t": 517.339,
+"t2": 526.464,
+"text": "Chapter nine: what does this mean for you? Researchers at Yale estimated the average household pays about five hundred seventy dollars extra in twenty twenty six because of tariffs."
+},
+{
+"id": "t413",
+"who": "tyler",
+"t": 526.664,
+"t2": 531.309,
+"text": "Five hundred seventy dollars? That's like a hundred and fourteen robots. At the new sale price."
+},
+{
+"id": "f447",
+"who": "finn",
+"t": 531.509,
+"t2": 537.867,
+"text": "It's not a bill you get in the mail. It hides in small price bumps on things like electronics, furniture, toys and clothes."
+},
+{
+"id": "r408",
+"who": "ruth",
+"t": 538.067,
+"t2": 544.275,
+"text": "Rule one: compare prices before you buy. Same thing, different store, sometimes a very different number."
+},
+{
+"id": "f448",
+"who": "finn",
+"t": 544.475,
+"t2": 551.219,
+"text": "Rule two: don't panic buy. When people hear tariffs are coming, they rush to stock up, and they often spend more than they would have saved."
+},
+{
+"id": "t414",
+"who": "tyler",
+"t": 551.419,
+"t2": 556.455,
+"text": "Rule three: used stuff is awesome. A used bike doesn't care about tariffs. It already got here."
+},
+{
+"id": "f449",
+"who": "finn",
+"t": 556.655,
+"t2": 563.62,
+"text": "Rule four: keep an emergency fund. When prices bounce around, a little cushion means you don't need a credit card for surprises."
+},
+{
+"id": "s402",
+"who": "swipe",
+"t": 563.82,
+"t2": 568.095,
+"text": "Or! You could use a credit card for surprises! I love surprises!"
+},
+{
+"id": "r409",
+"who": "ruth",
+"t": 568.295,
+"t2": 573.108,
+"text": "Mister Swipe, at your interest rates, the only surprise is how much it costs later."
+},
+{
+"id": "f450",
+"who": "finn",
+"t": 573.308,
+"t2": 579.676,
+"text": "And rule five: stay curious. When someone says, someone else will pay, ask the Finnomics question. Who actually writes the check?"
+},
+{
+"id": "t415",
+"who": "tyler",
+"t": 580.676,
+"t2": 586.884,
+"text": "Okay. I got my refund, I lowered my prices, and I'm buying some robots from a toy maker right here in town."
+},
+{
+"id": "x409",
+"who": "tag",
+"t": 587.084,
+"t2": 590.637,
+"text": "Fine. I'll go stick myself on something else. Maybe a pineapple."
+},
+{
+"id": "f451",
+"who": "finn",
+"t": 590.837,
+"t2": 597.819,
+"text": "So, who really pays for tariffs? The importer writes the check. But most of the cost ends up with businesses and families like yours."
+},
+{
+"id": "r410",
+"who": "ruth",
+"t": 598.019,
+"t2": 603.33,
+"text": "And that's why smart shoppers ask questions. Not because they're grumpy. Because they're paying."
+},
+{
+"id": "f452",
+"who": "finn",
+"t": 603.53,
+"t2": 608.907,
+"text": "And my moth? He tried to import a crumb from overseas. Carla charged him a tariff. He paid in dust."
+},
+{
+"id": "c405",
+"who": "carla",
+"t": 609.107,
+"t2": 612.241,
+"text": "Duty paid in full. Welcome to America, little guy."
+},
+{
+"id": "f453",
+"who": "finn",
+"t": 612.441,
+"t2": 618.579,
+"text": "If this helped you understand where your money really goes, hit like and subscribe to Finnomics. See you in the next one."
+}
+]
+}

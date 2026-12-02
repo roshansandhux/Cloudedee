@@ -41,4 +41,5 @@ Simple search titles (owner asked for titles people actually search):
 - Excluded (already made): credit cards, getting rich, inflation, car payments, Black Friday, Fed rates, Nvidia, Christmas spending, AI bubble, athletes broke.
 
 ## Stage 3 – Research: topic 7 "Who Really Pays for Tariffs?" (slug fin13-tariffs) → 02-videos/fin13-tariffs/research.md
-- **Current stage: Stage 3 done – waiting for "next" (Stage 4 Length).**
+- Owner: "dont ask just make" → Stages 4–9 done in one go: 10:20 video (Finn host, offline voices), 2 Shorts (52 s, 54 s), 3 thumbnails, youtube.md.
+- **Current stage: Stage 9 done → delivered (deliverables/fin13). Stage 10 revisions on request.**

@@ -1,0 +1,75 @@
+{
+"duration": 54.08,
+"lines": [
+{
+"id": "f4b1",
+"who": "finn",
+"t": 0.3,
+"t2": 7.398,
+"text": "Who pays a tariff? Not the other country. The importer pays it at the border. Then most of the cost gets passed on to businesses and shoppers."
+},
+{
+"id": "t4b1",
+"who": "tyler",
+"t": 7.658,
+"t2": 12.43,
+"text": "I'm the importer! I paid two dollars on every toy robot. Ten thousand dollars total!"
+},
+{
+"id": "f4b2",
+"who": "finn",
+"t": 12.69,
+"t2": 19.848,
+"text": "Then, in February twenty twenty six, the Supreme Court ruled six to three that many of those tariffs weren't allowed under the law that was used."
+},
+{
+"id": "t4b2",
+"who": "tyler",
+"t": 20.108,
+"t2": 21.392,
+"text": "So I get my money back!"
+},
+{
+"id": "f4b3",
+"who": "finn",
+"t": 21.652,
+"t2": 27.676,
+"text": "Courts ordered refunds, with interest. But only to importers. The shoppers who paid higher prices don't get a check."
+},
+{
+"id": "r4b1",
+"who": "ruth",
+"t": 27.936,
+"t2": 31.002,
+"text": "So Tyler, how about a thank you sale for your customers?"
+},
+{
+"id": "t4b3",
+"who": "tyler",
+"t": 31.262,
+"t2": 34.291,
+"text": "Fine. Robots are twenty percent off. Happy now, Grandma?"
+},
+{
+"id": "f4b5",
+"who": "finn",
+"t": 34.551,
+"t2": 41.152,
+"text": "And tariffs aren't gone. Since July, new ones of ten or twelve and a half percent apply to imports from about sixty countries."
+},
+{
+"id": "f4b4",
+"who": "finn",
+"t": 41.412,
+"t2": 45.939,
+"text": "The lesson: whoever writes the check isn't always who pays in the end. Follow the money."
+},
+{
+"id": "cta13",
+"who": "finn",
+"t": 46.699,
+"t2": 51.216,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}
