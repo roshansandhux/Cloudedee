@@ -1,82 +1,89 @@
 {
-"duration": 53.45,
+"duration": 59.68,
 "lines": [
+{
+"id": "h7b0",
+"who": "finn",
+"t": 0.3,
+"t2": 4.43,
+"text": "Everyone says renting is throwing money away. Here's what nobody tells you."
+},
 {
 "id": "f7b1",
 "who": "finn",
-"t": 0.3,
-"t2": 4.278,
-"text": "Renting is throwing money away. You've heard it a million times. But is it true?"
+"t": 4.69,
+"t2": 8.668,
+"text": "You've heard it a million times. But is it actually true?"
 },
 {
 "id": "f7b2",
 "who": "finn",
-"t": 4.538,
-"t2": 10.96,
+"t": 8.928,
+"t2": 15.35,
 "text": "Homeowners throw money away too. Mortgage interest, property tax, insurance, repairs. You never get those back either."
 },
 {
 "id": "t7b1",
 "who": "tyler",
-"t": 11.22,
-"t2": 14.473,
+"t": 15.61,
+"t2": 18.863,
 "text": "So owners are also throwing money away, just with a nicer lawn?"
 },
 {
 "id": "f7b3",
 "who": "finn",
-"t": 14.733,
-"t2": 20.28,
+"t": 19.123,
+"t2": 24.67,
 "text": "Pretty much. In year one of a typical loan at today's rates, most of the payment is interest, not ownership."
 },
 {
 "id": "t7b3",
 "who": "tyler",
-"t": 20.54,
-"t2": 23.407,
+"t": 24.93,
+"t2": 27.797,
 "text": "Wait, so in year one I'm kind of renting the house from the bank?"
 },
 {
 "id": "f7b5",
 "who": "finn",
-"t": 23.667,
-"t2": 27.413,
+"t": 28.057,
+"t2": 31.803,
 "text": "Kind of! Early on, most of each payment is the bank's charge for the loan."
 },
 {
 "id": "r7b1",
 "who": "ruth",
-"t": 27.673,
-"t2": 32.01,
+"t": 32.063,
+"t2": 36.4,
 "text": "The real question is: whose roof costs less, and what do you do with the difference?"
 },
 {
 "id": "f7b4",
 "who": "finn",
-"t": 32.27,
-"t2": 37.855,
+"t": 36.66,
+"t2": 42.245,
 "text": "If renting is cheaper and you invest the difference, renting can win. If you spend it, buying usually wins."
 },
 {
 "id": "t7b2",
 "who": "tyler",
-"t": 38.115,
-"t2": 41.369,
+"t": 42.505,
+"t2": 45.759,
 "text": "So the secret isn't renting or buying. It's my snack drawer."
 },
 {
 "id": "r7b2",
 "who": "ruth",
-"t": 41.629,
-"t2": 45.31,
+"t": 46.019,
+"t2": 49.7,
 "text": "And your snack drawer is not an investment account, Tyler. I checked."
 },
 {
-"id": "cta16",
+"id": "ctx16",
 "who": "finn",
-"t": 46.07,
-"t2": 50.587,
-"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+"t": 50.46,
+"t2": 56.819,
+"text": "Tap the video link just below our video title on your screen to watch the full breakdown, or check our Instagram bio!"
 }
 ]
 }

@@ -1,82 +1,82 @@
 {
-"duration": 55.05,
+"duration": 57.26,
 "lines": [
+{
+"id": "h7a0",
+"who": "finn",
+"t": 0.3,
+"t2": 4.224,
+"text": "Stop! Before you buy a house, look at this one number. It's way bigger than you think."
+},
 {
 "id": "f7a1",
 "who": "finn",
-"t": 0.3,
-"t2": 6.678,
+"t": 4.484,
+"t2": 10.863,
 "text": "You found a four hundred thousand dollar house. The mortgage payment is about two thousand one hundred seventy a month. Easy, right?"
 },
 {
 "id": "t7a1",
 "who": "tyler",
-"t": 6.938,
-"t2": 9.843,
+"t": 11.123,
+"t2": 14.028,
 "text": "Easy! I can totally afford two thousand one hundred seventy."
 },
 {
 "id": "f7a2",
 "who": "finn",
-"t": 10.103,
-"t2": 16.458,
+"t": 14.288,
+"t2": 20.642,
 "text": "Wait. Add property tax, about three hundred thirty. Insurance, about two hundred. Repairs, about three hundred thirty."
 },
 {
 "id": "t7a2",
 "who": "tyler",
-"t": 16.718,
-"t2": 19.046,
+"t": 20.902,
+"t2": 23.23,
 "text": "So it's actually over three thousand dollars a month?!"
 },
 {
 "id": "f7a3",
 "who": "finn",
-"t": 19.306,
-"t2": 24.991,
+"t": 23.49,
+"t2": 29.176,
 "text": "About three thousand forty. Plus around ninety two thousand up front for the down payment and closing costs."
 },
 {
 "id": "r7a1",
 "who": "ruth",
-"t": 25.251,
-"t2": 29.591,
+"t": 29.436,
+"t2": 33.776,
 "text": "Always compare rent to the whole cost of owning, sweetie. Not just the mortgage."
 },
 {
 "id": "t7a3",
 "who": "tyler",
-"t": 29.851,
-"t2": 33.581,
+"t": 34.036,
+"t2": 37.766,
 "text": "So the price tag is just the trailer. The monthly cost is the whole movie."
 },
 {
 "id": "r7a2",
 "who": "ruth",
-"t": 33.841,
-"t2": 37.888,
+"t": 38.026,
+"t2": 42.072,
 "text": "And keep an emergency fund, sweetie. Houses love surprise bills."
 },
 {
 "id": "f7a4",
 "who": "finn",
-"t": 38.148,
-"t2": 43.092,
+"t": 42.332,
+"t2": 47.277,
 "text": "That's an example at today's rates. Your numbers will be different. So always do the full math first."
 },
 {
-"id": "t7a4",
-"who": "tyler",
-"t": 43.352,
-"t2": 46.914,
-"text": "Okay. Full math first. Then I'm allowed to fall in love with the kitchen."
-},
-{
-"id": "cta16",
+"id": "ctx16",
 "who": "finn",
-"t": 47.674,
-"t2": 52.191,
-"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+"t": 48.037,
+"t2": 54.395,
+"text": "Tap the video link just below our video title on your screen to watch the full breakdown, or check our Instagram bio!"
 }
 ]
 }

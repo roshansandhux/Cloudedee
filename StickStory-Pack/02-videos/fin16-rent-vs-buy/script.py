@@ -157,6 +157,7 @@ L = [
 ('f779','finn',"If this helped you understand renting and buying, hit like and subscribe to Finnomics. See you in the next one."),
 ]
 S1 = [ # Short 1 – the real monthly cost of a house
+('h7a0','finn',"Stop! Before you buy a house, look at this one number. It's way bigger than you think."),
 ('f7a1','finn',"You found a four hundred thousand dollar house. The mortgage payment is about two thousand one hundred seventy a month. Easy, right?"),
 ('t7a1','tyler',"Easy! I can totally afford two thousand one hundred seventy."),
 ('f7a2','finn',"Wait. Add property tax, about three hundred thirty. Insurance, about two hundred. Repairs, about three hundred thirty."),
@@ -166,11 +167,11 @@ S1 = [ # Short 1 – the real monthly cost of a house
 ('t7a3','tyler',"So the price tag is just the trailer. The monthly cost is the whole movie."),
 ('r7a2','ruth',"And keep an emergency fund, sweetie. Houses love surprise bills."),
 ('f7a4','finn',"That's an example at today's rates. Your numbers will be different. So always do the full math first."),
-('t7a4','tyler',"Okay. Full math first. Then I'm allowed to fall in love with the kitchen."),
-('cta16','finn',"Want the full video? Watch it on YouTube! The link is in the description and in my bio!"),
+('ctx16','finn',"Tap the video link just below our video title on your screen to watch the full breakdown, or check our Instagram bio!"),
 ]
 S2 = [ # Short 2 – is renting throwing money away?
-('f7b1','finn',"Renting is throwing money away. You've heard it a million times. But is it true?"),
+('h7b0','finn',"Everyone says renting is throwing money away. Here's what nobody tells you."),
+('f7b1','finn',"You've heard it a million times. But is it actually true?"),
 ('f7b2','finn',"Homeowners throw money away too. Mortgage interest, property tax, insurance, repairs. You never get those back either."),
 ('t7b1','tyler',"So owners are also throwing money away, just with a nicer lawn?"),
 ('f7b3','finn',"Pretty much. In year one of a typical loan at today's rates, most of the payment is interest, not ownership."),
@@ -180,7 +181,7 @@ S2 = [ # Short 2 – is renting throwing money away?
 ('f7b4','finn',"If renting is cheaper and you invest the difference, renting can win. If you spend it, buying usually wins."),
 ('t7b2','tyler',"So the secret isn't renting or buying. It's my snack drawer."),
 ('r7b2','ruth',"And your snack drawer is not an investment account, Tyler. I checked."),
-('cta16','finn',"Want the full video? Watch it on YouTube! The link is in the description and in my bio!"),
+('ctx16','finn',"Tap the video link just below our video title on your screen to watch the full breakdown, or check our Instagram bio!"),
 ]
 if __name__ == '__main__':
     c = sum(len(x[2]) for x in L); print(len(L), 'lines', c, 'chars', round(c / 17.0 + len(L) * 0.25), 's est', round((c / 17.0 + len(L) * 0.25)*0.93/60,1),'min real?')

@@ -3,7 +3,7 @@ import json, subprocess
 E = '/home/user/Cloudedee/StickStory-Pack/00-setup/engine'; TOOLS = '/home/user/Cloudedee/StickStory-Pack/00-setup/tools'; M = '/home/user/Cloudedee/StickStory-Pack/01-assets/music/'
 D = f'{E}/src/videos/fin16-rent-vs-buy'; P = f'{E}/public/fin16-rent-vs-buy'
 MUSIC_DB = '-12'  # owner 2026-12-02: music a little lower than before (-9)
-def run(name, wav, out, music, extra_fn):
+def run(name, wav, out, music, extra_fn, mdb=None):
     J = json.load(open(f'{D}/{name}_lines.json')); I = {l['id']: l for l in J['lines']}; T = lambda k, fr=0: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * fr, 3)
     W = lambda k, w: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * max(0, I[k]['text'].lower().find(w.lower())) / len(I[k]['text']), 3)
     c = [{'t': 0.0, 'name': 'roomtone', 'gain': -38, 'loop': True}] + [{'t': round(l['t'] + 0.2, 3), 'name': 'pop', 'gain': -27} for i, l in enumerate(J['lines']) if i % 5 == 0]
@@ -11,7 +11,7 @@ def run(name, wav, out, music, extra_fn):
     cues = f'{D}/{name}_cues.json'; json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(cues, 'w'), indent=0)
     pre = f'/tmp/{name}_pre.wav'
     subprocess.run(['python3', f'{TOOLS}/mix_stick.py', cues, f'{P}/{wav}', f'{E}/public/sfx', pre], check=True)
-    subprocess.run(['bash', f'{TOOLS}/add_music.sh', pre, M + music, f'{P}/{out}', MUSIC_DB], check=True); print(name, '->', out)
+    subprocess.run(['bash', f'{TOOLS}/add_music.sh', pre, M + music, f'{P}/{out}', mdb or MUSIC_DB], check=True); print(name, '->', out)
 CH = ['f704', 'f707', 'f713', 'f717', 'f725', 'f731', 'f736', 'f740', 'f745', 'f750', 'f758', 'f764', 'f768', 'f771', 't717']
 def main(T, W, I):
     ex = [{'t': round(T(k) - 0.45, 3), 'name': 'whip', 'gain': -16} for k in CH]
@@ -33,7 +33,7 @@ def main(T, W, I):
     ex += [{'t': T('f778') + 1, 'name': 'sparkle', 'gain': -18}, {'t': T('f779') + 1.2, 'name': 'powerup', 'gain': -18}]
     return ex
 def s1(T, W, I):
-    return [{'t': 0.2, 'name': 'pop', 'gain': -17}] + [{'t': T('f7a2') + d, 'name': 'pop', 'gain': -15} for d in (-0.2, 0.8, 2.8, 4.4)] + [{'t': T('t7a2', 0.2), 'name': 'boom', 'gain': -15}, {'t': T('cta16') - 0.3, 'name': 'whip', 'gain': -16}]
+    return [{'t': 0.1, 'name': 'boom', 'gain': -15}, {'t': 0.2, 'name': 'pop', 'gain': -17}] + [{'t': T('f7a2') + d, 'name': 'pop', 'gain': -15} for d in (-0.2, 0.8, 2.8, 4.4)] + [{'t': T('t7a2', 0.2), 'name': 'boom', 'gain': -15}, {'t': T('ctx16') - 0.3, 'name': 'whip', 'gain': -16}]
 def s2(T, W, I):
-    return [{'t': 0.3, 'name': 'pop', 'gain': -17}] + [{'t': T('f7b2') + d, 'name': 'pop', 'gain': -15} for d in (1.2, 2.2, 3.2, 4.2)] + [{'t': T('t7b1', 0.4), 'name': 'boing', 'gain': -18}, {'t': T('f7b4', 0.4), 'name': 'sparkle', 'gain': -18}, {'t': T('cta16') - 0.3, 'name': 'whip', 'gain': -16}]
-run('fin16', 'vo.wav', 'mix.wav', 'curious_explainer.wav', main); run('fin16s1', 's1_vo.wav', 's1_mix.wav', 'tech_pulse.wav', s1); run('fin16s2', 's2_vo.wav', 's2_mix.wav', 'lofi_chill.wav', s2)
+    return [{'t': 0.1, 'name': 'boom', 'gain': -15}, {'t': 0.3, 'name': 'pop', 'gain': -17}] + [{'t': T('f7b2') + d, 'name': 'pop', 'gain': -15} for d in (1.2, 2.2, 3.2, 4.2)] + [{'t': T('t7b1', 0.4), 'name': 'boing', 'gain': -18}, {'t': T('f7b4', 0.4), 'name': 'sparkle', 'gain': -18}, {'t': T('ctx16') - 0.3, 'name': 'whip', 'gain': -16}]
+run('fin16', 'vo.wav', 'mix.wav', 'curious_explainer.wav', main); run('fin16s1', 's1_vo.wav', 's1_mix.wav', 'tech_pulse.wav', s1, '-15'); run('fin16s2', 's2_vo.wav', 's2_mix.wav', 'lofi_chill.wav', s2, '-15')  # Shorts: music -15 dB (owner 2026-12-02)

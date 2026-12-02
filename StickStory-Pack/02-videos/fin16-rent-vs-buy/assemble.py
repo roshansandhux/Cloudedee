@@ -30,5 +30,5 @@ def build(lines, name, wav, lead=0.4, gap=0.2, cta=None, tail=1.2):
     print(name, round(t, 1), 's =', f'{int(t // 60)}:{t % 60:04.1f}')
 os.makedirs(PUB, exist_ok=True); os.makedirs(OUTD, exist_ok=True)
 build(L, 'fin16', 'vo.wav')
-build(S1, 'fin16s1', 's1_vo.wav', lead=0.3, gap=0.26, cta='cta16', tail=2.6)
-build(S2, 'fin16s2', 's2_vo.wav', lead=0.3, gap=0.26, cta='cta16', tail=2.6)
+build(S1, 'fin16s1', 's1_vo.wav', lead=0.3, gap=0.26, cta='ctx16', tail=2.6)
+build(S2, 'fin16s2', 's2_vo.wav', lead=0.3, gap=0.26, cta='ctx16', tail=2.6)
