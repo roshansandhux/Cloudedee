@@ -23,7 +23,7 @@ def envelope(x, sr, fps=30):
     v = np.clip((v + 46) / 32, 0, 1); out = np.zeros(n); s = 0.0
     for i in range(n): a = 0.65 if v[i] > s else 0.3; s += a * (v[i] - s); out[i] = s
     return [round(float(u), 2) for u in out]
-sr = 48000; lead, gap, tail = 0.3, 0.26, 2.4; out = [np.zeros(int(lead * sr), np.float32)]; t = lead; segs = []
+sr = 48000; lead, gap, tail = 0.1, 0.24, 2.8; out = [np.zeros(int(lead * sr), np.float32)]; t = lead; segs = []
 for lid, who, txt in R:
     if lid == 'cta': out.append(np.zeros(int(0.5 * sr), np.float32)); t += 0.5
     a, _ = sf.read(f'{RAW}/{lid}.wav', dtype='float32'); d = len(a) / sr

@@ -24,6 +24,23 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
   and in the caption when a stat is used ("one survey (Source, year)"). If unsure of a number → use maths/examples instead.
 - Add the 4 items to ledger.json with `status: "queued"` before building. Ids continue: r002, r003… / p002, p003…
 
+## 1b. HOOKS + "link in bio" CTA (owner rule, 2026-12-02) – every Reel AND post
+- **Reel hook = first 2–3 seconds.** Line 1 is a short spoken hook (≤ 12 words) that starts at ~0.1 s (build_audio lead is 0.1 s).
+  Use one of: a shocking specific number ("You're losing $2,628 a year and don't know it"), a "stop doing this" warning,
+  a myth callout ("Your bank is NOT your friend"), a you-question with a curiosity gap, or a bold claim + "here's why".
+  Never open with "Hi / In this video / Today we'll talk about". Get to the point immediately.
+- **On screen from frame 0:** `<Hook text=… t2={T('f01', 1)} />` (insta-kit) – big text already visible on the very first frame
+  (punch-zoom + shake), plus a `boom`/`whoosh` cue at t≈0.05. The first frame doubles as the Reel cover, so it must read as a headline.
+- **Open loop:** within the first 5 s promise a payoff ("…and the fix takes 2 minutes", "number 3 is the sneakiest"); deliver it near the end.
+- **Re-hook at ~50 %:** a twist line or a "but here's the catch" with a new graphic, so people don't swipe away mid-way.
+- **CTA (last line, Finn):** must ask people to check out the channel via the link in bio, e.g. "Want more money tips like this? Check out
+  my channel – the link's in my bio!" (vary the wording daily; keep "channel" + "link in bio"). EndCard now shows a big yellow
+  "🔗 LINK IN BIO ⬆ – more finance videos on my channel" strip – keep it.
+- **Image posts:** the headline is the hook (number / warning / question, not a plain topic label), plus a small
+  "🔗 more finance videos: link in bio" line near the footer.
+- **Captions:** line 1 = the hook (it is what shows before "…more"). Replace the old YouTube line with:
+  `👉 More finance videos on my channel – link in bio 🔗`
+
 ## 2. Reels (×2) – 30–50 s, 1080×1920, StickStory style
 - **Tools (since 2026-12-02):** audio = `python3 02-videos/insta-daily/build_audio.py <video folder> insta-rNNN <music.wav>` (script.py defines `R` and `cues(T, W)`, see insta-r002); shared Reel parts in `src/videos/insta-kit/kit.tsx` (Big, EndCard, usePop, mkTrack); check sheet = `bash 02-videos/insta-daily/sheet.sh InstaRNNN <out.jpg> <sec> <sec> …` (one 0.4-scale preview render, much faster than stills). Dry-run prints "failed" for unpublished items – that is normal.
 - Folder: `02-videos/insta-rNNN-<slug>/` with `script.py` (list `R` of `(id, who, text)`, sources on top, ≤ ~650 chars) and
@@ -56,7 +73,7 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 
 <2–3 sentences: the facts/steps, numbers, source if a stat>
 
-🎬 Full videos on YouTube: link in bio 🔗
+👉 More finance videos on my channel – link in bio 🔗
 ⚠️ Education & entertainment only – not financial advice (Finn is 14).
 #finnomics #<topic> … (10 hashtags total, mix broad + specific)
 ```
