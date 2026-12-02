@@ -1,0 +1,656 @@
+{
+"duration": 603.52,
+"lines": [
+{
+"id": "f601",
+"who": "finn",
+"t": 0.4,
+"t2": 8.813,
+"text": "On December first, twenty twenty six, Warren Buffett died at ninety six. He was one of the greatest investors who ever lived, and one of the richest people on Earth."
+},
+{
+"id": "f602",
+"who": "finn",
+"t": 9.013,
+"t2": 16.131,
+"text": "He left behind a fortune of about one hundred sixty billion dollars. So the question everyone is asking is simple. Who gets all that money?"
+},
+{
+"id": "t601",
+"who": "tyler",
+"t": 16.331,
+"t2": 20.469,
+"text": "Bro, is it me? I've watched like, eleven of his interviews. That's basically family."
+},
+{
+"id": "r601",
+"who": "ruth",
+"t": 20.669,
+"t2": 25.234,
+"text": "Tyler, sweetie, watching a man on television does not make you his grandson."
+},
+{
+"id": "f603",
+"who": "finn",
+"t": 25.434,
+"t2": 31.953,
+"text": "The answer might surprise you. It's not a yacht, not a palace, and it's not mostly his kids. Let's follow the money, respectfully."
+},
+{
+"id": "f604",
+"who": "finn",
+"t": 33.553,
+"t2": 42.032,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. My moth piggy bank has no will. Just a crumb and a dream."
+},
+{
+"id": "f605",
+"who": "finn",
+"t": 42.232,
+"t2": 54.449,
+"text": "Today: who Warren Buffett was, how big one hundred sixty billion dollars really is, why his kids won't get most of it, his giant plan, the Gates Foundation, taxes, what happens to his company, his last warning, and what you can learn."
+},
+{
+"id": "f606",
+"who": "finn",
+"t": 55.449,
+"t2": 62.513,
+"text": "Chapter one: who was Warren Buffett? He was born in Omaha, Nebraska, in nineteen thirty. And he loved money math from the very start."
+},
+{
+"id": "f607",
+"who": "finn",
+"t": 62.713,
+"t2": 69.103,
+"text": "At eleven years old, he bought his first stock. Three shares, for about one hundred fourteen dollars. That's where the story begins."
+},
+{
+"id": "t602",
+"who": "tyler",
+"t": 69.303,
+"t2": 73.345,
+"text": "At eleven I bought a hamster. He ran away. Different investment strategy."
+},
+{
+"id": "f608",
+"who": "finn",
+"t": 73.545,
+"t2": 84.066,
+"text": "He delivered newspapers, ran little businesses, and saved like crazy. Later he took over a struggling textile company called Berkshire Hathaway, and turned it into one of the biggest companies in America."
+},
+{
+"id": "r602",
+"who": "ruth",
+"t": 84.266,
+"t2": 93.11,
+"text": "And here's my favorite part. He bought a house in Omaha in nineteen fifty eight for thirty one thousand five hundred dollars. And he lived in it for decades."
+},
+{
+"id": "f609",
+"who": "finn",
+"t": 93.31,
+"t2": 101.496,
+"text": "He famously liked simple things. Cheap breakfasts, Coca Cola, the same house, the same city. One of the richest men alive, living like a regular grandpa."
+},
+{
+"id": "r603",
+"who": "ruth",
+"t": 101.696,
+"t2": 105.178,
+"text": "A man after my own heart. Coupons included, probably."
+},
+{
+"id": "f610",
+"who": "finn",
+"t": 105.378,
+"t2": 113.137,
+"text": "And the most amazing fact. Most of his money came after he turned sixty. That's the power of compounding. The longer you wait, the faster it grows."
+},
+{
+"id": "t6x1",
+"who": "tyler",
+"t": 113.337,
+"t2": 116.341,
+"text": "So the secret to being a billionaire is just... being old?"
+},
+{
+"id": "f6x1",
+"who": "finn",
+"t": 116.541,
+"t2": 123.171,
+"text": "Not exactly. It's starting young, and then staying patient for a really, really long time. Time is the secret ingredient."
+},
+{
+"id": "f611",
+"who": "finn",
+"t": 124.171,
+"t2": 130.431,
+"text": "Chapter two: how big is one hundred sixty billion dollars? Our brains are really bad at numbers this big. So let's try."
+},
+{
+"id": "f612",
+"who": "finn",
+"t": 130.631,
+"t2": 137.013,
+"text": "If you spent one dollar every second, day and night, with no sleep, it would take you about five thousand years to spend it all."
+},
+{
+"id": "t603",
+"who": "tyler",
+"t": 137.213,
+"t2": 140.92,
+"text": "Five thousand years? I can't even save five dollars for five days."
+},
+{
+"id": "f613",
+"who": "finn",
+"t": 141.12,
+"t2": 147.596,
+"text": "Or, if you split it equally between every person in the United States, each person would get about four hundred seventy dollars."
+},
+{
+"id": "r604",
+"who": "ruth",
+"t": 147.796,
+"t2": 154.253,
+"text": "Four hundred seventy dollars each. That's a lot of groceries. Or, in your case, Tyler, a lot of tacos."
+},
+{
+"id": "t604",
+"who": "tyler",
+"t": 154.453,
+"t2": 157.636,
+"text": "Grandma Ruth, that is the nicest thing you have ever said to me."
+},
+{
+"id": "f614",
+"who": "finn",
+"t": 157.836,
+"t2": 165.295,
+"text": "But here's the thing. Almost all of his fortune isn't cash in a vault. About ninety nine percent of it is shares of his company, Berkshire Hathaway."
+},
+{
+"id": "f6x2",
+"who": "finn",
+"t": 165.495,
+"t2": 172.536,
+"text": "So when people say Buffett's money, they really mean a giant pile of Berkshire shares. And what happens to those shares is the real story."
+},
+{
+"id": "f615",
+"who": "finn",
+"t": 173.536,
+"t2": 178.963,
+"text": "Chapter three: why his kids won't get most of it. Buffett has three children. Susie, Howard and Peter."
+},
+{
+"id": "f616",
+"who": "finn",
+"t": 179.163,
+"t2": 186.869,
+"text": "Way back in nineteen eighty six, he explained his idea. Give your kids enough money so they feel they could do anything, but not so much that they could do nothing."
+},
+{
+"id": "r605",
+"who": "ruth",
+"t": 187.069,
+"t2": 193.209,
+"text": "Now that's wisdom. Money can be a ladder, or it can be a couch. Too much of it, and some people never get up."
+},
+{
+"id": "t605",
+"who": "tyler",
+"t": 193.409,
+"t2": 197.53,
+"text": "I'd love a couch made of money. Very comfy. Very bad for my back, probably."
+},
+{
+"id": "f616b",
+"who": "finn",
+"t": 197.73,
+"t2": 206.254,
+"text": "So the children don't inherit the fortune to spend. Reports say they inherit control of it, so they can decide where it goes. Their personal share is less than one percent."
+},
+{
+"id": "t606",
+"who": "tyler",
+"t": 206.453,
+"t2": 210.765,
+"text": "Less than one percent of one hundred sixty billion is still more than a billion though, right?"
+},
+{
+"id": "f617",
+"who": "finn",
+"t": 210.965,
+"t2": 219.486,
+"text": "Possibly, yes. Nobody knows the exact number, because about half a percent of the estate isn't publicly earmarked. But compared to the total, it's a tiny slice."
+},
+{
+"id": "r606",
+"who": "ruth",
+"t": 219.686,
+"t2": 225.515,
+"text": "The rest is going to help a lot of people. That's not losing money, sweetie. That's choosing where it goes."
+},
+{
+"id": "f6x3",
+"who": "finn",
+"t": 225.715,
+"t2": 233.134,
+"text": "And his kids aren't new at this. Each of them has spent decades running their own charitable foundation. So they've had a lot of practice giving money away."
+},
+{
+"id": "f618",
+"who": "finn",
+"t": 234.134,
+"t2": 239.564,
+"text": "Chapter four: the giant plan. In twenty twenty four, Buffett wrote down exactly what happens next."
+},
+{
+"id": "f619",
+"who": "finn",
+"t": 239.764,
+"t2": 246.301,
+"text": "About ninety nine and a half percent of his remaining wealth goes into a charitable trust. And his three children are in charge of it."
+},
+{
+"id": "f620",
+"who": "finn",
+"t": 246.501,
+"t2": 252.49,
+"text": "But here's the clever rule. Every single decision has to be unanimous. All three kids have to agree, every time."
+},
+{
+"id": "t607",
+"who": "tyler",
+"t": 252.69,
+"t2": 257.689,
+"text": "My family can't agree on a pizza topping. Three people agreeing on billions? That's impossible."
+},
+{
+"id": "r607",
+"who": "ruth",
+"t": 257.889,
+"t2": 264.143,
+"text": "That's exactly why he did it, Tyler. If all three must agree, nobody can do anything silly with it alone."
+},
+{
+"id": "f621",
+"who": "finn",
+"t": 264.343,
+"t2": 272.827,
+"text": "And there's a deadline. In twenty twenty six, he set a final date. His shares have to reach the charitable foundations by December thirty first, twenty thirty four."
+},
+{
+"id": "f622",
+"who": "finn",
+"t": 273.027,
+"t2": 279.55,
+"text": "That date was chosen because of his children's ages. He wanted the money given away while they were still able to make the decisions."
+},
+{
+"id": "w601",
+"who": "will",
+"t": 279.75,
+"t2": 286.802,
+"text": "Ahem. I am the will. Clause one: give it away. Clause two: give it away wisely. Clause three: please stop asking if Tyler is in me."
+},
+{
+"id": "t608",
+"who": "tyler",
+"t": 287.002,
+"t2": 288.868,
+"text": "Am I, though? Like, even in the footnotes?"
+},
+{
+"id": "w602",
+"who": "will",
+"t": 289.068,
+"t2": 293.529,
+"text": "You are not in the footnotes. You are not in the margins. You are not even in the staples."
+},
+{
+"id": "r6x1",
+"who": "ruth",
+"t": 293.729,
+"t2": 297.622,
+"text": "Tyler, you're in MY will. You get my casserole dish. Return it clean."
+},
+{
+"id": "t6x2",
+"who": "tyler",
+"t": 297.822,
+"t2": 300.871,
+"text": "I'll treasure it forever, Grandma. Mostly the casserole part."
+},
+{
+"id": "f623",
+"who": "finn",
+"t": 301.871,
+"t2": 310.987,
+"text": "Chapter five: the Gates Foundation. In two thousand six, Buffett made one of the biggest charity promises in history. He pledged to give away more than ninety nine percent of his wealth."
+},
+{
+"id": "f624",
+"who": "finn",
+"t": 311.187,
+"t2": 320.004,
+"text": "For almost twenty years, a huge part went to the Gates Foundation, which works on health and fighting poverty around the world. In total, about forty eight billion dollars."
+},
+{
+"id": "f6x7",
+"who": "finn",
+"t": 320.204,
+"t2": 325.868,
+"text": "That money has helped pay for things like vaccines and medicine in poorer countries. Real lives, changed."
+},
+{
+"id": "r608",
+"who": "ruth",
+"t": 326.068,
+"t2": 330.958,
+"text": "Forty eight billion dollars to fight diseases. That's a man who knew what money is for."
+},
+{
+"id": "f625",
+"who": "finn",
+"t": 331.158,
+"t2": 340.217,
+"text": "But that arrangement ends with his death. Buffett said clearly that the Gates Foundation has no money coming after he dies. The rest goes to the foundations his children run."
+},
+{
+"id": "t609",
+"who": "tyler",
+"t": 340.417,
+"t2": 345.593,
+"text": "So he gave away forty eight billion, and still had one hundred sixty billion left? How does that even work?"
+},
+{
+"id": "f626",
+"who": "finn",
+"t": 345.793,
+"t2": 353.048,
+"text": "Because his Berkshire shares kept growing. Even while he was giving billions away every year, the shares he kept grew in value. Compounding again."
+},
+{
+"id": "w603",
+"who": "will",
+"t": 353.248,
+"t2": 357.63,
+"text": "Note: compounding is mentioned in this video more than Tyler. As it should be."
+},
+{
+"id": "r6x2",
+"who": "ruth",
+"t": 357.83,
+"t2": 364.822,
+"text": "Imagine giving away billions, and still getting richer. That's what happens when you plant trees instead of picking flowers."
+},
+{
+"id": "f627",
+"who": "finn",
+"t": 365.822,
+"t2": 373.357,
+"text": "Chapter six: what about taxes? When rich people die, their estates can owe a big estate tax. Up to forty percent on large amounts."
+},
+{
+"id": "f628",
+"who": "finn",
+"t": 373.557,
+"t2": 382.521,
+"text": "But money left to charity isn't hit by the federal estate tax. So because almost everything goes to charity, almost all of it goes to good causes, not to the tax bill."
+},
+{
+"id": "s601",
+"who": "swipe",
+"t": 382.721,
+"t2": 390.595,
+"text": "Mister Swipe here! A hundred sixty billion dollars and none of it on a credit card? What a waste of a perfectly good fortune!"
+},
+{
+"id": "r609",
+"who": "ruth",
+"t": 390.795,
+"t2": 397.048,
+"text": "Mister Swipe, that man never needed you once in ninety six years. That's the best review a person can get."
+},
+{
+"id": "f629",
+"who": "finn",
+"t": 397.248,
+"t2": 403.852,
+"text": "And here's something cool. Buffett said his will would be an open book. It's public. Anyone can go read it at the courthouse in Omaha."
+},
+{
+"id": "w604",
+"who": "will",
+"t": 404.052,
+"t2": 407.264,
+"text": "I'm very open. Very public. Please, no coffee stains."
+},
+{
+"id": "f6x4",
+"who": "finn",
+"t": 407.464,
+"t2": 413.236,
+"text": "He wanted people to see exactly where his money went. No secrets, no drama. Just a plan, written down."
+},
+{
+"id": "f630",
+"who": "finn",
+"t": 414.236,
+"t2": 423.012,
+"text": "Chapter seven: what happens to his company? Berkshire Hathaway owns railroads, insurance, energy companies, and big pieces of companies like Apple and Coca Cola."
+},
+{
+"id": "f631",
+"who": "finn",
+"t": 423.212,
+"t2": 431.363,
+"text": "Buffett planned this for years. Greg Abel became chief executive at the start of twenty twenty six. And Buffett's son Howard became chairman later that year."
+},
+{
+"id": "t610",
+"who": "tyler",
+"t": 431.563,
+"t2": 434.81,
+"text": "So the company doesn't just shut down? Like when my phone dies?"
+},
+{
+"id": "f632",
+"who": "finn",
+"t": 435.01,
+"t2": 441.172,
+"text": "No. Berkshire is a giant company with tens of thousands of workers. The leaders were already in place, so it keeps running."
+},
+{
+"id": "f633",
+"who": "finn",
+"t": 441.372,
+"t2": 449.823,
+"text": "Over the years, the foundations will receive his shares and can use them to fund their work. That's how a stock fortune turns into hospitals, schools and food programs."
+},
+{
+"id": "r6x4",
+"who": "ruth",
+"t": 450.023,
+"t2": 455.663,
+"text": "Imagine that. Railroads and insurance slowly turning into good causes all over the world."
+},
+{
+"id": "r610",
+"who": "ruth",
+"t": 455.863,
+"t2": 461.151,
+"text": "He built the company like a good house. You don't knock it down just because the builder retires."
+},
+{
+"id": "t6x3",
+"who": "tyler",
+"t": 461.351,
+"t2": 464.37,
+"text": "Can I buy a piece of Berkshire? Like, a tiny little slice?"
+},
+{
+"id": "f6x5",
+"who": "finn",
+"t": 464.57,
+"t2": 471.315,
+"text": "Anyone with a brokerage account can buy Berkshire's B shares, like other stocks. But remember, that's not advice. I'm fourteen."
+},
+{
+"id": "f634",
+"who": "finn",
+"t": 472.315,
+"t2": 478.656,
+"text": "Chapter eight: his last warning. In his final interviews, Buffett said the stock market was starting to look like a casino."
+},
+{
+"id": "f635",
+"who": "finn",
+"t": 478.856,
+"t2": 485.067,
+"text": "He meant that lots of people were trading fast, chasing hype, and gambling, instead of owning good businesses for a long time."
+},
+{
+"id": "t611",
+"who": "tyler",
+"t": 485.267,
+"t2": 490.297,
+"text": "Okay, that one hurts. I bought a meme stock because a guy said rocket emoji three times."
+},
+{
+"id": "f636",
+"who": "finn",
+"t": 490.497,
+"t2": 498.385,
+"text": "Buffett's style was the opposite. Buy good companies, at fair prices, and hold them for years. He liked to say his favorite holding period was forever."
+},
+{
+"id": "s602",
+"who": "swipe",
+"t": 498.585,
+"t2": 505.451,
+"text": "Forever? Boring! Buy now, sell in five minutes, borrow the rest! That's how you get rich! Or, at least, how I do."
+},
+{
+"id": "r611",
+"who": "ruth",
+"t": 505.651,
+"t2": 509.108,
+"text": "Mister Swipe, you just described a casino with extra fees."
+},
+{
+"id": "f6x6",
+"who": "finn",
+"t": 509.308,
+"t2": 515.055,
+"text": "His point was simple. Investing is owning businesses. Gambling is betting on prices. Know which one you're doing."
+},
+{
+"id": "f637",
+"who": "finn",
+"t": 516.055,
+"t2": 520.129,
+"text": "Chapter nine: what can you learn from Warren Buffett? Here are five simple lessons."
+},
+{
+"id": "f638",
+"who": "finn",
+"t": 520.329,
+"t2": 526.205,
+"text": "Lesson one: start early. He bought his first stock at eleven. Time is the biggest superpower young people have."
+},
+{
+"id": "r612",
+"who": "ruth",
+"t": 526.405,
+"t2": 533.287,
+"text": "Lesson two: live below your means. Same house, simple breakfast. Spending less than you earn is the whole secret."
+},
+{
+"id": "f639",
+"who": "finn",
+"t": 533.487,
+"t2": 539.151,
+"text": "Lesson three: be patient. Most of his fortune came after sixty. Good things grow slowly, then suddenly."
+},
+{
+"id": "t612",
+"who": "tyler",
+"t": 539.351,
+"t2": 545.36,
+"text": "Lesson four: don't treat investing like a casino. I'm writing that one on my mirror. In marker. Permanent marker."
+},
+{
+"id": "f640",
+"who": "finn",
+"t": 545.56,
+"t2": 553.233,
+"text": "Lesson five: decide what your money is for. Buffett decided long ago that his money would go back to the world. You get to decide what yours is for too."
+},
+{
+"id": "w605",
+"who": "will",
+"t": 553.433,
+"t2": 557.338,
+"text": "And lesson six, from me: write things down. Plans that are written down get done."
+},
+{
+"id": "f641",
+"who": "finn",
+"t": 557.538,
+"t2": 563.139,
+"text": "You don't need billions to use these lessons. They work with ten dollars, a hundred dollars, or your first paycheck."
+},
+{
+"id": "r6x3",
+"who": "ruth",
+"t": 563.339,
+"t2": 567.904,
+"text": "And remember, sweetie. It's not about how much you have. It's about what you do with it."
+},
+{
+"id": "t613",
+"who": "tyler",
+"t": 568.904,
+"t2": 575.066,
+"text": "Okay. I'm not in the will. But I just opened an index fund with fifty dollars. Long term. Very boring. Very Buffett."
+},
+{
+"id": "r613",
+"who": "ruth",
+"t": 575.266,
+"t2": 579.569,
+"text": "And I'm giving a little to the food bank this month. Not billions. But it counts."
+},
+{
+"id": "f642",
+"who": "finn",
+"t": 579.769,
+"t2": 587.85,
+"text": "So who gets Warren Buffett's one hundred sixty billion dollars? Mostly, the world. Through charities, chosen by his kids, before the end of twenty thirty four."
+},
+{
+"id": "f643",
+"who": "finn",
+"t": 588.05,
+"t2": 593.607,
+"text": "And my moth? He just donated one crumb to a family of ants. He says it's his foundation. The Crumb Trust."
+},
+{
+"id": "w606",
+"who": "will",
+"t": 593.807,
+"t2": 596.07,
+"text": "Recorded. Notarized. Very generous."
+},
+{
+"id": "f644",
+"who": "finn",
+"t": 596.27,
+"t2": 602.124,
+"text": "Thank you, Warren, for the lessons. If this helped you, hit like and subscribe to Finnomics. See you in the next one."
+}
+]
+}

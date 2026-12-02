@@ -103,6 +103,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `tag` | Tag – the tariff tag, smug talking price tag (fin13) | cardboard price tag with face, string loop, % on belly (`TagGuy` in fin13 kit, not a rig) | offline Kokoro bm_lewis ×1.08 +12% | `kokoro:bm_lewis` |
 | `carla` | Officer Carla – FICTIONAL US Customs officer (fin13) | rig2 navy uniform, dark bob, peaked cap (`CARLA` + `capHat` in fin13 kit) | offline Kokoro af_sarah | `kokoro:af_sarah` |
 | `goldie` | Goldie – diva gold bar, "darling" (fin14) | shiny gold ingot with lashes, sparkles, 999.9 (`Goldie` in fin14 kit, not a rig) | offline Kokoro bf_emma ×1.02 +4% | `kokoro:bf_emma` |
+| `will` | The Will – talking parchment scroll with WB wax seal (fin15) | scroll, eyes, wax seal (`WillScroll` in fin15 kit, not a rig) | offline Kokoro bm_daniel ×1.0 +2% | `kokoro:bm_daniel` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -301,6 +302,14 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Facts: record ≈ $5,590–5,600 Jan 28–29 2026; < $3,500 Nov 25 (≈ −37%); ~−10% next day; Oct inflation gauge 3.8%, real yields ↑, dollar ≈ 18-month high, forced selling, ETF outflows; central banks 1,092 t (2024) / 863 t (2025) / 321 t (Q3 2026); all gold ≈ 216,000 t = 22 m cube; 1980 $850 → 1999 $252; 2011 $1,921 → 2015 $1,050.
 - Looks: Finn black bomber + gold tee; Tyler teal; Ruth rose-violet. Locations: night gold roller coaster, gold studio, Museum of Shiny Things → soccer-field cube, rocket launch pad, sunrise summit chart, First Bank of Patience (seesaw), Muscle Money Gym, red sell-off ATM, exit-door stampede, sepia 1980 living room, Gold & Pawn shop, central-bank vault, pie kitchen, spotlight stage, park with turtle, sunset porch.
 - Thumbnails: "GOLD MELTDOWN" melting bar (PaperBillions), daylight roller coaster "$5,600 → $3,500", notebook "SAFE?!" sinking bar with life ring. Music: epic_tension (main), dark_news (s1), curious_explainer (s2).
+
+### fin15 – "Who Gets Warren Buffett's $160 Billion? (Not His Kids)" (10:03, StickStory documentary format, no captions) + Shorts fin15s1 (who gets it), fin15s2 (how big is $160B)
+- Made the day after **Warren Buffett died (Dec 1 2026, 96)**. RESPECTFUL tone: Buffett = friendly non-speaking cartoon (rig2 `BUFFETT` look; thumbnails use new caricature expression **`warm`**), no jokes about his death; comedy only from our cast. Calm music (lofi_chill), −12 dB.
+- Owner asked for "$150 Billion" in the title; sources (Fortune, Al Jazeera, CNBC) say ≈ $160B → used $160B.
+- New character **The Will** (talking scroll: "please stop asking if Tyler is in me", "not even in the staples", "please, no coffee stains"). Ruth's will leaves Tyler her casserole dish. Tyler opened an index fund with $50; Ruth gives to the food bank. Moth founded "The Crumb Trust" (one crumb to ants).
+- Facts: ≈ 99.5% → charitable trust run by Susie, Howard, Peter, unanimous decisions, shares to foundations by Dec 31 2034; kids' own share < 1%; ≈ $48B to Gates Foundation since 2006, none after death; estate tax up to 40% but charity not taxed; will public at Douglas County Courthouse; Greg Abel CEO (Jan 2026), Howard chairman (Sept 2026); first stock at 11 ≈ $114; 1958 house $31,500; most wealth after 60; $1/s → ≈ 5,070 years; ≈ $470 per American; last warning "casino".
+- Looks: Finn navy jacket + white shirt; Tyler forest green; Ruth soft blue. Locations: candle-lit memorial portrait, night Omaha vault, teal studio, 1940s-style Omaha street, purple clock stage, family-room ladder vs money couch, trust vault with 3 locks, Gates globe room, estate tax office → courthouse, company city with train, casino vs business farm, porch with fence, sunset "Thank you, Warren".
+- Thumbnails: "WHO GETS IT?" warm Buffett + $160B vault + 3 keys; parchment "Last Will 99.5% → CHARITY"; split poster "$160,000,000,000 · KIDS <1% vs WORLD 99%".
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

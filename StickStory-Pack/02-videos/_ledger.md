@@ -32,3 +32,7 @@ fin14-gold | 4-6 | rocket launch pad · sunrise summit · bank lobby | 4 fuel ta
 fin14-gold | 7-9 | gym · red sell-off ATM · exit door · sepia 1980 room | flexing dollar · coins out of ATM · stampede · two crash charts + sock drawer | dollar flex, coins fall, crowd exits | glides | Swipe | 2 line charts
 fin14-gold | 10-12 | Gold & Pawn shop · vault / pie kitchen / spotlight · park + turtle · sunset porch | coin price counter, 400 tacos · 321 t, pie slice · 5 rule cards | price counter, taco burst, rule pops | glides | moth with gold button | pie
 Topics already made: … · Why Gold Crashed After Hitting $5,600 (fin14)
+fin15-buffett | 1-4 | memorial portrait + candles · night Omaha vault · teal studio · Omaha street | portrait / $160B vault / certificate, 1958 house, compounding curve | respectful open, vault pop, curve draws | slow pushes | Buffett friendly non-speaking cartoon, Finn navy | compounding curve
+fin15-buffett | 5-8 | clock stage · family room · trust vault · Gates globe | clock → 5,070 yrs, crowd $470, ladder vs couch, 3 keys, 3 locks + 2034 calendar, $48B meter | counters, locks open | glides | The Will (new) | meter
+fin15-buffett | 9-12 | tax office → courthouse · company city · casino vs farm · porch · sunset | 40% crossed out, open book, nameplates + train, slot machine vs businesses, 5 lessons, thank-you card | stamps, train pass, lesson pops | glides | Swipe, moth Crumb Trust | -
+Topics already made: … · Who Gets Warren Buffett's $160 Billion? (fin15)

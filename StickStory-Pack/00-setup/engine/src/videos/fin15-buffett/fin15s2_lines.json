@@ -1,0 +1,75 @@
+{
+"duration": 53.67,
+"lines": [
+{
+"id": "f6b1",
+"who": "finn",
+"t": 0.3,
+"t2": 4.709,
+"text": "How big is Warren Buffett's one hundred sixty billion dollar fortune? Let's try."
+},
+{
+"id": "f6b2",
+"who": "finn",
+"t": 4.969,
+"t2": 10.399,
+"text": "Spend one dollar every second, day and night. It would take you about five thousand years to spend it all."
+},
+{
+"id": "t6b1",
+"who": "tyler",
+"t": 10.659,
+"t2": 14.367,
+"text": "Five thousand years? I can't even save five dollars for five days."
+},
+{
+"id": "f6b3",
+"who": "finn",
+"t": 14.627,
+"t2": 19.782,
+"text": "Split it between every person in America, and everyone gets about four hundred seventy dollars."
+},
+{
+"id": "r6b1",
+"who": "ruth",
+"t": 20.042,
+"t2": 26.062,
+"text": "And he started with three shares at age eleven. About one hundred fourteen dollars. Patience, sweetie."
+},
+{
+"id": "t6b3",
+"who": "tyler",
+"t": 26.322,
+"t2": 31.729,
+"text": "Wait, one hundred fourteen dollars became one hundred sixty billion? I've been doing money wrong my whole life."
+},
+{
+"id": "f6b4",
+"who": "finn",
+"t": 31.989,
+"t2": 37.316,
+"text": "And most of his money came after he turned sixty. That's compounding. Start early, and give it time."
+},
+{
+"id": "t6b2",
+"who": "tyler",
+"t": 37.576,
+"t2": 41.27,
+"text": "Okay. Starting today. Fifty dollars. See you in five thousand years."
+},
+{
+"id": "r6b2",
+"who": "ruth",
+"t": 41.53,
+"t2": 45.537,
+"text": "Start small, stay patient, and let time do the heavy lifting, sweetie."
+},
+{
+"id": "cta15",
+"who": "finn",
+"t": 46.297,
+"t2": 50.814,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}

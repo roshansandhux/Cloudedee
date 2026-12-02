@@ -2,7 +2,7 @@
 // gritted teeth / huge grin, wrinkles, sweat drops, strong rim light). Drawn in code. Centre of head = (0,0), head radius = R.
 import React from "react";
 
-export type CaricExpr = "panic" | "grin" | "smug" | "shock";
+export type CaricExpr = "panic" | "grin" | "smug" | "shock" | "warm";
 export type CaricLook = { hair: string; hairHi: string; skin: [string, string, string]; jacket: string; jacketHi: string; shirt?: string; glasses?: boolean; style?: "swept" | "spiky" | "neat" | "bald"; age?: number };
 const INK = "#1a1216";
 
@@ -12,8 +12,8 @@ const Drop: React.FC<{ x: number; y: number; s: number; r?: number }> = ({ x, y,
 export const Caricature: React.FC<{ id: string; R?: number; L: CaricLook; e: CaricExpr; rim?: string; sweat?: number; lookX?: number; body?: boolean; children?: React.ReactNode }> =
   ({ id, R = 300, L, e, rim = "#76ff3a", sweat = 0, lookX = 0, body = true, children }) => {
     const k = R / 300; const [s0, s1, s2] = L.skin; const age = L.age ?? 1;
-    const browY = e === "grin" || e === "smug" ? -R * 0.36 : -R * 0.42; const browTilt = e === "panic" || e === "shock" ? 1 : e === "smug" ? -0.6 : -0.2;
-    const eyeRy = e === "shock" ? R * 0.2 : e === "smug" ? R * 0.1 : R * 0.16; const pupil = e === "panic" || e === "shock" ? R * 0.05 : R * 0.075;
+    const browY = e === "grin" || e === "smug" ? -R * 0.36 : e === "warm" ? -R * 0.46 : -R * 0.42; const browTilt = e === "panic" || e === "shock" ? 1 : e === "smug" ? -0.6 : e === "warm" ? 0.35 : -0.2;
+    const eyeRy = e === "shock" ? R * 0.2 : e === "smug" ? R * 0.1 : e === "warm" ? R * 0.14 : R * 0.16; const pupil = e === "panic" || e === "shock" ? R * 0.05 : R * 0.075;
     const eyes = [-R * 0.34, R * 0.34];
     return <g>
       <defs>
@@ -70,6 +70,7 @@ export const Caricature: React.FC<{ id: string; R?: number; L: CaricLook; e: Car
         <path d={`M${-R * 0.37},${R * 0.49} L${R * 0.37},${R * 0.49}`} stroke={INK} strokeWidth={6 * k} />{[-0.24, -0.08, 0.08, 0.24].map((u) => <path key={u} d={`M${u * R},${R * 0.37} L${u * R},${R * 0.61}`} stroke={INK} strokeWidth={5 * k} />)}</g>}
       {e === "grin" && <g><path d={`M${-R * 0.5},${R * 0.3} Q0,${R * 0.42} ${R * 0.5},${R * 0.3} Q${R * 0.42},${R * 0.85} 0,${R * 0.86} Q${-R * 0.42},${R * 0.85} ${-R * 0.5},${R * 0.3}Z`} fill="#5a1418" stroke={INK} strokeWidth={10 * k} strokeLinejoin="round" />
         <path d={`M${-R * 0.44},${R * 0.34} Q0,${R * 0.45} ${R * 0.44},${R * 0.34} L${R * 0.4},${R * 0.46} Q0,${R * 0.55} ${-R * 0.4},${R * 0.46}Z`} fill="#fff" /><ellipse cx={0} cy={R * 0.72} rx={R * 0.22} ry={R * 0.1} fill="#ff6a7a" /></g>}
+      {e === "warm" && <g><path d={`M${-R * 0.42},${R * 0.34} Q0,${R * 0.7} ${R * 0.42},${R * 0.34} Q0,${R * 0.46} ${-R * 0.42},${R * 0.34}Z`} fill="#5a1418" stroke={INK} strokeWidth={10 * k} strokeLinejoin="round" /><path d={`M${-R * 0.34},${R * 0.39} Q0,${R * 0.5} ${R * 0.34},${R * 0.39} L${R * 0.3},${R * 0.46} Q0,${R * 0.54} ${-R * 0.3},${R * 0.46}Z`} fill="#fff" /></g>}
       {e === "smug" && <path d={`M${-R * 0.36},${R * 0.42} Q0,${R * 0.62} ${R * 0.42},${R * 0.3}`} fill="none" stroke={INK} strokeWidth={12 * k} strokeLinecap="round" />}
       {e === "shock" && <g><ellipse cx={0} cy={R * 0.55} rx={R * 0.2} ry={R * 0.26} fill="#5a1418" stroke={INK} strokeWidth={10 * k} /><ellipse cx={0} cy={R * 0.66} rx={R * 0.12} ry={R * 0.08} fill="#ff6a7a" /></g>}
       {/* sweat */}

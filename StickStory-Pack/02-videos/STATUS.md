@@ -57,4 +57,5 @@ Simple search titles (owner asked for titles people actually search):
 3. Why Nobody Is Buying Houses Right Now · 4. Why Bitcoin Lost Half Its Value · 5. What Is "Moneymaxxing"? (Gen Z)
 6. Why Hollywood Is Down to 4 Studios ($111B deal) · 7. Would a 3-Day Work Week Make You Poorer? · 8. Why Iran's Money Is Almost Worthless
 9. Is Your Savings Account Beating Inflation? · 10. Is a Recession Coming in 2027?
-- **Current stage: waiting for the owner's pick.**
+- Owner picked "Who Gets Warren Buffett's $150 Billion? After his death" → fin15-buffett built (≈ $160B per sources).
+- **Current stage: fin15 delivered. Next: new topic on request.**
