@@ -16,3 +16,16 @@
 7. AI model wars & who pays – OpenAI vs Google vs Anthropic, Apple picked Google for Siri
 8. CEO life stories (sourced bios only, no Nvidia) – e.g. Lisa Su, Satya Nadella, Samsung's chairman
 9. Startup rise-and-fall stories – hyped startups that burned billions
+
+## Stage 2 – Topics (category 1 picked by me on owner's request: "AI makes your gadgets pricier", Finnomics money angle)
+1. Why AI Is Making Your Next Phone MORE Expensive
+2. How the RAM Shortage Became a $200 BILLION Gold Rush
+3. Why Apple Said It Has "Never Seen" Prices Jump This Fast
+4. Why AI Data Centers Are Raising YOUR Power Bill
+5. Why Your Gaming PC Costs Double Now (and Who Profits)
+6. How One Chip Rule on Nov 19 Could Hit Your Wallet
+7. Why $150 Phones Are Disappearing Because of AI
+8. Why Game Consoles Get MORE Expensive With Age Now
+9. How Samsung Stock Jumped 53% While You Paid More
+10. The Hidden AI Tax on Everything You Buy in 2026
+- **Current stage: Stage 2 – waiting for the owner's topic pick.**
