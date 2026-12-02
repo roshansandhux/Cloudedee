@@ -33,3 +33,11 @@ Simple search titles (owner asked for titles people actually search):
 5. Why Are PC Parts So Expensive in 2026? · 6. Will Phones Get More Expensive in 2027? · 7. Why Are Cheap Phones Disappearing?
 8. Why Are Consoles So Expensive Now? · 9. Is AI Making Everything More Expensive? · 10. Is Now a Bad Time to Buy a Laptop?
 - **Current stage: Stage 2 – waiting for the owner's topic pick.**
+
+## Stage 2 (redo) – owner: "we are finance economics channel" → finance/economics topics, simple search titles, documentary style
+1. Why Can't Young People Afford a House? · 2. Why Is Gold So Expensive Right Now? · 3. Is a Recession Coming in 2027?
+4. Can America Ever Pay Off Its Debt? · 5. Will Social Security Run Out? · 6. Why Is Everyone in Debt?
+7. Who Really Pays for Tariffs? · 8. How Do Banks Create Money Out of Nothing? · 9. How the 2008 Crash Happened
+10. Why Do Billionaires Pay Less Tax Than You?
+- Excluded (already made): credit cards, getting rich, inflation, car payments, Black Friday, Fed rates, Nvidia, Christmas spending, AI bubble, athletes broke.
+- **Current stage: Stage 2 – waiting for the owner's topic pick.**
