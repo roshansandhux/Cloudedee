@@ -24,6 +24,8 @@ import { Thumb1 as F14T1, Thumb2 as F14T2, Thumb3 as F14T3 } from "./videos/fin1
 import { Fin15Video, DURATION as F15_DUR } from "./videos/fin15-buffett/Video";
 import { Short1 as F15S1, Short2 as F15S2, S1_DUR as F15S1_DUR, S2_DUR as F15S2_DUR } from "./videos/fin15-buffett/Shorts";
 import { Thumb1 as F15T1, Thumb2 as F15T2, Thumb3 as F15T3 } from "./videos/fin15-buffett/Thumbs";
+import { Fin16Video, DURATION as F16_DUR } from "./videos/fin16-rent-vs-buy/Video";
+import { Short1 as F16S1, Short2 as F16S2, S1_DUR as F16S1_DUR, S2_DUR as F16S2_DUR } from "./videos/fin16-rent-vs-buy/Shorts";
 import { Fin11Video, DURATION as F11_DUR } from "./videos/fin11-ai-bubble/Video";
 import { Short1 as F11S1, Short2 as F11S2, S1_DUR as F11S1_DUR, S2_DUR as F11S2_DUR } from "./videos/fin11-ai-bubble/Shorts";
 import { Thumb1 as F11T1, Thumb2 as F11T2, Thumb3 as F11T3, ThumbAI3 as F11TA3 } from "./videos/fin11-ai-bubble/Thumbs";
@@ -76,6 +78,9 @@ export const Root: React.FC = () => <>
   <Composition id="Fin15Thumb1" component={F15T1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin15Thumb2" component={F15T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin15Thumb3" component={F15T3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin16RentVsBuy" component={Fin16Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F16_DUR * 30)} />
+  <Composition id="Fin16Short1" component={F16S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F16S1_DUR * 30)} />
+  <Composition id="Fin16Short2" component={F16S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F16S2_DUR * 30)} />
   <Composition id="Fin11AiBubble" component={Fin11Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F11_DUR * 30)} />
   <Composition id="Fin11Short1" component={F11S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F11S1_DUR * 30)} />
   <Composition id="Fin11Short2" component={F11S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F11S2_DUR * 30)} />

@@ -1,0 +1,887 @@
+{
+"duration": 905.62,
+"lines": [
+{
+"id": "f701",
+"who": "finn",
+"t": 0.4,
+"t2": 6.697,
+"text": "Tyler just walked into his first open house. Nice kitchen, little backyard, a tree. And then he saw the monthly payment."
+},
+{
+"id": "t701",
+"who": "tyler",
+"t": 6.897,
+"t2": 13.203,
+"text": "Three thousand dollars a month?! Bro, that's more than my rent, my car and my snacks combined. And I have a lot of snacks."
+},
+{
+"id": "f702",
+"who": "finn",
+"t": 13.403,
+"t2": 20.123,
+"text": "Right now in America, home sales are at their lowest level in decades. Lots of people are asking the same question as Tyler."
+},
+{
+"id": "r701",
+"who": "ruth",
+"t": 20.323,
+"t2": 26.985,
+"text": "Should I rent, or should I buy? Sweetie, people have argued about that at my dinner table since nineteen seventy nine."
+},
+{
+"id": "f703",
+"who": "finn",
+"t": 27.185,
+"t2": 35.695,
+"text": "Some people say renting is throwing money away. Others say buying is a money pit. Today we find out who's right, step by step, with real numbers. Easy mode."
+},
+{
+"id": "h701",
+"who": "homer",
+"t": 35.895,
+"t2": 41.976,
+"text": "And I'm Homer, the house. Nobody ever asks the house. I have opinions. Mostly about gutters."
+},
+{
+"id": "f704",
+"who": "finn",
+"t": 43.576,
+"t2": 52.069,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. I rent my room from my parents. The price is doing dishes."
+},
+{
+"id": "f705",
+"who": "finn",
+"t": 52.269,
+"t2": 65.042,
+"text": "Today: why nobody's buying right now, what a house really costs each month, where your payment actually goes, the myth that renting is throwing money away, a simple rule of thumb, a big ten year race between a renter and a buyer, and a checklist for your own decision."
+},
+{
+"id": "f706",
+"who": "finn",
+"t": 65.242,
+"t2": 70.095,
+"text": "Grab a snack. This one's long, but I promise it's easy. Like a slow walk through a house tour."
+},
+{
+"id": "f707",
+"who": "finn",
+"t": 71.095,
+"t2": 80.751,
+"text": "Chapter one: why is nobody buying houses right now? In October twenty twenty six, signed contracts to buy homes hit a record low. The lowest since records began in two thousand one."
+},
+{
+"id": "f708",
+"who": "finn",
+"t": 80.951,
+"t2": 88.155,
+"text": "Compared to a year earlier, contract signings were down almost seventeen percent. Homes are selling at the slowest pace in about twenty five years."
+},
+{
+"id": "t702",
+"who": "tyler",
+"t": 88.355,
+"t2": 92.334,
+"text": "So everybody's just standing outside the houses, looking at them through the window?"
+},
+{
+"id": "f709",
+"who": "finn",
+"t": 92.534,
+"t2": 103.68,
+"text": "Kind of! Reason number one: mortgage rates. A mortgage is a loan you use to buy a house. In November, the average thirty year mortgage rate was about seven point three percent. A year earlier, it was about six point three."
+},
+{
+"id": "f710",
+"who": "finn",
+"t": 103.88,
+"t2": 113.403,
+"text": "Reason number two: prices are still high. The typical home sold for about four hundred sixteen thousand dollars in October. Prices barely moved, even though fewer people are buying."
+},
+{
+"id": "r702",
+"who": "ruth",
+"t": 113.603,
+"t2": 119.687,
+"text": "High prices and high interest. That's like a pizza that costs double, and then they charge you for the box."
+},
+{
+"id": "f711",
+"who": "finn",
+"t": 119.887,
+"t2": 127.097,
+"text": "Put those together, and the monthly payment on a typical home is way more than it was just a few years ago. So many buyers are simply waiting."
+},
+{
+"id": "h702",
+"who": "homer",
+"t": 127.297,
+"t2": 131.485,
+"text": "I've been on the market for ninety days. I've started doing yoga to cope."
+},
+{
+"id": "f712",
+"who": "finn",
+"t": 131.685,
+"t2": 139.804,
+"text": "And here's a wild number. The typical first time home buyer is now forty years old. A record. In the nineteen eighties, it was people in their late twenties."
+},
+{
+"id": "t703",
+"who": "tyler",
+"t": 140.004,
+"t2": 143.508,
+"text": "Forty?! So I have, like, fifteen more years of living above a laundromat?"
+},
+{
+"id": "f713",
+"who": "finn",
+"t": 144.508,
+"t2": 151.354,
+"text": "Chapter two: the golden handcuffs. There's another reason the market is frozen. Lots of people who already own homes don't want to move."
+},
+{
+"id": "f714",
+"who": "finn",
+"t": 151.554,
+"t2": 159.703,
+"text": "A few years ago, many people locked in mortgages at around three percent. If they sell and buy another house today, their new loan might be over seven percent."
+},
+{
+"id": "r703",
+"who": "ruth",
+"t": 159.903,
+"t2": 166.823,
+"text": "Same house, same size, but suddenly the monthly payment jumps by hundreds of dollars. Of course they stay put."
+},
+{
+"id": "f715",
+"who": "finn",
+"t": 167.023,
+"t2": 178.72,
+"text": "Let's see it. On a three hundred twenty thousand dollar loan, three percent costs about one thousand three hundred fifty a month. At seven point two percent, it's about two thousand one hundred seventy. Over eight hundred dollars more, every month."
+},
+{
+"id": "t704",
+"who": "tyler",
+"t": 178.92,
+"t2": 185.062,
+"text": "So people are basically trapped in their houses by their own good deal? That's the most rich people problem I've ever heard."
+},
+{
+"id": "f716",
+"who": "finn",
+"t": 185.262,
+"t2": 194.06,
+"text": "Economists call it the lock-in effect. When fewer owners sell, fewer homes come up for sale, and the whole market slows down. Lately it's starting to ease, but slowly."
+},
+{
+"id": "h703",
+"who": "homer",
+"t": 194.26,
+"t2": 201.143,
+"text": "My owner's mortgage is three percent. He says he'll leave me when they pry the keys from his cold, comfortable hands."
+},
+{
+"id": "f717",
+"who": "finn",
+"t": 202.143,
+"t2": 209.888,
+"text": "Chapter three: what buying REALLY costs every month. Let's use an example house. Four hundred thousand dollars. Close to the typical price right now."
+},
+{
+"id": "f718",
+"who": "finn",
+"t": 210.088,
+"t2": 218.849,
+"text": "Say you put twenty percent down. That's eighty thousand dollars up front. You borrow the other three hundred twenty thousand, for thirty years, at about seven point two percent."
+},
+{
+"id": "f719",
+"who": "finn",
+"t": 219.049,
+"t2": 227.204,
+"text": "Part one is the mortgage payment itself. That's about two thousand one hundred seventy dollars a month. That's the number most people look at. But it's not the whole story."
+},
+{
+"id": "f720",
+"who": "finn",
+"t": 227.404,
+"t2": 237.332,
+"text": "Part two: property tax. You pay it to your town or county every year, for schools, roads and fire trucks. In our example, around four thousand dollars a year. About three hundred thirty a month."
+},
+{
+"id": "t705",
+"who": "tyler",
+"t": 237.532,
+"t2": 240.495,
+"text": "Wait, you pay rent to the town? Even after you own the house?"
+},
+{
+"id": "f721",
+"who": "finn",
+"t": 240.695,
+"t2": 251.321,
+"text": "Kind of, yes. Property tax never goes away, even when the mortgage is paid off. Part three: homeowners insurance. Around two thousand four hundred dollars a year in America right now. That's about two hundred a month."
+},
+{
+"id": "f722",
+"who": "finn",
+"t": 251.521,
+"t2": 261.856,
+"text": "And part four, the one everybody forgets: repairs and upkeep. A common rule of thumb is about one percent of the home's value every year. Here, that's about four thousand a year, or three hundred thirty a month."
+},
+{
+"id": "h704",
+"who": "homer",
+"t": 262.056,
+"t2": 267.032,
+"text": "Gutters, darling. Water heaters. Roofs. I'm beautiful, but I'm high maintenance."
+},
+{
+"id": "f723",
+"who": "finn",
+"t": 267.232,
+"t2": 273.842,
+"text": "Add it all up. Mortgage, tax, insurance, repairs. That's about three thousand forty dollars a month for our example house."
+},
+{
+"id": "r704",
+"who": "ruth",
+"t": 274.042,
+"t2": 282.571,
+"text": "And sometimes more. When my roof leaked in nineteen ninety four, the repair cost more than my car. I named the bucket under the leak Gerald."
+},
+{
+"id": "f724",
+"who": "finn",
+"t": 282.771,
+"t2": 288.556,
+"text": "So when you compare renting and buying, never compare rent to just the mortgage payment. Compare rent to the whole thing."
+},
+{
+"id": "f725",
+"who": "finn",
+"t": 289.556,
+"t2": 294.62,
+"text": "Chapter four: where your mortgage payment actually goes. This part surprises almost everyone."
+},
+{
+"id": "f726",
+"who": "finn",
+"t": 294.82,
+"t2": 302.991,
+"text": "Every mortgage payment is split into two pieces. Interest, which is what the bank charges you for the loan. And principal, which actually pays down what you owe."
+},
+{
+"id": "f727",
+"who": "finn",
+"t": 303.191,
+"t2": 311.729,
+"text": "In the very first year of our example loan, you'd pay about twenty two thousand nine hundred dollars in interest. And only about three thousand one hundred dollars of principal."
+},
+{
+"id": "t706",
+"who": "tyler",
+"t": 311.929,
+"t2": 316.868,
+"text": "Hold on. I pay twenty six thousand dollars, and only three thousand of it is actually mine?"
+},
+{
+"id": "f728",
+"who": "finn",
+"t": 317.068,
+"t2": 324.163,
+"text": "In year one, yes. It slowly flips over time. In the later years, most of each payment goes to principal. But early on, the bank eats first."
+},
+{
+"id": "s701",
+"who": "swipe",
+"t": 324.363,
+"t2": 330.365,
+"text": "Mister Swipe here! Interest is my love language! Thirty years of it? Be still, my beating chip!"
+},
+{
+"id": "r705",
+"who": "ruth",
+"t": 330.565,
+"t2": 333.028,
+"text": "Mister Swipe, you would charge interest on a hug."
+},
+{
+"id": "f729",
+"who": "finn",
+"t": 333.228,
+"t2": 341.101,
+"text": "Over the full thirty years, the total interest on this loan adds up to about four hundred sixty two thousand dollars. More than the price of the house itself."
+},
+{
+"id": "h705",
+"who": "homer",
+"t": 341.301,
+"t2": 346.063,
+"text": "So technically, I cost eight hundred thousand dollars? I knew I was special."
+},
+{
+"id": "f730",
+"who": "finn",
+"t": 346.263,
+"t2": 354.246,
+"text": "That doesn't automatically make buying bad. You'd probably refinance if rates fall, or pay extra. But it shows why the interest rate matters so much."
+},
+{
+"id": "f731",
+"who": "finn",
+"t": 355.246,
+"t2": 358.347,
+"text": "Chapter five: the money you need before you even get the keys."
+},
+{
+"id": "f732",
+"who": "finn",
+"t": 358.547,
+"t2": 371.727,
+"text": "First, the down payment. In our example, eighty thousand dollars. Many first time buyers put down less. The typical first time buyer put down about nine percent. But a smaller down payment usually means a bigger loan and often extra insurance for the lender."
+},
+{
+"id": "f733",
+"who": "finn",
+"t": 371.927,
+"t2": 381.936,
+"text": "Second, closing costs. Fees for the loan, the lawyers, the paperwork and the inspection. Often around two to five percent of the price. In our example, let's say about twelve thousand dollars."
+},
+{
+"id": "t707",
+"who": "tyler",
+"t": 382.136,
+"t2": 386.203,
+"text": "Twelve thousand dollars just for paperwork? What is the paper made of? Gold?"
+},
+{
+"id": "f734",
+"who": "finn",
+"t": 386.403,
+"t2": 392.377,
+"text": "Third, an emergency fund. When you rent and the dishwasher breaks, you call the landlord. When you own, you are the landlord."
+},
+{
+"id": "r706",
+"who": "ruth",
+"t": 392.577,
+"t2": 401.038,
+"text": "Rule in my house: never buy a home that empties your savings. The house will find a way to need money in the first month. Every single time."
+},
+{
+"id": "h706",
+"who": "homer",
+"t": 401.238,
+"t2": 406.321,
+"text": "Can confirm. I like to welcome new owners with a surprise leak. It's a tradition."
+},
+{
+"id": "f735",
+"who": "finn",
+"t": 406.521,
+"t2": 413.131,
+"text": "So in our example, a buyer needs roughly ninety two thousand dollars just to get started, plus a cushion for surprises."
+},
+{
+"id": "f736",
+"who": "finn",
+"t": 414.131,
+"t2": 418.321,
+"text": "Chapter six: what renting really costs. Rent is simpler, but it's not free."
+},
+{
+"id": "f737",
+"who": "finn",
+"t": 418.521,
+"t2": 425.299,
+"text": "Let's say a similar house in the same neighborhood rents for two thousand three hundred dollars a month. That's our example renter, Tyler."
+},
+{
+"id": "t708",
+"who": "tyler",
+"t": 425.499,
+"t2": 433.583,
+"text": "Two thousand three hundred. Plus renters insurance, which is cheap, like fifteen or twenty bucks a month. And the landlord fixes the roof. I like that part."
+},
+{
+"id": "f738",
+"who": "finn",
+"t": 433.783,
+"t2": 442.307,
+"text": "The downside? Rent usually goes up over time. In our example, about three percent a year. And you don't own anything at the end. If the landlord sells, you might have to move."
+},
+{
+"id": "r707",
+"who": "ruth",
+"t": 442.507,
+"t2": 448.898,
+"text": "And no painting your walls purple. Ask me how I know. I was nineteen. The landlord was not amused."
+},
+{
+"id": "f739",
+"who": "finn",
+"t": 449.098,
+"t2": 458.851,
+"text": "But renting has big upsides too. You need much less money up front. Usually just a deposit and first month's rent. And you can move easily, for a new job, a new city, or a new adventure."
+},
+{
+"id": "h707",
+"who": "homer",
+"t": 459.051,
+"t2": 464.097,
+"text": "Renters are like dating. Owners are like marriage. I'm not judging. I'm a house."
+},
+{
+"id": "f740",
+"who": "finn",
+"t": 465.097,
+"t2": 471.661,
+"text": "Chapter seven: is renting really throwing money away? You've probably heard it. Why pay your landlord's mortgage when you could pay your own?"
+},
+{
+"id": "f741",
+"who": "finn",
+"t": 471.861,
+"t2": 475.543,
+"text": "Here's the truth. Owners throw money away too. Just in different buckets."
+},
+{
+"id": "f742",
+"who": "finn",
+"t": 475.743,
+"t2": 482.562,
+"text": "Mortgage interest? Gone. Property tax? Gone. Insurance? Gone. Repairs? Gone. Those are costs you never get back, just like rent."
+},
+{
+"id": "t709",
+"who": "tyler",
+"t": 482.762,
+"t2": 487.213,
+"text": "Wait. So the homeowner is also throwing money away, they're just doing it with a nicer lawn?"
+},
+{
+"id": "f743",
+"who": "finn",
+"t": 487.413,
+"t2": 495.678,
+"text": "Exactly. The only part of a mortgage payment that builds wealth is the principal. Plus any rise in the home's value. Everything else is the cost of living there."
+},
+{
+"id": "r708",
+"who": "ruth",
+"t": 495.878,
+"t2": 504.201,
+"text": "Both renters and owners pay to have a roof over their heads. The real question is: whose roof costs less, and what do you do with the difference?"
+},
+{
+"id": "f744",
+"who": "finn",
+"t": 504.401,
+"t2": 507.964,
+"text": "That's the whole key. Remember that sentence. What do you do with the difference?"
+},
+{
+"id": "f745",
+"who": "finn",
+"t": 508.964,
+"t2": 515.195,
+"text": "Chapter eight: a simple rule of thumb. It's called the five percent rule. Lots of money experts use it as a quick first check."
+},
+{
+"id": "f746",
+"who": "finn",
+"t": 515.395,
+"t2": 525.45,
+"text": "Take the price of the home. Multiply by five percent. That's a rough estimate of the yearly costs an owner never gets back. Interest, taxes, upkeep, and the cost of tying up money in the house."
+},
+{
+"id": "f747",
+"who": "finn",
+"t": 525.65,
+"t2": 534.411,
+"text": "For our four hundred thousand dollar house, five percent is twenty thousand dollars a year. Divide by twelve. About one thousand six hundred sixty seven dollars a month."
+},
+{
+"id": "f748",
+"who": "finn",
+"t": 534.611,
+"t2": 541.518,
+"text": "If you can rent a similar home for less than that, renting might be the cheaper choice. If rent is a lot higher, buying starts to look better."
+},
+{
+"id": "t710",
+"who": "tyler",
+"t": 541.718,
+"t2": 547.737,
+"text": "My rent is two thousand three hundred, which is more than one thousand six hundred sixty seven. So buying wins? Let's go!"
+},
+{
+"id": "f749",
+"who": "finn",
+"t": 547.937,
+"t2": 557.618,
+"text": "Not so fast. With mortgage rates over seven percent, the real yearly cost of owning right now is higher than five percent. So this rule is just a starting point, not the final answer."
+},
+{
+"id": "r709",
+"who": "ruth",
+"t": 557.818,
+"t2": 563.585,
+"text": "A rule of thumb is like a thumb, sweetie. Useful. But you wouldn't use it to measure a whole house."
+},
+{
+"id": "f750",
+"who": "finn",
+"t": 564.585,
+"t2": 570.388,
+"text": "Chapter nine: the big race. Two people. Ten years. Same kind of house. Let's see who ends up with more money."
+},
+{
+"id": "f751",
+"who": "finn",
+"t": 570.588,
+"t2": 578.181,
+"text": "In the left lane: Homer's new owner. She buys our four hundred thousand dollar house, with eighty thousand down and twelve thousand in closing costs."
+},
+{
+"id": "f752",
+"who": "finn",
+"t": 578.381,
+"t2": 587.099,
+"text": "In the right lane: Tyler, the renter. Instead of buying, he invests the ninety two thousand dollars. And every month, he also invests the difference between owning and renting."
+},
+{
+"id": "t711",
+"who": "tyler",
+"t": 587.299,
+"t2": 595.547,
+"text": "Because owning costs about three thousand forty, and my rent is two thousand three hundred. So I invest the extra seven hundred and forty. I'm a racer now."
+},
+{
+"id": "f753",
+"who": "finn",
+"t": 595.747,
+"t2": 606.846,
+"text": "For our example, we'll say the house grows in value about three percent a year. Tyler's investments grow about seven percent a year. Rent goes up three percent a year. And when the owner sells, it costs about six percent in fees."
+},
+{
+"id": "f754",
+"who": "finn",
+"t": 607.046,
+"t2": 612.436,
+"text": "Remember, these are just example numbers. Real life can be better or worse. Ready? Ten years. Go!"
+},
+{
+"id": "h708",
+"who": "homer",
+"t": 612.636,
+"t2": 618.652,
+"text": "I'm in this race too, technically. I'll just be sitting here. Growing slowly. Like a tree. With plumbing."
+},
+{
+"id": "f755",
+"who": "finn",
+"t": 618.852,
+"t2": 626.51,
+"text": "After ten years, the owner sells the house, pays the fees and the rest of the loan, and walks away with about two hundred twenty nine thousand dollars."
+},
+{
+"id": "f756",
+"who": "finn",
+"t": 626.71,
+"t2": 631.563,
+"text": "And Tyler? His investment account is worth about two hundred eighty three thousand dollars."
+},
+{
+"id": "t712",
+"who": "tyler",
+"t": 631.763,
+"t2": 635.193,
+"text": "I won?! The renter won?! Somebody get me a trophy. A rented trophy."
+},
+{
+"id": "f757",
+"who": "finn",
+"t": 635.393,
+"t2": 641.851,
+"text": "In this example, yes. Because rent was cheaper than owning, and Tyler actually invested the difference, every single month."
+},
+{
+"id": "r710",
+"who": "ruth",
+"t": 642.051,
+"t2": 649.367,
+"text": "And that last part is the whole secret. Did he actually invest it? Or did he buy nine streaming services and a hot tub?"
+},
+{
+"id": "f758",
+"who": "finn",
+"t": 650.367,
+"t2": 654.17,
+"text": "Chapter ten: the twist. Change just a few things, and the winner changes too."
+},
+{
+"id": "f759",
+"who": "finn",
+"t": 654.37,
+"t2": 665.215,
+"text": "Twist one: what if Tyler doesn't invest the difference? If he just spends it, the owner wins by a mile. After ten years, the owner has about two hundred twenty nine thousand. Tyler has whatever's left in his snack drawer."
+},
+{
+"id": "t713",
+"who": "tyler",
+"t": 665.415,
+"t2": 668.88,
+"text": "Okay, in my defense, the snack drawer is very well organized."
+},
+{
+"id": "f760",
+"who": "finn",
+"t": 669.08,
+"t2": 675.576,
+"text": "This is why some people say a house is a forced savings account. You have to pay the mortgage. Nobody forces you to invest."
+},
+{
+"id": "f761",
+"who": "finn",
+"t": 675.776,
+"t2": 686.696,
+"text": "Twist two: what if rent is higher? If the same house rents for two thousand eight hundred instead, the owner wins after ten years. About two hundred twenty nine thousand, versus about one hundred eighty five thousand for the renter."
+},
+{
+"id": "f762",
+"who": "finn",
+"t": 686.896,
+"t2": 696.769,
+"text": "Twist three: what if home prices grow faster, say four percent a year, and investments grow slower, say six percent? Then the owner wins after ten years, and wins even bigger after twenty."
+},
+{
+"id": "h709",
+"who": "homer",
+"t": 696.969,
+"t2": 701.32,
+"text": "See? I can win races. I just need the right weather. And a good roof."
+},
+{
+"id": "f763",
+"who": "finn",
+"t": 701.52,
+"t2": 709.037,
+"text": "So the honest answer is: it depends. On rent versus price, on how long you stay, on interest rates, and on whether you really invest what you save."
+},
+{
+"id": "r711",
+"who": "ruth",
+"t": 709.237,
+"t2": 715.831,
+"text": "Anybody who tells you there's one right answer for everybody is selling something. Usually a house. Or a course."
+},
+{
+"id": "f764",
+"who": "finn",
+"t": 716.831,
+"t2": 720.281,
+"text": "Chapter eleven: the time rule. How long you stay matters a lot."
+},
+{
+"id": "f765",
+"who": "finn",
+"t": 720.481,
+"t2": 729.264,
+"text": "Buying and selling a house costs a lot. Closing costs when you buy. Agent fees and other costs when you sell. Together, often around eight to ten percent of the price."
+},
+{
+"id": "f766",
+"who": "finn",
+"t": 729.464,
+"t2": 741.942,
+"text": "If you buy and then sell after just two years, those costs eat you alive. In our example, after two years the owner would walk away with about eighty five thousand dollars, while Tyler's investments would be worth about one hundred twenty four thousand."
+},
+{
+"id": "t714",
+"who": "tyler",
+"t": 742.142,
+"t2": 747.814,
+"text": "So buying a house and moving two years later is like buying a car and then immediately driving it into a lake?"
+},
+{
+"id": "f767",
+"who": "finn",
+"t": 748.014,
+"t2": 755.151,
+"text": "Less dramatic, but kind of. Many experts suggest that if you don't plan to stay at least five years, renting is usually the safer choice."
+},
+{
+"id": "r712",
+"who": "ruth",
+"t": 755.351,
+"t2": 760.261,
+"text": "I stayed in my house forty seven years. The house didn't make me rich. Staying put did."
+},
+{
+"id": "h710",
+"who": "homer",
+"t": 760.461,
+"t2": 768.64,
+"text": "Long relationships are my favorite. Ruth even knows which floorboard squeaks. It's the third one. It's my way of saying hello."
+},
+{
+"id": "f768",
+"who": "finn",
+"t": 769.64,
+"t2": 774.957,
+"text": "Chapter twelve: it's not just about money. Some of the biggest reasons to rent or buy are about life."
+},
+{
+"id": "f769",
+"who": "finn",
+"t": 775.157,
+"t2": 782.118,
+"text": "Buying gives you stability. No landlord can make you move. You can paint the walls, build a treehouse, or get a dog the size of a sofa."
+},
+{
+"id": "f770",
+"who": "finn",
+"t": 782.318,
+"t2": 790.176,
+"text": "Renting gives you freedom. You can move for a better job. You don't deal with the broken water heater at midnight. And you don't need a giant pile of cash up front."
+},
+{
+"id": "t715",
+"who": "tyler",
+"t": 790.376,
+"t2": 795.811,
+"text": "I want a dog the size of a sofa. But I also don't want to fix a water heater. This is so hard, bro."
+},
+{
+"id": "r713",
+"who": "ruth",
+"t": 796.011,
+"t2": 802.666,
+"text": "Then you're not ready, sweetie. That's okay. A house isn't a finish line. It's a tool. Use it when it fits your life."
+},
+{
+"id": "s702",
+"who": "swipe",
+"t": 802.866,
+"t2": 808.476,
+"text": "Or! Buy the house AND the sofa dog AND a boat, all on credit! Live now, pay forever!"
+},
+{
+"id": "r714",
+"who": "ruth",
+"t": 808.676,
+"t2": 812.925,
+"text": "Mister Swipe, the only thing you've ever helped anyone own is a payment plan."
+},
+{
+"id": "f771",
+"who": "finn",
+"t": 813.925,
+"t2": 817.906,
+"text": "Chapter thirteen: your rent or buy checklist. Six easy questions."
+},
+{
+"id": "f772",
+"who": "finn",
+"t": 818.106,
+"t2": 822.222,
+"text": "Question one: will I stay at least five years? If not, renting usually wins."
+},
+{
+"id": "f773",
+"who": "finn",
+"t": 822.422,
+"t2": 828.98,
+"text": "Question two: can I afford the whole monthly cost, not just the mortgage? Mortgage, tax, insurance and repairs, all together."
+},
+{
+"id": "r715",
+"who": "ruth",
+"t": 829.18,
+"t2": 836.772,
+"text": "Question three: do I have money for the down payment, the closing costs, and an emergency fund, without emptying my savings?"
+},
+{
+"id": "f774",
+"who": "finn",
+"t": 836.972,
+"t2": 843.261,
+"text": "Question four: how does rent compare to the cost of owning? Try the five percent rule as a quick check. Then do the real math."
+},
+{
+"id": "t716",
+"who": "tyler",
+"t": 843.461,
+"t2": 848.634,
+"text": "Question five: if I rent, will I actually invest the difference? Be honest. Look at your snack drawer."
+},
+{
+"id": "f775",
+"who": "finn",
+"t": 848.834,
+"t2": 853.972,
+"text": "Question six: what do I want my life to look like? Freedom to move, or a place to put down roots?"
+},
+{
+"id": "f776",
+"who": "finn",
+"t": 854.172,
+"t2": 859.921,
+"text": "If most of your answers point to buying, great. If they point to renting, that's not failing. That's being smart."
+},
+{
+"id": "h711",
+"who": "homer",
+"t": 860.121,
+"t2": 863.755,
+"text": "And if you do buy, please clean the gutters. I'm begging you."
+},
+{
+"id": "t717",
+"who": "tyler",
+"t": 864.755,
+"t2": 873.452,
+"text": "Okay. Final answer. I'm renting for now, I'm investing seven hundred dollars a month, and I'm saving for a down payment. Future house, I'm coming for you. Slowly."
+},
+{
+"id": "r716",
+"who": "ruth",
+"t": 873.652,
+"t2": 880.085,
+"text": "And I'm staying right here. Paid off house, squeaky floorboard and all. That's my answer, and it was right for me."
+},
+{
+"id": "f777",
+"who": "finn",
+"t": 880.285,
+"t2": 887.962,
+"text": "So, renting versus buying. Which is smarter? The one that fits your numbers, your timeline, and your life. And whatever you choose, make the difference work for you."
+},
+{
+"id": "f778",
+"who": "finn",
+"t": 888.162,
+"t2": 895.233,
+"text": "And my moth? He rents a corner of my piggy bank. Zero dollars a month. He pays in vibes. Honestly, the best deal in this whole video."
+},
+{
+"id": "h712",
+"who": "homer",
+"t": 895.433,
+"t2": 898.181,
+"text": "Rent free? In this economy? Legend."
+},
+{
+"id": "f779",
+"who": "finn",
+"t": 898.381,
+"t2": 904.223,
+"text": "If this helped you understand renting and buying, hit like and subscribe to Finnomics. See you in the next one."
+}
+]
+}

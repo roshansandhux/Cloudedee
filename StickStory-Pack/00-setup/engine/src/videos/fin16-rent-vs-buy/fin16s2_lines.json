@@ -1,0 +1,82 @@
+{
+"duration": 53.45,
+"lines": [
+{
+"id": "f7b1",
+"who": "finn",
+"t": 0.3,
+"t2": 4.278,
+"text": "Renting is throwing money away. You've heard it a million times. But is it true?"
+},
+{
+"id": "f7b2",
+"who": "finn",
+"t": 4.538,
+"t2": 10.96,
+"text": "Homeowners throw money away too. Mortgage interest, property tax, insurance, repairs. You never get those back either."
+},
+{
+"id": "t7b1",
+"who": "tyler",
+"t": 11.22,
+"t2": 14.473,
+"text": "So owners are also throwing money away, just with a nicer lawn?"
+},
+{
+"id": "f7b3",
+"who": "finn",
+"t": 14.733,
+"t2": 20.28,
+"text": "Pretty much. In year one of a typical loan at today's rates, most of the payment is interest, not ownership."
+},
+{
+"id": "t7b3",
+"who": "tyler",
+"t": 20.54,
+"t2": 23.407,
+"text": "Wait, so in year one I'm kind of renting the house from the bank?"
+},
+{
+"id": "f7b5",
+"who": "finn",
+"t": 23.667,
+"t2": 27.413,
+"text": "Kind of! Early on, most of each payment is the bank's charge for the loan."
+},
+{
+"id": "r7b1",
+"who": "ruth",
+"t": 27.673,
+"t2": 32.01,
+"text": "The real question is: whose roof costs less, and what do you do with the difference?"
+},
+{
+"id": "f7b4",
+"who": "finn",
+"t": 32.27,
+"t2": 37.855,
+"text": "If renting is cheaper and you invest the difference, renting can win. If you spend it, buying usually wins."
+},
+{
+"id": "t7b2",
+"who": "tyler",
+"t": 38.115,
+"t2": 41.369,
+"text": "So the secret isn't renting or buying. It's my snack drawer."
+},
+{
+"id": "r7b2",
+"who": "ruth",
+"t": 41.629,
+"t2": 45.31,
+"text": "And your snack drawer is not an investment account, Tyler. I checked."
+},
+{
+"id": "cta16",
+"who": "finn",
+"t": 46.07,
+"t2": 50.587,
+"text": "Want the full video? Watch it on YouTube! The link is in the description and in my bio!"
+}
+]
+}

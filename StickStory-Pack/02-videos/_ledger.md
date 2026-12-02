@@ -36,3 +36,5 @@ fin15-buffett | 1-4 | memorial portrait + candles · night Omaha vault · teal s
 fin15-buffett | 5-8 | clock stage · family room · trust vault · Gates globe | clock → 5,070 yrs, crowd $470, ladder vs couch, 3 keys, 3 locks + 2034 calendar, $48B meter | counters, locks open | glides | The Will (new) | meter
 fin15-buffett | 9-12 | tax office → courthouse · company city · casino vs farm · porch · sunset | 40% crossed out, open book, nameplates + train, slot machine vs businesses, 5 lessons, thank-you card | stamps, train pass, lesson pops | glides | Swipe, moth Crumb Trust | -
 Topics already made: … · Who Gets Warren Buffett's $160 Billion? (fin15)
+fin16-rent-vs-buy | 1-16 | 16 rooms/streets (see CLAUDE.md) | Chapter template: Finn left + auto speaker slot right + centre graphic | stacked cost blocks, interest bars, buckets, 5% formula, 2-lane race, twist cards, checklist | auto glide Finn↔slot | Homer (new) | line, bars, race lanes
+Topics already made: … · Renting vs Buying a House (fin16)

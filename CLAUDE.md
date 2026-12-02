@@ -104,6 +104,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `carla` | Officer Carla – FICTIONAL US Customs officer (fin13) | rig2 navy uniform, dark bob, peaked cap (`CARLA` + `capHat` in fin13 kit) | offline Kokoro af_sarah | `kokoro:af_sarah` |
 | `goldie` | Goldie – diva gold bar, "darling" (fin14) | shiny gold ingot with lashes, sparkles, 999.9 (`Goldie` in fin14 kit, not a rig) | offline Kokoro bf_emma ×1.02 +4% | `kokoro:bf_emma` |
 | `will` | The Will – talking parchment scroll with WB wax seal (fin15) | scroll, eyes, wax seal (`WillScroll` in fin15 kit, not a rig) | offline Kokoro bm_daniel ×1.0 +2% | `kokoro:bm_daniel` |
+| `homer` | Homer – the talking house (fin16) | house with window eyes, door mouth, chimney smoke, little legs (`Homer` in fin16 kit, not a rig) | offline Kokoro am_santa ×1.02 | `kokoro:am_santa` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -310,6 +311,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Facts: ≈ 99.5% → charitable trust run by Susie, Howard, Peter, unanimous decisions, shares to foundations by Dec 31 2034; kids' own share < 1%; ≈ $48B to Gates Foundation since 2006, none after death; estate tax up to 40% but charity not taxed; will public at Douglas County Courthouse; Greg Abel CEO (Jan 2026), Howard chairman (Sept 2026); first stock at 11 ≈ $114; 1958 house $31,500; most wealth after 60; $1/s → ≈ 5,070 years; ≈ $470 per American; last warning "casino".
 - Looks: Finn navy jacket + white shirt; Tyler forest green; Ruth soft blue. Locations: candle-lit memorial portrait, night Omaha vault, teal studio, 1940s-style Omaha street, purple clock stage, family-room ladder vs money couch, trust vault with 3 locks, Gates globe room, estate tax office → courthouse, company city with train, casino vs business farm, porch with fence, sunset "Thank you, Warren".
 - Thumbnails: "WHO GETS IT?" warm Buffett + $160B vault + 3 keys; parchment "Last Will 99.5% → CHARITY"; split poster "$160,000,000,000 · KIDS <1% vs WORLD 99%".
+
+### fin16 – "Renting vs Buying a House: Which Is Smarter?" (15:05, owner asked 15–20 min + easy explanations; NO thumbnails – owner) + Shorts fin16s1 (real monthly cost), fin16s2 (is renting throwing money away?)
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin16-rent-vs-buy with a new reusable **Chapter.tsx** template (auto "speaker slot" keeps whoever speaks on screen; camera glides Finn ↔ slot) – reuse for long videos.
+- New character **Homer** the talking house (door = mouth; "I've started doing yoga to cope", "please clean the gutters", "rent free? in this economy? legend").
+- Ruth bought her house in 1979, stayed 47 years ("staying put made me rich"), named the roof-leak bucket Gerald (1994), painted a rental purple at 19. Tyler rents above a laundromat, invests $740/mo difference in the race, "snack drawer is very well organized", final: rents + invests + saves for a down payment. Swipe: "interest is my love language". Moth rents a piggy-bank corner "paid in vibes".
+- Example: $400K house, 20% down, 7.2% → ≈ $3,040/mo all-in vs $2,300 rent; 10-yr race renter ≈ $283K vs buyer ≈ $229K; twists (renter spends / rent $2,800 / homes +4% stocks +6%) → buyer wins; sell after 2 yrs buyer ≈ $85K vs renter ≈ $124K; 5% rule $1,667/mo.
+- Looks: Finn mustard hoodie; Tyler red; Ruth sage. Locations: sunny open-house street, olive studio, blue-hour street, purple handcuffs room, beige cost room, navy bank room, mint upfront room, violet rent room, buckets room, teal 5% room, sky race track, ember twist room, pale-blue time room, split buy/rent wall, cream checklist, sunset street. Music: curious_explainer (main), tech_pulse (s1), lofi_chill (s2).
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

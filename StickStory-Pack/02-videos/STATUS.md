@@ -59,3 +59,5 @@ Simple search titles (owner asked for titles people actually search):
 9. Is Your Savings Account Beating Inflation? · 10. Is a Recession Coming in 2027?
 - Owner picked "Who Gets Warren Buffett's $150 Billion? After his death" → fin15-buffett built (≈ $160B per sources).
 - **Current stage: fin15 delivered. Next: new topic on request.**
+
+## fin16 – Renting vs Buying (owner: 15–20 min, easy, no thumbnails) → built, 15:05 + 2 Shorts. **Current stage: delivered.**
