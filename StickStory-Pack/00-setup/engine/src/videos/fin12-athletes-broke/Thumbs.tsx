@@ -55,3 +55,38 @@ export const Thumb3: React.FC = () => <AbsoluteFill style={{background: 'radial-
   <TopText parts={[['$885K', 'w'], ['→ ?', 'box']]} size={170} />
   <Badge />
 </AbsoluteFill>;
+
+// ---------- Thumb4 (owner reference video ZJhPjeZxL_I, 2026-12-02): "text-behind-the-star" poster look ----------
+// giant condensed white words across the top with the caricature's head IN FRONT of them, a second line at the bottom,
+// floating bankruptcy/foreclosure papers (one red-circled), faint $ signs, dark navy with a warm glow behind the head.
+const Paper: React.FC<{x: number; y: number; r: number; s?: number; title: string; circle?: boolean; blur?: number}> = ({x, y, r, s = 1, title, circle, blur = 0}) =>
+  <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} style={{filter: `blur(${blur}px) drop-shadow(0 18px 24px rgba(0,0,0,.55))`}}>
+    <path d="M-150,-200 L150,-200 L150,170 L120,200 L-150,200Z" fill="#f4f1ea" />
+    {title.split('\n').map((t, i) => <text key={i} y={-150 + i * 40} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={34} fill="#1a1a22">{t}</text>)}
+    {Array.from({length: 9}, (_, i) => <rect key={i} x={-120} y={-60 + i * 26} width={i % 3 === 2 ? 150 : 240} height={8} rx={4} fill="#b9b4aa" />)}
+    <path d="M40,170 q20,-30 40,0 t40,-10" stroke="#3a3a5a" strokeWidth={4} fill="none" />
+    {circle && <ellipse cx={-30} cy={-20} rx={140} ry={58} fill="none" stroke={RED} strokeWidth={9} transform="rotate(-6)" />}
+  </g>;
+const Wide: React.FC<{y: number; w: number; size: number; children: string; x?: number; fill?: string}> = ({y, w, size, children, x = 960, fill = 'url(#silver)'}) =>
+  <text x={x} y={y} textAnchor="middle" textLength={w} lengthAdjust="spacingAndGlyphs" fontFamily="Montserrat" fontWeight={900} fontSize={size}
+    fill={fill} style={{filter: 'drop-shadow(0 10px 18px rgba(0,0,0,.7))'}}>{children}</text>;
+export const Thumb4: React.FC = () => <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 38%, #3a2a1a 0%, #12182a 38%, #070a14 75%, #03050a 100%)'}}>
+  <svg width={1920} height={1080} style={{position: 'absolute'}}>
+    <defs><linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffffff" /><stop offset="0.6" stopColor="#f1efe9" /><stop offset="1" stopColor="#bdb8ae" /></linearGradient></defs>
+    {/* stadium light bokeh */}
+    {Array.from({length: 14}, (_, i) => <circle key={i} cx={random('b' + i) * 1920} cy={random('bb' + i) * 600} r={20 + random('br' + i) * 40} fill="#ffd9a0" opacity={0.1} style={{filter: 'blur(8px)'}} />)}
+    <circle cx={960} cy={360} r={330} fill="#ffb060" opacity={0.35} style={{filter: 'blur(90px)'}} />
+    {[[230, 470, -12, 150], [1700, 600, 14, 170], [1500, 950, -8, 110]].map(([x, y, r, s], i) => <text key={i} x={x} y={y} transform={`rotate(${r} ${x} ${y})`} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={s} fill="#9fb0d0" opacity={0.22} style={{filter: 'blur(3px)'}}>$</text>)}
+    <Wide y={370} w={1840} size={360}>BROKE ROOKIE</Wide>
+    {/* papers behind the star */}
+    <Paper x={1600} y={430} r={12} s={0.85} title={'BANKRUPTCY\nNOTICE'} blur={1.5} />
+    <Paper x={150} y={900} r={-18} s={0.85} title={'FINAL\nNOTICE'} blur={3} />
+    <g transform="translate(960 540)"><Caricature id="r4" R={260} L={RAYC} e="panic" rim="#ffb060" sweat={2} /></g>
+    <Paper x={430} y={640} r={-14} s={1} title={'FORECLOSURE\nNOTICE'} circle />
+    <Wide y={1010} w={820} size={170} x={700}>$2 MILLION</Wide>
+    <path d="M1135,950 H1235 M1205,915 L1250,950 L1205,985" stroke={RED} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" fill="none" style={{filter: 'drop-shadow(0 6px 10px rgba(0,0,0,.7))'}} />
+    <Wide y={1010} w={210} size={170} x={1380} fill={RED}>$0</Wide>
+    <g transform="translate(1745 700) scale(0.75)" style={{filter: 'drop-shadow(0 0 18px #47d7ff)'}}><Caricature id="f4" R={130} L={FINN} e="shock" rim="#47d7ff" sweat={1} /></g>
+  </svg>
+  <Badge />
+</AbsoluteFill>;

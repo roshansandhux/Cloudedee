@@ -14,7 +14,7 @@ import { Fin08Video, DURATION as F8_DUR } from "./videos/fin08-nvidia/Video";
 import { Short1 as F8S1, Short2 as F8S2, S1_DUR as F8S1_DUR, S2_DUR as F8S2_DUR } from "./videos/fin08-nvidia/Shorts";
 import { Fin12Video, DURATION as F12_DUR } from "./videos/fin12-athletes-broke/Video";
 import { Short1 as F12S1, Short2 as F12S2, S1_DUR as F12S1_DUR, S2_DUR as F12S2_DUR } from "./videos/fin12-athletes-broke/Shorts";
-import { Thumb1 as F12T1, Thumb2 as F12T2, Thumb3 as F12T3 } from "./videos/fin12-athletes-broke/Thumbs";
+import { Thumb1 as F12T1, Thumb2 as F12T2, Thumb3 as F12T3, Thumb4 as F12T4 } from "./videos/fin12-athletes-broke/Thumbs";
 import { Fin11Video, DURATION as F11_DUR } from "./videos/fin11-ai-bubble/Video";
 import { Short1 as F11S1, Short2 as F11S2, S1_DUR as F11S1_DUR, S2_DUR as F11S2_DUR } from "./videos/fin11-ai-bubble/Shorts";
 import { Thumb1 as F11T1, Thumb2 as F11T2, Thumb3 as F11T3, ThumbAI3 as F11TA3 } from "./videos/fin11-ai-bubble/Thumbs";
@@ -48,6 +48,7 @@ export const Root: React.FC = () => <>
   <Composition id="Fin12Thumb1" component={F12T1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin12Thumb2" component={F12T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin12Thumb3" component={F12T3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin12Thumb4" component={F12T4} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin11AiBubble" component={Fin11Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F11_DUR * 30)} />
   <Composition id="Fin11Short1" component={F11S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F11S1_DUR * 30)} />
   <Composition id="Fin11Short2" component={F11S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F11S2_DUR * 30)} />
