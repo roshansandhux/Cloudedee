@@ -1,0 +1,107 @@
+{
+"duration": 40.51,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -38,
+"loop": true
+},
+{
+"t": 0.05,
+"name": "boom",
+"gain": -14
+},
+{
+"t": 0.15,
+"name": "whoosh",
+"gain": -17
+},
+{
+"t": 2.714,
+"name": "click",
+"gain": -15
+},
+{
+"t": 6.367,
+"name": "tick",
+"gain": -16
+},
+{
+"t": 8.946,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 12.18,
+"name": "boom",
+"gain": -13
+},
+{
+"t": 15.974,
+"name": "sparkle",
+"gain": -18
+},
+{
+"t": 19.36,
+"name": "whoosh",
+"gain": -17
+},
+{
+"t": 20.704,
+"name": "blip",
+"gain": -15
+},
+{
+"t": 22.817,
+"name": "tick",
+"gain": -17
+},
+{
+"t": 23.317,
+"name": "tick",
+"gain": -17
+},
+{
+"t": 23.817,
+"name": "tick",
+"gain": -17
+},
+{
+"t": 24.317,
+"name": "tick",
+"gain": -17
+},
+{
+"t": 24.817,
+"name": "tick",
+"gain": -17
+},
+{
+"t": 25.107,
+"name": "error",
+"gain": -16
+},
+{
+"t": 29.144,
+"name": "womp",
+"gain": -17
+},
+{
+"t": 31.893,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 32.946000000000005,
+"name": "whip",
+"gain": -15
+},
+{
+"t": 34.092,
+"name": "sparkle",
+"gain": -18
+}
+],
+"ticks": []
+}

@@ -1,0 +1,75 @@
+{
+"duration": 40.51,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 2.272,
+"text": "Stop buying stuff at two in the morning."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 2.512,
+"t2": 4.536,
+"text": "Finn. Phone down. What's in the cart?"
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.776,
+"t2": 9.714,
+"text": "Okay, here's the trick. Wait twenty four hours before you buy anything over fifty dollars."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.954,
+"t2": 14.462,
+"text": "Two fifty dollar impulse buys a week is five thousand two hundred dollars a year."
+},
+{
+"id": "r02",
+"who": "ruth",
+"t": 14.702,
+"t2": 17.883,
+"text": "That's a used car. Or a very fancy vacation for me."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 18.123,
+"t2": 21.887,
+"text": "So put it in the cart, close the app, and set a reminder for tomorrow."
+},
+{
+"id": "r03",
+"who": "ruth",
+"t": 22.127,
+"t2": 25.577,
+"text": "And that timer that says ten minutes left? It's there to rush you."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 25.817,
+"t2": 29.426,
+"text": "Even crazier: by the next day, half my cart looked kind of dumb."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 29.666,
+"t2": 32.506,
+"text": "Still want it after a day? Then buy it, guilt free."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 33.246,
+"t2": 37.475,
+"text": "Comment WAIT if you're trying this. And check out my channel, the link's in my bio!"
+}
+]
+}

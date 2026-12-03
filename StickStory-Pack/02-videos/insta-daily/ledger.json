@@ -83,6 +83,27 @@
    "status": "queued",
    "date": "2026-12-03",
    "file": "/home/user/Cloudedee/deliverables/insta/queue/2026-12-03/r004-penny-vs-million.mp4"
+  },
+  {
+   "id": "r005",
+   "kind": "reel",
+   "topic": "24-hour rule for impulse buys ($50 x 2 x 52 = $5,200), fake countdown timers – 2 a.m. bedroom",
+   "status": "queued",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "p004",
+   "kind": "post",
+   "topic": "pay yourself first 10% ($1,500 -> $150 x 26 = $3,900) – 3-panel comic",
+   "status": "queued",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "p005",
+   "kind": "post",
+   "topic": "3 investing myths (fractional shares $1-5, S&P 500 index ~500 cos, US custodial account) – myth/fact split",
+   "status": "queued",
+   "date": "2026-12-03"
   }
  ]
 }
