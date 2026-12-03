@@ -8,3 +8,8 @@
 - Music: ORIGINAL, synthesised in code (`00-setup/tools/make_music.py`, ducked by `duck_bed.py`): no samples, no licence needed (music sites are blocked from this environment).
 - 1-minute SAMPLE delivered 2026-12-03: `99-exports/aca-2027-premiums-sample.mp4` (composition `AcaSample`, mix -16 LUFS). Waiting for approval/changes.
 - Next: Stage 5 - full 15-min script (after sample approval).
+- 2026-12-03: sample approved ("Its good continue and make full video"). Script written per chapter in `vo/ch/chN.txt` (voice am_michael, Kokoro).
+- Full build: `AcaFull` (src/videos/aca-2027-premiums/Full.tsx) = cold open + 10 chapters (Ch1-Ch8, Ch6b, ChX) with 3 s chapter cards. 14:56.
+- Audio: `vo/build_full_audio.py <sched.json>` -> full_vo.wav + cues_full.json; music_full.wav (make_music 84 bpm seed 7); bed via duck_bed; `public/aca-2027-premiums/full_mix.wav` = -16.4 LUFS / -1.5 dBTP.
+- Render: `bash ../tools/render_long.sh AcaFull ../../99-exports/aca-2027-premiums.mp4 public/aca-2027-premiums/full_mix.wav 60` (resumable chunks).
+- Next: deliver full video, then Stage 9 thumbnails when asked.

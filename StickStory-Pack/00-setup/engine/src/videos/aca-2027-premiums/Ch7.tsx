@@ -76,7 +76,7 @@ const SB2: React.FC = () => {
     </svg>
     {s > L(8) && <div style={{ position: "absolute", left: 760, top: 470, width: 400, textAlign: "center", fontFamily: S.hand, fontWeight: 700, fontSize: 40, color: "#fff", opacity: prog(s, L(8), 0.3) }}>pre-tax savings</div>}
     {under && <Slam x={960} y={120} t={t0 + 1.8} text="BACK UNDER THE LINE" size={70} color={S.accent.green} out={L(11) - 0.2} />}
-    {s > L(10) && <Stamp x={960} y={640} t={L(10) + 0.3} text="HELP IS BACK" color={S.accent.green} rot={-4} size={54} />}
+    {s > L(10) && <Stamp x={960} y={730} t={L(10) + 0.3} text="HELP IS BACK" color={S.accent.green} rot={-4} size={42} />}
     {s > L(11) && <Card x={1250} y={60} w={600} h={150} t={L(11)} rot={2} bg="linear-gradient(#fff,#eef)"><div style={{ padding: "24px 28px", fontSize: 32, fontWeight: 900 }}>Ask a tax professional<br /><span style={{ fontSize: 26, color: "#6a6a72" }}>how this works for you</span></div></Card>}
     <Source text="Illustrative · traditional IRA / SEP / HSA contributions can reduce MAGI; rules and limits apply" t={L(8)} />
   </DarkStage>;
@@ -174,9 +174,9 @@ const SH: React.FC = () => {
   return <AbsoluteFill style={{ background: "#2a1a10" }}>
     <Cam keys={cam}><Bakery id="c7h" mood="night" lp={lp} tp={tp} le={le} te={te} tProp={s > L(39) - 0.1 ? <g transform="translate(-4,-8)"><Mug w={54} /></g> : undefined}
       front={s > L(38) - 0.4 ? <Laptop x={560} y={740} w={330} flip /> : undefined} /></Cam>
-    {s > L(38) && s < L(41) && <div style={{ position: "absolute", left: 50, top: 110, width: 560, height: 400, borderRadius: 16, background: "#fff", border: `6px solid ${S.ink}`, overflow: "hidden", fontFamily: S.bold, transform: `scale(${prog(s, L(38), 0.4, Easing.out(Easing.back(1.5)))})`, transformOrigin: "0 0" }}>
+    {s > L(38) && s < L(41) && <div style={{ position: "absolute", left: 50, top: 80, width: 560, height: 360, borderRadius: 16, background: "#fff", border: `6px solid ${S.ink}`, overflow: "hidden", fontFamily: S.bold, transform: `scale(${prog(s, L(38), 0.4, Easing.out(Easing.back(1.5)))})`, transformOrigin: "0 0" }}>
       <div style={{ height: 50, background: "#1f7a3a", color: "#fff", fontSize: 24, fontWeight: 900, lineHeight: "50px", paddingLeft: 20 }}>2027 HEALTH PLAN · spreadsheet</div>
-      {Array.from({ length: 6 }, (_, r) => <div key={r} style={{ display: "flex", borderBottom: "2px solid #dde", height: 56, opacity: r < rows ? 1 : 0, fontSize: 24, fontWeight: 800, alignItems: "center" }}>
+      {Array.from({ length: 6 }, (_, r) => <div key={r} style={{ display: "flex", borderBottom: "2px solid #dde", height: 50, opacity: r < rows ? 1 : 0, fontSize: 24, fontWeight: 800, alignItems: "center" }}>
         {[["Income estimate", "Retirement saving", "HSA", "New MAGI", "Plan A", "Plan B"][r], ["$85,000", "−$X,XXX", "−$X,XXX", "< $84,600 ✔", "$$$", "$$ ✔"][r]].map((c, k) => <div key={k} style={{ flex: 1, paddingLeft: 16, color: k && r === 3 ? "#1f7a3a" : "#2b2b30", borderRight: k ? "none" : "2px solid #dde" }}>{c}</div>)}</div>)}</div>}
     {s > L(41) && <Tag x={70} y={760} text="NEW ESTIMATE: JUST UNDER THE CLIFF" t={L(41)} cps={26} color={S.accent.green} size={40} />}
     {bill > 0 && <Card x={1260} y={120} w={580} h={330} t={L(42) + 0.1} rot={2}><div style={{ padding: "30px 40px" }}><div style={{ fontSize: 26, fontWeight: 900, color: "#8a8a92", letterSpacing: 2 }}>MONTHLY BILL</div>
