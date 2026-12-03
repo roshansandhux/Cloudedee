@@ -6,6 +6,9 @@ import { RamSample2, DURATION2 } from "./videos/example-ram/Ram2";
 import { PlateCity, PlateWall, PlateChair, PlateDesk, PlateFg } from "./videos/example-ram/RoomPlates";
 import { MapPlate } from "./videos/example-ram/MapPlate";
 import { ExThumb1, ExThumb2, ExThumb3 } from "./videos/example-ram/Thumbs";
+import * as PC from "./videos/paycheck-48h/plates";
+import { PcRigSheet } from "./videos/paycheck-48h/RigSheet";
+import { Paycheck } from "./videos/paycheck-48h/Paycheck";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -16,4 +19,9 @@ export const Root: React.FC = () => <>
   <Composition id="ExThumb1" component={ExThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="ExThumb2" component={ExThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="ExThumb3" component={ExThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  {/* ---- paycheck-48h ---- */}
+  {(["PcNight", "PcBed", "PcKitchen", "PcLiving", "PcGate", "PcOffice", "PcStore", "PcRest", "PcStreet", "PcCar", "PcTable", "PcFridgeIn", "PcGrain"] as const).map((id) =>
+    <Composition key={id} id={id} component={(PC as any)[id]} width={2400} height={1400} fps={30} durationInFrames={1} />)}
+  <Composition id="PcRigSheet" component={PcRigSheet} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Paycheck" component={Paycheck} width={1920} height={1080} fps={30} durationInFrames={5400} />
 </>;

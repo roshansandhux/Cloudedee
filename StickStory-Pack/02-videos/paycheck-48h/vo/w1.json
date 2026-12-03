@@ -1,0 +1,37 @@
+[
+ {
+  "word": "For",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "eight",
+  "start": 0.13,
+  "end": 0.34
+ },
+ {
+  "word": "seconds",
+  "start": 0.34,
+  "end": 0.91
+ },
+ {
+  "word": "I",
+  "start": 1.07,
+  "end": 1.15
+ },
+ {
+  "word": "was",
+  "start": 1.15,
+  "end": 1.32
+ },
+ {
+  "word": "doing",
+  "start": 1.32,
+  "end": 1.67
+ },
+ {
+  "word": "great",
+  "start": 1.67,
+  "end": 2.07
+ }
+]

@@ -1,0 +1,9 @@
+"Your Paycheck Died in 48 Hours" - Finn Sticks (original animated short, 3:00)
+
+Story: fiction. Finn and Jules are invented characters; any resemblance to real people is coincidental.
+Voice: AI-generated text-to-speech (Kokoro, voice "am_michael"), run offline.
+Art & animation: every frame drawn in code (React/Remotion SVG). No stock footage, no AI images.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+Mix: -16 LUFS integrated, -1.5 dBTP.
+
+Suggested YouTube disclosure: "Altered or synthetic content: Yes" (AI voice).

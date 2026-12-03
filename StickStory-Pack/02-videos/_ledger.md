@@ -6,4 +6,10 @@ _example-ram | 2 | black card | caption card + chip | handwritten type, 3D chip 
 _example-ram | 3 | tilted night world map (Pacific) | beams + icons + routes | RAM→HBM flip, freeze ring, chips flow to Taiwan GPU | wide tilt 18° → glide to Korea tilt 50° → pull back | - | map: beams + routes
 _example-ram | 4 | same room, PC case | detail → character | empty slots ring, sad hold of last stick | close on case → long glide to Sam | Sam sad | -
 _example-ram | 5 | glossy grid stage | 3D bars | hero bar shoots up, +90% slam, quarter bracket | tilt 64° → crane to 50° | - | 3D bars
-Topics already made: RAM prices 2026 (sample only)
+paycheck-48h | 1 | top-down nightstand + dark bedroom (moonlit window) | phone lock-screen insert / lying head on pillow | 8-second gap deposit -> rent, one eye opens | slow push on phone, close on face, wide title | Finn: cream head, olive hoodie, hair curl | -
+paycheck-48h | 2 | kitchen morning, transit gate, office cubicle, supermarket belt, open fridge | one action per shot, expense tags bottom-left | balance $380 -> $168, Friday montage on rhythmic score | locked mid shots, gentle drifts | Finn; cashier arm (maroon sleeve) | -
+paycheck-48h | 3 | living-room couch, text thread, warm booth restaurant, rainy street, car back seat | two-shot booth + inserts | typed-then-deleted reply, glass catch, puddle splash, bokeh window reflection | drop-in, insert, glide to lap phone | Finn + Jules (mustard sweater, rust beanie, freckles) | -
+paycheck-48h | 4 | kitchen stove night, counter phone, microwave clock, calendar | inserts + stare close-up | subscription renew, phone flipped face-down, score cuts at $79 | static inserts, slow pushes | Finn | -
+paycheck-48h | 5 | top-down wooden table, kitchen wall | scrap-paper ledger + receipts | handwritten sums, ring on $168, pinned note | locked top-down creep, push on wall | Finn | handwritten ledger
+paycheck-48h | 6 | opening nightstand repeated, messages, fridge with onion | mirror of opening + payoff text | "Is it eggs again?" | repeat of opening path | Finn | -
+Topics already made: RAM prices 2026 (sample only); Your Paycheck Died in 48 Hours (original short, Finn Sticks)
