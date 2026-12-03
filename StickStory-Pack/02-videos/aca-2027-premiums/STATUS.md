@@ -12,4 +12,4 @@
 - Full build: `AcaFull` (src/videos/aca-2027-premiums/Full.tsx) = cold open + 10 chapters (Ch1-Ch8, Ch6b, ChX) with 3 s chapter cards. 14:56.
 - Audio: `vo/build_full_audio.py <sched.json>` -> full_vo.wav + cues_full.json; music_full.wav (make_music 84 bpm seed 7); bed via duck_bed; `public/aca-2027-premiums/full_mix.wav` = -16.4 LUFS / -1.5 dBTP.
 - Render: `bash ../tools/render_long.sh AcaFull ../../99-exports/aca-2027-premiums.mp4 public/aca-2027-premiums/full_mix.wav 60` (resumable chunks).
-- FULL VIDEO delivered 2026-12-03: `99-exports/aca-2027-premiums.mp4` (14:56, -16.4 LUFS). Next: Stage 9 thumbnails on request.
+- FULL VIDEO delivered 2026-12-03: `99-exports/aca-2027-premiums.mp4` (14:56, -16.4 LUFS). Thumbnails: skipped (viewer said no). Video complete.
