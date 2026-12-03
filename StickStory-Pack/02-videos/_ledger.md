@@ -38,3 +38,5 @@ fin15-buffett | 9-12 | tax office → courthouse · company city · casino vs fa
 Topics already made: … · Who Gets Warren Buffett's $160 Billion? (fin15)
 fin16-rent-vs-buy | 1-16 | 16 rooms/streets (see CLAUDE.md) | Chapter template: Finn left + auto speaker slot right + centre graphic | stacked cost blocks, interest bars, buckets, 5% formula, 2-lane race, twist cards, checklist | auto glide Finn↔slot | Homer (new) | line, bars, race lanes
 Topics already made: … · Renting vs Buying a House (fin16)
+fin17-us-debt | 1-13 | 14 rooms (see CLAUDE.md) | fin16 Chapter template (slot: tyler/ruth/bondie/swipe) | debt pie, live counters, $100-bill ring around Earth, podium, 100-dot grid, history bars, interest bars, debt-ceiling bar | auto glide Finn↔slot | Bondie (new) | pie, line, bars, dots
+Topics already made: … · Who Really Owns the US National Debt? (fin17)

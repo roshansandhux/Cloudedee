@@ -61,3 +61,5 @@ Simple search titles (owner asked for titles people actually search):
 - **Current stage: fin15 delivered. Next: new topic on request.**
 
 ## fin16 – Renting vs Buying (owner: 15–20 min, easy, no thumbnails) → built, 15:05 + 2 Shorts. **Current stage: delivered.**
+
+## fin17 – Who Really Owns the US National Debt? (It's Not China) (vidIQ-researched topic, title 97) → built, 11:49 + 2 Shorts + 3 thumbnails. **Current stage: rendering / delivered.**

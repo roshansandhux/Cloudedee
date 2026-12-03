@@ -1,0 +1,663 @@
+{
+"duration": 709.26,
+"lines": [
+{
+"id": "f801",
+"who": "finn",
+"t": 0.4,
+"t2": 9.14,
+"text": "Meet Tyler. Last month he borrowed twenty dollars from his mom, fifty from his best friend, and ten from his own piggy bank. He wrote an I O U for every single one."
+},
+{
+"id": "t801",
+"who": "tyler",
+"t": 9.34,
+"t2": 14.945,
+"text": "I'm basically a small country now. I have debt, I have paperwork, and I have no idea who I owe the most."
+},
+{
+"id": "f802",
+"who": "finn",
+"t": 15.145,
+"t2": 22.042,
+"text": "Funny thing is, America has the same problem. Just bigger. The United States government owes almost forty one trillion dollars."
+},
+{
+"id": "r801",
+"who": "ruth",
+"t": 22.242,
+"t2": 27.448,
+"text": "And every time I ask someone who it owes all that money to, they say the same thing. China."
+},
+{
+"id": "f803",
+"who": "finn",
+"t": 27.648,
+"t2": 35.706,
+"text": "But that's not true. China owns less than two cents of every dollar. So who really owns the US national debt? Today we follow the money, step by step."
+},
+{
+"id": "b801",
+"who": "bondie",
+"t": 35.906,
+"t2": 42.489,
+"text": "And I'm Bondie, a United States Treasury bond. I'm basically a very fancy I O U. With a seal. And excellent posture."
+},
+{
+"id": "f804",
+"who": "finn",
+"t": 44.089,
+"t2": 53.66,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. My biggest debt is two dollars to my sister. She charges interest in chores."
+},
+{
+"id": "f805",
+"who": "finn",
+"t": 53.859,
+"t2": 65.586,
+"text": "Today: how big forty trillion really is, how a country borrows money, the surprising part where America owes itself, the Federal Reserve, the foreign countries, the real winners, the huge interest bill, and what all of this means for your wallet."
+},
+{
+"id": "f806",
+"who": "finn",
+"t": 65.786,
+"t2": 68.731,
+"text": "Let's go find out who's holding all those I O Us."
+},
+{
+"id": "f807",
+"who": "finn",
+"t": 69.731,
+"t2": 77.794,
+"text": "Chapter one: how big is forty trillion dollars? On December first, twenty twenty six, the official number was about forty point eight five trillion dollars."
+},
+{
+"id": "f808",
+"who": "finn",
+"t": 77.994,
+"t2": 89.273,
+"text": "That number is so big your brain just turns it into the word big. So let's make it smaller. Split it between every person in America, babies included, and everyone gets a bill for about one hundred nineteen thousand dollars."
+},
+{
+"id": "t802",
+"who": "tyler",
+"t": 89.473,
+"t2": 94.036,
+"text": "A hundred and nineteen thousand?! I just found out I owe money and I didn't even buy anything."
+},
+{
+"id": "f809",
+"who": "finn",
+"t": 94.236,
+"t2": 98.988,
+"text": "Per household, that's about three hundred nine thousand dollars. More than a lot of houses cost."
+},
+{
+"id": "f810",
+"who": "finn",
+"t": 99.188,
+"t2": 107.074,
+"text": "Now imagine stacking it in hundred dollar bills. The stack would be about forty four thousand kilometers tall. That's longer than the whole way around the Earth."
+},
+{
+"id": "r802",
+"who": "ruth",
+"t": 107.274,
+"t2": 114.816,
+"text": "And if you paid it back one dollar every second, day and night, no weekends, you'd finish in about one point three million years."
+},
+{
+"id": "t803",
+"who": "tyler",
+"t": 115.016,
+"t2": 117.985,
+"text": "Okay, so I'm not paying it back with my allowance. Got it."
+},
+{
+"id": "f811",
+"who": "finn",
+"t": 118.985,
+"t2": 128.736,
+"text": "Chapter two: how does a country even borrow money? It's simple. The government spends more than it collects in taxes. In twenty twenty six, the gap, called the deficit, was about two trillion dollars."
+},
+{
+"id": "f812",
+"who": "finn",
+"t": 128.936,
+"t2": 137.5,
+"text": "That's about five and a half billion dollars every single day. To cover the gap, the US Treasury sells I O Us to anyone who wants them. And that's where Bondie comes in."
+},
+{
+"id": "b802",
+"who": "bondie",
+"t": 137.7,
+"t2": 144.539,
+"text": "You give the government money today. The government promises to pay you back later, plus interest. That's it. That's my whole personality."
+},
+{
+"id": "f813",
+"who": "finn",
+"t": 144.739,
+"t2": 154.276,
+"text": "There are three main kinds. Treasury bills, for one year or less. Treasury notes, for two to ten years. And Treasury bonds, for twenty or thirty years. Together, people just call them Treasuries."
+},
+{
+"id": "b803",
+"who": "bondie",
+"t": 154.476,
+"t2": 159.307,
+"text": "Bills are my little cousins. Notes are my siblings. I'm the oldest. Thirty years. I've seen things."
+},
+{
+"id": "f814",
+"who": "finn",
+"t": 159.507,
+"t2": 168.298,
+"text": "The Treasury sells them at auctions, all year long. Big banks, funds and even regular people can buy them. Whoever owns these I O Us, owns a piece of the national debt."
+},
+{
+"id": "t804",
+"who": "tyler",
+"t": 168.498,
+"t2": 174.276,
+"text": "So the debt isn't one giant loan from one giant guy. It's millions of little I O Us owned by everybody?"
+},
+{
+"id": "f815",
+"who": "finn",
+"t": 174.476,
+"t2": 179.299,
+"text": "Exactly. So the real question is: who's holding all those I O Us? Let's cut the pie."
+},
+{
+"id": "f816",
+"who": "finn",
+"t": 180.299,
+"t2": 187.521,
+"text": "Chapter three: the plot twist. Almost one fifth of the debt, about seven point eight trillion dollars, is owed by the government to itself."
+},
+{
+"id": "t805",
+"who": "tyler",
+"t": 187.721,
+"t2": 193.405,
+"text": "Wait. How do you owe money to yourself? That's like me owing ten bucks to my own piggy bank. Which, honestly, I do."
+},
+{
+"id": "f817",
+"who": "finn",
+"t": 193.605,
+"t2": 204.011,
+"text": "Kind of exactly like that! Programs like Social Security collect money from paychecks. When they collect more than they need right now, the extra is lent to the Treasury, in exchange for special I O Us."
+},
+{
+"id": "f818",
+"who": "finn",
+"t": 204.211,
+"t2": 214.601,
+"text": "These are called trust funds. The Social Security trust fund is the biggest single one, with about two point six trillion dollars. Military and government worker retirement funds hold big chunks too."
+},
+{
+"id": "r803",
+"who": "ruth",
+"t": 214.801,
+"t2": 222.053,
+"text": "So part of the debt is basically my Social Security, sitting in a drawer, waiting for me. I'd like it to hurry up a little."
+},
+{
+"id": "f819",
+"who": "finn",
+"t": 222.253,
+"t2": 231.472,
+"text": "This part is called intragovernmental debt. The other four fifths, about thirty three trillion dollars, is held by the public. That means anyone outside the government. Let's meet them."
+},
+{
+"id": "f820",
+"who": "finn",
+"t": 232.472,
+"t2": 241.036,
+"text": "Chapter four: the Federal Reserve. The Fed is America's central bank. It's the one that sets interest rates. And it owns about four and a half trillion dollars of Treasuries."
+},
+{
+"id": "b804",
+"who": "bondie",
+"t": 241.236,
+"t2": 245.718,
+"text": "The Fed is my favorite customer. Quiet. Reliable. Never asks me how I'm feeling."
+},
+{
+"id": "f821",
+"who": "finn",
+"t": 245.918,
+"t2": 256.074,
+"text": "In bad times, like twenty twenty, the Fed bought huge amounts of Treasuries to keep money flowing and interest rates low. At the peak in twenty twenty two, it held about five point eight trillion."
+},
+{
+"id": "t806",
+"who": "tyler",
+"t": 256.274,
+"t2": 262.368,
+"text": "Wait, so the government borrows money, and the bank that makes the money buys the I O Us? That sounds like a magic trick."
+},
+{
+"id": "f822",
+"who": "finn",
+"t": 262.568,
+"t2": 271.567,
+"text": "It's complicated, and economists argue about it a lot. Since twenty twenty two, the Fed has been slowly shrinking that pile, letting bonds expire without buying new ones."
+},
+{
+"id": "r804",
+"who": "ruth",
+"t": 271.767,
+"t2": 276.294,
+"text": "Like me cleaning out my freezer. Slowly. With a lot of mystery containers."
+},
+{
+"id": "f823",
+"who": "finn",
+"t": 277.294,
+"t2": 287.393,
+"text": "Chapter five: the foreign countries. Here's the part everybody gets wrong. All foreign holders together own about nine point three trillion dollars. That's less than a third of the debt held by the public."
+},
+{
+"id": "f824",
+"who": "finn",
+"t": 287.593,
+"t2": 295.616,
+"text": "And number one is not China. It's Japan, with about one point oh six trillion dollars. Number two is the United Kingdom, with almost one trillion."
+},
+{
+"id": "t807",
+"who": "tyler",
+"t": 295.816,
+"t2": 299.498,
+"text": "The UK? Like, tea and the king and double decker buses? They're number two?"
+},
+{
+"id": "f825",
+"who": "finn",
+"t": 299.698,
+"t2": 309.355,
+"text": "Kind of! But there's a catch. The official numbers count where the bonds are stored, not who really owns them. London is a giant money hub, so investors from all over the world keep their Treasuries there."
+},
+{
+"id": "f826",
+"who": "finn",
+"t": 309.555,
+"t2": 319.584,
+"text": "Number three is China, with about five hundred sixty four billion dollars. And China's pile has been shrinking for years. In twenty twenty six, it dropped to the lowest level since two thousand eight."
+},
+{
+"id": "r805",
+"who": "ruth",
+"t": 319.784,
+"t2": 326.07,
+"text": "So all those people at my bridge club who blame China? Wrong. I'm printing this chart and bringing it on Tuesday."
+},
+{
+"id": "f827",
+"who": "finn",
+"t": 326.27,
+"t2": 334.317,
+"text": "Put it all together. Japan owns about two and a half percent of the total debt. China owns about one point four percent. Less than two cents of every dollar."
+},
+{
+"id": "b805",
+"who": "bondie",
+"t": 334.517,
+"t2": 341.075,
+"text": "Countries like me because I'm safe. When the world gets scary, everyone runs to me. I'm like a big warm blanket made of paper."
+},
+{
+"id": "f828",
+"who": "finn",
+"t": 341.275,
+"t2": 352.351,
+"text": "And here's a trend worth watching. Around two thousand eight, foreign buyers held about half of the debt owned by the public. Today it's under a third. Foreigners still buy a lot, but America's own buyers have grown much faster."
+},
+{
+"id": "f829",
+"who": "finn",
+"t": 353.351,
+"t2": 357.208,
+"text": "Chapter six: so who owns the rest? Mostly, Americans. Here's the list."
+},
+{
+"id": "f830",
+"who": "finn",
+"t": 357.408,
+"t2": 367.117,
+"text": "Mutual funds, including money market funds, own about five point one trillion. Banks own about two point two trillion. State and local governments, about one point six trillion."
+},
+{
+"id": "f831",
+"who": "finn",
+"t": 367.317,
+"t2": 378.174,
+"text": "Pension funds own about one point two trillion, and insurance companies about six hundred billion. Then there's a big group of everyone else: hedge funds, companies and regular families, roughly eight trillion more."
+},
+{
+"id": "t808",
+"who": "tyler",
+"t": 378.374,
+"t2": 381.912,
+"text": "Okay, but I don't own any of this. I own a bike and a really good hoodie."
+},
+{
+"id": "f832",
+"who": "finn",
+"t": 382.112,
+"t2": 393.584,
+"text": "Are you sure? If your family has a retirement account, a money market fund or money in a bank, some of that is probably invested in Treasuries. A lot of regular people own a tiny piece of the national debt without knowing it."
+},
+{
+"id": "r806",
+"who": "ruth",
+"t": 393.784,
+"t2": 402.113,
+"text": "I know it! I've been buying savings bonds since nineteen seventy four. Every grandchild got one on their birthday. Tyler, you got three."
+},
+{
+"id": "t809",
+"who": "tyler",
+"t": 402.313,
+"t2": 406.353,
+"text": "Grandma, I thought those were fancy birthday cards. I used one as a bookmark."
+},
+{
+"id": "r807",
+"who": "ruth",
+"t": 406.553,
+"t2": 410.872,
+"text": "Then you have been bookmarking the United States government, sweetie. Go find it."
+},
+{
+"id": "f833",
+"who": "finn",
+"t": 411.072,
+"t2": 421.523,
+"text": "So here's the big answer. Add up the trust funds, the Fed, and all the American buyers, and Americans own about three quarters of America's debt. It's mostly a loan from Americans to their own government."
+},
+{
+"id": "b806",
+"who": "bondie",
+"t": 421.723,
+"t2": 425.618,
+"text": "Surprise! Most of my owners live in America. We have barbecues together."
+},
+{
+"id": "f834",
+"who": "finn",
+"t": 426.618,
+"t2": 429.62,
+"text": "Chapter seven: how did we get here? Let's go back in time."
+},
+{
+"id": "f835",
+"who": "finn",
+"t": 429.82,
+"t2": 439.222,
+"text": "In seventeen ninety, right after the Revolutionary War, the new country owed about seventy five million dollars. In nineteen eighty one, the debt crossed one trillion for the first time."
+},
+{
+"id": "f836",
+"who": "finn",
+"t": 439.422,
+"t2": 450.654,
+"text": "Then it sped up. Ten trillion in two thousand eight, during the financial crisis. Twenty trillion in twenty seventeen. Thirty trillion in twenty twenty two, after the pandemic. And forty trillion in twenty twenty six."
+},
+{
+"id": "t810",
+"who": "tyler",
+"t": 450.854,
+"t2": 455.116,
+"text": "Ten trillion every few years? That's like my snack budget. It also only goes up."
+},
+{
+"id": "f837",
+"who": "finn",
+"t": 455.316,
+"t2": 464.183,
+"text": "Wars, tax cuts, recessions, the pandemic, and growing costs for health care and retirement. Both parties have added to it. The deficit just never really goes away."
+},
+{
+"id": "r808",
+"who": "ruth",
+"t": 464.383,
+"t2": 471.042,
+"text": "In my day, a trillion was a number you only heard in astronomy class. Now it's on the evening news every night."
+},
+{
+"id": "f838",
+"who": "finn",
+"t": 472.042,
+"t2": 481.175,
+"text": "Chapter eight: the interest bill. Remember, every I O U pays interest. And in twenty twenty six, the government's net interest bill was about one point one four trillion dollars."
+},
+{
+"id": "t811",
+"who": "tyler",
+"t": 481.375,
+"t2": 484.088,
+"text": "Just the interest? Not even paying back the actual debt?"
+},
+{
+"id": "f839",
+"who": "finn",
+"t": 484.288,
+"t2": 494.47,
+"text": "Just the interest. That's about three point one billion dollars a day. Around thirty six thousand dollars every second. While you watched this sentence, the interest meter ran over a hundred thousand dollars."
+},
+{
+"id": "f840",
+"who": "finn",
+"t": 494.67,
+"t2": 501.782,
+"text": "In twenty twenty six, interest cost more than the whole military budget, and more than Medicare. Only Social Security costs more."
+},
+{
+"id": "s801",
+"who": "swipe",
+"t": 501.982,
+"t2": 509.44,
+"text": "Interest bigger than the army? Oh, I love this customer. Can I offer the United States a premium platinum card?"
+},
+{
+"id": "r809",
+"who": "ruth",
+"t": 509.64,
+"t2": 513.28,
+"text": "Absolutely not. That country needs a budget, not another card."
+},
+{
+"id": "f841",
+"who": "finn",
+"t": 513.48,
+"t2": 523.211,
+"text": "Why did it jump? A few years ago, the government borrowed at super low rates. Now old I O Us are expiring and being replaced with new ones at higher rates. Same debt, bigger interest bill."
+},
+{
+"id": "b807",
+"who": "bondie",
+"t": 523.411,
+"t2": 528.58,
+"text": "When my old friends retire, the new bonds come in asking for twice the interest. Kids these days."
+},
+{
+"id": "f842",
+"who": "finn",
+"t": 529.58,
+"t2": 534.268,
+"text": "Chapter nine: is this like a credit card? Kind of. But also, not really. Let's compare."
+},
+{
+"id": "f843",
+"who": "finn",
+"t": 534.468,
+"t2": 544.548,
+"text": "Difference one: the US borrows in its own currency, dollars. Difference two: a country never really dies, so it doesn't have to pay everything back. It just keeps rolling old I O Us into new ones."
+},
+{
+"id": "t812",
+"who": "tyler",
+"t": 544.748,
+"t2": 547.915,
+"text": "So it's like paying my credit card with another credit card, forever?"
+},
+{
+"id": "f844",
+"who": "finn",
+"t": 548.115,
+"t2": 556.725,
+"text": "That's the scary version. As long as lenders trust you and the interest stays affordable, rolling over works. The problem is when the debt grows faster than the economy."
+},
+{
+"id": "f845",
+"who": "finn",
+"t": 556.925,
+"t2": 568.086,
+"text": "Right now, the debt is about the same size as the whole US economy for a year. In May twenty twenty five, Moody's became the last of the three big rating agencies to lower America's perfect triple A score."
+},
+{
+"id": "r810",
+"who": "ruth",
+"t": 568.286,
+"t2": 572.031,
+"text": "Still a very good grade, sweetie. But it's no longer the gold star."
+},
+{
+"id": "f846",
+"who": "finn",
+"t": 572.231,
+"t2": 584.418,
+"text": "And there's one more rule. Congress sets a limit on how much the Treasury can borrow, called the debt ceiling. Right now it's forty one point one trillion. We're only about two hundred fifty billion away. So expect that word on the news again soon."
+},
+{
+"id": "s802",
+"who": "swipe",
+"t": 584.618,
+"t2": 588.992,
+"text": "A limit? Pfft. I raise limits all the time. Ask me how."
+},
+{
+"id": "r811",
+"who": "ruth",
+"t": 589.192,
+"t2": 590.78,
+"text": "Nobody asked you. Out."
+},
+{
+"id": "f847",
+"who": "finn",
+"t": 591.78,
+"t2": 594.521,
+"text": "Chapter ten: what does all this mean for YOU? Three things."
+},
+{
+"id": "f848",
+"who": "finn",
+"t": 594.721,
+"t2": 602.84,
+"text": "One: interest rates. When the government borrows a lot, it can push up rates for everyone. That can make car loans, mortgages and credit cards more expensive."
+},
+{
+"id": "f849",
+"who": "finn",
+"t": 603.04,
+"t2": 613.469,
+"text": "Two: future taxes and spending. Every dollar of interest is a dollar that can't go to schools, roads or anything else. Someday, someone pays for that, with higher taxes, smaller programs, or both."
+},
+{
+"id": "f850",
+"who": "finn",
+"t": 613.669,
+"t2": 623.612,
+"text": "Three: it's also a tool for you. Treasuries are one of the safest places to keep money. Lots of people use Treasury bills, money market funds or savings bonds for their emergency fund."
+},
+{
+"id": "r812",
+"who": "ruth",
+"t": 623.812,
+"t2": 628.36,
+"text": "Safe and boring. My two favorite words. Right after coupon and clearance."
+},
+{
+"id": "t813",
+"who": "tyler",
+"t": 628.56,
+"t2": 634.04,
+"text": "So I can't fix the national debt, but I can stop making my own debt worse. And maybe find that bookmark."
+},
+{
+"id": "f851",
+"who": "finn",
+"t": 635.04,
+"t2": 642.425,
+"text": "Okay, quick recap. Rule one: the national debt is millions of I O Us called Treasuries, about forty point eight five trillion dollars."
+},
+{
+"id": "f852",
+"who": "finn",
+"t": 642.625,
+"t2": 650.627,
+"text": "Rule two: about one fifth is owed to the government's own trust funds, like Social Security. Rule three: the Fed holds about four and a half trillion."
+},
+{
+"id": "f853",
+"who": "finn",
+"t": 650.827,
+"t2": 659.415,
+"text": "Rule four: foreign holders own less than a third of the public part. Japan is number one. China is number three, with only about one point four percent of the total."
+},
+{
+"id": "f854",
+"who": "finn",
+"t": 659.615,
+"t2": 668.589,
+"text": "Rule five: Americans own about three quarters of America's debt. And rule six: the real danger isn't who owns it, it's the interest bill, now over a trillion dollars a year."
+},
+{
+"id": "t814",
+"who": "tyler",
+"t": 669.589,
+"t2": 678.184,
+"text": "Update. I paid back my mom, I paid back my friend, and my piggy bank forgave me. I am officially debt free. Like a very small, very responsible country."
+},
+{
+"id": "r813",
+"who": "ruth",
+"t": 678.384,
+"t2": 682.441,
+"text": "And I found your savings bond, Tyler. It was in your math book. Fitting."
+},
+{
+"id": "f855",
+"who": "finn",
+"t": 682.641,
+"t2": 691.426,
+"text": "So who really owns the US national debt? Mostly, Americans. Retirees, banks, funds, the Fed and families. And a little bit of Japan, the UK and China."
+},
+{
+"id": "f856",
+"who": "finn",
+"t": 691.626,
+"t2": 699.189,
+"text": "And my moth? He lent me one crumb last week. I wrote him an I O U. So technically, he owns all of my debt. He's the Japan of my piggy bank."
+},
+{
+"id": "b808",
+"who": "bondie",
+"t": 699.389,
+"t2": 701.998,
+"text": "A crumb with interest? Smart moth. I respect him."
+},
+{
+"id": "f857",
+"who": "finn",
+"t": 702.198,
+"t2": 707.859,
+"text": "If this helped you understand the national debt, hit like and subscribe to Finnomics. See you in the next one."
+}
+]
+}

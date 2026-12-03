@@ -107,6 +107,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `goldie` | Goldie – diva gold bar, "darling" (fin14) | shiny gold ingot with lashes, sparkles, 999.9 (`Goldie` in fin14 kit, not a rig) | offline Kokoro bf_emma ×1.02 +4% | `kokoro:bf_emma` |
 | `will` | The Will – talking parchment scroll with WB wax seal (fin15) | scroll, eyes, wax seal (`WillScroll` in fin15 kit, not a rig) | offline Kokoro bm_daniel ×1.0 +2% | `kokoro:bm_daniel` |
 | `homer` | Homer – the talking house (fin16) | house with window eyes, door mouth, chimney smoke, little legs (`Homer` in fin16 kit, not a rig) | offline Kokoro am_santa ×1.02 | `kokoro:am_santa` |
+| `bondie` | Bondie – a talking US Treasury bond (fin17) | engraved green-bordered certificate, big eyes, red bow tie, gold US seal, coupon tabs, little legs (`Bondie` in fin17 kit, not a rig) | offline Kokoro am_liam ×1.04 +5% | `kokoro:am_liam` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -320,6 +321,14 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Ruth bought her house in 1979, stayed 47 years ("staying put made me rich"), named the roof-leak bucket Gerald (1994), painted a rental purple at 19. Tyler rents above a laundromat, invests $740/mo difference in the race, "snack drawer is very well organized", final: rents + invests + saves for a down payment. Swipe: "interest is my love language". Moth rents a piggy-bank corner "paid in vibes".
 - Example: $400K house, 20% down, 7.2% → ≈ $3,040/mo all-in vs $2,300 rent; 10-yr race renter ≈ $283K vs buyer ≈ $229K; twists (renter spends / rent $2,800 / homes +4% stocks +6%) → buyer wins; sell after 2 yrs buyer ≈ $85K vs renter ≈ $124K; 5% rule $1,667/mo.
 - Looks: Finn mustard hoodie; Tyler red; Ruth sage. Locations: sunny open-house street, olive studio, blue-hour street, purple handcuffs room, beige cost room, navy bank room, mint upfront room, violet rent room, buckets room, teal 5% room, sky race track, ember twist room, pale-blue time room, split buy/rent wall, cream checklist, sunset street. Music: curious_explainer (main), tech_pulse (s1), lofi_chill (s2).
+
+### fin17 – "Who Really Owns the US National Debt? (It's Not China)" (11:49, StickStory documentary format, no captions) + Shorts fin17s1 (not China), fin17s2 ($1.14T interest bill)
+- Topic picked from vidIQ outliers/keyword research (first video with vidIQ-scored titles: main 97, Shorts 94/82). Built in StickStory-Pack/00-setup/engine/src/videos/fin17-us-debt (Chapter template from fin16, speaker slot now tyler/ruth/bondie/swipe).
+- New character **Bondie** (Treasury bond: "a very fancy IOU, with a seal and excellent posture", "the Fed never asks how I'm feeling", "a big warm blanket made of paper", "kids these days").
+- Tyler wrote IOUs to his mom ($20), best friend ($50) and his own piggy bank ($10) → paid them all back, "a very small, very responsible country"; used Ruth's birthday savings bond as a bookmark (found in his math book). Ruth: savings bonds for every grandchild since 1974, bridge-club China myth. Swipe offered the USA a platinum card. Moth lent Finn one crumb → "the Japan of my piggy bank".
+- Facts: $40.85T (Dec 1 2026); intragov ≈ $7.8T (19%), SS trust fund ≈ $2.6T; Fed ≈ $4.5T (peak ≈ $5.8T 2022); foreign ≈ $9.3T (< 1/3 of public; ≈ 1/2 around 2008); Japan $1.06T, UK $0.99T (custody caveat), China $0.56T (≈ 1.4%, lowest since 2008); mutual funds 5.1, banks 2.2, state/local 1.6, pensions 1.2, insurers 0.6; Americans ≈ 3/4; net interest ≈ $1.14T FY26 > defense & Medicare; ≈ $3.1B/day ≈ $36k/s; deficit ≈ $2T; ceiling $41.1T; Moody's Aa1 May 2025; per person ≈ $119k.
+- Looks: Finn burgundy hoodie + cream print; Tyler cobalt; Ruth coral. Locations: dusk bedroom IOU board, burgundy studio, starry space, Treasury columns, purple trust-fund room, navy Fed hall, teal foreign room, mint "rest" room, sepia history, red interest room, purple credit-card room, green "you" room, cream recap, sunset street.
+- Thumbnails: dark top-text "THE REAL OWNER" (pie, China slice circled), notebook "WE OWE… US?", daylight "$40.85 TRILLION" + Bondie on IOU mountain. Music: dark_news (main), tech_pulse (s1), curious_explainer (s2).
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

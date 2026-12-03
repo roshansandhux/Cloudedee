@@ -1,0 +1,82 @@
+{
+"duration": 59.39,
+"lines": [
+{
+"id": "h8a0",
+"who": "finn",
+"t": 0.3,
+"t2": 4.193,
+"text": "Everyone thinks China owns America's debt. That's not even close."
+},
+{
+"id": "f8a1",
+"who": "finn",
+"t": 4.453,
+"t2": 9.326,
+"text": "America owes about forty point eight five trillion dollars. So who's the biggest lender?"
+},
+{
+"id": "t8a1",
+"who": "tyler",
+"t": 9.586,
+"t2": 11.586,
+"text": "Easy. China. Everybody knows that."
+},
+{
+"id": "f8a2",
+"who": "finn",
+"t": 11.846,
+"t2": 19.754,
+"text": "Nope. China owns about five hundred sixty four billion. That's only about one point four percent. Japan owns more. Even the UK owns more."
+},
+{
+"id": "t8a2",
+"who": "tyler",
+"t": 20.014,
+"t2": 21.159,
+"text": "Then who owns the rest?!"
+},
+{
+"id": "f8a3",
+"who": "finn",
+"t": 21.419,
+"t2": 28.919,
+"text": "Americans! The government's own trust funds, like Social Security, about seven point eight trillion. The Fed, about four and a half trillion."
+},
+{
+"id": "f8a4",
+"who": "finn",
+"t": 29.179,
+"t2": 35.618,
+"text": "Plus banks, mutual funds, pension funds and regular families. All together, Americans own about three quarters of it."
+},
+{
+"id": "r8a1",
+"who": "ruth",
+"t": 35.878,
+"t2": 41.976,
+"text": "So it's mostly a loan from Americans to their own government, sweetie. Like borrowing from your own cookie jar."
+},
+{
+"id": "t8a3",
+"who": "tyler",
+"t": 42.236,
+"t2": 45.446,
+"text": "So the scary foreign villain is\u2026 my own retirement account?"
+},
+{
+"id": "r8a2",
+"who": "ruth",
+"t": 45.706,
+"t2": 49.412,
+"text": "And my savings bonds. Every birthday since nineteen seventy four."
+},
+{
+"id": "ctx17",
+"who": "finn",
+"t": 50.172,
+"t2": 56.53,
+"text": "Tap the video link just below our video title on your screen to watch the full breakdown, or check our Instagram bio!"
+}
+]
+}

@@ -1,0 +1,82 @@
+{
+"duration": 57.72,
+"lines": [
+{
+"id": "h8b0",
+"who": "finn",
+"t": 0.3,
+"t2": 4.522,
+"text": "America now spends more on interest than on its whole military. Watch this."
+},
+{
+"id": "f8b1",
+"who": "finn",
+"t": 4.782,
+"t2": 10.212,
+"text": "In twenty twenty six, the government's net interest bill was about one point one four trillion dollars."
+},
+{
+"id": "t8b1",
+"who": "tyler",
+"t": 10.472,
+"t2": 11.664,
+"text": "For what?! What did they buy?"
+},
+{
+"id": "f8b2",
+"who": "finn",
+"t": 11.924,
+"t2": 19.252,
+"text": "Nothing new. That's just the interest on old I O Us. About three point one billion dollars a day. Around thirty six thousand every second."
+},
+{
+"id": "t8b2",
+"who": "tyler",
+"t": 19.512,
+"t2": 23.107,
+"text": "Every second? I've lost like a million dollars just listening to this!"
+},
+{
+"id": "f8b3",
+"who": "finn",
+"t": 23.367,
+"t2": 27.585,
+"text": "It's more than defense. More than Medicare. Only Social Security costs more."
+},
+{
+"id": "s8b1",
+"who": "swipe",
+"t": 27.845,
+"t2": 32.122,
+"text": "Finally, a customer after my own heart. Minimum payments forever!"
+},
+{
+"id": "r8b1",
+"who": "ruth",
+"t": 32.382,
+"t2": 38.046,
+"text": "Old loans at low rates are being replaced with new ones at higher rates. Same debt, bigger bill."
+},
+{
+"id": "f8b4",
+"who": "finn",
+"t": 38.306,
+"t2": 44.219,
+"text": "Every dollar of interest is a dollar that can't go to schools or roads. So yes, it matters for your wallet too."
+},
+{
+"id": "t8b3",
+"who": "tyler",
+"t": 44.479,
+"t2": 47.742,
+"text": "Lesson learned. Interest is only fun when you're the one getting it."
+},
+{
+"id": "ctx17",
+"who": "finn",
+"t": 48.502,
+"t2": 54.86,
+"text": "Tap the video link just below our video title on your screen to watch the full breakdown, or check our Instagram bio!"
+}
+]
+}
