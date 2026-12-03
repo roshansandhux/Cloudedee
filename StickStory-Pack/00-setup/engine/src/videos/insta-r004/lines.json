@@ -1,0 +1,89 @@
+{
+"duration": 44.21,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 2.604,
+"text": "A single penny can beat a million dollars."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 2.844,
+"t2": 4.903,
+"text": "No way. I'm taking the million. Right now."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.143,
+"t2": 8.942,
+"text": "Okay. I take one penny, and it doubles every day for thirty days."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.182,
+"t2": 11.495,
+"text": "Day ten? Five dollars and twelve cents."
+},
+{
+"id": "t02",
+"who": "tyler",
+"t": 11.735,
+"t2": 13.334,
+"text": "Ha! Enjoy your sandwich, bro."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 13.574,
+"t2": 16.788,
+"text": "Day twenty: five thousand, two hundred forty two dollars."
+},
+{
+"id": "t03",
+"who": "tyler",
+"t": 17.028,
+"t2": 18.506,
+"text": "Still way less than my million!"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 18.746,
+"t2": 21.662,
+"text": "Day thirty: five point three seven million dollars."
+},
+{
+"id": "t04",
+"who": "tyler",
+"t": 21.902,
+"t2": 22.539,
+"text": "Wait, what?!"
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 22.779,
+"t2": 28.046,
+"text": "Even crazier: on day twenty nine, I only had half. Half the money showed up on the very last day."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 28.286,
+"t2": 36.067,
+"text": "Real investing grows way slower, and it's never guaranteed. But the rule is the same. The biggest growth comes at the end. Start early, and don't quit."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 36.807,
+"t2": 41.167,
+"text": "Comment PENNY if you'd take the penny. And check out my channel, the link's in my bio!"
+}
+]
+}

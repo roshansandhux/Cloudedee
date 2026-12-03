@@ -41,6 +41,15 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 - **Captions:** line 1 = the hook (it is what shows before "…more"). Replace the old YouTube line with:
   `👉 More finance videos on my channel – link in bio 🔗`
 
+## 1c. Creator skills (owner-provided, 2026-12-03) – `.claude/skills/creator-*`
+- **Every Reel script follows `creator-reel-script`:** 1 HOOK (bold claim, ≤ 8 words) · 2 CLARIFY (one plain sentence) · 3 PROOF (2–3 real,
+  checked numbers) · 4 TWIST ("even crazier…", keeps people to the end) · 5 CTA. 30–45 s (≈ 90–130 words), short spoken sentences, never invent numbers.
+- **Pick the hook with `creator-hook-lab`:** write hooks across 5 angles, score curiosity/clarity/specificity, use the top one; no clickbait the video can't pay off.
+- **CTA = comment keyword + channel:** "Comment <KEYWORD> if … – and check out my channel, the link's in my bio!" Only promise what we actually do
+  (we do NOT auto-DM anything, so never say "comment X and I'll send you…"). Put the keyword in the caption too ("💬 Comment PENNY …").
+- Image posts may use `creator-carousel` (cover hook < 8 words, one idea per slide, last slide = CTA) when a topic needs steps.
+- Reference: Reel r004 "A penny vs a million" (`src/videos/insta-r004`, `02-videos/insta-r004-penny`).
+
 ## 2. Reels (×2) – 30–50 s, 1080×1920, StickStory style
 - **Tools (since 2026-12-02):** audio = `python3 02-videos/insta-daily/build_audio.py <video folder> insta-rNNN <music.wav>` (script.py defines `R` and `cues(T, W)`, see insta-r002); shared Reel parts in `src/videos/insta-kit/kit.tsx` (Big, EndCard, usePop, mkTrack); check sheet = `bash 02-videos/insta-daily/sheet.sh InstaRNNN <out.jpg> <sec> <sec> …` (one 0.4-scale preview render, much faster than stills). Dry-run prints "failed" for unpublished items – that is normal.
 - Folder: `02-videos/insta-rNNN-<slug>/` with `script.py` (list `R` of `(id, who, text)`, sources on top, ≤ ~650 chars) and
