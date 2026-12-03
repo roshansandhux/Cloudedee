@@ -1,0 +1,21 @@
+How do you buy a whole company?|0.45
+You don't pay for all of it with cash.|0.4
+Think about how families buy a house.|0.15
+They pay a small part, the down payment, and borrow the rest from a bank.|0.15
+That loan is a mortgage.|0.4
+Buyout firms do the same thing with companies.|0.15
+They put in some money from the jar, and borrow the rest.|0.4
+Here's why.|0.15
+Imagine Leo buys a hundred dollar castle with thirty dollars of his own money and seventy dollars borrowed.|0.4
+Later he sells the castle for a hundred and thirty dollars.|0.15
+He pays back the seventy dollars.|0.4
+Leo started with thirty dollars and walked away with sixty dollars.|0.15
+He doubled his money, even though the castle only grew thirty percent.|0.4
+That's the magic of borrowing.|0.15
+Grown-ups call it leverage.|0.4
+But it works the other way too.|0.15
+If the castle drops to eighty dollars, Leo still owes seventy dollars.|0.15
+Now his thirty dollars is worth just ten dollars.|0.4
+Borrowing makes the wins bigger... and the losses bigger.|0.4
+And here's something important: the loan usually sits on the company that was bought, not on Blackstone.|0.15
+Illustrative numbers here, by the way, real deals are much more complicated.|0.6

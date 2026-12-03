@@ -1,0 +1,492 @@
+[
+ {
+  "word": "There",
+  "start": 0.25,
+  "end": 0.42
+ },
+ {
+  "word": "is",
+  "start": 0.42,
+  "end": 0.53
+ },
+ {
+  "word": "a",
+  "start": 0.53,
+  "end": 0.57
+ },
+ {
+  "word": "company",
+  "start": 0.57,
+  "end": 1.18
+ },
+ {
+  "word": "you",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "word": "have",
+  "start": 1.44,
+  "end": 1.56
+ },
+ {
+  "word": "probably",
+  "start": 1.56,
+  "end": 2.17
+ },
+ {
+  "word": "never",
+  "start": 2.17,
+  "end": 2.55
+ },
+ {
+  "word": "thought",
+  "start": 2.55,
+  "end": 2.88
+ },
+ {
+  "word": "about",
+  "start": 2.88,
+  "end": 3.26
+ },
+ {
+  "word": "But",
+  "start": 3.73,
+  "end": 3.83
+ },
+ {
+  "word": "its",
+  "start": 3.83,
+  "end": 3.98
+ },
+ {
+  "word": "funds",
+  "start": 3.98,
+  "end": 4.52
+ },
+ {
+  "word": "may",
+  "start": 4.52,
+  "end": 4.73
+ },
+ {
+  "word": "own",
+  "start": 4.73,
+  "end": 5.06
+ },
+ {
+  "word": "the",
+  "start": 5.06,
+  "end": 5.18
+ },
+ {
+  "word": "apartment",
+  "start": 5.18,
+  "end": 5.77
+ },
+ {
+  "word": "down",
+  "start": 5.77,
+  "end": 6.03
+ },
+ {
+  "word": "your",
+  "start": 6.03,
+  "end": 6.16
+ },
+ {
+  "word": "street",
+  "start": 6.16,
+  "end": 6.72
+ },
+ {
+  "word": "the",
+  "start": 7.15,
+  "end": 7.21
+ },
+ {
+  "word": "warehouse",
+  "start": 7.21,
+  "end": 7.93
+ },
+ {
+  "word": "that",
+  "start": 7.93,
+  "end": 8.12
+ },
+ {
+  "word": "ships",
+  "start": 8.12,
+  "end": 8.45
+ },
+ {
+  "word": "your",
+  "start": 8.45,
+  "end": 8.55
+ },
+ {
+  "word": "packages",
+  "start": 8.55,
+  "end": 9.4
+ },
+ {
+  "word": "and",
+  "start": 9.79,
+  "end": 9.92
+ },
+ {
+  "word": "a",
+  "start": 9.92,
+  "end": 9.95
+ },
+ {
+  "word": "slice",
+  "start": 9.95,
+  "end": 10.47
+ },
+ {
+  "word": "of",
+  "start": 10.47,
+  "end": 10.6
+ },
+ {
+  "word": "the",
+  "start": 10.6,
+  "end": 10.67
+ },
+ {
+  "word": "pension",
+  "start": 10.67,
+  "end": 11.21
+ },
+ {
+  "word": "that",
+  "start": 11.21,
+  "end": 11.39
+ },
+ {
+  "word": "pays",
+  "start": 11.39,
+  "end": 11.78
+ },
+ {
+  "word": "your",
+  "start": 11.78,
+  "end": 11.9
+ },
+ {
+  "word": "teacher's",
+  "start": 11.9,
+  "end": 12.47
+ },
+ {
+  "word": "retirement",
+  "start": 12.47,
+  "end": 13.25
+ },
+ {
+  "word": "It",
+  "start": 13.7,
+  "end": 13.81
+ },
+ {
+  "word": "manages",
+  "start": 13.81,
+  "end": 14.4
+ },
+ {
+  "word": "about",
+  "start": 14.4,
+  "end": 14.74
+ },
+ {
+  "word": "one",
+  "start": 14.74,
+  "end": 15.05
+ },
+ {
+  "word": "point",
+  "start": 15.05,
+  "end": 15.42
+ },
+ {
+  "word": "three",
+  "start": 15.42,
+  "end": 15.71
+ },
+ {
+  "word": "seven",
+  "start": 15.71,
+  "end": 16.11
+ },
+ {
+  "word": "trillion",
+  "start": 16.11,
+  "end": 16.56
+ },
+ {
+  "word": "dollars",
+  "start": 16.56,
+  "end": 17.16
+ },
+ {
+  "word": "That",
+  "start": 17.66,
+  "end": 17.85
+ },
+ {
+  "word": "is",
+  "start": 17.85,
+  "end": 17.99
+ },
+ {
+  "word": "more",
+  "start": 17.99,
+  "end": 18.3
+ },
+ {
+  "word": "than",
+  "start": 18.3,
+  "end": 18.45
+ },
+ {
+  "word": "the",
+  "start": 18.45,
+  "end": 18.52
+ },
+ {
+  "word": "whole",
+  "start": 18.52,
+  "end": 18.91
+ },
+ {
+  "word": "economy",
+  "start": 18.91,
+  "end": 19.53
+ },
+ {
+  "word": "of",
+  "start": 19.53,
+  "end": 19.65
+ },
+ {
+  "word": "most",
+  "start": 19.65,
+  "end": 19.99
+ },
+ {
+  "word": "countries",
+  "start": 19.99,
+  "end": 20.65
+ },
+ {
+  "word": "Leo",
+  "start": 21.14,
+  "end": 21.57
+ },
+ {
+  "word": "who",
+  "start": 21.57,
+  "end": 21.72
+ },
+ {
+  "word": "is",
+  "start": 21.72,
+  "end": 21.85
+ },
+ {
+  "word": "five",
+  "start": 21.85,
+  "end": 22.36
+ },
+ {
+  "word": "asks",
+  "start": 22.67,
+  "end": 23.07
+ },
+ {
+  "word": "the",
+  "start": 23.07,
+  "end": 23.22
+ },
+ {
+  "word": "only",
+  "start": 23.22,
+  "end": 23.57
+ },
+ {
+  "word": "question",
+  "start": 23.57,
+  "end": 24.05
+ },
+ {
+  "word": "that",
+  "start": 24.05,
+  "end": 24.21
+ },
+ {
+  "word": "matters",
+  "start": 24.21,
+  "end": 24.81
+ },
+ {
+  "word": "But",
+  "start": 25.32,
+  "end": 25.49
+ },
+ {
+  "word": "what",
+  "start": 25.49,
+  "end": 25.81
+ },
+ {
+  "word": "IS",
+  "start": 25.81,
+  "end": 26.03
+ },
+ {
+  "word": "it",
+  "start": 26.03,
+  "end": 26.32
+ },
+ {
+  "word": "Today",
+  "start": 26.87,
+  "end": 27.25
+ },
+ {
+  "word": "we",
+  "start": 27.25,
+  "end": 27.43
+ },
+ {
+  "word": "explain",
+  "start": 27.43,
+  "end": 27.93
+ },
+ {
+  "word": "Blackstone",
+  "start": 27.93,
+  "end": 28.6
+ },
+ {
+  "word": "like",
+  "start": 28.6,
+  "end": 28.77
+ },
+ {
+  "word": "you're",
+  "start": 28.77,
+  "end": 28.86
+ },
+ {
+  "word": "five",
+  "start": 28.86,
+  "end": 29.43
+ },
+ {
+  "word": "And",
+  "start": 29.68,
+  "end": 29.84
+ },
+ {
+  "word": "by",
+  "start": 29.84,
+  "end": 30.07
+ },
+ {
+  "word": "the",
+  "start": 30.07,
+  "end": 30.26
+ },
+ {
+  "word": "end",
+  "start": 30.26,
+  "end": 30.66
+ },
+ {
+  "word": "you",
+  "start": 31.02,
+  "end": 31.16
+ },
+ {
+  "word": "will",
+  "start": 31.16,
+  "end": 31.35
+ },
+ {
+  "word": "understand",
+  "start": 31.35,
+  "end": 31.9
+ },
+ {
+  "word": "it",
+  "start": 31.9,
+  "end": 31.99
+ },
+ {
+  "word": "better",
+  "start": 31.99,
+  "end": 32.33
+ },
+ {
+  "word": "than",
+  "start": 32.33,
+  "end": 32.48
+ },
+ {
+  "word": "most",
+  "start": 32.48,
+  "end": 32.8
+ },
+ {
+  "word": "grown-ups",
+  "start": 32.8,
+  "end": 33.53
+ },
+ {
+  "word": "Quick",
+  "start": 34.02,
+  "end": 34.25
+ },
+ {
+  "word": "note",
+  "start": 34.25,
+  "end": 34.56
+ },
+ {
+  "word": "this",
+  "start": 34.89,
+  "end": 35.14
+ },
+ {
+  "word": "is",
+  "start": 35.14,
+  "end": 35.28
+ },
+ {
+  "word": "general",
+  "start": 35.28,
+  "end": 35.74
+ },
+ {
+  "word": "information",
+  "start": 35.74,
+  "end": 36.63
+ },
+ {
+  "word": "not",
+  "start": 36.63,
+  "end": 36.87
+ },
+ {
+  "word": "financial",
+  "start": 36.87,
+  "end": 37.6
+ },
+ {
+  "word": "advice",
+  "start": 37.6,
+  "end": 38.19
+ }
+]

@@ -1,0 +1,8 @@
+So who puts money in the jar?|0.45
+Pension funds, the big savings pots that pay teachers, firefighters and nurses when they retire.|0.4
+Insurance companies, which need somewhere to grow the money they collect.|0.4
+Universities, countries' savings funds, and very rich families.|0.4
+And more and more, regular people with some savings.|0.4
+So my teacher's money might be in there?|0.45
+It might be.|0.15
+That's why this company matters, even if you never heard its name.|0.6

@@ -1,0 +1,382 @@
+[
+ {
+  "word": "Aunt",
+  "start": 0.25,
+  "end": 0.48
+ },
+ {
+  "word": "Nora",
+  "start": 0.48,
+  "end": 0.89
+ },
+ {
+  "word": "puts",
+  "start": 0.89,
+  "end": 1.14
+ },
+ {
+  "word": "a",
+  "start": 1.14,
+  "end": 1.2
+ },
+ {
+  "word": "big",
+  "start": 1.2,
+  "end": 1.53
+ },
+ {
+  "word": "glass",
+  "start": 1.53,
+  "end": 1.99
+ },
+ {
+  "word": "jar",
+  "start": 1.99,
+  "end": 2.4
+ },
+ {
+  "word": "on",
+  "start": 2.4,
+  "end": 2.51
+ },
+ {
+  "word": "the",
+  "start": 2.51,
+  "end": 2.58
+ },
+ {
+  "word": "table",
+  "start": 2.58,
+  "end": 3.08
+ },
+ {
+  "word": "Imagine",
+  "start": 3.54,
+  "end": 4.34
+ },
+ {
+  "word": "lots",
+  "start": 4.34,
+  "end": 4.67
+ },
+ {
+  "word": "of",
+  "start": 4.67,
+  "end": 4.75
+ },
+ {
+  "word": "people",
+  "start": 4.75,
+  "end": 5.14
+ },
+ {
+  "word": "want",
+  "start": 5.14,
+  "end": 5.49
+ },
+ {
+  "word": "their",
+  "start": 5.49,
+  "end": 5.65
+ },
+ {
+  "word": "money",
+  "start": 5.65,
+  "end": 5.9
+ },
+ {
+  "word": "to",
+  "start": 5.9,
+  "end": 6.0
+ },
+ {
+  "word": "grow",
+  "start": 6.0,
+  "end": 6.49
+ },
+ {
+  "word": "But",
+  "start": 6.73,
+  "end": 6.88
+ },
+ {
+  "word": "they're",
+  "start": 6.88,
+  "end": 7.14
+ },
+ {
+  "word": "busy",
+  "start": 7.14,
+  "end": 7.76
+ },
+ {
+  "word": "So",
+  "start": 8.02,
+  "end": 8.16
+ },
+ {
+  "word": "they",
+  "start": 8.16,
+  "end": 8.27
+ },
+ {
+  "word": "put",
+  "start": 8.27,
+  "end": 8.52
+ },
+ {
+  "word": "their",
+  "start": 8.52,
+  "end": 8.7
+ },
+ {
+  "word": "money",
+  "start": 8.7,
+  "end": 9.11
+ },
+ {
+  "word": "in",
+  "start": 9.11,
+  "end": 9.3
+ },
+ {
+  "word": "one",
+  "start": 9.3,
+  "end": 9.63
+ },
+ {
+  "word": "giant",
+  "start": 9.63,
+  "end": 10.08
+ },
+ {
+  "word": "jar",
+  "start": 10.08,
+  "end": 10.57
+ },
+ {
+  "word": "and",
+  "start": 10.98,
+  "end": 11.09
+ },
+ {
+  "word": "they",
+  "start": 11.09,
+  "end": 11.2
+ },
+ {
+  "word": "pay",
+  "start": 11.2,
+  "end": 11.54
+ },
+ {
+  "word": "an",
+  "start": 11.54,
+  "end": 11.62
+ },
+ {
+  "word": "expert",
+  "start": 11.62,
+  "end": 12.19
+ },
+ {
+  "word": "to",
+  "start": 12.19,
+  "end": 12.29
+ },
+ {
+  "word": "look",
+  "start": 12.29,
+  "end": 12.55
+ },
+ {
+  "word": "after",
+  "start": 12.55,
+  "end": 13.02
+ },
+ {
+  "word": "it",
+  "start": 13.02,
+  "end": 13.08
+ },
+ {
+  "word": "That",
+  "start": 13.64,
+  "end": 13.84
+ },
+ {
+  "word": "expert",
+  "start": 13.84,
+  "end": 14.28
+ },
+ {
+  "word": "is",
+  "start": 14.28,
+  "end": 14.41
+ },
+ {
+  "word": "Blackstone",
+  "start": 14.41,
+  "end": 15.18
+ },
+ {
+  "word": "Blackstone",
+  "start": 15.69,
+  "end": 16.36
+ },
+ {
+  "word": "doesn't",
+  "start": 16.36,
+  "end": 16.62
+ },
+ {
+  "word": "mostly",
+  "start": 16.62,
+  "end": 17.08
+ },
+ {
+  "word": "invest",
+  "start": 17.08,
+  "end": 17.57
+ },
+ {
+  "word": "its",
+  "start": 17.57,
+  "end": 17.71
+ },
+ {
+  "word": "own",
+  "start": 17.71,
+  "end": 17.95
+ },
+ {
+  "word": "money",
+  "start": 17.95,
+  "end": 18.39
+ },
+ {
+  "word": "It",
+  "start": 18.6,
+  "end": 18.76
+ },
+ {
+  "word": "invests",
+  "start": 18.76,
+  "end": 19.32
+ },
+ {
+  "word": "other",
+  "start": 19.32,
+  "end": 19.65
+ },
+ {
+  "word": "people's",
+  "start": 19.65,
+  "end": 20.08
+ },
+ {
+  "word": "money",
+  "start": 20.08,
+  "end": 20.5
+ },
+ {
+  "word": "In",
+  "start": 20.73,
+  "end": 20.87
+ },
+ {
+  "word": "grown-up",
+  "start": 20.87,
+  "end": 21.35
+ },
+ {
+  "word": "words",
+  "start": 21.35,
+  "end": 21.83
+ },
+ {
+  "word": "it's",
+  "start": 22.05,
+  "end": 22.22
+ },
+ {
+  "word": "an",
+  "start": 22.22,
+  "end": 22.3
+ },
+ {
+  "word": "asset",
+  "start": 22.3,
+  "end": 22.76
+ },
+ {
+  "word": "manager",
+  "start": 22.76,
+  "end": 23.42
+ },
+ {
+  "word": "So",
+  "start": 23.88,
+  "end": 24.08
+ },
+ {
+  "word": "it's",
+  "start": 24.08,
+  "end": 24.21
+ },
+ {
+  "word": "like",
+  "start": 24.21,
+  "end": 24.44
+ },
+ {
+  "word": "a",
+  "start": 24.44,
+  "end": 24.48
+ },
+ {
+  "word": "babysitter",
+  "start": 24.48,
+  "end": 25.31
+ },
+ {
+  "word": "for",
+  "start": 25.51,
+  "end": 25.64
+ },
+ {
+  "word": "money",
+  "start": 25.64,
+  "end": 26.15
+ },
+ {
+  "word": "Exactly",
+  "start": 26.75,
+  "end": 27.55
+ },
+ {
+  "word": "A",
+  "start": 27.89,
+  "end": 27.96
+ },
+ {
+  "word": "very",
+  "start": 27.96,
+  "end": 28.6
+ },
+ {
+  "word": "very",
+  "start": 28.6,
+  "end": 28.92
+ },
+ {
+  "word": "expensive",
+  "start": 28.92,
+  "end": 29.58
+ },
+ {
+  "word": "babysitter",
+  "start": 29.58,
+  "end": 30.32
+ }
+]

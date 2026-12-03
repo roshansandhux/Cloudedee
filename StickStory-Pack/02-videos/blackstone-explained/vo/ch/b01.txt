@@ -1,0 +1,11 @@
+Aunt Nora puts a big glass jar on the table.|0.4
+Imagine lots of people want their money to grow.|0.15
+But they're busy.|0.15
+So they put their money in one giant jar, and they pay an expert to look after it.|0.4
+That expert is Blackstone.|0.4
+Blackstone doesn't mostly invest its own money.|0.15
+It invests other people's money.|0.15
+In grown-up words, it's an asset manager.|0.4
+So it's like a babysitter... for money?|0.45
+Exactly.|0.15
+A very, very expensive babysitter.|0.6
