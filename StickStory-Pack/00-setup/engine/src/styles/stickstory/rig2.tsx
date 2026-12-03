@@ -19,6 +19,12 @@ export const P2: Record<string, Pose2> = {
   holdLook: { ls: 30, le: -70, rs: 62, re: -118, tilt: 8, lookX: 0.7, lookY: 0.5, rh: "fist", dy: 4 },
   slump: { ls: 22, le: -40, rs: 62, re: -118, tilt: -6, dy: 12, lookX: 0, lookY: 0.2, rh: "fist" },
   point: { ls: 14, le: -10, rs: 96, re: -4, rh: "point", lookX: 0.8 },
+  // added for aca-2027-premiums (generic, reusable)
+  wave: { ls: 14, le: -10, rs: 150, re: 30, rh: "open", lookX: 0, dy: -2 },
+  holdUp: { ls: 20, le: -30, rs: 128, re: -40, rh: "fist", lookX: 0.6, lookY: -0.6, tilt: 4 },
+  readClose: { ls: 40, le: -100, rs: 40, re: -100, lean: 6, dy: 6, lookX: 0, lookY: 0.7, lh: "fist", rh: "fist" },
+  fingerUp: { ls: 14, le: -10, rs: 28, re: -170, rh: "point", lookX: 0, lookY: -0.2, lean: 2, tilt: -4 },
+  counterRest: { ls: 30, le: -64, rs: 30, re: -64, lookX: 0 },
 };
 const mix = (a: Pose2, b: Pose2, p: number): Pose2 => { const L = (x = 0, y = 0) => x + (y - x) * p; const o: any = {};
   for (const k of ["ls", "le", "rs", "re", "lean", "dx", "dy", "tilt", "lookX", "lookY"]) o[k] = L((a as any)[k], (b as any)[k]); o.lh = p > 0.5 ? b.lh : a.lh; o.rh = p > 0.5 ? b.rh : a.rh; return o; };
@@ -30,7 +36,7 @@ export const usePose2 = (keys: { t: number; p: string; stiff?: number }[]) => {
 };
 export const useExpr2 = (keys: { t: number; e: Expr }[]) => { const { s } = useSec(); let e = keys[0].e, at = -9; for (const k of keys) if (s >= k.t) { e = k.e; at = k.t; } return { e, at }; };
 
-export type Look2 = { hair: "spiky" | "swoop" | "bob" | "bald" | "side"; hairColor: string; hairLight: string; glasses?: "none" | "round" | "sun" | "rect"; hoodie: [string, string, string]; outfit?: "hoodie" | "jacket" | "suit" | "tshirt"; shirt?: string; tie?: string; print?: string; skin?: [string, string, string]; brow?: string; mustache?: boolean; beard?: boolean; wrinkles?: boolean; earrings?: string; lips?: string };
+export type Look2 = { hair: "spiky" | "swoop" | "bob" | "bald" | "side"; hairColor: string; hairLight: string; glasses?: "none" | "round" | "sun" | "rect"; hoodie: [string, string, string]; outfit?: "hoodie" | "jacket" | "suit" | "tshirt"; shirt?: string; tie?: string; print?: string; skin?: [string, string, string]; brow?: string; mustache?: boolean; beard?: boolean; wrinkles?: boolean; earrings?: string; lips?: string; apron?: string };
 // hoodie = [main, shadow, highlight] colours of the TOP garment whatever the outfit is (jacket/suit/t-shirt use the same three tones).
 const SKIN: [string, string, string] = ["#ffdcb4", "#f2b886", "#c47c4f"];
 const lighten = (c: string) => c;
@@ -90,6 +96,10 @@ export const Character: React.FC<{ x: number; y: number; R?: number; L: Look2; p
             <path d={`M${-bw * 0.42},${70 * k} Q${-bw * 0.32},${95 * k} ${-bw * 0.4},${120 * k} M${bw * 0.15},${60 * k} Q${bw * 0.22},${80 * k} ${bw * 0.17},${100 * k}`} stroke={hd} strokeWidth={3.5 * k} fill="none" opacity={0.7} />
             {L.print && <g transform={`translate(${-bw * 0.2},${62 * k})`}><circle r={13 * k} fill={L.print} opacity={0.9} /><path d={`M${-6 * k},${-2 * k} L0,${5 * k} L${7 * k},${-6 * k}`} stroke="#fff" strokeWidth={3 * k} fill="none" /></g>}
             <rect x={-bw * 0.55} y={bh - 14 * k} width={bw * 1.1} height={14 * k} fill={hd} opacity={0.6} />
+            {L.apron && <g><path d={`M${-bw * 0.27},${bh * 0.24} L${bw * 0.27},${bh * 0.24} L${bw * 0.33},${bh + 8 * k} L${-bw * 0.33},${bh + 8 * k} Z`} fill={L.apron} stroke={S.ink} strokeWidth={4.5 * k} strokeLinejoin="round" />
+              <path d={`M${-bw * 0.22},${bh * 0.24} L${-bw * 0.13},${2 * k} M${bw * 0.22},${bh * 0.24} L${bw * 0.13},${2 * k}`} stroke={L.apron} strokeWidth={9 * k} strokeLinecap="round" />
+              <path d={`M${-bw * 0.2},${bh * 0.6} L${bw * 0.2},${bh * 0.6} L${bw * 0.2},${bh * 0.82} L${-bw * 0.2},${bh * 0.82} Z`} fill="rgba(0,0,0,0.08)" stroke={S.ink} strokeWidth={3 * k} />
+              <path d={`M${bw * 0.1},${bh * 0.26} L${bw * 0.16},${bh + 6 * k}`} stroke="rgba(0,0,0,0.12)" strokeWidth={10 * k} /><path d={`M${-bw * 0.24},${bh * 0.28} L${-bw * 0.28},${bh}`} stroke="rgba(255,255,255,0.35)" strokeWidth={4 * k} strokeLinecap="round" /></g>}
           </g>
         </g>
         {/* hood bunched behind the neck + strings (hoodie only) */}
