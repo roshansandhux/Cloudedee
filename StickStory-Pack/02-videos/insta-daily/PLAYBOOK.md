@@ -89,6 +89,7 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 Plain `#` hashtags work (verified 2026-12-01). Max 2,200 chars, 30 hashtags.
 
 ## 5. Queue
+**If the day's manifest already exists (owner-approved items queued in advance), KEEP those items and only build what is missing to reach 2 Reels + 2 posts; append the new items (order: reel, post, reel, post).**
 `/home/user/Cloudedee/deliverables/insta/queue/<YYYY-MM-DD>/manifest.json`:
 `{"items":[{"id":"r002","kind":"reel","file":"…/r002-x.mp4","caption":"…","thumb_offset_ms":8000}, {"id":"p002",…}, …]}`
 Order: reel, post, reel, post. `python3 publish.py <date> --dry-run` must pass. Commit the code + ledger (not the media) and push to
