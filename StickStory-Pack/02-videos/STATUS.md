@@ -1,0 +1,17 @@
+# STATUS (pack-level; per-video STATUS goes in 02-videos/<slug>/STATUS.md once a topic is chosen)
+Updated: 2026-12-03
+Current stage: **Stage 1 - Categories** (delivered, waiting for the viewer's category number)
+Setup: SETUP OK · 4 CPU cores, no GPU · simple 0.067 s/frame, rich map scene 0.51 s/frame (measured on ExampleRam)
+Web search: works · Kokoro TTS: ok · pocketsphinx aligner: ok · basemap: ok
+Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
+
+## Stage 1 categories (2026-12-03)
+1. Jensen Huang's 11-day exit & return (NVIDIA CEO saga) - resigned Nov 12, reinstated Nov 23, stock +31%, Congress testimony pending
+2. NVIDIA's new hardware push - GTC DC Dec 1: Vera Rubin NVL72 space computing with SpaceX, Groq 3 LPX, Nemotron 4
+3. AI model wars - GPT-6.2 Astra/Sol (Nov 17), Gemini 4 Carbon/Hydrogen/Neon (Nov 10-12), Claude Fable 5.2 (Nov 9)
+4. AI labs go public - Anthropic IPO on Nasdaq "ANT" (Nov 19, $83; secondary sources, verify)
+5. AI bubble & Big Tech crashes - Nasdaq 100 worst day in a year early Nov (>$2T), Oct 23 -2.6%, Mag 7 -$797B (Jul 23)
+6. Memory market turn (new angle, not "prices exploded") - Nov DRAM contract flat, NAND first MoM drop in 23 months, 2027 PC DRAM cuts 20-40%
+7. Chip war: Taiwan's own AI-chip curbs on China - Taiwan reportedly tightening, TSMC/Huawei-Sophgo case
+8. AI & tech jobs - 200k+ tech layoffs in 2026 (TrueUp), Oracle -21,000
+9. AI's power problem - data centres vs the grid (NVIDIA DSX grid flexibility), politics of AI buildout
