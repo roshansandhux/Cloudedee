@@ -5,10 +5,9 @@
 # PUBLISH is called once per container – if it reports success the item is done; a failed publish is retried only with a
 # NEW container after checking the item is not already on the profile (caption match).
 import json, os, subprocess, sys, time
-# Brands: finnomics (default) and nestcare (--brand nestcare). Each has its own Composio account, queue folder and ledger.
+# Brands (only finnomics for now; add more here). Each has its own Composio account, queue folder and ledger.
 BRANDS = {
  'finnomics': {'account': 'instagram_sonly-vare', 'ig': '29016645754674059', 'username': 'finnomics_yt', 'base': '/home/user/Cloudedee/deliverables/insta/queue', 'ledger': 'ledger.json'},
- 'nestcare': {'account': 'mynestcare', 'ig': None, 'username': None, 'base': '/home/user/Cloudedee/deliverables/nestcare/queue', 'ledger': 'ledger-nestcare.json'},
 }
 BRAND = sys.argv[sys.argv.index('--brand') + 1] if '--brand' in sys.argv else 'finnomics'
 CFG = BRANDS[BRAND]; BASE = CFG['base']
