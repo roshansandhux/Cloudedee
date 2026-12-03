@@ -336,7 +336,7 @@ const Shot7: React.FC = () => {
   </AbsoluteFill>;
 };
 
-export const AcaSample: React.FC = () => {
+export const AcaSample: React.FC<{ noAudio?: boolean }> = ({ noAudio }) => {
   const { s } = useSec(); const fade = interpolate(s, [SAMPLE_DURATION - 0.5, SAMPLE_DURATION], [0, 1], clamp);
   return <AbsoluteFill style={{ background: "#000" }}>
     <Shot id="s1" a={0} b={17.3} outTr="cut"><Shot1 /></Shot>
@@ -348,6 +348,6 @@ export const AcaSample: React.FC = () => {
     <Shot id="s7" a={55.85} b={SAMPLE_DURATION + 1} inTr="whip" dir={-1}><Shot7 /></Shot>
     <Finish />
     <AbsoluteFill style={{ background: "#000", opacity: fade }} />
-    <Audio src={staticFile(`${SLUG}/mix.wav`)} />
+    {!noAudio && <Audio src={staticFile(`${SLUG}/mix.wav`)} />}
   </AbsoluteFill>;
 };

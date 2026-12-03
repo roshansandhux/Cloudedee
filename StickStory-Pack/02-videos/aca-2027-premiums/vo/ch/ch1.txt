@@ -1,0 +1,37 @@
+Let's rewind.|0.4
+In twenty ten, the Affordable Care Act became law.|0.2
+Most people just call it Obamacare.|0.35
+In twenty fourteen, the marketplaces opened.|0.2
+A website where you can buy your own health insurance, if you don't get it from a job.|0.4
+Who shops there?|0.2
+Small business owners.|0.12
+Freelancers.|0.12
+Farmers.|0.12
+Early retirees.|0.15
+People like Linda and Tom.|0.45
+And to make it affordable, there's help.|0.2
+A premium tax credit.|0.35
+Here's how it works.|0.3
+The government picks a benchmark plan in your area.|0.2
+A middle of the road silver plan.|0.3
+Then it says: you pay a fair share of your income.|0.2
+We pay the rest.|0.45
+Simple.|0.2
+But the original rule had a hard limit.|0.3
+The help stopped at four hundred percent of the poverty line.|0.35
+Earn below it, and you get help.|0.2
+Earn one dollar above it, and you get nothing.|0.15
+Zero.|0.4
+That edge is what people call the subsidy cliff.|0.55
+Then, in twenty twenty one, came a pandemic relief law, the American Rescue Plan.|0.3
+It made the help bigger.|0.15
+And it removed the cliff.|0.35
+Suddenly, nobody had to pay more than eight and a half percent of their income for that benchmark plan.|0.15
+No matter how much they earned.|0.35
+And many low income buyers could get a plan for zero dollars a month.|0.4
+In twenty twenty two, Congress extended the boost through the end of twenty twenty five.|0.35
+People signed up.|0.12
+Lots of people.|0.3
+By twenty twenty five, a record of about twenty two million people had marketplace coverage.|0.45
+But there was a catch, written right into the law.|0.3
+An expiration date.|0.7

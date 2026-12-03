@@ -1,0 +1,43 @@
+So, how do you get out of the trap?|0.4
+Here are six moves.|0.2
+Quick reminder: this is general information, not financial or medical advice.|0.45
+Move number one.|0.15
+Know your number.|0.35
+The tax credit is based on your expected income for next year.|0.15
+Specifically, your modified adjusted gross income.|0.35
+If you're close to the cliff, a small change can make a huge difference.|0.3
+For example, money you put into a traditional retirement account, or a health savings account, can lower that income number.|0.35
+For Linda and Tom, putting just a few thousand dollars into retirement savings could bring them back under the line.|0.2
+And bring back thousands of dollars of help.|0.3
+Ask a tax professional how this works for you.|0.5
+Move number two.|0.15
+Never auto renew blindly.|0.35
+Prices changed.|0.12
+Plans changed.|0.15
+Your old plan might not be your best plan anymore.|0.15
+Compare every year.|0.5
+Move number three.|0.15
+Check if your insurer is leaving.|0.3
+If it is, pick your next plan yourself, before someone picks it for you.|0.5
+Move number four.|0.15
+Look at the whole cost, not just the monthly price.|0.35
+A bronze plan is cheaper each month.|0.15
+But the average bronze deductible in twenty twenty six was about seven thousand, five hundred dollars.|0.3
+That's what you pay before the insurance really kicks in.|0.35
+The upside?|0.15
+From twenty twenty six, bronze and catastrophic plans can be paired with a health savings account.|0.2
+Money you save there is tax free for medical costs.|0.5
+Move number five.|0.15
+Check your state.|0.3
+Some states add their own help on top of the federal tax credit.|0.15
+It's worth a quick search.|0.5
+Move number six.|0.15
+Beat the deadline.|0.3
+December fifteenth, for coverage on January first.|0.2
+January fifteenth, at the latest.|0.55
+So what happened to Linda and Tom?|0.4
+Linda opened a spreadsheet.|0.15
+Tom made coffee.|0.4
+They updated their income, put some money into their retirement accounts, and compared every plan in their area.|0.35
+Their new estimate landed just under the cliff.|0.3
+And their monthly bill dropped by more than a thousand dollars.|0.7

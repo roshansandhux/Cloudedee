@@ -1,0 +1,15 @@
+There are also new rules this year.|0.3
+In states that use Healthcare dot gov, some people now face an extra identity check.|0.2
+For example, some first time applicants with a very low monthly premium.|0.3
+The check can be done by an outside company.|0.15
+So have your documents ready, and don't wait until the last day.|0.4
+The government is also cracking down on brokers.|0.15
+New broker registrations were paused in September, with stricter ID checks.|0.4
+And scammers love confusion.|0.3
+If someone calls you out of nowhere, promising a free plan, or asking for your social security number, hang up.|0.3
+Go straight to Healthcare dot gov, or your state's official marketplace.|0.45
+And mark these dates.|0.3
+Open enrollment started on November first.|0.3
+Pick a plan by December fifteenth, and your coverage starts on January first.|0.35
+The final deadline is January fifteenth.|0.2
+After that, you usually have to wait a whole year, unless you have a major life change.|0.7
