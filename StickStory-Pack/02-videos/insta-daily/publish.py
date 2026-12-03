@@ -5,13 +5,19 @@
 # PUBLISH is called once per container – if it reports success the item is done; a failed publish is retried only with a
 # NEW container after checking the item is not already on the profile (caption match).
 import json, os, subprocess, sys, time
-IG = '29016645754674059'
-BASE = '/home/user/Cloudedee/deliverables/insta/queue'
-LEDGER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ledger.json')
+# Brands: finnomics (default) and nestcare (--brand nestcare). Each has its own Composio account, queue folder and ledger.
+BRANDS = {
+ 'finnomics': {'account': 'instagram_sonly-vare', 'ig': '29016645754674059', 'username': 'finnomics_yt', 'base': '/home/user/Cloudedee/deliverables/insta/queue', 'ledger': 'ledger.json'},
+ 'nestcare': {'account': 'mynestcare', 'ig': None, 'username': None, 'base': '/home/user/Cloudedee/deliverables/nestcare/queue', 'ledger': 'ledger-nestcare.json'},
+}
+BRAND = sys.argv[sys.argv.index('--brand') + 1] if '--brand' in sys.argv else 'finnomics'
+CFG = BRANDS[BRAND]; BASE = CFG['base']
+LEDGER = os.path.join(os.path.dirname(os.path.abspath(__file__)), CFG['ledger'])
+IG = CFG['ig']
 ENVP = dict(os.environ, PATH=os.path.expanduser('~/.local/bin') + ':' + os.environ.get('PATH', ''))
 
 def cx(slug, args):
-    r = subprocess.run(['composio', 'execute', slug, '-d', json.dumps(args)], capture_output=True, text=True, env=ENVP, timeout=900)
+    r = subprocess.run(['composio', 'execute', slug, '--account', CFG['account'], '-d', json.dumps(args)], capture_output=True, text=True, env=ENVP, timeout=900)
     out = r.stdout.strip()
     try: return json.loads(out[out.index('{'):])
     except Exception: return {'successful': False, 'error': (out + r.stderr)[-800:]}
@@ -39,8 +45,17 @@ def publish_item(it):
         if it['caption'][:80] in recent_captions(): m = recent_captions()[it['caption'][:80]]; return {'ok': True, 'media_id': m['id'], 'permalink': m.get('permalink')}
     return {'ok': False}
 
+def resolve_account():
+    global IG
+    d = cx('INSTAGRAM_GET_USER_INFO', {})
+    if not d.get('successful'): print('ACCOUNT NOT CONNECTED for', BRAND, str(d.get('error'))[:200]); sys.exit(2)
+    u = d['data'].get('username'); print('account:', u, d['data'].get('id'))
+    if CFG['username'] and u != CFG['username']: print('WRONG ACCOUNT – expected', CFG['username']); sys.exit(2)
+    IG = IG or d['data']['id']
+
 def main():
-    day = sys.argv[1]; dry = '--dry-run' in sys.argv
+    day = sys.argv[1]
+    resolve_account(); dry = '--dry-run' in sys.argv
     man_p = f'{BASE}/{day}/manifest.json'; man = json.load(open(man_p))
     led = json.load(open(LEDGER)); res = man.setdefault('results', {})
     for it in man['items']:
