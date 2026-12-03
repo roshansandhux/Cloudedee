@@ -1,6 +1,6 @@
 # STATUS (pack-level; per-video STATUS goes in 02-videos/<slug>/STATUS.md once a topic is chosen)
 Updated: 2026-12-03
-Current stage: **Stage 5 - Script** for 02-videos/paycheck-48h (viewer switched to an original short; Stage 1 categories below are parked)
+Current stage: **Stage 6 - Material list** for 02-videos/paycheck-48h (viewer switched to an original short; Stage 1 categories below are parked)
 Setup: SETUP OK · 4 CPU cores, no GPU · simple 0.067 s/frame, rich map scene 0.51 s/frame (measured on ExampleRam)
 Web search: works · Kokoro TTS: ok · pocketsphinx aligner: ok · basemap: ok
 Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
