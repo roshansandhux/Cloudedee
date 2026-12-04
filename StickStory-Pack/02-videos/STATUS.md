@@ -18,4 +18,4 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 
 ## Viewer preferences
 - Next videos: 2D (fast render), high quality, engaging topics. Genre: animated money-explainer (one narrator, simple expressive characters, big on-screen numbers, quick visual gags, charts, fast cuts) - our own Finn Sticks look, never copying another channel. No thumbnails unless asked.
-| millionaire-50 | I Tried Living Like a Millionaire for 7 Days on $50 | 2D | rendering |
+| millionaire-50 | I Tried Living Like a Millionaire for 7 Days on $50 | 2D | delivered (99-exports/millionaire-50.mp4, 3:02) |
