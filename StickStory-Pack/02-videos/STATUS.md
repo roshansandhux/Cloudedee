@@ -1,6 +1,6 @@
 # STATUS (pack-level; per-video STATUS goes in 02-videos/<slug>/STATUS.md once a topic is chosen)
 Updated: 2026-12-03
-Current stage: **Stage 8 (render/delivery)** for 02-videos/coffee-2190 (first 3D Finn Sticks episode; thumbnails skipped)
+Current stage: all videos delivered (coffee-2190 3D, millionaire-50, cheap-cars, lottery-broke 2D).
 Setup: SETUP OK · 4 CPU cores, no GPU · simple 0.067 s/frame, rich map scene 0.51 s/frame (measured on ExampleRam)
 Web search: works · Kokoro TTS: ok · pocketsphinx aligner: ok · basemap: ok
 Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
@@ -21,5 +21,6 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 | millionaire-50 | I Tried Living Like a Millionaire for 7 Days on $50 | 2D | delivered (99-exports/millionaire-50.mp4, 3:02) |
 | cheap-cars | Why Rich People Drive Cheap Cars | 2D | delivered (99-exports/cheap-cars.mp4, 2:58) |
 | lottery-broke | Why Lottery Winners Go Broke | 2D | delivered (99-exports/lottery-broke.mp4, 2:32) |
+| coffee-2190 | $2,190 on Coffee (3D) | 3D | delivered (99-exports/coffee-2190.mp4, 2:00) |
 - Standard ending for every video: Finn says "If you enjoyed this, hit like and subscribe!" (LIKE + SUBSCRIBE buttons + bell), then the FINN STICKS wordmark. NO next-topic tease in the video; give the next title to the viewer in chat instead.
 - Soft background music through the whole video (viewer asked), lightly ducked under voices so it stays audible.
