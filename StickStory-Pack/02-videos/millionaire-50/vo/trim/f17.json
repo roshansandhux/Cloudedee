@@ -1,62 +1,82 @@
 [
  {
-  "word": "Next",
+  "word": "If",
   "start": 0.0,
-  "end": 0.35
+  "end": 0.12
  },
  {
-  "word": "week",
-  "start": 0.35,
+  "word": "you",
+  "start": 0.12,
+  "end": 0.27
+ },
+ {
+  "word": "enjoyed",
+  "start": 0.27,
   "end": 0.8
  },
  {
-  "word": "why",
+  "word": "this",
   "start": 0.8,
-  "end": 1.01
+  "end": 1.05
  },
  {
-  "word": "do",
-  "start": 1.01,
-  "end": 1.16
+  "word": "hit",
+  "start": 1.05,
+  "end": 1.27
+ },
+ {
+  "word": "like",
+  "start": 1.27,
+  "end": 1.54
+ },
+ {
+  "word": "and",
+  "start": 1.54,
+  "end": 1.65
+ },
+ {
+  "word": "subscribe",
+  "start": 1.65,
+  "end": 2.45
+ },
+ {
+  "word": "Next",
+  "start": 2.85,
+  "end": 3.15
+ },
+ {
+  "word": "week",
+  "start": 3.15,
+  "end": 3.52
+ },
+ {
+  "word": "why",
+  "start": 3.82,
+  "end": 4.01
  },
  {
   "word": "rich",
-  "start": 1.16,
-  "end": 1.42
+  "start": 4.01,
+  "end": 4.35
  },
  {
   "word": "people",
-  "start": 1.42,
-  "end": 1.78
+  "start": 4.35,
+  "end": 4.71
  },
  {
   "word": "drive",
-  "start": 1.78,
-  "end": 2.15
+  "start": 4.71,
+  "end": 5.13
  },
  {
   "word": "cheap",
-  "start": 2.15,
-  "end": 2.46
+  "start": 5.13,
+  "end": 5.47
  },
  {
   "word": "cars",
-  "start": 2.46,
-  "end": 3.17
- },
- {
-  "word": "Wish",
-  "start": 3.17,
-  "end": 3.46
- },
- {
-  "word": "me",
-  "start": 3.46,
-  "end": 3.61
- },
- {
-  "word": "luck",
-  "start": 3.61,
-  "end": 4.06
+  "start": 5.47,
+  "end": 6.2
  }
 ]

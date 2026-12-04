@@ -8,7 +8,7 @@ import paycheck_audio as A
 from paycheck_audio import SR, band, env, sine, pluck_note, piano, thud, pop, tick, key, beep, clink, pencil, paper, rustle, sizzle, load_wav
 from coffee_audio import bell, step, scratch, boom, whoosh, coins, sparkle, score, theme
 
-DUR = 182.0; N = int(SR * DUR)
+DUR = 185.0; N = int(SR * DUR)
 A.N = N; A.L = np.zeros(N); A.R = np.zeros(N)
 add, bed = A.add, A.bed
 rng = np.random.default_rng(7)
@@ -121,12 +121,15 @@ def main():
     add(pop(), w("f16", "being"), 0.35); add(pop(), w("f16", "yacht") + 0.1, 0.8); add(boom(), w("f16", "yacht") + 0.1, 0.2)
     for i in range(7): add(pop(), w("f16", "boring") + i * 0.22, 0.25, -0.3 + i * 0.1)
     add(stamp(), w("f16", "free", 1), 0.5)
-    # ---- outro ----
-    add(pop(), 174.4, 0.4); add(pop(), w("f17", "why"), 0.4); add(honk(), w("f17", "cheap"), 0.35); add(sparkle(), w("f17", "luck"), 0.35)
-    add(whoosh(0.5), 179.0, 0.4); add(piano(261.63, 2.5, 0.25), 179.4); add(piano(392, 2.5, 0.15), 179.45); add(piano(523.25, 2.5, 0.12), 179.5)
+    # ---- outro: like + subscribe, next topic, wordmark ----
+    tl, ts = w("f17", "like"), w("f17", "subscribe")
+    add(pop(), tl - 0.1, 0.45); add(click(), tl + 0.3, 0.8); add(sparkle(), tl + 0.3, 0.35)
+    add(pop(), ts - 0.1, 0.45); add(click(), ts + 0.35, 0.8); add(bell(), ts + 0.6, 0.35)
+    add(whoosh(0.5), w("f17", "next") - 0.4, 0.4); add(pop(), w("f17", "next"), 0.4); add(pop(), w("f17", "why"), 0.4); add(honk(), w("f17", "cheap"), 0.35)
+    add(whoosh(0.5), 180.7, 0.4); add(piano(261.63, 2.5, 0.25), 181.1); add(piano(392, 2.5, 0.15), 181.15); add(piano(523.25, 2.5, 0.12), 181.2); add(sparkle(), 181.2, 0.3)
 
     # ---- music: short hook bed, main groove, ending theme; ducks under speech ----
-    for a, b, fn, g in [(4.6, 8.3, lambda a, b: score(a, b, 120), 0.28), (13.75, 174.3, lambda a, b: score(a, b, 108), 0.22), (174.3, 179.3, theme, 0.3)]:
+    for a, b, fn, g in [(4.6, 8.3, lambda a, b: score(a, b, 120), 0.28), (13.75, 174.3, lambda a, b: score(a, b, 108), 0.22), (174.3, 184.5, theme, 0.3)]:
         sc = fn(a, b); t = a + np.arange(len(sc)) / SR; duck = np.ones(len(sc))
         for x0, x1 in spans: duck *= 1 - 0.5 * np.clip(np.minimum((t - x0 + 0.3) / 0.3, (x1 + 0.4 - t) / 0.4), 0, 1)
         add(sc * duck, a, g)
