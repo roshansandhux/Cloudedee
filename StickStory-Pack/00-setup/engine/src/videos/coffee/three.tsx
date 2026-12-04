@@ -44,20 +44,20 @@ export const Lights: React.FC<{ sun?: V3; sunC?: string; sunI?: number; sky?: st
 
 // ---------------- canvas textures (fonts awaited) ----------------
 const fontsReady = (() => { let p: Promise<void> | null = null; return () => (p ??= Promise.all(["900 40px Montserrat", "800 40px Montserrat", "700 40px Kalam"].map((f) => document.fonts.load(f))).then(() => undefined)); })();
-export const useCanvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void, key: string) => {
-  const [tex, setTex] = useState<THREE.CanvasTexture | null>(null);
-  const [handle] = useState(() => delayRender(`tex ${key}`));
-  const advance = useThree((st) => st.advance);
-  useEffect(() => {
-    fontsReady().then(() => {
-      const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d")!; draw(g);
-      const img = g.getImageData(0, 0, w, h); const t = new THREE.DataTexture(new Uint8Array(img.data.buffer), w, h, THREE.RGBAFormat);
-      t.flipY = true; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; setTex(t as any);
-    });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key]);
-  useEffect(() => { if (!tex) return; advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); requestAnimationFrame(() => continueRender(handle)); }); }, [tex]);
-  return tex;
+const TEX = new Map<string, THREE.Texture>();
+/** synchronous canvas texture (fonts are awaited once at the film root, see FontGate) */
+export const useCanvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void, key: string) => useMemo(() => {
+  const hit = TEX.get(key); if (hit) return hit;
+  const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d")!; draw(g);
+  const img = g.getImageData(0, 0, w, h); const t = new THREE.DataTexture(new Uint8Array(img.data.buffer), w, h, THREE.RGBAFormat);
+  t.flipY = true; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true;
+  TEX.set(key, t); return t;
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+}, [key]);
+export const FontGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [ok, setOk] = useState(false); const [h] = useState(() => delayRender("fonts"));
+  useEffect(() => { let d = false; const go = () => { if (!d) { d = true; setOk(true); continueRender(h); } }; fontsReady().then(go, go); const id = setTimeout(go, 5000); return () => clearTimeout(id); }, [h]);
+  return ok ? <>{children}</> : null;
 };
 /** flat textured plane (sign, menu, poster, screen) */
 export const TexPlane: React.FC<{ w: number; h: number; px?: number; draw: (g: CanvasRenderingContext2D, W: number, H: number) => void; k: string; position?: V3; rotation?: V3; emissive?: number; shadow?: boolean }> =

@@ -4,7 +4,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { AbsoluteFill, Audio, Easing, interpolate, random, spring, staticFile, useVideoConfig } from "remotion";
 import { clamp, useSec } from "../../styles/stickstory/core";
 import { Charge, HAND, Sh, UI } from "../paycheck-48h/kit";
-import { Ball, CamKey, CamRig, Char, Cup, FINN, JULES, Lights, P0, PKey, Pose, pose, ramp, RBox, ROSA, talk, TexPlane, V3, walk, roundRect, cl, CupPile } from "./three";
+import { FontGate, Ball, CamKey, CamRig, Char, Cup, FINN, JULES, Lights, P0, PKey, Pose, pose, ramp, RBox, ROSA, talk, TexPlane, V3, walk, roundRect, cl, CupPile } from "./three";
 import { Apartment, Cafe, CoffeeMaker, Groceries, Jar, Kitchen, Laptop, Office, Plane, Street, towerItems } from "./sets";
 
 export const DURATION = 120;
@@ -186,7 +186,7 @@ const KitchenShot: React.FC<{ cam: CamKey[] }> = ({ cam }) => { const { s } = us
 
 // ================= FILM =================
 export const Coffee: React.FC = () => { const { s } = useSec();
-  return <AbsoluteFill style={{ background: "#000" }}>
+  return <AbsoluteFill style={{ background: "#000" }}><FontGate>
     {/* 1. HOOK */}
     <Sh a={0} b={9.0} fo={0.3}><S1 /><Title /></Sh>
     {/* 2. DAY 1 */}
@@ -267,6 +267,6 @@ export const Coffee: React.FC = () => { const { s } = useSec();
     <Wordmark />
     <Captions />
     <Vignette />
-    <Audio src={staticFile("coffee-2190/mix.wav")} />
+    </FontGate><Audio src={staticFile("coffee-2190/mix.wav")} />
   </AbsoluteFill>; };
 void JULES; void FINN; void P0; void Cup;
