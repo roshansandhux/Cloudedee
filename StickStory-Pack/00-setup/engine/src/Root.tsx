@@ -9,6 +9,8 @@ import { ExThumb1, ExThumb2, ExThumb3 } from "./videos/example-ram/Thumbs";
 import * as PC from "./videos/paycheck-48h/plates";
 import { PcRigSheet } from "./videos/paycheck-48h/RigSheet";
 import { Paycheck } from "./videos/paycheck-48h/Paycheck";
+import { Test3D } from "./videos/coffee/Test3D";
+import { Coffee } from "./videos/coffee/Coffee";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -24,4 +26,6 @@ export const Root: React.FC = () => <>
     <Composition key={id} id={id} component={(PC as any)[id]} width={2400} height={1400} fps={30} durationInFrames={1} />)}
   <Composition id="PcRigSheet" component={PcRigSheet} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Paycheck" component={Paycheck} width={1920} height={1080} fps={30} durationInFrames={5400} />
+  <Composition id="Test3D" component={Test3D} width={1920} height={1080} fps={30} durationInFrames={60} />
+  <Composition id="Coffee" component={Coffee} width={1920} height={1080} fps={30} durationInFrames={3600} />
 </>;
