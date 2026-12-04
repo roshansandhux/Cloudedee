@@ -7,3 +7,4 @@
 0:00 Intro · 0:32 How we got here · 1:43 Three hours under oath · 2:07 The smuggling question · 2:57 The personal questions
 3:42 The credibility clash · 4:26 The Washington connection · 5:02 How the stock reacted · 5:38 What it means for your stock
 6:34 Three possible paths · 7:21 What you can do · 7:58 Recap
+- DONE 2026-12-04: rendered 1920x1080 30fps, 8:33, -16.3 LUFS, 43 MB; delivered via file card.
