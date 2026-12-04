@@ -17,4 +17,4 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 9. AI's power problem - data centres vs the grid (NVIDIA DSX grid flexibility), politics of AI buildout
 
 ## Viewer preferences
-- Next videos: 2D (fast render), high quality, engaging topics. No thumbnails unless asked.
+- Next videos: 2D (fast render), high quality, engaging topics. Genre: animated money-explainer (one narrator, simple expressive characters, big on-screen numbers, quick visual gags, charts, fast cuts) - our own Finn Sticks look, never copying another channel. No thumbnails unless asked.
