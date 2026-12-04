@@ -12,8 +12,8 @@ import {
   TopHat, UI, usePop, pp, w, WallClock, Waves, Window, Yacht,
 } from "./props";
 
-export const DURATION = 185;
-const END_CARD = 181.0;
+export const DURATION = 182;
+const END_CARD = 178.0;
 const cam = (k: [number, number, number, number][]): CK[] => k.map(([t, x, y, z]) => ({ t, x, y, z }));
 const P = (p: Partial<Pose>): Pose => ({ ...BASE, ...p });
 const pz = (s: number, k: PK[], base: Pose = BASE) => poseAt(k, s, base);
@@ -491,33 +491,21 @@ const SubBtn: React.FC<{ t: number; tp: number; s: number }> = ({ t, tp, s }) =>
   return <At x={1180} y={660} sc={1.35 * p * press}><div style={{ position: "absolute", transform: "translate(-50%,-50%)", display: "flex", alignItems: "center", gap: 18, whiteSpace: "nowrap" }}>
     <div style={{ background: on ? "#9aa0ad" : RED, border: `7px solid ${INK}`, borderRadius: 24, padding: "16px 44px", boxShadow: `0 12px 0 ${INK}`, fontFamily: UI, fontWeight: 900, fontSize: 64, color: "#fff" }}>{on ? "SUBSCRIBED ✓" : "SUBSCRIBE"}</div>
     <svg width={110} height={110} viewBox="-55 -55 110 110" style={{ transform: `rotate(${ring}deg)`, opacity: s > tp + 0.2 ? 1 : 0 }}><path d="M-30,20 Q-30,-34 0,-36 Q30,-34 30,20 L38,28 L-38,28Z" fill={GOLD} stroke={INK} strokeWidth={6} strokeLinejoin="round" /><circle cx={0} cy={36} r={9} fill={GOLD} stroke={INK} strokeWidth={5} /></svg></div></At>; };
-/** end card: like + subscribe, then the next topic as a statement, then the wordmark */
+/** end card: like + subscribe only, then the wordmark */
 const Outro: React.FC = () => {
-  const { s } = useSec(); const tLike = w("f17", "like"); const tSub = w("f17", "subscribe"); const tNext = w("f17", "next"); const tWhy = w("f17", "why"); const tCheap = w("f17", "cheap"); const tEnd = END_CARD;
+  const { s } = useSec(); const tLike = w("f17", "like"); const tSub = w("f17", "subscribe"); const tEnd = END_CARD;
   if (s >= tEnd) return <>
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, #2e3a7a, #121736)" }} />
     <SVG><Guy id="wm" x={960} y={420 + 168 * 1.6} k={1.6} only="head" p={P({ eyes: "happy", mouth: "grin" })} hat /></SVG>
     <Pop t={tEnd + 0.1} x={960} y={660} text="FINN STICKS" size={150} c={GOLD} />
     <Pop t={tEnd + 0.5} x={960} y={790} text="money, explained with sticks" size={48} />
   </>;
-  if (s < tNext - 0.15) return <>
+  return <>
     <SVG><Rays c1="#ff8a5c" c2="#ff9d72" cx={1180} cy={520} speed={5} /><Shadow x={480} y={958} rx={100} />
       <Guy id="ls" x={480} y={775} k={1.3} hat talkAs="f" p={s < tLike ? P({ eyes: "happy", mouth: "smile", ra: 60, re: -20 }) : P({ ra: 95, re: -5, eyes: "happy", mouth: "smile", lookX: 1 })} />
       <Sparkle x={1180} y={420} t={tLike + 0.3} c="#fff" /><Sparkle x={1180} y={640} t={tSub + 0.3} />
     </SVG>
     <LikeBtn t={tLike - 0.1} tp={tLike + 0.3} s={s} /><SubBtn t={tSub - 0.1} tp={tSub + 0.35} s={s} />
-  </>;
-  return <>
-    <SVG><rect x={-400} y={-300} width={2720} height={1700} fill="#8fd3ff" /><circle cx={1600} cy={200} r={90} fill="#fff3b0" />
-      <rect x={-400} y={760} width={2720} height={700} fill="#4e5566" /><rect x={-400} y={740} width={2720} height={26} fill="#c9ccd6" stroke={INK} strokeWidth={4} />
-      {Array.from({ length: 10 }, (_, i) => <rect key={i} x={((i * 260 - s * 400) % 2600 + 2600) % 2600 - 300} y={900} width={140} height={16} fill="#fff" />)}
-      <Guy id="o1" x={560} y={820} k={0.85} hat clipY={800} p={P({ ra: 160, re: -20 + Math.sin(s * 10) * 20, eyes: "happy", mouth: "grin" })} />
-      <g transform="translate(560,860)"><Car /></g><g transform="translate(1380,860)"><Car fancy /></g>
-      <g transform="translate(330,700)"><PriceTag v="$4K" c={GREEN} rot={-6} /></g><g transform="translate(1380,680)"><PriceTag v="$60K" c={RED} rot={6} /></g>
-    </SVG>
-    <Pop t={tNext} x={960} y={150} text="NEXT WEEK" size={70} c="#fff" bg={RED} />
-    <Pop t={tWhy} x={960} y={330} text="WHY RICH PEOPLE" size={90} />
-    <Pop t={tCheap} x={960} y={470} text="DRIVE CHEAP CARS" size={110} c={GOLD} />
   </>;
 };
 

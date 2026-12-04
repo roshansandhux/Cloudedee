@@ -30,7 +30,7 @@ export const Root: React.FC = () => <>
   <Composition id="Paycheck" component={Paycheck} width={1920} height={1080} fps={30} durationInFrames={5400} />
   <Composition id="Test3D" component={Test3D} width={1920} height={1080} fps={30} durationInFrames={60} />
   <Composition id="Coffee" component={Coffee} width={1920} height={1080} fps={30} durationInFrames={3600} />
-  <Composition id="Millionaire" component={Millionaire} width={1920} height={1080} fps={30} durationInFrames={5550} />
+  <Composition id="Millionaire" component={Millionaire} width={1920} height={1080} fps={30} durationInFrames={5460} />
   <Composition id="FinnLogo" component={FinnLogo} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="FinnLogoClear" component={FinnLogo} defaultProps={{ transparent: true }} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="FinnLogoSquare" component={FinnLogoSquare} width={1024} height={1024} fps={30} durationInFrames={1} />
