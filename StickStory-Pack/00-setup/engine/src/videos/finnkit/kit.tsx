@@ -69,11 +69,12 @@ export const BigMoney: React.FC<{ t: number; x: number; y: number; from?: number
 
 /** word-synced captions: chunks of <=5 words, current word gold. names: speaker letter -> label */
 export const Captions: React.FC<{ WORDS: Word[]; LINES: Line[]; hide: [number, number][]; names?: Record<string, string> }> = ({ WORDS, LINES, hide, names = {} }) => {
-  const { s } = useSec(); if (hide.some(([a, b]) => s > a && s < b)) return null;
+  const { s } = useSec(); const hidden = hide.some(([a, b]) => s > a && s < b);
   const chunks = React.useMemo(() => { const out: { l: string; ws: Word[] }[] = []; let cur: Word[] = []; let l = ""; const raw = Object.fromEntries(LINES.map((x) => [x.id, x.text.split(/\s+/)])); const idx: Record<string, number> = {};
     for (const wd of WORDS) { if (wd.l !== l && cur.length) { out.push({ l, ws: cur }); cur = []; } l = wd.l; cur.push(wd); const i = idx[l] = (idx[l] ?? -1) + 1; const tok = raw[l]?.[i] ?? "";
       if (cur.length >= 5 || (/[.,?:!]$/.test(tok) && cur.length >= 2)) { out.push({ l, ws: cur }); cur = []; } }
     if (cur.length) out.push({ l, ws: cur }); return out; }, [WORDS, LINES]);
+  if (hidden) return null;
   const i = chunks.findIndex((c, k) => s >= c.ws[0].s - 0.05 && (k === chunks.length - 1 || s < chunks[k + 1].ws[0].s - 0.05) && s < c.ws[c.ws.length - 1].e + 0.6);
   if (i < 0) return null; const c = chunks[i]; const who = names[c.l[0]];
   return <div style={{ position: "absolute", left: 0, right: 0, bottom: 64, textAlign: "center", pointerEvents: "none" }}>
