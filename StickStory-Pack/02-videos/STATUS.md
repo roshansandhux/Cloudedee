@@ -15,3 +15,6 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 7. Chip war: Taiwan's own AI-chip curbs on China - Taiwan reportedly tightening, TSMC/Huawei-Sophgo case
 8. AI & tech jobs - 200k+ tech layoffs in 2026 (TrueUp), Oracle -21,000
 9. AI's power problem - data centres vs the grid (NVIDIA DSX grid flexibility), politics of AI buildout
+
+## Viewer preferences
+- Next videos: 2D (fast render), high quality, engaging topics. No thumbnails unless asked.
