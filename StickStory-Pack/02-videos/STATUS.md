@@ -22,3 +22,4 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 | cheap-cars | Why Rich People Drive Cheap Cars | 2D | delivered (99-exports/cheap-cars.mp4, 2:58) |
 | lottery-broke | Why Lottery Winners Go Broke | 2D | delivered (99-exports/lottery-broke.mp4, 2:32) |
 - Standard ending for every video: Finn says "If you enjoyed this, hit like and subscribe!" (LIKE + SUBSCRIBE buttons + bell), then the FINN STICKS wordmark. NO next-topic tease in the video; give the next title to the viewer in chat instead.
+- Soft background music through the whole video (viewer asked), lightly ducked under voices so it stays audible.
