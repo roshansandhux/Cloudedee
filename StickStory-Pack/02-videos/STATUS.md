@@ -1,6 +1,6 @@
 # STATUS (project-level)
-- Current stage: `blackstone-explained` full video delivered. Waiting for the next request.
-- Active video slug: blackstone-explained
+- Current stage: `nvidia-senate-hearing` title options delivered. Waiting for pick.
+- Active video slug: nvidia-senate-hearing
 - Setup: SETUP OK (2026-12-03) · 4 CPU cores, no GPU · ~0.1 s/frame simple, ~0.2-0.4 s/frame rich · Kokoro TTS ok · pocketsphinx ok · web search ok
 - Stage outputs: `02-videos/_stage1-categories.md`, `02-videos/_stage2-finance-titles.md`
 - Next: Stage 5 - Script
