@@ -31,8 +31,8 @@ export const VStage: React.FC<{ c1?: string; c2?: string; seed?: string; childre
 
 /** karaoke captions: current line, current word highlighted (y = top) */
 export type Wd = { word: string; start: number; end: number };
-export const Caps: React.FC<{ words: Wd[]; lines: { text: string; start: number; end: number; w0: number }[]; y?: number; off?: number }> = ({ words, lines, y = 1380, off = 0 }) => {
-  const { s: s0 } = useSec(); const s = s0 - off; let li = -1;
+export const Caps: React.FC<{ words: Wd[]; lines: { text: string; start: number; end: number; w0: number }[]; y?: number; off?: number; until?: number }> = ({ words, lines, y = 1380, off = 0, until = 1e9 }) => {
+  const { s: s0 } = useSec(); const s = s0 - off; let li = -1; if (s0 > until) return null;
   for (let i = 0; i < lines.length; i++) if (s >= lines[i].start - 0.1) li = i;
   if (li < 0 || s > lines[li].end + 0.6) return null; const L = lines[li];
   const n = (lines[li + 1]?.w0 ?? words.length) - L.w0; const ws = words.slice(L.w0, L.w0 + n);
@@ -108,3 +108,14 @@ export const PriceLine: React.FC<{ x: number; y: number; w: number; h: number; p
 export const TopTitle: React.FC<{ text: string; t?: number; color?: string }> = ({ text, t = 0, color = GOLD }) => { const { s } = useSec(); if (s < t) return null;
   return <div style={{ position: "absolute", left: 60, top: 150, width: W - 120, textAlign: "center", opacity: prog(s, t, 0.3), transform: `translateY(${(1 - prog(s, t, 0.3)) * -30}px)` }}>
     <span style={{ display: "inline-block", background: "rgba(10,12,22,0.85)", border: `4px solid ${color}`, borderRadius: 18, padding: "12px 28px", fontFamily: S.bold, fontWeight: 900, fontSize: 52, color: "#fff" }}>{text}</span></div>; };
+
+/** end card: "Watch the full video on YouTube" (vertical) */
+export const FullVideoCTA: React.FC<{ t?: number; c1?: string }> = ({ t = 0, c1 = "#3a1010" }) => { const { s, f } = useSec();
+  const p = prog(s, t + 0.1, 0.5, Easing.out(Easing.back(1.7))); const pulse = 1 + Math.sin(f / 5) * 0.03;
+  return <VStage c1={c1} seed="cta">
+    <div style={{ position: "absolute", left: 60, top: 300, width: W - 120, textAlign: "center", opacity: prog(s, t, 0.3) }}>{big("WATCH THE", 96)}{big(<span style={{ color: GOLD }}>FULL VIDEO</span>, 120)}</div>
+    <div style={{ position: "absolute", left: 540 - 300, top: 640, width: 600, height: 420, transform: `scale(${p * pulse})`, background: "#e62117", borderRadius: 90, border: `8px solid ${S.ink}`, boxShadow: "0 30px 60px rgba(0,0,0,0.6), 0 0 80px rgba(230,33,23,0.5)" }}>
+      <svg width={600} height={420} style={{ position: "absolute", left: 0, top: 0 }}><path d="M240,130 L240,290 L380,210Z" fill="#fff" stroke={S.ink} strokeWidth={6} strokeLinejoin="round" /></svg></div>
+    <div style={{ position: "absolute", left: 60, top: 1110, width: W - 120, textAlign: "center", opacity: prog(s, t + 0.4, 0.3) }}>{big("on YouTube", 90)}
+      <div style={{ fontFamily: S.hand, fontWeight: 700, fontSize: 56, color: "rgba(255,255,255,0.85)", marginTop: 26 }}>link below ↓</div></div>
+  </VStage>; };

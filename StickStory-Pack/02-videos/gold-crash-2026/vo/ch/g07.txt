@@ -1,0 +1,8 @@
+Why would a central bank ever sell gold?|0.3
+Usually, because it needs cash right now.|0.3
+To pay for a war or for energy.|0.2
+To defend its currency.|0.2
+Or to handle a crisis at home.|0.35
+Analysts say this year's selling looks mostly country-specific.|0.3
+It's not a coordinated escape from gold.|0.3
+But when big sellers show up while the Fed is hiking, the drop can feel much bigger.|0.7

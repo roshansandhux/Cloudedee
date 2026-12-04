@@ -1,0 +1,12 @@
+Imagine a village with two boxes.|0.3
+The gold box. Safe. Shiny. But it pays you nothing.|0.3
+And the bank box. It pays you interest.|0.35
+When the bank box pays almost nothing, people happily keep their gold.|0.3
+They're not missing out on much.|0.35
+But when prices rise too fast, the banker raises the interest on his box.|0.35
+Now the villagers do the math.|0.25
+Gold still pays nothing. The bank box pays more every month.|0.3
+So some of them sell gold, and move to the bank box.|0.3
+More sellers than buyers. The price of gold drops.|0.4
+In the real world, the banker is the Fed.|0.25
+And the bank box is things like savings accounts, Treasury bills and bonds.|0.7

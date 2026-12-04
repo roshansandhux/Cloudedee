@@ -1,0 +1,497 @@
+[
+ {
+  "word": "Now",
+  "start": 0.26,
+  "end": 0.59
+ },
+ {
+  "word": "the",
+  "start": 0.59,
+  "end": 0.68
+ },
+ {
+  "word": "big",
+  "start": 0.68,
+  "end": 0.93
+ },
+ {
+  "word": "date",
+  "start": 0.93,
+  "end": 1.48
+ },
+ {
+  "word": "December",
+  "start": 1.48,
+  "end": 1.89
+ },
+ {
+  "word": "ninth",
+  "start": 1.89,
+  "end": 2.44
+ },
+ {
+  "word": "That's",
+  "start": 2.84,
+  "end": 3.14
+ },
+ {
+  "word": "when",
+  "start": 3.14,
+  "end": 3.28
+ },
+ {
+  "word": "the",
+  "start": 3.28,
+  "end": 3.35
+ },
+ {
+  "word": "Fed",
+  "start": 3.35,
+  "end": 3.79
+ },
+ {
+  "word": "announces",
+  "start": 3.79,
+  "end": 4.38
+ },
+ {
+  "word": "its",
+  "start": 4.38,
+  "end": 4.55
+ },
+ {
+  "word": "next",
+  "start": 4.55,
+  "end": 4.89
+ },
+ {
+  "word": "decision",
+  "start": 4.89,
+  "end": 5.53
+ },
+ {
+  "word": "Markets",
+  "start": 5.93,
+  "end": 6.37
+ },
+ {
+  "word": "are",
+  "start": 6.37,
+  "end": 6.46
+ },
+ {
+  "word": "betting",
+  "start": 6.46,
+  "end": 6.93
+ },
+ {
+  "word": "it",
+  "start": 6.93,
+  "end": 7.0
+ },
+ {
+  "word": "will",
+  "start": 7.0,
+  "end": 7.18
+ },
+ {
+  "word": "raise",
+  "start": 7.18,
+  "end": 7.57
+ },
+ {
+  "word": "rates",
+  "start": 7.57,
+  "end": 7.98
+ },
+ {
+  "word": "by",
+  "start": 7.98,
+  "end": 8.18
+ },
+ {
+  "word": "a",
+  "start": 8.18,
+  "end": 8.22
+ },
+ {
+  "word": "quarter",
+  "start": 8.22,
+  "end": 8.68
+ },
+ {
+  "word": "of",
+  "start": 8.68,
+  "end": 8.77
+ },
+ {
+  "word": "a",
+  "start": 8.77,
+  "end": 8.81
+ },
+ {
+  "word": "percent",
+  "start": 8.81,
+  "end": 9.43
+ },
+ {
+  "word": "to",
+  "start": 9.81,
+  "end": 9.92
+ },
+ {
+  "word": "between",
+  "start": 9.92,
+  "end": 10.33
+ },
+ {
+  "word": "four",
+  "start": 10.33,
+  "end": 10.85
+ },
+ {
+  "word": "and",
+  "start": 10.85,
+  "end": 10.97
+ },
+ {
+  "word": "four",
+  "start": 10.97,
+  "end": 11.75
+ },
+ {
+  "word": "and",
+  "start": 11.75,
+  "end": 11.89
+ },
+ {
+  "word": "a",
+  "start": 11.89,
+  "end": 11.94
+ },
+ {
+  "word": "quarter",
+  "start": 11.94,
+  "end": 12.28
+ },
+ {
+  "word": "percent",
+  "start": 12.28,
+  "end": 12.9
+ },
+ {
+  "word": "In",
+  "start": 13.29,
+  "end": 13.42
+ },
+ {
+  "word": "a",
+  "start": 13.42,
+  "end": 13.45
+ },
+ {
+  "word": "Reuters",
+  "start": 13.45,
+  "end": 13.98
+ },
+ {
+  "word": "poll",
+  "start": 13.98,
+  "end": 14.45
+ },
+ {
+  "word": "all",
+  "start": 14.83,
+  "end": 15.12
+ },
+ {
+  "word": "ninety-three",
+  "start": 15.12,
+  "end": 15.78
+ },
+ {
+  "word": "economists",
+  "start": 15.78,
+  "end": 16.52
+ },
+ {
+  "word": "expected",
+  "start": 16.52,
+  "end": 17.11
+ },
+ {
+  "word": "that",
+  "start": 17.11,
+  "end": 17.29
+ },
+ {
+  "word": "hike",
+  "start": 17.29,
+  "end": 17.78
+ },
+ {
+  "word": "One",
+  "start": 18.13,
+  "end": 18.37
+ },
+ {
+  "word": "Fed",
+  "start": 18.37,
+  "end": 18.66
+ },
+ {
+  "word": "governor",
+  "start": 18.66,
+  "end": 19.19
+ },
+ {
+  "word": "even",
+  "start": 19.19,
+  "end": 19.47
+ },
+ {
+  "word": "floated",
+  "start": 19.47,
+  "end": 19.9
+ },
+ {
+  "word": "a",
+  "start": 19.9,
+  "end": 19.96
+ },
+ {
+  "word": "bigger",
+  "start": 19.96,
+  "end": 20.7
+ },
+ {
+  "word": "half-point",
+  "start": 20.7,
+  "end": 21.39
+ },
+ {
+  "word": "move",
+  "start": 21.39,
+  "end": 21.88
+ },
+ {
+  "word": "And",
+  "start": 22.29,
+  "end": 22.44
+ },
+ {
+  "word": "many",
+  "start": 22.44,
+  "end": 22.66
+ },
+ {
+  "word": "expect",
+  "start": 22.66,
+  "end": 23.13
+ },
+ {
+  "word": "another",
+  "start": 23.13,
+  "end": 23.46
+ },
+ {
+  "word": "hike",
+  "start": 23.46,
+  "end": 23.99
+ },
+ {
+  "word": "early",
+  "start": 23.99,
+  "end": 24.26
+ },
+ {
+  "word": "next",
+  "start": 24.26,
+  "end": 24.6
+ },
+ {
+  "word": "year",
+  "start": 24.6,
+  "end": 24.96
+ },
+ {
+  "word": "Remember",
+  "start": 25.41,
+  "end": 25.86
+ },
+ {
+  "word": "this",
+  "start": 25.86,
+  "end": 26.1
+ },
+ {
+  "word": "is",
+  "start": 26.1,
+  "end": 26.2
+ },
+ {
+  "word": "a",
+  "start": 26.2,
+  "end": 26.24
+ },
+ {
+  "word": "forecast",
+  "start": 26.24,
+  "end": 27.13
+ },
+ {
+  "word": "The",
+  "start": 27.46,
+  "end": 27.53
+ },
+ {
+  "word": "decision",
+  "start": 27.53,
+  "end": 28.02
+ },
+ {
+  "word": "hasn't",
+  "start": 28.02,
+  "end": 28.38
+ },
+ {
+  "word": "happened",
+  "start": 28.38,
+  "end": 28.86
+ },
+ {
+  "word": "yet",
+  "start": 28.86,
+  "end": 29.14
+ },
+ {
+  "word": "If",
+  "start": 29.53,
+  "end": 29.66
+ },
+ {
+  "word": "the",
+  "start": 29.66,
+  "end": 29.76
+ },
+ {
+  "word": "Fed",
+  "start": 29.76,
+  "end": 30.06
+ },
+ {
+  "word": "hikes",
+  "start": 30.06,
+  "end": 30.56
+ },
+ {
+  "word": "and",
+  "start": 30.56,
+  "end": 30.68
+ },
+ {
+  "word": "sounds",
+  "start": 30.68,
+  "end": 31.07
+ },
+ {
+  "word": "tough",
+  "start": 31.07,
+  "end": 31.51
+ },
+ {
+  "word": "gold",
+  "start": 31.8,
+  "end": 32.24
+ },
+ {
+  "word": "could",
+  "start": 32.24,
+  "end": 32.41
+ },
+ {
+  "word": "stay",
+  "start": 32.41,
+  "end": 32.7
+ },
+ {
+  "word": "under",
+  "start": 32.7,
+  "end": 32.88
+ },
+ {
+  "word": "pressure",
+  "start": 32.88,
+  "end": 33.46
+ },
+ {
+  "word": "If",
+  "start": 33.81,
+  "end": 33.93
+ },
+ {
+  "word": "it",
+  "start": 33.93,
+  "end": 34.03
+ },
+ {
+  "word": "sounds",
+  "start": 34.03,
+  "end": 34.39
+ },
+ {
+  "word": "softer",
+  "start": 34.39,
+  "end": 34.81
+ },
+ {
+  "word": "than",
+  "start": 34.81,
+  "end": 34.93
+ },
+ {
+  "word": "expected",
+  "start": 34.93,
+  "end": 35.67
+ },
+ {
+  "word": "gold",
+  "start": 35.88,
+  "end": 36.29
+ },
+ {
+  "word": "could",
+  "start": 36.29,
+  "end": 36.46
+ },
+ {
+  "word": "bounce",
+  "start": 36.46,
+  "end": 37.01
+ },
+ {
+  "word": "Either",
+  "start": 37.41,
+  "end": 37.65
+ },
+ {
+  "word": "way",
+  "start": 37.65,
+  "end": 38.03
+ },
+ {
+  "word": "December",
+  "start": 38.03,
+  "end": 38.54
+ },
+ {
+  "word": "ninth",
+  "start": 38.54,
+  "end": 38.93
+ },
+ {
+  "word": "matters",
+  "start": 38.93,
+  "end": 39.47
+ }
+]

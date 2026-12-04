@@ -47,11 +47,11 @@
  {
   "word": "what's",
   "start": 4.36,
-  "end": 4.61
+  "end": 4.6
  },
  {
   "word": "really",
-  "start": 4.61,
+  "start": 4.6,
   "end": 4.97
  },
  {
@@ -422,7 +422,7 @@
  {
   "word": "Russia",
   "start": 34.57,
-  "end": 35.11
+  "end": 35.12
  },
  {
   "word": "which",
@@ -552,11 +552,11 @@
  {
   "word": "most",
   "start": 44.43,
-  "end": 44.7
+  "end": 44.69
  },
  {
   "word": "central",
-  "start": 44.7,
+  "start": 44.69,
   "end": 45.13
  },
  {
@@ -718,5 +718,35 @@
   "word": "neighbour",
   "start": 56.2,
   "end": 56.76
+ },
+ {
+  "word": "Watch",
+  "start": 57.93,
+  "end": 58.24
+ },
+ {
+  "word": "the",
+  "start": 58.24,
+  "end": 58.32
+ },
+ {
+  "word": "full",
+  "start": 58.32,
+  "end": 58.59
+ },
+ {
+  "word": "video",
+  "start": 58.59,
+  "end": 58.97
+ },
+ {
+  "word": "on",
+  "start": 58.97,
+  "end": 59.15
+ },
+ {
+  "word": "YouTube",
+  "start": 59.15,
+  "end": 59.8
  }
 ]

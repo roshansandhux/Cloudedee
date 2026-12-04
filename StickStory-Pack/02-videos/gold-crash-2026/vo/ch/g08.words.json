@@ -1,0 +1,362 @@
+[
+ {
+  "word": "So",
+  "start": 0.26,
+  "end": 0.49
+ },
+ {
+  "word": "what",
+  "start": 0.49,
+  "end": 0.66
+ },
+ {
+  "word": "could",
+  "start": 0.66,
+  "end": 0.79
+ },
+ {
+  "word": "happen",
+  "start": 0.79,
+  "end": 1.12
+ },
+ {
+  "word": "next",
+  "start": 1.12,
+  "end": 1.64
+ },
+ {
+  "word": "Here",
+  "start": 2.01,
+  "end": 2.18
+ },
+ {
+  "word": "are",
+  "start": 2.18,
+  "end": 2.26
+ },
+ {
+  "word": "three",
+  "start": 2.26,
+  "end": 2.58
+ },
+ {
+  "word": "possibilities",
+  "start": 2.58,
+  "end": 3.49
+ },
+ {
+  "word": "Not",
+  "start": 3.49,
+  "end": 3.74
+ },
+ {
+  "word": "predictions",
+  "start": 3.74,
+  "end": 4.42
+ },
+ {
+  "word": "Scenario",
+  "start": 4.96,
+  "end": 5.52
+ },
+ {
+  "word": "one",
+  "start": 5.52,
+  "end": 5.93
+ },
+ {
+  "word": "The",
+  "start": 6.35,
+  "end": 6.42
+ },
+ {
+  "word": "Fed",
+  "start": 6.42,
+  "end": 6.7
+ },
+ {
+  "word": "keeps",
+  "start": 6.7,
+  "end": 6.99
+ },
+ {
+  "word": "hiking",
+  "start": 6.99,
+  "end": 7.56
+ },
+ {
+  "word": "and",
+  "start": 7.56,
+  "end": 7.66
+ },
+ {
+  "word": "the",
+  "start": 7.66,
+  "end": 7.72
+ },
+ {
+  "word": "dollar",
+  "start": 7.72,
+  "end": 8.1
+ },
+ {
+  "word": "stays",
+  "start": 8.1,
+  "end": 8.46
+ },
+ {
+  "word": "strong",
+  "start": 8.46,
+  "end": 9.07
+ },
+ {
+  "word": "Gold",
+  "start": 9.41,
+  "end": 9.78
+ },
+ {
+  "word": "could",
+  "start": 9.78,
+  "end": 9.93
+ },
+ {
+  "word": "keep",
+  "start": 9.93,
+  "end": 10.13
+ },
+ {
+  "word": "sliding",
+  "start": 10.13,
+  "end": 10.88
+ },
+ {
+  "word": "or",
+  "start": 10.88,
+  "end": 11.01
+ },
+ {
+  "word": "stay",
+  "start": 11.01,
+  "end": 11.3
+ },
+ {
+  "word": "stuck",
+  "start": 11.3,
+  "end": 11.81
+ },
+ {
+  "word": "Scenario",
+  "start": 12.25,
+  "end": 12.85
+ },
+ {
+  "word": "two",
+  "start": 12.85,
+  "end": 13.31
+ },
+ {
+  "word": "Inflation",
+  "start": 13.68,
+  "end": 14.32
+ },
+ {
+  "word": "cools",
+  "start": 14.32,
+  "end": 14.86
+ },
+ {
+  "word": "and",
+  "start": 14.86,
+  "end": 14.99
+ },
+ {
+  "word": "the",
+  "start": 14.99,
+  "end": 15.05
+ },
+ {
+  "word": "Fed",
+  "start": 15.05,
+  "end": 15.39
+ },
+ {
+  "word": "signals",
+  "start": 15.39,
+  "end": 15.84
+ },
+ {
+  "word": "a",
+  "start": 15.84,
+  "end": 15.89
+ },
+ {
+  "word": "pause",
+  "start": 15.89,
+  "end": 16.52
+ },
+ {
+  "word": "Real",
+  "start": 16.87,
+  "end": 17.24
+ },
+ {
+  "word": "yields",
+  "start": 17.24,
+  "end": 17.7
+ },
+ {
+  "word": "ease",
+  "start": 17.7,
+  "end": 18.21
+ },
+ {
+  "word": "and",
+  "start": 18.43,
+  "end": 18.61
+ },
+ {
+  "word": "gold",
+  "start": 18.61,
+  "end": 18.96
+ },
+ {
+  "word": "could",
+  "start": 18.96,
+  "end": 19.12
+ },
+ {
+  "word": "find",
+  "start": 19.12,
+  "end": 19.45
+ },
+ {
+  "word": "a",
+  "start": 19.45,
+  "end": 19.49
+ },
+ {
+  "word": "floor",
+  "start": 19.49,
+  "end": 20.1
+ },
+ {
+  "word": "Scenario",
+  "start": 20.51,
+  "end": 21.06
+ },
+ {
+  "word": "three",
+  "start": 21.06,
+  "end": 21.58
+ },
+ {
+  "word": "A",
+  "start": 21.86,
+  "end": 21.91
+ },
+ {
+  "word": "shock",
+  "start": 21.91,
+  "end": 22.58
+ },
+ {
+  "word": "A",
+  "start": 22.58,
+  "end": 22.64
+ },
+ {
+  "word": "crisis",
+  "start": 22.64,
+  "end": 23.29
+ },
+ {
+  "word": "a",
+  "start": 23.29,
+  "end": 23.34
+ },
+ {
+  "word": "war",
+  "start": 23.34,
+  "end": 23.81
+ },
+ {
+  "word": "a",
+  "start": 23.81,
+  "end": 23.84
+ },
+ {
+  "word": "market",
+  "start": 23.84,
+  "end": 24.23
+ },
+ {
+  "word": "crash",
+  "start": 24.23,
+  "end": 24.75
+ },
+ {
+  "word": "Fear",
+  "start": 25.08,
+  "end": 25.35
+ },
+ {
+  "word": "returns",
+  "start": 25.35,
+  "end": 26.01
+ },
+ {
+  "word": "and",
+  "start": 26.01,
+  "end": 26.19
+ },
+ {
+  "word": "gold",
+  "start": 26.19,
+  "end": 26.52
+ },
+ {
+  "word": "could",
+  "start": 26.52,
+  "end": 26.7
+ },
+ {
+  "word": "jump",
+  "start": 26.7,
+  "end": 27.07
+ },
+ {
+  "word": "fast",
+  "start": 27.07,
+  "end": 27.65
+ },
+ {
+  "word": "Nobody",
+  "start": 28.12,
+  "end": 28.57
+ },
+ {
+  "word": "knows",
+  "start": 28.57,
+  "end": 28.91
+ },
+ {
+  "word": "which",
+  "start": 28.91,
+  "end": 29.13
+ },
+ {
+  "word": "path",
+  "start": 29.13,
+  "end": 29.46
+ },
+ {
+  "word": "comes",
+  "start": 29.46,
+  "end": 29.79
+ },
+ {
+  "word": "next",
+  "start": 29.79,
+  "end": 30.25
+ }
+]

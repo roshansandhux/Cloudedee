@@ -1,0 +1,377 @@
+[
+ {
+  "word": "Investors",
+  "start": 0.25,
+  "end": 0.84
+ },
+ {
+  "word": "have",
+  "start": 0.84,
+  "end": 0.99
+ },
+ {
+  "word": "a",
+  "start": 0.99,
+  "end": 1.04
+ },
+ {
+  "word": "name",
+  "start": 1.04,
+  "end": 1.31
+ },
+ {
+  "word": "for",
+  "start": 1.31,
+  "end": 1.46
+ },
+ {
+  "word": "this",
+  "start": 1.46,
+  "end": 1.88
+ },
+ {
+  "word": "Real",
+  "start": 2.22,
+  "end": 2.56
+ },
+ {
+  "word": "yield",
+  "start": 2.56,
+  "end": 3.11
+ },
+ {
+  "word": "It's",
+  "start": 3.55,
+  "end": 3.72
+ },
+ {
+  "word": "the",
+  "start": 3.72,
+  "end": 3.87
+ },
+ {
+  "word": "interest",
+  "start": 3.87,
+  "end": 4.29
+ },
+ {
+  "word": "you",
+  "start": 4.29,
+  "end": 4.44
+ },
+ {
+  "word": "earn",
+  "start": 4.44,
+  "end": 5.1
+ },
+ {
+  "word": "minus",
+  "start": 5.1,
+  "end": 5.55
+ },
+ {
+  "word": "inflation",
+  "start": 5.55,
+  "end": 6.32
+ },
+ {
+  "word": "If",
+  "start": 6.7,
+  "end": 6.83
+ },
+ {
+  "word": "your",
+  "start": 6.83,
+  "end": 6.96
+ },
+ {
+  "word": "bond",
+  "start": 6.96,
+  "end": 7.37
+ },
+ {
+  "word": "pays",
+  "start": 7.37,
+  "end": 7.71
+ },
+ {
+  "word": "five",
+  "start": 7.71,
+  "end": 8.06
+ },
+ {
+  "word": "percent",
+  "start": 8.06,
+  "end": 8.62
+ },
+ {
+  "word": "and",
+  "start": 8.99,
+  "end": 9.13
+ },
+ {
+  "word": "inflation",
+  "start": 9.13,
+  "end": 9.82
+ },
+ {
+  "word": "is",
+  "start": 9.82,
+  "end": 9.96
+ },
+ {
+  "word": "four",
+  "start": 9.96,
+  "end": 10.26
+ },
+ {
+  "word": "percent",
+  "start": 10.26,
+  "end": 10.85
+ },
+ {
+  "word": "your",
+  "start": 11.24,
+  "end": 11.44
+ },
+ {
+  "word": "real",
+  "start": 11.44,
+  "end": 11.85
+ },
+ {
+  "word": "yield",
+  "start": 11.85,
+  "end": 12.34
+ },
+ {
+  "word": "is",
+  "start": 12.34,
+  "end": 12.49
+ },
+ {
+  "word": "about",
+  "start": 12.49,
+  "end": 12.81
+ },
+ {
+  "word": "one",
+  "start": 12.81,
+  "end": 13.11
+ },
+ {
+  "word": "percent",
+  "start": 13.11,
+  "end": 13.68
+ },
+ {
+  "word": "When",
+  "start": 14.12,
+  "end": 14.28
+ },
+ {
+  "word": "real",
+  "start": 14.28,
+  "end": 14.57
+ },
+ {
+  "word": "yields",
+  "start": 14.57,
+  "end": 14.97
+ },
+ {
+  "word": "are",
+  "start": 14.97,
+  "end": 15.07
+ },
+ {
+  "word": "low",
+  "start": 15.07,
+  "end": 15.42
+ },
+ {
+  "word": "or",
+  "start": 15.42,
+  "end": 15.75
+ },
+ {
+  "word": "negative",
+  "start": 15.75,
+  "end": 16.32
+ },
+ {
+  "word": "gold",
+  "start": 16.59,
+  "end": 17.08
+ },
+ {
+  "word": "looks",
+  "start": 17.08,
+  "end": 17.32
+ },
+ {
+  "word": "great",
+  "start": 17.32,
+  "end": 17.81
+ },
+ {
+  "word": "When",
+  "start": 18.13,
+  "end": 18.25
+ },
+ {
+  "word": "they",
+  "start": 18.25,
+  "end": 18.38
+ },
+ {
+  "word": "rise",
+  "start": 18.38,
+  "end": 18.98
+ },
+ {
+  "word": "gold",
+  "start": 18.98,
+  "end": 19.39
+ },
+ {
+  "word": "has",
+  "start": 19.39,
+  "end": 19.57
+ },
+ {
+  "word": "to",
+  "start": 19.57,
+  "end": 19.67
+ },
+ {
+  "word": "compete",
+  "start": 19.67,
+  "end": 20.28
+ },
+ {
+  "word": "In",
+  "start": 20.66,
+  "end": 20.77
+ },
+ {
+  "word": "November",
+  "start": 20.77,
+  "end": 21.68
+ },
+ {
+  "word": "the",
+  "start": 21.68,
+  "end": 21.78
+ },
+ {
+  "word": "ten-year",
+  "start": 21.78,
+  "end": 22.34
+ },
+ {
+  "word": "real",
+  "start": 22.34,
+  "end": 22.73
+ },
+ {
+  "word": "yield",
+  "start": 22.73,
+  "end": 23.22
+ },
+ {
+  "word": "rose",
+  "start": 23.22,
+  "end": 23.6
+ },
+ {
+  "word": "to",
+  "start": 23.6,
+  "end": 23.68
+ },
+ {
+  "word": "almost",
+  "start": 23.68,
+  "end": 24.23
+ },
+ {
+  "word": "three",
+  "start": 24.23,
+  "end": 24.51
+ },
+ {
+  "word": "percent",
+  "start": 24.51,
+  "end": 25.12
+ },
+ {
+  "word": "according",
+  "start": 25.48,
+  "end": 25.91
+ },
+ {
+  "word": "to",
+  "start": 25.91,
+  "end": 26.02
+ },
+ {
+  "word": "market",
+  "start": 26.02,
+  "end": 26.44
+ },
+ {
+  "word": "data",
+  "start": 26.44,
+  "end": 26.79
+ },
+ {
+  "word": "That's",
+  "start": 27.21,
+  "end": 27.42
+ },
+ {
+  "word": "a",
+  "start": 27.42,
+  "end": 27.45
+ },
+ {
+  "word": "strong",
+  "start": 27.45,
+  "end": 27.97
+ },
+ {
+  "word": "reason",
+  "start": 27.97,
+  "end": 28.31
+ },
+ {
+  "word": "to",
+  "start": 28.31,
+  "end": 28.42
+ },
+ {
+  "word": "hold",
+  "start": 28.42,
+  "end": 28.73
+ },
+ {
+  "word": "bonds",
+  "start": 28.73,
+  "end": 29.31
+ },
+ {
+  "word": "instead",
+  "start": 29.44,
+  "end": 29.81
+ },
+ {
+  "word": "of",
+  "start": 29.81,
+  "end": 29.92
+ },
+ {
+  "word": "gold",
+  "start": 29.92,
+  "end": 30.47
+ }
+]

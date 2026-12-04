@@ -4,7 +4,7 @@ import { AbsoluteFill, Easing } from "remotion";
 import { prog, S, Shot, useSec } from "../../styles/stickstory/core";
 import { Character, usePose2, useExpr2, Look2 } from "../../styles/stickstory/rig2";
 import { HandText } from "../../styles/stickstory/fx";
-import { big, Caps, Card, chap, ChData, F1, F2, F3, GOLD, GREEN, Pie, Pill, PriceLine, RED, Slam, Source, Stamp, svgV, TopTitle, VStage, W } from "./SKit";
+import { big, Caps, Card, chap, ChData, F1, F2, F3, GOLD, GREEN, Pie, Pill, PriceLine, RED, Slam, Source, Stamp, svgV, TopTitle, VStage, W , FullVideoCTA } from "./SKit";
 import D from "./ch/s3.json";
 const C = chap(D as ChData); export const S3_DUR = Math.ceil((C.END + 1.2) * 10) / 10;
 const { L, T } = C;
@@ -95,6 +95,7 @@ export const Short3: React.FC = () => <AbsoluteFill style={{ background: "#000" 
   <Shot id="s3e" a={L(6) - 0.15} b={L(10) - 0.15} inTr="whip" outTr="zoom"><C3 /></Shot>
   <Shot id="s3f" a={L(10) - 0.15} b={L(12) - 0.15} inTr="zoom" outTr="whip"><Dd /></Shot>
   <Shot id="s3g" a={L(12) - 0.15} b={L(14) - 0.15} inTr="whip" outTr="whip"><E /></Shot>
-  <Shot id="s3h" a={L(14) - 0.15} b={S3_DUR + 1} inTr="whip"><F /></Shot>
-  <Caps words={D.words} lines={D.lines} y={1380} />
+  <Shot id="s3h" a={L(14) - 0.15} b={L(16) - 0.15} inTr="whip" outTr="zoom"><F /></Shot>
+  <Shot id="s3z" a={L(16) - 0.15} b={S3_DUR + 1} inTr="zoom"><FullVideoCTA t={L(16) - 0.15} /></Shot>
+  <Caps until={L(16) - 0.2} words={D.words} lines={D.lines} y={1380} />
 </AbsoluteFill>;

@@ -24,6 +24,7 @@ import { B10, B10_DUR, B11, B11_DUR, B12, B12_DUR, B13, B13_DUR } from "./videos
 import { BxFull, BFULL_DUR } from "./videos/blackstone-explained/BFull";
 import { NvComps } from "./videos/nvidia-senate-hearing/NComps";
 import { GoldShorts } from "./videos/gold-fed-shorts/SComps";
+import { GdComps } from "./videos/gold-crash-2026/GComps";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -66,5 +67,6 @@ export const Root: React.FC = () => <>
   <Composition id="BxFull" component={BxFull} width={1920} height={1080} fps={30} durationInFrames={Math.round(BFULL_DUR * 30)} />
   <NvComps />
   <GoldShorts />
+  <GdComps />
   <Composition id="AcaMapPlate" component={MapPlateUS} width={3840} height={2160} fps={30} durationInFrames={1} />
 </>;
