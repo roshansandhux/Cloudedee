@@ -1,0 +1,12 @@
+Moment one. The smuggling question.|0.4
+For the first time, Huang acknowledged that advanced Nvidia chips have been smuggled into China.|0.3
+But he said Nvidia didn't ship them there.|0.3
+His explanation? The supply chain.|0.3
+Nvidia sells to a customer.|0.15
+That customer sells to another customer.|0.15
+And somewhere down that chain, chips can leak out.|0.3
+He called the supply chain, quote, very complicated.|0.3
+He also maintained that Megaspeed itself did not divert chips.|0.3
+Nvidia says inspections found no diversion, and it has created a new chief compliance officer role.|0.4
+For investors, this matters because China rules can change fast.|0.2
+And every new rule can shrink where Nvidia is allowed to sell.|0.7

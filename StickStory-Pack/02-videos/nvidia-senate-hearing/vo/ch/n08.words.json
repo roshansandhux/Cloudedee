@@ -1,0 +1,707 @@
+[
+ {
+  "word": "Here's",
+  "start": 0.25,
+  "end": 0.59
+ },
+ {
+  "word": "the",
+  "start": 0.59,
+  "end": 0.68
+ },
+ {
+  "word": "part",
+  "start": 0.68,
+  "end": 1.04
+ },
+ {
+  "word": "that",
+  "start": 1.04,
+  "end": 1.24
+ },
+ {
+  "word": "matters",
+  "start": 1.24,
+  "end": 1.74
+ },
+ {
+  "word": "for",
+  "start": 1.74,
+  "end": 1.86
+ },
+ {
+  "word": "your",
+  "start": 1.86,
+  "end": 1.99
+ },
+ {
+  "word": "stock",
+  "start": 1.99,
+  "end": 2.6
+ },
+ {
+  "word": "Think",
+  "start": 2.98,
+  "end": 3.15
+ },
+ {
+  "word": "of",
+  "start": 3.15,
+  "end": 3.26
+ },
+ {
+  "word": "Nvidia",
+  "start": 3.26,
+  "end": 3.95
+ },
+ {
+  "word": "as",
+  "start": 3.95,
+  "end": 4.12
+ },
+ {
+  "word": "two",
+  "start": 4.12,
+  "end": 4.36
+ },
+ {
+  "word": "things",
+  "start": 4.36,
+  "end": 4.87
+ },
+ {
+  "word": "The",
+  "start": 5.21,
+  "end": 5.29
+ },
+ {
+  "word": "business",
+  "start": 5.29,
+  "end": 5.96
+ },
+ {
+  "word": "and",
+  "start": 5.96,
+  "end": 6.16
+ },
+ {
+  "word": "the",
+  "start": 6.16,
+  "end": 6.23
+ },
+ {
+  "word": "people",
+  "start": 6.23,
+  "end": 6.6
+ },
+ {
+  "word": "running",
+  "start": 6.6,
+  "end": 7.0
+ },
+ {
+  "word": "it",
+  "start": 7.0,
+  "end": 7.15
+ },
+ {
+  "word": "The",
+  "start": 7.53,
+  "end": 7.62
+ },
+ {
+  "word": "business",
+  "start": 7.62,
+  "end": 8.15
+ },
+ {
+  "word": "is",
+  "start": 8.15,
+  "end": 8.24
+ },
+ {
+  "word": "still",
+  "start": 8.24,
+  "end": 8.59
+ },
+ {
+  "word": "at",
+  "start": 8.59,
+  "end": 8.66
+ },
+ {
+  "word": "the",
+  "start": 8.66,
+  "end": 8.74
+ },
+ {
+  "word": "center",
+  "start": 8.74,
+  "end": 9.15
+ },
+ {
+  "word": "of",
+  "start": 9.15,
+  "end": 9.24
+ },
+ {
+  "word": "the",
+  "start": 9.24,
+  "end": 9.39
+ },
+ {
+  "word": "A.I",
+  "start": 9.39,
+  "end": 10.33
+ },
+ {
+  "word": "boom",
+  "start": 10.71,
+  "end": 11.18
+ },
+ {
+  "word": "Data",
+  "start": 11.66,
+  "end": 11.96
+ },
+ {
+  "word": "centers",
+  "start": 11.96,
+  "end": 12.45
+ },
+ {
+  "word": "around",
+  "start": 12.45,
+  "end": 12.73
+ },
+ {
+  "word": "the",
+  "start": 12.73,
+  "end": 12.79
+ },
+ {
+  "word": "world",
+  "start": 12.79,
+  "end": 13.2
+ },
+ {
+  "word": "run",
+  "start": 13.2,
+  "end": 13.54
+ },
+ {
+  "word": "on",
+  "start": 13.54,
+  "end": 13.67
+ },
+ {
+  "word": "its",
+  "start": 13.67,
+  "end": 13.84
+ },
+ {
+  "word": "chips",
+  "start": 13.84,
+  "end": 14.41
+ },
+ {
+  "word": "And",
+  "start": 14.77,
+  "end": 14.94
+ },
+ {
+  "word": "nothing",
+  "start": 14.94,
+  "end": 15.35
+ },
+ {
+  "word": "in",
+  "start": 15.35,
+  "end": 15.46
+ },
+ {
+  "word": "the",
+  "start": 15.46,
+  "end": 15.54
+ },
+ {
+  "word": "testimony",
+  "start": 15.54,
+  "end": 16.24
+ },
+ {
+  "word": "said",
+  "start": 16.42,
+  "end": 16.68
+ },
+ {
+  "word": "demand",
+  "start": 16.68,
+  "end": 17.24
+ },
+ {
+  "word": "for",
+  "start": 17.48,
+  "end": 17.61
+ },
+ {
+  "word": "those",
+  "start": 17.61,
+  "end": 17.92
+ },
+ {
+  "word": "chips",
+  "start": 17.92,
+  "end": 18.28
+ },
+ {
+  "word": "had",
+  "start": 18.28,
+  "end": 18.44
+ },
+ {
+  "word": "disappeared",
+  "start": 18.44,
+  "end": 19.17
+ },
+ {
+  "word": "But",
+  "start": 19.61,
+  "end": 19.71
+ },
+ {
+  "word": "the",
+  "start": 19.71,
+  "end": 19.79
+ },
+ {
+  "word": "people",
+  "start": 19.79,
+  "end": 20.15
+ },
+ {
+  "word": "side",
+  "start": 20.15,
+  "end": 20.61
+ },
+ {
+  "word": "has",
+  "start": 20.61,
+  "end": 20.74
+ },
+ {
+  "word": "a",
+  "start": 20.74,
+  "end": 20.79
+ },
+ {
+  "word": "name",
+  "start": 20.79,
+  "end": 21.19
+ },
+ {
+  "word": "in",
+  "start": 21.19,
+  "end": 21.26
+ },
+ {
+  "word": "investing",
+  "start": 21.26,
+  "end": 21.97
+ },
+ {
+  "word": "Key",
+  "start": 22.33,
+  "end": 22.55
+ },
+ {
+  "word": "person",
+  "start": 22.55,
+  "end": 23.05
+ },
+ {
+  "word": "risk",
+  "start": 23.05,
+  "end": 23.56
+ },
+ {
+  "word": "That's",
+  "start": 23.95,
+  "end": 24.24
+ },
+ {
+  "word": "when",
+  "start": 24.24,
+  "end": 24.36
+ },
+ {
+  "word": "a",
+  "start": 24.36,
+  "end": 24.41
+ },
+ {
+  "word": "company",
+  "start": 24.41,
+  "end": 24.89
+ },
+ {
+  "word": "depends",
+  "start": 24.89,
+  "end": 25.38
+ },
+ {
+  "word": "heavily",
+  "start": 25.38,
+  "end": 26.08
+ },
+ {
+  "word": "on",
+  "start": 26.08,
+  "end": 26.26
+ },
+ {
+  "word": "one",
+  "start": 26.26,
+  "end": 26.52
+ },
+ {
+  "word": "leader",
+  "start": 26.52,
+  "end": 26.98
+ },
+ {
+  "word": "Huang",
+  "start": 27.3,
+  "end": 27.64
+ },
+ {
+  "word": "co-founded",
+  "start": 27.64,
+  "end": 28.41
+ },
+ {
+  "word": "Nvidia",
+  "start": 28.41,
+  "end": 29.04
+ },
+ {
+  "word": "in",
+  "start": 29.04,
+  "end": 29.15
+ },
+ {
+  "word": "nineteen",
+  "start": 29.15,
+  "end": 29.61
+ },
+ {
+  "word": "ninety-three",
+  "start": 29.61,
+  "end": 30.46
+ },
+ {
+  "word": "and",
+  "start": 30.86,
+  "end": 30.98
+ },
+ {
+  "word": "has",
+  "start": 30.98,
+  "end": 31.14
+ },
+ {
+  "word": "led",
+  "start": 31.14,
+  "end": 31.33
+ },
+ {
+  "word": "it",
+  "start": 31.33,
+  "end": 31.47
+ },
+ {
+  "word": "ever",
+  "start": 31.47,
+  "end": 31.68
+ },
+ {
+  "word": "since",
+  "start": 31.68,
+  "end": 32.26
+ },
+ {
+  "word": "apart",
+  "start": 32.64,
+  "end": 33.09
+ },
+ {
+  "word": "from",
+  "start": 33.09,
+  "end": 33.3
+ },
+ {
+  "word": "those",
+  "start": 33.3,
+  "end": 33.61
+ },
+ {
+  "word": "eleven",
+  "start": 33.61,
+  "end": 34.05
+ },
+ {
+  "word": "days",
+  "start": 34.05,
+  "end": 34.61
+ },
+ {
+  "word": "When",
+  "start": 34.97,
+  "end": 35.11
+ },
+ {
+  "word": "that",
+  "start": 35.11,
+  "end": 35.34
+ },
+ {
+  "word": "one",
+  "start": 35.34,
+  "end": 35.56
+ },
+ {
+  "word": "leader",
+  "start": 35.56,
+  "end": 35.91
+ },
+ {
+  "word": "is",
+  "start": 35.91,
+  "end": 36.05
+ },
+ {
+  "word": "in",
+  "start": 36.05,
+  "end": 36.16
+ },
+ {
+  "word": "trouble",
+  "start": 36.16,
+  "end": 36.67
+ },
+ {
+  "word": "the",
+  "start": 37.02,
+  "end": 37.09
+ },
+ {
+  "word": "stock",
+  "start": 37.09,
+  "end": 37.5
+ },
+ {
+  "word": "can",
+  "start": 37.5,
+  "end": 37.67
+ },
+ {
+  "word": "move",
+  "start": 37.67,
+  "end": 38.18
+ },
+ {
+  "word": "even",
+  "start": 38.38,
+  "end": 38.72
+ },
+ {
+  "word": "if",
+  "start": 38.72,
+  "end": 38.85
+ },
+ {
+  "word": "the",
+  "start": 38.85,
+  "end": 38.96
+ },
+ {
+  "word": "business",
+  "start": 38.96,
+  "end": 39.52
+ },
+ {
+  "word": "is",
+  "start": 39.52,
+  "end": 39.68
+ },
+ {
+  "word": "fine",
+  "start": 39.68,
+  "end": 40.28
+ },
+ {
+  "word": "We",
+  "start": 40.65,
+  "end": 40.75
+ },
+ {
+  "word": "saw",
+  "start": 40.75,
+  "end": 41.02
+ },
+ {
+  "word": "that",
+  "start": 41.02,
+  "end": 41.4
+ },
+ {
+  "word": "in",
+  "start": 41.4,
+  "end": 41.54
+ },
+ {
+  "word": "November",
+  "start": 41.54,
+  "end": 42.22
+ },
+ {
+  "word": "And",
+  "start": 42.61,
+  "end": 42.73
+ },
+ {
+  "word": "if",
+  "start": 42.73,
+  "end": 42.83
+ },
+ {
+  "word": "you",
+  "start": 42.83,
+  "end": 43.02
+ },
+ {
+  "word": "own",
+  "start": 43.02,
+  "end": 43.38
+ },
+ {
+  "word": "an",
+  "start": 43.38,
+  "end": 43.51
+ },
+ {
+  "word": "S",
+  "start": 43.51,
+  "end": 44.01
+ },
+ {
+  "word": "and",
+  "start": 44.01,
+  "end": 44.18
+ },
+ {
+  "word": "P",
+  "start": 44.18,
+  "end": 44.46
+ },
+ {
+  "word": "five",
+  "start": 44.46,
+  "end": 44.87
+ },
+ {
+  "word": "hundred",
+  "start": 44.87,
+  "end": 45.24
+ },
+ {
+  "word": "index",
+  "start": 45.24,
+  "end": 45.66
+ },
+ {
+  "word": "fund",
+  "start": 45.66,
+  "end": 46.16
+ },
+ {
+  "word": "you",
+  "start": 46.57,
+  "end": 46.78
+ },
+ {
+  "word": "own",
+  "start": 46.78,
+  "end": 47.02
+ },
+ {
+  "word": "a",
+  "start": 47.02,
+  "end": 47.08
+ },
+ {
+  "word": "piece",
+  "start": 47.08,
+  "end": 47.45
+ },
+ {
+  "word": "of",
+  "start": 47.45,
+  "end": 47.59
+ },
+ {
+  "word": "Nvidia",
+  "start": 47.59,
+  "end": 48.23
+ },
+ {
+  "word": "too",
+  "start": 48.23,
+  "end": 48.71
+ },
+ {
+  "word": "It's",
+  "start": 49.23,
+  "end": 49.39
+ },
+ {
+  "word": "one",
+  "start": 49.39,
+  "end": 49.6
+ },
+ {
+  "word": "of",
+  "start": 49.6,
+  "end": 49.69
+ },
+ {
+  "word": "the",
+  "start": 49.69,
+  "end": 49.77
+ },
+ {
+  "word": "biggest",
+  "start": 49.77,
+  "end": 50.27
+ },
+ {
+  "word": "companies",
+  "start": 50.27,
+  "end": 50.88
+ },
+ {
+  "word": "in",
+  "start": 50.88,
+  "end": 51.0
+ },
+ {
+  "word": "that",
+  "start": 51.0,
+  "end": 51.22
+ },
+ {
+  "word": "index",
+  "start": 51.22,
+  "end": 51.78
+ }
+]

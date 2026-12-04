@@ -1,0 +1,382 @@
+[
+ {
+  "word": "Moment",
+  "start": 0.26,
+  "end": 0.61
+ },
+ {
+  "word": "four",
+  "start": 0.61,
+  "end": 1.15
+ },
+ {
+  "word": "The",
+  "start": 1.28,
+  "end": 1.35
+ },
+ {
+  "word": "Washington",
+  "start": 1.35,
+  "end": 2.05
+ },
+ {
+  "word": "connection",
+  "start": 2.05,
+  "end": 2.72
+ },
+ {
+  "word": "President",
+  "start": 3.2,
+  "end": 3.63
+ },
+ {
+  "word": "Trump",
+  "start": 3.63,
+  "end": 3.93
+ },
+ {
+  "word": "has",
+  "start": 3.93,
+  "end": 4.14
+ },
+ {
+  "word": "publicly",
+  "start": 4.14,
+  "end": 4.65
+ },
+ {
+  "word": "backed",
+  "start": 4.65,
+  "end": 4.99
+ },
+ {
+  "word": "Huang",
+  "start": 4.99,
+  "end": 5.56
+ },
+ {
+  "word": "Huang",
+  "start": 5.94,
+  "end": 6.21
+ },
+ {
+  "word": "said",
+  "start": 6.21,
+  "end": 6.48
+ },
+ {
+  "word": "Trump",
+  "start": 6.48,
+  "end": 6.8
+ },
+ {
+  "word": "called",
+  "start": 6.8,
+  "end": 7.13
+ },
+ {
+  "word": "him",
+  "start": 7.13,
+  "end": 7.28
+ },
+ {
+  "word": "twice",
+  "start": 7.28,
+  "end": 7.82
+ },
+ {
+  "word": "after",
+  "start": 8.04,
+  "end": 8.33
+ },
+ {
+  "word": "he",
+  "start": 8.33,
+  "end": 8.42
+ },
+ {
+  "word": "resigned",
+  "start": 8.42,
+  "end": 9.15
+ },
+ {
+  "word": "He",
+  "start": 9.54,
+  "end": 9.66
+ },
+ {
+  "word": "also",
+  "start": 9.66,
+  "end": 10.0
+ },
+ {
+  "word": "said",
+  "start": 10.0,
+  "end": 10.31
+ },
+ {
+  "word": "he",
+  "start": 10.31,
+  "end": 10.48
+ },
+ {
+  "word": "didn't",
+  "start": 10.48,
+  "end": 10.7
+ },
+ {
+  "word": "know",
+  "start": 10.7,
+  "end": 11.01
+ },
+ {
+  "word": "that",
+  "start": 11.01,
+  "end": 11.22
+ },
+ {
+  "word": "Trump",
+  "start": 11.22,
+  "end": 11.65
+ },
+ {
+  "word": "and",
+  "start": 11.65,
+  "end": 11.79
+ },
+ {
+  "word": "Commerce",
+  "start": 11.79,
+  "end": 12.31
+ },
+ {
+  "word": "Secretary",
+  "start": 12.31,
+  "end": 12.92
+ },
+ {
+  "word": "Howard",
+  "start": 13.19,
+  "end": 13.6
+ },
+ {
+  "word": "Lutnick",
+  "start": 13.6,
+  "end": 14.09
+ },
+ {
+  "word": "hold",
+  "start": 14.54,
+  "end": 14.88
+ },
+ {
+  "word": "investments",
+  "start": 14.88,
+  "end": 15.62
+ },
+ {
+  "word": "in",
+  "start": 15.62,
+  "end": 15.77
+ },
+ {
+  "word": "Nvidia",
+  "start": 15.77,
+  "end": 16.5
+ },
+ {
+  "word": "Fox",
+  "start": 16.86,
+  "end": 17.28
+ },
+ {
+  "word": "News",
+  "start": 17.28,
+  "end": 17.7
+ },
+ {
+  "word": "reported",
+  "start": 17.7,
+  "end": 18.19
+ },
+ {
+  "word": "that",
+  "start": 18.19,
+  "end": 18.35
+ },
+ {
+  "word": "the",
+  "start": 18.35,
+  "end": 18.42
+ },
+ {
+  "word": "board",
+  "start": 18.42,
+  "end": 18.95
+ },
+ {
+  "word": "when",
+  "start": 19.32,
+  "end": 19.43
+ },
+ {
+  "word": "it",
+  "start": 19.43,
+  "end": 19.51
+ },
+ {
+  "word": "brought",
+  "start": 19.51,
+  "end": 19.76
+ },
+ {
+  "word": "him",
+  "start": 19.76,
+  "end": 19.9
+ },
+ {
+  "word": "back",
+  "start": 19.9,
+  "end": 20.36
+ },
+ {
+  "word": "cited",
+  "start": 20.74,
+  "end": 21.21
+ },
+ {
+  "word": "input",
+  "start": 21.21,
+  "end": 21.7
+ },
+ {
+  "word": "from",
+  "start": 21.7,
+  "end": 21.91
+ },
+ {
+  "word": "senior",
+  "start": 21.91,
+  "end": 22.31
+ },
+ {
+  "word": "levels",
+  "start": 22.31,
+  "end": 22.79
+ },
+ {
+  "word": "of",
+  "start": 22.79,
+  "end": 22.9
+ },
+ {
+  "word": "the",
+  "start": 22.9,
+  "end": 23.0
+ },
+ {
+  "word": "U.S",
+  "start": 23.0,
+  "end": 23.71
+ },
+ {
+  "word": "government",
+  "start": 23.71,
+  "end": 24.28
+ },
+ {
+  "word": "And",
+  "start": 24.69,
+  "end": 24.85
+ },
+ {
+  "word": "Lutnick",
+  "start": 24.85,
+  "end": 25.54
+ },
+ {
+  "word": "is",
+  "start": 25.54,
+  "end": 25.68
+ },
+ {
+  "word": "expected",
+  "start": 25.68,
+  "end": 26.27
+ },
+ {
+  "word": "to",
+  "start": 26.27,
+  "end": 26.35
+ },
+ {
+  "word": "face",
+  "start": 26.35,
+  "end": 26.71
+ },
+ {
+  "word": "questions",
+  "start": 26.71,
+  "end": 27.29
+ },
+ {
+  "word": "from",
+  "start": 27.29,
+  "end": 27.48
+ },
+ {
+  "word": "Congress",
+  "start": 27.48,
+  "end": 28.0
+ },
+ {
+  "word": "next",
+  "start": 28.0,
+  "end": 28.47
+ },
+ {
+  "word": "So",
+  "start": 28.86,
+  "end": 29.01
+ },
+ {
+  "word": "this",
+  "start": 29.01,
+  "end": 29.19
+ },
+ {
+  "word": "story",
+  "start": 29.19,
+  "end": 29.65
+ },
+ {
+  "word": "is",
+  "start": 29.65,
+  "end": 29.81
+ },
+ {
+  "word": "now",
+  "start": 29.81,
+  "end": 30.06
+ },
+ {
+  "word": "part",
+  "start": 30.06,
+  "end": 30.38
+ },
+ {
+  "word": "business",
+  "start": 30.38,
+  "end": 30.9
+ },
+ {
+  "word": "part",
+  "start": 31.12,
+  "end": 31.39
+ },
+ {
+  "word": "politics",
+  "start": 31.39,
+  "end": 32.14
+ }
+]

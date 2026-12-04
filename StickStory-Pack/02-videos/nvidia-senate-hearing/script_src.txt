@@ -1,0 +1,118 @@
+## n00
+On December third, the CEO of the most valuable chip company in the world sat down in front of the United States Senate.|0.3
+Three hours.|0.2
+Under oath.|0.35
+He admitted things he had never said in public before.|0.3
+A senator accused him of misleading investors.|0.25
+And Nvidia's stock swung while he spoke.|0.4
+If you own Nvidia, or an index fund that holds it, this affects your money.|0.3
+So let's break down what happened, what was said, and what it could mean for your stock.|0.7
+## n01
+This story didn't start this week.|0.3
+It starts with a company in Singapore called Megaspeed.|0.3
+U.S. officials have raised concerns that Megaspeed helped move restricted Nvidia chips into China.|0.3
+Reuters reported that, according to internal documents, Megaspeed booked about thirteen point three billion dollars in contracts for export-controlled Nvidia hardware.|0.3
+Megaspeed denies any wrongdoing.|0.45
+Then, in November, things got personal.|0.3
+On November eighth, Jensen Huang wrote to employees, quote, I was unfaithful to my wife.|0.3
+Reports linked the relationship to a former Megaspeed executive.|0.4
+Four days later, he resigned.|0.3
+Nvidia's stock dropped as much as fourteen percent that day, and closed down about four point three percent.|0.3
+The chief financial officer, Colette Kress, stepped in as interim CEO.|0.45
+Then, just eleven days later, a twist.|0.25
+The board voted unanimously to bring him back.|0.3
+And that's the CEO who walked into the Senate on December third.|0.7
+## n02
+The hearing was held by the Senate Banking Committee.|0.25
+Earlier that week, reports say he also faced a closed-door interview with House committees.|0.3
+This time, it was public, on camera, and under oath.|0.3
+It lasted about three hours.|0.25
+And senators from both parties were tough on him.|0.3
+Here are the four biggest moments.|0.7
+## n03
+Moment one. The smuggling question.|0.4
+For the first time, Huang acknowledged that advanced Nvidia chips have been smuggled into China.|0.3
+But he said Nvidia didn't ship them there.|0.3
+His explanation? The supply chain.|0.3
+Nvidia sells to a customer.|0.15
+That customer sells to another customer.|0.15
+And somewhere down that chain, chips can leak out.|0.3
+He called the supply chain, quote, very complicated.|0.3
+He also maintained that Megaspeed itself did not divert chips.|0.3
+Nvidia says inspections found no diversion, and it has created a new chief compliance officer role.|0.4
+For investors, this matters because China rules can change fast.|0.2
+And every new rule can shrink where Nvidia is allowed to sell.|0.7
+## n04
+Moment two. The personal questions.|0.4
+Huang admitted the relationship with the former Megaspeed executive.|0.3
+Senators asked why he didn't disclose it on his security clearance forms.|0.3
+He said his lawyers told him he didn't have to.|0.3
+And he told senators he never gave her any sensitive information.|0.4
+Reports also say that back in twenty twenty-five, board members asked him about the relationship, and he denied it.|0.4
+So why does a personal story matter to a stock?|0.3
+Because a CEO's job runs on trust.|0.25
+Trust from the board, from regulators, and from the government that decides which chips can be sold where.|0.7
+## n05
+Moment three. The credibility clash.|0.4
+Senator Elizabeth Warren accused Huang of lying to the public, to his investors, and possibly to regulators.|0.3
+That is her accusation. It has not been proven.|0.35
+She pressed him for a simple yes or no on whether his past statements were true.|0.3
+He answered that they were truthful.|0.4
+Reports say the S.E.C. is looking into whether information was kept from investors.|0.3
+And senators signaled they may subpoena members of Nvidia's board.|0.3
+A subpoena means they could be legally forced to testify.|0.3
+Huang also said the board never asked him to leave.|0.7
+## n06
+Moment four. The Washington connection.|0.4
+President Trump has publicly backed Huang.|0.3
+Huang said Trump called him twice after he resigned.|0.3
+He also said he didn't know that Trump and Commerce Secretary Howard Lutnick hold investments in Nvidia.|0.3
+Fox News reported that the board, when it brought him back, cited input from senior levels of the U.S. government.|0.3
+And Lutnick is expected to face questions from Congress next.|0.3
+So this story is now part business, part politics.|0.7
+## n07
+So, how did the market react?|0.3
+On hearing day, Nvidia fell as much as about three point seven percent.|0.3
+But by the close, most reports had it down only about one percent.|0.3
+The day before, it had already dropped about three point two percent.|0.3
+Compare that to November twelfth, when it closed down more than four percent on the resignation news.|0.3
+So the market flinched, but it didn't panic.|0.3
+Why?|0.2
+Because, so far, the hearing changed the headlines more than it changed the business.|0.7
+## n08
+Here's the part that matters for your stock.|0.3
+Think of Nvidia as two things.|0.2
+The business, and the people running it.|0.3
+The business is still at the center of the A.I. boom. Data centers around the world run on its chips.|0.3
+And nothing in the testimony said demand for those chips had disappeared.|0.4
+But the people side has a name in investing. Key person risk.|0.3
+That's when a company depends heavily on one leader.|0.25
+Huang co-founded Nvidia in nineteen ninety-three and has led it ever since, apart from those eleven days.|0.3
+When that one leader is in trouble, the stock can move, even if the business is fine.|0.3
+We saw that in November.|0.3
+And if you own an S and P five hundred index fund, you own a piece of Nvidia too. It's one of the biggest companies in that index.|0.7
+## n09
+So what could happen next? Here are three possibilities. Not predictions.|0.4
+Scenario one. The storm passes.|0.2
+The board's investigation wraps up, nothing new comes out, and attention goes back to earnings.|0.35
+Scenario two. The drama drags on.|0.2
+Subpoenas, more hearings, an S.E.C. investigation. The headlines keep coming, and the ride gets bumpier.|0.35
+Scenario three. A leadership change.|0.2
+If new facts come out, the board could face pressure to act again.|0.3
+And remember, the last time he stepped down, the stock dropped hard that same day.|0.4
+Nobody knows which path this takes. Not me, not the senators, and not Wall Street.|0.7
+## n10
+So what can you actually do?|0.3
+First, know what you own. Check how much of your money is in Nvidia, including through funds.|0.3
+Second, if one stock is a huge part of your portfolio, that's concentration risk, whatever the headlines say.|0.3
+Third, don't trade on one day of headlines. Hearing days are noisy.|0.35
+And fourth, keep an eye on five things. The board's investigation. Any S.E.C. action. Lutnick's testimony. New export rules. And Nvidia's next earnings report.|0.7
+## n11
+Let's recap.|0.25
+Huang admitted chips were smuggled, but said Nvidia didn't ship them there.|0.2
+He admitted the relationship, and a senator questioned his honesty.|0.2
+The stock dipped, but closed only about one percent lower.|0.3
+The business looks steady for now. The leadership question is still open.|0.4
+This video is for education only. It is not financial advice.|0.3
+Every claim comes from the news sources shown on screen.|0.3
+If this helped, subscribe, and I'll keep you updated as this story develops.|0.9

@@ -1,0 +1,402 @@
+[
+ {
+  "word": "Let's",
+  "start": 0.26,
+  "end": 0.56
+ },
+ {
+  "word": "recap",
+  "start": 0.56,
+  "end": 1.23
+ },
+ {
+  "word": "Huang",
+  "start": 1.63,
+  "end": 1.96
+ },
+ {
+  "word": "admitted",
+  "start": 1.96,
+  "end": 2.33
+ },
+ {
+  "word": "chips",
+  "start": 2.33,
+  "end": 2.65
+ },
+ {
+  "word": "were",
+  "start": 2.65,
+  "end": 2.76
+ },
+ {
+  "word": "smuggled",
+  "start": 2.76,
+  "end": 3.33
+ },
+ {
+  "word": "but",
+  "start": 3.66,
+  "end": 3.82
+ },
+ {
+  "word": "said",
+  "start": 3.82,
+  "end": 4.05
+ },
+ {
+  "word": "Nvidia",
+  "start": 4.05,
+  "end": 4.65
+ },
+ {
+  "word": "didn't",
+  "start": 4.65,
+  "end": 4.93
+ },
+ {
+  "word": "ship",
+  "start": 4.93,
+  "end": 5.24
+ },
+ {
+  "word": "them",
+  "start": 5.24,
+  "end": 5.46
+ },
+ {
+  "word": "there",
+  "start": 5.46,
+  "end": 5.86
+ },
+ {
+  "word": "He",
+  "start": 6.11,
+  "end": 6.28
+ },
+ {
+  "word": "admitted",
+  "start": 6.28,
+  "end": 6.74
+ },
+ {
+  "word": "the",
+  "start": 6.74,
+  "end": 6.81
+ },
+ {
+  "word": "relationship",
+  "start": 6.81,
+  "end": 7.76
+ },
+ {
+  "word": "and",
+  "start": 8.14,
+  "end": 8.28
+ },
+ {
+  "word": "a",
+  "start": 8.28,
+  "end": 8.32
+ },
+ {
+  "word": "senator",
+  "start": 8.32,
+  "end": 8.83
+ },
+ {
+  "word": "questioned",
+  "start": 8.83,
+  "end": 9.34
+ },
+ {
+  "word": "his",
+  "start": 9.34,
+  "end": 9.47
+ },
+ {
+  "word": "honesty",
+  "start": 9.47,
+  "end": 10.13
+ },
+ {
+  "word": "The",
+  "start": 10.44,
+  "end": 10.51
+ },
+ {
+  "word": "stock",
+  "start": 10.51,
+  "end": 10.87
+ },
+ {
+  "word": "dipped",
+  "start": 10.87,
+  "end": 11.33
+ },
+ {
+  "word": "but",
+  "start": 11.6,
+  "end": 11.77
+ },
+ {
+  "word": "closed",
+  "start": 11.77,
+  "end": 12.29
+ },
+ {
+  "word": "only",
+  "start": 12.29,
+  "end": 12.7
+ },
+ {
+  "word": "about",
+  "start": 12.7,
+  "end": 13.0
+ },
+ {
+  "word": "one",
+  "start": 13.0,
+  "end": 13.29
+ },
+ {
+  "word": "percent",
+  "start": 13.29,
+  "end": 13.67
+ },
+ {
+  "word": "lower",
+  "start": 13.67,
+  "end": 14.2
+ },
+ {
+  "word": "The",
+  "start": 14.55,
+  "end": 14.65
+ },
+ {
+  "word": "business",
+  "start": 14.65,
+  "end": 15.15
+ },
+ {
+  "word": "looks",
+  "start": 15.15,
+  "end": 15.39
+ },
+ {
+  "word": "steady",
+  "start": 15.39,
+  "end": 15.73
+ },
+ {
+  "word": "for",
+  "start": 15.73,
+  "end": 15.88
+ },
+ {
+  "word": "now",
+  "start": 15.88,
+  "end": 16.33
+ },
+ {
+  "word": "The",
+  "start": 16.69,
+  "end": 16.76
+ },
+ {
+  "word": "leadership",
+  "start": 16.76,
+  "end": 17.27
+ },
+ {
+  "word": "question",
+  "start": 17.27,
+  "end": 17.76
+ },
+ {
+  "word": "is",
+  "start": 17.76,
+  "end": 17.86
+ },
+ {
+  "word": "still",
+  "start": 17.86,
+  "end": 18.25
+ },
+ {
+  "word": "open",
+  "start": 18.25,
+  "end": 18.7
+ },
+ {
+  "word": "This",
+  "start": 19.18,
+  "end": 19.38
+ },
+ {
+  "word": "video",
+  "start": 19.38,
+  "end": 19.87
+ },
+ {
+  "word": "is",
+  "start": 19.87,
+  "end": 19.99
+ },
+ {
+  "word": "for",
+  "start": 19.99,
+  "end": 20.15
+ },
+ {
+  "word": "education",
+  "start": 20.15,
+  "end": 20.84
+ },
+ {
+  "word": "only",
+  "start": 20.84,
+  "end": 21.41
+ },
+ {
+  "word": "It",
+  "start": 21.84,
+  "end": 21.95
+ },
+ {
+  "word": "is",
+  "start": 21.95,
+  "end": 22.09
+ },
+ {
+  "word": "not",
+  "start": 22.09,
+  "end": 22.33
+ },
+ {
+  "word": "financial",
+  "start": 22.33,
+  "end": 23.09
+ },
+ {
+  "word": "advice",
+  "start": 23.09,
+  "end": 23.71
+ },
+ {
+  "word": "Every",
+  "start": 24.14,
+  "end": 24.38
+ },
+ {
+  "word": "claim",
+  "start": 24.38,
+  "end": 24.85
+ },
+ {
+  "word": "comes",
+  "start": 24.85,
+  "end": 25.16
+ },
+ {
+  "word": "from",
+  "start": 25.16,
+  "end": 25.33
+ },
+ {
+  "word": "the",
+  "start": 25.33,
+  "end": 25.4
+ },
+ {
+  "word": "news",
+  "start": 25.4,
+  "end": 25.72
+ },
+ {
+  "word": "sources",
+  "start": 25.72,
+  "end": 26.16
+ },
+ {
+  "word": "shown",
+  "start": 26.16,
+  "end": 26.51
+ },
+ {
+  "word": "on",
+  "start": 26.51,
+  "end": 26.69
+ },
+ {
+  "word": "screen",
+  "start": 26.69,
+  "end": 27.3
+ },
+ {
+  "word": "If",
+  "start": 27.66,
+  "end": 27.81
+ },
+ {
+  "word": "this",
+  "start": 27.81,
+  "end": 28.02
+ },
+ {
+  "word": "helped",
+  "start": 28.02,
+  "end": 28.41
+ },
+ {
+  "word": "subscribe",
+  "start": 28.41,
+  "end": 29.29
+ },
+ {
+  "word": "and",
+  "start": 29.66,
+  "end": 29.79
+ },
+ {
+  "word": "I'll",
+  "start": 29.79,
+  "end": 29.92
+ },
+ {
+  "word": "keep",
+  "start": 29.92,
+  "end": 30.21
+ },
+ {
+  "word": "you",
+  "start": 30.21,
+  "end": 30.38
+ },
+ {
+  "word": "updated",
+  "start": 30.38,
+  "end": 30.93
+ },
+ {
+  "word": "as",
+  "start": 30.93,
+  "end": 31.12
+ },
+ {
+  "word": "this",
+  "start": 31.12,
+  "end": 31.28
+ },
+ {
+  "word": "story",
+  "start": 31.28,
+  "end": 31.7
+ },
+ {
+  "word": "develops",
+  "start": 31.7,
+  "end": 32.32
+ }
+]

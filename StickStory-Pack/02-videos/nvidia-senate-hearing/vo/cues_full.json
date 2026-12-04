@@ -1,0 +1,317 @@
+{
+ "duration": 513.3000000000001,
+ "cues": [
+  {
+   "t": 0,
+   "name": "roomtone",
+   "gain": -34,
+   "loop": true
+  },
+  {
+   "t": 8.7,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 11.36,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 18.29,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 21.05,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 32.75,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 32.95,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 35.45,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 63.75,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 77.75,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 92.64,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 103.65,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 103.85,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 106.35,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 115.82,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 124.72,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 127.75,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 127.95,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 130.45,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 142.13,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 156.26,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 168.18,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 177.55,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 177.75,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 180.25,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 187.99,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 200.6,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 208.53,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 208.69,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 222.15,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 222.35,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 224.85,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 239.34,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 247.12,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 262.31,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 266.65,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 266.85,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 269.35,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 278.93,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 294.08,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 302.75,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 302.95,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 305.45,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 305.9,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 317.86,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 328.92,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 331.77,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 338.45,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 338.65,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 341.15,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 360.8,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 381.84,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 394.15,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 394.35,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 396.85,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 441.25,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 441.45,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 443.95,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 444.41,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 464.88,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 497.37,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 505.85,
+   "name": "whip",
+   "gain": -21
+  }
+ ],
+ "ticks": []
+}

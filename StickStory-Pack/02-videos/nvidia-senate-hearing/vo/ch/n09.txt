@@ -1,0 +1,9 @@
+So what could happen next? Here are three possibilities. Not predictions.|0.4
+Scenario one. The storm passes.|0.2
+The board's investigation wraps up, nothing new comes out, and attention goes back to earnings.|0.35
+Scenario two. The drama drags on.|0.2
+Subpoenas, more hearings, an S.E.C. investigation. The headlines keep coming, and the ride gets bumpier.|0.35
+Scenario three. A leadership change.|0.2
+If new facts come out, the board could face pressure to act again.|0.3
+And remember, the last time he stepped down, the stock dropped hard that same day.|0.4
+Nobody knows which path this takes. Not me, not the senators, and not Wall Street.|0.7

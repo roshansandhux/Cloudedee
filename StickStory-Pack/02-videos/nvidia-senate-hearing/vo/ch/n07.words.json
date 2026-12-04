@@ -1,0 +1,422 @@
+[
+ {
+  "word": "So",
+  "start": 0.25,
+  "end": 0.64
+ },
+ {
+  "word": "how",
+  "start": 0.64,
+  "end": 0.87
+ },
+ {
+  "word": "did",
+  "start": 0.87,
+  "end": 0.99
+ },
+ {
+  "word": "the",
+  "start": 0.99,
+  "end": 1.06
+ },
+ {
+  "word": "market",
+  "start": 1.06,
+  "end": 1.44
+ },
+ {
+  "word": "react",
+  "start": 1.44,
+  "end": 2.07
+ },
+ {
+  "word": "On",
+  "start": 2.47,
+  "end": 2.63
+ },
+ {
+  "word": "hearing",
+  "start": 2.63,
+  "end": 3.04
+ },
+ {
+  "word": "day",
+  "start": 3.04,
+  "end": 3.39
+ },
+ {
+  "word": "Nvidia",
+  "start": 3.8,
+  "end": 4.37
+ },
+ {
+  "word": "fell",
+  "start": 4.37,
+  "end": 4.74
+ },
+ {
+  "word": "as",
+  "start": 4.74,
+  "end": 4.88
+ },
+ {
+  "word": "much",
+  "start": 4.88,
+  "end": 5.15
+ },
+ {
+  "word": "as",
+  "start": 5.15,
+  "end": 5.27
+ },
+ {
+  "word": "about",
+  "start": 5.27,
+  "end": 5.57
+ },
+ {
+  "word": "three",
+  "start": 5.57,
+  "end": 5.94
+ },
+ {
+  "word": "point",
+  "start": 5.94,
+  "end": 6.34
+ },
+ {
+  "word": "seven",
+  "start": 6.34,
+  "end": 6.71
+ },
+ {
+  "word": "percent",
+  "start": 6.71,
+  "end": 7.28
+ },
+ {
+  "word": "But",
+  "start": 7.63,
+  "end": 7.74
+ },
+ {
+  "word": "by",
+  "start": 7.74,
+  "end": 7.93
+ },
+ {
+  "word": "the",
+  "start": 7.93,
+  "end": 8.03
+ },
+ {
+  "word": "close",
+  "start": 8.03,
+  "end": 8.58
+ },
+ {
+  "word": "most",
+  "start": 8.91,
+  "end": 9.28
+ },
+ {
+  "word": "reports",
+  "start": 9.28,
+  "end": 9.83
+ },
+ {
+  "word": "had",
+  "start": 9.83,
+  "end": 10.01
+ },
+ {
+  "word": "it",
+  "start": 10.01,
+  "end": 10.1
+ },
+ {
+  "word": "down",
+  "start": 10.1,
+  "end": 10.49
+ },
+ {
+  "word": "only",
+  "start": 10.49,
+  "end": 10.9
+ },
+ {
+  "word": "about",
+  "start": 10.9,
+  "end": 11.24
+ },
+ {
+  "word": "one",
+  "start": 11.24,
+  "end": 11.44
+ },
+ {
+  "word": "percent",
+  "start": 11.44,
+  "end": 12.03
+ },
+ {
+  "word": "The",
+  "start": 12.37,
+  "end": 12.45
+ },
+ {
+  "word": "day",
+  "start": 12.45,
+  "end": 12.66
+ },
+ {
+  "word": "before",
+  "start": 12.66,
+  "end": 13.3
+ },
+ {
+  "word": "it",
+  "start": 13.61,
+  "end": 13.7
+ },
+ {
+  "word": "had",
+  "start": 13.7,
+  "end": 13.79
+ },
+ {
+  "word": "already",
+  "start": 13.79,
+  "end": 14.14
+ },
+ {
+  "word": "dropped",
+  "start": 14.14,
+  "end": 14.57
+ },
+ {
+  "word": "about",
+  "start": 14.57,
+  "end": 14.84
+ },
+ {
+  "word": "three",
+  "start": 14.84,
+  "end": 15.18
+ },
+ {
+  "word": "point",
+  "start": 15.18,
+  "end": 15.54
+ },
+ {
+  "word": "two",
+  "start": 15.54,
+  "end": 15.73
+ },
+ {
+  "word": "percent",
+  "start": 15.73,
+  "end": 16.32
+ },
+ {
+  "word": "Compare",
+  "start": 16.71,
+  "end": 17.13
+ },
+ {
+  "word": "that",
+  "start": 17.13,
+  "end": 17.38
+ },
+ {
+  "word": "to",
+  "start": 17.38,
+  "end": 17.52
+ },
+ {
+  "word": "November",
+  "start": 17.52,
+  "end": 18.04
+ },
+ {
+  "word": "twelfth",
+  "start": 18.04,
+  "end": 18.67
+ },
+ {
+  "word": "when",
+  "start": 19.09,
+  "end": 19.2
+ },
+ {
+  "word": "it",
+  "start": 19.2,
+  "end": 19.28
+ },
+ {
+  "word": "closed",
+  "start": 19.28,
+  "end": 19.71
+ },
+ {
+  "word": "down",
+  "start": 19.71,
+  "end": 20.1
+ },
+ {
+  "word": "more",
+  "start": 20.1,
+  "end": 20.35
+ },
+ {
+  "word": "than",
+  "start": 20.35,
+  "end": 20.53
+ },
+ {
+  "word": "four",
+  "start": 20.53,
+  "end": 20.9
+ },
+ {
+  "word": "percent",
+  "start": 20.9,
+  "end": 21.42
+ },
+ {
+  "word": "on",
+  "start": 21.42,
+  "end": 21.6
+ },
+ {
+  "word": "the",
+  "start": 21.6,
+  "end": 21.67
+ },
+ {
+  "word": "resignation",
+  "start": 21.67,
+  "end": 22.51
+ },
+ {
+  "word": "news",
+  "start": 22.51,
+  "end": 23.03
+ },
+ {
+  "word": "So",
+  "start": 23.43,
+  "end": 23.59
+ },
+ {
+  "word": "the",
+  "start": 23.59,
+  "end": 23.66
+ },
+ {
+  "word": "market",
+  "start": 23.66,
+  "end": 24.02
+ },
+ {
+  "word": "flinched",
+  "start": 24.02,
+  "end": 24.6
+ },
+ {
+  "word": "but",
+  "start": 24.6,
+  "end": 24.82
+ },
+ {
+  "word": "it",
+  "start": 24.82,
+  "end": 24.9
+ },
+ {
+  "word": "didn't",
+  "start": 24.9,
+  "end": 25.15
+ },
+ {
+  "word": "panic",
+  "start": 25.15,
+  "end": 25.73
+ },
+ {
+  "word": "Why",
+  "start": 26.12,
+  "end": 26.68
+ },
+ {
+  "word": "Because",
+  "start": 26.96,
+  "end": 27.41
+ },
+ {
+  "word": "so",
+  "start": 27.41,
+  "end": 27.69
+ },
+ {
+  "word": "far",
+  "start": 27.69,
+  "end": 28.2
+ },
+ {
+  "word": "the",
+  "start": 28.54,
+  "end": 28.63
+ },
+ {
+  "word": "hearing",
+  "start": 28.63,
+  "end": 29.09
+ },
+ {
+  "word": "changed",
+  "start": 29.09,
+  "end": 29.5
+ },
+ {
+  "word": "the",
+  "start": 29.5,
+  "end": 29.58
+ },
+ {
+  "word": "headlines",
+  "start": 29.58,
+  "end": 30.19
+ },
+ {
+  "word": "more",
+  "start": 30.19,
+  "end": 30.42
+ },
+ {
+  "word": "than",
+  "start": 30.42,
+  "end": 30.55
+ },
+ {
+  "word": "it",
+  "start": 30.55,
+  "end": 30.63
+ },
+ {
+  "word": "changed",
+  "start": 30.63,
+  "end": 31.04
+ },
+ {
+  "word": "the",
+  "start": 31.04,
+  "end": 31.11
+ },
+ {
+  "word": "business",
+  "start": 31.11,
+  "end": 31.74
+ }
+]

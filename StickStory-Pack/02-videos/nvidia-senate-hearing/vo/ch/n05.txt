@@ -1,0 +1,9 @@
+Moment three. The credibility clash.|0.4
+Senator Elizabeth Warren accused Huang of lying to the public, to his investors, and possibly to regulators.|0.3
+That is her accusation. It has not been proven.|0.35
+She pressed him for a simple yes or no on whether his past statements were true.|0.3
+He answered that they were truthful.|0.4
+Reports say the S.E.C. is looking into whether information was kept from investors.|0.3
+And senators signaled they may subpoena members of Nvidia's board.|0.3
+A subpoena means they could be legally forced to testify.|0.3
+Huang also said the board never asked him to leave.|0.7
