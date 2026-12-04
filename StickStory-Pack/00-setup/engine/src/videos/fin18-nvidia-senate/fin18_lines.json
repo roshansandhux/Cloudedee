@@ -1,0 +1,663 @@
+{
+"duration": 748.83,
+"lines": [
+{
+"id": "f101",
+"who": "finn",
+"t": 0.4,
+"t2": 7.983,
+"text": "This week, the boss of the most famous chip company on Earth sat at a small table in Washington, raised his right hand, and promised to tell the truth."
+},
+{
+"id": "v101",
+"who": "gavin",
+"t": 8.183,
+"t2": 16.086,
+"text": "Order! Order! Sorry. I get excited. I'm Gavin, the Senate gavel. I've been banging on desks since seventeen eighty nine."
+},
+{
+"id": "f102",
+"who": "finn",
+"t": 16.286,
+"t2": 26.304,
+"text": "For about three hours, senators from both parties asked Nvidia's CEO one big question. How did some of America's most powerful AI chips end up in China, when the rules say they shouldn't?"
+},
+{
+"id": "t101",
+"who": "tyler",
+"t": 26.504,
+"t2": 32.224,
+"text": "Wait, chips can be smuggled? Like, the snack kind? Because I've been smuggling nachos into the movies for years."
+},
+{
+"id": "f103",
+"who": "finn",
+"t": 32.424,
+"t2": 44.094,
+"text": "Not the snack kind, Tyler. The ones that power artificial intelligence. And what happens next could move the stock market, and maybe even your future retirement money. So today: what he said, what it means, and why it matters for your wallet."
+},
+{
+"id": "f104",
+"who": "finn",
+"t": 45.694,
+"t2": 56.089,
+"text": "Hey, I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, I'm literally fourteen. The only time I ever testified was about who ate the last cookie. It was the dog. Probably."
+},
+{
+"id": "f105",
+"who": "finn",
+"t": 56.289,
+"t2": 68.905,
+"text": "Today: what a Senate hearing actually is, why AI chips are treated like national secrets, the big question, how chips sneak across borders, the toughest moments, how Wall Street reacted, two hidden risks, what happens next, and what it all means for you."
+},
+{
+"id": "f106",
+"who": "finn",
+"t": 69.105,
+"t2": 71.624,
+"text": "Grab a seat. The hearing is about to begin."
+},
+{
+"id": "f107",
+"who": "finn",
+"t": 72.624,
+"t2": 82.498,
+"text": "Chapter one: what even is a Senate hearing? The Senate is part of Congress, the people who write America's laws. Its committees can call in anyone, even a billionaire, and ask questions in public."
+},
+{
+"id": "f108",
+"who": "finn",
+"t": 82.698,
+"t2": 90.761,
+"text": "This one was the Senate Banking Committee. It handles money, banks, and, surprise, the rules about what American companies are allowed to sell to other countries."
+},
+{
+"id": "r101",
+"who": "ruth",
+"t": 90.961,
+"t2": 97.43,
+"text": "And here's the important part. He was under oath. That means if you lie, it's not just rude. It can be a crime."
+},
+{
+"id": "f109",
+"who": "finn",
+"t": 97.63,
+"t2": 105.984,
+"text": "Exactly. It happened on Thursday, December third, twenty twenty six. The CEO on one side, a long row of senators on the other, and cameras everywhere."
+},
+{
+"id": "v102",
+"who": "gavin",
+"t": 106.184,
+"t2": 111.162,
+"text": "My favorite day of the year. Usually I just sit in a drawer and think about wood."
+},
+{
+"id": "f110",
+"who": "finn",
+"t": 111.362,
+"t2": 121.672,
+"text": "And the timing was dramatic. In November, the CEO stepped down after questions about his personal conduct. Eleven days later, Nvidia's board voted to bring him back. Congress wanted answers."
+},
+{
+"id": "t102",
+"who": "tyler",
+"t": 121.872,
+"t2": 128.084,
+"text": "So he left, came back, and then got called in by a room full of senators? That's the worst first week back at work ever."
+},
+{
+"id": "f111",
+"who": "finn",
+"t": 128.284,
+"t2": 136.272,
+"text": "Pretty rough week, yes. And it was actually his second visit to Congress that week. Earlier, he had answered questions from House members behind closed doors."
+},
+{
+"id": "f112",
+"who": "finn",
+"t": 137.272,
+"t2": 147.114,
+"text": "Chapter two: why are AI chips such a big deal? Because they're the engines of artificial intelligence. Chatbots, self driving cars, and military tools all run on chips like these."
+},
+{
+"id": "g101",
+"who": "gigi",
+"t": 147.314,
+"t2": 155.007,
+"text": "Hi again! I'm Gigi, a graphics chip. I'm small, I'm shiny, and apparently I'm a matter of national security. No pressure."
+},
+{
+"id": "f113",
+"who": "finn",
+"t": 155.207,
+"t2": 166.2,
+"text": "Countries see AI as the next space race. So the United States has export controls. Those are rules that say the most powerful chips can't be sold to certain countries, including China, without special permission."
+},
+{
+"id": "r102",
+"who": "ruth",
+"t": 166.4,
+"t2": 171.275,
+"text": "It's like my famous pie. Everyone can have a slice. Nobody gets the recipe."
+},
+{
+"id": "f114",
+"who": "finn",
+"t": 171.475,
+"t2": 183.239,
+"text": "Then it got complicated. In December twenty twenty five, the government said Nvidia could sell one powerful chip, the H two hundred, to approved buyers in China, as long as the US government got a twenty five percent cut."
+},
+{
+"id": "t103",
+"who": "tyler",
+"t": 183.439,
+"t2": 187.437,
+"text": "Twenty five percent? That's what my little brother charges to not tell mom stuff."
+},
+{
+"id": "f115",
+"who": "finn",
+"t": 187.637,
+"t2": 197.975,
+"text": "But by summer twenty twenty six, very few of those chips had actually shipped. China's government reportedly told its companies not to buy them, and Nvidia later said it had stopped shipping them to China."
+},
+{
+"id": "g102",
+"who": "gigi",
+"t": 198.175,
+"t2": 201.507,
+"text": "So I had a passport, a ticket, and nowhere to go. Classic."
+},
+{
+"id": "f116",
+"who": "finn",
+"t": 201.707,
+"t2": 207.117,
+"text": "So officially, the door to China was mostly closed. Which brings us to the big question of the hearing."
+},
+{
+"id": "f117",
+"who": "finn",
+"t": 208.117,
+"t2": 216.757,
+"text": "Chapter three: the big question. If the door was closed, how did advanced Nvidia chips end up in China anyway? There have been reports of them showing up there for years."
+},
+{
+"id": "f118",
+"who": "finn",
+"t": 216.957,
+"t2": 226.153,
+"text": "Here's the twist. Back in May twenty twenty five, the CEO said there was no evidence of any chip diversion. Diversion means chips being sent somewhere they weren't supposed to go."
+},
+{
+"id": "f119",
+"who": "finn",
+"t": 226.353,
+"t2": 233.411,
+"text": "But at this hearing, he said something different. He said he now believes computers containing Nvidia chips are being smuggled into China."
+},
+{
+"id": "t104",
+"who": "tyler",
+"t": 233.611,
+"t2": 240.639,
+"text": "So first it was no evidence, and now it's yes, probably? That's my exact answer every time my mom asks if I did my homework."
+},
+{
+"id": "f120",
+"who": "finn",
+"t": 240.839,
+"t2": 252.799,
+"text": "But he was careful about one thing. He said the leaks did not come from Nvidia itself shipping chips that were then sent on to China. And he said Nvidia did not knowingly sell restricted chips to customers it believed were passing them along."
+},
+{
+"id": "r103",
+"who": "ruth",
+"t": 252.999,
+"t2": 259.697,
+"text": "So he's saying the cookies went missing, but not from his hand. That might be true. It's also exactly what I'd say."
+},
+{
+"id": "f121",
+"who": "finn",
+"t": 259.897,
+"t2": 271.352,
+"text": "Senators also asked about one company, a server firm called Megaspeed. He said he doesn't believe it sent chips to China, but that Nvidia is investigating the reports and will share what it finds with US officials."
+},
+{
+"id": "f122",
+"who": "finn",
+"t": 271.552,
+"t2": 278.279,
+"text": "Important: these are questions and claims. Nobody has proven in court that he broke any law. The investigations are still going."
+},
+{
+"id": "f123",
+"who": "finn",
+"t": 279.279,
+"t2": 290.805,
+"text": "Chapter four: how do you even smuggle a chip? They're small, so you'd think it's easy. But the powerful ones usually don't travel alone. They live inside giant servers, big metal boxes that can cost hundreds of thousands of dollars."
+},
+{
+"id": "g103",
+"who": "gigi",
+"t": 291.005,
+"t2": 295.241,
+"text": "I live in a rack with seven roommates. We share one fan. It's very loud."
+},
+{
+"id": "f124",
+"who": "finn",
+"t": 295.441,
+"t2": 308.634,
+"text": "Investigators and reporters describe a common route. Step one: a company in a country that's allowed to buy the chips orders a lot of servers. Step two: the boxes get relabeled, or sold to a middleman. Step three: they quietly ship onward to China."
+},
+{
+"id": "t105",
+"who": "tyler",
+"t": 308.834,
+"t2": 314.287,
+"text": "So it's like when I order pizza to my friend's house because my mom banned pizza, and then he brings it over."
+},
+{
+"id": "f125",
+"who": "finn",
+"t": 314.487,
+"t2": 324.423,
+"text": "Sadly, yes. That's basically it. The hard part is checking where every box ends up after it leaves the factory. Imagine tracking one pizza after it's been passed through five different houses."
+},
+{
+"id": "v103",
+"who": "gavin",
+"t": 324.623,
+"t2": 327.1,
+"text": "Who had the pizza? I demand to know! Order!"
+},
+{
+"id": "f126",
+"who": "finn",
+"t": 327.3,
+"t2": 338.723,
+"text": "In past cases, US prosecutors have charged people with trying to sneak AI chips to China. And some senators want the Commerce Department, which hands out export licenses, to pause some of them until they know more."
+},
+{
+"id": "f127",
+"who": "finn",
+"t": 338.923,
+"t2": 345.722,
+"text": "For a company, that's a real problem. Even if it never wanted it to happen, it can get blamed, fined, or lose permission to sell."
+},
+{
+"id": "f128",
+"who": "finn",
+"t": 346.722,
+"t2": 356.21,
+"text": "Chapter five: the toughest moments. Senators from both parties came in hot. The committee chair, Republican Tim Scott, told him he could be part of the clean up crew, or the cover up crew."
+},
+{
+"id": "v104",
+"who": "gavin",
+"t": 356.41,
+"t2": 358.965,
+"text": "Ooh. Spicy. I banged myself twice."
+},
+{
+"id": "f129",
+"who": "finn",
+"t": 359.165,
+"t2": 365.613,
+"text": "Democrat Elizabeth Warren asked whether something he had told the public earlier was a lie. His answer: It was not a lie."
+},
+{
+"id": "r104",
+"who": "ruth",
+"t": 365.813,
+"t2": 370.474,
+"text": "In my day, if Congress called you in, you wore your best shoes and you did not say um."
+},
+{
+"id": "f130",
+"who": "finn",
+"t": 370.674,
+"t2": 383.264,
+"text": "Senators also asked about his personal ties to a businesswoman who used to lead Megaspeed. He has told lawmakers he never shared secret or confidential information with her. That part is still being investigated, and it's not our job to gossip."
+},
+{
+"id": "t106",
+"who": "tyler",
+"t": 383.464,
+"t2": 387.054,
+"text": "Agreed. I'm here for the money stuff. Gossip makes my brain itchy."
+},
+{
+"id": "f131",
+"who": "finn",
+"t": 387.254,
+"t2": 398.187,
+"text": "After the hearing, Nvidia said the testimony showed it follows export laws, and that it's adding new safety checks. Some senators said they still didn't believe him. So both sides walked out with very different stories."
+},
+{
+"id": "g104",
+"who": "gigi",
+"t": 398.387,
+"t2": 403.165,
+"text": "And I walked out with nothing. Nobody asked me anything. I had a whole speech prepared."
+},
+{
+"id": "f132",
+"who": "finn",
+"t": 404.165,
+"t2": 411.993,
+"text": "Chapter six: what did Wall Street do? You'd think a dramatic hearing would make the stock explode, or crash. Nvidia shares fell about one percent that day."
+},
+{
+"id": "t107",
+"who": "tyler",
+"t": 412.193,
+"t2": 415.783,
+"text": "One percent? I was ready for a roller coaster. That's barely a speed bump."
+},
+{
+"id": "f133",
+"who": "finn",
+"t": 415.983,
+"t2": 423.414,
+"text": "Compare that to November. When the CEO left and then came back, the stock made double digit moves. Way bigger. So why so calm this time?"
+},
+{
+"id": "f134",
+"who": "finn",
+"t": 423.614,
+"t2": 434.7,
+"text": "Because markets hate surprises, and this wasn't really one. Most of the story was already in the news. Prices already include what investors expect. A hearing without a brand new shock doesn't change the math much."
+},
+{
+"id": "r105",
+"who": "ruth",
+"t": 434.9,
+"t2": 442.083,
+"text": "It's like my birthday. If you already told me it's a sweater, I can't act surprised. I'll act grateful. But not surprised."
+},
+{
+"id": "f135",
+"who": "finn",
+"t": 442.283,
+"t2": 451.556,
+"text": "And remember, Nvidia is huge. In late November, it was worth roughly four trillion dollars. So even one percent is still about forty billion dollars, in a single day."
+},
+{
+"id": "t108",
+"who": "tyler",
+"t": 451.756,
+"t2": 457.338,
+"text": "So a speed bump for Nvidia is forty billion dollars. Cool. Cool cool cool. Totally normal."
+},
+{
+"id": "f136",
+"who": "finn",
+"t": 458.338,
+"t2": 467.415,
+"text": "Chapter seven: hidden risk number one. It's called key person risk. That's when a company depends so much on one person that any trouble with that person shakes the whole company."
+},
+{
+"id": "f137",
+"who": "finn",
+"t": 467.615,
+"t2": 476.712,
+"text": "Picture a giant ship with the same famous captain for more than thirty years. When the captain is in trouble, the passengers get nervous, even if the engine is working perfectly."
+},
+{
+"id": "s101",
+"who": "swipe",
+"t": 476.912,
+"t2": 485.81,
+"text": "Ahoy! Nervous passengers? Perfect time to buy a lifeboat on credit. Only twenty nine percent interest. Totally unsinkable deal."
+},
+{
+"id": "f138",
+"who": "finn",
+"t": 486.01,
+"t2": 494.741,
+"text": "No thanks, Mr. Swipe. The lesson is: when you look at a company, ask what happens if the boss suddenly leaves. Is there a strong team behind them, or is it a one person show?"
+},
+{
+"id": "r106",
+"who": "ruth",
+"t": 494.941,
+"t2": 499.955,
+"text": "My bridge club has the same problem. Without Marge, nobody knows where the snacks are."
+},
+{
+"id": "f139",
+"who": "finn",
+"t": 500.155,
+"t2": 510.114,
+"text": "Investors call this governance. Basically: who's in charge, who checks the boss, and does the company tell the truth when things go wrong? This hearing was really a governance test, live on TV."
+},
+{
+"id": "f140",
+"who": "finn",
+"t": 511.114,
+"t2": 517.424,
+"text": "Chapter eight: hidden risk number two. Political risk. That's when a government decision can change a company's money overnight."
+},
+{
+"id": "f141",
+"who": "finn",
+"t": 517.624,
+"t2": 528.213,
+"text": "Nvidia knows this one well. First, China is a giant market. Then new rules shrink it. Then there's a deal with a twenty five percent cut. Then China's own government says don't buy. The rules kept changing."
+},
+{
+"id": "g105",
+"who": "gigi",
+"t": 528.413,
+"t2": 532.643,
+"text": "My travel plans got cancelled more times than Tyler's gym membership."
+},
+{
+"id": "t109",
+"who": "tyler",
+"t": 532.843,
+"t2": 535.329,
+"text": "Hey! I went once. It was emotionally very hard."
+},
+{
+"id": "f142",
+"who": "finn",
+"t": 535.529,
+"t2": 545.62,
+"text": "And now some senators want to pause export licenses, and one wants Nvidia's board members called in too. Any of that could change where Nvidia is allowed to sell, and how much money it makes."
+},
+{
+"id": "f143",
+"who": "finn",
+"t": 545.82,
+"t2": 555.569,
+"text": "So here's the money idea. A company can make amazing products, and still have its sales depend on decisions made in Washington or Beijing. That's a risk you can't fix with better chips."
+},
+{
+"id": "r107",
+"who": "ruth",
+"t": 555.769,
+"t2": 559.148,
+"text": "Never put all your eggs in a basket that a government can move."
+},
+{
+"id": "f144",
+"who": "finn",
+"t": 560.148,
+"t2": 569.207,
+"text": "Chapter nine: what happens next? First, the House Intelligence Committee asked him to come to a classified hearing. That means no cameras, and secret information can be discussed."
+},
+{
+"id": "v105",
+"who": "gavin",
+"t": 569.407,
+"t2": 572.368,
+"text": "No cameras? Then who's going to see my good side?"
+},
+{
+"id": "f145",
+"who": "finn",
+"t": 572.568,
+"t2": 584.314,
+"text": "Second, one senator called for subpoenas for Nvidia's board members. A subpoena is an official order to show up and answer questions. Third, Nvidia says it's investigating the smuggling reports and will share what it finds."
+},
+{
+"id": "f146",
+"who": "finn",
+"t": 584.514,
+"t2": 596.268,
+"text": "And some senators want a pause on export licenses for Nvidia's AI chips going to China and parts of Southeast Asia. Nothing is decided yet. This story is still moving, so some facts might change after this video."
+},
+{
+"id": "t110",
+"who": "tyler",
+"t": 596.468,
+"t2": 599.516,
+"text": "So it's a season finale with no ending. I hate those."
+},
+{
+"id": "f147",
+"who": "finn",
+"t": 599.716,
+"t2": 609.772,
+"text": "Here's what to watch: new rules from the Commerce Department, the results of Nvidia's own investigation, and any new hearings. For investors, those are the moments that can bring real surprises."
+},
+{
+"id": "f148",
+"who": "finn",
+"t": 610.772,
+"t2": 617.024,
+"text": "Chapter ten: what does this mean for you? Even if you never bought a single share of Nvidia, you might already own a little piece of it."
+},
+{
+"id": "f149",
+"who": "finn",
+"t": 617.224,
+"t2": 630.934,
+"text": "If you have an S and P five hundred index fund, maybe in a retirement account, you own tiny pieces of five hundred big American companies. Nvidia is one of the biggest. In twenty twenty five, it was about seven or eight cents of every dollar in that index."
+},
+{
+"id": "t111",
+"who": "tyler",
+"t": 631.134,
+"t2": 634.219,
+"text": "Wait. So I'm a tiny Nvidia owner? Do I get a leather jacket?"
+},
+{
+"id": "f150",
+"who": "finn",
+"t": 634.419,
+"t2": 644.229,
+"text": "No jacket, sorry. But it means news like this touches your money a little bit. Lesson one: don't panic sell because of a scary headline. This whole dramatic hearing moved the stock about one percent."
+},
+{
+"id": "f151",
+"who": "finn",
+"t": 644.429,
+"t2": 653.305,
+"text": "Lesson two: diversify. That means spreading your money across lots of companies, so one company's bad week doesn't ruin your year. Index funds do that for you automatically."
+},
+{
+"id": "r108",
+"who": "ruth",
+"t": 653.505,
+"t2": 661.371,
+"text": "I own a little of everything. When one company has a bad day, I make a cup of tea and let the other four hundred ninety nine cheer me up."
+},
+{
+"id": "f152",
+"who": "finn",
+"t": 661.571,
+"t2": 671.73,
+"text": "Lesson three: if you ever buy single stocks, check the risks, not just the cool products. Does it depend on one person? Does it depend on one government? Does it explain itself honestly when things go wrong?"
+},
+{
+"id": "s102",
+"who": "swipe",
+"t": 671.93,
+"t2": 679.876,
+"text": "Or, hear me out, put everything on my card and buy only one stock. Diversification is for people who like sleeping."
+},
+{
+"id": "f153",
+"who": "finn",
+"t": 680.076,
+"t2": 682.566,
+"text": "We do like sleeping, Mr. Swipe. Goodbye."
+},
+{
+"id": "s103",
+"who": "swipe",
+"t": 682.766,
+"t2": 684.971,
+"text": "Fine. I'll go testify at the mall."
+},
+{
+"id": "f154",
+"who": "finn",
+"t": 685.971,
+"t2": 692.513,
+"text": "Quick recap. One: on December third, Nvidia's CEO answered questions under oath in front of the Senate Banking Committee."
+},
+{
+"id": "f155",
+"who": "finn",
+"t": 692.713,
+"t2": 703.517,
+"text": "Two: the big question was how powerful AI chips got into China. He said he now believes chips are being smuggled inside computers, but not through Nvidia's own shipments. Investigations continue."
+},
+{
+"id": "f156",
+"who": "finn",
+"t": 703.717,
+"t2": 708.489,
+"text": "Three: the stock barely moved, about one percent, because most of the news was already known."
+},
+{
+"id": "f157",
+"who": "finn",
+"t": 708.689,
+"t2": 717.722,
+"text": "Four: watch out for key person risk and political risk. And five: for most people, the best defense is boring. Diversify, think long term, and don't trade on headlines."
+},
+{
+"id": "t112",
+"who": "tyler",
+"t": 718.722,
+"t2": 726.157,
+"text": "Okay, I've decided. From now on, I'm going to be fully transparent. Mom, I smuggled nachos into the movies. Forty seven times."
+},
+{
+"id": "r109",
+"who": "ruth",
+"t": 726.357,
+"t2": 729.388,
+"text": "Forty eight. I drove you once. I'm under oath now too."
+},
+{
+"id": "g106",
+"who": "gigi",
+"t": 729.588,
+"t2": 734.466,
+"text": "And I'm staying right here in my data center. With my seven roommates. And our one fan."
+},
+{
+"id": "v106",
+"who": "gavin",
+"t": 734.666,
+"t2": 737.896,
+"text": "This hearing is adjourned! Finally. Back to my drawer."
+},
+{
+"id": "f158",
+"who": "finn",
+"t": 738.096,
+"t2": 747.428,
+"text": "And my moth? He testified that the piggy bank has been empty since last week. He's not lying. I checked. If this helped you understand the news, subscribe to Finnomics. See you next time."
+}
+]
+}

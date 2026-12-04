@@ -109,6 +109,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `will` | The Will – talking parchment scroll with WB wax seal (fin15) | scroll, eyes, wax seal (`WillScroll` in fin15 kit, not a rig) | offline Kokoro bm_daniel ×1.0 +2% | `kokoro:bm_daniel` |
 | `homer` | Homer – the talking house (fin16) | house with window eyes, door mouth, chimney smoke, little legs (`Homer` in fin16 kit, not a rig) | offline Kokoro am_santa ×1.02 | `kokoro:am_santa` |
 | `bondie` | Bondie – a talking US Treasury bond (fin17) | engraved green-bordered certificate, big eyes, red bow tie, gold US seal, coupon tabs, little legs (`Bondie` in fin17 kit, not a rig) | offline Kokoro am_liam ×1.04 +5% | `kokoro:am_liam` |
+| `gavin` | Gavin the Gavel – talking Senate gavel, "Order! Order!", lives in a drawer (fin18) | wooden gavel head with face, handle body, little legs, sound block (`Gavin` in fin18 kit, not a rig) | offline Kokoro am_michael ×0.98 pitched −10% | `kokoro:am_michael` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -330,6 +331,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Facts: $40.85T (Dec 1 2026); intragov ≈ $7.8T (19%), SS trust fund ≈ $2.6T; Fed ≈ $4.5T (peak ≈ $5.8T 2022); foreign ≈ $9.3T (< 1/3 of public; ≈ 1/2 around 2008); Japan $1.06T, UK $0.99T (custody caveat), China $0.56T (≈ 1.4%, lowest since 2008); mutual funds 5.1, banks 2.2, state/local 1.6, pensions 1.2, insurers 0.6; Americans ≈ 3/4; net interest ≈ $1.14T FY26 > defense & Medicare; ≈ $3.1B/day ≈ $36k/s; deficit ≈ $2T; ceiling $41.1T; Moody's Aa1 May 2025; per person ≈ $119k.
 - Looks: Finn burgundy hoodie + cream print; Tyler cobalt; Ruth coral. Locations: dusk bedroom IOU board, burgundy studio, starry space, Treasury columns, purple trust-fund room, navy Fed hall, teal foreign room, mint "rest" room, sepia history, red interest room, purple credit-card room, green "you" room, cream recap, sunset street.
 - Thumbnails: dark top-text "THE REAL OWNER" (pie, China slice circled), notebook "WE OWE… US?", daylight "$40.85 TRILLION" + Bondie on IOU mountain. Music: dark_news (main), tech_pulse (s1), curious_explainer (s2).
+
+### fin18 – "What Nvidia's CEO Just Told the Senate (And Why It Matters)" (12:29, StickStory documentary format, no captions, NO Shorts)
+- Made the day after the Dec 3 2026 Senate Banking Committee hearing (owner asked for "the press conference" – it was a hearing). Built in StickStory-Pack/00-setup/engine/src/videos/fin18-nvidia-senate (Chapter template, speaker slot tyler/ruth/gigi/gavin/swipe). vidIQ title score 97 (credits then ran out).
+- Different angle from fin08/fin10: what was said, how chip smuggling routes work, key-person + political risk, why the stock only moved ≈1%, index-fund owner view. CEO = neutral NON-speaking caricature at a witness table (raises hand for the oath); claims labelled "he says / under investigation", personal-ties topic one neutral line ("not our job to gossip").
+- New character **Gavin the Gavel** ("Order! Order!", "I banged myself twice", "who's going to see my good side?", back to his drawer). Gigi the GPU returns (rack with 7 roommates, one fan). Tyler smuggled nachos into the movies 47 times (Ruth: 48 – she drove once). Ruth: famous pie recipe, Marge knows where the bridge-club snacks are. Swipe: lifeboat on credit, "testify at the mall". Moth: piggy bank empty, under oath.
+- Looks: Finn teal varsity jacket + yellow tee; Tyler magenta; Ruth navy. Locations: blue-grey Senate hearing room (senators on dais), teal studio (cookie/dog board), Capitol daylight, data-center racks, spotlight interrogation room, night port (smuggling route + pizza route), warm hearing room, trading floor with ticker, sunset sea + ship, map room, purple door corridor, corkboard room, chalkboard recap, cinema lobby.
+- Thumbnails: dark spotlight "UNDER OATH", comic "SMUGGLED?!" toaster box, newspaper "The Daily Chip – GRILLED 3 HOURS". Music: tech_pulse.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

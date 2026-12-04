@@ -40,3 +40,5 @@ fin16-rent-vs-buy | 1-16 | 16 rooms/streets (see CLAUDE.md) | Chapter template: 
 Topics already made: … · Renting vs Buying a House (fin16)
 fin17-us-debt | 1-13 | 14 rooms (see CLAUDE.md) | fin16 Chapter template (slot: tyler/ruth/bondie/swipe) | debt pie, live counters, $100-bill ring around Earth, podium, 100-dot grid, history bars, interest bars, debt-ceiling bar | auto glide Finn↔slot | Bondie (new) | pie, line, bars, dots
 Topics already made: … · Who Really Owns the US National Debt? (fin17)
+fin18-nvidia-senate | 1-14 | 14 rooms (see CLAUDE.md) | fin17 Chapter template (slot: tyler/ruth/gigi/gavin/swipe) + seated CEO caricature at witness table | quote cards, stamps, smuggling route nodes, pizza route, stock-move bars, ship, step tiles, doors, sticky notes, chalkboard | auto glide Finn↔slot | Gavin the Gavel (new) | line, bars
+Topics already made: … · What Nvidia's CEO Just Told the Senate (fin18)
