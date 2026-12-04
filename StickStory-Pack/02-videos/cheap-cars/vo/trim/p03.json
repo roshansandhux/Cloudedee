@@ -1,0 +1,62 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "quietest",
+  "start": 0.09,
+  "end": 0.67
+ },
+ {
+  "word": "car",
+  "start": 0.67,
+  "end": 1.06
+ },
+ {
+  "word": "on",
+  "start": 1.06,
+  "end": 1.24
+ },
+ {
+  "word": "the",
+  "start": 1.24,
+  "end": 1.31
+ },
+ {
+  "word": "street",
+  "start": 1.31,
+  "end": 1.73
+ },
+ {
+  "word": "usually",
+  "start": 2.04,
+  "end": 2.65
+ },
+ {
+  "word": "has",
+  "start": 2.65,
+  "end": 2.89
+ },
+ {
+  "word": "the",
+  "start": 2.89,
+  "end": 2.99
+ },
+ {
+  "word": "loudest",
+  "start": 2.99,
+  "end": 3.5
+ },
+ {
+  "word": "savings",
+  "start": 3.5,
+  "end": 4.07
+ },
+ {
+  "word": "account",
+  "start": 4.07,
+  "end": 4.67
+ }
+]

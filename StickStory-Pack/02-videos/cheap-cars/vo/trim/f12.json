@@ -1,0 +1,32 @@
+[
+ {
+  "word": "Sure",
+  "start": 0.0,
+  "end": 0.43
+ },
+ {
+  "word": "While",
+  "start": 0.43,
+  "end": 0.61
+ },
+ {
+  "word": "it's",
+  "start": 0.61,
+  "end": 0.72
+ },
+ {
+  "word": "still",
+  "start": 0.72,
+  "end": 0.96
+ },
+ {
+  "word": "worth",
+  "start": 0.96,
+  "end": 1.26
+ },
+ {
+  "word": "something",
+  "start": 1.26,
+  "end": 1.88
+ }
+]

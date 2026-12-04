@@ -1,0 +1,87 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "over",
+  "start": 0.23,
+  "end": 0.43
+ },
+ {
+  "word": "the",
+  "start": 0.43,
+  "end": 0.52
+ },
+ {
+  "word": "same",
+  "start": 0.52,
+  "end": 0.85
+ },
+ {
+  "word": "five",
+  "start": 0.85,
+  "end": 1.23
+ },
+ {
+  "word": "years",
+  "start": 1.23,
+  "end": 1.6
+ },
+ {
+  "word": "Jules's",
+  "start": 1.88,
+  "end": 2.4
+ },
+ {
+  "word": "car",
+  "start": 2.4,
+  "end": 2.74
+ },
+ {
+  "word": "loses",
+  "start": 2.74,
+  "end": 3.2
+ },
+ {
+  "word": "thirty",
+  "start": 3.2,
+  "end": 3.61
+ },
+ {
+  "word": "thousand",
+  "start": 3.61,
+  "end": 4.09
+ },
+ {
+  "word": "dollars",
+  "start": 4.09,
+  "end": 4.74
+ },
+ {
+  "word": "Mr",
+  "start": 5.2,
+  "end": 5.64
+ },
+ {
+  "word": "Pemberton's",
+  "start": 5.93,
+  "end": 6.51
+ },
+ {
+  "word": "loses",
+  "start": 6.51,
+  "end": 6.95
+ },
+ {
+  "word": "two",
+  "start": 6.95,
+  "end": 7.19
+ },
+ {
+  "word": "thousand",
+  "start": 7.19,
+  "end": 7.91
+ }
+]

@@ -13,6 +13,7 @@ import { Test3D } from "./videos/coffee/Test3D";
 import { Coffee } from "./videos/coffee/Coffee";
 import { Millionaire } from "./videos/millionaire-50/Millionaire";
 import { FinnLogo, FinnLogoSquare } from "./videos/brand/Logo";
+import { CheapCars } from "./videos/cheap-cars/CheapCars";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -31,6 +32,7 @@ export const Root: React.FC = () => <>
   <Composition id="Test3D" component={Test3D} width={1920} height={1080} fps={30} durationInFrames={60} />
   <Composition id="Coffee" component={Coffee} width={1920} height={1080} fps={30} durationInFrames={3600} />
   <Composition id="Millionaire" component={Millionaire} width={1920} height={1080} fps={30} durationInFrames={5460} />
+  <Composition id="CheapCars" component={CheapCars} width={1920} height={1080} fps={30} durationInFrames={5340} />
   <Composition id="FinnLogo" component={FinnLogo} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="FinnLogoClear" component={FinnLogo} defaultProps={{ transparent: true }} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="FinnLogoSquare" component={FinnLogoSquare} width={1024} height={1024} fps={30} durationInFrames={1} />

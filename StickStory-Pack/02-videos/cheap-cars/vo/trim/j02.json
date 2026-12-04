@@ -1,0 +1,42 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "want",
+  "start": 0.26,
+  "end": 0.5
+ },
+ {
+  "word": "a",
+  "start": 0.5,
+  "end": 0.53
+ },
+ {
+  "word": "ride",
+  "start": 0.53,
+  "end": 0.97
+ },
+ {
+  "word": "in",
+  "start": 0.97,
+  "end": 1.04
+ },
+ {
+  "word": "my",
+  "start": 1.04,
+  "end": 1.19
+ },
+ {
+  "word": "new",
+  "start": 1.19,
+  "end": 1.37
+ },
+ {
+  "word": "car",
+  "start": 1.37,
+  "end": 1.86
+ }
+]

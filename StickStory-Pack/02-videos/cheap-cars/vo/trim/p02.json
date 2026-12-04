@@ -1,0 +1,47 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "car",
+  "start": 0.1,
+  "end": 0.5
+ },
+ {
+  "word": "takes",
+  "start": 0.5,
+  "end": 0.84
+ },
+ {
+  "word": "you",
+  "start": 0.84,
+  "end": 0.97
+ },
+ {
+  "word": "places",
+  "start": 0.97,
+  "end": 1.6
+ },
+ {
+  "word": "Money",
+  "start": 1.88,
+  "end": 2.21
+ },
+ {
+  "word": "takes",
+  "start": 2.21,
+  "end": 2.55
+ },
+ {
+  "word": "you",
+  "start": 2.55,
+  "end": 2.68
+ },
+ {
+  "word": "further",
+  "start": 2.68,
+  "end": 3.33
+ }
+]

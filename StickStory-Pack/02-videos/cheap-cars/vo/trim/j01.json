@@ -1,0 +1,32 @@
+[
+ {
+  "word": "It's",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "only",
+  "start": 0.17,
+  "end": 0.46
+ },
+ {
+  "word": "a",
+  "start": 0.46,
+  "end": 0.5
+ },
+ {
+  "word": "thousand",
+  "start": 0.5,
+  "end": 1.03
+ },
+ {
+  "word": "a",
+  "start": 1.03,
+  "end": 1.06
+ },
+ {
+  "word": "month",
+  "start": 1.06,
+  "end": 1.56
+ }
+]

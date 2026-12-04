@@ -1,0 +1,47 @@
+[
+ {
+  "word": "That's",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "why",
+  "start": 0.21,
+  "end": 0.68
+ },
+ {
+  "word": "I",
+  "start": 0.68,
+  "end": 0.77
+ },
+ {
+  "word": "let",
+  "start": 0.77,
+  "end": 0.98
+ },
+ {
+  "word": "somebody",
+  "start": 0.98,
+  "end": 1.51
+ },
+ {
+  "word": "else",
+  "start": 1.51,
+  "end": 1.74
+ },
+ {
+  "word": "take",
+  "start": 1.74,
+  "end": 2.04
+ },
+ {
+  "word": "that",
+  "start": 2.04,
+  "end": 2.31
+ },
+ {
+  "word": "hit",
+  "start": 2.31,
+  "end": 2.73
+ }
+]

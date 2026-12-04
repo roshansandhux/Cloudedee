@@ -1,0 +1,10 @@
+WHY RICH PEOPLE DRIVE CHEAP CARS (Finn Sticks)
+
+Voices: AI-generated text-to-speech (Kokoro, offline)
+  Finn: am_michael | Jules: am_adam | Mr. Pemberton: bm_george
+Art & animation: drawn entirely in code (Remotion / SVG). No stock footage, no AI images.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+
+Disclaimer: For entertainment and education only. Not financial advice.
+All numbers are simple examples (car value drop, ~7% yearly return) and real results vary.
+Characters are fictional.

@@ -1,0 +1,27 @@
+[
+ {
+  "word": "Mr",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "Pemberton's",
+  "start": 0.39,
+  "end": 0.87
+ },
+ {
+  "word": "tires",
+  "start": 0.87,
+  "end": 1.63
+ },
+ {
+  "word": "Three",
+  "start": 1.79,
+  "end": 2.09
+ },
+ {
+  "word": "hundred",
+  "start": 2.09,
+  "end": 2.67
+ }
+]

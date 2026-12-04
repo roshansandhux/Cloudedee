@@ -1,0 +1,97 @@
+[
+ {
+  "word": "Add",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "the",
+  "start": 0.23,
+  "end": 0.38
+ },
+ {
+  "word": "interest",
+  "start": 0.38,
+  "end": 0.94
+ },
+ {
+  "word": "and",
+  "start": 0.94,
+  "end": 1.07
+ },
+ {
+  "word": "that",
+  "start": 1.07,
+  "end": 1.26
+ },
+ {
+  "word": "car",
+  "start": 1.26,
+  "end": 1.61
+ },
+ {
+  "word": "really",
+  "start": 1.61,
+  "end": 1.92
+ },
+ {
+  "word": "costs",
+  "start": 1.92,
+  "end": 2.4
+ },
+ {
+  "word": "almost",
+  "start": 2.4,
+  "end": 2.81
+ },
+ {
+  "word": "seventy",
+  "start": 2.81,
+  "end": 3.23
+ },
+ {
+  "word": "four",
+  "start": 3.23,
+  "end": 3.5
+ },
+ {
+  "word": "thousand",
+  "start": 3.5,
+  "end": 4.0
+ },
+ {
+  "word": "dollars",
+  "start": 4.0,
+  "end": 4.57
+ },
+ {
+  "word": "Plus",
+  "start": 4.98,
+  "end": 5.26
+ },
+ {
+  "word": "higher",
+  "start": 5.26,
+  "end": 5.75
+ },
+ {
+  "word": "insurance",
+  "start": 5.75,
+  "end": 6.55
+ },
+ {
+  "word": "Plus",
+  "start": 6.89,
+  "end": 7.15
+ },
+ {
+  "word": "premium",
+  "start": 7.15,
+  "end": 7.69
+ },
+ {
+  "word": "gas",
+  "start": 7.69,
+  "end": 8.31
+ }
+]

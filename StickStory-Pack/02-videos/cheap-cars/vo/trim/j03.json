@@ -1,0 +1,27 @@
+[
+ {
+  "word": "Nine",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "hundred",
+  "start": 0.31,
+  "end": 0.6
+ },
+ {
+  "word": "dollars",
+  "start": 0.6,
+  "end": 1.17
+ },
+ {
+  "word": "For",
+  "start": 1.29,
+  "end": 1.42
+ },
+ {
+  "word": "tires",
+  "start": 1.42,
+  "end": 2.18
+ }
+]
