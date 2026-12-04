@@ -1,0 +1,102 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "years",
+  "start": 0.2,
+  "end": 0.49
+ },
+ {
+  "word": "later",
+  "start": 0.49,
+  "end": 1.09
+ },
+ {
+  "word": "Larry",
+  "start": 1.09,
+  "end": 1.43
+ },
+ {
+  "word": "is",
+  "start": 1.43,
+  "end": 1.54
+ },
+ {
+  "word": "selling",
+  "start": 1.54,
+  "end": 1.95
+ },
+ {
+  "word": "his",
+  "start": 1.95,
+  "end": 2.15
+ },
+ {
+  "word": "jet",
+  "start": 2.15,
+  "end": 2.42
+ },
+ {
+  "word": "ski",
+  "start": 2.42,
+  "end": 2.72
+ },
+ {
+  "word": "online",
+  "start": 2.72,
+  "end": 3.41
+ },
+ {
+  "word": "So",
+  "start": 3.87,
+  "end": 4.01
+ },
+ {
+  "word": "how",
+  "start": 4.01,
+  "end": 4.22
+ },
+ {
+  "word": "do",
+  "start": 4.22,
+  "end": 4.29
+ },
+ {
+  "word": "you",
+  "start": 4.29,
+  "end": 4.45
+ },
+ {
+  "word": "lose",
+  "start": 4.45,
+  "end": 4.81
+ },
+ {
+  "word": "ten",
+  "start": 4.81,
+  "end": 5.09
+ },
+ {
+  "word": "million",
+  "start": 5.09,
+  "end": 5.47
+ },
+ {
+  "word": "dollars",
+  "start": 5.47,
+  "end": 5.95
+ },
+ {
+  "word": "that",
+  "start": 5.95,
+  "end": 6.13
+ },
+ {
+  "word": "fast",
+  "start": 6.13,
+  "end": 6.78
+ }
+]

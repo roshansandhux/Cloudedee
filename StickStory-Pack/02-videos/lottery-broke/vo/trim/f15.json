@@ -1,0 +1,47 @@
+[
+ {
+  "word": "Do",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "that",
+  "start": 0.13,
+  "end": 0.5
+ },
+ {
+  "word": "and",
+  "start": 0.5,
+  "end": 0.66
+ },
+ {
+  "word": "ten",
+  "start": 0.66,
+  "end": 0.92
+ },
+ {
+  "word": "million",
+  "start": 0.92,
+  "end": 1.34
+ },
+ {
+  "word": "can",
+  "start": 1.34,
+  "end": 1.53
+ },
+ {
+  "word": "last",
+  "start": 1.53,
+  "end": 1.87
+ },
+ {
+  "word": "a",
+  "start": 1.87,
+  "end": 1.9
+ },
+ {
+  "word": "lifetime",
+  "start": 1.9,
+  "end": 2.69
+ }
+]

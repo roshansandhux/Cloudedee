@@ -1,0 +1,52 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "Finn",
+  "start": 0.22,
+  "end": 0.62
+ },
+ {
+  "word": "Want",
+  "start": 0.62,
+  "end": 0.85
+ },
+ {
+  "word": "to",
+  "start": 0.85,
+  "end": 0.91
+ },
+ {
+  "word": "go",
+  "start": 0.91,
+  "end": 1.06
+ },
+ {
+  "word": "halves",
+  "start": 1.06,
+  "end": 1.44
+ },
+ {
+  "word": "on",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "a",
+  "start": 1.52,
+  "end": 1.55
+ },
+ {
+  "word": "lottery",
+  "start": 1.55,
+  "end": 1.93
+ },
+ {
+  "word": "ticket",
+  "start": 1.93,
+  "end": 2.49
+ }
+]

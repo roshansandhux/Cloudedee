@@ -28,6 +28,8 @@ d.set_align_text(' '.join(toks))
 d.start_utt(); d.process_raw(raw, full_utt=True); d.end_utt()
 segs = [(s.word, s.start_frame, s.end_frame) for s in d.seg() if s.word not in ('<s>','</s>','<sil>','[NOISE]','[SPEECH]') ]
 segs = [s for s in segs]
+if len(segs) == len(toks) - 1:  # decoder sometimes drops a short final word: give it the tail of the audio
+    nfr = len(raw) // 320; segs.append((toks[-1], segs[-1][2] + 1, max(segs[-1][2] + 15, min(nfr - 5, segs[-1][2] + 40))))
 if len(segs) != len(toks):
     print('MISMATCH', len(segs), len(toks)); print([s[0] for s in segs]); sys.exit(2)
 words = {}

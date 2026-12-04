@@ -1,0 +1,67 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "is",
+  "start": 0.19,
+  "end": 0.32
+ },
+ {
+  "word": "Larry",
+  "start": 0.32,
+  "end": 0.84
+ },
+ {
+  "word": "Last",
+  "start": 1.24,
+  "end": 1.62
+ },
+ {
+  "word": "year",
+  "start": 1.62,
+  "end": 1.99
+ },
+ {
+  "word": "Larry",
+  "start": 1.99,
+  "end": 2.33
+ },
+ {
+  "word": "won",
+  "start": 2.33,
+  "end": 2.54
+ },
+ {
+  "word": "a",
+  "start": 2.54,
+  "end": 2.6
+ },
+ {
+  "word": "ten",
+  "start": 2.6,
+  "end": 2.94
+ },
+ {
+  "word": "million",
+  "start": 2.94,
+  "end": 3.39
+ },
+ {
+  "word": "dollar",
+  "start": 3.39,
+  "end": 3.72
+ },
+ {
+  "word": "lottery",
+  "start": 3.72,
+  "end": 4.17
+ },
+ {
+  "word": "jackpot",
+  "start": 4.17,
+  "end": 4.83
+ }
+]

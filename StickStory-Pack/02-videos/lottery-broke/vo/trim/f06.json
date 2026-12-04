@@ -1,0 +1,127 @@
+[
+ {
+  "word": "Big",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "houses",
+  "start": 0.19,
+  "end": 0.7
+ },
+ {
+  "word": "mean",
+  "start": 0.7,
+  "end": 0.99
+ },
+ {
+  "word": "big",
+  "start": 0.99,
+  "end": 1.19
+ },
+ {
+  "word": "property",
+  "start": 1.19,
+  "end": 1.61
+ },
+ {
+  "word": "taxes",
+  "start": 1.61,
+  "end": 2.32
+ },
+ {
+  "word": "insurance",
+  "start": 2.58,
+  "end": 3.5
+ },
+ {
+  "word": "repairs",
+  "start": 3.8,
+  "end": 4.48
+ },
+ {
+  "word": "and",
+  "start": 4.67,
+  "end": 4.8
+ },
+ {
+  "word": "a",
+  "start": 4.8,
+  "end": 4.83
+ },
+ {
+  "word": "pool",
+  "start": 4.83,
+  "end": 5.2
+ },
+ {
+  "word": "guy",
+  "start": 5.2,
+  "end": 5.69
+ },
+ {
+  "word": "Larry's",
+  "start": 6.32,
+  "end": 6.79
+ },
+ {
+  "word": "yearly",
+  "start": 6.79,
+  "end": 7.16
+ },
+ {
+  "word": "bills",
+  "start": 7.16,
+  "end": 7.63
+ },
+ {
+  "word": "went",
+  "start": 7.63,
+  "end": 7.81
+ },
+ {
+  "word": "from",
+  "start": 7.81,
+  "end": 8.0
+ },
+ {
+  "word": "twenty",
+  "start": 8.0,
+  "end": 8.34
+ },
+ {
+  "word": "thousand",
+  "start": 8.34,
+  "end": 8.9
+ },
+ {
+  "word": "to",
+  "start": 8.9,
+  "end": 9.06
+ },
+ {
+  "word": "over",
+  "start": 9.06,
+  "end": 9.25
+ },
+ {
+  "word": "two",
+  "start": 9.25,
+  "end": 9.56
+ },
+ {
+  "word": "hundred",
+  "start": 9.56,
+  "end": 9.98
+ },
+ {
+  "word": "thousand",
+  "start": 9.98,
+  "end": 10.42
+ },
+ {
+  "word": "dollars",
+  "start": 10.42,
+  "end": 11.13
+ }
+]

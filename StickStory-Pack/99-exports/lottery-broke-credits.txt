@@ -1,0 +1,12 @@
+WHY LOTTERY WINNERS GO BROKE (Finn Sticks)
+
+Voices: AI-generated text-to-speech (Kokoro, offline)
+  Finn: am_michael | Larry: am_puck
+Art & animation: drawn entirely in code (Remotion / SVG). No stock footage, no AI images.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+
+Source: Hankins, Hoekstra & Skiba (2011), "The Ticket to Easy Street? The Financial Consequences
+of Winning the Lottery", Review of Economics and Statistics (Florida Lottery winners).
+
+Disclaimer: For entertainment and education only. Not financial, tax or legal advice.
+Numbers are simple examples (lump sum about half, taxes vary by place). Larry and all characters are fictional.

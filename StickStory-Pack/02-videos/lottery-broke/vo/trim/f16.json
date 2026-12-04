@@ -1,0 +1,42 @@
+[
+ {
+  "word": "I'll",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "pass",
+  "start": 0.17,
+  "end": 0.7
+ },
+ {
+  "word": "I",
+  "start": 0.7,
+  "end": 0.97
+ },
+ {
+  "word": "just",
+  "start": 0.97,
+  "end": 1.19
+ },
+ {
+  "word": "saw",
+  "start": 1.19,
+  "end": 1.37
+ },
+ {
+  "word": "how",
+  "start": 1.37,
+  "end": 1.57
+ },
+ {
+  "word": "that",
+  "start": 1.57,
+  "end": 1.8
+ },
+ {
+  "word": "ends",
+  "start": 1.8,
+  "end": 2.39
+ }
+]

@@ -5,6 +5,7 @@ back to back with the gaps, aligns words (pocketsphinx), per-frame mouth loudnes
 import json, os, subprocess, sys, soundfile as sf, numpy as np
 VOICES = {"f": "am_michael", "j": "am_adam", "p": "bm_george"}
 TOOLS = os.path.dirname(os.path.abspath(__file__)); MODEL = os.path.join(TOOLS, "../../01-assets/tts")
+if os.path.exists("voices.json"): VOICES.update(json.load(open("voices.json")))  # per-video extra cast, e.g. {"l": "am_puck"}
 out_dir = sys.argv[1]; L = json.load(open("lines.json")); os.makedirs("vo/trim", exist_ok=True)
 t = 0; T = []; words = []
 for k, gap, text in L:

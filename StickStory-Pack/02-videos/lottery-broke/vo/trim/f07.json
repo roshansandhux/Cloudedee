@@ -1,0 +1,62 @@
+[
+ {
+  "word": "His",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "spending",
+  "start": 0.12,
+  "end": 0.61
+ },
+ {
+  "word": "comes",
+  "start": 0.61,
+  "end": 0.9
+ },
+ {
+  "word": "back",
+  "start": 0.9,
+  "end": 1.25
+ },
+ {
+  "word": "every",
+  "start": 1.25,
+  "end": 1.52
+ },
+ {
+  "word": "single",
+  "start": 1.52,
+  "end": 1.98
+ },
+ {
+  "word": "year",
+  "start": 1.98,
+  "end": 2.4
+ },
+ {
+  "word": "The",
+  "start": 2.81,
+  "end": 2.89
+ },
+ {
+  "word": "jackpot",
+  "start": 2.89,
+  "end": 3.56
+ },
+ {
+  "word": "only",
+  "start": 3.56,
+  "end": 3.84
+ },
+ {
+  "word": "came",
+  "start": 3.84,
+  "end": 4.23
+ },
+ {
+  "word": "once",
+  "start": 4.23,
+  "end": 4.74
+ }
+]

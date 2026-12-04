@@ -1,0 +1,32 @@
+[
+ {
+  "word": "He",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "said",
+  "start": 0.09,
+  "end": 0.31
+ },
+ {
+  "word": "llamas",
+  "start": 0.31,
+  "end": 0.69
+ },
+ {
+  "word": "are",
+  "start": 0.69,
+  "end": 0.74
+ },
+ {
+  "word": "the",
+  "start": 0.74,
+  "end": 0.83
+ },
+ {
+  "word": "future",
+  "start": 0.83,
+  "end": 1.5
+ }
+]
