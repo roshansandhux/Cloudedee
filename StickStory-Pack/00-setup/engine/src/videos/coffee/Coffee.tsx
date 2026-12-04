@@ -134,8 +134,8 @@ const CafeShot: React.FC<{ cam: CamKey[]; finn?: { keys: PKey[]; pos: (s: number
       {extra}
       {rosa && rp && <Char id="rc" L={ROSA} p={rp} pos={[0.3, 0, -2.25]} rHand={rosa.hand} lHand={rosa.lhand} />}
     </Scene>; };
-const OfficeShot: React.FC<{ cam: CamKey[]; cups: number; season?: string; finn?: PKey[]; finnPos?: V3; finnRot?: number; jules?: PKey[]; julesPos?: (s: number) => V3; julesWalk?: [number, number]; collapseAt?: number; dropCupAt?: number; finnHand?: React.ReactNode; shake?: number; t0?: number }> =
-  ({ cam, cups, season = "summer", finn, finnPos = [0, 0, -0.55], finnRot = Math.PI, jules, julesPos, julesWalk, collapseAt, dropCupAt, finnHand, shake, t0 = 0 }) => { const { s } = useSec();
+const OfficeShot: React.FC<{ cam: CamKey[]; cups: number; season?: string; finn?: PKey[]; finnPos?: V3; finnRot?: number; jules?: PKey[]; julesPos?: (s: number) => V3; julesWalk?: [number, number]; collapseAt?: number; dropCupAt?: number; finnHand?: React.ReactNode; shake?: number; t0?: number; chair?: boolean }> =
+  ({ cam, cups, season = "summer", finn, finnPos = [0, 0, -0.55], finnRot = Math.PI, jules, julesPos, julesWalk, collapseAt, dropCupAt, finnHand, shake, t0 = 0, chair = true }) => { const { s } = useSec();
     const fp = finn ? talk(pose(finn, s), s, speaking("finn", s)) : null;
     let jp = jules ? pose(jules, s) : null; if (jp && julesWalk && s >= julesWalk[0] && s < julesWalk[1]) jp = walk(jp, s * 9); if (jp) jp = talk(jp, s, speaking("jules", s));
     // collapse: tower falls as loose cups
@@ -146,7 +146,7 @@ const OfficeShot: React.FC<{ cam: CamKey[]; cups: number; season?: string; finn?
     const drop = dropCupAt !== undefined ? cl((s - dropCupAt) / 1.1) : -1;
     return <Scene bg="#dfe3e6" cam={cam} shake={shake}>
       <Lights sun={[-4, 7, 5]} sunC="#f4f7ff" sunI={1.8} sky="#f2f6ff" ground="#8f969e" amb={1.0} rim="#e8f0ff" rimI={1.0} />
-      <Office cups={fall ? 0 : cups} season={season as any} t0={t0} />
+      <Office cups={fall ? 0 : cups} season={season as any} t0={t0} chair={chair} />
       {items && <group position={[0.75, 0.815, -1.55]}><CupPile items={items} /></group>}
       {fp && <Char id="fo" p={fp} pos={finnPos} rotY={finnRot} rHand={drop < 0 ? finnHand : undefined} />}
       {drop >= 0 && <group position={[finnPos[0] + 0.25, Math.max(0.05, 1.05 - 1.0 * drop * drop), finnPos[2] + 0.25]} rotation={[drop * 2.4, 0, drop * 0.8]}><Cup sc={1} /></group>}
@@ -159,7 +159,7 @@ const VoidShot: React.FC = () => { const { s } = useSec();
   const pop = (t: number) => { const x = cl((s - t) / 0.5); return x <= 0 ? 0 : 1 + Math.sin(x * Math.PI) * 0.25 * (1 - x) - (1 - Easing.out(Easing.back(2))(x)); };
   const merge = cl((s - 90.0) / 0.8); const mv = (v: V3): V3 => [v[0] * (1 - merge), v[1] + (1.0 - v[1]) * merge * 0.3, v[2] * (1 - merge)];
   const planeU = cl((s - 82.0) / 1.0);
-  return <Scene bg="#ffd27a" cam={[ck(80, [0, 2.0, 7.2], [0, 1.4, 0], 38), ck(90, [1.2, 2.2, 6.6], [0, 1.4, 0], 38), ck(94, [0.6, 2.0, 5.2], [0, 1.2, 0], 38)]}>
+  return <Scene bg="#ffd27a" cam={[ck(80, [0, 1.8, 5.6], [0, 1.4, 0], 38), ck(90, [1.2, 2.2, 6.6], [0, 1.4, 0], 38), ck(94, [0.6, 2.0, 5.2], [0, 1.2, 0], 38)]}>
     <Lights sun={[3, 8, 5]} sunC="#fff3dc" sunI={2.2} sky="#fff1d6" ground="#e39a4a" amb={1.0} />
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><circleGeometry args={[4.5, 64]} /><meshStandardMaterial color="#f4b860" /></mesh>
     <Char id="fv" p={fp} pos={[0, 0, 0]} />
@@ -232,19 +232,19 @@ export const Coffee: React.FC = () => { const { s } = useSec();
       finn={[{ t: 0, p: { eyes: "open", mouth: "smile", ra: 150, rf: 20, re: 20, lookY: -1, nod: -20, turn: 20 } }, { t: 57.5, p: { ra: 6, rf: 10, re: 10, lookY: 0, nod: 0, turn: 0, eyes: "happy" }, d: 0.6 }]} finnPos={[0.3, 0, -0.75]} finnRot={Math.PI + 0.2} />
       <Counter t={55} t2={60} day={300} total="$1,800" /></Sh>
     {/* 4. JULES */}
-    <Sh a={60.0} b={64.2}><OfficeShot cups={106} season="winter" cam={[ck(60, [0.6, 2.3, 5.6], [0.6, 1.5, -1.2], 36), ck(64.2, [0.7, 2.3, 5.0], [0.6, 1.6, -1.2], 36)]}
+    <Sh a={60.0} b={64.2}><OfficeShot chair={false} cups={106} season="winter" cam={[ck(60, [0.6, 2.3, 5.6], [0.6, 1.5, -1.2], 36), ck(64.2, [0.7, 2.3, 5.0], [0.6, 1.6, -1.2], 36)]}
       finn={[{ t: 0, p: { ...HOLD, mouth: "smile", turn: 0 } }, { t: 62.0, p: { turn: -40, lookX: 1 }, d: 0.4 }]} finnPos={[-0.2, 0, -0.55]} finnRot={0} finnHand={<Cup />}
       jules={[{ t: 0, p: { eyes: "open", mouth: "smile" } }, { t: 61.6, p: { eyes: "wide", mouth: "o", nod: -18, turn: -20, bl: 6, br: 6 }, d: 0.3 }, { t: 62.6, p: { la: 60, le: 40, lf: 40, nod: -8 }, d: 0.3 }]}
       julesPos={(t) => [3.8 - 2.2 * ramp(t, 60, 1.6), 0, 0.1]} julesWalk={[60, 61.6]} /></Sh>
-    <Sh a={64.2} b={67.0}><OfficeShot cups={106} season="winter" cam={[ck(64.2, [-0.6, 2.0, 1.4], [-0.2, 1.95, -0.55], 32), ck(67, [-0.55, 2.0, 1.25], [-0.2, 1.95, -0.55], 30)]}
+    <Sh a={64.2} b={67.0}><OfficeShot chair={false} cups={106} season="winter" cam={[ck(64.2, [-0.6, 2.0, 1.4], [-0.2, 1.95, -0.55], 32), ck(67, [-0.55, 2.0, 1.25], [-0.2, 1.95, -0.55], 30)]}
       finn={[{ t: 0, p: { ...HOLD, mouth: "smile", turn: -30, lookX: 1 } }, { t: 64.6, p: { la: 45, le: 30, lf: 20, eyes: "half", mouth: "flat", tilt: 8 }, d: 0.3 }]} finnPos={[-0.2, 0, -0.55]} finnRot={0} finnHand={<Cup />} /></Sh>
-    <Sh a={67.0} b={71.0}><OfficeShot cups={106} season="winter" cam={[ck(67, [0.6, 2.0, 2.2], [1.6, 1.95, 0.1], 32), ck(71, [0.75, 2.0, 2.0], [1.6, 1.95, 0.1], 30)]}
+    <Sh a={67.0} b={71.0}><OfficeShot chair={false} cups={106} season="winter" cam={[ck(67, [0.6, 2.0, 2.2], [1.6, 1.95, 0.1], 32), ck(71, [0.75, 2.0, 2.0], [1.6, 1.95, 0.1], 30)]}
       jules={[{ t: 0, p: { ra: 10, rf: 70, re: 60, eyes: "open", mouth: "flat", nod: 10, lookY: 1 } }, { t: 69.4, p: { nod: 0, lookY: 0, turn: 30, eyes: "wide", lookX: -1 }, d: 0.3 }]} julesPos={() => [1.6, 0, 0.1]} />
       <Calc t={67.2} t2={71.0} /></Sh>
-    <Sh a={71.0} b={76.0}><OfficeShot cups={106} season="winter" dropCupAt={71.6} shake={s < 71.6 ? 0.03 : 0} cam={[ck(71, [-0.25, 2.0, 1.1], [-0.2, 1.95, -0.55], 30), ck(72.0, [-0.25, 1.8, 1.9], [-0.1, 1.2, -0.4], 36), ck(76, [-0.3, 1.9, 2.4], [-0.1, 1.2, -0.4], 38)]}
+    <Sh a={71.0} b={76.0}><OfficeShot chair={false} cups={106} season="winter" dropCupAt={71.6} shake={s < 71.6 ? 0.03 : 0} cam={[ck(71, [-0.25, 2.0, 1.1], [-0.2, 1.95, -0.55], 30), ck(72.0, [-0.1, 1.75, 3.0], [-0.1, 1.3, -0.4], 38), ck(76, [-0.15, 1.8, 3.3], [-0.1, 1.3, -0.4], 38)]}
       finn={[{ t: 0, p: { ...HOLD, eyes: "wide", mouth: "o", jaw: 0.6, bl: 8, br: 8, turn: -10 } }, { t: 71.6, p: { ra: 20, rf: 30, re: 10 }, d: 0.3 }]} finnPos={[-0.2, 0, -0.55]} finnRot={0} finnHand={<Cup />} />
-      <Slam t={71.0} t2={75.9} text="$2,190" sub="a year. on coffee." /></Sh>
-    <Sh a={76.0} b={80.0} fo={0.3}><OfficeShot cups={106} season="winter" collapseAt={76.6} shake={s > 76.6 && s < 78 ? 0.05 : 0} cam={[ck(76, [1.2, 2.4, 4.6], [0.5, 1.6, -1.3], 38), ck(80, [1.4, 2.2, 5.4], [0.4, 1.0, -1.0], 40)]}
+      <Slam t={71.0} t2={75.9} text="$2,190" sub="a year. on coffee." y={700} size={170} /></Sh>
+    <Sh a={76.0} b={80.0} fo={0.3}><OfficeShot chair={false} cups={106} season="winter" collapseAt={76.6} shake={s > 76.6 && s < 78 ? 0.05 : 0} cam={[ck(76, [1.2, 2.4, 4.6], [0.5, 1.6, -1.3], 38), ck(80, [1.4, 2.2, 5.4], [0.4, 1.0, -1.0], 40)]}
       finn={[{ t: 0, p: { eyes: "wide", mouth: "o", la: 20, ra: 20, turn: 40, lookX: -1, lookY: -1, nod: -20 } }, { t: 76.9, p: { la: 150, ra: 150, le: 30, re: 30, eyes: "squint", mouth: "grimace", nod: 10 }, d: 0.25 }]} finnPos={[-0.2, 0, -0.55]} finnRot={0}
       jules={[{ t: 0, p: { eyes: "wide", mouth: "o", la: 40, ra: 40, bl: 8, br: 8 } }, { t: 77.0, p: { la: 120, ra: 120, le: 60, re: 60 }, d: 0.3 }]} julesPos={() => [1.6, 0, 0.3]} /></Sh>
     {/* 5. WHAT IT BUYS */}
@@ -260,7 +260,7 @@ export const Coffee: React.FC = () => { const { s } = useSec();
       <Tag t={104.0} t2={109.5} x={1430} y={300} label="Home brew" amount="$0.40 / cup" color="#2fae5f" />
       <Tag t={105.3} t2={109.5} x={1430} y={560} label="Saved this month" amount="+$168" color="#2fae5f" /></Sh>
     {/* 7. PAYOFF */}
-    <Sh a={110.0} b={112.6} fi={0.3}><StreetShot t0={110} t1={112.6} open={0} thermos finnX={[-4.2, -0.6]} cam={[ck(110, [-2.6, 1.8, 5.2], [-2.0, 1.6, -1], 34), ck(112.6, [-0.4, 1.8, 5.0], [-0.4, 1.7, -1.5], 34)]} /><DayCard t={110.2} t2={112.5} text="Weeks later…" /></Sh>
+    <Sh a={110.0} b={112.6} fi={0.3}><StreetShot t0={110} t1={112.6} open={0} thermos finnX={[-2.4, 0.2]} cam={[ck(110, [-1.6, 1.8, 5.2], [-1.4, 1.6, -1], 34), ck(112.6, [0.2, 1.8, 5.0], [0.2, 1.7, -1.5], 34)]} /><DayCard t={110.2} t2={112.5} text="Weeks later…" /></Sh>
     <Sh a={112.6} b={115.6}><CafeShot gold steam={1} season="winter" cam={[ck(112.6, [-1.3, 1.75, 0.2], [-1.5, 1.45, -1.45], 32), ck(115.6, [-1.45, 1.55, -0.55], [-1.5, 1.45, -1.45], 30)]}
       rosa={{ keys: [{ t: 0, p: { la: 130, le: 20, mouth: "grin", eyes: "happy", turn: -20 } }] }} /></Sh>
     <Sh a={115.6} b={118.6} fo={0.4}><StreetShot t0={115.6} t1={118.6} open={1} thermos rosa finnX={[-0.4, -0.4]} cam={[ck(115.6, [0.2, 2.0, 4.6], [0.4, 1.6, -1.2], 34), ck(118.6, [-0.2, 2.0, 3.4], [-0.3, 1.9, -0.2], 30)]} /></Sh>

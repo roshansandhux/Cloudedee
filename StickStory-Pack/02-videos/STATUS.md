@@ -1,6 +1,6 @@
 # STATUS (pack-level; per-video STATUS goes in 02-videos/<slug>/STATUS.md once a topic is chosen)
 Updated: 2026-12-03
-Current stage: **Topics for the next Finn Sticks video** (02-videos/finn-sticks-topics.md); paycheck-48h thumbnails skipped by viewer; next video = 3D look
+Current stage: **Stage 8 (render/delivery)** for 02-videos/coffee-2190 (first 3D Finn Sticks episode; thumbnails skipped)
 Setup: SETUP OK · 4 CPU cores, no GPU · simple 0.067 s/frame, rich map scene 0.51 s/frame (measured on ExampleRam)
 Web search: works · Kokoro TTS: ok · pocketsphinx aligner: ok · basemap: ok
 Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.

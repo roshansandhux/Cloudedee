@@ -12,4 +12,9 @@ paycheck-48h | 3 | living-room couch, text thread, warm booth restaurant, rainy 
 paycheck-48h | 4 | kitchen stove night, counter phone, microwave clock, calendar | inserts + stare close-up | subscription renew, phone flipped face-down, score cuts at $79 | static inserts, slow pushes | Finn | -
 paycheck-48h | 5 | top-down wooden table, kitchen wall | scrap-paper ledger + receipts | handwritten sums, ring on $168, pinned note | locked top-down creep, push on wall | Finn | handwritten ledger
 paycheck-48h | 6 | opening nightstand repeated, messages, fridge with onion | mirror of opening + payoff text | "Is it eggs again?" | repeat of opening path | Finn | -
-Topics already made: RAM prices 2026 (sample only); Your Paycheck Died in 48 Hours (original short, Finn Sticks)
+coffee-2190 | 1 | 3D night apartment, cup mountain | close on phone -> pull back wide + title | buried in 520 cups | push-out reveal | Finn 3D (cream head, olive hoodie, curl) | -
+coffee-2190 | 2-3 | 3D street + Daily Grind café, office cubicle | montage w/ Day/$ counter, seasons in window | cup tower grows, name on cup, loyalty to barista | tracking walk, over-shoulder, macro inserts | Finn, Rosa (teal shirt, maroon apron, bun) | -
+coffee-2190 | 4 | office | Jules two-shot, calculator overlay | $2,190 slam, slow-mo cup drop, tower collapse | push-ins, shake | Finn, Jules 3D (mustard sweater, beanie) | -
+coffee-2190 | 5 | warm void stage | floating 3D objects + price tags | trip/laptop/groceries = $2,190, coin jar | slow orbit | Finn | price tags sum
+coffee-2190 | 6-7 | 3D home kitchen (winter window), café payoff | cheap coffee maker, plaque reveal | grimace->love it, "MADE POSSIBLE BY FINN" | insert close-ups, waving exit | Finn, Rosa | -
+Topics already made: RAM prices 2026 (sample only); Your Paycheck Died in 48 Hours (original short, Finn Sticks); The $6 Coffee That Cost Me $2,190 (3D, Finn Sticks)

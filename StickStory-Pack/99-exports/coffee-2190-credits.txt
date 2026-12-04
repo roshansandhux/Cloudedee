@@ -1,0 +1,9 @@
+"The $6 Coffee That Cost Me $2,190" - Finn Sticks (original 3D animated short, 2:00)
+
+Story: fiction. Finn, Rosa, Jules and the "Daily Grind" café are invented; any resemblance is coincidental.
+Voices: AI text-to-speech (Kokoro, offline): Finn = am_michael, Rosa = af_heart, Jules = am_adam.
+3D art & animation: every model, set and move built in code (three.js inside Remotion). No stock assets, no AI images.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+Math: $6 x 365 = $2,190. Home brew ~$0.40/cup -> ~$5.60 saved per day -> ~$168 per month.
+Mix: about -16 LUFS integrated, -1.5 dBTP.
+Suggested YouTube disclosure: "Altered or synthetic content: Yes" (AI voices).

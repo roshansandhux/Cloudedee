@@ -171,7 +171,7 @@ export const towerItems = (n: number) => { // pyramid rows on desk, base 8
     for (let i = 0; i < k; i++) out.push({ p: [(i - (cnt - 1) / 2) * 0.115 + (row % 2) * 0.03, row * 0.17, (row % 2) * 0.02], r: [0, i * 0.7 + row, 0] }); left -= k; row++; }
   return out;
 };
-export const Office: React.FC<{ cups?: number; drop?: number; screen?: "sheet" | "calc"; calcT?: number; season?: Season; t0?: number }> = ({ cups = 0, drop = 0, screen = "sheet", calcT = 0, season = "summer", t0 = 0 }) => {
+export const Office: React.FC<{ cups?: number; drop?: number; screen?: "sheet" | "calc"; calcT?: number; season?: Season; t0?: number; chair?: boolean }> = ({ cups = 0, drop = 0, screen = "sheet", calcT = 0, season = "summer", t0 = 0, chair = true }) => {
   const items = useMemo(() => towerItems(cups), [cups]);
   const d = items.length ? items[items.length - 1] : null;
   return <group>
@@ -194,7 +194,7 @@ export const Office: React.FC<{ cups?: number; drop?: number; screen?: "sheet" |
     <group position={[0.75, 0.815, -1.55]}><CupPile items={items.map((it) => ({ ...it, p: [it.p[0], it.p[1] + 0.09, it.p[2]] as V3 }))} /></group>
     {drop > 0 && d && null}
     {/* chair */}
-    <group position={[0, 0, -0.3]}><Cyl rt={0.3} h={0.05} p={[0, 0.03, 0]} c={INK} /><Cyl rt={0.03} h={0.45} p={[0, 0.25, 0]} c="#444" /><RBox s={[0.6, 0.1, 0.55]} p={[0, 0.5, 0]} c="#3d4a5c" rad={0.05} /><RBox s={[0.6, 0.7, 0.1]} p={[0, 0.9, 0.28]} c="#3d4a5c" rad={0.05} /></group>
+    {chair && <group position={[0, 0, -0.3]}><Cyl rt={0.3} h={0.05} p={[0, 0.03, 0]} c={INK} /><Cyl rt={0.03} h={0.45} p={[0, 0.25, 0]} c="#444" /><RBox s={[0.6, 0.1, 0.55]} p={[0, 0.5, 0]} c="#3d4a5c" rad={0.05} /><RBox s={[0.6, 0.7, 0.1]} p={[0, 0.9, 0.28]} c="#3d4a5c" rad={0.05} /></group>}
     {void calcT}
   </group>;
 };
