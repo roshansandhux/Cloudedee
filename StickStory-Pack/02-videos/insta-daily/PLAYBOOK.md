@@ -50,6 +50,10 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 - Image posts may use `creator-carousel` (cover hook < 8 words, one idea per slide, last slide = CTA) when a topic needs steps.
 - Reference: Reel r004 "A penny vs a million" (`src/videos/insta-r004`, `02-videos/insta-r004-penny`).
 
+**Owner decision 2026-12-04: Instagram ONLY (no YouTube uploads). EVERY daily Reel is written in this parable style from now on**
+(hook question + tiny object → equal start → 3 choices → time jumps → twist → lesson line → our comment + link-in-bio CTA).
+Keep variety: a NEW parable world, object and set every day (village, island, farm, school, spaceship…), never reuse the chicken story.
+
 ## 1d. PARABLE STYLE for Reels/YouTube-Shorts scripts (owner sample "One chicken explains it", 2026-12-04)
 Why the sample works – copy the STRUCTURE, never the story or wording:
 1. **Hook = a big question everyone has felt + a tiny promised answer** ("Why do the rich get richer…? One chicken explains it.").
