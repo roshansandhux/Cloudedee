@@ -339,6 +339,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Looks: Finn teal varsity jacket + yellow tee; Tyler magenta; Ruth navy. Locations: blue-grey Senate hearing room (senators on dais), teal studio (cookie/dog board), Capitol daylight, data-center racks, spotlight interrogation room, night port (smuggling route + pizza route), warm hearing room, trading floor with ticker, sunset sea + ship, map room, purple door corridor, corkboard room, chalkboard recap, cinema lobby.
 - Thumbnails: dark spotlight "UNDER OATH", comic "SMUGGLED?!" toaster box, newspaper "The Daily Chip – GRILLED 3 HOURS". Music: tech_pulse.
 
+### fin19 – Gold Shorts only (owner asked explicitly, 2026-12-04): fin19s1 "One gold bar" (1:05), fin19s2 "Three vaults" (1:08)
+- "One chicken" parable format (owner sample transcript): why-hook → equal start → 3 groups/3 choices → time skips → twist → final labels. New angle vs fin14: central banks buying while gold falls.
+- Built in StickStory-Pack/00-setup/engine/src/videos/fin19-gold-banks (scripts in 02-videos/fin19-gold-banks-shorts). Looks: Finn maroon puffer + mustard tee; Tyler lime; Ruth lilac. Props: Bar, Pile, Vault, Basket, Drawer, Taco.
+- Tyler panic-sold his bar for tacos (now a taco wrapper); Ruth: "my sock drawer doesn't watch the news", "gold on credit is a pie made of debt"; Swipe: "buy the dip on my card"; moth flies by.
+- Facts: 675 t bought Jan–Sep 2026 (≈ $79B at $3,650), Q3 321 t, Oct net +40 t (China, Poland buyers; Russia, Kazakhstan, Turkey reported sellers, Turkey ≈ −83 t YTD); gold ≈ $3,650 Dec 4 (≈ −35% from ≈ $5,600). Music: epic_tension (s1), dark_news (s2), −15 dB.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
