@@ -1,0 +1,57 @@
+[
+ {
+  "word": "Day",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "one",
+  "start": 0.21,
+  "end": 0.68
+ },
+ {
+  "word": "Millionaires",
+  "start": 0.68,
+  "end": 1.33
+ },
+ {
+  "word": "wake",
+  "start": 1.33,
+  "end": 1.53
+ },
+ {
+  "word": "up",
+  "start": 1.53,
+  "end": 1.67
+ },
+ {
+  "word": "at",
+  "start": 1.67,
+  "end": 1.74
+ },
+ {
+  "word": "five",
+  "start": 1.74,
+  "end": 2.06
+ },
+ {
+  "word": "A.M",
+  "start": 2.06,
+  "end": 2.97
+ },
+ {
+  "word": "Cost",
+  "start": 2.97,
+  "end": 3.5
+ },
+ {
+  "word": "zero",
+  "start": 3.5,
+  "end": 3.91
+ },
+ {
+  "word": "dollars",
+  "start": 3.91,
+  "end": 4.6
+ }
+]

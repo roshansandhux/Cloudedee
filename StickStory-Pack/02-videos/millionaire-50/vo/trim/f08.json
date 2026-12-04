@@ -1,0 +1,142 @@
+[
+ {
+  "word": "Day",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "four",
+  "start": 0.23,
+  "end": 1.01
+ },
+ {
+  "word": "Millionaires",
+  "start": 1.01,
+  "end": 1.74
+ },
+ {
+  "word": "cook",
+  "start": 1.74,
+  "end": 2.01
+ },
+ {
+  "word": "at",
+  "start": 2.01,
+  "end": 2.08
+ },
+ {
+  "word": "home",
+  "start": 2.08,
+  "end": 2.51
+ },
+ {
+  "word": "I",
+  "start": 2.99,
+  "end": 3.08
+ },
+ {
+  "word": "usually",
+  "start": 3.08,
+  "end": 3.47
+ },
+ {
+  "word": "spend",
+  "start": 3.47,
+  "end": 3.82
+ },
+ {
+  "word": "fifteen",
+  "start": 3.82,
+  "end": 4.34
+ },
+ {
+  "word": "dollars",
+  "start": 4.34,
+  "end": 4.82
+ },
+ {
+  "word": "on",
+  "start": 4.82,
+  "end": 4.99
+ },
+ {
+  "word": "lunch",
+  "start": 4.99,
+  "end": 5.44
+ },
+ {
+  "word": "So",
+  "start": 5.82,
+  "end": 5.98
+ },
+ {
+  "word": "I",
+  "start": 5.98,
+  "end": 6.06
+ },
+ {
+  "word": "spent",
+  "start": 6.06,
+  "end": 6.41
+ },
+ {
+  "word": "twenty-two",
+  "start": 6.41,
+  "end": 7.01
+ },
+ {
+  "word": "dollars",
+  "start": 7.01,
+  "end": 7.53
+ },
+ {
+  "word": "on",
+  "start": 7.53,
+  "end": 7.73
+ },
+ {
+  "word": "groceries",
+  "start": 7.73,
+  "end": 8.38
+ },
+ {
+  "word": "and",
+  "start": 8.38,
+  "end": 8.5
+ },
+ {
+  "word": "made",
+  "start": 8.5,
+  "end": 8.73
+ },
+ {
+  "word": "five",
+  "start": 8.73,
+  "end": 9.19
+ },
+ {
+  "word": "lunches",
+  "start": 9.19,
+  "end": 9.76
+ },
+ {
+  "word": "That's",
+  "start": 10.15,
+  "end": 10.39
+ },
+ {
+  "word": "four",
+  "start": 10.39,
+  "end": 10.7
+ },
+ {
+  "word": "forty",
+  "start": 10.7,
+  "end": 11.19
+ },
+ {
+  "word": "each",
+  "start": 11.19,
+  "end": 11.65
+ }
+]

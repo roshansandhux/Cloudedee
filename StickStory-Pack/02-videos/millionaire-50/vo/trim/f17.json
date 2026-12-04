@@ -1,0 +1,62 @@
+[
+ {
+  "word": "Next",
+  "start": 0.0,
+  "end": 0.35
+ },
+ {
+  "word": "week",
+  "start": 0.35,
+  "end": 0.8
+ },
+ {
+  "word": "why",
+  "start": 0.8,
+  "end": 1.01
+ },
+ {
+  "word": "do",
+  "start": 1.01,
+  "end": 1.16
+ },
+ {
+  "word": "rich",
+  "start": 1.16,
+  "end": 1.42
+ },
+ {
+  "word": "people",
+  "start": 1.42,
+  "end": 1.78
+ },
+ {
+  "word": "drive",
+  "start": 1.78,
+  "end": 2.15
+ },
+ {
+  "word": "cheap",
+  "start": 2.15,
+  "end": 2.46
+ },
+ {
+  "word": "cars",
+  "start": 2.46,
+  "end": 3.17
+ },
+ {
+  "word": "Wish",
+  "start": 3.17,
+  "end": 3.46
+ },
+ {
+  "word": "me",
+  "start": 3.46,
+  "end": 3.61
+ },
+ {
+  "word": "luck",
+  "start": 3.61,
+  "end": 4.06
+ }
+]

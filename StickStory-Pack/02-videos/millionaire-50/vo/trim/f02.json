@@ -1,0 +1,67 @@
+[
+ {
+  "word": "Spoiler",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "word": "being",
+  "start": 0.6,
+  "end": 0.93
+ },
+ {
+  "word": "rich",
+  "start": 0.93,
+  "end": 1.21
+ },
+ {
+  "word": "isn't",
+  "start": 1.21,
+  "end": 1.46
+ },
+ {
+  "word": "yachts",
+  "start": 1.46,
+  "end": 1.89
+ },
+ {
+  "word": "and",
+  "start": 1.89,
+  "end": 2.02
+ },
+ {
+  "word": "caviar",
+  "start": 2.02,
+  "end": 2.71
+ },
+ {
+  "word": "Let's",
+  "start": 3.12,
+  "end": 3.4
+ },
+ {
+  "word": "see",
+  "start": 3.4,
+  "end": 3.56
+ },
+ {
+  "word": "what",
+  "start": 3.56,
+  "end": 3.71
+ },
+ {
+  "word": "it",
+  "start": 3.71,
+  "end": 3.79
+ },
+ {
+  "word": "actually",
+  "start": 3.79,
+  "end": 4.23
+ },
+ {
+  "word": "costs",
+  "start": 4.23,
+  "end": 4.95
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "word": "That's",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "over",
+  "start": 0.22,
+  "end": 0.42
+ },
+ {
+  "word": "ten",
+  "start": 0.42,
+  "end": 0.73
+ },
+ {
+  "word": "dollars",
+  "start": 0.73,
+  "end": 1.13
+ },
+ {
+  "word": "saved",
+  "start": 1.13,
+  "end": 1.72
+ },
+ {
+  "word": "every",
+  "start": 1.72,
+  "end": 1.98
+ },
+ {
+  "word": "work",
+  "start": 1.98,
+  "end": 2.27
+ },
+ {
+  "word": "day",
+  "start": 2.27,
+  "end": 2.66
+ },
+ {
+  "word": "In",
+  "start": 3.11,
+  "end": 3.22
+ },
+ {
+  "word": "a",
+  "start": 3.22,
+  "end": 3.26
+ },
+ {
+  "word": "year",
+  "start": 3.26,
+  "end": 4.05
+ },
+ {
+  "word": "Two",
+  "start": 4.05,
+  "end": 4.47
+ },
+ {
+  "word": "and",
+  "start": 4.47,
+  "end": 4.56
+ },
+ {
+  "word": "a",
+  "start": 4.56,
+  "end": 4.59
+ },
+ {
+  "word": "half",
+  "start": 4.59,
+  "end": 4.89
+ },
+ {
+  "word": "thousand",
+  "start": 4.89,
+  "end": 5.31
+ },
+ {
+  "word": "dollars",
+  "start": 5.31,
+  "end": 5.96
+ }
+]

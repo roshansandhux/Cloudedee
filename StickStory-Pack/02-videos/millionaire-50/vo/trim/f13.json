@@ -1,0 +1,157 @@
+[
+ {
+  "word": "Day",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "seven",
+  "start": 0.21,
+  "end": 0.76
+ },
+ {
+  "word": "Rich",
+  "start": 1.21,
+  "end": 1.47
+ },
+ {
+  "word": "people",
+  "start": 1.47,
+  "end": 1.81
+ },
+ {
+  "word": "spend",
+  "start": 1.81,
+  "end": 2.19
+ },
+ {
+  "word": "time",
+  "start": 2.19,
+  "end": 2.59
+ },
+ {
+  "word": "with",
+  "start": 2.59,
+  "end": 2.73
+ },
+ {
+  "word": "people",
+  "start": 2.73,
+  "end": 3.07
+ },
+ {
+  "word": "who",
+  "start": 3.07,
+  "end": 3.2
+ },
+ {
+  "word": "make",
+  "start": 3.2,
+  "end": 3.44
+ },
+ {
+  "word": "them",
+  "start": 3.44,
+  "end": 3.65
+ },
+ {
+  "word": "better",
+  "start": 3.65,
+  "end": 4.04
+ },
+ {
+  "word": "So",
+  "start": 4.45,
+  "end": 4.66
+ },
+ {
+  "word": "instead",
+  "start": 4.66,
+  "end": 5.08
+ },
+ {
+  "word": "of",
+  "start": 5.08,
+  "end": 5.17
+ },
+ {
+  "word": "an",
+  "start": 5.17,
+  "end": 5.27
+ },
+ {
+  "word": "eighty",
+  "start": 5.27,
+  "end": 5.6
+ },
+ {
+  "word": "dollar",
+  "start": 5.6,
+  "end": 5.97
+ },
+ {
+  "word": "dinner",
+  "start": 5.97,
+  "end": 6.27
+ },
+ {
+  "word": "out",
+  "start": 6.27,
+  "end": 6.69
+ },
+ {
+  "word": "Jules",
+  "start": 6.69,
+  "end": 7.31
+ },
+ {
+  "word": "and",
+  "start": 7.31,
+  "end": 7.41
+ },
+ {
+  "word": "I",
+  "start": 7.41,
+  "end": 7.76
+ },
+ {
+  "word": "did",
+  "start": 7.76,
+  "end": 7.92
+ },
+ {
+  "word": "a",
+  "start": 7.92,
+  "end": 7.97
+ },
+ {
+  "word": "potluck",
+  "start": 7.97,
+  "end": 8.65
+ },
+ {
+  "word": "My",
+  "start": 9.03,
+  "end": 9.19
+ },
+ {
+  "word": "dish",
+  "start": 9.19,
+  "end": 9.48
+ },
+ {
+  "word": "cost",
+  "start": 9.48,
+  "end": 9.94
+ },
+ {
+  "word": "eight",
+  "start": 9.94,
+  "end": 10.15
+ },
+ {
+  "word": "dollars",
+  "start": 10.15,
+  "end": 10.89
+ }
+]

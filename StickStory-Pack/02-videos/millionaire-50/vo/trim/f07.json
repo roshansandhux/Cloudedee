@@ -1,0 +1,97 @@
+[
+ {
+  "word": "That's",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "seven",
+  "start": 0.27,
+  "end": 0.56
+ },
+ {
+  "word": "hundred",
+  "start": 0.56,
+  "end": 1.0
+ },
+ {
+  "word": "and",
+  "start": 1.0,
+  "end": 1.12
+ },
+ {
+  "word": "sixty-eight",
+  "start": 1.12,
+  "end": 1.7
+ },
+ {
+  "word": "dollars",
+  "start": 1.7,
+  "end": 2.19
+ },
+ {
+  "word": "a",
+  "start": 2.19,
+  "end": 2.24
+ },
+ {
+  "word": "year",
+  "start": 2.24,
+  "end": 2.74
+ },
+ {
+  "word": "Gone",
+  "start": 3.12,
+  "end": 3.61
+ },
+ {
+  "word": "I",
+  "start": 3.82,
+  "end": 3.94
+ },
+ {
+  "word": "canceled",
+  "start": 3.94,
+  "end": 4.44
+ },
+ {
+  "word": "all",
+  "start": 4.44,
+  "end": 4.77
+ },
+ {
+  "word": "of",
+  "start": 4.77,
+  "end": 4.91
+ },
+ {
+  "word": "it",
+  "start": 4.91,
+  "end": 5.02
+ },
+ {
+  "word": "Cost",
+  "start": 5.36,
+  "end": 5.96
+ },
+ {
+  "word": "a",
+  "start": 5.96,
+  "end": 6.04
+ },
+ {
+  "word": "three",
+  "start": 6.04,
+  "end": 6.41
+ },
+ {
+  "word": "dollar",
+  "start": 6.41,
+  "end": 6.77
+ },
+ {
+  "word": "notebook",
+  "start": 6.77,
+  "end": 7.4
+ }
+]

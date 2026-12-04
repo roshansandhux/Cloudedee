@@ -8,3 +8,7 @@
 00-setup/engine/public/paycheck-48h/mix.wav
 StickStory-Pack/00-setup/engine/public/coffee-2190/mix.wav
 99-exports/.chunks_*/
+00-setup/engine/_stills.mjs
+00-setup/engine/public/millionaire-50/mix.wav
+__pycache__/
+02-videos/*/vo/trim/*.wav
