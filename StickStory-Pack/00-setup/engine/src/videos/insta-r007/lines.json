@@ -1,0 +1,68 @@
+{
+"duration": 38.5,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.077,
+"text": "Christmas is not a surprise. Stop acting shocked."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 3.317,
+"t2": 6.271,
+"text": "Every December, people say, where did all my money go?"
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 6.511,
+"t2": 11.324,
+"text": "The fix is called a sinking fund. Save a little every month for a big bill you know is coming."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.564,
+"t2": 15.809,
+"text": "Spend about a thousand dollars on the holidays? That's about eighty three dollars a month."
+},
+{
+"id": "r02",
+"who": "ruth",
+"t": 16.049,
+"t2": 20.767,
+"text": "Car insurance six hundred a year? Fifty a month. I have a jar for everything."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 21.007,
+"t2": 23.341,
+"text": "Grandma, you have a jar labeled jars."
+},
+{
+"id": "r03",
+"who": "ruth",
+"t": 23.581,
+"t2": 25.211,
+"text": "It's for buying more jars, dear."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 25.451,
+"t2": 29.593,
+"text": "Even crazier: the bills don't get smaller. They just stop being emergencies."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 30.333,
+"t2": 35.462,
+"text": "Comment FUND if you're starting one for next December. And check out my channel, the link's in my bio!"
+}
+]
+}

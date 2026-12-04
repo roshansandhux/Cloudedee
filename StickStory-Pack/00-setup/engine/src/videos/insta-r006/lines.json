@@ -1,0 +1,75 @@
+{
+"duration": 41.46,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 2.325,
+"text": "Your raise is secretly making you broke."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 2.565,
+"t2": 5.571,
+"text": "No way, bro. I just got a five thousand dollar raise!"
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.81,
+"t2": 10.444,
+"text": "And then you got a bigger apartment, a nicer car payment, and food delivery every night."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 10.684,
+"t2": 15.134,
+"text": "That's lifestyle creep. Your spending grows as fast as your pay, so you save zero."
+},
+{
+"id": "t02",
+"who": "tyler",
+"t": 15.374,
+"t2": 17.488,
+"text": "Wait. I'm making more and I still have nothing?"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 17.728,
+"t2": 22.459,
+"text": "Try this. Every raise, save half. Five thousand raise? Save twenty five hundred a year."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.699,
+"t2": 27.043,
+"text": "Do that for five years, and that's twelve thousand five hundred dollars, before any interest."
+},
+{
+"id": "t03",
+"who": "tyler",
+"t": 27.283,
+"t2": 29.017,
+"text": "And I still get the other half to spend?"
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 29.257,
+"t2": 32.994,
+"text": "Even crazier: you won't miss it, because you never got used to spending it."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 33.734,
+"t2": 38.42,
+"text": "Comment RAISE if you're saving half yours. And check out my channel, the link's in my bio!"
+}
+]
+}
