@@ -50,6 +50,34 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 - Image posts may use `creator-carousel` (cover hook < 8 words, one idea per slide, last slide = CTA) when a topic needs steps.
 - Reference: Reel r004 "A penny vs a million" (`src/videos/insta-r004`, `02-videos/insta-r004-penny`).
 
+## 1d. PARABLE STYLE for Reels/YouTube-Shorts scripts (owner sample "One chicken explains it", 2026-12-04)
+Why the sample works – copy the STRUCTURE, never the story or wording:
+1. **Hook = a big question everyone has felt + a tiny promised answer** ("Why do the rich get richer…? One chicken explains it.").
+   Universal pain + absurdly simple object = instant curiosity.
+2. **Reset the world** with a thought experiment (everyone starts equal) – makes it fair, removes "lucky/privileged" objections.
+3. **ONE simple object = the money concept** (chicken = an asset). Everyone gets the same one.
+4. **Rule of three choices** = consume it / live off its income / use it to make more of it (poor / middle / rich).
+5. **Short, spoken, present-tense sentences; concrete, sensory, funny callbacks** ("Best dinner in three days. Last dinner, too.").
+6. **The one-line "aha"** that people repeat in comments: "The second group wanted eggs. The third group wanted chickens."
+7. **Time jumps** ("three weeks later… a few months after… over time") show compounding without any maths.
+8. **Twist / role reversal** at the end (the poor now work for the rich, paid in eggs) – circular ending.
+9. **Last line names the lesson** in plain words. No numbers needed; the metaphor carries it. We then add our CTA.
+Rules for us: 45–75 s (≈ 130–200 words) is OK for parable Reels (they also work as YouTube Shorts ≤ 3 min); Finn narrates, the parable
+is acted out by code-drawn characters in a NEW set (village, farm, market…); every real-world claim at the end must be true and simple;
+never present a parable as a prediction or as investment advice ("gold always goes up" etc. is forbidden).
+
+## 0b. OWNER REQUEST for the next build (2026-12-05): GOLD RISE + FED RATE HIKE, parable style (1d)
+- Reel A: "Why gold keeps going up" – a village parable (e.g. the chief keeps making more paper coins, but nobody can print gold;
+  people swap paper for gold when they stop trusting the paper). Real-world close: name the true drivers in one sentence
+  (uncertainty, central banks buying gold, inflation worries, a weaker dollar) – no price predictions.
+- Reel B: "Why the Fed raises rates" – a village parable (too many coins chasing too few apples → prices jump → the elder makes
+  borrowing expensive → people borrow and spend less → prices calm down, but some shops slow down/jobs get harder).
+- Posts: 1 on gold (myth vs fact or "what moves the gold price"), 1 on what a Fed hike changes for you (cards, savings, loans).
+- **Verify current facts first** (WebSearch, standard mode): today's gold price trend and the latest/next Fed decision (date, size).
+  Only use numbers you found from a reliable source (Reuters, AP, Fed, WGC) and name it in the caption; if you can't verify,
+  use no current numbers – the parable works without them. Earlier posts said "the Fed is expected to raise rates on Dec 9" – re-check.
+- Remove this 0b section after the 2026-12-05 build.
+
 ## 2. Reels (×2) – 30–50 s, 1080×1920, StickStory style
 - **Tools (since 2026-12-02):** audio = `python3 02-videos/insta-daily/build_audio.py <video folder> insta-rNNN <music.wav>` (script.py defines `R` and `cues(T, W)`, see insta-r002); shared Reel parts in `src/videos/insta-kit/kit.tsx` (Big, EndCard, usePop, mkTrack); check sheet = `bash 02-videos/insta-daily/sheet.sh InstaRNNN <out.jpg> <sec> <sec> …` (one 0.4-scale preview render, much faster than stills). Dry-run prints "failed" for unpublished items – that is normal.
 - Folder: `02-videos/insta-rNNN-<slug>/` with `script.py` (list `R` of `(id, who, text)`, sources on top, ≤ ~650 chars) and
