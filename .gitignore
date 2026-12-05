@@ -7,3 +7,8 @@ episodes/*/raw/
 public/sfx/
 public/music/
 deliverables/
+# StickStory pack: downloaded models / generated output
+StickStory-Pack/01-assets/tts/*.onnx
+StickStory-Pack/01-assets/tts/*.bin
+StickStory-Pack/99-exports/
+StickStory-Pack/**/__pycache__/
