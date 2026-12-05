@@ -2,8 +2,9 @@
 import type {EpisodeDef} from '../engine/episode';
 import {ep00} from './ep00';
 import {ep01} from './ep01';
+import {sci01} from './sci01';
 
-export const EPISODES: EpisodeDef[] = [ep00, ep01];
+export const EPISODES: EpisodeDef[] = [ep00, ep01, sci01];
 
 export const getEpisode = (id: string) => {
   const ep = EPISODES.find((e) => e.id === id);

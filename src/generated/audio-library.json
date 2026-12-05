@@ -207,6 +207,26 @@
     "crunch": {
       "file": "sfx/crunch.wav",
       "duration": 0.7
+    },
+    "plop": {
+      "file": "sfx/plop.wav",
+      "duration": 0.22
+    },
+    "blub": {
+      "file": "sfx/blub.wav",
+      "duration": 1.3
+    },
+    "hiss": {
+      "file": "sfx/hiss.wav",
+      "duration": 0.9
+    },
+    "tick": {
+      "file": "sfx/tick.wav",
+      "duration": 0.09
+    },
+    "servo": {
+      "file": "sfx/servo.wav",
+      "duration": 0.45
     }
   },
   "music": {
@@ -257,6 +277,10 @@
     "muzak": {
       "file": "music/muzak.wav",
       "duration": 19.2
+    },
+    "science": {
+      "file": "music/science.wav",
+      "duration": 17.778
     }
   }
 }

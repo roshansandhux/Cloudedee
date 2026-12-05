@@ -586,6 +586,43 @@ music.muzak = () => {
   return sequence({bpm: 100, bars: 8}, ev, {reverb: 0.2});
 };
 
+// ---------- sci01 (Why Can a Huge Ship Float?) ----------
+// plop: small object entering water – a falling "bloop" pitch + a short wet click.
+sfx.plop = () => {
+  const x = env(osc(0.22, (t) => 260 + 900 * (1 - Math.exp(-t * 28)) * Math.exp(-t * 6)), (t, l) => Math.sin((Math.PI * t) / l) ** 0.6 * Math.exp(-t * 9));
+  return mix(x, bandpass(env(noiseBuf(0.06), expDecay(70)), 1800, 2), 0, 0.35);
+};
+// blub: a little train of rising bubbles.
+sfx.blub = () => {
+  const x = buf(1.3);
+  for (let t = 0, i = 0; t < 1.1; t += 0.07 + rnd() * 0.11, i++) {
+    const f0 = 500 + rnd() * 700;
+    mix(x, env(osc(0.08, (tt) => f0 * (1 + tt * 9)), (tt, l) => Math.sin((Math.PI * tt) / l)), t, 0.5 * (1 - t / 1.3));
+  }
+  return lowpass(x, 3500);
+};
+// hiss: pneumatic bus door.
+sfx.hiss = () => env(highpass(bandpass(noiseBuf(0.9), (t) => 4200 - 1500 * t, 1.2), 1200), adsr(0.01, 0.15, 0.6, 0.4));
+// tick: countdown tick (woodblock).
+sfx.tick = () => env(mix(osc(0.09, 1700), osc(0.09, 2650), 0, 0.4), expDecay(55));
+// servo: small robot arm whirr.
+sfx.servo = () => env(lowpass(mix(osc(0.45, (t) => 420 + 260 * Math.sin((Math.PI * t) / 0.45), 'saw'), osc(0.45, (t) => 845 + 520 * Math.sin((Math.PI * t) / 0.45), 'square'), 0, 0.2), 2200), adsr(0.04, 0.05, 0.8, 0.08));
+// Bright, light "science" loop: marimba + soft bass + shaker. Major, curious, kid-friendly.
+const marimba = (n, len = 0.5) => env(mix(osc(len, midi(n)), osc(len, midi(n) * 4), 0, 0.12), expDecay(9));
+music.science = () => {
+  const ev = [];
+  const prog = [60, 57, 53, 55, 60, 57, 53, 55];
+  const pat = [0, 7, 12, 7, 16, 12, 7, 12];
+  prog.forEach((r, bar) => {
+    pat.forEach((iv, s) => ev.push([bar * 4 + s * 0.5, () => marimba(r + iv + (bar % 2 && s === 4 ? 2 : 0)), s % 2 ? 0.14 : 0.2]));
+    ev.push([bar * 4, () => env(osc(1.2, midi(r - 24)), adsr(0.01, 0.3, 0.5, 0.3)), 0.4]);
+    ev.push([bar * 4 + 2.5, () => env(osc(0.8, midi(r - 17)), adsr(0.01, 0.2, 0.4, 0.2)), 0.3]);
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5 + 0.25, () => highpass(env(noiseBuf(0.04), expDecay(90)), 6000), 0.05]);
+  });
+  [[0, 79], [1, 81], [2, 84], [8, 77], [9, 79], [10, 81], [16, 79], [17, 76], [18, 72], [24, 74], [25, 76], [26, 79], [28, 72]].forEach(([b, n]) => ev.push([b, () => marimba(n, 0.9), 0.16]));
+  return sequence({bpm: 108, bars: 8}, ev, {reverb: 0.25});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

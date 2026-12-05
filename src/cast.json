@@ -135,5 +135,30 @@
       "hairColor": "#5a4030",
       "head": 90
     }
+  },
+  "rivet": {
+    "name": "Rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "note": "sci01. Small, cheerful, very literal robot on one wheel. Solid metal (sinks!). Custom drawn: src/episodes/sci01/Robot.tsx (not the rig)."
+  },
+  "tess": {
+    "name": "Tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "note": "sci01. Rivet's friend, about 8. Calm, curious, hands-on. Pigtails, orange top, blue overalls.",
+    "look": {
+      "skin": "#a86b45",
+      "body": "#ff8a5c",
+      "legs": "#3f6fb5",
+      "shoes": "#f6c945",
+      "hair": "pigtails",
+      "hairColor": "#2a1a12",
+      "outfit": "overalls",
+      "blush": true,
+      "size": 0.78,
+      "head": 104,
+      "legLength": 0.86
+    }
   }
 }
