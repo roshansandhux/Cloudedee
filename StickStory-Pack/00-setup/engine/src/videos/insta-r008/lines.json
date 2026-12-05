@@ -1,0 +1,103 @@
+{
+"duration": 64.96,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.401,
+"text": "Why does gold keep going up? One little island explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.641,
+"t2": 7.996,
+"text": "On this island, people pay with paper shells. A basket of fish costs ten shells."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.236,
+"t2": 12.873,
+"text": "There's also some gold in a cave. Nobody can make more of it. You can only dig, slowly."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 13.113,
+"t2": 16.248,
+"text": "One year, the chief needs money. So he just prints more shells."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 16.488,
+"t2": 17.601,
+"text": "Free shells! I'm rich!"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 17.841,
+"t2": 21.812,
+"text": "But the fish didn't multiply. Now a basket of fish costs twenty shells."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 22.052,
+"t2": 25.627,
+"text": "The first group spends their shells fast, before prices jump again."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 25.867,
+"t2": 30.192,
+"text": "The second group saves shells in a jar. Every year, the jar buys less fish."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 30.432,
+"t2": 35.229,
+"text": "The third group trades shells for gold. Because the chief can print shells. He can't print gold."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 35.469,
+"t2": 38.184,
+"text": "Paper is a promise, dear. Gold is just gold."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 38.424,
+"t2": 42.787,
+"text": "So when people stop trusting the shells, everyone wants gold, and its price climbs."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 43.027,
+"t2": 50.819,
+"text": "In real life, gold hit a record near five thousand six hundred dollars an ounce this January, as central banks bought gold and people looked for safety."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 51.059,
+"t2": 56.817,
+"text": "But gold pays no interest, and it can fall too. It's not magic. It's just the one thing nobody can print."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 57.557,
+"t2": 61.925,
+"text": "Comment GOLD if you'd pick the cave. And check out my channel, the link's in my bio!"
+}
+]
+}

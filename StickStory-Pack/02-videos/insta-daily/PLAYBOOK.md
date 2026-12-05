@@ -70,18 +70,6 @@ Rules for us: 45–75 s (≈ 130–200 words) is OK for parable Reels (they also
 is acted out by code-drawn characters in a NEW set (village, farm, market…); every real-world claim at the end must be true and simple;
 never present a parable as a prediction or as investment advice ("gold always goes up" etc. is forbidden).
 
-## 0b. OWNER REQUEST for the next build (2026-12-05): GOLD RISE + FED RATE HIKE, parable style (1d)
-- Reel A: "Why gold keeps going up" – a village parable (e.g. the chief keeps making more paper coins, but nobody can print gold;
-  people swap paper for gold when they stop trusting the paper). Real-world close: name the true drivers in one sentence
-  (uncertainty, central banks buying gold, inflation worries, a weaker dollar) – no price predictions.
-- Reel B: "Why the Fed raises rates" – a village parable (too many coins chasing too few apples → prices jump → the elder makes
-  borrowing expensive → people borrow and spend less → prices calm down, but some shops slow down/jobs get harder).
-- Posts: 1 on gold (myth vs fact or "what moves the gold price"), 1 on what a Fed hike changes for you (cards, savings, loans).
-- **Verify current facts first** (WebSearch, standard mode): today's gold price trend and the latest/next Fed decision (date, size).
-  Only use numbers you found from a reliable source (Reuters, AP, Fed, WGC) and name it in the caption; if you can't verify,
-  use no current numbers – the parable works without them. Earlier posts said "the Fed is expected to raise rates on Dec 9" – re-check.
-- Remove this 0b section after the 2026-12-05 build.
-
 ## 2. Reels (×2) – 30–50 s, 1080×1920, StickStory style
 - **Tools (since 2026-12-02):** audio = `python3 02-videos/insta-daily/build_audio.py <video folder> insta-rNNN <music.wav>` (script.py defines `R` and `cues(T, W)`, see insta-r002); shared Reel parts in `src/videos/insta-kit/kit.tsx` (Big, EndCard, usePop, mkTrack); check sheet = `bash 02-videos/insta-daily/sheet.sh InstaRNNN <out.jpg> <sec> <sec> …` (one 0.4-scale preview render, much faster than stills). Dry-run prints "failed" for unpublished items – that is normal.
 - Folder: `02-videos/insta-rNNN-<slug>/` with `script.py` (list `R` of `(id, who, text)`, sources on top, ≤ ~650 chars) and
