@@ -6,6 +6,11 @@ Chorus: *"Tap, tap, what could it be? / Say the sound and sing with me!"*
 
 The sounds in the lyrics (a… b… c…) are the short letter **sounds** (/a/ as in apple, /b/, /k/, /d/, /e/ as in egg), not the letter names.
 
+**Vocal:** one cheerful lead voice (ElevenLabs "Lulu Lollipop") sings every line, word by word on the beat, in sync with the
+karaoke lyrics strip. The letter sounds are sung as "ah… buh… kuh… duh… eh…". "Big A, little A" uses the letter **names**.
+The soft lead melody plays underneath as a sing-along guide. Sound effects (taps, lid pops, rattles, sparkles, dings) sit on the beat.
+Sections marked *Instrumental* have no singing.
+
 ---
 
 ## Complete lyrics
