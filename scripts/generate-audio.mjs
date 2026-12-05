@@ -3,7 +3,7 @@
 // Output: public/sfx/*.wav, public/music/*.wav and src/generated/audio-library.json (durations).
 import fs from 'node:fs';
 import path from 'node:path';
-import {writeWav, SR} from './lib/wav.mjs';
+import {readWav, writeWav, SR} from './lib/wav.mjs';
 
 // ---------- deterministic randomness (same files every run) ----------
 let seed = 1234567;
@@ -656,6 +656,11 @@ sfx.lidOpen = () => mix(env(osc(0.3, (t) => 500 + 900 * t / 0.3, 'tri'), adsr(0.
  */
 music.lunchbox = () => {
   const song = JSON.parse(fs.readFileSync('src/episodes/abc01/song.json', 'utf8'));
+  // Sung vocal (ElevenLabs clips placed word-by-word on the beat by scripts/build-abc01-vocal.mjs).
+  // When it exists the lead melody steps back so the voice carries the words.
+  const VOCAL = 'public/voices/abc01/vocal.wav';
+  const hasVocal = fs.existsSync(VOCAL);
+  const leadGain = hasVocal ? 0.09 : 0.2;
   const bpm = song.bpm;
   const beat = 60 / bpm;
   const k = drumKit();
@@ -739,7 +744,7 @@ music.lunchbox = () => {
         const next = i + 1 < n ? onsets[i + 1] - onsets[i] : 1.5;
         if (kind === 'sound' && /^[a-e][,.…!]*$/i.test(w)) ev.push([at, () => boop(note), 0.3]);
         else if (kind === 'spoken') ev.push([at, () => boop(note), 0.22]);
-        else ev.push([at, (bb) => lead(note, Math.min(1.5, next) * bb * 0.92), 0.2]);
+        else ev.push([at, (bb) => lead(note, Math.min(1.5, next) * bb * 0.92), leadGain]);
         return {w, beat: line.at + onsets[i], wiggle: kind === 'sound' && /^[a-e][,.…!]*$/i.test(w)};
       });
       T.lines.push({at: line.at, span: line.span, kind, text: line.text, words: W});
@@ -752,7 +757,18 @@ music.lunchbox = () => {
   const len = bar0 * 4 * beat;
   const out = buf(len + 2.5);
   for (const [b, make, gain] of ev) mix(out, make(beat), b * beat, gain);
-  return normalize(warm(reverb(out, 0.16, 1.1), 1.2), 0.75);
+  const mixdown = normalize(warm(reverb(out, 0.16, 1.1), 1.2), 0.75);
+  if (!hasVocal) return mixdown;
+  // voice sits ~5 dB above the band (RMS of the parts where she sings), with a touch of room
+  const v = reverb(Float32Array.from(readWav(VOCAL).data), 0.08, 0.6);
+  const rms = (x, gate = 0) => {
+    let s = 0, n = 0;
+    for (const y of x) if (Math.abs(y) > gate) (s += y * y), n++;
+    return Math.sqrt(s / Math.max(1, n));
+  };
+  const g = (1.78 * rms(mixdown)) / rms(v, 0.02);
+  mix(mixdown, v, 0, g);
+  return normalize(mixdown, 0.8);
 };
 
 // ---------- write everything ----------

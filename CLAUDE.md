@@ -142,7 +142,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
   and the word timings `src/generated/abc01-song.json` (karaoke strip + wiggles + sfx all read them). Lyrics/directions doc:
   `episodes/abc01/lyrics-and-directions.md` (regenerate if the song changes).
 - Characters: Lunchbox (wiggles on every letter sound), apple, banana, carrot, donut, egg (all in `abc01/kit.tsx`). Location: preschool lunchroom.
-- Currently instrumental sing-along (lead melody follows every word, lyrics on screen). A sung vocal can be added later.
+- **Voiced (2026-12-05):** Lulu Lollipop (`ocZQ262SsZb9RIxcQBOj`, eleven_v4) sings/chants every lyric. 46 clips (`episodes/abc01/vocal-lines.json`,
+  phonics sounds spelled `ah/buh/kuh/duh/eh`; round sounds reuse the hint clips). ElevenLabs word timestamps in `episodes/abc01/clips.json`;
+  `node scripts/build-abc01-vocal.mjs` drops every word on its karaoke beat → `public/voices/abc01/vocal.wav`; `npm run sfx` mixes it into
+  `music/lunchbox.wav` (lead melody lowered under the voice). If song.json changes: re-run both (new lines need new clips).
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
@@ -154,3 +157,4 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
   headless Chrome under `/opt/pw-browsers` when present (on the owner's computer Remotion downloads its own).
 - Contact sheets need a system `ffmpeg` (the Remotion one has no `tile` filter); skipped gracefully if missing.
 - ElevenLabs plan: Starter, 80,017 credits/month. ep01 used ≈ 11.4k credits (158 lines); ≈ 54.9k left after ep01 (2026-11-24).
+- 2026-12-05: abc01 vocal used ≈ 1.25k → only ≈ 400 credits left until the monthly reset (~Dec 23). Waiting for credits: sci01 voices, ep02 Benny lines.
