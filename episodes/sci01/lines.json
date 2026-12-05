@@ -1,0 +1,488 @@
+[
+  {
+    "id": "r01",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[cheerful, puzzled beeping] Hm. My clay ball sank. Glub, glub, gone.",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "n01",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, gently amazed] That ship out in the harbour weighs as much as about twenty thousand elephants.",
+    "chars": 101,
+    "hasAudio": false
+  },
+  {
+    "id": "r02",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[stunned, voice glitching] Wait. The ship weighs HOW MUCH?",
+    "chars": 58,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, curious] Here is a puzzle. A tiny ball of clay sinks. But a giant, heavy ship floats. How can that be?",
+    "chars": 109,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[inviting, to the kids watching] What do you think? Have a guess before we find out!",
+    "chars": 84,
+    "hasAudio": false
+  },
+  {
+    "id": "r03",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[confident, computing] Analysing. Problem detected: the clay is too heavy.",
+    "chars": 74,
+    "hasAudio": false
+  },
+  {
+    "id": "r04",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[proud] Solution: make it smaller!",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "r05",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[smug, very sure] Smaller ball. Less weight. Float chance: ninety-nine percent.",
+    "chars": 79,
+    "hasAudio": false
+  },
+  {
+    "id": "r06",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[dramatic countdown] Dropping in three... two... one!",
+    "chars": 53,
+    "hasAudio": false
+  },
+  {
+    "id": "r07",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[flat, disappointed] It sank. Again.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "r08",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[determined, fast] Then... even SMALLER!",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "r09",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[deflated, tiny voice] It is the size of a crumb. And it still sank.",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "n04",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, kind] Good try, Rivet! A smaller ball is lighter. But it also takes up less space.",
+    "chars": 89,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[gentle, clear] It is still a solid lump of clay. And clay is heavier than the same amount of water. So a big ball or a tiny ball of clay will always sink.",
+    "chars": 155,
+    "hasAudio": false
+  },
+  {
+    "id": "r10",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[glitchy sigh] Error. Error. Rivet is very confused.",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "t01",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[cheerful] Hi, Rivet! Why does your face say error?",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "r11",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[sad, listing] The clay keeps sinking. Big ball. Small ball. Crumb ball. All sink.",
+    "chars": 82,
+    "hasAudio": false
+  },
+  {
+    "id": "t02",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[thoughtful] Hmm. Can I borrow it? All of the clay. Every crumb.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "t03",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[playful, secret] Let's not make it smaller. Let's make it a different SHAPE.",
+    "chars": 77,
+    "hasAudio": false
+  },
+  {
+    "id": "r12",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[curious] A clay pancake?",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "t04",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[focused, careful] Almost. Now I curl up the edges... all the way around...",
+    "chars": 75,
+    "hasAudio": false
+  },
+  {
+    "id": "t05",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[proud] Ta-da! A little boat. It is hollow in the middle, like a bowl.",
+    "chars": 70,
+    "hasAudio": false
+  },
+  {
+    "id": "r13",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[skeptical, beeping] Same clay. Same weight. My calculations say: it will sink.",
+    "chars": 79,
+    "hasAudio": false
+  },
+  {
+    "id": "t06",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[grinning] Let's find out!",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "n06",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, hushed] Wait! Before Tess lets go, what do YOU think will happen? Will the boat sink, or float?",
+    "chars": 102,
+    "hasAudio": false
+  },
+  {
+    "id": "n07",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[inviting, slow] Make your guess!",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "r14",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[astonished, glitching] It... it FLOATS! Same clay! How?!",
+    "chars": 57,
+    "hasAudio": false
+  },
+  {
+    "id": "t07",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[laughing] Same clay, new shape!",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "r15",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[excited, rapid] Explain! Explain! Rivet needs to know!",
+    "chars": 55,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, playful] Let's take a closer look. Time for Science View!",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[clear, friendly] When something goes into water, it pushes some of the water out of the way. Watch the water go up!",
+    "chars": 116,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[explaining] And the water pushes back. It pushes UP, trying to get its space back.",
+    "chars": 83,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[explaining, slower] The more water something pushes aside, the harder the water pushes up.",
+    "chars": 91,
+    "hasAudio": false
+  },
+  {
+    "id": "n12",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[slow, clear] The clay ball is small and solid. It only pushes aside a little bit of water. So the push up is weaker than the clay's weight, and down it goes.",
+    "chars": 158,
+    "hasAudio": false
+  },
+  {
+    "id": "n13",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[brighter] Now the boat. It is the same clay, so it weighs the same. But it is wide and hollow, full of air, so it pushes aside LOTS more water.",
+    "chars": 144,
+    "hasAudio": false
+  },
+  {
+    "id": "n14",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, satisfied] It settles into the water until the water it pushed aside weighs as much as the boat. Then the push up matches the weight, and it floats!",
+    "chars": 155,
+    "hasAudio": false
+  },
+  {
+    "id": "n15",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[amazed] A giant ship works the same way. Its steel hull is huge and hollow and full of air, so it pushes aside an enormous amount of water. Enough to hold up twenty thousand elephants!",
+    "chars": 185,
+    "hasAudio": false
+  },
+  {
+    "id": "r16",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[delighted realisation] So it is not about how heavy you are. It is about how much water you push away!",
+    "chars": 103,
+    "hasAudio": false
+  },
+  {
+    "id": "t08",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[happy] Exactly!",
+    "chars": 16,
+    "hasAudio": false
+  },
+  {
+    "id": "t09",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[playful] Now let's give our boat some passengers!",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "r17",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[eager] Passenger one: a rubber duck!",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "r18",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[excited] Passenger two: a dinosaur!",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "t10",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[noticing, pointing] Look! Every passenger makes the boat sit a little lower in the water.",
+    "chars": 90,
+    "hasAudio": false
+  },
+  {
+    "id": "n16",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[gentle] More weight means the boat has to push aside more water to stay up. So it sinks a little deeper.",
+    "chars": 105,
+    "hasAudio": false
+  },
+  {
+    "id": "r19",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[determined, careful] Passenger three: a very small astronaut.",
+    "chars": 62,
+    "hasAudio": false
+  },
+  {
+    "id": "n17",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[hushed, inviting] Look how close the water is to the top of the sides now. What will happen if the boat sits so low that water spills over the edge? Have a think!",
+    "chars": 163,
+    "hasAudio": false
+  },
+  {
+    "id": "r20",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[confident, oblivious] One more! Passenger four: a shiny marble.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "t11",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[giggling] Glug, glug! The water got in!",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "n18",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, clear] Once water pours in, the boat is not full of air anymore. It fills up with water and sinks. That is why real ships are careful about how much they carry.",
+    "chars": 167,
+    "hasAudio": false
+  },
+  {
+    "id": "r21",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[satisfied, then pleased] Science complete. The duck is fine. Ducks float.",
+    "chars": 74,
+    "hasAudio": false
+  },
+  {
+    "id": "t12",
+    "who": "tess",
+    "voice": "Lulu Lollipop - Sweet & Bubbly Girl",
+    "voice_id": "ocZQ262SsZb9RIxcQBOj",
+    "text": "[cheerful, pointing] Hey Rivet, want to ride the big ferry across the harbour?",
+    "chars": 78,
+    "hasAudio": false
+  },
+  {
+    "id": "r22",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[nervous beeping] Tess. I am made of solid metal. I am not hollow.",
+    "chars": 66,
+    "hasAudio": false
+  },
+  {
+    "id": "r23",
+    "who": "rivet",
+    "voice": "Android X.Y.Z - supercharged and robotic",
+    "voice_id": "nPijfmaNgvm5OSN4xM8H",
+    "text": "[very decisive] I will take the bus.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "n19",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, outro] Same clay, different shape! Try it at home with a bowl of water. How many passengers can YOUR boat carry?",
+    "chars": 119,
+    "hasAudio": false
+  }
+]
