@@ -31,6 +31,8 @@ Claude is writer, director, animator, editor and sound designer.
 | `crumb` | Dr. Ingrid Crumb – baker-scientist, owns Mama Mozza's | lab coat, white bun, glasses, red scarf | Ilona – Calm & Confident | `SDm2FQORi7Hju7z9CyTa` |
 | `mother` | The Mother – sentient sourdough starter (villain ep01) | giant dough blob, many eyes (`TheMother` in ep01/kit) | Valko – Slow and dark | `90npM2sASZ9XVsdUuUF0` |
 | `anchor` | Chip Hartley – Channel 6 news anchor | navy suit, red tie | Robert – American standard broadcaster | `tNIuvXGG5RnGdTbvfnPR` |
+| `rivet` | Rivet – small literal robot (sci01) | one wheel, teal body, screen face, telescopic claw arm; custom drawn in `sci01/Robot.tsx` | Android X.Y.Z – supercharged and robotic | `nPijfmaNgvm5OSN4xM8H` |
+| `tess` | Tess (~8) – Rivet's calm, hands-on friend (sci01) | pigtails, orange top, blue overalls, size 0.78 | Lulu Lollipop – Sweet & Bubbly Girl | `ocZQ262SsZb9RIxcQBOj` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -125,6 +127,22 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Running jokes: "eleven minutes", spreadsheets when Milo panics, gaming logic that works in real life (crouching, kiting, dodge roll).
 - Locations used (don't repeat as-is): night apartment w/ TV, day apartment, kitchen/fridge, destroyed city (day/sunset/night/dawn),
   Mega Saver supermarket, back room, rooftop at sunset, Mama Mozza's exterior + interior, secret lab.
+
+### sci01 – "Why Can a Huge Ship Float?" 🚢 (kids' science special, ≈5:45 with caption timing)
+- Standalone spin-off format: Rivet (robot) + Tess (friend), Oliver narrates and asks the kids watching questions, with real pauses.
+- Story: clay ball sinks next to the cargo ship *Mega Maru* ("The ship weighs HOW MUCH?" ≈ 20,000 elephants); Rivet makes the ball smaller,
+  then crumb-sized – still sinks; Tess flattens the same clay into a boat (guess pause, 3-2-1); it floats; Science View blueprint cutaway
+  (displacement, push up vs weight, ball vs boat, ship hull full of air); toy passengers duck → dinosaur → astronaut → marble = spill & sink
+  (the duck floats up); ending: Rivet in a tiny life jacket takes bus 42 "DRY LAND".
+- Locations: harbour pier workbench with glass tank (day), blueprint Science View, harbour street + ferry (sunset).
+- **Voices not generated yet** (credits ran low: ~2.9k left on 2026-12-05, needs ≈4.2k). Renders with bubbles/captions until then.
+
+### abc01 – "What's in My Alphabet Lunchbox? | A to E Phonics Song" (preschool, 4:58)
+- Beat-locked song (100 BPM). Lyrics + structure live in `src/episodes/abc01/song.json`; `npm run sfx` builds `music/lunchbox.wav`
+  and the word timings `src/generated/abc01-song.json` (karaoke strip + wiggles + sfx all read them). Lyrics/directions doc:
+  `episodes/abc01/lyrics-and-directions.md` (regenerate if the song changes).
+- Characters: Lunchbox (wiggles on every letter sound), apple, banana, carrot, donut, egg (all in `abc01/kit.tsx`). Location: preschool lunchroom.
+- Currently instrumental sing-along (lead melody follows every word, lyrics on screen). A sung vocal can be added later.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
