@@ -1,0 +1,299 @@
+[
+  {
+    "id": "n01",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, wry] Last week, these three saved the city from evil sourdough. This week, they face something much scarier.",
+    "chars": 115,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[dry] A job.",
+    "chars": 12,
+    "hasAudio": false
+  },
+  {
+    "id": "c01",
+    "who": "crumb",
+    "voice": "Ilona - Calm & Confident",
+    "voice_id": "SDm2FQORi7Hju7z9CyTa",
+    "text": "[calm, firm] Rules. Pizza in the oven. Money in the box. And absolutely NO sourdough.",
+    "chars": 85,
+    "hasAudio": false
+  },
+  {
+    "id": "d01",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[smug] Relax, Doc. We're professionals now.",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "b01",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[cheerful] I'm the taste tester. Very important job. I'll start now.",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "c02",
+    "who": "crumb",
+    "voice": "Ilona - Calm & Confident",
+    "voice_id": "SDm2FQORi7Hju7z9CyTa",
+    "text": "[dry] The pizzas are for customers, Benny. See you at sunrise.",
+    "chars": 62,
+    "hasAudio": false
+  },
+  {
+    "id": "d02",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[proud] One large pepperoni. Perfection. Cooling on the counter.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "d03",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[slowly] Benny. Where's the pizza?",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "b02",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[offended, mouth full] Why do you always look at me?! ...Okay, this one's a different pizza.",
+    "chars": 92,
+    "hasAudio": false
+  },
+  {
+    "id": "m01",
+    "who": "milo",
+    "voice": "Timmy - Anxious Nerd",
+    "voice_id": "mrQhZWGbb2k9qWJb5qeA",
+    "text": "[panicking, fast] Guys! Pizzas made: nine. Pizzas sold: two. Pizzas vanished: three!",
+    "chars": 84,
+    "hasAudio": false
+  },
+  {
+    "id": "d04",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[sarcastic] And the other four?",
+    "chars": 31,
+    "hasAudio": false
+  },
+  {
+    "id": "b03",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[guilty, quiet] ...Those are explained.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "m02",
+    "who": "milo",
+    "voice": "Timmy - Anxious Nerd",
+    "voice_id": "mrQhZWGbb2k9qWJb5qeA",
+    "text": "[whispering, scared] What if the Mother had a baby? A little... starter-starter?",
+    "chars": 80,
+    "hasAudio": false
+  },
+  {
+    "id": "b04",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[spooked] Whoa. My green ear is tingling. Something is out there.",
+    "chars": 65,
+    "hasAudio": false
+  },
+  {
+    "id": "d05",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[determined] Then we set a trap. Gaming rule one: bait the boss.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[hushed] Eleven thirty. The trap is set.",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "m03",
+    "who": "milo",
+    "voice": "Timmy - Anxious Nerd",
+    "voice_id": "mrQhZWGbb2k9qWJb5qeA",
+    "text": "[whispering] Why am I in a box?",
+    "chars": 31,
+    "hasAudio": false
+  },
+  {
+    "id": "d06",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[whispering] Stealth games, Milo. Nobody ever checks the box.",
+    "chars": 61,
+    "hasAudio": false
+  },
+  {
+    "id": "b05",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[terrified whisper] It has glowing eyes. And a MASK!",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "m04",
+    "who": "milo",
+    "voice": "Timmy - Anxious Nerd",
+    "voice_id": "mrQhZWGbb2k9qWJb5qeA",
+    "text": "[relieved, then confused] It's... a raccoon?",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "b06",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[translating, serious] He says: 'Finders keepers.'",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "d07",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[stunned] You speak raccoon now?",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "b07",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[shrugging] The ear speaks raccoon. I just read the subtitles.",
+    "chars": 62,
+    "hasAudio": false
+  },
+  {
+    "id": "d08",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[heroic shout] Dodge roll!",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "m05",
+    "who": "milo",
+    "voice": "Timmy - Anxious Nerd",
+    "voice_id": "mrQhZWGbb2k9qWJb5qeA",
+    "text": "[deadpan] You rolled into the lake.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "d09",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[spitting water] It worked in the game.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "b08",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[gentle] Hey, little buddy. Extreme Flamin' Cheese Puffs. Trade you.",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "b09",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[proud] He says they're perfect. And he's sorry. Mostly.",
+    "chars": 56,
+    "hasAudio": false
+  },
+  {
+    "id": "c03",
+    "who": "crumb",
+    "voice": "Ilona - Calm & Confident",
+    "voice_id": "SDm2FQORi7Hju7z9CyTa",
+    "text": "[calm, raising eyebrow] One wet employee. And a raccoon... in a hat?",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "b10",
+    "who": "benny",
+    "voice": "Quibble - Silly & Wacky",
+    "voice_id": "Pc8v3DjQV7T6YEsmz5IE",
+    "text": "[proud] Meet Bandit. Our new delivery driver. He knows every shortcut in town.",
+    "chars": 78,
+    "hasAudio": false
+  },
+  {
+    "id": "c04",
+    "who": "crumb",
+    "voice": "Ilona - Calm & Confident",
+    "voice_id": "SDm2FQORi7Hju7z9CyTa",
+    "text": "[sighs, small smile] Fine. He gets paid in crusts.",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "d10",
+    "who": "dex",
+    "voice": "Zane - Dynamic and Expressive",
+    "voice_id": "GSvNDZsT0i8NKI79rH7K",
+    "text": "[dripping, defeated] Can I at least get a towel?",
+    "chars": 48,
+    "hasAudio": false
+  },
+  {
+    "id": "n04",
+    "who": "narrator",
+    "voice": "Oliver - Warm British Narrator",
+    "voice_id": "lo1O1Dz1Tu4FWVEPaxuT",
+    "text": "[warm, wry] Bandit delivered forty pizzas that week. He ate eleven. Benny says that is fair.",
+    "chars": 92,
+    "hasAudio": false
+  }
+]

@@ -228,6 +228,14 @@
       "file": "sfx/servo.wav",
       "duration": 0.45
     },
+    "chitter": {
+      "file": "sfx/chitter.wav",
+      "duration": 0.7
+    },
+    "rustle": {
+      "file": "sfx/rustle.wav",
+      "duration": 0.9
+    },
     "tap": {
       "file": "sfx/tap.wav",
       "duration": 0.08

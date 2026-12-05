@@ -623,6 +623,23 @@ music.science = () => {
   return sequence({bpm: 108, bars: 8}, ev, {reverb: 0.25});
 };
 
+// ---------- ep02 (The Night Shift) ----------
+// chitter: raccoon chatter – a quick run of tiny, wobbly, high chirps.
+sfx.chitter = () => {
+  const x = buf(0.7);
+  for (let i = 0, t = 0; i < 7; i++, t += 0.07 + rnd() * 0.04) {
+    const f0 = 1500 + rnd() * 900;
+    mix(x, env(osc(0.06, (tt) => f0 * (1 + 0.5 * Math.sin(TAU * 40 * tt)) * (1 - tt * 3), 'tri'), (tt, l) => Math.sin((Math.PI * tt) / l)), t, 0.5);
+  }
+  return lowpass(x, 5000);
+};
+// rustle: leaves/bushes moving.
+sfx.rustle = () => {
+  const x = buf(0.9);
+  for (let t = 0; t < 0.8; t += 0.03 + rnd() * 0.05) mix(x, bandpass(env(noiseBuf(0.08), expDecay(30)), 2500 + rnd() * 3000, 1.5), t, 0.3 + rnd() * 0.4);
+  return x;
+};
+
 // ---------- abc01 (What's in My Alphabet Lunchbox?) ----------
 sfx.tap = () => mix(env(osc(0.08, (t) => 900 * Math.exp(-t * 40) + 500, 'tri'), expDecay(60)), bandpass(env(noiseBuf(0.04), expDecay(120)), 2500, 2), 0, 0.5);
 sfx.rattle = () => {
