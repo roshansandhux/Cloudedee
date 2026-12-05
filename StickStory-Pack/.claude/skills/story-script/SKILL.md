@@ -15,3 +15,10 @@ description: Stages 1-6 of the Stick Story pack - trending categories, topics, r
 - `script_spoken.txt`: spell numbers/currencies/years/acronyms the way they are read (NVIDIA "en-vidia", HBM "H-B-M").
 - Material list: ask only for photos of real people (1-2 front-facing each), required logos, and the voiceover (unless you voice it).
   Everything else you draw. Offer optional AI background prompts per location for extra richness.
+
+# Long-video opening (owner rule, Dec 2026)
+- The first 30 s must hook: open on the shock (one big verified number), then escalate in short beats
+  ("Not in a year. Not in a month. In a single day."), then a twist that reframes the story, then "Let me explain."
+- No slow intro, no channel logo/ident, no "subscribe" before value. The subscribe ask goes only at the end.
+- Every number in the hook must be verified and sourced on screen (research.md), like the rest of the script.
+- Picture every hook beat: number slam, chart drop, crowd/money visual, twist card. Cut every 2-4 s.
