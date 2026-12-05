@@ -1,0 +1,2307 @@
+{
+ "bpm": 100,
+ "sections": [
+  {
+   "id": "intro",
+   "type": "intro",
+   "startBeat": 0,
+   "bars": 8,
+   "lines": []
+  },
+  {
+   "id": "verse",
+   "type": "verse",
+   "startBeat": 32,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Hop, hop, hopping on the table,",
+     "words": [
+      {
+       "w": "Hop,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "hop,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "hopping",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "on",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "table,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "here comes Lunchbox, ready and able!",
+     "words": [
+      {
+       "w": "here",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "comes",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "Lunchbox,",
+       "beat": 10.5,
+       "wiggle": false
+      },
+      {
+       "w": "ready",
+       "beat": 11.5,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 12.5,
+       "wiggle": false
+      },
+      {
+       "w": "able!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sung",
+     "text": "When it hears its letter sound,",
+     "words": [
+      {
+       "w": "When",
+       "beat": 16,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 17,
+       "wiggle": false
+      },
+      {
+       "w": "hears",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "its",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "letter",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "sound,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "it wiggles, wiggles all around!",
+     "words": [
+      {
+       "w": "it",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "wiggles,",
+       "beat": 25.5,
+       "wiggle": false
+      },
+      {
+       "w": "wiggles",
+       "beat": 27,
+       "wiggle": false
+      },
+      {
+       "w": "all",
+       "beat": 28,
+       "wiggle": false
+      },
+      {
+       "w": "around!",
+       "beat": 29.5,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-chorus",
+   "type": "chorus",
+   "startBeat": 64,
+   "bars": 4,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Tap, tap, what could it be?",
+     "words": [
+      {
+       "w": "Tap,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "tap,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "what",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "could",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "be?",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "Say the sound and sing with me!",
+     "words": [
+      {
+       "w": "Say",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "sound",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "sing",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "me!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-hint",
+   "type": "hint",
+   "startBeat": 80,
+   "bars": 2,
+   "lines": [
+    {
+     "at": 0,
+     "span": 3,
+     "kind": "sound",
+     "text": "a… a… a…",
+     "words": [
+      {
+       "w": "a…",
+       "beat": 0,
+       "wiggle": true
+      },
+      {
+       "w": "a…",
+       "beat": 1,
+       "wiggle": true
+      },
+      {
+       "w": "a…",
+       "beat": 2,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 4,
+     "span": 1,
+     "kind": "spoken",
+     "text": "Guess!",
+     "words": [
+      {
+       "w": "Guess!",
+       "beat": 4,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-reveal",
+   "type": "reveal",
+   "startBeat": 88,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Big A, little a, look and see,",
+     "words": [
+      {
+       "w": "Big",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "A,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "little",
+       "beat": 2,
+       "wiggle": false
+      },
+      {
+       "w": "a,",
+       "beat": 3,
+       "wiggle": false
+      },
+      {
+       "w": "look",
+       "beat": 4,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 5,
+       "wiggle": false
+      },
+      {
+       "w": "see,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "an apple, an apple, as red as can be!",
+     "words": [
+      {
+       "w": "an",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "apple,",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "an",
+       "beat": 9.5,
+       "wiggle": false
+      },
+      {
+       "w": "apple,",
+       "beat": 10.5,
+       "wiggle": false
+      },
+      {
+       "w": "as",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "red",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "as",
+       "beat": 12.5,
+       "wiggle": false
+      },
+      {
+       "w": "can",
+       "beat": 13.5,
+       "wiggle": false
+      },
+      {
+       "w": "be!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sound",
+     "text": "a, a, apple, crunchy and sweet,",
+     "words": [
+      {
+       "w": "a,",
+       "beat": 16,
+       "wiggle": true
+      },
+      {
+       "w": "a,",
+       "beat": 17,
+       "wiggle": true
+      },
+      {
+       "w": "apple,",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "crunchy",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "sweet,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "A is for apple, a yummy treat!",
+     "words": [
+      {
+       "w": "A",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "is",
+       "beat": 25,
+       "wiggle": false
+      },
+      {
+       "w": "for",
+       "beat": 26,
+       "wiggle": false
+      },
+      {
+       "w": "apple,",
+       "beat": 27,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 28,
+       "wiggle": false
+      },
+      {
+       "w": "yummy",
+       "beat": 29,
+       "wiggle": false
+      },
+      {
+       "w": "treat!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-tag",
+   "type": "tag",
+   "startBeat": 120,
+   "bars": 2,
+   "lines": []
+  },
+  {
+   "id": "b-chorus",
+   "type": "chorus",
+   "startBeat": 128,
+   "bars": 4,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Tap, tap, what could it be?",
+     "words": [
+      {
+       "w": "Tap,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "tap,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "what",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "could",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "be?",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "Say the sound and sing with me!",
+     "words": [
+      {
+       "w": "Say",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "sound",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "sing",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "me!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-hint",
+   "type": "hint",
+   "startBeat": 144,
+   "bars": 2,
+   "lines": [
+    {
+     "at": 0,
+     "span": 3,
+     "kind": "sound",
+     "text": "b… b… b…",
+     "words": [
+      {
+       "w": "b…",
+       "beat": 0,
+       "wiggle": true
+      },
+      {
+       "w": "b…",
+       "beat": 1,
+       "wiggle": true
+      },
+      {
+       "w": "b…",
+       "beat": 2,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 4,
+     "span": 1,
+     "kind": "spoken",
+     "text": "Guess!",
+     "words": [
+      {
+       "w": "Guess!",
+       "beat": 4,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-reveal",
+   "type": "reveal",
+   "startBeat": 152,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Big B, little b, what's in the bunch?",
+     "words": [
+      {
+       "w": "Big",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "B,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "little",
+       "beat": 2,
+       "wiggle": false
+      },
+      {
+       "w": "b,",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "what's",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "in",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 5.5,
+       "wiggle": false
+      },
+      {
+       "w": "bunch?",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "a banana, a banana, a bendy lunch!",
+     "words": [
+      {
+       "w": "a",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "banana,",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "banana,",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "bendy",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "lunch!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sound",
+     "text": "b, b, banana, yellow and bright,",
+     "words": [
+      {
+       "w": "b,",
+       "beat": 16,
+       "wiggle": true
+      },
+      {
+       "w": "b,",
+       "beat": 17,
+       "wiggle": true
+      },
+      {
+       "w": "banana,",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "yellow",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "bright,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "B is for banana, take a big bite!",
+     "words": [
+      {
+       "w": "B",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "is",
+       "beat": 25,
+       "wiggle": false
+      },
+      {
+       "w": "for",
+       "beat": 26,
+       "wiggle": false
+      },
+      {
+       "w": "banana,",
+       "beat": 26.5,
+       "wiggle": false
+      },
+      {
+       "w": "take",
+       "beat": 27.5,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 28.5,
+       "wiggle": false
+      },
+      {
+       "w": "big",
+       "beat": 29.5,
+       "wiggle": false
+      },
+      {
+       "w": "bite!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-tag",
+   "type": "tag",
+   "startBeat": 184,
+   "bars": 2,
+   "lines": []
+  },
+  {
+   "id": "c-chorus",
+   "type": "chorus",
+   "startBeat": 192,
+   "bars": 4,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Tap, tap, what could it be?",
+     "words": [
+      {
+       "w": "Tap,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "tap,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "what",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "could",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "be?",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "Say the sound and sing with me!",
+     "words": [
+      {
+       "w": "Say",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "sound",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "sing",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "me!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-hint",
+   "type": "hint",
+   "startBeat": 208,
+   "bars": 2,
+   "lines": [
+    {
+     "at": 0,
+     "span": 3,
+     "kind": "sound",
+     "text": "c… c… c…",
+     "words": [
+      {
+       "w": "c…",
+       "beat": 0,
+       "wiggle": true
+      },
+      {
+       "w": "c…",
+       "beat": 1,
+       "wiggle": true
+      },
+      {
+       "w": "c…",
+       "beat": 2,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 4,
+     "span": 1,
+     "kind": "spoken",
+     "text": "Guess!",
+     "words": [
+      {
+       "w": "Guess!",
+       "beat": 4,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-reveal",
+   "type": "reveal",
+   "startBeat": 216,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Big C, little c, crunchy and long,",
+     "words": [
+      {
+       "w": "Big",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "C,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "little",
+       "beat": 2,
+       "wiggle": false
+      },
+      {
+       "w": "c,",
+       "beat": 3,
+       "wiggle": false
+      },
+      {
+       "w": "crunchy",
+       "beat": 4,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 5,
+       "wiggle": false
+      },
+      {
+       "w": "long,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "a carrot, a carrot, orange and strong!",
+     "words": [
+      {
+       "w": "a",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "carrot,",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "carrot,",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "orange",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "strong!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sound",
+     "text": "c, c, carrot, crunch, crunch, crunch,",
+     "words": [
+      {
+       "w": "c,",
+       "beat": 16,
+       "wiggle": true
+      },
+      {
+       "w": "c,",
+       "beat": 17,
+       "wiggle": true
+      },
+      {
+       "w": "carrot,",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "crunch,",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "crunch,",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "crunch,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "C is for carrot, a crunchy lunch!",
+     "words": [
+      {
+       "w": "C",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "is",
+       "beat": 25,
+       "wiggle": false
+      },
+      {
+       "w": "for",
+       "beat": 26,
+       "wiggle": false
+      },
+      {
+       "w": "carrot,",
+       "beat": 27,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 28,
+       "wiggle": false
+      },
+      {
+       "w": "crunchy",
+       "beat": 29,
+       "wiggle": false
+      },
+      {
+       "w": "lunch!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-tag",
+   "type": "tag",
+   "startBeat": 248,
+   "bars": 2,
+   "lines": []
+  },
+  {
+   "id": "d-chorus",
+   "type": "chorus",
+   "startBeat": 256,
+   "bars": 4,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Tap, tap, what could it be?",
+     "words": [
+      {
+       "w": "Tap,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "tap,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "what",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "could",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "be?",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "Say the sound and sing with me!",
+     "words": [
+      {
+       "w": "Say",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "sound",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "sing",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "me!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-hint",
+   "type": "hint",
+   "startBeat": 272,
+   "bars": 2,
+   "lines": [
+    {
+     "at": 0,
+     "span": 3,
+     "kind": "sound",
+     "text": "d… d… d…",
+     "words": [
+      {
+       "w": "d…",
+       "beat": 0,
+       "wiggle": true
+      },
+      {
+       "w": "d…",
+       "beat": 1,
+       "wiggle": true
+      },
+      {
+       "w": "d…",
+       "beat": 2,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 4,
+     "span": 1,
+     "kind": "spoken",
+     "text": "Guess!",
+     "words": [
+      {
+       "w": "Guess!",
+       "beat": 4,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-reveal",
+   "type": "reveal",
+   "startBeat": 280,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Big D, little d, round with a hole,",
+     "words": [
+      {
+       "w": "Big",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "D,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "little",
+       "beat": 2,
+       "wiggle": false
+      },
+      {
+       "w": "d,",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "round",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 5.5,
+       "wiggle": false
+      },
+      {
+       "w": "hole,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "a donut, a donut, ready to roll!",
+     "words": [
+      {
+       "w": "a",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "donut,",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "donut,",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "ready",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "to",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "roll!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sound",
+     "text": "d, d, donut, sprinkles on top,",
+     "words": [
+      {
+       "w": "d,",
+       "beat": 16,
+       "wiggle": true
+      },
+      {
+       "w": "d,",
+       "beat": 17,
+       "wiggle": true
+      },
+      {
+       "w": "donut,",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "sprinkles",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "on",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "top,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "D is for donut, hop, hop, hop!",
+     "words": [
+      {
+       "w": "D",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "is",
+       "beat": 25,
+       "wiggle": false
+      },
+      {
+       "w": "for",
+       "beat": 26,
+       "wiggle": false
+      },
+      {
+       "w": "donut,",
+       "beat": 27,
+       "wiggle": false
+      },
+      {
+       "w": "hop,",
+       "beat": 28,
+       "wiggle": false
+      },
+      {
+       "w": "hop,",
+       "beat": 29,
+       "wiggle": false
+      },
+      {
+       "w": "hop!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-tag",
+   "type": "tag",
+   "startBeat": 312,
+   "bars": 2,
+   "lines": []
+  },
+  {
+   "id": "e-chorus",
+   "type": "chorus",
+   "startBeat": 320,
+   "bars": 4,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Tap, tap, what could it be?",
+     "words": [
+      {
+       "w": "Tap,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "tap,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "what",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "could",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "be?",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "Say the sound and sing with me!",
+     "words": [
+      {
+       "w": "Say",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "sound",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "sing",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "me!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e-hint",
+   "type": "hint",
+   "startBeat": 336,
+   "bars": 2,
+   "lines": [
+    {
+     "at": 0,
+     "span": 3,
+     "kind": "sound",
+     "text": "e… e… e…",
+     "words": [
+      {
+       "w": "e…",
+       "beat": 0,
+       "wiggle": true
+      },
+      {
+       "w": "e…",
+       "beat": 1,
+       "wiggle": true
+      },
+      {
+       "w": "e…",
+       "beat": 2,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 4,
+     "span": 1,
+     "kind": "spoken",
+     "text": "Guess!",
+     "words": [
+      {
+       "w": "Guess!",
+       "beat": 4,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e-reveal",
+   "type": "reveal",
+   "startBeat": 344,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Big E, little e, smooth as a shell,",
+     "words": [
+      {
+       "w": "Big",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "E,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "little",
+       "beat": 2,
+       "wiggle": false
+      },
+      {
+       "w": "e,",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "smooth",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "as",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 5.5,
+       "wiggle": false
+      },
+      {
+       "w": "shell,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "an egg, an egg, it wobbles so well!",
+     "words": [
+      {
+       "w": "an",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "egg,",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "an",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "egg,",
+       "beat": 10.5,
+       "wiggle": false
+      },
+      {
+       "w": "it",
+       "beat": 11.5,
+       "wiggle": false
+      },
+      {
+       "w": "wobbles",
+       "beat": 12.5,
+       "wiggle": false
+      },
+      {
+       "w": "so",
+       "beat": 13.5,
+       "wiggle": false
+      },
+      {
+       "w": "well!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sound",
+     "text": "e, e, egg, wibble and spin,",
+     "words": [
+      {
+       "w": "e,",
+       "beat": 16,
+       "wiggle": true
+      },
+      {
+       "w": "e,",
+       "beat": 17,
+       "wiggle": true
+      },
+      {
+       "w": "egg,",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "wibble",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "spin,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "E is for egg, let the dance begin!",
+     "words": [
+      {
+       "w": "E",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "is",
+       "beat": 25,
+       "wiggle": false
+      },
+      {
+       "w": "for",
+       "beat": 26,
+       "wiggle": false
+      },
+      {
+       "w": "egg,",
+       "beat": 26.5,
+       "wiggle": false
+      },
+      {
+       "w": "let",
+       "beat": 27.5,
+       "wiggle": false
+      },
+      {
+       "w": "the",
+       "beat": 28.5,
+       "wiggle": false
+      },
+      {
+       "w": "dance",
+       "beat": 29.5,
+       "wiggle": false
+      },
+      {
+       "w": "begin!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e-tag",
+   "type": "tag",
+   "startBeat": 376,
+   "bars": 2,
+   "lines": []
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "startBeat": 384,
+   "bars": 8,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Apple, banana, dance in a row,",
+     "words": [
+      {
+       "w": "Apple,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "banana,",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "dance",
+       "beat": 2.5,
+       "wiggle": false
+      },
+      {
+       "w": "in",
+       "beat": 3.5,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 4.5,
+       "wiggle": false
+      },
+      {
+       "w": "row,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "carrot and donut, go, go, go!",
+     "words": [
+      {
+       "w": "carrot",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "donut,",
+       "beat": 10.5,
+       "wiggle": false
+      },
+      {
+       "w": "go,",
+       "beat": 11.5,
+       "wiggle": false
+      },
+      {
+       "w": "go,",
+       "beat": 12.5,
+       "wiggle": false
+      },
+      {
+       "w": "go!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 7,
+     "kind": "sung",
+     "text": "Egg comes wobbling, one, two, three,",
+     "words": [
+      {
+       "w": "Egg",
+       "beat": 16,
+       "wiggle": false
+      },
+      {
+       "w": "comes",
+       "beat": 17,
+       "wiggle": false
+      },
+      {
+       "w": "wobbling,",
+       "beat": 18.5,
+       "wiggle": false
+      },
+      {
+       "w": "one,",
+       "beat": 19.5,
+       "wiggle": false
+      },
+      {
+       "w": "two,",
+       "beat": 20.5,
+       "wiggle": false
+      },
+      {
+       "w": "three,",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 7,
+     "kind": "sung",
+     "text": "A, B, C, D, E, with me!",
+     "words": [
+      {
+       "w": "A,",
+       "beat": 24,
+       "wiggle": false
+      },
+      {
+       "w": "B,",
+       "beat": 25,
+       "wiggle": false
+      },
+      {
+       "w": "C,",
+       "beat": 26,
+       "wiggle": false
+      },
+      {
+       "w": "D,",
+       "beat": 27,
+       "wiggle": false
+      },
+      {
+       "w": "E,",
+       "beat": 28,
+       "wiggle": false
+      },
+      {
+       "w": "with",
+       "beat": 29,
+       "wiggle": false
+      },
+      {
+       "w": "me!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "round-intro",
+   "type": "roundIntro",
+   "startBeat": 416,
+   "bars": 4,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Now it's your turn, listen and play,",
+     "words": [
+      {
+       "w": "Now",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "it's",
+       "beat": 1,
+       "wiggle": false
+      },
+      {
+       "w": "your",
+       "beat": 2,
+       "wiggle": false
+      },
+      {
+       "w": "turn,",
+       "beat": 3,
+       "wiggle": false
+      },
+      {
+       "w": "listen",
+       "beat": 4,
+       "wiggle": false
+      },
+      {
+       "w": "and",
+       "beat": 5,
+       "wiggle": false
+      },
+      {
+       "w": "play,",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "match each sound to a food today!",
+     "words": [
+      {
+       "w": "match",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "each",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "sound",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "to",
+       "beat": 11,
+       "wiggle": false
+      },
+      {
+       "w": "a",
+       "beat": 12,
+       "wiggle": false
+      },
+      {
+       "w": "food",
+       "beat": 13,
+       "wiggle": false
+      },
+      {
+       "w": "today!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "round",
+   "type": "round",
+   "startBeat": 432,
+   "bars": 10,
+   "lines": [
+    {
+     "at": 0,
+     "span": 2,
+     "kind": "sound",
+     "text": "d… d…",
+     "words": [
+      {
+       "w": "d…",
+       "beat": 0,
+       "wiggle": true
+      },
+      {
+       "w": "d…",
+       "beat": 1,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 6,
+     "span": 1,
+     "kind": "sung",
+     "text": "donut!",
+     "words": [
+      {
+       "w": "donut!",
+       "beat": 6,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 2,
+     "kind": "sound",
+     "text": "a… a…",
+     "words": [
+      {
+       "w": "a…",
+       "beat": 8,
+       "wiggle": true
+      },
+      {
+       "w": "a…",
+       "beat": 9,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 14,
+     "span": 1,
+     "kind": "sung",
+     "text": "apple!",
+     "words": [
+      {
+       "w": "apple!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 2,
+     "kind": "sound",
+     "text": "e… e…",
+     "words": [
+      {
+       "w": "e…",
+       "beat": 16,
+       "wiggle": true
+      },
+      {
+       "w": "e…",
+       "beat": 17,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 22,
+     "span": 1,
+     "kind": "sung",
+     "text": "egg!",
+     "words": [
+      {
+       "w": "egg!",
+       "beat": 22,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 24,
+     "span": 2,
+     "kind": "sound",
+     "text": "b… b…",
+     "words": [
+      {
+       "w": "b…",
+       "beat": 24,
+       "wiggle": true
+      },
+      {
+       "w": "b…",
+       "beat": 25,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 30,
+     "span": 1,
+     "kind": "sung",
+     "text": "banana!",
+     "words": [
+      {
+       "w": "banana!",
+       "beat": 30,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 32,
+     "span": 2,
+     "kind": "sound",
+     "text": "c… c…",
+     "words": [
+      {
+       "w": "c…",
+       "beat": 32,
+       "wiggle": true
+      },
+      {
+       "w": "c…",
+       "beat": 33,
+       "wiggle": true
+      }
+     ]
+    },
+    {
+     "at": 38,
+     "span": 1,
+     "kind": "sung",
+     "text": "carrot!",
+     "words": [
+      {
+       "w": "carrot!",
+       "beat": 38,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "startBeat": 472,
+   "bars": 6,
+   "lines": [
+    {
+     "at": 0,
+     "span": 7,
+     "kind": "sung",
+     "text": "Tap, tap, lunch is done,",
+     "words": [
+      {
+       "w": "Tap,",
+       "beat": 0,
+       "wiggle": false
+      },
+      {
+       "w": "tap,",
+       "beat": 1.5,
+       "wiggle": false
+      },
+      {
+       "w": "lunch",
+       "beat": 3,
+       "wiggle": false
+      },
+      {
+       "w": "is",
+       "beat": 4,
+       "wiggle": false
+      },
+      {
+       "w": "done,",
+       "beat": 5.5,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 8,
+     "span": 7,
+     "kind": "sung",
+     "text": "A, B, C, D, E, that was fun!",
+     "words": [
+      {
+       "w": "A,",
+       "beat": 8,
+       "wiggle": false
+      },
+      {
+       "w": "B,",
+       "beat": 9,
+       "wiggle": false
+      },
+      {
+       "w": "C,",
+       "beat": 10,
+       "wiggle": false
+      },
+      {
+       "w": "D,",
+       "beat": 10.5,
+       "wiggle": false
+      },
+      {
+       "w": "E,",
+       "beat": 11.5,
+       "wiggle": false
+      },
+      {
+       "w": "that",
+       "beat": 12.5,
+       "wiggle": false
+      },
+      {
+       "w": "was",
+       "beat": 13.5,
+       "wiggle": false
+      },
+      {
+       "w": "fun!",
+       "beat": 14,
+       "wiggle": false
+      }
+     ]
+    },
+    {
+     "at": 16,
+     "span": 3,
+     "kind": "spoken",
+     "text": "Bye-bye!",
+     "words": [
+      {
+       "w": "Bye-bye!",
+       "beat": 16,
+       "wiggle": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "totalBeats": 496
+}

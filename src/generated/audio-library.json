@@ -227,6 +227,18 @@
     "servo": {
       "file": "sfx/servo.wav",
       "duration": 0.45
+    },
+    "tap": {
+      "file": "sfx/tap.wav",
+      "duration": 0.08
+    },
+    "rattle": {
+      "file": "sfx/rattle.wav",
+      "duration": 0.5
+    },
+    "lidOpen": {
+      "file": "sfx/lidOpen.wav",
+      "duration": 0.3
     }
   },
   "music": {
@@ -281,6 +293,10 @@
     "science": {
       "file": "music/science.wav",
       "duration": 17.778
+    },
+    "lunchbox": {
+      "file": "music/lunchbox.wav",
+      "duration": 301.42
     }
   }
 }

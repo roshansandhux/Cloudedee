@@ -623,6 +623,121 @@ music.science = () => {
   return sequence({bpm: 108, bars: 8}, ev, {reverb: 0.25});
 };
 
+// ---------- abc01 (What's in My Alphabet Lunchbox?) ----------
+sfx.tap = () => mix(env(osc(0.08, (t) => 900 * Math.exp(-t * 40) + 500, 'tri'), expDecay(60)), bandpass(env(noiseBuf(0.04), expDecay(120)), 2500, 2), 0, 0.5);
+sfx.rattle = () => {
+  const x = buf(0.5);
+  for (let t = 0; t < 0.42; t += 0.035 + rnd() * 0.02) mix(x, bandpass(env(noiseBuf(0.03), expDecay(110)), 1800 + rnd() * 1800, 3), t, 0.7 - t);
+  return x;
+};
+sfx.lidOpen = () => mix(env(osc(0.3, (t) => 500 + 900 * t / 0.3, 'tri'), adsr(0.01, 0.05, 0.6, 0.1)), sfx.click(), 0, 0.6);
+
+/**
+ * The full A–E phonics song (not a loop). Structure, lyrics and timing come from src/episodes/abc01/song.json.
+ * The lead melody follows the words of every lyric line (one note per word), so it works as a sing-along
+ * guide even before a vocal is added. Also writes src/generated/abc01-song.json (word timings for karaoke).
+ */
+music.lunchbox = () => {
+  const song = JSON.parse(fs.readFileSync('src/episodes/abc01/song.json', 'utf8'));
+  const bpm = song.bpm;
+  const beat = 60 / bpm;
+  const k = drumKit();
+  const TUNES = {
+    v1: [60, 64, 67, 67, 69, 67, 64, 64], v2: [62, 65, 69, 69, 67, 65, 64, 62], v3: [64, 67, 72, 72, 71, 69, 67, 67], v4: [69, 67, 64, 62, 64, 62, 60, 60],
+    c1: [67, 67, 76, 74, 72, 74], c2: [72, 72, 69, 67, 69, 72, 72],
+    d1: [72, 69, 72, 69, 67, 69, 72], d2: [74, 72, 74, 72, 69, 72, 74], d3: [60, 62, 64, 65, 67, 72, 72],
+    s: [79, 79, 79], q: [84], r: [76],
+  };
+  const ROOTS = [48, 53, 55, 48]; // C F G C
+  const ev = [];
+  const timing = {bpm, sections: []};
+  let bar0 = 0;
+  const lead = (n, len) => lowpass(env(mix(osc(len, (t) => midi(n) * (1 + 0.005 * Math.sin(TAU * 5.5 * t) * Math.min(1, t * 4)), 'tri'), osc(len, midi(n), 'square'), 0, 0.12), adsr(0.015, 0.12, 0.65, 0.12)), 3200);
+  const boop = (n) => env(mix(osc(0.6, midi(n)), osc(0.6, midi(n) * 4), 0, 0.15), expDecay(7));
+  const block = () => env(mix(osc(0.07, 1500), osc(0.07, 2400), 0, 0.4), expDecay(60));
+  const uke = (root, b) => [0, 4, 7].forEach((iv, j) => ev.push([b + j * 0.02, () => pluck(midi(root + 12 + iv), 0.5, 0.6), 0.1]));
+  const band = (bar, root, o = {}) => {
+    const b = bar * 4;
+    ev.push([b, () => env(osc(0.5, midi(root - 12), 'tri'), adsr(0.01, 0.1, 0.7, 0.1)), 0.42]);
+    ev.push([b + 2, () => env(osc(0.5, midi(root - 5), 'tri'), adsr(0.01, 0.1, 0.7, 0.1)), 0.36]);
+    [0.5, 1.5, 2.5, 3.5].forEach((x) => uke(root, b + x));
+    if (o.drums !== false) {
+      (o.four ? [0, 1, 2, 3] : [0, 2]).forEach((x) => ev.push([b + x, k.kick, 0.5]));
+      [1, 3].forEach((x) => ev.push([b + x, k.snare, o.four ? 0.34 : 0.24]));
+      for (let x = 0; x < 8; x++) ev.push([b + x * 0.5 + 0.25, k.shaker, 0.08]);
+    }
+  };
+  for (const sec of song.sections) {
+    const T = {id: sec.id, type: sec.type, startBeat: bar0 * 4, bars: sec.bars, lines: []};
+    for (let i = 0; i < sec.bars; i++) {
+      const bar = bar0 + i;
+      const root = ROOTS[i % 4];
+      const t = sec.type;
+      if (t === 'intro') {
+        if (i < 4) {
+          uke(root, bar * 4 + 0.5);
+          uke(root, bar * 4 + 2.5);
+          for (let x = 0; x < 4; x++) ev.push([bar * 4 + x, k.shaker, 0.1]);
+        } else band(bar, root);
+      } else if (t === 'hint') {
+        if (i === 0) ev.push([bar * 4, (bb) => env(osc(bb * 4, midi(48), 'tri'), adsr(0.2, 0.3, 0.6, 0.6)), 0.25]);
+        else [0, 1, 2, 3].forEach((x) => ev.push([bar * 4 + x, block, x % 2 ? 0.22 : 0.3]));
+      } else if (t === 'tag') {
+        band(bar, root, {drums: i === 0});
+        if (i === 1) for (let x = 0; x < 8; x++) ev.push([bar * 4 + x * 0.5, k.snare, 0.12 + x * 0.03]);
+      } else if (t === 'round') {
+        const j = i % 2;
+        if (j === 0) {
+          ev.push([bar * 4, (bb) => env(osc(bb * 8, midi(48), 'tri'), adsr(0.2, 0.3, 0.6, 0.6)), 0.2]);
+          [2, 3].forEach((x) => ev.push([bar * 4 + x, block, 0.26]));
+        } else {
+          [0, 1].forEach((x) => ev.push([bar * 4 + x, block, 0.26]));
+          [72, 76, 79, 84].forEach((n, q) => ev.push([bar * 4 + 2 + q * 0.12, () => boop(n), 0.16]));
+          uke(48, bar * 4 + 2);
+          ev.push([bar * 4 + 2, k.kick, 0.5]);
+        }
+      } else if (t === 'outro' && i >= 4) {
+        if (i === 4) {
+          [48, 52, 55, 60, 64, 67, 72].forEach((n, q) => ev.push([bar * 4 + q * 0.1, () => pluck(midi(n + 12), 2.5, 0.5, 0.999), 0.12]));
+          ev.push([bar * 4, (bb) => env(osc(bb * 6, midi(36), 'tri'), adsr(0.01, 0.4, 0.6, 1.5)), 0.45]);
+          ev.push([bar * 4, k.kick, 0.6]);
+        }
+      } else band(bar, root, {four: t === 'dance'});
+    }
+    for (const line of sec.lines ?? []) {
+      const words = line.text.split(/\s+/).filter(Boolean);
+      const n = words.length;
+      let prev = -1;
+      const onsets = words.map((w, i) => {
+        let p = n === 1 ? 0 : Math.round(((i * line.span) / n) * 2) / 2;
+        if (p <= prev) p = prev + 0.5;
+        prev = p;
+        return p;
+      });
+      const tune = TUNES[line.tune] ?? TUNES.v1;
+      const kind = line.kind ?? 'sung';
+      const W = words.map((w, i) => {
+        const note = tune[Math.min(tune.length - 1, Math.floor((i * tune.length) / n))];
+        const at = bar0 * 4 + line.at + onsets[i];
+        const next = i + 1 < n ? onsets[i + 1] - onsets[i] : 1.5;
+        if (kind === 'sound' && /^[a-e][,.…!]*$/i.test(w)) ev.push([at, () => boop(note), 0.3]);
+        else if (kind === 'spoken') ev.push([at, () => boop(note), 0.22]);
+        else ev.push([at, (bb) => lead(note, Math.min(1.5, next) * bb * 0.92), 0.2]);
+        return {w, beat: line.at + onsets[i], wiggle: kind === 'sound' && /^[a-e][,.…!]*$/i.test(w)};
+      });
+      T.lines.push({at: line.at, span: line.span, kind, text: line.text, words: W});
+    }
+    timing.sections.push(T);
+    bar0 += sec.bars;
+  }
+  timing.totalBeats = bar0 * 4;
+  fs.writeFileSync('src/generated/abc01-song.json', JSON.stringify(timing, null, 1));
+  const len = bar0 * 4 * beat;
+  const out = buf(len + 2.5);
+  for (const [b, make, gain] of ev) mix(out, make(beat), b * beat, gain);
+  return normalize(warm(reverb(out, 0.16, 1.1), 1.2), 0.75);
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

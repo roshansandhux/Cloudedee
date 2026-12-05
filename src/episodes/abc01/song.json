@@ -1,0 +1,123 @@
+{
+  "title": "What's in My Alphabet Lunchbox?",
+  "bpm": 100,
+  "beatsPerBar": 4,
+  "note": "Source of truth for abc01. Lines: `at` = beat offset inside the section, `span` = beats the words are spread over, `kind`: sung | sound (a letter sound – the lunchbox wiggles on every word) | spoken. `tune` picks a melody contour in scripts/generate-audio.mjs (music.lunchbox).",
+  "sections": [
+    {"id": "intro", "type": "intro", "bars": 8, "title": "Hop, hop! (intro)"},
+    {"id": "verse", "type": "verse", "bars": 8, "title": "Meet Lunchbox", "lines": [
+      {"at": 0, "span": 7, "tune": "v1", "text": "Hop, hop, hopping on the table,"},
+      {"at": 8, "span": 7, "tune": "v2", "text": "here comes Lunchbox, ready and able!"},
+      {"at": 16, "span": 7, "tune": "v3", "text": "When it hears its letter sound,"},
+      {"at": 24, "span": 7, "tune": "v4", "text": "it wiggles, wiggles all around!"}
+    ]},
+
+    {"id": "a-chorus", "type": "chorus", "bars": 4, "letter": "a", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Tap, tap, what could it be?"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "Say the sound and sing with me!"}
+    ]},
+    {"id": "a-hint", "type": "hint", "bars": 2, "letter": "a", "lines": [
+      {"at": 0, "span": 3, "tune": "s", "kind": "sound", "text": "a… a… a…"},
+      {"at": 4, "span": 1, "tune": "q", "kind": "spoken", "text": "Guess!"}
+    ]},
+    {"id": "a-reveal", "type": "reveal", "bars": 8, "letter": "a", "food": "apple", "title": "A is for apple", "lines": [
+      {"at": 0, "span": 7, "tune": "v1", "text": "Big A, little a, look and see,"},
+      {"at": 8, "span": 7, "tune": "v2", "text": "an apple, an apple, as red as can be!"},
+      {"at": 16, "span": 7, "tune": "v3", "kind": "sound", "text": "a, a, apple, crunchy and sweet,"},
+      {"at": 24, "span": 7, "tune": "v4", "text": "A is for apple, a yummy treat!"}
+    ]},
+    {"id": "a-tag", "type": "tag", "bars": 2, "letter": "a"},
+
+    {"id": "b-chorus", "type": "chorus", "bars": 4, "letter": "b", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Tap, tap, what could it be?"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "Say the sound and sing with me!"}
+    ]},
+    {"id": "b-hint", "type": "hint", "bars": 2, "letter": "b", "lines": [
+      {"at": 0, "span": 3, "tune": "s", "kind": "sound", "text": "b… b… b…"},
+      {"at": 4, "span": 1, "tune": "q", "kind": "spoken", "text": "Guess!"}
+    ]},
+    {"id": "b-reveal", "type": "reveal", "bars": 8, "letter": "b", "food": "banana", "title": "B is for banana", "lines": [
+      {"at": 0, "span": 7, "tune": "v1", "text": "Big B, little b, what's in the bunch?"},
+      {"at": 8, "span": 7, "tune": "v2", "text": "a banana, a banana, a bendy lunch!"},
+      {"at": 16, "span": 7, "tune": "v3", "kind": "sound", "text": "b, b, banana, yellow and bright,"},
+      {"at": 24, "span": 7, "tune": "v4", "text": "B is for banana, take a big bite!"}
+    ]},
+    {"id": "b-tag", "type": "tag", "bars": 2, "letter": "b"},
+
+    {"id": "c-chorus", "type": "chorus", "bars": 4, "letter": "c", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Tap, tap, what could it be?"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "Say the sound and sing with me!"}
+    ]},
+    {"id": "c-hint", "type": "hint", "bars": 2, "letter": "c", "lines": [
+      {"at": 0, "span": 3, "tune": "s", "kind": "sound", "text": "c… c… c…"},
+      {"at": 4, "span": 1, "tune": "q", "kind": "spoken", "text": "Guess!"}
+    ]},
+    {"id": "c-reveal", "type": "reveal", "bars": 8, "letter": "c", "food": "carrot", "title": "C is for carrot", "lines": [
+      {"at": 0, "span": 7, "tune": "v1", "text": "Big C, little c, crunchy and long,"},
+      {"at": 8, "span": 7, "tune": "v2", "text": "a carrot, a carrot, orange and strong!"},
+      {"at": 16, "span": 7, "tune": "v3", "kind": "sound", "text": "c, c, carrot, crunch, crunch, crunch,"},
+      {"at": 24, "span": 7, "tune": "v4", "text": "C is for carrot, a crunchy lunch!"}
+    ]},
+    {"id": "c-tag", "type": "tag", "bars": 2, "letter": "c"},
+
+    {"id": "d-chorus", "type": "chorus", "bars": 4, "letter": "d", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Tap, tap, what could it be?"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "Say the sound and sing with me!"}
+    ]},
+    {"id": "d-hint", "type": "hint", "bars": 2, "letter": "d", "lines": [
+      {"at": 0, "span": 3, "tune": "s", "kind": "sound", "text": "d… d… d…"},
+      {"at": 4, "span": 1, "tune": "q", "kind": "spoken", "text": "Guess!"}
+    ]},
+    {"id": "d-reveal", "type": "reveal", "bars": 8, "letter": "d", "food": "donut", "title": "D is for donut", "lines": [
+      {"at": 0, "span": 7, "tune": "v1", "text": "Big D, little d, round with a hole,"},
+      {"at": 8, "span": 7, "tune": "v2", "text": "a donut, a donut, ready to roll!"},
+      {"at": 16, "span": 7, "tune": "v3", "kind": "sound", "text": "d, d, donut, sprinkles on top,"},
+      {"at": 24, "span": 7, "tune": "v4", "text": "D is for donut, hop, hop, hop!"}
+    ]},
+    {"id": "d-tag", "type": "tag", "bars": 2, "letter": "d"},
+
+    {"id": "e-chorus", "type": "chorus", "bars": 4, "letter": "e", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Tap, tap, what could it be?"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "Say the sound and sing with me!"}
+    ]},
+    {"id": "e-hint", "type": "hint", "bars": 2, "letter": "e", "lines": [
+      {"at": 0, "span": 3, "tune": "s", "kind": "sound", "text": "e… e… e…"},
+      {"at": 4, "span": 1, "tune": "q", "kind": "spoken", "text": "Guess!"}
+    ]},
+    {"id": "e-reveal", "type": "reveal", "bars": 8, "letter": "e", "food": "egg", "title": "E is for egg", "lines": [
+      {"at": 0, "span": 7, "tune": "v1", "text": "Big E, little e, smooth as a shell,"},
+      {"at": 8, "span": 7, "tune": "v2", "text": "an egg, an egg, it wobbles so well!"},
+      {"at": 16, "span": 7, "tune": "v3", "kind": "sound", "text": "e, e, egg, wibble and spin,"},
+      {"at": 24, "span": 7, "tune": "v4", "text": "E is for egg, let the dance begin!"}
+    ]},
+    {"id": "e-tag", "type": "tag", "bars": 2, "letter": "e"},
+
+    {"id": "dance", "type": "dance", "bars": 8, "title": "Food dance!", "lines": [
+      {"at": 0, "span": 7, "tune": "d1", "text": "Apple, banana, dance in a row,"},
+      {"at": 8, "span": 7, "tune": "d2", "text": "carrot and donut, go, go, go!"},
+      {"at": 16, "span": 7, "tune": "d1", "text": "Egg comes wobbling, one, two, three,"},
+      {"at": 24, "span": 7, "tune": "d3", "text": "A, B, C, D, E, with me!"}
+    ]},
+    {"id": "round-intro", "type": "roundIntro", "bars": 4, "title": "Match the sound!", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Now it's your turn, listen and play,"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "match each sound to a food today!"}
+    ]},
+    {"id": "round", "type": "round", "bars": 10, "order": ["d", "a", "e", "b", "c"], "lines": [
+      {"at": 0, "span": 2, "tune": "s", "kind": "sound", "text": "d… d…"},
+      {"at": 6, "span": 1, "tune": "r", "text": "donut!"},
+      {"at": 8, "span": 2, "tune": "s", "kind": "sound", "text": "a… a…"},
+      {"at": 14, "span": 1, "tune": "r", "text": "apple!"},
+      {"at": 16, "span": 2, "tune": "s", "kind": "sound", "text": "e… e…"},
+      {"at": 22, "span": 1, "tune": "r", "text": "egg!"},
+      {"at": 24, "span": 2, "tune": "s", "kind": "sound", "text": "b… b…"},
+      {"at": 30, "span": 1, "tune": "r", "text": "banana!"},
+      {"at": 32, "span": 2, "tune": "s", "kind": "sound", "text": "c… c…"},
+      {"at": 38, "span": 1, "tune": "r", "text": "carrot!"}
+    ]},
+    {"id": "outro", "type": "outro", "bars": 6, "title": "Lunch is done!", "lines": [
+      {"at": 0, "span": 7, "tune": "c1", "text": "Tap, tap, lunch is done,"},
+      {"at": 8, "span": 7, "tune": "c2", "text": "A, B, C, D, E, that was fun!"},
+      {"at": 16, "span": 3, "tune": "r", "kind": "spoken", "text": "Bye-bye!"}
+    ]}
+  ]
+}
