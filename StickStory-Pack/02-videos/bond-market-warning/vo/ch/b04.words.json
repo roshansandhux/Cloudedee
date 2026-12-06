@@ -1,0 +1,692 @@
+[
+ {
+  "word": "So",
+  "start": 0.26,
+  "end": 0.42
+ },
+ {
+  "word": "why",
+  "start": 0.42,
+  "end": 0.72
+ },
+ {
+  "word": "are",
+  "start": 0.72,
+  "end": 0.83
+ },
+ {
+  "word": "long-term",
+  "start": 0.83,
+  "end": 1.56
+ },
+ {
+  "word": "yields",
+  "start": 1.56,
+  "end": 1.9
+ },
+ {
+  "word": "so",
+  "start": 1.9,
+  "end": 2.08
+ },
+ {
+  "word": "high",
+  "start": 2.08,
+  "end": 2.53
+ },
+ {
+  "word": "Think",
+  "start": 2.86,
+  "end": 3.06
+ },
+ {
+  "word": "of",
+  "start": 3.06,
+  "end": 3.15
+ },
+ {
+  "word": "three",
+  "start": 3.15,
+  "end": 3.47
+ },
+ {
+  "word": "suspects",
+  "start": 3.47,
+  "end": 4.21
+ },
+ {
+  "word": "Suspect",
+  "start": 4.64,
+  "end": 5.13
+ },
+ {
+  "word": "one",
+  "start": 5.13,
+  "end": 5.56
+ },
+ {
+  "word": "Inflation",
+  "start": 5.88,
+  "end": 6.69
+ },
+ {
+  "word": "U.S",
+  "start": 6.92,
+  "end": 7.92
+ },
+ {
+  "word": "prices",
+  "start": 8.22,
+  "end": 8.74
+ },
+ {
+  "word": "are",
+  "start": 8.74,
+  "end": 8.84
+ },
+ {
+  "word": "still",
+  "start": 8.84,
+  "end": 9.17
+ },
+ {
+  "word": "rising",
+  "start": 9.17,
+  "end": 9.71
+ },
+ {
+  "word": "around",
+  "start": 9.71,
+  "end": 10.0
+ },
+ {
+  "word": "three",
+  "start": 10.0,
+  "end": 10.31
+ },
+ {
+  "word": "point",
+  "start": 10.31,
+  "end": 10.73
+ },
+ {
+  "word": "eight",
+  "start": 10.73,
+  "end": 10.93
+ },
+ {
+  "word": "percent",
+  "start": 10.93,
+  "end": 11.3
+ },
+ {
+  "word": "a",
+  "start": 11.3,
+  "end": 11.34
+ },
+ {
+  "word": "year",
+  "start": 11.34,
+  "end": 11.87
+ },
+ {
+  "word": "Energy",
+  "start": 12.2,
+  "end": 12.57
+ },
+ {
+  "word": "shocks",
+  "start": 12.57,
+  "end": 13.03
+ },
+ {
+  "word": "keep",
+  "start": 13.03,
+  "end": 13.32
+ },
+ {
+  "word": "pushing",
+  "start": 13.32,
+  "end": 13.73
+ },
+ {
+  "word": "it",
+  "start": 13.73,
+  "end": 13.85
+ },
+ {
+  "word": "up",
+  "start": 13.85,
+  "end": 14.15
+ },
+ {
+  "word": "If",
+  "start": 14.55,
+  "end": 14.68
+ },
+ {
+  "word": "your",
+  "start": 14.68,
+  "end": 14.82
+ },
+ {
+  "word": "money",
+  "start": 14.82,
+  "end": 15.25
+ },
+ {
+  "word": "loses",
+  "start": 15.25,
+  "end": 15.8
+ },
+ {
+  "word": "value",
+  "start": 15.8,
+  "end": 16.3
+ },
+ {
+  "word": "every",
+  "start": 16.3,
+  "end": 16.59
+ },
+ {
+  "word": "year",
+  "start": 16.59,
+  "end": 17.01
+ },
+ {
+  "word": "you",
+  "start": 17.39,
+  "end": 17.51
+ },
+ {
+  "word": "demand",
+  "start": 17.51,
+  "end": 17.9
+ },
+ {
+  "word": "more",
+  "start": 17.9,
+  "end": 18.18
+ },
+ {
+  "word": "interest",
+  "start": 18.18,
+  "end": 18.69
+ },
+ {
+  "word": "to",
+  "start": 18.69,
+  "end": 18.77
+ },
+ {
+  "word": "lend",
+  "start": 18.77,
+  "end": 19.1
+ },
+ {
+  "word": "it",
+  "start": 19.1,
+  "end": 19.25
+ },
+ {
+  "word": "Suspect",
+  "start": 19.68,
+  "end": 20.2
+ },
+ {
+  "word": "two",
+  "start": 20.2,
+  "end": 20.74
+ },
+ {
+  "word": "The",
+  "start": 21.06,
+  "end": 21.13
+ },
+ {
+  "word": "Fed",
+  "start": 21.13,
+  "end": 21.98
+ },
+ {
+  "word": "It's",
+  "start": 21.98,
+  "end": 22.13
+ },
+ {
+  "word": "expected",
+  "start": 22.13,
+  "end": 22.69
+ },
+ {
+  "word": "to",
+  "start": 22.69,
+  "end": 22.76
+ },
+ {
+  "word": "raise",
+  "start": 22.76,
+  "end": 23.18
+ },
+ {
+  "word": "rates",
+  "start": 23.18,
+  "end": 23.52
+ },
+ {
+  "word": "again",
+  "start": 23.52,
+  "end": 23.84
+ },
+ {
+  "word": "on",
+  "start": 23.84,
+  "end": 24.02
+ },
+ {
+  "word": "December",
+  "start": 24.02,
+  "end": 24.42
+ },
+ {
+  "word": "ninth",
+  "start": 24.42,
+  "end": 24.99
+ },
+ {
+  "word": "Higher",
+  "start": 25.37,
+  "end": 25.69
+ },
+ {
+  "word": "short-term",
+  "start": 25.69,
+  "end": 26.29
+ },
+ {
+  "word": "rates",
+  "start": 26.29,
+  "end": 26.57
+ },
+ {
+  "word": "pull",
+  "start": 26.57,
+  "end": 26.84
+ },
+ {
+  "word": "longer",
+  "start": 26.84,
+  "end": 27.21
+ },
+ {
+  "word": "rates",
+  "start": 27.21,
+  "end": 27.56
+ },
+ {
+  "word": "up",
+  "start": 27.56,
+  "end": 27.72
+ },
+ {
+  "word": "too",
+  "start": 27.72,
+  "end": 28.12
+ },
+ {
+  "word": "Suspect",
+  "start": 28.56,
+  "end": 29.05
+ },
+ {
+  "word": "three",
+  "start": 29.05,
+  "end": 29.59
+ },
+ {
+  "word": "Debt",
+  "start": 29.87,
+  "end": 30.21
+ },
+ {
+  "word": "The",
+  "start": 30.58,
+  "end": 30.7
+ },
+ {
+  "word": "U.S",
+  "start": 30.7,
+  "end": 31.45
+ },
+ {
+  "word": "is",
+  "start": 31.67,
+  "end": 31.84
+ },
+ {
+  "word": "running",
+  "start": 31.84,
+  "end": 32.15
+ },
+ {
+  "word": "a",
+  "start": 32.15,
+  "end": 32.21
+ },
+ {
+  "word": "deficit",
+  "start": 32.21,
+  "end": 32.8
+ },
+ {
+  "word": "of",
+  "start": 32.8,
+  "end": 32.89
+ },
+ {
+  "word": "almost",
+  "start": 32.89,
+  "end": 33.29
+ },
+ {
+  "word": "two",
+  "start": 33.29,
+  "end": 33.53
+ },
+ {
+  "word": "trillion",
+  "start": 33.53,
+  "end": 34.02
+ },
+ {
+  "word": "dollars",
+  "start": 34.02,
+  "end": 34.49
+ },
+ {
+  "word": "a",
+  "start": 34.49,
+  "end": 34.54
+ },
+ {
+  "word": "year",
+  "start": 34.54,
+  "end": 35.04
+ },
+ {
+  "word": "That's",
+  "start": 35.39,
+  "end": 35.59
+ },
+ {
+  "word": "a",
+  "start": 35.59,
+  "end": 35.63
+ },
+ {
+  "word": "lot",
+  "start": 35.63,
+  "end": 35.86
+ },
+ {
+  "word": "of",
+  "start": 35.86,
+  "end": 35.97
+ },
+ {
+  "word": "new",
+  "start": 35.97,
+  "end": 36.21
+ },
+ {
+  "word": "bonds",
+  "start": 36.21,
+  "end": 36.7
+ },
+ {
+  "word": "to",
+  "start": 36.7,
+  "end": 36.79
+ },
+ {
+  "word": "sell",
+  "start": 36.79,
+  "end": 37.28
+ },
+ {
+  "word": "And",
+  "start": 37.68,
+  "end": 37.86
+ },
+ {
+  "word": "buyers",
+  "start": 37.86,
+  "end": 38.37
+ },
+ {
+  "word": "want",
+  "start": 38.37,
+  "end": 38.59
+ },
+ {
+  "word": "a",
+  "start": 38.59,
+  "end": 38.64
+ },
+ {
+  "word": "bigger",
+  "start": 38.64,
+  "end": 39.04
+ },
+ {
+  "word": "reward",
+  "start": 39.04,
+  "end": 39.57
+ },
+ {
+  "word": "to",
+  "start": 39.57,
+  "end": 39.67
+ },
+ {
+  "word": "take",
+  "start": 39.67,
+  "end": 40.01
+ },
+ {
+  "word": "them",
+  "start": 40.01,
+  "end": 40.28
+ },
+ {
+  "word": "Economists",
+  "start": 40.68,
+  "end": 41.37
+ },
+ {
+  "word": "call",
+  "start": 41.37,
+  "end": 41.69
+ },
+ {
+  "word": "that",
+  "start": 41.69,
+  "end": 41.93
+ },
+ {
+  "word": "extra",
+  "start": 41.93,
+  "end": 42.48
+ },
+ {
+  "word": "reward",
+  "start": 42.48,
+  "end": 43.01
+ },
+ {
+  "word": "the",
+  "start": 43.01,
+  "end": 43.08
+ },
+ {
+  "word": "term",
+  "start": 43.08,
+  "end": 43.42
+ },
+ {
+  "word": "premium",
+  "start": 43.42,
+  "end": 43.98
+ },
+ {
+  "word": "One",
+  "start": 44.54,
+  "end": 44.74
+ },
+ {
+  "word": "New",
+  "start": 44.74,
+  "end": 44.97
+ },
+ {
+  "word": "York",
+  "start": 44.97,
+  "end": 45.27
+ },
+ {
+  "word": "Fed",
+  "start": 45.27,
+  "end": 45.54
+ },
+ {
+  "word": "estimate",
+  "start": 45.54,
+  "end": 46.05
+ },
+ {
+  "word": "put",
+  "start": 46.05,
+  "end": 46.27
+ },
+ {
+  "word": "it",
+  "start": 46.27,
+  "end": 46.55
+ },
+ {
+  "word": "at",
+  "start": 46.55,
+  "end": 46.68
+ },
+ {
+  "word": "its",
+  "start": 46.68,
+  "end": 46.83
+ },
+ {
+  "word": "highest",
+  "start": 46.83,
+  "end": 47.54
+ },
+ {
+  "word": "in",
+  "start": 47.54,
+  "end": 47.64
+ },
+ {
+  "word": "about",
+  "start": 47.64,
+  "end": 47.94
+ },
+ {
+  "word": "ten",
+  "start": 47.94,
+  "end": 48.29
+ },
+ {
+  "word": "years",
+  "start": 48.29,
+  "end": 48.86
+ },
+ {
+  "word": "But",
+  "start": 49.22,
+  "end": 49.32
+ },
+ {
+  "word": "some",
+  "start": 49.32,
+  "end": 49.56
+ },
+ {
+  "word": "analysts",
+  "start": 49.56,
+  "end": 50.2
+ },
+ {
+  "word": "say",
+  "start": 50.2,
+  "end": 50.47
+ },
+ {
+  "word": "the",
+  "start": 50.47,
+  "end": 50.57
+ },
+ {
+  "word": "bigger",
+  "start": 50.57,
+  "end": 50.91
+ },
+ {
+  "word": "driver",
+  "start": 50.91,
+  "end": 51.44
+ },
+ {
+  "word": "is",
+  "start": 51.44,
+  "end": 51.55
+ },
+ {
+  "word": "simply",
+  "start": 51.55,
+  "end": 51.96
+ },
+ {
+  "word": "expected",
+  "start": 51.96,
+  "end": 52.55
+ },
+ {
+  "word": "rate",
+  "start": 52.55,
+  "end": 52.84
+ },
+ {
+  "word": "hikes",
+  "start": 52.84,
+  "end": 53.39
+ },
+ {
+  "word": "Not",
+  "start": 53.82,
+  "end": 54.07
+ },
+ {
+  "word": "panic",
+  "start": 54.07,
+  "end": 54.54
+ },
+ {
+  "word": "about",
+  "start": 54.54,
+  "end": 54.89
+ },
+ {
+  "word": "debt",
+  "start": 54.89,
+  "end": 55.23
+ }
+]

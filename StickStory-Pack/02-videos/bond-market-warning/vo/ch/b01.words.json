@@ -1,0 +1,512 @@
+[
+ {
+  "word": "First",
+  "start": 0.26,
+  "end": 0.63
+ },
+ {
+  "word": "what",
+  "start": 0.63,
+  "end": 0.77
+ },
+ {
+  "word": "is",
+  "start": 0.77,
+  "end": 0.87
+ },
+ {
+  "word": "a",
+  "start": 0.87,
+  "end": 0.91
+ },
+ {
+  "word": "bond",
+  "start": 0.91,
+  "end": 1.52
+ },
+ {
+  "word": "It's",
+  "start": 1.86,
+  "end": 2.04
+ },
+ {
+  "word": "just",
+  "start": 2.04,
+  "end": 2.38
+ },
+ {
+  "word": "an",
+  "start": 2.38,
+  "end": 2.49
+ },
+ {
+  "word": "I",
+  "start": 2.49,
+  "end": 2.69
+ },
+ {
+  "word": "O",
+  "start": 2.69,
+  "end": 2.91
+ },
+ {
+  "word": "U",
+  "start": 2.91,
+  "end": 3.36
+ },
+ {
+  "word": "You",
+  "start": 3.77,
+  "end": 3.92
+ },
+ {
+  "word": "lend",
+  "start": 3.92,
+  "end": 4.16
+ },
+ {
+  "word": "the",
+  "start": 4.16,
+  "end": 4.23
+ },
+ {
+  "word": "government",
+  "start": 4.23,
+  "end": 4.79
+ },
+ {
+  "word": "a",
+  "start": 4.79,
+  "end": 4.84
+ },
+ {
+  "word": "hundred",
+  "start": 4.84,
+  "end": 5.35
+ },
+ {
+  "word": "dollars",
+  "start": 5.35,
+  "end": 5.98
+ },
+ {
+  "word": "It",
+  "start": 6.35,
+  "end": 6.48
+ },
+ {
+  "word": "promises",
+  "start": 6.48,
+  "end": 7.05
+ },
+ {
+  "word": "to",
+  "start": 7.05,
+  "end": 7.16
+ },
+ {
+  "word": "pay",
+  "start": 7.16,
+  "end": 7.4
+ },
+ {
+  "word": "you",
+  "start": 7.4,
+  "end": 7.56
+ },
+ {
+  "word": "back",
+  "start": 7.56,
+  "end": 7.86
+ },
+ {
+  "word": "later",
+  "start": 7.86,
+  "end": 8.22
+ },
+ {
+  "word": "plus",
+  "start": 8.22,
+  "end": 8.64
+ },
+ {
+  "word": "interest",
+  "start": 8.64,
+  "end": 9.34
+ },
+ {
+  "word": "That",
+  "start": 9.69,
+  "end": 9.88
+ },
+ {
+  "word": "interest",
+  "start": 9.88,
+  "end": 10.34
+ },
+ {
+  "word": "is",
+  "start": 10.34,
+  "end": 10.47
+ },
+ {
+  "word": "called",
+  "start": 10.47,
+  "end": 10.78
+ },
+ {
+  "word": "the",
+  "start": 10.78,
+  "end": 10.85
+ },
+ {
+  "word": "yield",
+  "start": 10.85,
+  "end": 11.43
+ },
+ {
+  "word": "Here's",
+  "start": 11.93,
+  "end": 12.24
+ },
+ {
+  "word": "the",
+  "start": 12.24,
+  "end": 12.34
+ },
+ {
+  "word": "twist",
+  "start": 12.34,
+  "end": 12.92
+ },
+ {
+  "word": "Bonds",
+  "start": 13.25,
+  "end": 13.7
+ },
+ {
+  "word": "get",
+  "start": 13.7,
+  "end": 13.87
+ },
+ {
+  "word": "bought",
+  "start": 13.87,
+  "end": 14.25
+ },
+ {
+  "word": "and",
+  "start": 14.25,
+  "end": 14.39
+ },
+ {
+  "word": "sold",
+  "start": 14.39,
+  "end": 14.83
+ },
+ {
+  "word": "every",
+  "start": 14.83,
+  "end": 15.12
+ },
+ {
+  "word": "second",
+  "start": 15.12,
+  "end": 15.67
+ },
+ {
+  "word": "When",
+  "start": 16.08,
+  "end": 16.2
+ },
+ {
+  "word": "lots",
+  "start": 16.2,
+  "end": 16.52
+ },
+ {
+  "word": "of",
+  "start": 16.52,
+  "end": 16.59
+ },
+ {
+  "word": "people",
+  "start": 16.59,
+  "end": 16.93
+ },
+ {
+  "word": "want",
+  "start": 16.93,
+  "end": 17.18
+ },
+ {
+  "word": "to",
+  "start": 17.18,
+  "end": 17.24
+ },
+ {
+  "word": "sell",
+  "start": 17.24,
+  "end": 17.71
+ },
+ {
+  "word": "bond",
+  "start": 17.96,
+  "end": 18.39
+ },
+ {
+  "word": "prices",
+  "start": 18.39,
+  "end": 18.87
+ },
+ {
+  "word": "fall",
+  "start": 18.87,
+  "end": 19.33
+ },
+ {
+  "word": "And",
+  "start": 19.69,
+  "end": 19.85
+ },
+ {
+  "word": "when",
+  "start": 19.85,
+  "end": 19.98
+ },
+ {
+  "word": "prices",
+  "start": 19.98,
+  "end": 20.48
+ },
+ {
+  "word": "fall",
+  "start": 20.48,
+  "end": 21.1
+ },
+ {
+  "word": "yields",
+  "start": 21.1,
+  "end": 21.46
+ },
+ {
+  "word": "go",
+  "start": 21.46,
+  "end": 21.74
+ },
+ {
+  "word": "up",
+  "start": 21.74,
+  "end": 22.01
+ },
+ {
+  "word": "So",
+  "start": 22.4,
+  "end": 22.57
+ },
+ {
+  "word": "when",
+  "start": 22.57,
+  "end": 22.76
+ },
+ {
+  "word": "you",
+  "start": 22.76,
+  "end": 22.88
+ },
+ {
+  "word": "hear",
+  "start": 22.88,
+  "end": 23.09
+ },
+ {
+  "word": "yields",
+  "start": 23.09,
+  "end": 23.55
+ },
+ {
+  "word": "are",
+  "start": 23.55,
+  "end": 23.64
+ },
+ {
+  "word": "rising",
+  "start": 23.64,
+  "end": 24.33
+ },
+ {
+  "word": "it",
+  "start": 24.75,
+  "end": 24.85
+ },
+ {
+  "word": "means",
+  "start": 24.85,
+  "end": 25.17
+ },
+ {
+  "word": "lenders",
+  "start": 25.17,
+  "end": 25.76
+ },
+ {
+  "word": "are",
+  "start": 25.76,
+  "end": 25.85
+ },
+ {
+  "word": "demanding",
+  "start": 25.85,
+  "end": 26.4
+ },
+ {
+  "word": "more",
+  "start": 26.4,
+  "end": 26.64
+ },
+ {
+  "word": "to",
+  "start": 26.64,
+  "end": 26.75
+ },
+ {
+  "word": "lend",
+  "start": 26.75,
+  "end": 27.26
+ },
+ {
+  "word": "And",
+  "start": 27.65,
+  "end": 27.79
+ },
+ {
+  "word": "the",
+  "start": 27.79,
+  "end": 27.86
+ },
+ {
+  "word": "ten-year",
+  "start": 27.86,
+  "end": 28.35
+ },
+ {
+  "word": "U.S",
+  "start": 28.35,
+  "end": 29.23
+ },
+ {
+  "word": "Treasury",
+  "start": 29.59,
+  "end": 30.03
+ },
+ {
+  "word": "yield",
+  "start": 30.03,
+  "end": 30.55
+ },
+ {
+  "word": "is",
+  "start": 30.55,
+  "end": 30.71
+ },
+ {
+  "word": "the",
+  "start": 30.71,
+  "end": 30.78
+ },
+ {
+  "word": "most",
+  "start": 30.78,
+  "end": 31.1
+ },
+ {
+  "word": "important",
+  "start": 31.1,
+  "end": 31.72
+ },
+ {
+  "word": "price",
+  "start": 31.72,
+  "end": 32.2
+ },
+ {
+  "word": "in",
+  "start": 32.2,
+  "end": 32.31
+ },
+ {
+  "word": "the",
+  "start": 32.31,
+  "end": 32.37
+ },
+ {
+  "word": "world",
+  "start": 32.37,
+  "end": 32.92
+ },
+ {
+  "word": "It",
+  "start": 33.28,
+  "end": 33.4
+ },
+ {
+  "word": "sets",
+  "start": 33.4,
+  "end": 33.71
+ },
+ {
+  "word": "the",
+  "start": 33.71,
+  "end": 33.81
+ },
+ {
+  "word": "tone",
+  "start": 33.81,
+  "end": 34.15
+ },
+ {
+  "word": "for",
+  "start": 34.15,
+  "end": 34.29
+ },
+ {
+  "word": "mortgages",
+  "start": 34.29,
+  "end": 35.09
+ },
+ {
+  "word": "car",
+  "start": 35.44,
+  "end": 35.75
+ },
+ {
+  "word": "loans",
+  "start": 35.75,
+  "end": 36.25
+ },
+ {
+  "word": "business",
+  "start": 36.25,
+  "end": 36.8
+ },
+ {
+  "word": "loans",
+  "start": 36.8,
+  "end": 37.26
+ },
+ {
+  "word": "even",
+  "start": 37.26,
+  "end": 37.6
+ },
+ {
+  "word": "stock",
+  "start": 37.6,
+  "end": 38.0
+ },
+ {
+  "word": "prices",
+  "start": 38.0,
+  "end": 38.68
+ }
+]

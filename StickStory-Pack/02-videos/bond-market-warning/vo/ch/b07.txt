@@ -1,0 +1,5 @@
+So what could happen next? Three possibilities. Not predictions.|0.3
+Path one. The economy slows and inflation cools. Yields fall, and mortgages get cheaper.|0.35
+Path two. Inflation stays sticky. Yields hover around five percent, and the squeeze continues slowly.|0.35
+Path three. Investors lose patience with government debt. Yields jump, and markets get bumpy.|0.35
+Nobody knows which path we're on.|0.7

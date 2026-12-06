@@ -1,0 +1,407 @@
+[
+ {
+  "word": "So",
+  "start": 0.26,
+  "end": 0.51
+ },
+ {
+  "word": "what",
+  "start": 0.51,
+  "end": 0.73
+ },
+ {
+  "word": "can",
+  "start": 0.73,
+  "end": 0.91
+ },
+ {
+  "word": "you",
+  "start": 0.91,
+  "end": 1.08
+ },
+ {
+  "word": "do",
+  "start": 1.08,
+  "end": 1.52
+ },
+ {
+  "word": "First",
+  "start": 1.92,
+  "end": 2.37
+ },
+ {
+  "word": "if",
+  "start": 2.37,
+  "end": 2.52
+ },
+ {
+  "word": "you",
+  "start": 2.52,
+  "end": 2.65
+ },
+ {
+  "word": "have",
+  "start": 2.65,
+  "end": 2.85
+ },
+ {
+  "word": "variable-rate",
+  "start": 2.85,
+  "end": 3.67
+ },
+ {
+  "word": "debt",
+  "start": 3.67,
+  "end": 3.96
+ },
+ {
+  "word": "like",
+  "start": 3.96,
+  "end": 4.16
+ },
+ {
+  "word": "credit",
+  "start": 4.16,
+  "end": 4.49
+ },
+ {
+  "word": "cards",
+  "start": 4.49,
+  "end": 5.18
+ },
+ {
+  "word": "that's",
+  "start": 5.18,
+  "end": 5.41
+ },
+ {
+  "word": "the",
+  "start": 5.41,
+  "end": 5.49
+ },
+ {
+  "word": "most",
+  "start": 5.49,
+  "end": 5.78
+ },
+ {
+  "word": "expensive",
+  "start": 5.78,
+  "end": 6.42
+ },
+ {
+  "word": "money",
+  "start": 6.42,
+  "end": 6.72
+ },
+ {
+  "word": "you",
+  "start": 6.72,
+  "end": 6.96
+ },
+ {
+  "word": "owe",
+  "start": 6.96,
+  "end": 7.35
+ },
+ {
+  "word": "Tackle",
+  "start": 7.8,
+  "end": 8.21
+ },
+ {
+  "word": "it",
+  "start": 8.21,
+  "end": 8.31
+ },
+ {
+  "word": "first",
+  "start": 8.31,
+  "end": 8.9
+ },
+ {
+  "word": "Second",
+  "start": 9.26,
+  "end": 9.79
+ },
+ {
+  "word": "if",
+  "start": 9.79,
+  "end": 9.93
+ },
+ {
+  "word": "you're",
+  "start": 9.93,
+  "end": 10.07
+ },
+ {
+  "word": "borrowing",
+  "start": 10.07,
+  "end": 10.79
+ },
+ {
+  "word": "compare",
+  "start": 10.97,
+  "end": 11.35
+ },
+ {
+  "word": "fixed",
+  "start": 11.35,
+  "end": 11.92
+ },
+ {
+  "word": "and",
+  "start": 11.92,
+  "end": 12.06
+ },
+ {
+  "word": "variable",
+  "start": 12.06,
+  "end": 12.58
+ },
+ {
+  "word": "rates",
+  "start": 12.58,
+  "end": 13.09
+ },
+ {
+  "word": "And",
+  "start": 13.55,
+  "end": 13.72
+ },
+ {
+  "word": "don't",
+  "start": 13.72,
+  "end": 14.0
+ },
+ {
+  "word": "wait",
+  "start": 14.0,
+  "end": 14.24
+ },
+ {
+  "word": "for",
+  "start": 14.24,
+  "end": 14.44
+ },
+ {
+  "word": "a",
+  "start": 14.44,
+  "end": 14.47
+ },
+ {
+  "word": "perfect",
+  "start": 14.47,
+  "end": 15.02
+ },
+ {
+  "word": "rate",
+  "start": 15.02,
+  "end": 15.27
+ },
+ {
+  "word": "that",
+  "start": 15.27,
+  "end": 15.43
+ },
+ {
+  "word": "may",
+  "start": 15.43,
+  "end": 15.59
+ },
+ {
+  "word": "never",
+  "start": 15.59,
+  "end": 15.87
+ },
+ {
+  "word": "come",
+  "start": 15.87,
+  "end": 16.29
+ },
+ {
+  "word": "Third",
+  "start": 16.65,
+  "end": 17.2
+ },
+ {
+  "word": "if",
+  "start": 17.2,
+  "end": 17.33
+ },
+ {
+  "word": "you're",
+  "start": 17.33,
+  "end": 17.44
+ },
+ {
+  "word": "saving",
+  "start": 17.44,
+  "end": 18.15
+ },
+ {
+  "word": "shop",
+  "start": 18.15,
+  "end": 18.54
+ },
+ {
+  "word": "around",
+  "start": 18.54,
+  "end": 19.11
+ },
+ {
+  "word": "Some",
+  "start": 19.58,
+  "end": 19.83
+ },
+ {
+  "word": "savings",
+  "start": 19.83,
+  "end": 20.34
+ },
+ {
+  "word": "accounts",
+  "start": 20.34,
+  "end": 20.92
+ },
+ {
+  "word": "and",
+  "start": 20.92,
+  "end": 21.05
+ },
+ {
+  "word": "short-term",
+  "start": 21.05,
+  "end": 21.68
+ },
+ {
+  "word": "Treasury",
+  "start": 21.68,
+  "end": 22.1
+ },
+ {
+  "word": "bills",
+  "start": 22.1,
+  "end": 22.54
+ },
+ {
+  "word": "now",
+  "start": 22.81,
+  "end": 23.07
+ },
+ {
+  "word": "pay",
+  "start": 23.07,
+  "end": 23.41
+ },
+ {
+  "word": "real",
+  "start": 23.41,
+  "end": 23.84
+ },
+ {
+  "word": "interest",
+  "start": 23.84,
+  "end": 24.51
+ },
+ {
+  "word": "And",
+  "start": 24.9,
+  "end": 25.04
+ },
+ {
+  "word": "fourth",
+  "start": 25.04,
+  "end": 25.55
+ },
+ {
+  "word": "watch",
+  "start": 25.55,
+  "end": 25.99
+ },
+ {
+  "word": "these",
+  "start": 25.99,
+  "end": 26.54
+ },
+ {
+  "word": "The",
+  "start": 26.92,
+  "end": 27.03
+ },
+ {
+  "word": "ten-year",
+  "start": 27.03,
+  "end": 27.53
+ },
+ {
+  "word": "yield",
+  "start": 27.53,
+  "end": 28.0
+ },
+ {
+  "word": "near",
+  "start": 28.0,
+  "end": 28.22
+ },
+ {
+  "word": "five",
+  "start": 28.22,
+  "end": 28.65
+ },
+ {
+  "word": "percent",
+  "start": 28.65,
+  "end": 29.22
+ },
+ {
+  "word": "The",
+  "start": 29.55,
+  "end": 29.62
+ },
+ {
+  "word": "Fed",
+  "start": 29.62,
+  "end": 30.0
+ },
+ {
+  "word": "on",
+  "start": 30.0,
+  "end": 30.2
+ },
+ {
+  "word": "December",
+  "start": 30.2,
+  "end": 30.68
+ },
+ {
+  "word": "ninth",
+  "start": 30.68,
+  "end": 31.22
+ },
+ {
+  "word": "And",
+  "start": 31.52,
+  "end": 31.65
+ },
+ {
+  "word": "the",
+  "start": 31.65,
+  "end": 31.71
+ },
+ {
+  "word": "next",
+  "start": 31.71,
+  "end": 32.05
+ },
+ {
+  "word": "inflation",
+  "start": 32.05,
+  "end": 32.74
+ },
+ {
+  "word": "report",
+  "start": 32.74,
+  "end": 33.26
+ }
+]

@@ -1,0 +1,9 @@
+First, what is a bond? It's just an I O U.|0.3
+You lend the government a hundred dollars. It promises to pay you back later, plus interest.|0.3
+That interest is called the yield.|0.35
+Here's the twist. Bonds get bought and sold every second.|0.3
+When lots of people want to sell, bond prices fall.|0.25
+And when prices fall, yields go up.|0.3
+So when you hear yields are rising, it means lenders are demanding more to lend.|0.3
+And the ten-year U.S. Treasury yield is the most important price in the world.|0.3
+It sets the tone for mortgages, car loans, business loans, even stock prices.|0.7
