@@ -50,6 +50,8 @@ post `src/videos/insta-p001/Post.tsx`. Paths below are relative to `/home/user/f
 - Image posts may use `creator-carousel` (cover hook < 8 words, one idea per slide, last slide = CTA) when a topic needs steps.
 - Reference: Reel r004 "A penny vs a million" (`src/videos/insta-r004`, `02-videos/insta-r004-penny`).
 
+**Owner request 2026-12-06: NEW narrator voice + quieter music.** Finn now = Kokoro am_puck ×1.05 pitched +18% (sample 1, default until the owner picks one of deliverables/voice-samples-2026-12-06/finn-voice-1..4); background music −17 dB (was −9) – both set in build_audio.py.
+
 **Owner decision 2026-12-04: Instagram ONLY (no YouTube uploads). EVERY daily Reel is written in this parable style from now on**
 (hook question + tiny object → equal start → 3 choices → time jumps → twist → lesson line → our comment + link-in-bio CTA).
 Keep variety: a NEW parable world, object and set every day (village, island, farm, school, spaceship…), never reuse the chicken story.

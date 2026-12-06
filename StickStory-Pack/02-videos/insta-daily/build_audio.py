@@ -5,7 +5,7 @@ VD, SLUG, MUSIC = os.path.abspath(sys.argv[1]), sys.argv[2], sys.argv[3]
 spec = importlib.util.spec_from_file_location('script', f'{VD}/script.py'); S = importlib.util.module_from_spec(spec); spec.loader.exec_module(S); R = S.R
 PACK = '/home/user/fin-wt/StickStory-Pack'; E = f'{PACK}/00-setup/engine'; TOOLS = f'{PACK}/00-setup/tools'; TTS = f'{PACK}/01-assets/tts'
 OUTD = f'{E}/src/videos/{SLUG}'; PUB = f'{E}/public/{SLUG}'; RAW = f'{VD}/raw'
-V = {'finn': ('am_echo', 1.08, 1.22), 'ruth': ('af_heart', 0.95, 1), 'tyler': ('am_adam', 1.1, 1), 'swipe': ('bm_george', 1.0, 1)}
+V = {'finn': ('am_puck', 1.05, 1.18), 'ruth': ('af_heart', 0.95, 1), 'tyler': ('am_adam', 1.1, 1), 'swipe': ('bm_george', 1.0, 1)}
 for d in (RAW, OUTD, PUB): os.makedirs(d, exist_ok=True)
 from kokoro_onnx import Kokoro
 k = Kokoro(f'{TTS}/kokoro-v1.0.int8.onnx', f'{TTS}/voices-v1.0.bin')
@@ -38,5 +38,5 @@ c = [{'t': 0.0, 'name': 'roomtone', 'gain': -38, 'loop': True}, {'t': 0.15, 'nam
 c.sort(key=lambda x: x['t']); json.dump({'duration': round(t, 2), 'cues': c, 'ticks': []}, open(f'{OUTD}/cues.json', 'w'), indent=0)
 pre = f'{RAW}/_pre.wav'
 subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{OUTD}/cues.json', f'{PUB}/vo.wav', f'{E}/public/sfx', pre], check=True, capture_output=True)
-subprocess.run(['bash', f'{TOOLS}/add_music.sh', pre, f'{PACK}/01-assets/music/{MUSIC}', f'{PUB}/mix.wav', '-9'], check=True, capture_output=True)
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', pre, f'{PACK}/01-assets/music/{MUSIC}', f'{PUB}/mix.wav', '-17'], check=True, capture_output=True)
 print(SLUG, 'duration', round(t, 1), 's; lines:', ' '.join(f"{l['id']}@{l['t']:.1f}" for l in segs))
