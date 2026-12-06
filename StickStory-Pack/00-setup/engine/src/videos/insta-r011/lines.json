@@ -1,0 +1,89 @@
+{
+"duration": 58.65,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.553,
+"text": "Why does your bank pay you almost nothing? One granary explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.793,
+"t2": 10.36,
+"text": "In this village, farmers store spare grain in the big granary. For every hundred bags, the keeper gives one extra bag a year."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 10.6,
+"t2": 16.37,
+"text": "But the keeper doesn't just sit there. He lends your grain to the baker, and the baker pays back seven extra bags."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 16.61,
+"t2": 19.487,
+"text": "So you get one bag, and he keeps six? Clever man."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 19.727,
+"t2": 22.678,
+"text": "That gap is how banks make money. It's called the spread."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.918,
+"t2": 27.281,
+"text": "The first farmer never checks. His grain sits there for years, earning one bag."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 27.521,
+"t2": 32.978,
+"text": "The second farmer walks down the road. The other granary offers four bags, for the exact same grain."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 33.218,
+"t2": 36.198,
+"text": "Same grain. Four times the bags. Why did nobody tell me?"
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 36.438,
+"t2": 39.791,
+"text": "Even crazier: the big keeper was counting on you never checking."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 40.031,
+"t2": 47.467,
+"text": "In real life, savings rates are wildly different between banks. Online high yield savings accounts often pay way more than a normal account."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 47.707,
+"t2": 50.165,
+"text": "Same money. Different granary. Check your rate."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 50.905,
+"t2": 55.607,
+"text": "Comment GRAIN if you're checking your rate today. And check out my channel, the link's in my bio!"
+}
+]
+}

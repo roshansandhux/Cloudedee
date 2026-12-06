@@ -1,0 +1,103 @@
+{
+"duration": 58.87,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.413,
+"text": "Why do smart investors own a little of everything? One fruit market explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.653,
+"t2": 8.731,
+"text": "Three friends each get one hundred coins. The market has ten fruit stalls."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.971,
+"t2": 12.73,
+"text": "The first friend puts every coin into the mango stall. It looks amazing."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 12.97,
+"t2": 14.435,
+"text": "Mangoes are the future, bro!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 14.675,
+"t2": 18.74,
+"text": "The second friend keeps every coin under the bed. Safe. But it never grows."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 18.98,
+"t2": 22.093,
+"text": "The third friend buys a tiny piece of all ten stalls."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 22.333,
+"t2": 25.093,
+"text": "One year later, a storm wipes out the mango trees."
+},
+{
+"id": "t02",
+"who": "tyler",
+"t": 25.333,
+"t2": 26.371,
+"text": "My mangoes! No!"
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 26.611,
+"t2": 30.829,
+"text": "The coins under the bed? Still one hundred. But prices went up, so they buy less."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 31.069,
+"t2": 35.673,
+"text": "The third friend lost her mango piece too. But the apple, banana and berry stalls grew."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 35.913,
+"t2": 38.93,
+"text": "The second friend wanted safety. I wanted a basket."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 39.17,
+"t2": 46.327,
+"text": "In real life, an index fund is that basket. An S and P five hundred fund holds about five hundred big companies at once."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 46.567,
+"t2": 50.195,
+"text": "It can still drop in a bad year. But one storm can't wipe it out."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 50.935,
+"t2": 55.825,
+"text": "Comment BASKET if you'd own a little of everything. And check out my channel, the link's in my bio!"
+}
+]
+}

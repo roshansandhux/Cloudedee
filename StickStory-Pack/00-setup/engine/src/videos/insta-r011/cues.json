@@ -1,0 +1,87 @@
+{
+"duration": 58.65,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -38,
+"loop": true
+},
+{
+"t": 0.05,
+"name": "boom",
+"gain": -14
+},
+{
+"t": 0.15,
+"name": "whoosh",
+"gain": -17
+},
+{
+"t": 9.257,
+"name": "pop",
+"gain": -17
+},
+{
+"t": 12.726,
+"name": "whoosh",
+"gain": -16
+},
+{
+"t": 15.51,
+"name": "sparkle",
+"gain": -15
+},
+{
+"t": 18.048,
+"name": "boing",
+"gain": -17
+},
+{
+"t": 22.316,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 26.011,
+"name": "womp",
+"gain": -17
+},
+{
+"t": 31.013,
+"name": "powerup",
+"gain": -15
+},
+{
+"t": 34.112,
+"name": "error",
+"gain": -17
+},
+{
+"t": 38.167,
+"name": "freeze",
+"gain": -16
+},
+{
+"t": 41.731,
+"name": "swoosh_up",
+"gain": -17
+},
+{
+"t": 49.328,
+"name": "click",
+"gain": -15
+},
+{
+"t": 50.605000000000004,
+"name": "whip",
+"gain": -15
+},
+{
+"t": 51.845,
+"name": "sparkle",
+"gain": -18
+}
+],
+"ticks": []
+}
