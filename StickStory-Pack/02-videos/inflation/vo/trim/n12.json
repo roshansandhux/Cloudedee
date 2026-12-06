@@ -1,0 +1,122 @@
+[
+ {
+  "word": "Exactly",
+  "start": 0.0,
+  "end": 0.7
+ },
+ {
+  "word": "When",
+  "start": 1.06,
+  "end": 1.17
+ },
+ {
+  "word": "money",
+  "start": 1.17,
+  "end": 1.47
+ },
+ {
+  "word": "grows",
+  "start": 1.47,
+  "end": 1.89
+ },
+ {
+  "word": "faster",
+  "start": 1.89,
+  "end": 2.35
+ },
+ {
+  "word": "than",
+  "start": 2.35,
+  "end": 2.5
+ },
+ {
+  "word": "the",
+  "start": 2.5,
+  "end": 2.56
+ },
+ {
+  "word": "stuff",
+  "start": 2.56,
+  "end": 2.95
+ },
+ {
+  "word": "we",
+  "start": 2.95,
+  "end": 3.04
+ },
+ {
+  "word": "can",
+  "start": 3.04,
+  "end": 3.24
+ },
+ {
+  "word": "buy",
+  "start": 3.24,
+  "end": 3.65
+ },
+ {
+  "word": "prices",
+  "start": 3.97,
+  "end": 4.44
+ },
+ {
+  "word": "go",
+  "start": 4.44,
+  "end": 4.7
+ },
+ {
+  "word": "up",
+  "start": 4.7,
+  "end": 4.93
+ },
+ {
+  "word": "Economists",
+  "start": 5.4,
+  "end": 6.12
+ },
+ {
+  "word": "call",
+  "start": 6.12,
+  "end": 6.39
+ },
+ {
+  "word": "it",
+  "start": 6.39,
+  "end": 6.54
+ },
+ {
+  "word": "too",
+  "start": 6.54,
+  "end": 6.7
+ },
+ {
+  "word": "much",
+  "start": 6.7,
+  "end": 6.94
+ },
+ {
+  "word": "money",
+  "start": 6.94,
+  "end": 7.26
+ },
+ {
+  "word": "chasing",
+  "start": 7.26,
+  "end": 7.78
+ },
+ {
+  "word": "too",
+  "start": 7.78,
+  "end": 7.97
+ },
+ {
+  "word": "few",
+  "start": 7.97,
+  "end": 8.15
+ },
+ {
+  "word": "goods",
+  "start": 8.15,
+  "end": 8.65
+ }
+]

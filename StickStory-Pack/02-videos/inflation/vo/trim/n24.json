@@ -1,0 +1,87 @@
+[
+ {
+  "word": "Runner",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "number",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "word": "two",
+  "start": 0.64,
+  "end": 1.07
+ },
+ {
+  "word": "A",
+  "start": 1.46,
+  "end": 1.54
+ },
+ {
+  "word": "regular",
+  "start": 1.54,
+  "end": 1.95
+ },
+ {
+  "word": "savings",
+  "start": 1.95,
+  "end": 2.49
+ },
+ {
+  "word": "account",
+  "start": 2.49,
+  "end": 2.96
+ },
+ {
+  "word": "Many",
+  "start": 3.33,
+  "end": 3.6
+ },
+ {
+  "word": "pay",
+  "start": 3.6,
+  "end": 3.82
+ },
+ {
+  "word": "well",
+  "start": 3.82,
+  "end": 4.16
+ },
+ {
+  "word": "under",
+  "start": 4.16,
+  "end": 4.34
+ },
+ {
+  "word": "one",
+  "start": 4.34,
+  "end": 4.61
+ },
+ {
+  "word": "percent",
+  "start": 4.61,
+  "end": 5.43
+ },
+ {
+  "word": "Still",
+  "start": 5.43,
+  "end": 5.76
+ },
+ {
+  "word": "slower",
+  "start": 5.76,
+  "end": 6.29
+ },
+ {
+  "word": "than",
+  "start": 6.29,
+  "end": 6.49
+ },
+ {
+  "word": "inflation",
+  "start": 6.49,
+  "end": 7.24
+ }
+]

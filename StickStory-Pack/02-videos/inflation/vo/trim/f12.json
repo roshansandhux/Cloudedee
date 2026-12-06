@@ -1,0 +1,92 @@
+[
+ {
+  "word": "Step",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "one",
+  "start": 0.34,
+  "end": 0.76
+ },
+ {
+  "word": "Keep",
+  "start": 1.08,
+  "end": 1.29
+ },
+ {
+  "word": "a",
+  "start": 1.29,
+  "end": 1.33
+ },
+ {
+  "word": "few",
+  "start": 1.33,
+  "end": 1.56
+ },
+ {
+  "word": "months",
+  "start": 1.56,
+  "end": 1.84
+ },
+ {
+  "word": "of",
+  "start": 1.84,
+  "end": 1.93
+ },
+ {
+  "word": "expenses",
+  "start": 1.93,
+  "end": 2.66
+ },
+ {
+  "word": "in",
+  "start": 2.66,
+  "end": 2.75
+ },
+ {
+  "word": "a",
+  "start": 2.75,
+  "end": 2.78
+ },
+ {
+  "word": "high",
+  "start": 2.78,
+  "end": 3.17
+ },
+ {
+  "word": "yield",
+  "start": 3.17,
+  "end": 3.61
+ },
+ {
+  "word": "savings",
+  "start": 3.61,
+  "end": 4.12
+ },
+ {
+  "word": "account",
+  "start": 4.12,
+  "end": 4.65
+ },
+ {
+  "word": "That's",
+  "start": 5.09,
+  "end": 5.34
+ },
+ {
+  "word": "our",
+  "start": 5.34,
+  "end": 5.5
+ },
+ {
+  "word": "emergency",
+  "start": 5.5,
+  "end": 6.14
+ },
+ {
+  "word": "fund",
+  "start": 6.14,
+  "end": 6.76
+ }
+]

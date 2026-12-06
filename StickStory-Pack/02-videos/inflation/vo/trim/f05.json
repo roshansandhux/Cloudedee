@@ -1,0 +1,62 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "word": "when",
+  "start": 0.16,
+  "end": 0.37
+ },
+ {
+  "word": "I'm",
+  "start": 0.37,
+  "end": 0.54
+ },
+ {
+  "word": "your",
+  "start": 0.54,
+  "end": 0.68
+ },
+ {
+  "word": "age",
+  "start": 0.68,
+  "end": 1.23
+ },
+ {
+  "word": "a",
+  "start": 1.55,
+  "end": 1.61
+ },
+ {
+  "word": "pizza",
+  "start": 1.61,
+  "end": 2.02
+ },
+ {
+  "word": "could",
+  "start": 2.02,
+  "end": 2.21
+ },
+ {
+  "word": "cost",
+  "start": 2.21,
+  "end": 2.64
+ },
+ {
+  "word": "like",
+  "start": 2.64,
+  "end": 2.86
+ },
+ {
+  "word": "eighty",
+  "start": 2.86,
+  "end": 3.07
+ },
+ {
+  "word": "dollars",
+  "start": 3.07,
+  "end": 3.76
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "word": "Step",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "two",
+  "start": 0.29,
+  "end": 0.68
+ },
+ {
+  "word": "Money",
+  "start": 0.83,
+  "end": 1.14
+ },
+ {
+  "word": "for",
+  "start": 1.14,
+  "end": 1.26
+ },
+ {
+  "word": "the",
+  "start": 1.26,
+  "end": 1.35
+ },
+ {
+  "word": "car",
+  "start": 1.35,
+  "end": 1.78
+ },
+ {
+  "word": "which",
+  "start": 1.78,
+  "end": 1.96
+ },
+ {
+  "word": "we",
+  "start": 1.96,
+  "end": 2.04
+ },
+ {
+  "word": "need",
+  "start": 2.04,
+  "end": 2.28
+ },
+ {
+  "word": "in",
+  "start": 2.28,
+  "end": 2.37
+ },
+ {
+  "word": "a",
+  "start": 2.37,
+  "end": 2.4
+ },
+ {
+  "word": "few",
+  "start": 2.4,
+  "end": 2.61
+ },
+ {
+  "word": "years",
+  "start": 2.61,
+  "end": 3.14
+ },
+ {
+  "word": "stays",
+  "start": 3.14,
+  "end": 3.46
+ },
+ {
+  "word": "safe",
+  "start": 3.46,
+  "end": 3.76
+ },
+ {
+  "word": "too",
+  "start": 3.76,
+  "end": 4.12
+ },
+ {
+  "word": "No",
+  "start": 4.56,
+  "end": 4.77
+ },
+ {
+  "word": "stock",
+  "start": 4.77,
+  "end": 5.19
+ },
+ {
+  "word": "market",
+  "start": 5.19,
+  "end": 5.59
+ },
+ {
+  "word": "roller",
+  "start": 5.59,
+  "end": 5.9
+ },
+ {
+  "word": "coaster",
+  "start": 5.9,
+  "end": 6.56
+ }
+]

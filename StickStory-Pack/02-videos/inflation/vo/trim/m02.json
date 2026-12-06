@@ -1,0 +1,52 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "word": "I",
+  "start": 0.18,
+  "end": 0.29
+ },
+ {
+  "word": "did",
+  "start": 0.29,
+  "end": 0.45
+ },
+ {
+  "word": "everything",
+  "start": 0.45,
+  "end": 0.94
+ },
+ {
+  "word": "right",
+  "start": 0.94,
+  "end": 1.32
+ },
+ {
+  "word": "and",
+  "start": 1.51,
+  "end": 1.65
+ },
+ {
+  "word": "I",
+  "start": 1.65,
+  "end": 1.73
+ },
+ {
+  "word": "still",
+  "start": 1.73,
+  "end": 2.03
+ },
+ {
+  "word": "lost",
+  "start": 2.03,
+  "end": 2.38
+ },
+ {
+  "word": "money",
+  "start": 2.38,
+  "end": 2.81
+ }
+]

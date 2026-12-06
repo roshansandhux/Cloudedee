@@ -1,0 +1,52 @@
+[
+ {
+  "word": "People",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "want",
+  "start": 0.33,
+  "end": 0.56
+ },
+ {
+  "word": "more",
+  "start": 0.56,
+  "end": 0.73
+ },
+ {
+  "word": "money",
+  "start": 0.73,
+  "end": 1.25
+ },
+ {
+  "word": "Easy",
+  "start": 1.25,
+  "end": 1.77
+ },
+ {
+  "word": "I'll",
+  "start": 1.77,
+  "end": 1.97
+ },
+ {
+  "word": "just",
+  "start": 1.97,
+  "end": 2.17
+ },
+ {
+  "word": "make",
+  "start": 2.17,
+  "end": 2.36
+ },
+ {
+  "word": "more",
+  "start": 2.36,
+  "end": 2.58
+ },
+ {
+  "word": "coins",
+  "start": 2.58,
+  "end": 3.26
+ }
+]

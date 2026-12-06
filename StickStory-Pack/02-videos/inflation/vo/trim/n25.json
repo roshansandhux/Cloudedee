@@ -1,0 +1,192 @@
+[
+ {
+  "word": "Runner",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "number",
+  "start": 0.32,
+  "end": 0.59
+ },
+ {
+  "word": "three",
+  "start": 0.59,
+  "end": 1.13
+ },
+ {
+  "word": "A",
+  "start": 1.48,
+  "end": 1.57
+ },
+ {
+  "word": "high",
+  "start": 1.57,
+  "end": 1.88
+ },
+ {
+  "word": "yield",
+  "start": 1.88,
+  "end": 2.3
+ },
+ {
+  "word": "savings",
+  "start": 2.3,
+  "end": 2.83
+ },
+ {
+  "word": "account",
+  "start": 2.83,
+  "end": 3.31
+ },
+ {
+  "word": "At",
+  "start": 3.68,
+  "end": 3.86
+ },
+ {
+  "word": "times",
+  "start": 3.86,
+  "end": 4.54
+ },
+ {
+  "word": "these",
+  "start": 4.54,
+  "end": 4.82
+ },
+ {
+  "word": "have",
+  "start": 4.82,
+  "end": 4.92
+ },
+ {
+  "word": "paid",
+  "start": 4.92,
+  "end": 5.19
+ },
+ {
+  "word": "close",
+  "start": 5.19,
+  "end": 5.58
+ },
+ {
+  "word": "to",
+  "start": 5.58,
+  "end": 5.74
+ },
+ {
+  "word": "inflation",
+  "start": 5.74,
+  "end": 6.39
+ },
+ {
+  "word": "or",
+  "start": 6.56,
+  "end": 6.81
+ },
+ {
+  "word": "a",
+  "start": 6.81,
+  "end": 6.84
+ },
+ {
+  "word": "bit",
+  "start": 6.84,
+  "end": 7.04
+ },
+ {
+  "word": "more",
+  "start": 7.04,
+  "end": 7.47
+ },
+ {
+  "word": "Great",
+  "start": 7.99,
+  "end": 8.3
+ },
+ {
+  "word": "for",
+  "start": 8.3,
+  "end": 8.47
+ },
+ {
+  "word": "an",
+  "start": 8.47,
+  "end": 8.53
+ },
+ {
+  "word": "emergency",
+  "start": 8.53,
+  "end": 9.19
+ },
+ {
+  "word": "fund",
+  "start": 9.19,
+  "end": 9.82
+ },
+ {
+  "word": "and",
+  "start": 9.82,
+  "end": 9.93
+ },
+ {
+  "word": "money",
+  "start": 9.93,
+  "end": 10.28
+ },
+ {
+  "word": "you",
+  "start": 10.28,
+  "end": 10.42
+ },
+ {
+  "word": "need",
+  "start": 10.42,
+  "end": 10.68
+ },
+ {
+  "word": "soon",
+  "start": 10.68,
+  "end": 11.15
+ },
+ {
+  "word": "But",
+  "start": 11.55,
+  "end": 11.66
+ },
+ {
+  "word": "it's",
+  "start": 11.66,
+  "end": 11.81
+ },
+ {
+  "word": "not",
+  "start": 11.81,
+  "end": 12.04
+ },
+ {
+  "word": "built",
+  "start": 12.04,
+  "end": 12.38
+ },
+ {
+  "word": "to",
+  "start": 12.38,
+  "end": 12.5
+ },
+ {
+  "word": "make",
+  "start": 12.5,
+  "end": 12.73
+ },
+ {
+  "word": "you",
+  "start": 12.73,
+  "end": 12.88
+ },
+ {
+  "word": "rich",
+  "start": 12.88,
+  "end": 13.35
+ }
+]

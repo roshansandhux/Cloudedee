@@ -1,0 +1,67 @@
+[
+ {
+  "word": "And",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "Grandpa",
+  "start": 0.12,
+  "end": 0.62
+ },
+ {
+  "word": "Walter",
+  "start": 0.62,
+  "end": 1.04
+ },
+ {
+  "word": "framed",
+  "start": 1.04,
+  "end": 1.61
+ },
+ {
+  "word": "something",
+  "start": 1.61,
+  "end": 2.06
+ },
+ {
+  "word": "on",
+  "start": 2.06,
+  "end": 2.18
+ },
+ {
+  "word": "his",
+  "start": 2.18,
+  "end": 2.34
+ },
+ {
+  "word": "wall",
+  "start": 2.34,
+  "end": 2.71
+ },
+ {
+  "word": "Finn's",
+  "start": 3.25,
+  "end": 3.71
+ },
+ {
+  "word": "old",
+  "start": 3.71,
+  "end": 4.06
+ },
+ {
+  "word": "twenty",
+  "start": 4.2,
+  "end": 4.58
+ },
+ {
+  "word": "dollar",
+  "start": 4.58,
+  "end": 4.89
+ },
+ {
+  "word": "bill",
+  "start": 4.89,
+  "end": 5.34
+ }
+]

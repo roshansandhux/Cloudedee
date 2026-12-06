@@ -1,0 +1,82 @@
+[
+ {
+  "word": "When",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "the",
+  "start": 0.12,
+  "end": 0.19
+ },
+ {
+  "word": "whole",
+  "start": 0.19,
+  "end": 0.46
+ },
+ {
+  "word": "store",
+  "start": 0.46,
+  "end": 0.87
+ },
+ {
+  "word": "is",
+  "start": 0.87,
+  "end": 1.01
+ },
+ {
+  "word": "half",
+  "start": 1.01,
+  "end": 1.24
+ },
+ {
+  "word": "price",
+  "start": 1.24,
+  "end": 1.75
+ },
+ {
+  "word": "you",
+  "start": 1.95,
+  "end": 2.04
+ },
+ {
+  "word": "don't",
+  "start": 2.04,
+  "end": 2.26
+ },
+ {
+  "word": "run",
+  "start": 2.26,
+  "end": 2.47
+ },
+ {
+  "word": "out",
+  "start": 2.47,
+  "end": 2.66
+ },
+ {
+  "word": "screaming",
+  "start": 2.66,
+  "end": 3.31
+ },
+ {
+  "word": "You",
+  "start": 3.63,
+  "end": 3.72
+ },
+ {
+  "word": "grab",
+  "start": 3.72,
+  "end": 4.07
+ },
+ {
+  "word": "a",
+  "start": 4.07,
+  "end": 4.16
+ },
+ {
+  "word": "cart",
+  "start": 4.16,
+  "end": 4.78
+ }
+]

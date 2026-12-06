@@ -1,0 +1,77 @@
+[
+ {
+  "word": "Hold",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "on",
+  "start": 0.31,
+  "end": 0.7
+ },
+ {
+  "word": "Same",
+  "start": 0.7,
+  "end": 1.06
+ },
+ {
+  "word": "price",
+  "start": 1.06,
+  "end": 1.42
+ },
+ {
+  "word": "as",
+  "start": 1.42,
+  "end": 1.53
+ },
+ {
+  "word": "always",
+  "start": 1.53,
+  "end": 2.16
+ },
+ {
+  "word": "But",
+  "start": 2.49,
+  "end": 2.68
+ },
+ {
+  "word": "this",
+  "start": 2.68,
+  "end": 2.86
+ },
+ {
+  "word": "bag",
+  "start": 2.86,
+  "end": 3.21
+ },
+ {
+  "word": "of",
+  "start": 3.21,
+  "end": 3.29
+ },
+ {
+  "word": "chips",
+  "start": 3.29,
+  "end": 3.78
+ },
+ {
+  "word": "is",
+  "start": 3.78,
+  "end": 3.91
+ },
+ {
+  "word": "like",
+  "start": 3.91,
+  "end": 4.12
+ },
+ {
+  "word": "half",
+  "start": 4.12,
+  "end": 4.45
+ },
+ {
+  "word": "air",
+  "start": 4.45,
+  "end": 4.94
+ }
+]

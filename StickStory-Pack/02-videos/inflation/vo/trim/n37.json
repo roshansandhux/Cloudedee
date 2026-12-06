@@ -1,0 +1,97 @@
+[
+ {
+  "word": "No",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "get",
+  "start": 0.24,
+  "end": 0.44
+ },
+ {
+  "word": "rich",
+  "start": 0.44,
+  "end": 0.7
+ },
+ {
+  "word": "quick",
+  "start": 0.7,
+  "end": 0.95
+ },
+ {
+  "word": "trick",
+  "start": 0.95,
+  "end": 1.34
+ },
+ {
+  "word": "No",
+  "start": 1.73,
+  "end": 1.95
+ },
+ {
+  "word": "secret",
+  "start": 1.95,
+  "end": 2.46
+ },
+ {
+  "word": "stock",
+  "start": 2.46,
+  "end": 2.98
+ },
+ {
+  "word": "Just",
+  "start": 3.35,
+  "end": 3.59
+ },
+ {
+  "word": "a",
+  "start": 3.59,
+  "end": 3.63
+ },
+ {
+  "word": "simple",
+  "start": 3.63,
+  "end": 4.04
+ },
+ {
+  "word": "plan",
+  "start": 4.04,
+  "end": 4.49
+ },
+ {
+  "word": "that",
+  "start": 4.49,
+  "end": 4.61
+ },
+ {
+  "word": "lets",
+  "start": 4.61,
+  "end": 4.86
+ },
+ {
+  "word": "money",
+  "start": 4.86,
+  "end": 5.19
+ },
+ {
+  "word": "run",
+  "start": 5.19,
+  "end": 5.53
+ },
+ {
+  "word": "faster",
+  "start": 5.53,
+  "end": 6.11
+ },
+ {
+  "word": "than",
+  "start": 6.11,
+  "end": 6.29
+ },
+ {
+  "word": "inflation",
+  "start": 6.29,
+  "end": 7.0
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "word": "My",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "word": "boss",
+  "start": 0.16,
+  "end": 0.53
+ },
+ {
+  "word": "gave",
+  "start": 0.53,
+  "end": 0.79
+ },
+ {
+  "word": "me",
+  "start": 0.79,
+  "end": 0.91
+ },
+ {
+  "word": "a",
+  "start": 0.91,
+  "end": 0.98
+ },
+ {
+  "word": "two",
+  "start": 0.98,
+  "end": 1.21
+ },
+ {
+  "word": "percent",
+  "start": 1.21,
+  "end": 1.63
+ },
+ {
+  "word": "raise",
+  "start": 1.63,
+  "end": 1.98
+ },
+ {
+  "word": "this",
+  "start": 1.98,
+  "end": 2.2
+ },
+ {
+  "word": "year",
+  "start": 2.2,
+  "end": 2.58
+ },
+ {
+  "word": "That's",
+  "start": 2.93,
+  "end": 3.17
+ },
+ {
+  "word": "good",
+  "start": 3.17,
+  "end": 3.49
+ },
+ {
+  "word": "right",
+  "start": 3.49,
+  "end": 3.91
+ }
+]

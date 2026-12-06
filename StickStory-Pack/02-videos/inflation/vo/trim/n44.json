@@ -1,0 +1,177 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "word": "price",
+  "start": 0.08,
+  "end": 0.52
+ },
+ {
+  "word": "on",
+  "start": 0.52,
+  "end": 0.65
+ },
+ {
+  "word": "the",
+  "start": 0.65,
+  "end": 0.72
+ },
+ {
+  "word": "shelf",
+  "start": 0.72,
+  "end": 1.11
+ },
+ {
+  "word": "didn't",
+  "start": 1.11,
+  "end": 1.42
+ },
+ {
+  "word": "change",
+  "start": 1.42,
+  "end": 2.0
+ },
+ {
+  "word": "so",
+  "start": 2.27,
+  "end": 2.39
+ },
+ {
+  "word": "most",
+  "start": 2.39,
+  "end": 2.63
+ },
+ {
+  "word": "people",
+  "start": 2.63,
+  "end": 3.03
+ },
+ {
+  "word": "never",
+  "start": 3.03,
+  "end": 3.27
+ },
+ {
+  "word": "notice",
+  "start": 3.27,
+  "end": 3.78
+ },
+ {
+  "word": "But",
+  "start": 4.26,
+  "end": 4.41
+ },
+ {
+  "word": "paying",
+  "start": 4.41,
+  "end": 4.75
+ },
+ {
+  "word": "the",
+  "start": 4.75,
+  "end": 4.81
+ },
+ {
+  "word": "same",
+  "start": 4.81,
+  "end": 5.17
+ },
+ {
+  "word": "for",
+  "start": 5.17,
+  "end": 5.29
+ },
+ {
+  "word": "less",
+  "start": 5.29,
+  "end": 5.69
+ },
+ {
+  "word": "is",
+  "start": 5.9,
+  "end": 6.01
+ },
+ {
+  "word": "still",
+  "start": 6.01,
+  "end": 6.33
+ },
+ {
+  "word": "a",
+  "start": 6.33,
+  "end": 6.38
+ },
+ {
+  "word": "price",
+  "start": 6.38,
+  "end": 6.82
+ },
+ {
+  "word": "increase",
+  "start": 6.82,
+  "end": 7.33
+ },
+ {
+  "word": "Smart",
+  "start": 7.84,
+  "end": 8.21
+ },
+ {
+  "word": "shoppers",
+  "start": 8.21,
+  "end": 8.8
+ },
+ {
+  "word": "check",
+  "start": 8.8,
+  "end": 9.1
+ },
+ {
+  "word": "the",
+  "start": 9.1,
+  "end": 9.19
+ },
+ {
+  "word": "price",
+  "start": 9.19,
+  "end": 9.52
+ },
+ {
+  "word": "per",
+  "start": 9.52,
+  "end": 9.71
+ },
+ {
+  "word": "ounce",
+  "start": 9.71,
+  "end": 10.07
+ },
+ {
+  "word": "not",
+  "start": 10.33,
+  "end": 10.54
+ },
+ {
+  "word": "just",
+  "start": 10.54,
+  "end": 10.78
+ },
+ {
+  "word": "the",
+  "start": 10.78,
+  "end": 10.87
+ },
+ {
+  "word": "price",
+  "start": 10.87,
+  "end": 11.29
+ },
+ {
+  "word": "tag",
+  "start": 11.29,
+  "end": 11.82
+ }
+]

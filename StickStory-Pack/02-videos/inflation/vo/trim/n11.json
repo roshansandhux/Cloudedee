@@ -1,0 +1,82 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "the",
+  "start": 0.14,
+  "end": 0.22
+ },
+ {
+  "word": "coconut",
+  "start": 0.22,
+  "end": 0.82
+ },
+ {
+  "word": "seller",
+  "start": 0.82,
+  "end": 1.4
+ },
+ {
+  "word": "does",
+  "start": 1.4,
+  "end": 1.65
+ },
+ {
+  "word": "the",
+  "start": 1.65,
+  "end": 1.81
+ },
+ {
+  "word": "only",
+  "start": 1.81,
+  "end": 2.18
+ },
+ {
+  "word": "logical",
+  "start": 2.18,
+  "end": 2.77
+ },
+ {
+  "word": "thing",
+  "start": 2.77,
+  "end": 3.08
+ },
+ {
+  "word": "She",
+  "start": 3.62,
+  "end": 3.78
+ },
+ {
+  "word": "raises",
+  "start": 3.78,
+  "end": 4.29
+ },
+ {
+  "word": "the",
+  "start": 4.29,
+  "end": 4.39
+ },
+ {
+  "word": "price",
+  "start": 4.39,
+  "end": 4.85
+ },
+ {
+  "word": "to",
+  "start": 4.85,
+  "end": 4.98
+ },
+ {
+  "word": "two",
+  "start": 4.98,
+  "end": 5.23
+ },
+ {
+  "word": "coins",
+  "start": 5.23,
+  "end": 5.86
+ }
+]

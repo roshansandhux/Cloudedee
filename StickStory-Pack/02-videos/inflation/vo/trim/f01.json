@@ -1,0 +1,107 @@
+[
+ {
+  "word": "No",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "way",
+  "start": 0.22,
+  "end": 0.53
+ },
+ {
+  "word": "Twenty",
+  "start": 0.53,
+  "end": 0.9
+ },
+ {
+  "word": "dollars",
+  "start": 0.9,
+  "end": 1.54
+ },
+ {
+  "word": "Ten",
+  "start": 1.89,
+  "end": 2.13
+ },
+ {
+  "word": "years",
+  "start": 2.13,
+  "end": 2.38
+ },
+ {
+  "word": "ago",
+  "start": 2.38,
+  "end": 2.73
+ },
+ {
+  "word": "this",
+  "start": 2.73,
+  "end": 2.91
+ },
+ {
+  "word": "was",
+  "start": 2.91,
+  "end": 3.08
+ },
+ {
+  "word": "a",
+  "start": 3.08,
+  "end": 3.13
+ },
+ {
+  "word": "pizza",
+  "start": 3.13,
+  "end": 3.76
+ },
+ {
+  "word": "a",
+  "start": 3.76,
+  "end": 3.8
+ },
+ {
+  "word": "movie",
+  "start": 3.8,
+  "end": 4.37
+ },
+ {
+  "word": "and",
+  "start": 4.37,
+  "end": 4.5
+ },
+ {
+  "word": "popcorn",
+  "start": 4.5,
+  "end": 5.2
+ },
+ {
+  "word": "Tonight",
+  "start": 5.64,
+  "end": 6.08
+ },
+ {
+  "word": "I'm",
+  "start": 6.08,
+  "end": 6.29
+ },
+ {
+  "word": "living",
+  "start": 6.29,
+  "end": 6.56
+ },
+ {
+  "word": "like",
+  "start": 6.56,
+  "end": 6.75
+ },
+ {
+  "word": "a",
+  "start": 6.75,
+  "end": 6.79
+ },
+ {
+  "word": "king",
+  "start": 6.79,
+  "end": 7.27
+ }
+]

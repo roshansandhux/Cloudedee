@@ -1,0 +1,97 @@
+[
+ {
+  "word": "That's",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "inflation",
+  "start": 0.27,
+  "end": 0.98
+ },
+ {
+  "word": "Prices",
+  "start": 1.42,
+  "end": 1.84
+ },
+ {
+  "word": "slowly",
+  "start": 1.84,
+  "end": 2.33
+ },
+ {
+  "word": "go",
+  "start": 2.33,
+  "end": 2.58
+ },
+ {
+  "word": "up",
+  "start": 2.58,
+  "end": 2.73
+ },
+ {
+  "word": "over",
+  "start": 2.73,
+  "end": 2.92
+ },
+ {
+  "word": "time",
+  "start": 2.92,
+  "end": 3.36
+ },
+ {
+  "word": "And",
+  "start": 3.36,
+  "end": 3.45
+ },
+ {
+  "word": "when",
+  "start": 3.79,
+  "end": 3.98
+ },
+ {
+  "word": "prices",
+  "start": 3.98,
+  "end": 4.46
+ },
+ {
+  "word": "go",
+  "start": 4.46,
+  "end": 4.72
+ },
+ {
+  "word": "up",
+  "start": 4.72,
+  "end": 5.01
+ },
+ {
+  "word": "each",
+  "start": 5.19,
+  "end": 5.46
+ },
+ {
+  "word": "dollar",
+  "start": 5.46,
+  "end": 5.79
+ },
+ {
+  "word": "buys",
+  "start": 5.79,
+  "end": 6.27
+ },
+ {
+  "word": "a",
+  "start": 6.27,
+  "end": 6.33
+ },
+ {
+  "word": "little",
+  "start": 6.33,
+  "end": 6.57
+ },
+ {
+  "word": "less",
+  "start": 6.57,
+  "end": 7.05
+ }
+]

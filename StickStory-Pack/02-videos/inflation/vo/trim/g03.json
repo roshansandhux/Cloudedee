@@ -1,0 +1,127 @@
+[
+ {
+  "word": "Here's",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "a",
+  "start": 0.28,
+  "end": 0.35
+ },
+ {
+  "word": "trick",
+  "start": 0.35,
+  "end": 0.82
+ },
+ {
+  "word": "Divide",
+  "start": 0.98,
+  "end": 1.34
+ },
+ {
+  "word": "seventy",
+  "start": 1.34,
+  "end": 1.82
+ },
+ {
+  "word": "two",
+  "start": 1.82,
+  "end": 2.18
+ },
+ {
+  "word": "by",
+  "start": 2.18,
+  "end": 2.33
+ },
+ {
+  "word": "the",
+  "start": 2.33,
+  "end": 2.47
+ },
+ {
+  "word": "inflation",
+  "start": 2.47,
+  "end": 3.12
+ },
+ {
+  "word": "rate",
+  "start": 3.12,
+  "end": 3.52
+ },
+ {
+  "word": "At",
+  "start": 3.85,
+  "end": 4.0
+ },
+ {
+  "word": "three",
+  "start": 4.0,
+  "end": 4.29
+ },
+ {
+  "word": "percent",
+  "start": 4.29,
+  "end": 4.86
+ },
+ {
+  "word": "that's",
+  "start": 5.07,
+  "end": 5.32
+ },
+ {
+  "word": "twenty",
+  "start": 5.32,
+  "end": 5.61
+ },
+ {
+  "word": "four",
+  "start": 5.61,
+  "end": 6.07
+ },
+ {
+  "word": "So",
+  "start": 6.4,
+  "end": 6.56
+ },
+ {
+  "word": "every",
+  "start": 6.56,
+  "end": 6.76
+ },
+ {
+  "word": "twenty",
+  "start": 6.76,
+  "end": 7.06
+ },
+ {
+  "word": "four",
+  "start": 7.06,
+  "end": 7.31
+ },
+ {
+  "word": "years",
+  "start": 7.31,
+  "end": 7.61
+ },
+ {
+  "word": "or",
+  "start": 7.61,
+  "end": 7.65
+ },
+ {
+  "word": "so",
+  "start": 7.65,
+  "end": 8.09
+ },
+ {
+  "word": "prices",
+  "start": 8.09,
+  "end": 8.67
+ },
+ {
+  "word": "double",
+  "start": 8.67,
+  "end": 9.18
+ }
+]

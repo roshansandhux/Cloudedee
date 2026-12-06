@@ -1,0 +1,157 @@
+[
+ {
+  "word": "Inflation",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "word": "huh",
+  "start": 0.6,
+  "end": 0.99
+ },
+ {
+  "word": "Sit",
+  "start": 1.19,
+  "end": 1.46
+ },
+ {
+  "word": "down",
+  "start": 1.46,
+  "end": 1.98
+ },
+ {
+  "word": "When",
+  "start": 2.28,
+  "end": 2.39
+ },
+ {
+  "word": "I",
+  "start": 2.39,
+  "end": 2.48
+ },
+ {
+  "word": "was",
+  "start": 2.48,
+  "end": 2.66
+ },
+ {
+  "word": "your",
+  "start": 2.66,
+  "end": 2.81
+ },
+ {
+  "word": "age",
+  "start": 2.81,
+  "end": 3.38
+ },
+ {
+  "word": "a",
+  "start": 3.56,
+  "end": 3.64
+ },
+ {
+  "word": "loaf",
+  "start": 3.64,
+  "end": 3.97
+ },
+ {
+  "word": "of",
+  "start": 3.97,
+  "end": 4.12
+ },
+ {
+  "word": "bread",
+  "start": 4.12,
+  "end": 4.48
+ },
+ {
+  "word": "cost",
+  "start": 4.48,
+  "end": 4.82
+ },
+ {
+  "word": "about",
+  "start": 4.82,
+  "end": 5.05
+ },
+ {
+  "word": "a",
+  "start": 5.05,
+  "end": 5.11
+ },
+ {
+  "word": "quarter",
+  "start": 5.11,
+  "end": 5.58
+ },
+ {
+  "word": "A",
+  "start": 5.95,
+  "end": 6.01
+ },
+ {
+  "word": "movie",
+  "start": 6.01,
+  "end": 6.34
+ },
+ {
+  "word": "ticket",
+  "start": 6.34,
+  "end": 6.73
+ },
+ {
+  "word": "was",
+  "start": 6.73,
+  "end": 6.89
+ },
+ {
+  "word": "a",
+  "start": 6.89,
+  "end": 6.95
+ },
+ {
+  "word": "dollar",
+  "start": 6.95,
+  "end": 7.28
+ },
+ {
+  "word": "fifty",
+  "start": 7.28,
+  "end": 7.88
+ },
+ {
+  "word": "Gas",
+  "start": 8.24,
+  "end": 8.57
+ },
+ {
+  "word": "was",
+  "start": 8.57,
+  "end": 8.81
+ },
+ {
+  "word": "thirty",
+  "start": 8.81,
+  "end": 9.09
+ },
+ {
+  "word": "six",
+  "start": 9.09,
+  "end": 9.42
+ },
+ {
+  "word": "cents",
+  "start": 9.42,
+  "end": 9.76
+ },
+ {
+  "word": "a",
+  "start": 9.76,
+  "end": 9.8
+ },
+ {
+  "word": "gallon",
+  "start": 9.8,
+  "end": 10.41
+ }
+]

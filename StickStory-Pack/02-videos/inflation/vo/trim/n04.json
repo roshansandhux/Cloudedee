@@ -1,0 +1,82 @@
+[
+ {
+  "word": "Nobody",
+  "start": 0.0,
+  "end": 0.53
+ },
+ {
+  "word": "stole",
+  "start": 0.53,
+  "end": 0.9
+ },
+ {
+  "word": "it",
+  "start": 0.9,
+  "end": 1.07
+ },
+ {
+  "word": "Something",
+  "start": 1.34,
+  "end": 1.73
+ },
+ {
+  "word": "quieter",
+  "start": 1.73,
+  "end": 2.25
+ },
+ {
+  "word": "did",
+  "start": 2.25,
+  "end": 2.61
+ },
+ {
+  "word": "Something",
+  "start": 2.91,
+  "end": 3.29
+ },
+ {
+  "word": "that's",
+  "start": 3.29,
+  "end": 3.55
+ },
+ {
+  "word": "in",
+  "start": 3.55,
+  "end": 3.62
+ },
+ {
+  "word": "your",
+  "start": 3.62,
+  "end": 3.72
+ },
+ {
+  "word": "wallet",
+  "start": 3.72,
+  "end": 4.18
+ },
+ {
+  "word": "right",
+  "start": 4.18,
+  "end": 4.4
+ },
+ {
+  "word": "now",
+  "start": 4.4,
+  "end": 4.75
+ },
+ {
+  "word": "It's",
+  "start": 5.09,
+  "end": 5.26
+ },
+ {
+  "word": "called",
+  "start": 5.26,
+  "end": 5.62
+ },
+ {
+  "word": "inflation",
+  "start": 5.62,
+  "end": 6.44
+ }
+]

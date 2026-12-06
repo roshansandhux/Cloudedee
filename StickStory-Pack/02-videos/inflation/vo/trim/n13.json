@@ -1,0 +1,132 @@
+[
+ {
+  "word": "It",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "can",
+  "start": 0.12,
+  "end": 0.26
+ },
+ {
+  "word": "happen",
+  "start": 0.26,
+  "end": 0.64
+ },
+ {
+  "word": "the",
+  "start": 0.64,
+  "end": 0.79
+ },
+ {
+  "word": "other",
+  "start": 0.79,
+  "end": 0.99
+ },
+ {
+  "word": "way",
+  "start": 0.99,
+  "end": 1.24
+ },
+ {
+  "word": "too",
+  "start": 1.24,
+  "end": 1.69
+ },
+ {
+  "word": "If",
+  "start": 2.1,
+  "end": 2.25
+ },
+ {
+  "word": "a",
+  "start": 2.25,
+  "end": 2.29
+ },
+ {
+  "word": "storm",
+  "start": 2.29,
+  "end": 2.84
+ },
+ {
+  "word": "wipes",
+  "start": 2.84,
+  "end": 3.15
+ },
+ {
+  "word": "out",
+  "start": 3.15,
+  "end": 3.36
+ },
+ {
+  "word": "half",
+  "start": 3.36,
+  "end": 3.61
+ },
+ {
+  "word": "the",
+  "start": 3.61,
+  "end": 3.7
+ },
+ {
+  "word": "coconuts",
+  "start": 3.7,
+  "end": 4.39
+ },
+ {
+  "word": "there",
+  "start": 4.39,
+  "end": 4.82
+ },
+ {
+  "word": "are",
+  "start": 4.82,
+  "end": 4.89
+ },
+ {
+  "word": "fewer",
+  "start": 4.89,
+  "end": 5.34
+ },
+ {
+  "word": "to",
+  "start": 5.34,
+  "end": 5.44
+ },
+ {
+  "word": "go",
+  "start": 5.44,
+  "end": 5.73
+ },
+ {
+  "word": "around",
+  "start": 5.73,
+  "end": 6.2
+ },
+ {
+  "word": "And",
+  "start": 6.62,
+  "end": 6.73
+ },
+ {
+  "word": "prices",
+  "start": 6.73,
+  "end": 7.24
+ },
+ {
+  "word": "go",
+  "start": 7.24,
+  "end": 7.52
+ },
+ {
+  "word": "up",
+  "start": 7.52,
+  "end": 7.63
+ },
+ {
+  "word": "again",
+  "start": 7.63,
+  "end": 8.07
+ }
+]

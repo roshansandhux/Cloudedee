@@ -1,0 +1,42 @@
+[
+ {
+  "word": "Maybe",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "more",
+  "start": 0.42,
+  "end": 0.9
+ },
+ {
+  "word": "Better",
+  "start": 1.12,
+  "end": 1.35
+ },
+ {
+  "word": "start",
+  "start": 1.35,
+  "end": 1.66
+ },
+ {
+  "word": "saving",
+  "start": 1.66,
+  "end": 2.13
+ },
+ {
+  "word": "for",
+  "start": 2.13,
+  "end": 2.26
+ },
+ {
+  "word": "that",
+  "start": 2.26,
+  "end": 2.49
+ },
+ {
+  "word": "pizza",
+  "start": 2.49,
+  "end": 3.16
+ }
+]

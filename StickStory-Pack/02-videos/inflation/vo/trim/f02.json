@@ -1,0 +1,47 @@
+[
+ {
+  "word": "For",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "one",
+  "start": 0.13,
+  "end": 0.41
+ },
+ {
+  "word": "pizza",
+  "start": 0.41,
+  "end": 0.94
+ },
+ {
+  "word": "It",
+  "start": 1.19,
+  "end": 1.31
+ },
+ {
+  "word": "used",
+  "start": 1.31,
+  "end": 1.57
+ },
+ {
+  "word": "to",
+  "start": 1.57,
+  "end": 1.64
+ },
+ {
+  "word": "be",
+  "start": 1.64,
+  "end": 1.78
+ },
+ {
+  "word": "twelve",
+  "start": 1.78,
+  "end": 2.18
+ },
+ {
+  "word": "bucks",
+  "start": 2.18,
+  "end": 2.76
+ }
+]

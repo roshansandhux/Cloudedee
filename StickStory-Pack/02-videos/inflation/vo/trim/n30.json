@@ -1,0 +1,107 @@
+[
+ {
+  "word": "Grandpa",
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "word": "did",
+  "start": 0.58,
+  "end": 0.76
+ },
+ {
+  "word": "something",
+  "start": 0.76,
+  "end": 1.13
+ },
+ {
+  "word": "much",
+  "start": 1.13,
+  "end": 1.45
+ },
+ {
+  "word": "harder",
+  "start": 1.45,
+  "end": 1.83
+ },
+ {
+  "word": "Nothing",
+  "start": 2.41,
+  "end": 2.79
+ },
+ {
+  "word": "He",
+  "start": 3.31,
+  "end": 3.4
+ },
+ {
+  "word": "kept",
+  "start": 3.4,
+  "end": 3.68
+ },
+ {
+  "word": "his",
+  "start": 3.68,
+  "end": 3.84
+ },
+ {
+  "word": "job",
+  "start": 3.84,
+  "end": 4.42
+ },
+ {
+  "word": "kept",
+  "start": 4.61,
+  "end": 4.88
+ },
+ {
+  "word": "his",
+  "start": 4.88,
+  "end": 5.03
+ },
+ {
+  "word": "emergency",
+  "start": 5.03,
+  "end": 5.7
+ },
+ {
+  "word": "fund",
+  "start": 5.7,
+  "end": 6.41
+ },
+ {
+  "word": "and",
+  "start": 6.41,
+  "end": 6.51
+ },
+ {
+  "word": "kept",
+  "start": 6.51,
+  "end": 6.82
+ },
+ {
+  "word": "investing",
+  "start": 6.82,
+  "end": 7.43
+ },
+ {
+  "word": "a",
+  "start": 7.43,
+  "end": 7.48
+ },
+ {
+  "word": "little",
+  "start": 7.48,
+  "end": 7.79
+ },
+ {
+  "word": "every",
+  "start": 7.79,
+  "end": 8.06
+ },
+ {
+  "word": "month",
+  "start": 8.06,
+  "end": 8.55
+ }
+]

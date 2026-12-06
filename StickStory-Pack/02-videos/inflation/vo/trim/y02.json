@@ -1,0 +1,52 @@
+[
+ {
+  "word": "Wait",
+  "start": 0.0,
+  "end": 0.45
+ },
+ {
+  "word": "Everyone",
+  "start": 0.45,
+  "end": 0.89
+ },
+ {
+  "word": "has",
+  "start": 0.89,
+  "end": 1.11
+ },
+ {
+  "word": "double",
+  "start": 1.11,
+  "end": 1.39
+ },
+ {
+  "word": "the",
+  "start": 1.39,
+  "end": 1.46
+ },
+ {
+  "word": "money",
+  "start": 1.46,
+  "end": 1.86
+ },
+ {
+  "word": "and",
+  "start": 1.86,
+  "end": 2.03
+ },
+ {
+  "word": "nobody",
+  "start": 2.03,
+  "end": 2.48
+ },
+ {
+  "word": "is",
+  "start": 2.48,
+  "end": 2.62
+ },
+ {
+  "word": "richer",
+  "start": 2.62,
+  "end": 3.15
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "day",
+  "start": 0.26,
+  "end": 0.61
+ },
+ {
+  "word": "the",
+  "start": 0.71,
+  "end": 0.84
+ },
+ {
+  "word": "island's",
+  "start": 0.84,
+  "end": 1.26
+ },
+ {
+  "word": "mayor",
+  "start": 1.26,
+  "end": 1.54
+ },
+ {
+  "word": "has",
+  "start": 1.89,
+  "end": 2.05
+ },
+ {
+  "word": "a",
+  "start": 2.05,
+  "end": 2.1
+ },
+ {
+  "word": "brilliant",
+  "start": 2.1,
+  "end": 2.71
+ },
+ {
+  "word": "idea",
+  "start": 2.71,
+  "end": 3.31
+ }
+]

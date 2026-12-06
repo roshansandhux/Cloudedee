@@ -1,0 +1,162 @@
+[
+ {
+  "word": "Here's",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "the",
+  "start": 0.28,
+  "end": 0.36
+ },
+ {
+  "word": "problem",
+  "start": 0.36,
+  "end": 0.81
+ },
+ {
+  "word": "If",
+  "start": 1.4,
+  "end": 1.49
+ },
+ {
+  "word": "the",
+  "start": 1.49,
+  "end": 1.56
+ },
+ {
+  "word": "car",
+  "start": 1.56,
+  "end": 1.86
+ },
+ {
+  "word": "costs",
+  "start": 1.86,
+  "end": 2.33
+ },
+ {
+  "word": "ten",
+  "start": 2.33,
+  "end": 2.59
+ },
+ {
+  "word": "thousand",
+  "start": 2.59,
+  "end": 3.01
+ },
+ {
+  "word": "dollars",
+  "start": 3.01,
+  "end": 3.41
+ },
+ {
+  "word": "today",
+  "start": 3.41,
+  "end": 3.82
+ },
+ {
+  "word": "and",
+  "start": 4.14,
+  "end": 4.24
+ },
+ {
+  "word": "prices",
+  "start": 4.24,
+  "end": 4.72
+ },
+ {
+  "word": "rise",
+  "start": 4.72,
+  "end": 5.17
+ },
+ {
+  "word": "three",
+  "start": 5.17,
+  "end": 5.45
+ },
+ {
+  "word": "percent",
+  "start": 5.45,
+  "end": 5.86
+ },
+ {
+  "word": "a",
+  "start": 5.86,
+  "end": 5.89
+ },
+ {
+  "word": "year",
+  "start": 5.89,
+  "end": 6.3
+ },
+ {
+  "word": "then",
+  "start": 6.6,
+  "end": 6.77
+ },
+ {
+  "word": "in",
+  "start": 6.77,
+  "end": 6.91
+ },
+ {
+  "word": "ten",
+  "start": 6.91,
+  "end": 7.18
+ },
+ {
+  "word": "years",
+  "start": 7.18,
+  "end": 7.6
+ },
+ {
+  "word": "that",
+  "start": 7.96,
+  "end": 8.12
+ },
+ {
+  "word": "same",
+  "start": 8.12,
+  "end": 8.51
+ },
+ {
+  "word": "car",
+  "start": 8.51,
+  "end": 8.83
+ },
+ {
+  "word": "costs",
+  "start": 8.83,
+  "end": 9.32
+ },
+ {
+  "word": "about",
+  "start": 9.32,
+  "end": 9.63
+ },
+ {
+  "word": "thirteen",
+  "start": 9.63,
+  "end": 10.18
+ },
+ {
+  "word": "thousand",
+  "start": 10.18,
+  "end": 10.57
+ },
+ {
+  "word": "four",
+  "start": 10.57,
+  "end": 10.84
+ },
+ {
+  "word": "hundred",
+  "start": 10.84,
+  "end": 11.18
+ },
+ {
+  "word": "dollars",
+  "start": 11.18,
+  "end": 11.75
+ }
+]

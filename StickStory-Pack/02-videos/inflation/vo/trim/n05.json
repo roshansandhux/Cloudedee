@@ -1,0 +1,67 @@
+[
+ {
+  "word": "Finn",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "did",
+  "start": 0.4,
+  "end": 0.6
+ },
+ {
+  "word": "what",
+  "start": 0.6,
+  "end": 0.78
+ },
+ {
+  "word": "every",
+  "start": 0.78,
+  "end": 1.06
+ },
+ {
+  "word": "confused",
+  "start": 1.06,
+  "end": 1.74
+ },
+ {
+  "word": "grandson",
+  "start": 1.74,
+  "end": 2.39
+ },
+ {
+  "word": "does",
+  "start": 2.39,
+  "end": 2.76
+ },
+ {
+  "word": "He",
+  "start": 3.18,
+  "end": 3.27
+ },
+ {
+  "word": "went",
+  "start": 3.27,
+  "end": 3.46
+ },
+ {
+  "word": "to",
+  "start": 3.46,
+  "end": 3.53
+ },
+ {
+  "word": "see",
+  "start": 3.53,
+  "end": 3.78
+ },
+ {
+  "word": "Grandpa",
+  "start": 3.78,
+  "end": 4.47
+ },
+ {
+  "word": "Walter",
+  "start": 4.47,
+  "end": 5.01
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "word": "Ten",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "thousand",
+  "start": 0.26,
+  "end": 0.63
+ },
+ {
+  "word": "dollars",
+  "start": 0.63,
+  "end": 1.16
+ },
+ {
+  "word": "In",
+  "start": 1.47,
+  "end": 1.6
+ },
+ {
+  "word": "ten",
+  "start": 1.6,
+  "end": 1.82
+ },
+ {
+  "word": "years",
+  "start": 1.82,
+  "end": 2.14
+ },
+ {
+  "word": "I'm",
+  "start": 2.14,
+  "end": 2.25
+ },
+ {
+  "word": "buying",
+  "start": 2.25,
+  "end": 2.58
+ },
+ {
+  "word": "my",
+  "start": 2.58,
+  "end": 2.73
+ },
+ {
+  "word": "dream",
+  "start": 2.73,
+  "end": 3.03
+ },
+ {
+  "word": "car",
+  "start": 3.03,
+  "end": 3.43
+ },
+ {
+  "word": "Cash",
+  "start": 3.71,
+  "end": 4.21
+ },
+ {
+  "word": "No",
+  "start": 4.21,
+  "end": 4.43
+ },
+ {
+  "word": "loans",
+  "start": 4.43,
+  "end": 5.06
+ }
+]

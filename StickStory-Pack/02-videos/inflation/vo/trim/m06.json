@@ -1,0 +1,37 @@
+[
+ {
+  "word": "It",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "still",
+  "start": 0.14,
+  "end": 0.4
+ },
+ {
+  "word": "has",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "that",
+  "start": 0.64,
+  "end": 0.83
+ },
+ {
+  "word": "new",
+  "start": 0.83,
+  "end": 0.99
+ },
+ {
+  "word": "car",
+  "start": 0.99,
+  "end": 1.25
+ },
+ {
+  "word": "smell",
+  "start": 1.25,
+  "end": 1.72
+ }
+]

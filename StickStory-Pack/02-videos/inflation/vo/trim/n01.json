@@ -1,0 +1,67 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "is",
+  "start": 0.22,
+  "end": 0.45
+ },
+ {
+  "word": "Finn",
+  "start": 0.45,
+  "end": 0.83
+ },
+ {
+  "word": "Today",
+  "start": 1.27,
+  "end": 1.75
+ },
+ {
+  "word": "Finn",
+  "start": 1.96,
+  "end": 2.25
+ },
+ {
+  "word": "found",
+  "start": 2.25,
+  "end": 2.56
+ },
+ {
+  "word": "something",
+  "start": 2.56,
+  "end": 2.93
+ },
+ {
+  "word": "amazing",
+  "start": 2.93,
+  "end": 3.52
+ },
+ {
+  "word": "in",
+  "start": 3.52,
+  "end": 3.64
+ },
+ {
+  "word": "an",
+  "start": 3.64,
+  "end": 3.74
+ },
+ {
+  "word": "old",
+  "start": 3.74,
+  "end": 4.02
+ },
+ {
+  "word": "winter",
+  "start": 4.02,
+  "end": 4.39
+ },
+ {
+  "word": "jacket",
+  "start": 4.39,
+  "end": 4.98
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "word": "My",
+  "start": 0.0,
+  "end": 0.15
+ },
+ {
+  "word": "cereal",
+  "start": 0.15,
+  "end": 0.61
+ },
+ {
+  "word": "box",
+  "start": 0.61,
+  "end": 0.98
+ },
+ {
+  "word": "got",
+  "start": 0.98,
+  "end": 1.19
+ },
+ {
+  "word": "taller",
+  "start": 1.19,
+  "end": 1.67
+ },
+ {
+  "word": "but",
+  "start": 1.84,
+  "end": 2.02
+ },
+ {
+  "word": "there's",
+  "start": 2.02,
+  "end": 2.25
+ },
+ {
+  "word": "less",
+  "start": 2.25,
+  "end": 2.5
+ },
+ {
+  "word": "cereal",
+  "start": 2.5,
+  "end": 2.94
+ },
+ {
+  "word": "inside",
+  "start": 2.94,
+  "end": 3.52
+ },
+ {
+  "word": "How",
+  "start": 3.92,
+  "end": 4.15
+ },
+ {
+  "word": "is",
+  "start": 4.15,
+  "end": 4.29
+ },
+ {
+  "word": "that",
+  "start": 4.29,
+  "end": 4.48
+ },
+ {
+  "word": "even",
+  "start": 4.48,
+  "end": 4.74
+ },
+ {
+  "word": "possible",
+  "start": 4.74,
+  "end": 5.39
+ }
+]

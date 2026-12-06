@@ -1,0 +1,42 @@
+[
+ {
+  "word": "Grandpa",
+  "start": 0.0,
+  "end": 0.63
+ },
+ {
+  "word": "how",
+  "start": 0.82,
+  "end": 0.97
+ },
+ {
+  "word": "do",
+  "start": 0.97,
+  "end": 1.04
+ },
+ {
+  "word": "you",
+  "start": 1.04,
+  "end": 1.19
+ },
+ {
+  "word": "remember",
+  "start": 1.19,
+  "end": 1.72
+ },
+ {
+  "word": "all",
+  "start": 1.72,
+  "end": 1.97
+ },
+ {
+  "word": "these",
+  "start": 1.97,
+  "end": 2.2
+ },
+ {
+  "word": "prices",
+  "start": 2.2,
+  "end": 2.99
+ }
+]

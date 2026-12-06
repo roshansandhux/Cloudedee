@@ -21,6 +21,8 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 | millionaire-50 | I Tried Living Like a Millionaire for 7 Days on $50 | 2D | delivered (99-exports/millionaire-50.mp4, 3:02) |
 | cheap-cars | Why Rich People Drive Cheap Cars | 2D | delivered (99-exports/cheap-cars.mp4, 2:58) |
 | lottery-broke | Why Lottery Winners Go Broke | 2D | delivered (99-exports/lottery-broke.mp4, 2:32) |
+| inflation | Inflation – An Animated Story | 2D | delivered (99-exports/inflation.mp4, 10:58) |
 | coffee-2190 | $2,190 on Coffee (3D) | 3D | delivered (99-exports/coffee-2190.mp4, 2:00) |
 - Standard ending for every video: Finn says "If you enjoyed this, hit like and subscribe!" (LIKE + SUBSCRIBE buttons + bell), then the FINN STICKS wordmark. NO next-topic tease in the video; give the next title to the viewer in chat instead.
 - Soft background music through the whole video (viewer asked), lightly ducked under voices so it stays audible.
+- Preferred format now: "<Finance topic> – An Animated Story" (narrated story with characters, finance/stocks niche), long-form (~11 min).

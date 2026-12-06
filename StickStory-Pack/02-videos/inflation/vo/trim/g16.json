@@ -1,0 +1,62 @@
+[
+ {
+  "word": "When",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "you've",
+  "start": 0.12,
+  "end": 0.29
+ },
+ {
+  "word": "paid",
+  "start": 0.29,
+  "end": 0.61
+ },
+ {
+  "word": "for",
+  "start": 0.61,
+  "end": 0.75
+ },
+ {
+  "word": "things",
+  "start": 0.75,
+  "end": 1.25
+ },
+ {
+  "word": "for",
+  "start": 1.25,
+  "end": 1.36
+ },
+ {
+  "word": "seventy",
+  "start": 1.36,
+  "end": 1.87
+ },
+ {
+  "word": "years",
+  "start": 1.87,
+  "end": 2.29
+ },
+ {
+  "word": "the",
+  "start": 2.57,
+  "end": 2.67
+ },
+ {
+  "word": "prices",
+  "start": 2.67,
+  "end": 3.25
+ },
+ {
+  "word": "remember",
+  "start": 3.25,
+  "end": 3.79
+ },
+ {
+  "word": "you",
+  "start": 3.79,
+  "end": 4.16
+ }
+]

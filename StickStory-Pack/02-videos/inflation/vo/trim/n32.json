@@ -1,0 +1,157 @@
+[
+ {
+  "word": "That's",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "why",
+  "start": 0.21,
+  "end": 0.38
+ },
+ {
+  "word": "money",
+  "start": 0.38,
+  "end": 0.63
+ },
+ {
+  "word": "you",
+  "start": 0.63,
+  "end": 0.76
+ },
+ {
+  "word": "need",
+  "start": 0.76,
+  "end": 0.99
+ },
+ {
+  "word": "soon",
+  "start": 0.99,
+  "end": 1.33
+ },
+ {
+  "word": "stays",
+  "start": 1.33,
+  "end": 1.66
+ },
+ {
+  "word": "somewhere",
+  "start": 1.66,
+  "end": 2.1
+ },
+ {
+  "word": "safe",
+  "start": 2.1,
+  "end": 2.57
+ },
+ {
+  "word": "Only",
+  "start": 3.06,
+  "end": 3.33
+ },
+ {
+  "word": "money",
+  "start": 3.33,
+  "end": 3.63
+ },
+ {
+  "word": "you",
+  "start": 3.63,
+  "end": 3.76
+ },
+ {
+  "word": "won't",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "word": "touch",
+  "start": 4.08,
+  "end": 4.43
+ },
+ {
+  "word": "for",
+  "start": 4.43,
+  "end": 4.55
+ },
+ {
+  "word": "many",
+  "start": 4.55,
+  "end": 4.82
+ },
+ {
+  "word": "years",
+  "start": 4.82,
+  "end": 5.18
+ },
+ {
+  "word": "goes",
+  "start": 5.18,
+  "end": 5.42
+ },
+ {
+  "word": "into",
+  "start": 5.42,
+  "end": 5.59
+ },
+ {
+  "word": "stocks",
+  "start": 5.59,
+  "end": 6.21
+ },
+ {
+  "word": "That",
+  "start": 6.67,
+  "end": 6.85
+ },
+ {
+  "word": "way",
+  "start": 6.85,
+  "end": 7.17
+ },
+ {
+  "word": "a",
+  "start": 7.17,
+  "end": 7.28
+ },
+ {
+  "word": "crash",
+  "start": 7.28,
+  "end": 7.84
+ },
+ {
+  "word": "is",
+  "start": 7.84,
+  "end": 7.96
+ },
+ {
+  "word": "a",
+  "start": 7.96,
+  "end": 8.0
+ },
+ {
+  "word": "bad",
+  "start": 8.0,
+  "end": 8.4
+ },
+ {
+  "word": "year",
+  "start": 8.4,
+  "end": 8.67
+ },
+ {
+  "word": "not",
+  "start": 8.99,
+  "end": 9.18
+ },
+ {
+  "word": "a",
+  "start": 9.18,
+  "end": 9.23
+ },
+ {
+  "word": "disaster",
+  "start": 9.23,
+  "end": 10.03
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "word": "Finn",
+  "start": 0.16,
+  "end": 0.57
+ },
+ {
+  "word": "ran",
+  "start": 0.57,
+  "end": 1.04
+ },
+ {
+  "word": "to",
+  "start": 1.04,
+  "end": 1.13
+ },
+ {
+  "word": "his",
+  "start": 1.13,
+  "end": 1.3
+ },
+ {
+  "word": "favorite",
+  "start": 1.3,
+  "end": 1.79
+ },
+ {
+  "word": "pizza",
+  "start": 1.79,
+  "end": 2.21
+ },
+ {
+  "word": "place",
+  "start": 2.21,
+  "end": 2.67
+ }
+]

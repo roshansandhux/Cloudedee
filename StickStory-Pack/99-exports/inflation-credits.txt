@@ -1,0 +1,17 @@
+INFLATION – AN ANIMATED STORY (Finn Sticks)
+
+Voices: AI-generated text-to-speech (Kokoro, offline)
+  Narrator: bm_lewis | Finn: am_michael | Grandpa Walter: bm_george | Maya: af_heart
+  Shopkeeper: am_echo | Mayor: am_fenrir
+Art & animation: drawn entirely in code (Remotion / SVG). No stock footage, no AI images.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+
+Facts used (rounded, for storytelling):
+- Long-run U.S. inflation ≈ 3%/yr; many central banks target ~2%.
+- ~1970 U.S. prices: bread ≈ 25¢, movie ticket ≈ $1.50, gas ≈ 36¢/gal.
+- U.S. CPI rose ≈ 9% over the 12 months to June 2022.
+- Zimbabwe issued a 100-trillion-dollar note (2008-09).
+- S&P 500 long-run average ≈ 10%/yr (≈ 7% after inflation); fell ≈ 50% in 2007-09 and recovered over the next few years.
+Historical averages are not a promise of future returns.
+
+Disclaimer: For entertainment and education only. Not financial advice. Characters are fictional.

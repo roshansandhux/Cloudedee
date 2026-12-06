@@ -1,0 +1,82 @@
+[
+ {
+  "word": "Most",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "expensive",
+  "start": 0.24,
+  "end": 0.91
+ },
+ {
+  "word": "twenty",
+  "start": 0.91,
+  "end": 1.29
+ },
+ {
+  "word": "dollars",
+  "start": 1.29,
+  "end": 1.83
+ },
+ {
+  "word": "in",
+  "start": 1.92,
+  "end": 2.04
+ },
+ {
+  "word": "this",
+  "start": 2.04,
+  "end": 2.22
+ },
+ {
+  "word": "family",
+  "start": 2.22,
+  "end": 2.79
+ },
+ {
+  "word": "It",
+  "start": 3.13,
+  "end": 3.25
+ },
+ {
+  "word": "taught",
+  "start": 3.25,
+  "end": 3.53
+ },
+ {
+  "word": "you",
+  "start": 3.53,
+  "end": 3.66
+ },
+ {
+  "word": "more",
+  "start": 3.66,
+  "end": 3.91
+ },
+ {
+  "word": "than",
+  "start": 3.91,
+  "end": 4.09
+ },
+ {
+  "word": "any",
+  "start": 4.09,
+  "end": 4.3
+ },
+ {
+  "word": "class",
+  "start": 4.3,
+  "end": 4.87
+ },
+ {
+  "word": "ever",
+  "start": 4.87,
+  "end": 5.09
+ },
+ {
+  "word": "did",
+  "start": 5.09,
+  "end": 5.61
+ }
+]

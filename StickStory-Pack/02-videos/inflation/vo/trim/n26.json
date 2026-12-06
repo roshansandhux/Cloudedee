@@ -1,0 +1,37 @@
+[
+ {
+  "word": "And",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "runner",
+  "start": 0.17,
+  "end": 0.45
+ },
+ {
+  "word": "number",
+  "start": 0.45,
+  "end": 0.75
+ },
+ {
+  "word": "four",
+  "start": 0.75,
+  "end": 1.2
+ },
+ {
+  "word": "The",
+  "start": 1.53,
+  "end": 1.6
+ },
+ {
+  "word": "stock",
+  "start": 1.6,
+  "end": 2.09
+ },
+ {
+  "word": "market",
+  "start": 2.09,
+  "end": 2.66
+ }
+]

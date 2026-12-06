@@ -1,0 +1,554 @@
+[
+[
+"n01",
+0.6,
+4.98,
+"This is Finn. Today, Finn found something amazing in an old winter jacket."
+],
+[
+"f01",
+6.08,
+7.27,
+"No way. Twenty dollars! Ten years ago, this was a pizza, a movie, and popcorn. Tonight, I'm living like a king."
+],
+[
+"n02",
+13.95,
+2.67,
+"So Finn ran to his favorite pizza place."
+],
+[
+"k01",
+17.12,
+2.03,
+"That'll be twenty two fifty."
+],
+[
+"f02",
+19.54,
+2.77,
+"For one pizza? It used to be twelve bucks!"
+],
+[
+"k02",
+22.71,
+2.8,
+"Used to be. Everything costs more now, kid."
+],
+[
+"n03",
+26.31,
+4.74,
+"Finn walked home with one slice, one soda, and one very big question."
+],
+[
+"f03",
+31.55,
+4.15,
+"Wait. My twenty dollars didn't change. So who stole the other half?"
+],
+[
+"n04",
+36.49,
+6.44,
+"Nobody stole it. Something quieter did. Something that's in your wallet right now. It's called inflation."
+],
+[
+"n05",
+47.93,
+5.01,
+"Finn did what every confused grandson does. He went to see Grandpa Walter."
+],
+[
+"g01",
+53.54,
+10.41,
+"Inflation, huh? Sit down. When I was your age, a loaf of bread cost about a quarter. A movie ticket was a dollar fifty. Gas was thirty six cents a gallon."
+],
+[
+"f04",
+64.45,
+3.93,
+"Thirty six cents? Grandpa, I paid more than that for a sticker."
+],
+[
+"g02",
+68.88,
+5.87,
+"That's the point. The bread didn't get better. It's the same bread. Your dollar just got weaker."
+],
+[
+"n06",
+75.56,
+7.05,
+"That's inflation. Prices slowly go up over time. And when prices go up, each dollar buys a little less."
+],
+[
+"n07",
+83.31,
+10.8,
+"In America, prices have gone up around three percent a year on average over the long run. Three percent sounds tiny. But it never stops. And it stacks, year after year."
+],
+[
+"g03",
+94.71,
+9.18,
+"Here's a trick. Divide seventy two by the inflation rate. At three percent, that's twenty four. So every twenty four years or so, prices double."
+],
+[
+"f05",
+104.39,
+3.76,
+"So when I'm your age, a pizza could cost like eighty dollars?"
+],
+[
+"g04",
+108.56,
+3.16,
+"Maybe more. Better start saving for that pizza."
+],
+[
+"f19",
+112.21,
+2.99,
+"Grandpa, how do you remember all these prices?"
+],
+[
+"g16",
+115.61,
+4.16,
+"When you've paid for things for seventy years, the prices remember you."
+],
+[
+"n08",
+122.77,
+10.54,
+"But why does this happen? Let's visit a tiny island. On Coconut Island, there are ten coconuts, and ten shiny coins. So one coconut costs one coin."
+],
+[
+"n09",
+133.9,
+3.31,
+"One day, the island's mayor has a brilliant idea."
+],
+[
+"y01",
+137.61,
+3.26,
+"People want more money? Easy. I'll just make more coins!"
+],
+[
+"n10",
+141.57,
+7.4,
+"Now there are twenty coins. But still only ten coconuts. Everyone has more money, and everyone wants a coconut."
+],
+[
+"n11",
+149.57,
+5.86,
+"So the coconut seller does the only logical thing. She raises the price to two coins."
+],
+[
+"y02",
+155.93,
+3.15,
+"Wait. Everyone has double the money, and nobody is richer?"
+],
+[
+"n12",
+159.78,
+8.65,
+"Exactly. When money grows faster than the stuff we can buy, prices go up. Economists call it too much money chasing too few goods."
+],
+[
+"n13",
+169.13,
+8.07,
+"It can happen the other way too. If a storm wipes out half the coconuts, there are fewer to go around. And prices go up again."
+],
+[
+"n14",
+177.91,
+10.44,
+"In real life, both happen. More money flows into the economy. Companies pay more for workers, shipping and materials. And all of it shows up on the price tag."
+],
+[
+"n15",
+189.05,
+9.79,
+"Most countries actually want a little inflation. Around two percent a year is a common goal. A little keeps the economy moving. A lot is a disaster."
+],
+[
+"n16",
+201.84,
+8.36,
+"Finn told all of this to his sister, Maya. Maya is the best saver in the family. She keeps her savings in a jar. Under her bed."
+],
+[
+"m01",
+210.7,
+5.06,
+"Ten thousand dollars. In ten years, I'm buying my dream car. Cash. No loans."
+],
+[
+"f06",
+216.15,
+1.38,
+"Maya. About that jar."
+],
+[
+"n17",
+218.34,
+11.75,
+"Here's the problem. If the car costs ten thousand dollars today, and prices rise three percent a year, then in ten years, that same car costs about thirteen thousand four hundred dollars."
+],
+[
+"n18",
+230.78,
+9.07,
+"Maya's jar still has exactly ten thousand dollars. Not a single bill is missing. But now it only buys about three quarters of the car."
+],
+[
+"m02",
+240.36,
+2.81,
+"So I did everything right, and I still lost money?"
+],
+[
+"f07",
+243.57,
+3.49,
+"You didn't lose dollars. You lost what the dollars can do."
+],
+[
+"n19",
+247.86,
+7.92,
+"That's the sneaky part about inflation. Your bank balance never shows it. The number stays the same. It just buys less."
+],
+[
+"n20",
+256.58,
+11.16,
+"And sometimes it's not three percent. In twenty twenty two, prices in America rose about nine percent in a single year. Groceries, rent, gas. Everything at once."
+],
+[
+"n21",
+268.44,
+9.66,
+"In Zimbabwe, prices rose so fast, the government printed a one hundred trillion dollar bill. Not long after, it was barely enough for a bus ticket."
+],
+[
+"m03",
+278.6,
+2.23,
+"Okay. The jar is officially fired."
+],
+[
+"n42",
+283.83,
+5.28,
+"The next morning, Finn noticed inflation hiding somewhere else. In his snack drawer."
+],
+[
+"f17",
+289.61,
+4.94,
+"Hold on. Same price as always. But this bag of chips is, like, half air."
+],
+[
+"n43",
+295.25,
+11.32,
+"That's called shrinkflation. Instead of raising the price, some companies quietly make the product smaller. Fewer chips. Smaller candy bars. Thinner rolls of toilet paper."
+],
+[
+"m07",
+307.06,
+5.39,
+"My cereal box got taller, but there's less cereal inside. How is that even possible?"
+],
+[
+"n44",
+313.15,
+11.82,
+"The price on the shelf didn't change, so most people never notice. But paying the same for less is still a price increase. Smart shoppers check the price per ounce, not just the price tag."
+],
+[
+"f18",
+325.47,
+2.97,
+"From now on, I'm counting every single chip."
+],
+[
+"n45",
+329.04,
+2.93,
+"He made it to forty one. Then he ate the rest."
+],
+[
+"n22",
+334.97,
+6.48,
+"So how do you fight something you can't see? Grandpa Walter had an answer. He'd been fighting it for fifty years."
+],
+[
+"g05",
+342.05,
+9.42,
+"Think of it like a race. Inflation is a runner. It jogs along at around three percent a year. Your money has to run faster, or it falls behind."
+],
+[
+"n23",
+352.27,
+6.55,
+"Runner number one. Cash under the bed. It doesn't move at all. Inflation passes it on the first lap."
+],
+[
+"n24",
+359.52,
+7.24,
+"Runner number two. A regular savings account. Many pay well under one percent. Still slower than inflation."
+],
+[
+"n25",
+367.46,
+13.35,
+"Runner number three. A high yield savings account. At times, these have paid close to inflation, or a bit more. Great for an emergency fund, and money you need soon. But it's not built to make you rich."
+],
+[
+"n26",
+381.61,
+2.66,
+"And runner number four. The stock market."
+],
+[
+"g06",
+384.87,
+12.2,
+"When you buy a stock, you own a tiny piece of a real company. When prices go up, good companies can raise their prices too. So over time, their profits and their value tend to grow."
+],
+[
+"n27",
+397.87,
+12.86,
+"Over the last hundred years, the S and P five hundred, a basket of five hundred big American companies, has grown around ten percent a year on average. That's roughly seven percent after inflation."
+],
+[
+"f08",
+411.23,
+3.42,
+"Seven beats three. Easy. Put everything in stocks!"
+],
+[
+"g07",
+415.06,
+3.29,
+"Not so fast, sonny. That runner trips. A lot."
+],
+[
+"n28",
+421.35,
+10.25,
+"In two thousand eight, Grandpa Walter had his savings in an index fund. A simple fund that owns hundreds of companies at once. Then the market crashed."
+],
+[
+"n29",
+432.3,
+7.39,
+"In just over a year, his account fell by about half. The news was terrifying. His friends were selling everything."
+],
+[
+"g08",
+440.3,
+4.97,
+"My neighbor Harold sold at the bottom. Said he'd buy back in when things felt safe."
+],
+[
+"n30",
+446.07,
+8.55,
+"Grandpa did something much harder. Nothing. He kept his job, kept his emergency fund, and kept investing a little every month."
+],
+[
+"n31",
+455.42,
+8.22,
+"Within about four years, the market had climbed back. Harold was still waiting for it to feel safe. Prices had moved on without him."
+],
+[
+"n46",
+464.34,
+12.07,
+"If Grandpa had sold too, he would have locked in his losses at the worst possible moment. Instead, the shares he bought while everything was on sale became some of his best investments ever."
+],
+[
+"g15",
+476.91,
+4.79,
+"When the whole store is half price, you don't run out screaming. You grab a cart."
+],
+[
+"g09",
+482.3,
+3.34,
+"The market rewards patience. It punishes panic."
+],
+[
+"n32",
+486.43,
+10.03,
+"That's why money you need soon stays somewhere safe. Only money you won't touch for many years goes into stocks. That way, a crash is a bad year, not a disaster."
+],
+[
+"n33",
+499.46,
+3.42,
+"Finn had one more question. And it was about his job."
+],
+[
+"f09",
+503.38,
+3.91,
+"My boss gave me a two percent raise this year. That's good, right?"
+],
+[
+"g10",
+507.8,
+2.2,
+"And how much did prices go up?"
+],
+[
+"f10",
+510.4,
+0.98,
+"Four percent."
+],
+[
+"g11",
+511.88,
+3.08,
+"Then congratulations. You got a pay cut."
+],
+[
+"n34",
+515.76,
+13.1,
+"If your pay grows slower than prices, you can buy less than last year, even with a bigger number on your paycheck. That's why raises matter, and why learning new skills is one of the best inflation fighters there is."
+],
+[
+"n35",
+529.66,
+12.66,
+"But inflation isn't bad for everyone. With a fixed rate loan, like many mortgages, your payment stays the same, while your income hopefully goes up. So the loan gets a little easier to pay every year."
+],
+[
+"f11",
+542.83,
+4.06,
+"So inflation is a villain. Except when it's secretly helping you."
+],
+[
+"g12",
+547.29,
+2.55,
+"Now you're thinking like an old man."
+],
+[
+"n36",
+552.84,
+2.5,
+"So that night, Finn and Maya made a plan."
+],
+[
+"f12",
+555.83,
+6.76,
+"Step one. Keep a few months of expenses in a high yield savings account. That's our emergency fund."
+],
+[
+"m04",
+563.09,
+6.56,
+"Step two. Money for the car, which we need in a few years, stays safe too. No stock market roller coaster."
+],
+[
+"f13",
+570.15,
+8.51,
+"Step three. Money we won't need for ten years or more goes into a low cost index fund. A little every month. Automatically."
+],
+[
+"m05",
+579.16,
+2.06,
+"Step four. Don't panic when it drops."
+],
+[
+"f14",
+581.72,
+5.11,
+"And step five. Get better at our jobs, so our pay grows faster than prices."
+],
+[
+"n37",
+587.63,
+7.0,
+"No get rich quick trick. No secret stock. Just a simple plan that lets money run faster than inflation."
+],
+[
+"n38",
+597.62,
+10.34,
+"Ten years later. Maya bought her car. Paid in cash. And it cost more than ten thousand dollars, just like the math said. But this time, her money had kept up."
+],
+[
+"m06",
+608.46,
+1.72,
+"It still has that new car smell."
+],
+[
+"n39",
+610.98,
+9.81,
+"Finn's index fund had gone up, and down, and up again. Twice he wanted to sell. Twice he didn't. Today, it's worth a lot more than everything he put in."
+],
+[
+"n40",
+621.6,
+5.34,
+"And Grandpa Walter framed something on his wall. Finn's old twenty dollar bill."
+],
+[
+"g13",
+627.53,
+5.61,
+"Most expensive twenty dollars in this family. It taught you more than any class ever did."
+],
+[
+"n41",
+633.94,
+6.28,
+"Prices will keep rising. That's not something you can stop. But you can make sure your money runs faster."
+],
+[
+"f15",
+640.92,
+2.47,
+"Grandpa. Want to get pizza? My treat."
+],
+[
+"g14",
+643.79,
+2.78,
+"At these prices? Bring your index fund."
+],
+[
+"f16",
+647.77,
+2.86,
+"If you enjoyed this, hit like and subscribe!"
+]
+]

@@ -22,8 +22,10 @@ export const walk = (p: Pose, s: number, on: boolean, sp = 1.9): Pose => { if (!
 export const MouthCtx = createContext<Record<string, string>>({});
 const MOUTHS: Pose["mouth"][] = ["soft", "o", "grin", "laugh"];
 
-export type Acc = { hat?: boolean; mono?: boolean; glasses?: boolean; shades?: boolean; stache?: boolean; whiteHair?: boolean; chain?: boolean; cap?: string };
-const Accessories: React.FC<Acc> = ({ hat, mono, glasses, shades, stache, whiteHair, cap }) => <g>
+export type Acc = { hat?: boolean; mono?: boolean; glasses?: boolean; shades?: boolean; stache?: boolean; whiteHair?: boolean; chain?: boolean; cap?: string; hair?: string; crown?: boolean };
+const Accessories: React.FC<Acc> = ({ hat, mono, glasses, shades, stache, whiteHair, cap, hair, crown }) => <g>
+  {hair && <g fill={hair} stroke={INK} strokeWidth={3.5} strokeLinejoin="round"><circle cx={-50} cy={-6} r={17} /><path d="M-50,22 Q-60,-44 0,-54 Q60,-44 50,22 L40,20 Q42,-22 8,-30 Q-14,-12 -40,-10 L-42,20Z" /></g>}
+  {crown && <path d="M-34,-40 L-38,-78 L-18,-58 L0,-86 L18,-58 L38,-78 L34,-40Z" fill="#f2b134" stroke={INK} strokeWidth={4} strokeLinejoin="round" />}
   {whiteHair && <g fill="#f4f4f6" stroke={INK} strokeWidth={3.5}><path d="M-48,-6 Q-62,-30 -40,-40 Q-50,-20 -38,-14Z" /><path d="M48,-6 Q62,-30 40,-40 Q50,-20 38,-14Z" /><path d="M-14,-46 Q0,-58 14,-46 Q0,-50 -14,-46Z" /></g>}
   {glasses && <g fill="rgba(220,240,255,0.35)" stroke={INK} strokeWidth={3.5}><circle cx={-15} cy={-3} r={12} /><circle cx={15} cy={-3} r={12} /><path d="M-3,-4 L3,-4" /></g>}
   {shades && <g><path d="M-32,-12 L-2,-12 L-5,6 Q-18,12 -29,4Z M2,-12 L32,-12 L29,4 Q18,12 5,6Z" fill="#14151b" stroke={INK} strokeWidth={3} /><path d="M-2,-10 L2,-10" stroke={INK} strokeWidth={4} /><path d="M-24,-8 L-16,-8" stroke="#fff" strokeWidth={3} opacity={0.6} strokeLinecap="round" /></g>}

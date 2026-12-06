@@ -1,0 +1,32 @@
+[
+ {
+  "word": "Okay",
+  "start": 0.0,
+  "end": 0.57
+ },
+ {
+  "word": "The",
+  "start": 0.67,
+  "end": 0.77
+ },
+ {
+  "word": "jar",
+  "start": 0.77,
+  "end": 1.13
+ },
+ {
+  "word": "is",
+  "start": 1.13,
+  "end": 1.25
+ },
+ {
+  "word": "officially",
+  "start": 1.25,
+  "end": 1.66
+ },
+ {
+  "word": "fired",
+  "start": 1.66,
+  "end": 2.23
+ }
+]

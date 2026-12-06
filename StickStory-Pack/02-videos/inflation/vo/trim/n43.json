@@ -1,0 +1,127 @@
+[
+ {
+  "word": "That's",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "called",
+  "start": 0.25,
+  "end": 0.57
+ },
+ {
+  "word": "shrinkflation",
+  "start": 0.57,
+  "end": 1.4
+ },
+ {
+  "word": "Instead",
+  "start": 1.84,
+  "end": 2.18
+ },
+ {
+  "word": "of",
+  "start": 2.18,
+  "end": 2.31
+ },
+ {
+  "word": "raising",
+  "start": 2.31,
+  "end": 2.71
+ },
+ {
+  "word": "the",
+  "start": 2.71,
+  "end": 2.79
+ },
+ {
+  "word": "price",
+  "start": 2.79,
+  "end": 3.19
+ },
+ {
+  "word": "some",
+  "start": 3.43,
+  "end": 3.65
+ },
+ {
+  "word": "companies",
+  "start": 3.65,
+  "end": 4.13
+ },
+ {
+  "word": "quietly",
+  "start": 4.13,
+  "end": 4.7
+ },
+ {
+  "word": "make",
+  "start": 4.7,
+  "end": 4.93
+ },
+ {
+  "word": "the",
+  "start": 4.93,
+  "end": 5.01
+ },
+ {
+  "word": "product",
+  "start": 5.01,
+  "end": 5.46
+ },
+ {
+  "word": "smaller",
+  "start": 5.46,
+  "end": 5.97
+ },
+ {
+  "word": "Fewer",
+  "start": 6.52,
+  "end": 6.9
+ },
+ {
+  "word": "chips",
+  "start": 6.9,
+  "end": 7.37
+ },
+ {
+  "word": "Smaller",
+  "start": 7.73,
+  "end": 8.23
+ },
+ {
+  "word": "candy",
+  "start": 8.23,
+  "end": 8.63
+ },
+ {
+  "word": "bars",
+  "start": 8.63,
+  "end": 9.1
+ },
+ {
+  "word": "Thinner",
+  "start": 9.37,
+  "end": 9.69
+ },
+ {
+  "word": "rolls",
+  "start": 9.69,
+  "end": 10.24
+ },
+ {
+  "word": "of",
+  "start": 10.24,
+  "end": 10.35
+ },
+ {
+  "word": "toilet",
+  "start": 10.35,
+  "end": 10.81
+ },
+ {
+  "word": "paper",
+  "start": 10.81,
+  "end": 11.32
+ }
+]

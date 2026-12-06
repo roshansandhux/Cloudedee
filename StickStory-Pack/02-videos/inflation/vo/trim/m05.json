@@ -1,0 +1,37 @@
+[
+ {
+  "word": "Step",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "four",
+  "start": 0.27,
+  "end": 0.73
+ },
+ {
+  "word": "Don't",
+  "start": 0.73,
+  "end": 0.93
+ },
+ {
+  "word": "panic",
+  "start": 0.93,
+  "end": 1.27
+ },
+ {
+  "word": "when",
+  "start": 1.27,
+  "end": 1.38
+ },
+ {
+  "word": "it",
+  "start": 1.38,
+  "end": 1.45
+ },
+ {
+  "word": "drops",
+  "start": 1.45,
+  "end": 2.06
+ }
+]
