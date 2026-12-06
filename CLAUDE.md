@@ -111,6 +111,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `homer` | Homer – the talking house (fin16) | house with window eyes, door mouth, chimney smoke, little legs (`Homer` in fin16 kit, not a rig) | offline Kokoro am_santa ×1.02 | `kokoro:am_santa` |
 | `bondie` | Bondie – a talking US Treasury bond (fin17) | engraved green-bordered certificate, big eyes, red bow tie, gold US seal, coupon tabs, little legs (`Bondie` in fin17 kit, not a rig) | offline Kokoro am_liam ×1.04 +5% | `kokoro:am_liam` |
 | `gavin` | Gavin the Gavel – talking Senate gavel, "Order! Order!", lives in a drawer (fin18) | wooden gavel head with face, handle body, little legs, sound block (`Gavin` in fin18 kit, not a rig) | offline Kokoro am_michael ×0.98 pitched −10% | `kokoro:am_michael` |
+| `rocky` | Rocky – talking iron-ore rock in a yellow hard hat, Aussie ("G'day", "Hooroo") (fin20) | red-brown rock, hard hat, little legs (`Rocky` in fin20 kit, not a rig) | offline Kokoro bm_lewis ×1.02 pitched −12% | `kokoro:bm_lewis` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -345,6 +346,14 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Built in StickStory-Pack/00-setup/engine/src/videos/fin19-gold-banks (scripts in 02-videos/fin19-gold-banks-shorts). Looks: Finn maroon puffer + mustard tee; Tyler lime; Ruth lilac. Props: Bar, Pile, Vault, Basket, Drawer, Taco.
 - Tyler panic-sold his bar for tacos (now a taco wrapper); Ruth: "my sock drawer doesn't watch the news", "gold on credit is a pie made of debt"; Swipe: "buy the dip on my card"; moth flies by.
 - Facts: 675 t bought Jan–Sep 2026 (≈ $79B at $3,650), Q3 321 t, Oct net +40 t (China, Poland buyers; Russia, Kazakhstan, Turkey reported sellers, Turkey ≈ −83 t YTD); gold ≈ $3,650 Dec 4 (≈ −35% from ≈ $5,600). Music: epic_tension (s1), dark_news (s2), −15 dB.
+
+### fin20 – "Why Australia's Stock Market Is Mostly Banks and Rocks" (10:08, StickStory documentary format, no captions, NO Shorts)
+- First video under the "first 30 seconds" rule: opens straight on the hook (miners −12% in one week, crown lost, "not in a year, not in a month, in five trading days"), no logo first; intro after the hook. Built in StickStory-Pack/00-setup/engine/src/videos/fin20-asx (Chapter template, speaker slot tyler/ruth/rocky/swipe). vidIQ had 0 credits – titles unscored.
+- New character **Rocky** (iron ore: "basically the skeleton of every skyscraper", sits on a boat "thinking about my life choices", cousin Copper "cries when the internet gets slow", "Hooroo!").
+- Tyler: phone dying because the neighbour's cat sneezed, "I'd be 26, with a mortgage and a back problem", promises a spreadsheet. Ruth: chalk scoreboard man, "cheese plate with a hard hat", reinvested dividends since the 90s ("my shares had babies" → Tyler: "Grandma's a share farm"), world fund ("eggs, meet more baskets"). Swipe: "mining on credit". Moth bought one share of a tiny Aussie company, waiting for his first dividend.
+- Facts: week to Nov 20 2026 ASX 200 −5%+ (worst since 2022), miners −12%+; BHP −12.67% → $51.40, CBA $287.2B passed BHP $266.1B, BHP back to $53.99; copper ≈ −10%; ASX 200 9,161.9 Dec 4 (≈ 1.45% under 9,296.7, 7 up days); financials ≈ 33%, materials ≈ 25%, CBA ≈ 10%; 2007 ≈ 6,850 → −54% → price record back Jul 2019 (≈ 11.7 yrs), with dividends ≈ 2013; yield 4%+; franking $100 → $30 tax + $70 + $30 credit, ≈ +2%/yr; SG 12%, super $4.7T; Australia ≈ 1.5–2% of world shares; 58% local vs 16% international.
+- Looks: Finn green jacket + yellow tee; Tyler sky blue; Ruth terracotta. Locations: dark red hook stage, green studio, Sydney harbour day, red-curtain pizza room, sea with ore ship, purple crown stage, wood-panel chart room, green dividend orchard, franking office, super beach, starry world-pizza room, corkboard rules room, chalkboard recap, sunset harbour.
+- Thumbnails: dark ochre "NEW KING" (bank on throne, rock tumbling off), retro outback "12 YEARS" + hourglass, top-down pizza on checkered cloth "60% OF IT?!". Music: curious_explainer.
 
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.

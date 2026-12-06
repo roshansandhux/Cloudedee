@@ -1,0 +1,698 @@
+{
+"duration": 607.55,
+"lines": [
+{
+"id": "f201",
+"who": "finn",
+"t": 0.4,
+"t2": 7.788,
+"text": "In one week in November, Australia's biggest miners lost more than twelve percent. The most valuable company in the country lost its crown."
+},
+{
+"id": "f202",
+"who": "finn",
+"t": 7.988,
+"t2": 13.617,
+"text": "Not in a year. Not in a month. In five trading days. The whole market had its worst week since twenty twenty two."
+},
+{
+"id": "f203",
+"who": "finn",
+"t": 13.817,
+"t2": 22.673,
+"text": "And here's the strangest part. Nothing collapsed in Australia. No mine caved in. The trigger was investors in America getting nervous about artificial intelligence."
+},
+{
+"id": "t201",
+"who": "tyler",
+"t": 22.873,
+"t2": 25.848,
+"text": "Wait. Robots in California made Australian rocks cheaper?"
+},
+{
+"id": "f204",
+"who": "finn",
+"t": 26.048,
+"t2": 31.598,
+"text": "Kind of! And that one weird chain tells you everything about the A S X. Let me show you how it really works."
+},
+{
+"id": "f205",
+"who": "finn",
+"t": 33.198,
+"t2": 40.061,
+"text": "I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice, by the way. My piggy bank is currently a moth hotel."
+},
+{
+"id": "f206",
+"who": "finn",
+"t": 40.261,
+"t2": 49.683,
+"text": "Today: what the A S X actually is, why it's mostly banks and rocks, the twelve year wait, a tax trick almost nobody outside Australia knows, and what it all means for your money."
+},
+{
+"id": "f207",
+"who": "finn",
+"t": 50.683,
+"t2": 59.932,
+"text": "First, the basics. The A S X is the Australian Securities Exchange, in Sydney. It's a giant marketplace where people buy and sell tiny pieces of companies, called shares."
+},
+{
+"id": "t202",
+"who": "tyler",
+"t": 60.132,
+"t2": 62.52,
+"text": "So it's like a farmers market. But for companies."
+},
+{
+"id": "f208",
+"who": "finn",
+"t": 62.72,
+"t2": 70.704,
+"text": "Exactly. And when people say the market went up, they usually mean the A S X two hundred. That's a scoreboard of the two hundred biggest companies listed there."
+},
+{
+"id": "f209",
+"who": "finn",
+"t": 70.904,
+"t2": 79.542,
+"text": "On Friday, December fourth, it closed at about nine thousand, one hundred sixty two points. That's only about one and a half percent below its high of the last year."
+},
+{
+"id": "r201",
+"who": "ruth",
+"t": 79.742,
+"t2": 84.397,
+"text": "In my day the scoreboard was a man with chalk, sweetie. He had excellent handwriting."
+},
+{
+"id": "f210",
+"who": "finn",
+"t": 84.597,
+"t2": 91.057,
+"text": "Wait, but the scary week? It didn't stay scary. Seven winning days in a row. Markets panic fast, and calm down quietly."
+},
+{
+"id": "t203",
+"who": "tyler",
+"t": 91.257,
+"t2": 94.446,
+"text": "So if I'd panicked and sold, I would have sold right at the bottom?"
+},
+{
+"id": "f211",
+"who": "finn",
+"t": 94.646,
+"t2": 101.027,
+"text": "That's how most people lose money in the stock market. Not by picking bad companies. By running out the door at the wrong time."
+},
+{
+"id": "f212",
+"who": "finn",
+"t": 102.027,
+"t2": 107.192,
+"text": "Now let's open the A S X up and look inside. Imagine the whole market is one big pizza."
+},
+{
+"id": "f213",
+"who": "finn",
+"t": 107.392,
+"t2": 116.222,
+"text": "About one third of the pizza is financials. Banks, insurers, money businesses. Another quarter is materials. Mostly mining companies digging stuff out of the ground."
+},
+{
+"id": "t204",
+"who": "tyler",
+"t": 116.422,
+"t2": 119.16,
+"text": "So almost sixty percent of the pizza is banks and rocks?"
+},
+{
+"id": "f214",
+"who": "finn",
+"t": 119.36,
+"t2": 126.187,
+"text": "Pretty much! And one single bank, Commonwealth Bank, is about ten percent of the whole index by itself. One slice. Ten percent."
+},
+{
+"id": "r202",
+"who": "ruth",
+"t": 126.387,
+"t2": 130.157,
+"text": "That's not a pizza, darling. That's a cheese plate with a hard hat."
+},
+{
+"id": "f215",
+"who": "finn",
+"t": 130.357,
+"t2": 138.955,
+"text": "Compare that to America, where the biggest slices are tech companies. Phones, chips, software. Australia's market is old school: lending money and digging holes."
+},
+{
+"id": "f216",
+"who": "finn",
+"t": 139.155,
+"t2": 146.794,
+"text": "That's not good or bad. It just means the A S X moves when two things move. Interest rates, which drive the banks. And China, which drives the miners."
+},
+{
+"id": "f217",
+"who": "finn",
+"t": 147.794,
+"t2": 150.411,
+"text": "To understand the miners, meet a friend of mine."
+},
+{
+"id": "k201",
+"who": "rocky",
+"t": 150.611,
+"t2": 160.573,
+"text": "G'day! I'm Rocky. Iron ore. Dug up in Western Australia, shipped across the ocean, melted into steel. I'm basically a skyscraper waiting to happen."
+},
+{
+"id": "f218",
+"who": "finn",
+"t": 160.773,
+"t2": 168.529,
+"text": "Most of Rocky's family gets shipped to China, which makes more steel than anyone. So when China builds a lot, miners like B H P make a lot."
+},
+{
+"id": "k202",
+"who": "rocky",
+"t": 168.729,
+"t2": 173.769,
+"text": "And when China stops building, I just sit on a boat. Thinking about my life choices."
+},
+{
+"id": "f219",
+"who": "finn",
+"t": 173.969,
+"t2": 180.59,
+"text": "But November was different. The sell-off started with fears about the A I trade in America. And one metal got dragged in: copper."
+},
+{
+"id": "f220",
+"who": "finn",
+"t": 180.79,
+"t2": 191.124,
+"text": "Copper goes into data centers, power lines, all the wiring that A I needs. So some traders treat copper like an A I bet. When A I stocks wobbled, copper fell about ten percent, to a seven month low."
+},
+{
+"id": "k203",
+"who": "rocky",
+"t": 191.324,
+"t2": 195.847,
+"text": "Copper's my cousin. Very dramatic. Cries when the internet gets slow."
+},
+{
+"id": "f221",
+"who": "finn",
+"t": 196.047,
+"t2": 203.994,
+"text": "So here's the chain. Nervous A I investors in America. Copper drops. Mining stocks drop. And Australia's market has its worst week in years."
+},
+{
+"id": "t205",
+"who": "tyler",
+"t": 204.194,
+"t2": 207.111,
+"text": "That's like my phone dying because my neighbor's cat sneezed."
+},
+{
+"id": "f222",
+"who": "finn",
+"t": 207.311,
+"t2": 214.123,
+"text": "That's actually a great way to put it. When your market is a quarter mining, you're connected to the whole planet, whether you like it or not."
+},
+{
+"id": "f223",
+"who": "finn",
+"t": 215.123,
+"t2": 221.6,
+"text": "Now the crown. Before that week, the most valuable company on the A S X was B H P, the giant mining company."
+},
+{
+"id": "f224",
+"who": "finn",
+"t": 221.8,
+"t2": 227.951,
+"text": "Then B H P fell about twelve point seven percent in one week, to fifty one dollars forty. A seven month low."
+},
+{
+"id": "f225",
+"who": "finn",
+"t": 228.151,
+"t2": 236.024,
+"text": "And Commonwealth Bank walked right past it. About two hundred eighty seven billion dollars, versus about two hundred sixty six billion for B H P."
+},
+{
+"id": "r203",
+"who": "ruth",
+"t": 236.224,
+"t2": 242.359,
+"text": "A bank beating a mine. The bank didn't even have to dig, sweetie. It just sat there and charged interest."
+},
+{
+"id": "t206",
+"who": "tyler",
+"t": 242.559,
+"t2": 243.822,
+"text": "So B H P is finished?"
+},
+{
+"id": "f226",
+"who": "finn",
+"t": 244.022,
+"t2": 251.323,
+"text": "Nope! Just a few days later it was back near fifty four dollars. Up about five percent from the bottom. The crown is a hat. Hats move around."
+},
+{
+"id": "f227",
+"who": "finn",
+"t": 251.523,
+"t2": 257.916,
+"text": "The lesson: the biggest company today isn't always the biggest company next week. Rankings are a snapshot, not a promise."
+},
+{
+"id": "f228",
+"who": "finn",
+"t": 258.916,
+"t2": 261.986,
+"text": "Okay. Now the part most people don't know. Get comfortable."
+},
+{
+"id": "f229",
+"who": "finn",
+"t": 262.186,
+"t2": 269.342,
+"text": "In November two thousand seven, the A S X two hundred hit a record, around six thousand eight hundred fifty points. Life was good."
+},
+{
+"id": "f230",
+"who": "finn",
+"t": 269.542,
+"t2": 276.985,
+"text": "Then the global financial crisis hit. By February two thousand nine, the index had fallen about fifty four percent. More than half. Gone."
+},
+{
+"id": "t207",
+"who": "tyler",
+"t": 277.185,
+"t2": 280.188,
+"text": "Okay but it bounced back fast, right? Like B H P?"
+},
+{
+"id": "f231",
+"who": "finn",
+"t": 280.388,
+"t2": 285.726,
+"text": "The price index didn't get back to that record until July twenty nineteen. Almost twelve years later."
+},
+{
+"id": "t208",
+"who": "tyler",
+"t": 285.926,
+"t2": 289.466,
+"text": "Twelve years?! I'd be twenty six! I'd have a mortgage! And a back problem!"
+},
+{
+"id": "k204",
+"who": "rocky",
+"t": 289.666,
+"t2": 292.533,
+"text": "I was in a boat for most of it. Very long trip."
+},
+{
+"id": "f232",
+"who": "finn",
+"t": 292.733,
+"t2": 299.355,
+"text": "So if you only look at the price, the A S X looked like a terrible investment for over a decade. But that's not the whole story."
+},
+{
+"id": "r204",
+"who": "ruth",
+"t": 299.555,
+"t2": 304.077,
+"text": "It never is, sweetie. The price is the cover. The good part is inside the book."
+},
+{
+"id": "f233",
+"who": "finn",
+"t": 305.077,
+"t2": 312.413,
+"text": "Australian companies love paying dividends. That's a slice of the profit sent straight to the people who own the shares. Usually twice a year."
+},
+{
+"id": "f234",
+"who": "finn",
+"t": 312.613,
+"t2": 319.983,
+"text": "The A S X has one of the higher dividend yields in the world. Over four percent a year has been common. Banks and miners are famous for it."
+},
+{
+"id": "f235",
+"who": "finn",
+"t": 320.183,
+"t2": 329.13,
+"text": "Now watch this. If you count the dividends, and reinvest them, the market got back to its two thousand seven high by around twenty thirteen. Not twelve years. About six."
+},
+{
+"id": "t209",
+"who": "tyler",
+"t": 329.33,
+"t2": 331.433,
+"text": "So the dividends cut the waiting time in half?"
+},
+{
+"id": "f236",
+"who": "finn",
+"t": 331.633,
+"t2": 337.809,
+"text": "Basically! The price chart was sad. The total return chart was way less sad. Same market, two different stories."
+},
+{
+"id": "r205",
+"who": "ruth",
+"t": 338.009,
+"t2": 344.32,
+"text": "I reinvested every dividend since the nineties. My shares had babies, and then the babies had babies."
+},
+{
+"id": "t210",
+"who": "tyler",
+"t": 344.52,
+"t2": 345.838,
+"text": "Grandma's a share farm."
+},
+{
+"id": "f237",
+"who": "finn",
+"t": 346.038,
+"t2": 351.816,
+"text": "So when someone says the market went nowhere for twelve years, ask them one question. Did you count the dividends?"
+},
+{
+"id": "f238",
+"who": "finn",
+"t": 352.816,
+"t2": 356.011,
+"text": "And now, the Australian secret weapon. Franking credits."
+},
+{
+"id": "t211",
+"who": "tyler",
+"t": 356.211,
+"t2": 359.121,
+"text": "Franking? Sounds like a guy named Frank doing something weird."
+},
+{
+"id": "f239",
+"who": "finn",
+"t": 359.321,
+"t2": 365.12,
+"text": "Here's how it works. An Australian company makes a profit. It pays company tax first. Usually thirty percent."
+},
+{
+"id": "f240",
+"who": "finn",
+"t": 365.32,
+"t2": 371.352,
+"text": "So out of one hundred dollars of profit, thirty goes to tax, and the company pays you a seventy dollar dividend."
+},
+{
+"id": "f241",
+"who": "finn",
+"t": 371.552,
+"t2": 379.157,
+"text": "But the dividend comes with a little note attached. It says: tax was already paid on this money. That note is the franking credit. Thirty dollars worth."
+},
+{
+"id": "r206",
+"who": "ruth",
+"t": 379.357,
+"t2": 383.78,
+"text": "So the government doesn't tax the same money twice. Even they think that would be rude."
+},
+{
+"id": "f242",
+"who": "finn",
+"t": 383.98,
+"t2": 391.591,
+"text": "Right. When you do your tax return, that credit counts as tax you already paid. If your tax rate is low, you can even get some of it back as a refund."
+},
+{
+"id": "f243",
+"who": "finn",
+"t": 391.791,
+"t2": 400.321,
+"text": "Some analysts estimate franking adds about two percent a year to returns for Australian investors. That's one big reason Aussies love their local shares."
+},
+{
+"id": "k205",
+"who": "rocky",
+"t": 400.521,
+"t2": 403.466,
+"text": "I'd frank my credits too. If I knew what that meant."
+},
+{
+"id": "f244",
+"who": "finn",
+"t": 404.466,
+"t2": 409.012,
+"text": "Now the biggest money pile in Australia. Superannuation. Super, for short."
+},
+{
+"id": "f245",
+"who": "finn",
+"t": 409.212,
+"t2": 418.517,
+"text": "Every employer must put twelve percent of your wages into a retirement fund. Earn seventy thousand dollars a year, and about eight thousand four hundred goes into super. Automatically."
+},
+{
+"id": "t212",
+"who": "tyler",
+"t": 418.717,
+"t2": 422.809,
+"text": "Free money I can't touch until I'm old? That's the most grandma thing I've ever heard."
+},
+{
+"id": "r207",
+"who": "ruth",
+"t": 423.009,
+"t2": 426.185,
+"text": "Thank you, Tyler. That's the nicest thing you've said all week."
+},
+{
+"id": "f246",
+"who": "finn",
+"t": 426.385,
+"t2": 436.24,
+"text": "All those little twelve percents add up. Australia's super funds hold about four point seven trillion dollars. That's roughly one hundred seventy thousand dollars for every person in the country."
+},
+{
+"id": "f247",
+"who": "finn",
+"t": 436.44,
+"t2": 444.374,
+"text": "And a big chunk of that money is invested in A S X shares. So millions of Australians own Commonwealth Bank and B H P, and they don't even know it."
+},
+{
+"id": "t213",
+"who": "tyler",
+"t": 444.574,
+"t2": 448.036,
+"text": "Wait, so in November, my super lost money and I didn't even notice?"
+},
+{
+"id": "f248",
+"who": "finn",
+"t": 448.236,
+"t2": 455.058,
+"text": "Probably a little! But super is a fifty year game. One bad week is a sneeze. The question is where it's invested over the long run."
+},
+{
+"id": "s201",
+"who": "swipe",
+"t": 455.258,
+"t2": 462.372,
+"text": "Fifty years? Why wait? Borrow against it! Put some B H P on my card! Mining on credit, what could go wrong?"
+},
+{
+"id": "r208",
+"who": "ruth",
+"t": 462.572,
+"t2": 466.518,
+"text": "Everything, Mr. Swipe. Everything could go wrong. Back in your wallet."
+},
+{
+"id": "f249",
+"who": "finn",
+"t": 467.518,
+"t2": 472.996,
+"text": "Here's a twist most Aussie investors miss. Australia is a big country. But its share market is small."
+},
+{
+"id": "f250",
+"who": "finn",
+"t": 473.196,
+"t2": 481.133,
+"text": "The A S X is only about one and a half to two percent of all the shares in the world. Tiny. About the size of one slice of a giant world pizza."
+},
+{
+"id": "f251",
+"who": "finn",
+"t": 481.333,
+"t2": 491.07,
+"text": "But Australian investors love home cooking. One study found fifty eight percent of Aussie investors owned local shares directly. Only sixteen percent owned international shares."
+},
+{
+"id": "t214",
+"who": "tyler",
+"t": 491.27,
+"t2": 494.96,
+"text": "That's like only ever eating at one restaurant. Even if it's a good restaurant."
+},
+{
+"id": "f252",
+"who": "finn",
+"t": 495.16,
+"t2": 502.675,
+"text": "Exactly. If you only own the A S X, you mostly own banks and miners. You miss most of the world's tech companies, health companies, and brands."
+},
+{
+"id": "r209",
+"who": "ruth",
+"t": 502.875,
+"t2": 509.311,
+"text": "I love my bank shares, sweetie. But I also own a fund with the whole world in it. Eggs, meet more baskets."
+},
+{
+"id": "k206",
+"who": "rocky",
+"t": 509.511,
+"t2": 512.371,
+"text": "I've been to China. Highly recommend travel."
+},
+{
+"id": "f253",
+"who": "finn",
+"t": 513.371,
+"t2": 516.749,
+"text": "So, what does all of this mean for your wallet? Five simple rules."
+},
+{
+"id": "f254",
+"who": "finn",
+"t": 516.949,
+"t2": 522.743,
+"text": "Rule one. Know what you own. The A S X is mostly banks and mining. When rates or China move, it moves."
+},
+{
+"id": "f255",
+"who": "finn",
+"t": 522.943,
+"t2": 529.867,
+"text": "Rule two. Count the dividends. The price chart only tells half the story. Reinvesting them is how Grandma built her share farm."
+},
+{
+"id": "f256",
+"who": "finn",
+"t": 530.067,
+"t2": 535.888,
+"text": "Rule three. Franking credits are real money. Understand them before you compare Aussie shares with anything else."
+},
+{
+"id": "f257",
+"who": "finn",
+"t": 536.088,
+"t2": 541.977,
+"text": "Rule four. Think about the world. A low cost fund that holds Australia and international shares spreads your risk."
+},
+{
+"id": "f258",
+"who": "finn",
+"t": 542.177,
+"t2": 549.232,
+"text": "And rule five. Don't panic in a bad week. November's crash was followed by seven green days in a row. Patience is a superpower."
+},
+{
+"id": "t215",
+"who": "tyler",
+"t": 549.432,
+"t2": 552.431,
+"text": "And rule six. Never buy rocks on Mr. Swipe's card."
+},
+{
+"id": "f259",
+"who": "finn",
+"t": 552.631,
+"t2": 554.137,
+"text": "Rule six approved."
+},
+{
+"id": "f260",
+"who": "finn",
+"t": 555.137,
+"t2": 559.846,
+"text": "Quick recap. The A S X is Australia's stock market, and it's mostly banks and miners."
+},
+{
+"id": "f261",
+"who": "finn",
+"t": 560.046,
+"t2": 566.863,
+"text": "In November, an A I scare in America dragged copper down, miners crashed, and Commonwealth Bank took B H P's crown."
+},
+{
+"id": "f262",
+"who": "finn",
+"t": 567.063,
+"t2": 572.64,
+"text": "The price index took almost twelve years to recover from two thousand seven. With dividends, about six."
+},
+{
+"id": "f263",
+"who": "finn",
+"t": 572.84,
+"t2": 579.184,
+"text": "Franking credits stop the same profit being taxed twice. And super puts twelve percent of every paycheck into the market."
+},
+{
+"id": "t216",
+"who": "tyler",
+"t": 580.184,
+"t2": 586.951,
+"text": "Okay, I'm doing it. I'm checking my super. I'm reinvesting dividends. And I'm learning what franking means. For real this time."
+},
+{
+"id": "r210",
+"who": "ruth",
+"t": 587.151,
+"t2": 589.391,
+"text": "I'll believe it when I see the spreadsheet, sweetie."
+},
+{
+"id": "k207",
+"who": "rocky",
+"t": 589.591,
+"t2": 592.08,
+"text": "Right, my boat's leaving. Hooroo, everyone!"
+},
+{
+"id": "f264",
+"who": "finn",
+"t": 592.28,
+"t2": 599.591,
+"text": "And my moth? He just bought one share of a tiny Aussie company. He's waiting for his first dividend. It's going to be one crumb. Fully franked."
+},
+{
+"id": "f265",
+"who": "finn",
+"t": 599.791,
+"t2": 606.152,
+"text": "If this helped you understand the Aussie stock market, hit like and subscribe to Finnomics. I'll see you in the next one."
+}
+]
+}
