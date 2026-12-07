@@ -1,0 +1,82 @@
+{
+"duration": 58.94,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.244,
+"text": "Why do some people stay stuck in debt for years? One fishing boat explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.484,
+"t2": 10.893,
+"text": "Three fishermen each want a boat. The boat maker says: take it now, pay me back later, plus a little extra every month."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.133,
+"t2": 14.67,
+"text": "The first fisherman takes the boat and pays the smallest amount allowed."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 14.91,
+"t2": 16.806,
+"text": "Tiny payment? Easy! Boat for me!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 17.046,
+"t2": 22.665,
+"text": "But the extra keeps growing on what he still owes. Years later, he's still paying for the same old boat."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.905,
+"t2": 27.068,
+"text": "The second fisherman says no thanks. He fishes from the dock and saves for years."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 27.308,
+"t2": 33.813,
+"text": "The third fisherman takes the boat too. But every big catch goes straight to paying it off. In one season, the boat is his."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 34.053,
+"t2": 36.484,
+"text": "The first one rented his own boat. Forever."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 36.724,
+"t2": 47.741,
+"text": "In real life, a thousand dollar card balance at about twenty two percent interest, paying twenty five dollars a month, takes about six years to pay off. About eight hundred dollars of that is pure interest."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 47.981,
+"t2": 50.205,
+"text": "Debt isn't always the villain. Slow payoff is."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 50.945,
+"t2": 55.899,
+"text": "Comment BOAT if you're paying yours off faster. And check out my channel, the link's in my bio!"
+}
+]
+}

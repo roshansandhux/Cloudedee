@@ -1,0 +1,89 @@
+{
+"duration": 60.26,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.279,
+"text": "Why do people pay for insurance they might never use? One village explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.519,
+"t2": 9.306,
+"text": "One hundred families live in wooden houses. Every year, about one house catches fire."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.546,
+"t2": 14.474,
+"text": "Nobody knows whose house it will be. And rebuilding costs way more than any family can save."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 14.714,
+"t2": 17.721,
+"text": "The first family says, it won't happen to us, and plans nothing."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 17.961,
+"t2": 19.076,
+"text": "Fire? Never heard of her."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 19.316,
+"t2": 23.841,
+"text": "The second family tries to save enough to rebuild alone. It would take them fifty years."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 24.081,
+"t2": 31.198,
+"text": "The third group makes a deal. Every family drops a small coin into one big pot. Whoever's house burns gets rebuilt from the pot."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 31.438,
+"t2": 35.642,
+"text": "Ninety nine families pay a little, so one family doesn't lose everything."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 35.882,
+"t2": 38.673,
+"text": "That's insurance. You're not buying a thing. You're sharing a risk."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 38.913,
+"t2": 42.365,
+"text": "Even crazier: the families who never use the pot are the lucky ones."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 42.605,
+"t2": 51.265,
+"text": "In real life, insurers pool money from lots of customers to pay the few who have a disaster. Small problems? That's what your emergency fund is for."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 52.005,
+"t2": 57.218,
+"text": "Comment POOL if insurance finally makes sense. And check out my channel, the link's in my bio!"
+}
+]
+}
