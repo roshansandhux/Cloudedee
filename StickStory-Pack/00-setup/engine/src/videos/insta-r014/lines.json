@@ -1,0 +1,89 @@
+{
+"duration": 58.22,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.393,
+"text": "Why does being broke cost more? One water bucket explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.633,
+"t2": 8.045,
+"text": "In this village, everyone carries water home every day. So everyone needs a bucket."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.285,
+"t2": 11.842,
+"text": "A cheap bucket costs two coins. It leaks, and it breaks every month."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 12.082,
+"t2": 14.742,
+"text": "A good bucket costs twenty coins. It lasts two years."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 14.982,
+"t2": 17.366,
+"text": "Twenty?! I'll take the cheap one. I'm saving money!"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 17.606,
+"t2": 23.236,
+"text": "Two years later, he's bought twenty four cheap buckets. That's forty eight coins. And he spilled half his water."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 23.476,
+"t2": 27.611,
+"text": "The second villager bought a golden bucket for a hundred coins, just to look rich."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 27.851,
+"t2": 30.389,
+"text": "The third bought one good bucket. Twenty coins. Done."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 30.629,
+"t2": 33.755,
+"text": "Cheap isn't the price on the tag. It's the price per use."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 33.995,
+"t2": 42.353,
+"text": "In real life: thirty dollar shoes that last six months cost sixty dollars a year. Ninety dollar shoes that last three years cost thirty a year."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 42.593,
+"t2": 49.422,
+"text": "Even crazier: the hard part is having the twenty coins at the start. That's why a small savings cushion changes everything."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 50.162,
+"t2": 55.177,
+"text": "Comment BUCKET if you've bought the cheap one twice. And check out my channel, the link's in my bio!"
+}
+]
+}

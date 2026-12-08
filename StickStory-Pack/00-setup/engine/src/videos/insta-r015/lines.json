@@ -1,0 +1,89 @@
+{
+"duration": 54.52,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.426,
+"text": "Why do you always leave the store with way more than you planned? One market explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.666,
+"t2": 8.113,
+"text": "In this town, everybody comes to the market for one thing. Bread."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.353,
+"t2": 14.991,
+"text": "So the owner puts the bread all the way at the back. To get it, you walk past cookies, candles, and a giant inflatable duck."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 15.231,
+"t2": 17.272,
+"text": "I came for bread. I'm leaving with a duck."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 17.512,
+"t2": 21.984,
+"text": "The fancy stuff sits right at eye level. The cheaper stuff hides down by your shoes."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.224,
+"t2": 27.578,
+"text": "Prices end in ninety nine, so four dollars feels like three. And candy waits right at the checkout."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 27.818,
+"t2": 30.288,
+"text": "The first shopper wanders and buys whatever looks fun."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 30.528,
+"t2": 33.498,
+"text": "The second is so scared of spending, she skips the bread too."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 33.738,
+"t2": 36.889,
+"text": "The third walks in with a list, goes straight to the bread, and walks out."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 37.129,
+"t2": 39.272,
+"text": "The store has a plan, dear. So should you."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 39.512,
+"t2": 46.05,
+"text": "In real life, stores really do design their aisles and shelves to make you buy more. A list and a budget are your shield."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 46.79,
+"t2": 51.482,
+"text": "Comment LIST if you're bringing one next time. And check out my channel, the link's in my bio!"
+}
+]
+}
