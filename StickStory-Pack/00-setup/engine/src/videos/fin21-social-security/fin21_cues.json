@@ -1,0 +1,547 @@
+{
+"duration": 616.33,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -38,
+"loop": true
+},
+{
+"t": 0.6,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 6.117,
+"name": "boom",
+"gain": -15
+},
+{
+"t": 8.064,
+"name": "thud",
+"gain": -16
+},
+{
+"t": 10.015,
+"name": "thud",
+"gain": -16
+},
+{
+"t": 14.286,
+"name": "riser",
+"gain": -20
+},
+{
+"t": 18.369,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 19.473,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 21.229,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 22.321,
+"name": "boing",
+"gain": -19
+},
+{
+"t": 31.119,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 31.769,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 47.245,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 47.895,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 68.011,
+"name": "click",
+"gain": -16
+},
+{
+"t": 70.567,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 75.529,
+"name": "powerup",
+"gain": -18
+},
+{
+"t": 84.94,
+"name": "boing",
+"gain": -19
+},
+{
+"t": 97.538,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 98.188,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 105.614,
+"name": "click",
+"gain": -15
+},
+{
+"t": 107.745,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 119.656,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 121.171,
+"name": "boing",
+"gain": -19
+},
+{
+"t": 135.502,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 141.924,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 144.91,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 145.56,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 149.549,
+"name": "sparkle",
+"gain": -18
+},
+{
+"t": 165.027,
+"name": "click",
+"gain": -16
+},
+{
+"t": 175.122,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 176.508,
+"name": "womp",
+"gain": -19
+},
+{
+"t": 189.095,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 199.069,
+"name": "boing",
+"gain": -20
+},
+{
+"t": 201.239,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 201.889,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 206.51,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 213.301,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 222.932,
+"name": "womp",
+"gain": -19
+},
+{
+"t": 224.706,
+"name": "boing",
+"gain": -19
+},
+{
+"t": 244.481,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 249.629,
+"name": "boom",
+"gain": -16
+},
+{
+"t": 256.687,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 257.337,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 265.046,
+"name": "boom",
+"gain": -15
+},
+{
+"t": 276.464,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 288.893,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 290.98,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 292.104,
+"name": "boing",
+"gain": -19
+},
+{
+"t": 304.87,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 305.52,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 314.777,
+"name": "womp",
+"gain": -18
+},
+{
+"t": 319.031,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 319.191,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 328.41,
+"name": "boing",
+"gain": -19
+},
+{
+"t": 341.485,
+"name": "boing",
+"gain": -18
+},
+{
+"t": 351.761,
+"name": "whoosh",
+"gain": -17
+},
+{
+"t": 358.757,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 359.407,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 359.407,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 363.891,
+"name": "riser",
+"gain": -20
+},
+{
+"t": 372.918,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 375.0,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 376.614,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 393.473,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 399.287,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 399.409,
+"name": "boing",
+"gain": -20
+},
+{
+"t": 400.711,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 401.361,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 406.459,
+"name": "boom",
+"gain": -16
+},
+{
+"t": 411.271,
+"name": "click",
+"gain": -14
+},
+{
+"t": 419.029,
+"name": "click",
+"gain": -14
+},
+{
+"t": 431.07,
+"name": "click",
+"gain": -14
+},
+{
+"t": 433.554,
+"name": "click",
+"gain": -14
+},
+{
+"t": 437.143,
+"name": "click",
+"gain": -14
+},
+{
+"t": 439.365,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 444.49,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 454.992,
+"name": "boing",
+"gain": -18
+},
+{
+"t": 463.046,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 468.773,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 469.423,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 469.423,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 472.548,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 487.787,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 496.839,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 503.765,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 517.529,
+"name": "sparkle",
+"gain": -18
+},
+{
+"t": 519.277,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 519.927,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 522.332,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 529.12,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 529.32,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 534.177,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 541.285,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 546.427,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 554.195,
+"name": "boing",
+"gain": -18
+},
+{
+"t": 556.904,
+"name": "click",
+"gain": -15
+},
+{
+"t": 557.104,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 559.517,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 559.967,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 560.167,
+"name": "marker",
+"gain": -19
+},
+{
+"t": 565.701,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 572.182,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 579.462,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 586.262,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 586.912,
+"name": "pop",
+"gain": -27
+},
+{
+"t": 601.184,
+"name": "whoosh",
+"gain": -18
+},
+{
+"t": 608.715,
+"name": "powerup",
+"gain": -18
+}
+],
+"ticks": []
+}

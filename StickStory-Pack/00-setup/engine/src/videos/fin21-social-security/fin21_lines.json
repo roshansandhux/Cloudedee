@@ -1,5 +1,5 @@
 {
-"duration": 666.06,
+"duration": 616.33,
 "lines": [
 {
 "id": "f301",
@@ -166,469 +166,469 @@
 "id": "f318",
 "who": "finn",
 "t": 156.878,
-"t2": 169.128,
+"t2": 166.86,
 "text": "For decades, there were so many workers that Social Security collected more than it paid. The extra piled up in Trusty. By the end of twenty twenty five, about two point five six trillion dollars."
 },
 {
 "id": "j302",
 "who": "trusty",
-"t": 169.328,
-"t2": 177.14,
+"t": 167.06,
+"t2": 174.722,
 "text": "And I don't keep cash, by the way. I hold special government bonds. Basically very official I O Us. My cousin Bondie says hi."
 },
 {
 "id": "f319",
 "who": "finn",
-"t": 177.34,
-"t2": 185.965,
+"t": 174.922,
+"t2": 181.984,
 "text": "But a few years ago, something flipped. Social Security started paying out more than it brings in. So now it dips into the jar every year."
 },
 {
 "id": "f320",
 "who": "finn",
-"t": 186.165,
-"t2": 200.29,
+"t": 182.184,
+"t2": 193.928,
 "text": "In twenty twenty six, it expects to pay out about one point seven trillion dollars, but only bring in about one point five. That's a gap of around two hundred billion dollars. About five hundred fifty million every single day."
 },
 {
 "id": "j303",
 "who": "trusty",
-"t": 200.49,
-"t2": 204.928,
+"t": 194.128,
+"t2": 198.174,
 "text": "I'm not panicking. I'm just watching my water level very, very closely."
 },
 {
 "id": "t304",
 "who": "tyler",
-"t": 205.128,
-"t2": 208.503,
+"t": 198.374,
+"t2": 200.689,
 "text": "That's me with my bank account the week before payday."
 },
 {
 "id": "f321",
 "who": "finn",
-"t": 209.503,
-"t2": 214.69,
+"t": 201.689,
+"t2": 206.11,
 "text": "So why is the jar draining? Three reasons. And none of them is a villain in a cape."
 },
 {
 "id": "f322",
 "who": "finn",
-"t": 214.89,
-"t2": 224.828,
+"t": 206.31,
+"t2": 215.062,
 "text": "Reason one. Fewer workers per retiree. In nineteen sixty, there were about five workers paying in for every person collecting. Today, it's about two point six."
 },
 {
 "id": "f323",
 "who": "finn",
-"t": 225.028,
-"t2": 234.09,
+"t": 215.262,
+"t2": 223.321,
 "text": "Imagine five friends splitting one pizza bill. Easy. Now imagine two and a half friends paying for the same pizza. Somebody's going to be grumpy."
 },
 {
 "id": "t305",
 "who": "tyler",
-"t": 234.29,
-"t2": 237.978,
+"t": 223.521,
+"t2": 226.484,
 "text": "I'm always the half friend. I just eat the crust and leave."
 },
 {
 "id": "f324",
 "who": "finn",
-"t": 238.178,
-"t2": 250.365,
+"t": 226.684,
+"t2": 237.659,
 "text": "Reason two. The baby boomers. A huge generation is retiring all at once, about ten thousand Americans a day hitting retirement age. Reason three. People live longer, and families have fewer kids."
 },
 {
 "id": "r303",
 "who": "ruth",
-"t": 250.565,
-"t2": 257.378,
+"t": 237.859,
+"t2": 244.081,
 "text": "I plan to live to a hundred, like Ida. It's my way of getting the government back for the nineteen seventies."
 },
 {
 "id": "f325",
 "who": "finn",
-"t": 257.578,
-"t2": 272.265,
+"t": 244.281,
+"t2": 256.137,
 "text": "And there's a fresh twist. The newest report moved the date one year earlier, from twenty thirty three to twenty thirty two. Analysts point to a twenty twenty five tax law that means less tax money flows back in from people's benefits."
 },
 {
 "id": "f326",
 "who": "finn",
-"t": 273.265,
-"t2": 284.39,
+"t": 257.137,
+"t2": 266.22,
 "text": "So let's talk about the date. Every year, a group called the Trustees checks the math. Their twenty twenty six report says the retirement fund runs dry in late twenty thirty two."
 },
 {
 "id": "j304",
 "who": "trusty",
-"t": 284.59,
-"t2": 290.653,
+"t": 266.42,
+"t2": 272.068,
 "text": "Late twenty thirty two. I've marked my calendar. In pencil. Because Congress might still show up."
 },
 {
 "id": "f327",
 "who": "finn",
-"t": 290.853,
-"t2": 300.478,
+"t": 272.268,
+"t2": 280.553,
 "text": "Here's what most headlines get wrong. When the jar hits zero, Social Security does not go to zero. Workers are still paying in. That money still goes out."
 },
 {
 "id": "f328",
 "who": "finn",
-"t": 300.678,
-"t2": 313.053,
+"t": 280.753,
+"t2": 290.58,
 "text": "But by law, it can only pay what comes in. And what comes in covers about seventy eight percent of the promised benefits. So everyone's check would be cut by about twenty two percent. Automatically."
 },
 {
 "id": "t306",
 "who": "tyler",
-"t": 313.253,
-"t2": 317.628,
+"t": 290.78,
+"t2": 294.09,
 "text": "So it's not broke broke. It's like, phone at twenty two percent broke."
 },
 {
 "id": "f329",
 "who": "finn",
-"t": 317.828,
-"t2": 330.828,
+"t": 294.29,
+"t2": 304.32,
 "text": "Kind of! And if you count the disability fund too, the combined date is twenty thirty four, with about eighty three percent payable. The Congressional Budget Office is even more worried. It sees a deeper cut."
 },
 {
 "id": "f330",
 "who": "finn",
-"t": 331.828,
-"t2": 336.015,
+"t": 305.32,
+"t2": 309.09,
 "text": "Okay, numbers are boring until they're yours. So let's use Grandma."
 },
 {
 "id": "r304",
 "who": "ruth",
-"t": 336.215,
-"t2": 337.778,
+"t": 309.29,
+"t2": 310.83,
 "text": "Finally. A starring role."
 },
 {
 "id": "f331",
 "who": "finn",
-"t": 337.978,
-"t2": 346.853,
+"t": 311.03,
+"t2": 318.631,
 "text": "Say Grandma gets two thousand dollars a month from Social Security. A twenty two percent cut takes that down to fifteen hundred sixty dollars."
 },
 {
 "id": "f332",
 "who": "finn",
-"t": 347.053,
-"t2": 357.053,
+"t": 318.831,
+"t2": 327.061,
 "text": "That's four hundred forty dollars less, every month. Over five thousand dollars a year. For a lot of retirees, that's groceries, medicine, or the electric bill."
 },
 {
 "id": "r305",
 "who": "ruth",
-"t": 357.253,
-"t2": 363.253,
+"t": 327.261,
+"t2": 333.008,
 "text": "Four hundred and forty dollars? Sweetie, that's my pie budget for the entire bridge club season."
 },
 {
 "id": "f333",
 "who": "finn",
-"t": 363.453,
-"t2": 372.453,
+"t": 333.208,
+"t2": 341.004,
 "text": "And here's why it hits so hard. For many older Americans, Social Security is the biggest part of their income. Some live on almost nothing else."
 },
 {
 "id": "s301",
 "who": "swipe",
-"t": 372.653,
-"t2": 381.965,
+"t": 341.204,
+"t2": 350.561,
 "text": "A twenty two percent gap? Ruthie, that's what I'm for! Just put the groceries on my card, and pay me back\u2026 whenever. With interest. Lots of interest."
 },
 {
 "id": "r306",
 "who": "ruth",
-"t": 382.165,
-"t2": 390.228,
+"t": 350.761,
+"t2": 358.207,
 "text": "Mister Swipe, I have survived three recessions and a perm in nineteen eighty one. I will survive without you. Back in the wallet."
 },
 {
 "id": "f334",
 "who": "finn",
-"t": 391.228,
-"t2": 399.978,
+"t": 359.207,
+"t2": 366.575,
 "text": "Now, this has happened before. Rewind to nineteen eighty three. Social Security was just months away from not being able to pay full checks."
 },
 {
 "id": "f335",
 "who": "finn",
-"t": 400.178,
-"t2": 413.74,
+"t": 366.775,
+"t2": 378.072,
 "text": "Congress panicked, formed a special commission, and passed a big fix. They slowly raised the full retirement age from sixty five to sixty seven. They started taxing some benefits. And they raised payroll taxes sooner."
 },
 {
 "id": "r307",
 "who": "ruth",
-"t": 413.94,
-"t2": 421.003,
+"t": 378.272,
+"t2": 385.428,
 "text": "I remember eighty three. Big hair, small savings, and everyone yelling about Social Security on the evening news."
 },
 {
 "id": "f336",
 "who": "finn",
-"t": 421.203,
-"t2": 431.453,
+"t": 385.628,
+"t2": 394.092,
 "text": "That fix is actually why Trusty got so full in the first place. It worked for about fifty years. But notice the pattern. Congress waited until the very last minute."
 },
 {
 "id": "j305",
 "who": "trusty",
-"t": 431.653,
-"t2": 436.84,
+"t": 394.292,
+"t2": 398.887,
 "text": "Politicians and deadlines. Like students and homework. Due tomorrow? Start tonight."
 },
 {
 "id": "t307",
 "who": "tyler",
-"t": 437.04,
-"t2": 438.29,
+"t": 399.087,
+"t2": 400.161,
 "text": "Honestly, relatable."
 },
 {
 "id": "f337",
 "who": "finn",
-"t": 439.29,
-"t2": 449.228,
+"t": 401.161,
+"t2": 409.339,
 "text": "So how do you fix it this time? The Trustees say the gap over the next seventy five years equals about four point four percent of all the wages that get taxed."
 },
 {
 "id": "f338",
 "who": "finn",
-"t": 449.428,
-"t2": 460.49,
+"t": 409.539,
+"t2": 418.829,
 "text": "There are only a few big levers. Lever one. Raise the payroll tax. If you closed the whole gap with taxes alone, the twelve point four percent could rise toward about seventeen."
 },
 {
 "id": "f339",
 "who": "finn",
-"t": 460.69,
-"t2": 475.315,
+"t": 419.029,
+"t2": 430.87,
 "text": "Lever two. Raise the cap. Right now, you only pay Social Security tax on wages up to one hundred eighty four thousand five hundred dollars. Above that, nothing. That limit goes up next year, but some people want to lift it a lot more."
 },
 {
 "id": "f340",
 "who": "finn",
-"t": 475.515,
-"t2": 484.453,
+"t": 431.07,
+"t2": 438.965,
 "text": "Lever three. Raise the retirement age again. Lever four. Slow down benefits, usually for richer retirees. And lever five, a mix of all of them."
 },
 {
 "id": "t308",
 "who": "tyler",
-"t": 484.653,
-"t2": 489.09,
+"t": 439.165,
+"t2": 442.616,
 "text": "Can't they just do the one where nobody pays more and nobody gets less?"
 },
 {
 "id": "f341",
 "who": "finn",
-"t": 489.29,
-"t2": 498.353,
+"t": 442.816,
+"t2": 450.173,
 "text": "That lever doesn't exist, Tyler. Every fix has someone who pays. That's why it's so hard, and why politicians keep kicking the can down the road."
 },
 {
 "id": "j306",
 "who": "trusty",
-"t": 498.553,
-"t2": 503.553,
+"t": 450.373,
+"t2": 454.558,
 "text": "The longer they wait, the bigger the fix. Small leaks are cheap. Floods are not."
 },
 {
 "id": "s302",
 "who": "swipe",
-"t": 503.753,
-"t2": 510.753,
+"t": 454.758,
+"t2": 462.546,
 "text": "Or! America could just put Social Security on a credit card. Minimum payments forever! Everyone wins! Mostly me."
 },
 {
 "id": "f342",
 "who": "finn",
-"t": 510.953,
-"t2": 517.953,
+"t": 462.746,
+"t2": 468.223,
 "text": "Mister Swipe, please leave the federal government alone. It already has enough debt. We did a whole video on it."
 },
 {
 "id": "f343",
 "who": "finn",
-"t": 518.953,
-"t2": 521.878,
+"t": 469.223,
+"t2": 472.148,
 "text": "So what does all of this mean for you? It depends on your age."
 },
 {
 "id": "f344",
 "who": "finn",
-"t": 522.078,
-"t2": 532.076,
+"t": 472.348,
+"t2": 482.346,
 "text": "If you're already retired, or close to it, the most likely outcome is that Congress acts before twenty thirty two. But it's smart to know your numbers, and keep some savings outside Social Security."
 },
 {
 "id": "r308",
 "who": "ruth",
-"t": 532.276,
-"t2": 537.117,
+"t": 482.546,
+"t2": 487.387,
 "text": "I keep a rainy day fund, a snowy day fund, and a 'Congress forgot again' fund."
 },
 {
 "id": "f345",
 "who": "finn",
-"t": 537.317,
-"t2": 546.169,
+"t": 487.587,
+"t2": 496.439,
 "text": "If you're in your thirties, forties or fifties, plan for a smaller check than your statement promises. Many planners use something like seventy five to eighty percent, just to be safe."
 },
 {
 "id": "f346",
 "who": "finn",
-"t": 546.369,
-"t2": 553.095,
+"t": 496.639,
+"t2": 503.365,
 "text": "And if you're young, like Tyler? Social Security will almost certainly still exist when you retire. It just shouldn't be your whole plan."
 },
 {
 "id": "t309",
 "who": "tyler",
-"t": 553.295,
-"t2": 557.335,
+"t": 503.565,
+"t2": 507.606,
 "text": "So I need a plan B. And maybe a plan C. And a plan that isn't eating the crust."
 },
 {
 "id": "f347",
 "who": "finn",
-"t": 557.535,
-"t2": 565.262,
+"t": 507.806,
+"t2": 515.532,
 "text": "That's where a workplace retirement plan, like a four oh one k, or an I R A, comes in. Money you put away yourself, that actually has your name on it."
 },
 {
 "id": "t310",
 "who": "tyler",
-"t": 565.462,
-"t2": 568.457,
+"t": 515.732,
+"t2": 518.727,
 "text": "A real Tyler account? With my name on it? I'm emotional."
 },
 {
 "id": "f348",
 "who": "finn",
-"t": 569.457,
-"t2": 571.862,
+"t": 519.727,
+"t2": 522.132,
 "text": "Okay. Five simple rules for your wallet."
 },
 {
 "id": "f349",
 "who": "finn",
-"t": 572.062,
-"t2": 578.65,
+"t": 522.332,
+"t2": 528.92,
 "text": "Rule one. Social Security is not going to zero. Even in the worst case, about seventy eight percent of checks still get paid."
 },
 {
 "id": "f350",
 "who": "finn",
-"t": 578.85,
-"t2": 583.707,
+"t": 529.12,
+"t2": 533.977,
 "text": "Rule two. Don't build your whole retirement on it. Treat it as the floor, not the whole house."
 },
 {
 "id": "f351",
 "who": "finn",
-"t": 583.907,
-"t2": 590.815,
+"t": 534.177,
+"t2": 541.085,
 "text": "Rule three. Check your own estimate. In the U S, you can make a free account on the official Social Security website and see your record."
 },
 {
 "id": "f352",
 "who": "finn",
-"t": 591.015,
-"t2": 595.957,
+"t": 541.285,
+"t2": 546.227,
 "text": "Rule four. Start saving early, even small amounts. Time does the heavy lifting, not you."
 },
 {
 "id": "f353",
 "who": "finn",
-"t": 596.157,
-"t2": 603.098,
+"t": 546.427,
+"t2": 553.368,
 "text": "Rule five. Watch Congress. The real decision about your future check is political. Every year they wait, the fix gets more expensive."
 },
 {
 "id": "t311",
 "who": "tyler",
-"t": 603.298,
-"t2": 606.434,
+"t": 553.568,
+"t2": 556.704,
 "text": "Rule six. Never put your retirement on Mister Swipe's card."
 },
 {
 "id": "f354",
 "who": "finn",
-"t": 606.634,
-"t2": 608.697,
+"t": 556.904,
+"t2": 558.967,
 "text": "Rule six, approved. Again."
 },
 {
 "id": "f355",
 "who": "finn",
-"t": 609.697,
-"t2": 615.231,
+"t": 559.967,
+"t2": 565.501,
 "text": "Quick recap. Social Security is pay as you go. Today's workers pay for today's retirees."
 },
 {
 "id": "f356",
 "who": "finn",
-"t": 615.431,
-"t2": 621.712,
+"t": 565.701,
+"t2": 571.982,
 "text": "The extra money from good years went into a trust fund. But now it pays out more than it brings in, and the fund is shrinking."
 },
 {
 "id": "f357",
 "who": "finn",
-"t": 621.912,
-"t2": 628.992,
+"t": 572.182,
+"t2": 579.262,
 "text": "Fewer workers per retiree, boomers retiring, and longer lives mean the retirement fund could run dry in late twenty thirty two."
 },
 {
 "id": "f358",
 "who": "finn",
-"t": 629.192,
-"t2": 635.441,
+"t": 579.462,
+"t2": 585.712,
 "text": "Then checks would be cut by about twenty two percent, unless Congress acts. And every possible fix has someone who pays."
 },
 {
 "id": "t312",
 "who": "tyler",
-"t": 636.441,
-"t2": 644.135,
+"t": 586.712,
+"t2": 594.406,
 "text": "Okay. I'm opening a retirement account. I'm checking my statement. And I'm being nicer to Grandma. She's basically my employee benefit."
 },
 {
 "id": "r309",
 "who": "ruth",
-"t": 644.335,
-"t2": 648.697,
+"t": 594.606,
+"t2": 598.967,
 "text": "I'll take that, sweetie. Now go pay your payroll taxes. I have pie to buy."
 },
 {
 "id": "j307",
 "who": "trusty",
-"t": 648.897,
-"t2": 652.257,
+"t": 599.167,
+"t2": 602.528,
 "text": "Goodbye, dears. If you see Congress, tell them the jar is waiting."
 },
 {
 "id": "f359",
 "who": "finn",
-"t": 652.457,
-"t2": 658.245,
+"t": 602.727,
+"t2": 608.515,
 "text": "And my moth? He just started his own retirement plan. One crumb a week. He says it's more than Congress has done."
 },
 {
 "id": "f360",
 "who": "finn",
-"t": 658.445,
-"t2": 664.661,
+"t": 608.715,
+"t2": 614.932,
 "text": "If this helped you understand Social Security, hit like and subscribe to Finnomics. I'll see you in the next one."
 }
 ]

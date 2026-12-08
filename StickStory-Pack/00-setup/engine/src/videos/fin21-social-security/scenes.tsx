@@ -68,10 +68,10 @@ export const OpenScene: React.FC = () => { const {s} = useSec(); const p = ph(s,
   const dusk = <><Paint bg="radial-gradient(ellipse at 60% 30%, #2a2a4a 0%, #0a0a16 75%)" />{svg(<g opacity={0.5}>{Array.from({length: 30}, (_, i) => <circle key={i} cx={(i * 197) % 1900} cy={(i * 89) % 420} r={2} fill="#fff" />)}</g>)}</>;
   return <Chapter from="f301" to="f305" bg={dusk} floor={['#1a1a2a', '#2a2a44']}
     vis={<g>
-      {p === 0 && <g><g transform={`translate(1060 330) scale(${pop(s, T('f301') + 0.4)})`} stroke={INK} strokeWidth={6}><rect x={-300} y={-150} width={600} height={300} rx={14} fill="#eaf4ea" /><text x={-270} y={-95} fontFamily="Montserrat" fontWeight={900} fontSize={30} fill="#2a5a3a" stroke="none">SOCIAL SECURITY · MONTHLY BENEFIT</text>
+      {p === 0 && <g><g transform={`translate(1060 330) scale(${pop(s, T('f301') + 0.4)})`} stroke={INK} strokeWidth={6}><rect x={-300} y={-150} width={600} height={300} rx={14} fill="#eaf4ea" /><text x={-270} y={-95} fontFamily="Montserrat" fontWeight={900} fontSize={25} fill="#2a5a3a" stroke="none">SOCIAL SECURITY · MONTHLY BENEFIT</text>
         <text y={40} textAnchor="middle" fontFamily="Anton, Impact" fontSize={110} fill={INK} stroke="none">{money(interpolate(s, [W('f301', 'twenty two'), W('f301', 'twenty two') + 1.4], [2000, 1560], clamp))}</text>
         <rect x={-300} y={150} width={600} height={0} /></g>
-        {s > W('f301', 'twenty two') && <Big x={1060} y={620} t={W('f301', 'twenty two')} text="−22%" c={RED} size={150} />}<Cal x={700} y={150} t={T('f301') + 0.2} year="2032" sub="LATE" /></g>}
+        {s > W('f301', 'twenty two') && <Big x={1060} y={620} t={W('f301', 'twenty two')} text="−22%" c={RED} size={150} />}<Cal x={560} y={330} t={T('f301') + 0.2} year="2032" sub="LATE" /></g>}
       {p === 1 && <g>{([['📉', 'MARKET CRASH?', 'Not because of a stock'], ['💣', 'WAR?', 'Not because of a war']] as [string, string, string][]).map(([ic, l, w], i) => <g key={l}><Tile x={820 + i * 300} y={250} t={W('f302', w)} icon={ic} label={l} c="#8a8aa0" w={240} />{s > W('f302', w) + 0.5 && <text x={820 + i * 300} y={290} textAnchor="middle" fontSize={180} fill={RED} fontFamily="Anton, Impact" opacity={0.85}>✕</text>}</g>)}
         {s > W('f302', 'a fund') && <TrustyBig x={1380} y={380} s={0.6} level={interpolate(s, [W('f302', 'run dry'), W('f302', 'run dry') + 1.5], [0.7, 0.12], clamp)} mood="worried" />}
         {s > W('f302', 'ninety') && <Big x={980} y={620} t={W('f302', 'ninety')} text="90 YEARS TO BUILD" c={GOLD} size={64} />}</g>}
