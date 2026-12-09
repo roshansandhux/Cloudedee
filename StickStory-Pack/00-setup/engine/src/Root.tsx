@@ -27,6 +27,7 @@ import { GoldShorts } from "./videos/gold-fed-shorts/SComps";
 import { GdComps } from "./videos/gold-crash-2026/GComps";
 import { BdComps } from "./videos/bond-market-warning/BComps";
 import { FdComps } from "./videos/fed-hike-2027/FComps";
+import { TsComps } from "./videos/tesla-spacex-merger/TComps";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -72,5 +73,6 @@ export const Root: React.FC = () => <>
   <GdComps />
   <BdComps />
   <FdComps />
+  <TsComps />
   <Composition id="AcaMapPlate" component={MapPlateUS} width={3840} height={2160} fps={30} durationInFrames={1} />
 </>;

@@ -1,0 +1,197 @@
+{
+ "duration": 315.90000000000003,
+ "cues": [
+  {
+   "t": 0,
+   "name": "roomtone",
+   "gain": -34,
+   "loop": true
+  },
+  {
+   "t": 11.71,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 34.05,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 34.25,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 36.75,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 60.34,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 66.75,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 66.95,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 69.45,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 69.91,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 82.25,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 107.45,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 107.65,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 110.15,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 110.61,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 126.96,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 138.35,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 138.55,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 141.05,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 155.9,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 174.75,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 174.95,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 177.45,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 202.8,
+   "name": "whip",
+   "gain": -21
+  },
+  {
+   "t": 207.95,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 208.15,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 210.65,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 211.11,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 238.25,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 238.45,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 240.95,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 266.65,
+   "name": "whoosh",
+   "gain": -20
+  },
+  {
+   "t": 266.85,
+   "name": "boom",
+   "gain": -25
+  },
+  {
+   "t": 269.35,
+   "name": "swoosh_up",
+   "gain": -24
+  },
+  {
+   "t": 269.81,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 281.29,
+   "name": "pop",
+   "gain": -26
+  },
+  {
+   "t": 305.99,
+   "name": "whoosh",
+   "gain": -21
+  },
+  {
+   "t": 310.95,
+   "name": "whip",
+   "gain": -21
+  }
+ ],
+ "ticks": []
+}

@@ -1,0 +1,7 @@
+On Monday, one stock lost about a hundred and seventy billion dollars. In a single day.|0.3
+It was the biggest one-day loss in that company's history.|0.3
+The company is Tesla.|0.35
+And the trigger was one short filing. The merger with SpaceX is off.|0.35
+The two biggest companies run by the richest person on Earth will not combine. At least for now.|0.3
+If you own an index fund, there's a good chance you own a piece of this.|0.3
+So here's what happened, why it fell apart, and what smart investors do next.|0.7

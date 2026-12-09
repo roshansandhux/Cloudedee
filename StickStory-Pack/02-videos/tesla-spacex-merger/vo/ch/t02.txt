@@ -1,0 +1,7 @@
+Why would price kill a deal between two companies with the same boss?|0.3
+Because they don't have the same owners.|0.3
+Musk owns a different share of each company. Millions of other investors own the rest.|0.35
+In a merger, one company's shares get swapped for the other's. That swap rate decides who wins.|0.3
+Set it too high, and Tesla shareholders overpay. Set it too low, and SpaceX shareholders lose out.|0.3
+That's why each side had an independent committee. Their job is to protect their own shareholders.|0.35
+And this time, they couldn't find a number both sides would accept.|0.7

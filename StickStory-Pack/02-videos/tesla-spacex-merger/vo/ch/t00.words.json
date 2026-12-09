@@ -1,0 +1,457 @@
+[
+ {
+  "word": "On",
+  "start": 0.25,
+  "end": 0.41
+ },
+ {
+  "word": "Monday",
+  "start": 0.41,
+  "end": 0.86
+ },
+ {
+  "word": "one",
+  "start": 0.86,
+  "end": 1.17
+ },
+ {
+  "word": "stock",
+  "start": 1.17,
+  "end": 1.61
+ },
+ {
+  "word": "lost",
+  "start": 1.61,
+  "end": 1.96
+ },
+ {
+  "word": "about",
+  "start": 1.96,
+  "end": 2.18
+ },
+ {
+  "word": "a",
+  "start": 2.18,
+  "end": 2.21
+ },
+ {
+  "word": "hundred",
+  "start": 2.21,
+  "end": 2.79
+ },
+ {
+  "word": "and",
+  "start": 2.79,
+  "end": 2.91
+ },
+ {
+  "word": "seventy",
+  "start": 2.91,
+  "end": 3.3
+ },
+ {
+  "word": "billion",
+  "start": 3.3,
+  "end": 3.77
+ },
+ {
+  "word": "dollars",
+  "start": 3.77,
+  "end": 4.4
+ },
+ {
+  "word": "In",
+  "start": 4.81,
+  "end": 4.93
+ },
+ {
+  "word": "a",
+  "start": 4.93,
+  "end": 4.97
+ },
+ {
+  "word": "single",
+  "start": 4.97,
+  "end": 5.45
+ },
+ {
+  "word": "day",
+  "start": 5.45,
+  "end": 5.88
+ },
+ {
+  "word": "It",
+  "start": 6.26,
+  "end": 6.34
+ },
+ {
+  "word": "was",
+  "start": 6.34,
+  "end": 6.53
+ },
+ {
+  "word": "the",
+  "start": 6.53,
+  "end": 6.62
+ },
+ {
+  "word": "biggest",
+  "start": 6.62,
+  "end": 7.19
+ },
+ {
+  "word": "one-day",
+  "start": 7.47,
+  "end": 7.87
+ },
+ {
+  "word": "loss",
+  "start": 7.87,
+  "end": 8.32
+ },
+ {
+  "word": "in",
+  "start": 8.32,
+  "end": 8.4
+ },
+ {
+  "word": "that",
+  "start": 8.4,
+  "end": 8.58
+ },
+ {
+  "word": "company's",
+  "start": 8.58,
+  "end": 9.08
+ },
+ {
+  "word": "history",
+  "start": 9.08,
+  "end": 9.68
+ },
+ {
+  "word": "The",
+  "start": 10.02,
+  "end": 10.12
+ },
+ {
+  "word": "company",
+  "start": 10.12,
+  "end": 10.66
+ },
+ {
+  "word": "is",
+  "start": 10.66,
+  "end": 10.86
+ },
+ {
+  "word": "Tesla",
+  "start": 10.86,
+  "end": 11.49
+ },
+ {
+  "word": "And",
+  "start": 11.92,
+  "end": 12.03
+ },
+ {
+  "word": "the",
+  "start": 12.03,
+  "end": 12.1
+ },
+ {
+  "word": "trigger",
+  "start": 12.1,
+  "end": 12.49
+ },
+ {
+  "word": "was",
+  "start": 12.49,
+  "end": 12.72
+ },
+ {
+  "word": "one",
+  "start": 12.72,
+  "end": 12.99
+ },
+ {
+  "word": "short",
+  "start": 12.99,
+  "end": 13.35
+ },
+ {
+  "word": "filing",
+  "start": 13.35,
+  "end": 13.98
+ },
+ {
+  "word": "The",
+  "start": 14.41,
+  "end": 14.48
+ },
+ {
+  "word": "merger",
+  "start": 14.48,
+  "end": 14.97
+ },
+ {
+  "word": "with",
+  "start": 14.97,
+  "end": 15.17
+ },
+ {
+  "word": "SpaceX",
+  "start": 15.17,
+  "end": 15.91
+ },
+ {
+  "word": "is",
+  "start": 15.91,
+  "end": 16.07
+ },
+ {
+  "word": "off",
+  "start": 16.07,
+  "end": 16.46
+ },
+ {
+  "word": "The",
+  "start": 16.89,
+  "end": 16.98
+ },
+ {
+  "word": "two",
+  "start": 16.98,
+  "end": 17.31
+ },
+ {
+  "word": "biggest",
+  "start": 17.31,
+  "end": 17.71
+ },
+ {
+  "word": "companies",
+  "start": 17.71,
+  "end": 18.3
+ },
+ {
+  "word": "run",
+  "start": 18.3,
+  "end": 18.63
+ },
+ {
+  "word": "by",
+  "start": 18.63,
+  "end": 18.78
+ },
+ {
+  "word": "the",
+  "start": 18.78,
+  "end": 18.87
+ },
+ {
+  "word": "richest",
+  "start": 18.87,
+  "end": 19.36
+ },
+ {
+  "word": "person",
+  "start": 19.36,
+  "end": 19.77
+ },
+ {
+  "word": "on",
+  "start": 19.77,
+  "end": 19.91
+ },
+ {
+  "word": "Earth",
+  "start": 19.91,
+  "end": 20.42
+ },
+ {
+  "word": "will",
+  "start": 20.42,
+  "end": 20.65
+ },
+ {
+  "word": "not",
+  "start": 20.65,
+  "end": 20.92
+ },
+ {
+  "word": "combine",
+  "start": 20.92,
+  "end": 21.65
+ },
+ {
+  "word": "At",
+  "start": 22.06,
+  "end": 22.21
+ },
+ {
+  "word": "least",
+  "start": 22.21,
+  "end": 22.5
+ },
+ {
+  "word": "for",
+  "start": 22.5,
+  "end": 22.62
+ },
+ {
+  "word": "now",
+  "start": 22.62,
+  "end": 23.01
+ },
+ {
+  "word": "If",
+  "start": 23.48,
+  "end": 23.61
+ },
+ {
+  "word": "you",
+  "start": 23.61,
+  "end": 23.79
+ },
+ {
+  "word": "own",
+  "start": 23.79,
+  "end": 24.09
+ },
+ {
+  "word": "an",
+  "start": 24.09,
+  "end": 24.18
+ },
+ {
+  "word": "index",
+  "start": 24.18,
+  "end": 24.63
+ },
+ {
+  "word": "fund",
+  "start": 24.63,
+  "end": 25.09
+ },
+ {
+  "word": "there's",
+  "start": 25.47,
+  "end": 25.67
+ },
+ {
+  "word": "a",
+  "start": 25.67,
+  "end": 25.71
+ },
+ {
+  "word": "good",
+  "start": 25.71,
+  "end": 25.99
+ },
+ {
+  "word": "chance",
+  "start": 25.99,
+  "end": 26.42
+ },
+ {
+  "word": "you",
+  "start": 26.42,
+  "end": 26.58
+ },
+ {
+  "word": "own",
+  "start": 26.58,
+  "end": 26.79
+ },
+ {
+  "word": "a",
+  "start": 26.79,
+  "end": 26.84
+ },
+ {
+  "word": "piece",
+  "start": 26.84,
+  "end": 27.18
+ },
+ {
+  "word": "of",
+  "start": 27.18,
+  "end": 27.29
+ },
+ {
+  "word": "this",
+  "start": 27.29,
+  "end": 27.67
+ },
+ {
+  "word": "So",
+  "start": 28.07,
+  "end": 28.32
+ },
+ {
+  "word": "here's",
+  "start": 28.32,
+  "end": 28.6
+ },
+ {
+  "word": "what",
+  "start": 28.6,
+  "end": 28.75
+ },
+ {
+  "word": "happened",
+  "start": 28.75,
+  "end": 29.32
+ },
+ {
+  "word": "why",
+  "start": 29.7,
+  "end": 29.92
+ },
+ {
+  "word": "it",
+  "start": 29.92,
+  "end": 30.05
+ },
+ {
+  "word": "fell",
+  "start": 30.05,
+  "end": 30.31
+ },
+ {
+  "word": "apart",
+  "start": 30.31,
+  "end": 30.92
+ },
+ {
+  "word": "and",
+  "start": 30.92,
+  "end": 31.09
+ },
+ {
+  "word": "what",
+  "start": 31.09,
+  "end": 31.23
+ },
+ {
+  "word": "smart",
+  "start": 31.23,
+  "end": 31.72
+ },
+ {
+  "word": "investors",
+  "start": 31.72,
+  "end": 32.34
+ },
+ {
+  "word": "do",
+  "start": 32.34,
+  "end": 32.5
+ },
+ {
+  "word": "next",
+  "start": 32.5,
+  "end": 33.04
+ }
+]

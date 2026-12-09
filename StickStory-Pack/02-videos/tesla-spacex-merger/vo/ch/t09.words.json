@@ -1,0 +1,317 @@
+[
+ {
+  "word": "Quick",
+  "start": 0.27,
+  "end": 0.51
+ },
+ {
+  "word": "recap",
+  "start": 0.51,
+  "end": 1.16
+ },
+ {
+  "word": "Tesla",
+  "start": 1.56,
+  "end": 2.08
+ },
+ {
+  "word": "and",
+  "start": 2.08,
+  "end": 2.22
+ },
+ {
+  "word": "SpaceX",
+  "start": 2.22,
+  "end": 3.07
+ },
+ {
+  "word": "ended",
+  "start": 3.37,
+  "end": 3.63
+ },
+ {
+  "word": "merger",
+  "start": 3.63,
+  "end": 4.06
+ },
+ {
+  "word": "talks",
+  "start": 4.06,
+  "end": 4.57
+ },
+ {
+  "word": "after",
+  "start": 4.57,
+  "end": 4.85
+ },
+ {
+  "word": "failing",
+  "start": 4.85,
+  "end": 5.33
+ },
+ {
+  "word": "to",
+  "start": 5.33,
+  "end": 5.51
+ },
+ {
+  "word": "agree",
+  "start": 5.51,
+  "end": 5.8
+ },
+ {
+  "word": "on",
+  "start": 5.8,
+  "end": 5.99
+ },
+ {
+  "word": "price",
+  "start": 5.99,
+  "end": 6.56
+ },
+ {
+  "word": "Tesla",
+  "start": 6.94,
+  "end": 7.29
+ },
+ {
+  "word": "lost",
+  "start": 7.29,
+  "end": 7.72
+ },
+ {
+  "word": "about",
+  "start": 7.72,
+  "end": 7.99
+ },
+ {
+  "word": "a",
+  "start": 7.99,
+  "end": 8.05
+ },
+ {
+  "word": "hundred",
+  "start": 8.05,
+  "end": 8.98
+ },
+ {
+  "word": "and",
+  "start": 8.98,
+  "end": 9.12
+ },
+ {
+  "word": "seventy",
+  "start": 9.12,
+  "end": 9.53
+ },
+ {
+  "word": "billion",
+  "start": 9.53,
+  "end": 9.99
+ },
+ {
+  "word": "dollars",
+  "start": 9.99,
+  "end": 10.55
+ },
+ {
+  "word": "in",
+  "start": 10.55,
+  "end": 10.64
+ },
+ {
+  "word": "market",
+  "start": 10.64,
+  "end": 11.07
+ },
+ {
+  "word": "value",
+  "start": 11.07,
+  "end": 11.56
+ },
+ {
+  "word": "in",
+  "start": 11.56,
+  "end": 11.67
+ },
+ {
+  "word": "one",
+  "start": 11.67,
+  "end": 11.95
+ },
+ {
+  "word": "day",
+  "start": 11.95,
+  "end": 12.29
+ },
+ {
+  "word": "SpaceX's",
+  "start": 12.66,
+  "end": 13.5
+ },
+ {
+  "word": "lockup",
+  "start": 13.5,
+  "end": 14.04
+ },
+ {
+  "word": "just",
+  "start": 14.04,
+  "end": 14.4
+ },
+ {
+  "word": "ended",
+  "start": 14.4,
+  "end": 14.86
+ },
+ {
+  "word": "and",
+  "start": 15.25,
+  "end": 15.41
+ },
+ {
+  "word": "Musk's",
+  "start": 15.41,
+  "end": 15.74
+ },
+ {
+  "word": "shares",
+  "start": 15.74,
+  "end": 16.19
+ },
+ {
+  "word": "stay",
+  "start": 16.19,
+  "end": 16.45
+ },
+ {
+  "word": "locked",
+  "start": 16.45,
+  "end": 16.95
+ },
+ {
+  "word": "until",
+  "start": 16.95,
+  "end": 17.23
+ },
+ {
+  "word": "mid",
+  "start": 17.23,
+  "end": 17.53
+ },
+ {
+  "word": "twenty",
+  "start": 17.53,
+  "end": 17.84
+ },
+ {
+  "word": "twenty-seven",
+  "start": 17.84,
+  "end": 18.62
+ },
+ {
+  "word": "This",
+  "start": 19.0,
+  "end": 19.2
+ },
+ {
+  "word": "video",
+  "start": 19.2,
+  "end": 19.69
+ },
+ {
+  "word": "is",
+  "start": 19.69,
+  "end": 19.81
+ },
+ {
+  "word": "for",
+  "start": 19.81,
+  "end": 19.97
+ },
+ {
+  "word": "education",
+  "start": 19.97,
+  "end": 20.66
+ },
+ {
+  "word": "only",
+  "start": 20.66,
+  "end": 21.23
+ },
+ {
+  "word": "It",
+  "start": 21.66,
+  "end": 21.77
+ },
+ {
+  "word": "is",
+  "start": 21.77,
+  "end": 21.91
+ },
+ {
+  "word": "not",
+  "start": 21.91,
+  "end": 22.15
+ },
+ {
+  "word": "financial",
+  "start": 22.15,
+  "end": 22.91
+ },
+ {
+  "word": "advice",
+  "start": 22.91,
+  "end": 23.52
+ },
+ {
+  "word": "If",
+  "start": 23.96,
+  "end": 24.1
+ },
+ {
+  "word": "this",
+  "start": 24.1,
+  "end": 24.29
+ },
+ {
+  "word": "helped",
+  "start": 24.29,
+  "end": 24.6
+ },
+ {
+  "word": "subscribe",
+  "start": 24.6,
+  "end": 25.42
+ },
+ {
+  "word": "I'll",
+  "start": 25.78,
+  "end": 25.94
+ },
+ {
+  "word": "keep",
+  "start": 25.94,
+  "end": 26.19
+ },
+ {
+  "word": "tracking",
+  "start": 26.19,
+  "end": 26.66
+ },
+ {
+  "word": "what",
+  "start": 26.66,
+  "end": 26.8
+ },
+ {
+  "word": "happens",
+  "start": 26.8,
+  "end": 27.23
+ },
+ {
+  "word": "next",
+  "start": 27.23,
+  "end": 27.74
+ }
+]
