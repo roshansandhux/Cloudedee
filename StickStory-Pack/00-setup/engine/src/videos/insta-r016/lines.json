@@ -1,0 +1,89 @@
+{
+"duration": 63.46,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.419,
+"text": "Can a raise make you take home less money? One village tax collector explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.659,
+"t2": 10.771,
+"text": "In this village, the tax collector has a rule. On your first one hundred coins, he takes one coin in every ten."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.011,
+"t2": 13.718,
+"text": "On every coin above one hundred, he takes two in ten."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 13.958,
+"t2": 17.582,
+"text": "A farmer earns one hundred coins. He pays ten, and keeps ninety."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 17.822,
+"t2": 23.054,
+"text": "Then the mayor offers me one hundred and ten coins? No way! Now all my coins get taxed two in ten!"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 23.294,
+"t2": 26.296,
+"text": "That's the myth. Only the ten extra coins get the higher rate."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 26.536,
+"t2": 33.01,
+"text": "The first hundred still pay ten. The extra ten pay two. Total tax: twelve. He keeps ninety eight, not ninety."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 33.25,
+"t2": 36.454,
+"text": "The higher step only touches the coins standing on it, dear."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 36.694,
+"t2": 43.91,
+"text": "The first villager turns down the raise and keeps ninety. The second takes it and keeps ninety eight. The third asks for two hundred."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 44.15,
+"t2": 50.67,
+"text": "In real life, income tax brackets work the same way. Only the money above each line is taxed at the higher rate."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 50.91,
+"t2": 54.889,
+"text": "So income tax alone can't make a raise leave you with less. Take the raise."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 55.629,
+"t2": 60.419,
+"text": "Comment STEPS if someone told you this myth. And check out my channel, the link's in my bio!"
+}
+]
+}

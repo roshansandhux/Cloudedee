@@ -1,0 +1,82 @@
+{
+"duration": 61.27,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 5.339,
+"text": "Why do some people get cheap loans, and others get rejected? One village trust book explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.579,
+"t2": 11.482,
+"text": "The village lender keeps a giant book. Every time someone borrows, she writes down if they paid back on time."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.722,
+"t2": 14.123,
+"text": "The first villager never borrows anything. Ever."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 14.363,
+"t2": 20.377,
+"text": "When he finally needs a cart, his page is empty. The lender has no idea if he's trustworthy. Rejected."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 20.617,
+"t2": 24.229,
+"text": "I borrowed a little and paid it back. Eventually. Like, three months late?"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 24.469,
+"t2": 26.795,
+"text": "Late marks. Now every loan costs him extra."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 27.035,
+"t2": 33.899,
+"text": "The third villager borrows a tiny bit and pays it back on time, again and again. Her page fills up with gold stars."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 34.139,
+"t2": 38.781,
+"text": "So when she needs a house, the lender smiles and offers her the cheapest deal in town."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 39.021,
+"t2": 44.24,
+"text": "Even crazier: she didn't borrow because she needed it. She borrowed small, on purpose, to build trust."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 44.48,
+"t2": 53.143,
+"text": "In real life, that book is your credit report. Paying on time is the biggest part of your credit score, and having no history at all can make approval harder."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 53.883,
+"t2": 58.234,
+"text": "Comment STARS if you're building yours. And check out my channel, the link's in my bio!"
+}
+]
+}
