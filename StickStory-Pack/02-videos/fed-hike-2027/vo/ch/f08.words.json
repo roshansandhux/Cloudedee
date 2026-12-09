@@ -1,0 +1,357 @@
+[
+ {
+  "word": "So",
+  "start": 0.26,
+  "end": 0.42
+ },
+ {
+  "word": "what",
+  "start": 0.42,
+  "end": 0.63
+ },
+ {
+  "word": "comes",
+  "start": 0.63,
+  "end": 0.95
+ },
+ {
+  "word": "next",
+  "start": 0.95,
+  "end": 1.44
+ },
+ {
+  "word": "Futures",
+  "start": 1.85,
+  "end": 2.38
+ },
+ {
+  "word": "markets",
+  "start": 2.38,
+  "end": 2.94
+ },
+ {
+  "word": "are",
+  "start": 2.94,
+  "end": 3.03
+ },
+ {
+  "word": "pricing",
+  "start": 3.03,
+  "end": 3.55
+ },
+ {
+  "word": "two",
+  "start": 3.55,
+  "end": 3.77
+ },
+ {
+  "word": "more",
+  "start": 3.77,
+  "end": 4.02
+ },
+ {
+  "word": "hikes",
+  "start": 4.02,
+  "end": 4.4
+ },
+ {
+  "word": "next",
+  "start": 4.4,
+  "end": 4.7
+ },
+ {
+  "word": "year",
+  "start": 4.7,
+  "end": 5.03
+ },
+ {
+  "word": "That's",
+  "start": 5.41,
+  "end": 5.64
+ },
+ {
+  "word": "a",
+  "start": 5.64,
+  "end": 5.68
+ },
+ {
+  "word": "forecast",
+  "start": 5.68,
+  "end": 6.49
+ },
+ {
+  "word": "not",
+  "start": 6.49,
+  "end": 6.72
+ },
+ {
+  "word": "a",
+  "start": 6.72,
+  "end": 6.77
+ },
+ {
+  "word": "promise",
+  "start": 6.77,
+  "end": 7.39
+ },
+ {
+  "word": "Path",
+  "start": 7.82,
+  "end": 8.15
+ },
+ {
+  "word": "one",
+  "start": 8.15,
+  "end": 8.42
+ },
+ {
+  "word": "Inflation",
+  "start": 8.42,
+  "end": 9.09
+ },
+ {
+  "word": "cools",
+  "start": 9.09,
+  "end": 9.66
+ },
+ {
+  "word": "The",
+  "start": 10.08,
+  "end": 10.16
+ },
+ {
+  "word": "Fed",
+  "start": 10.16,
+  "end": 10.49
+ },
+ {
+  "word": "pauses",
+  "start": 10.49,
+  "end": 11.1
+ },
+ {
+  "word": "and",
+  "start": 11.1,
+  "end": 11.24
+ },
+ {
+  "word": "borrowing",
+  "start": 11.24,
+  "end": 11.8
+ },
+ {
+  "word": "slowly",
+  "start": 11.8,
+  "end": 12.31
+ },
+ {
+  "word": "gets",
+  "start": 12.31,
+  "end": 12.61
+ },
+ {
+  "word": "cheaper",
+  "start": 12.61,
+  "end": 13.1
+ },
+ {
+  "word": "Path",
+  "start": 13.49,
+  "end": 13.79
+ },
+ {
+  "word": "two",
+  "start": 13.79,
+  "end": 14.25
+ },
+ {
+  "word": "Inflation",
+  "start": 14.37,
+  "end": 14.99
+ },
+ {
+  "word": "stays",
+  "start": 14.99,
+  "end": 15.31
+ },
+ {
+  "word": "sticky",
+  "start": 15.31,
+  "end": 15.88
+ },
+ {
+  "word": "More",
+  "start": 16.29,
+  "end": 16.49
+ },
+ {
+  "word": "hikes",
+  "start": 16.49,
+  "end": 17.0
+ },
+ {
+  "word": "and",
+  "start": 17.0,
+  "end": 17.1
+ },
+ {
+  "word": "higher",
+  "start": 17.1,
+  "end": 17.49
+ },
+ {
+  "word": "rates",
+  "start": 17.49,
+  "end": 17.82
+ },
+ {
+  "word": "for",
+  "start": 17.82,
+  "end": 17.96
+ },
+ {
+  "word": "longer",
+  "start": 17.96,
+  "end": 18.55
+ },
+ {
+  "word": "Path",
+  "start": 18.99,
+  "end": 19.25
+ },
+ {
+  "word": "three",
+  "start": 19.25,
+  "end": 19.78
+ },
+ {
+  "word": "The",
+  "start": 19.78,
+  "end": 20.0
+ },
+ {
+  "word": "economy",
+  "start": 20.0,
+  "end": 20.53
+ },
+ {
+  "word": "cracks",
+  "start": 20.53,
+  "end": 21.1
+ },
+ {
+  "word": "The",
+  "start": 21.33,
+  "end": 21.53
+ },
+ {
+  "word": "Fed",
+  "start": 21.53,
+  "end": 21.83
+ },
+ {
+  "word": "reverses",
+  "start": 21.83,
+  "end": 22.59
+ },
+ {
+  "word": "and",
+  "start": 22.59,
+  "end": 22.74
+ },
+ {
+  "word": "cuts",
+  "start": 22.74,
+  "end": 23.04
+ },
+ {
+  "word": "faster",
+  "start": 23.04,
+  "end": 23.54
+ },
+ {
+  "word": "than",
+  "start": 23.54,
+  "end": 23.72
+ },
+ {
+  "word": "anyone",
+  "start": 23.72,
+  "end": 24.16
+ },
+ {
+  "word": "expects",
+  "start": 24.16,
+  "end": 24.79
+ },
+ {
+  "word": "Nobody",
+  "start": 25.24,
+  "end": 25.72
+ },
+ {
+  "word": "knows",
+  "start": 25.72,
+  "end": 26.16
+ },
+ {
+  "word": "which",
+  "start": 26.16,
+  "end": 26.4
+ },
+ {
+  "word": "path",
+  "start": 26.4,
+  "end": 26.81
+ },
+ {
+  "word": "we're",
+  "start": 26.81,
+  "end": 27.0
+ },
+ {
+  "word": "on",
+  "start": 27.0,
+  "end": 27.37
+ },
+ {
+  "word": "But",
+  "start": 27.7,
+  "end": 27.88
+ },
+ {
+  "word": "you",
+  "start": 27.88,
+  "end": 27.98
+ },
+ {
+  "word": "can",
+  "start": 27.98,
+  "end": 28.14
+ },
+ {
+  "word": "be",
+  "start": 28.14,
+  "end": 28.27
+ },
+ {
+  "word": "ready",
+  "start": 28.27,
+  "end": 28.58
+ },
+ {
+  "word": "for",
+  "start": 28.58,
+  "end": 28.78
+ },
+ {
+  "word": "all",
+  "start": 28.78,
+  "end": 28.97
+ },
+ {
+  "word": "three",
+  "start": 28.97,
+  "end": 29.51
+ }
+]
