@@ -50,8 +50,9 @@ const S1A: React.FC = () => { const { s } = useSec(); const { L } = C1;
       <Card x={110} y={110} w={360} h={330} t={0.1} rot={-3}><div style={{ height: 80, background: "#c8402f", color: "#fff", fontSize: 40, fontWeight: 900, textAlign: "center", lineHeight: "80px" }}>DECEMBER</div><div style={{ fontSize: 180, fontWeight: 900, textAlign: "center", lineHeight: "240px" }}>9</div></Card>
     </Cam>
     <RateBoard x={110} y={690} t={L(0) + 1.5} t2={L(1)} from="3.75–4.00%" to="4.00–4.25%" />
-    {s > L(0) + 2 && <Tag x={1100} y={720} text="+0.25 POINTS" sub="a quarter of a percent" t={L(0) + 2} cps={30} color={RED} size={54} />}
-    <Source text="Federal Reserve FOMC statement, Dec 9, 2026" t={L(0)} />
+    {s > L(0) + 2 && s < L(1) + 1.0 && <Tag x={1100} y={720} text="+0.25 POINTS" sub="a quarter of a percent" t={L(0) + 2} cps={30} color={RED} size={54} />}
+    {s > L(1) + 1.0 && <Tag x={1100} y={720} text="VOTE: 12–0, UNANIMOUS" sub="Fed median: two more hikes in 2027 (a forecast)" t={L(1) + 1.0} cps={30} color={GOLD} size={46} />}
+    <Source text="Federal Reserve FOMC statement, Dec 9, 2026 · vote 12–0 · projections per Fed SEP (StockAnalysis, Yahoo Finance)" t={L(0)} />
   </DarkStage>; };
 const S1B: React.FC = () => { const { s } = useSec(); const { L } = C1;
   const bar = (x: number, h: number, t: number, lab: string, v: string, c: string) => { const p = prog(s, t, 0.6); return <g key={lab} transform={`translate(${x},820)`}><rect x={0} y={-h * p} width={240} height={h * p} rx={12} fill={c} stroke={S.ink} strokeWidth={6} />

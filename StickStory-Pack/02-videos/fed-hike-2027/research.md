@@ -3,7 +3,9 @@
 | Claim | Figure | Source |
 |---|---|---|
 | Sept 16, 2026 hike (first since 2023) | to 3.75–4.00% | Federal Reserve FOMC statement, Sep 16 2026 |
-| Dec 9, 2026 decision | ASSUMED +0.25 to 4.00–4.25% – **verify after 2 p.m. ET** | FOMC statement, Dec 9 2026 |
+| Dec 9, 2026 decision | CONFIRMED +0.25 to 4.00–4.25%, vote 12–0; IORB 4.15% | FOMC statement, Dec 9 2026 (federalreserve.gov); Yahoo Finance, Business Upturn |
+| Fed median for 2027 | two more quarter-point hikes (forecast; Forbes reports most members see three) | Fed SEP via StockAnalysis; Forbes |
+| Warsh | did not submit a dot; said the decision was independent of political pressure | CNBC, Forbes (Dec 9) |
 | Odds of Dec hike before the meeting | ~98% | Polymarket via Unusual Whales / CoinDesk (Dec 8) |
 | Futures path for 2027 | ~2 more hikes priced (forecast) | Fed funds futures, CoinDesk/Unusual Whales (Dec 8) |
 | 10-year Treasury yield | ≈ 5.03% | CNBC, Dec 8 2026 |
