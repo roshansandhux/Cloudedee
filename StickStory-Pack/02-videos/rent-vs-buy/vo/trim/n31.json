@@ -1,0 +1,77 @@
+[
+ {
+  "word": "Put",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "down",
+  "start": 0.17,
+  "end": 0.58
+ },
+ {
+  "word": "as",
+  "start": 0.58,
+  "end": 0.72
+ },
+ {
+  "word": "much",
+  "start": 0.72,
+  "end": 0.97
+ },
+ {
+  "word": "as",
+  "start": 0.97,
+  "end": 1.07
+ },
+ {
+  "word": "you",
+  "start": 1.07,
+  "end": 1.2
+ },
+ {
+  "word": "comfortably",
+  "start": 1.2,
+  "end": 1.75
+ },
+ {
+  "word": "can",
+  "start": 1.75,
+  "end": 2.2
+ },
+ {
+  "word": "Twenty",
+  "start": 2.66,
+  "end": 2.96
+ },
+ {
+  "word": "percent",
+  "start": 2.96,
+  "end": 3.69
+ },
+ {
+  "word": "means",
+  "start": 3.69,
+  "end": 3.98
+ },
+ {
+  "word": "no",
+  "start": 3.98,
+  "end": 4.21
+ },
+ {
+  "word": "P",
+  "start": 4.21,
+  "end": 4.58
+ },
+ {
+  "word": "M",
+  "start": 4.58,
+  "end": 4.77
+ },
+ {
+  "word": "I",
+  "start": 4.77,
+  "end": 5.13
+ }
+]

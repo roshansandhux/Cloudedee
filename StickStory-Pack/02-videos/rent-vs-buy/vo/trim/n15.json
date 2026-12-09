@@ -1,0 +1,122 @@
+[
+ {
+  "word": "Renting",
+  "start": 0.0,
+  "end": 0.47
+ },
+ {
+  "word": "means",
+  "start": 0.47,
+  "end": 0.77
+ },
+ {
+  "word": "paying",
+  "start": 0.77,
+  "end": 1.13
+ },
+ {
+  "word": "a",
+  "start": 1.13,
+  "end": 1.2
+ },
+ {
+  "word": "landlord",
+  "start": 1.2,
+  "end": 1.8
+ },
+ {
+  "word": "Owning",
+  "start": 2.24,
+  "end": 2.59
+ },
+ {
+  "word": "means",
+  "start": 2.59,
+  "end": 2.92
+ },
+ {
+  "word": "paying",
+  "start": 2.92,
+  "end": 3.28
+ },
+ {
+  "word": "a",
+  "start": 3.28,
+  "end": 3.33
+ },
+ {
+  "word": "bank",
+  "start": 3.33,
+  "end": 3.98
+ },
+ {
+  "word": "the",
+  "start": 3.98,
+  "end": 4.08
+ },
+ {
+  "word": "tax",
+  "start": 4.08,
+  "end": 4.49
+ },
+ {
+  "word": "office",
+  "start": 4.49,
+  "end": 4.96
+ },
+ {
+  "word": "and",
+  "start": 5.17,
+  "end": 5.27
+ },
+ {
+  "word": "an",
+  "start": 5.27,
+  "end": 5.36
+ },
+ {
+  "word": "insurance",
+  "start": 5.36,
+  "end": 5.98
+ },
+ {
+  "word": "company",
+  "start": 5.98,
+  "end": 6.5
+ },
+ {
+  "word": "Either",
+  "start": 7.05,
+  "end": 7.29
+ },
+ {
+  "word": "way",
+  "start": 7.29,
+  "end": 7.71
+ },
+ {
+  "word": "some",
+  "start": 7.71,
+  "end": 7.98
+ },
+ {
+  "word": "money",
+  "start": 7.98,
+  "end": 8.31
+ },
+ {
+  "word": "is",
+  "start": 8.31,
+  "end": 8.39
+ },
+ {
+  "word": "simply",
+  "start": 8.39,
+  "end": 8.78
+ },
+ {
+  "word": "gone",
+  "start": 8.78,
+  "end": 9.27
+ }
+]

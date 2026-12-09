@@ -1,0 +1,47 @@
+[
+ {
+  "word": "Not",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "exciting",
+  "start": 0.2,
+  "end": 0.92
+ },
+ {
+  "word": "But",
+  "start": 0.92,
+  "end": 1.35
+ },
+ {
+  "word": "I",
+  "start": 1.35,
+  "end": 1.41
+ },
+ {
+  "word": "know",
+  "start": 1.41,
+  "end": 1.64
+ },
+ {
+  "word": "exactly",
+  "start": 1.64,
+  "end": 2.2
+ },
+ {
+  "word": "what",
+  "start": 2.2,
+  "end": 2.36
+ },
+ {
+  "word": "it",
+  "start": 2.36,
+  "end": 2.43
+ },
+ {
+  "word": "costs",
+  "start": 2.43,
+  "end": 3.15
+ }
+]

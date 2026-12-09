@@ -1,0 +1,16 @@
+RENT VS BUY – AN ANIMATED STORY ("The House That Owned Her") (Finn Sticks)
+
+Voices: AI-generated text-to-speech (Kokoro, offline)
+  Narrator: bm_lewis | Finn: am_michael | Maya: af_heart | Banker: am_onyx | Realtor: af_bella
+Art & animation: drawn entirely in code (Remotion / SVG). No stock footage, no AI images.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+
+Numbers used (example story, rounded):
+- $400,000 home, 5% down, ~7% 30-year fixed loan -> principal + interest ≈ $2,528/mo.
+- Property tax ≈ $367/mo, home insurance ≈ $150/mo, PMI ≈ $158/mo -> total ≈ $3,203/mo.
+- Year 1 of that loan: ≈ $26,478 interest vs ≈ $3,860 principal.
+- PMI is usually required with less than 20% down.
+- Common rules of thumb: stay 5+ years; housing ≤ about 1/3 of income; 3–6 months of savings; budget 1–2% of the home price per year for repairs.
+Your numbers will differ (rates, taxes, insurance and prices vary by place and time).
+
+Disclaimer: For entertainment and education only. Not financial advice. Characters are fictional.

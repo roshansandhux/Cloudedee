@@ -1,0 +1,37 @@
+[
+ {
+  "word": "Trust",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "me",
+  "start": 0.33,
+  "end": 0.62
+ },
+ {
+  "word": "This",
+  "start": 0.91,
+  "end": 1.06
+ },
+ {
+  "word": "house",
+  "start": 1.06,
+  "end": 1.41
+ },
+ {
+  "word": "is",
+  "start": 1.41,
+  "end": 1.55
+ },
+ {
+  "word": "an",
+  "start": 1.55,
+  "end": 1.63
+ },
+ {
+  "word": "investment",
+  "start": 1.63,
+  "end": 2.37
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "word": "Everyone",
+  "start": 0.0,
+  "end": 0.51
+ },
+ {
+  "word": "My",
+  "start": 0.51,
+  "end": 0.7
+ },
+ {
+  "word": "parents",
+  "start": 0.7,
+  "end": 1.11
+ },
+ {
+  "word": "My",
+  "start": 1.11,
+  "end": 1.22
+ },
+ {
+  "word": "coworkers",
+  "start": 1.22,
+  "end": 1.96
+ },
+ {
+  "word": "The",
+  "start": 1.96,
+  "end": 2.18
+ },
+ {
+  "word": "internet",
+  "start": 2.18,
+  "end": 2.77
+ }
+]

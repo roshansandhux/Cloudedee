@@ -1,0 +1,72 @@
+[
+ {
+  "word": "Keep",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "three",
+  "start": 0.24,
+  "end": 0.54
+ },
+ {
+  "word": "to",
+  "start": 0.54,
+  "end": 0.66
+ },
+ {
+  "word": "six",
+  "start": 0.66,
+  "end": 0.96
+ },
+ {
+  "word": "months",
+  "start": 0.96,
+  "end": 1.26
+ },
+ {
+  "word": "of",
+  "start": 1.26,
+  "end": 1.36
+ },
+ {
+  "word": "expenses",
+  "start": 1.36,
+  "end": 2.04
+ },
+ {
+  "word": "in",
+  "start": 2.04,
+  "end": 2.16
+ },
+ {
+  "word": "savings",
+  "start": 2.16,
+  "end": 2.73
+ },
+ {
+  "word": "after",
+  "start": 3.1,
+  "end": 3.34
+ },
+ {
+  "word": "you",
+  "start": 3.34,
+  "end": 3.47
+ },
+ {
+  "word": "get",
+  "start": 3.47,
+  "end": 3.69
+ },
+ {
+  "word": "the",
+  "start": 3.69,
+  "end": 3.78
+ },
+ {
+  "word": "keys",
+  "start": 3.78,
+  "end": 4.35
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.07
+ },
+ {
+  "word": "home",
+  "start": 0.07,
+  "end": 0.55
+ },
+ {
+  "word": "can",
+  "start": 0.55,
+  "end": 0.7
+ },
+ {
+  "word": "be",
+  "start": 0.7,
+  "end": 0.77
+ },
+ {
+  "word": "one",
+  "start": 0.77,
+  "end": 0.92
+ },
+ {
+  "word": "of",
+  "start": 0.92,
+  "end": 0.99
+ },
+ {
+  "word": "the",
+  "start": 0.99,
+  "end": 1.07
+ },
+ {
+  "word": "best",
+  "start": 1.07,
+  "end": 1.46
+ },
+ {
+  "word": "things",
+  "start": 1.46,
+  "end": 1.8
+ },
+ {
+  "word": "you",
+  "start": 1.8,
+  "end": 1.93
+ },
+ {
+  "word": "ever",
+  "start": 1.93,
+  "end": 2.23
+ },
+ {
+  "word": "own",
+  "start": 2.23,
+  "end": 2.55
+ },
+ {
+  "word": "Over",
+  "start": 2.99,
+  "end": 3.16
+ },
+ {
+  "word": "many",
+  "start": 3.16,
+  "end": 3.39
+ },
+ {
+  "word": "years",
+  "start": 3.39,
+  "end": 3.81
+ },
+ {
+  "word": "homes",
+  "start": 4.08,
+  "end": 4.53
+ },
+ {
+  "word": "tend",
+  "start": 4.53,
+  "end": 4.82
+ },
+ {
+  "word": "to",
+  "start": 4.82,
+  "end": 4.9
+ },
+ {
+  "word": "grow",
+  "start": 4.9,
+  "end": 5.23
+ },
+ {
+  "word": "in",
+  "start": 5.23,
+  "end": 5.36
+ },
+ {
+  "word": "value",
+  "start": 5.36,
+  "end": 5.82
+ },
+ {
+  "word": "Every",
+  "start": 6.32,
+  "end": 6.61
+ },
+ {
+  "word": "payment",
+  "start": 6.61,
+  "end": 7.1
+ },
+ {
+  "word": "makes",
+  "start": 7.1,
+  "end": 7.35
+ },
+ {
+  "word": "a",
+  "start": 7.35,
+  "end": 7.4
+ },
+ {
+  "word": "little",
+  "start": 7.4,
+  "end": 7.61
+ },
+ {
+  "word": "more",
+  "start": 7.61,
+  "end": 7.91
+ },
+ {
+  "word": "of",
+  "start": 7.91,
+  "end": 8.01
+ },
+ {
+  "word": "it",
+  "start": 8.01,
+  "end": 8.14
+ },
+ {
+  "word": "yours",
+  "start": 8.14,
+  "end": 8.66
+ },
+ {
+  "word": "And",
+  "start": 8.98,
+  "end": 9.12
+ },
+ {
+  "word": "nobody",
+  "start": 9.12,
+  "end": 9.61
+ },
+ {
+  "word": "can",
+  "start": 9.61,
+  "end": 9.81
+ },
+ {
+  "word": "raise",
+  "start": 9.81,
+  "end": 10.26
+ },
+ {
+  "word": "your",
+  "start": 10.26,
+  "end": 10.41
+ },
+ {
+  "word": "rent",
+  "start": 10.41,
+  "end": 10.85
+ }
+]

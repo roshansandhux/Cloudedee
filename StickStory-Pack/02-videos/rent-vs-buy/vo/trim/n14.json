@@ -1,0 +1,72 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "rest",
+  "start": 0.1,
+  "end": 0.51
+ },
+ {
+  "word": "was",
+  "start": 0.51,
+  "end": 0.69
+ },
+ {
+  "word": "interest",
+  "start": 0.69,
+  "end": 1.27
+ },
+ {
+  "word": "Money",
+  "start": 1.62,
+  "end": 2.02
+ },
+ {
+  "word": "that",
+  "start": 2.02,
+  "end": 2.19
+ },
+ {
+  "word": "went",
+  "start": 2.19,
+  "end": 2.42
+ },
+ {
+  "word": "to",
+  "start": 2.42,
+  "end": 2.5
+ },
+ {
+  "word": "the",
+  "start": 2.5,
+  "end": 2.57
+ },
+ {
+  "word": "bank",
+  "start": 2.57,
+  "end": 2.97
+ },
+ {
+  "word": "and",
+  "start": 3.18,
+  "end": 3.3
+ },
+ {
+  "word": "never",
+  "start": 3.3,
+  "end": 3.55
+ },
+ {
+  "word": "came",
+  "start": 3.55,
+  "end": 3.89
+ },
+ {
+  "word": "back",
+  "start": 3.89,
+  "end": 4.31
+ }
+]

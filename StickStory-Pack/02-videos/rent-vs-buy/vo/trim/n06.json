@@ -1,0 +1,112 @@
+[
+ {
+  "word": "Here's",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "something",
+  "start": 0.21,
+  "end": 0.66
+ },
+ {
+  "word": "nobody",
+  "start": 0.66,
+  "end": 1.26
+ },
+ {
+  "word": "tells",
+  "start": 1.26,
+  "end": 1.66
+ },
+ {
+  "word": "you",
+  "start": 1.66,
+  "end": 1.83
+ },
+ {
+  "word": "The",
+  "start": 2.22,
+  "end": 2.31
+ },
+ {
+  "word": "bank",
+  "start": 2.31,
+  "end": 2.65
+ },
+ {
+  "word": "decides",
+  "start": 2.65,
+  "end": 3.22
+ },
+ {
+  "word": "how",
+  "start": 3.22,
+  "end": 3.4
+ },
+ {
+  "word": "much",
+  "start": 3.4,
+  "end": 3.71
+ },
+ {
+  "word": "you",
+  "start": 3.71,
+  "end": 3.82
+ },
+ {
+  "word": "can",
+  "start": 3.82,
+  "end": 4.01
+ },
+ {
+  "word": "borrow",
+  "start": 4.01,
+  "end": 4.53
+ },
+ {
+  "word": "It",
+  "start": 4.95,
+  "end": 5.03
+ },
+ {
+  "word": "doesn't",
+  "start": 5.03,
+  "end": 5.29
+ },
+ {
+  "word": "decide",
+  "start": 5.29,
+  "end": 5.81
+ },
+ {
+  "word": "how",
+  "start": 5.81,
+  "end": 6.02
+ },
+ {
+  "word": "much",
+  "start": 6.02,
+  "end": 6.35
+ },
+ {
+  "word": "you",
+  "start": 6.35,
+  "end": 6.46
+ },
+ {
+  "word": "can",
+  "start": 6.46,
+  "end": 6.61
+ },
+ {
+  "word": "live",
+  "start": 6.61,
+  "end": 6.92
+ },
+ {
+  "word": "with",
+  "start": 6.92,
+  "end": 7.2
+ }
+]

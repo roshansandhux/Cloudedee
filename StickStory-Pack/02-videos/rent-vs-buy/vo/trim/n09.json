@@ -1,0 +1,87 @@
+[
+ {
+  "word": "Finn",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "stayed",
+  "start": 0.28,
+  "end": 0.67
+ },
+ {
+  "word": "in",
+  "start": 0.67,
+  "end": 0.75
+ },
+ {
+  "word": "his",
+  "start": 0.75,
+  "end": 0.91
+ },
+ {
+  "word": "tiny",
+  "start": 0.91,
+  "end": 1.36
+ },
+ {
+  "word": "apartment",
+  "start": 1.36,
+  "end": 2.0
+ },
+ {
+  "word": "Seventeen",
+  "start": 2.35,
+  "end": 2.73
+ },
+ {
+  "word": "hundred",
+  "start": 2.73,
+  "end": 3.04
+ },
+ {
+  "word": "dollars",
+  "start": 3.04,
+  "end": 3.48
+ },
+ {
+  "word": "a",
+  "start": 3.48,
+  "end": 3.53
+ },
+ {
+  "word": "month",
+  "start": 3.53,
+  "end": 3.95
+ },
+ {
+  "word": "Boring",
+  "start": 4.27,
+  "end": 4.82
+ },
+ {
+  "word": "Small",
+  "start": 5.04,
+  "end": 5.59
+ },
+ {
+  "word": "A",
+  "start": 5.93,
+  "end": 6.02
+ },
+ {
+  "word": "little",
+  "start": 6.02,
+  "end": 6.23
+ },
+ {
+  "word": "bit",
+  "start": 6.23,
+  "end": 6.43
+ },
+ {
+  "word": "cold",
+  "start": 6.43,
+  "end": 7.08
+ }
+]

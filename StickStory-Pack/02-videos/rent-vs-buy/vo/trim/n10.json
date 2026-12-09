@@ -1,0 +1,27 @@
+[
+ {
+  "word": "Then",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "the",
+  "start": 0.25,
+  "end": 0.33
+ },
+ {
+  "word": "first",
+  "start": 0.33,
+  "end": 0.75
+ },
+ {
+  "word": "bill",
+  "start": 0.75,
+  "end": 1.06
+ },
+ {
+  "word": "came",
+  "start": 1.06,
+  "end": 1.5
+ }
+]

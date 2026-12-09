@@ -1,0 +1,52 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "word": "landlord",
+  "start": 0.08,
+  "end": 0.6
+ },
+ {
+  "word": "fixed",
+  "start": 0.6,
+  "end": 0.97
+ },
+ {
+  "word": "it",
+  "start": 0.97,
+  "end": 1.08
+ },
+ {
+  "word": "the",
+  "start": 1.08,
+  "end": 1.16
+ },
+ {
+  "word": "next",
+  "start": 1.16,
+  "end": 1.48
+ },
+ {
+  "word": "day",
+  "start": 1.48,
+  "end": 1.82
+ },
+ {
+  "word": "Finn",
+  "start": 2.2,
+  "end": 2.62
+ },
+ {
+  "word": "paid",
+  "start": 2.62,
+  "end": 2.97
+ },
+ {
+  "word": "nothing",
+  "start": 2.97,
+  "end": 3.45
+ }
+]

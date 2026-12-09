@@ -1,0 +1,127 @@
+[
+ {
+  "word": "When",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "you",
+  "start": 0.12,
+  "end": 0.28
+ },
+ {
+  "word": "own",
+  "start": 0.28,
+  "end": 0.47
+ },
+ {
+  "word": "a",
+  "start": 0.47,
+  "end": 0.52
+ },
+ {
+  "word": "house",
+  "start": 0.52,
+  "end": 0.99
+ },
+ {
+  "word": "there's",
+  "start": 0.99,
+  "end": 1.39
+ },
+ {
+  "word": "no",
+  "start": 1.39,
+  "end": 1.63
+ },
+ {
+  "word": "landlord",
+  "start": 1.63,
+  "end": 2.2
+ },
+ {
+  "word": "to",
+  "start": 2.2,
+  "end": 2.29
+ },
+ {
+  "word": "call",
+  "start": 2.29,
+  "end": 2.71
+ },
+ {
+  "word": "The",
+  "start": 3.14,
+  "end": 3.21
+ },
+ {
+  "word": "person",
+  "start": 3.21,
+  "end": 3.63
+ },
+ {
+  "word": "who",
+  "start": 3.63,
+  "end": 3.76
+ },
+ {
+  "word": "fixes",
+  "start": 3.76,
+  "end": 4.27
+ },
+ {
+  "word": "it",
+  "start": 4.27,
+  "end": 4.41
+ },
+ {
+  "word": "is",
+  "start": 4.41,
+  "end": 4.62
+ },
+ {
+  "word": "you",
+  "start": 4.62,
+  "end": 4.8
+ },
+ {
+  "word": "The",
+  "start": 5.21,
+  "end": 5.29
+ },
+ {
+  "word": "person",
+  "start": 5.29,
+  "end": 5.81
+ },
+ {
+  "word": "who",
+  "start": 5.81,
+  "end": 5.96
+ },
+ {
+  "word": "pays",
+  "start": 5.96,
+  "end": 6.45
+ },
+ {
+  "word": "for",
+  "start": 6.45,
+  "end": 6.69
+ },
+ {
+  "word": "it",
+  "start": 6.69,
+  "end": 6.8
+ },
+ {
+  "word": "is",
+  "start": 6.8,
+  "end": 6.99
+ },
+ {
+  "word": "you",
+  "start": 6.99,
+  "end": 7.22
+ }
+]

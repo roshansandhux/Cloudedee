@@ -1,0 +1,87 @@
+[
+ {
+  "word": "Keep",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "your",
+  "start": 0.23,
+  "end": 0.33
+ },
+ {
+  "word": "total",
+  "start": 0.33,
+  "end": 0.74
+ },
+ {
+  "word": "housing",
+  "start": 0.74,
+  "end": 1.23
+ },
+ {
+  "word": "cost",
+  "start": 1.23,
+  "end": 1.65
+ },
+ {
+  "word": "under",
+  "start": 1.65,
+  "end": 1.89
+ },
+ {
+  "word": "about",
+  "start": 1.89,
+  "end": 2.1
+ },
+ {
+  "word": "a",
+  "start": 2.1,
+  "end": 2.14
+ },
+ {
+  "word": "third",
+  "start": 2.14,
+  "end": 2.57
+ },
+ {
+  "word": "of",
+  "start": 2.57,
+  "end": 2.66
+ },
+ {
+  "word": "your",
+  "start": 2.66,
+  "end": 2.79
+ },
+ {
+  "word": "income",
+  "start": 2.79,
+  "end": 3.28
+ },
+ {
+  "word": "Not",
+  "start": 3.74,
+  "end": 3.94
+ },
+ {
+  "word": "the",
+  "start": 3.94,
+  "end": 4.08
+ },
+ {
+  "word": "bank's",
+  "start": 4.08,
+  "end": 4.46
+ },
+ {
+  "word": "number",
+  "start": 4.46,
+  "end": 4.74
+ },
+ {
+  "word": "Yours",
+  "start": 5.24,
+  "end": 5.89
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "word": "Who",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "told",
+  "start": 0.17,
+  "end": 0.54
+ },
+ {
+  "word": "you",
+  "start": 0.54,
+  "end": 0.69
+ },
+ {
+  "word": "that",
+  "start": 0.69,
+  "end": 1.15
+ }
+]

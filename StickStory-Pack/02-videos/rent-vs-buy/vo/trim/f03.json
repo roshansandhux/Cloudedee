@@ -1,0 +1,52 @@
+[
+ {
+  "word": "Hey",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "it's",
+  "start": 0.27,
+  "end": 0.46
+ },
+ {
+  "word": "Finn",
+  "start": 0.46,
+  "end": 0.73
+ },
+ {
+  "word": "in",
+  "start": 0.73,
+  "end": 0.81
+ },
+ {
+  "word": "apartment",
+  "start": 0.81,
+  "end": 1.29
+ },
+ {
+  "word": "four",
+  "start": 1.29,
+  "end": 1.75
+ },
+ {
+  "word": "The",
+  "start": 2.08,
+  "end": 2.15
+ },
+ {
+  "word": "water's",
+  "start": 2.15,
+  "end": 2.69
+ },
+ {
+  "word": "cold",
+  "start": 2.69,
+  "end": 3.08
+ },
+ {
+  "word": "again",
+  "start": 3.08,
+  "end": 3.57
+ }
+]

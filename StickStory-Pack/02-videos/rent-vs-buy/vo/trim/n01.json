@@ -1,0 +1,57 @@
+[
+ {
+  "word": "It's",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "three",
+  "start": 0.22,
+  "end": 0.49
+ },
+ {
+  "word": "in",
+  "start": 0.49,
+  "end": 0.6
+ },
+ {
+  "word": "the",
+  "start": 0.6,
+  "end": 0.66
+ },
+ {
+  "word": "morning",
+  "start": 0.66,
+  "end": 1.09
+ },
+ {
+  "word": "The",
+  "start": 1.43,
+  "end": 1.5
+ },
+ {
+  "word": "house",
+  "start": 1.5,
+  "end": 1.81
+ },
+ {
+  "word": "is",
+  "start": 1.81,
+  "end": 1.94
+ },
+ {
+  "word": "quiet",
+  "start": 1.94,
+  "end": 2.5
+ },
+ {
+  "word": "Too",
+  "start": 2.73,
+  "end": 2.96
+ },
+ {
+  "word": "quiet",
+  "start": 2.96,
+  "end": 3.56
+ }
+]

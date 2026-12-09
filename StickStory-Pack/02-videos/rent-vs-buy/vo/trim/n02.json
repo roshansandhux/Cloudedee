@@ -1,0 +1,102 @@
+[
+ {
+  "word": "Maya",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "finally",
+  "start": 0.34,
+  "end": 0.89
+ },
+ {
+  "word": "has",
+  "start": 0.89,
+  "end": 1.13
+ },
+ {
+  "word": "everything",
+  "start": 1.13,
+  "end": 1.58
+ },
+ {
+  "word": "she",
+  "start": 1.58,
+  "end": 1.77
+ },
+ {
+  "word": "ever",
+  "start": 1.77,
+  "end": 1.93
+ },
+ {
+  "word": "wanted",
+  "start": 1.93,
+  "end": 2.45
+ },
+ {
+  "word": "A",
+  "start": 2.78,
+  "end": 2.85
+ },
+ {
+  "word": "big",
+  "start": 2.85,
+  "end": 3.12
+ },
+ {
+  "word": "house",
+  "start": 3.12,
+  "end": 3.56
+ },
+ {
+  "word": "A",
+  "start": 3.9,
+  "end": 4.0
+ },
+ {
+  "word": "yard",
+  "start": 4.0,
+  "end": 4.53
+ },
+ {
+  "word": "A",
+  "start": 4.85,
+  "end": 4.92
+ },
+ {
+  "word": "front",
+  "start": 4.92,
+  "end": 5.28
+ },
+ {
+  "word": "door",
+  "start": 5.28,
+  "end": 5.62
+ },
+ {
+  "word": "with",
+  "start": 5.62,
+  "end": 5.81
+ },
+ {
+  "word": "her",
+  "start": 5.81,
+  "end": 5.87
+ },
+ {
+  "word": "name",
+  "start": 5.87,
+  "end": 6.22
+ },
+ {
+  "word": "on",
+  "start": 6.22,
+  "end": 6.41
+ },
+ {
+  "word": "it",
+  "start": 6.41,
+  "end": 6.65
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "word": "Across",
+  "start": 0.0,
+  "end": 0.37
+ },
+ {
+  "word": "town",
+  "start": 0.37,
+  "end": 0.78
+ },
+ {
+  "word": "Finn's",
+  "start": 1.07,
+  "end": 1.41
+ },
+ {
+  "word": "water",
+  "start": 1.41,
+  "end": 1.71
+ },
+ {
+  "word": "heater",
+  "start": 1.71,
+  "end": 2.11
+ },
+ {
+  "word": "broke",
+  "start": 2.11,
+  "end": 2.46
+ },
+ {
+  "word": "too",
+  "start": 2.46,
+  "end": 2.85
+ }
+]

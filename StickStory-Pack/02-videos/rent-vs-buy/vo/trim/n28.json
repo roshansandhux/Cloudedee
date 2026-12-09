@@ -1,0 +1,82 @@
+[
+ {
+  "word": "But",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "a",
+  "start": 0.09,
+  "end": 0.14
+ },
+ {
+  "word": "home",
+  "start": 0.14,
+  "end": 0.57
+ },
+ {
+  "word": "only",
+  "start": 0.57,
+  "end": 0.87
+ },
+ {
+  "word": "works",
+  "start": 0.87,
+  "end": 1.31
+ },
+ {
+  "word": "when",
+  "start": 1.31,
+  "end": 1.45
+ },
+ {
+  "word": "it",
+  "start": 1.45,
+  "end": 1.53
+ },
+ {
+  "word": "fits",
+  "start": 1.53,
+  "end": 1.83
+ },
+ {
+  "word": "your",
+  "start": 1.83,
+  "end": 1.93
+ },
+ {
+  "word": "life",
+  "start": 1.93,
+  "end": 2.33
+ },
+ {
+  "word": "Not",
+  "start": 2.73,
+  "end": 2.96
+ },
+ {
+  "word": "your",
+  "start": 2.96,
+  "end": 3.1
+ },
+ {
+  "word": "dreams",
+  "start": 3.1,
+  "end": 3.74
+ },
+ {
+  "word": "Your",
+  "start": 4.03,
+  "end": 4.16
+ },
+ {
+  "word": "actual",
+  "start": 4.16,
+  "end": 4.67
+ },
+ {
+  "word": "numbers",
+  "start": 4.67,
+  "end": 5.22
+ }
+]

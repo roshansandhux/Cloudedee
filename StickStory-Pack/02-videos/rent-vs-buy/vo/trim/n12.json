@@ -1,0 +1,87 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "thousand",
+  "start": 0.23,
+  "end": 0.73
+ },
+ {
+  "word": "two",
+  "start": 0.73,
+  "end": 0.94
+ },
+ {
+  "word": "hundred",
+  "start": 0.94,
+  "end": 1.29
+ },
+ {
+  "word": "dollars",
+  "start": 1.29,
+  "end": 1.82
+ },
+ {
+  "word": "Every",
+  "start": 2.18,
+  "end": 2.44
+ },
+ {
+  "word": "month",
+  "start": 2.44,
+  "end": 2.86
+ },
+ {
+  "word": "More",
+  "start": 3.28,
+  "end": 3.47
+ },
+ {
+  "word": "than",
+  "start": 3.47,
+  "end": 3.63
+ },
+ {
+  "word": "half",
+  "start": 3.63,
+  "end": 3.99
+ },
+ {
+  "word": "of",
+  "start": 3.99,
+  "end": 4.1
+ },
+ {
+  "word": "what",
+  "start": 4.1,
+  "end": 4.25
+ },
+ {
+  "word": "landed",
+  "start": 4.25,
+  "end": 4.75
+ },
+ {
+  "word": "in",
+  "start": 4.75,
+  "end": 4.88
+ },
+ {
+  "word": "her",
+  "start": 4.88,
+  "end": 4.95
+ },
+ {
+  "word": "bank",
+  "start": 4.95,
+  "end": 5.29
+ },
+ {
+  "word": "account",
+  "start": 5.29,
+  "end": 5.83
+ }
+]
