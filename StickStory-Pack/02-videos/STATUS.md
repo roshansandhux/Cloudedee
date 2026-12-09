@@ -23,7 +23,7 @@ Ledger: only "RAM prices 2026" (sample) made -> avoid repeating that angle.
 | lottery-broke | Why Lottery Winners Go Broke | 2D | delivered (99-exports/lottery-broke.mp4, 2:32) |
 | inflation | Inflation – An Animated Story | 2D | delivered (99-exports/inflation.mp4, 10:58) |
 | coffee-2190 | $2,190 on Coffee (3D) | 3D | delivered (99-exports/coffee-2190.mp4, 2:00) |
-| rent-vs-buy | Rent vs Buy – An Animated Story | 2D dark cinematic | rendering (99-exports/rent-vs-buy.mp4, ~5:10) |
+| rent-vs-buy | Rent vs Buy – An Animated Story | 2D dark cinematic | delivered (99-exports/rent-vs-buy.mp4, 5:10) |
 - Standard ending for every video: Finn says "If you enjoyed this, hit like and subscribe!" (LIKE + SUBSCRIBE buttons + bell), then the FINN STICKS wordmark. NO next-topic tease in the video; give the next title to the viewer in chat instead.
 - Soft background music through the whole video (viewer asked), lightly ducked under voices so it stays audible.
 - Preferred format now: "<Finance topic> – An Animated Story" (narrated story with characters, finance/stocks niche), long-form (~11 min).
