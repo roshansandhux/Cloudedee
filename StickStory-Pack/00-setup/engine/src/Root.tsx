@@ -30,6 +30,8 @@ import { Fin17Video, DURATION as F17_DUR } from "./videos/fin17-us-debt/Video";
 import { Short1 as F17S1, Short2 as F17S2, S1_DUR as F17S1_DUR, S2_DUR as F17S2_DUR } from "./videos/fin17-us-debt/Shorts";
 import { Thumb1 as F21T1, Thumb2 as F21T2, Thumb3 as F21T3 } from "./videos/fin21-social-security/Thumbs";
 import { Fin21Video, DURATION as F21_DUR } from "./videos/fin21-social-security/Video";
+import { Thumb1 as F22T1, Thumb2 as F22T2, Thumb3 as F22T3 } from "./videos/fin22-tax-dollar/Thumbs";
+import { Fin22Video, DURATION as F22_DUR } from "./videos/fin22-tax-dollar/Video";
 import { Thumb1 as F20T1, Thumb2 as F20T2, Thumb3 as F20T3 } from "./videos/fin20-asx/Thumbs";
 import { Fin20Video, DURATION as F20_DUR } from "./videos/fin20-asx/Video";
 import { Short1 as F19S1, Short2 as F19S2, S1_DUR as F19S1_DUR, S2_DUR as F19S2_DUR } from "./videos/fin19-gold-banks/Shorts";
@@ -97,6 +99,10 @@ export const Root: React.FC = () => <>
   <Composition id="Fin21Thumb2" component={F21T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin21Thumb3" component={F21T3} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin21Social" component={Fin21Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F21_DUR * 30)} />
+  <Composition id="Fin22Thumb1" component={F22T1} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin22Thumb2" component={F22T2} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin22Thumb3" component={F22T3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="Fin22Tax" component={Fin22Video} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F22_DUR * 30)} />
   <Composition id="Fin20Thumb1" component={F20T1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin20Thumb2" component={F20T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin20Thumb3" component={F20T3} width={1920} height={1080} fps={30} durationInFrames={1} />

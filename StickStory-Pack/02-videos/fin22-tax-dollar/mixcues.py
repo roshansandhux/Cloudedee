@@ -1,0 +1,29 @@
+# SFX cue sheet for fin22 (tax dollar, no Shorts), then mix (mix_stick.py) and music (add_music.sh, -12 dB owner rule 2026-12-02).
+import json, subprocess
+E = '/home/user/Cloudedee/StickStory-Pack/00-setup/engine'; TOOLS = '/home/user/Cloudedee/StickStory-Pack/00-setup/tools'; M = '/home/user/Cloudedee/StickStory-Pack/01-assets/music/'
+D = f'{E}/src/videos/fin22-tax-dollar'; P = f'{E}/public/fin22-tax-dollar'
+MUSIC_DB = '-12'
+J = json.load(open(f'{D}/fin22_lines.json')); I = {l['id']: l for l in J['lines']}
+T = lambda k, fr=0: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * fr, 3)
+W = lambda k, w: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * max(0, I[k]['text'].lower().find(w.lower())) / len(I[k]['text']), 3)
+c = [{'t': 0.0, 'name': 'roomtone', 'gain': -38, 'loop': True}] + [{'t': round(l['t'] + 0.2, 3), 'name': 'pop', 'gain': -27} for i, l in enumerate(J['lines']) if i % 5 == 0]
+CH = ['f405', 'f407', 'f413', 'f418', 'f421', 'f426', 'f430', 'f433', 'f437', 'f442', 'f448', 'f454', 't412']
+c += [{'t': round(T(k) - 0.45, 3), 'name': 'whip', 'gain': -16} for k in CH] + [{'t': round(T(k) + 0.2, 3), 'name': 'marker', 'gain': -19} for k in CH[1:-1]]
+c += [{'t': T('f401', 0.3), 'name': 'boom', 'gain': -15}, {'t': W('f402', 'Not every day'), 'name': 'thud', 'gain': -16}, {'t': W('f402', 'Not every hour'), 'name': 'thud', 'gain': -16}, {'t': W('f402', 'Every second'), 'name': 'boom', 'gain': -15}, {'t': W('f402', 'gone'), 'name': 'whoosh', 'gain': -17}]
+c += [{'t': W('f403', 'spent'), 'name': 'click', 'gain': -15}, {'t': W('f403', 'collected'), 'name': 'click', 'gain': -15}, {'t': W('f404', 'two trillion'), 'name': 'riser', 'gain': -20}, {'t': W('f404', 'Probably you'), 'name': 'thud', 'gain': -14}, {'t': T('t401', 0.3), 'name': 'boing', 'gain': -19}]
+c += [{'t': W('f408', 'Fifty'), 'name': 'pop', 'gain': -15}, {'t': W('f409', 'Thirty'), 'name': 'pop', 'gain': -15}, {'t': T('t402', 0.3), 'name': 'boing', 'gain': -19}, {'t': W('f410', 'payroll tax law'), 'name': 'click', 'gain': -16}, {'t': T('t403', 0.4), 'name': 'womp', 'gain': -19}] + [{'t': W('f411', w), 'name': 'pop', 'gain': -16} for w in ('corporate', 'tariffs', 'everything')]
+c += [{'t': W('f414', 'five thousand'), 'name': 'click', 'gain': -15}, {'t': W('f414', 'four thousand'), 'name': 'click', 'gain': -15}, {'t': W('f415', 'nine thousand'), 'name': 'thud', 'gain': -15}, {'t': T('t404', 0.5), 'name': 'womp', 'gain': -19}, {'t': T('g401', 0.02), 'name': 'sparkle', 'gain': -18}, {'t': W('f417', 'six slices'), 'name': 'swoosh_up', 'gain': -18}, {'t': T('g403', 0.2), 'name': 'boing', 'gain': -18}]
+c += [{'t': W('f418', 'Twenty three'), 'name': 'whoosh', 'gain': -16}, {'t': W('f419', 'one point six seven'), 'name': 'click', 'gain': -16}, {'t': T('r402', 0.6), 'name': 'boing', 'gain': -20}, {'t': W('g404', 'Bye'), 'name': 'whoosh', 'gain': -17}]
+c += [{'t': W('f422', 'Fourteen'), 'name': 'whoosh', 'gain': -16}, {'t': W('f423', 'ten cents'), 'name': 'whoosh', 'gain': -16}, {'t': W('f424', 'twenty four'), 'name': 'thud', 'gain': -15}, {'t': T('t405', 0.4), 'name': 'boing', 'gain': -19}, {'t': T('r403', 0.7), 'name': 'boing', 'gain': -20}]
+c += [{'t': W('f426', 'Fourteen'), 'name': 'boom', 'gain': -15}, {'t': W('f427', 'Not to roads'), 'name': 'thud', 'gain': -17}, {'t': W('f427', 'Not to schools'), 'name': 'thud', 'gain': -17}, {'t': W('f428', 'first time'), 'name': 'riser', 'gain': -20}, {'t': T('s401', 0.03), 'name': 'boing', 'gain': -18}, {'t': W('f429', 'military'), 'name': 'boom', 'gain': -15}, {'t': T('g406', 0.6), 'name': 'womp', 'gain': -19}, {'t': T('t413', 0.5), 'name': 'boing', 'gain': -19}]
+c += [{'t': W('f430', w), 'name': 'pop', 'gain': -16} for w in ('Soldiers', 'ships', 'planes')] + [{'t': W('f431', 'nine hundred'), 'name': 'click', 'gain': -15}, {'t': T('t406', 0.6), 'name': 'womp', 'gain': -19}]
+c += [{'t': W('f434', 'five cents'), 'name': 'click', 'gain': -16}] + [{'t': W('f435', w), 'name': 'pop', 'gain': -17} for w in ('Highways', 'airports', 'national parks', 'courts', 'scientists', 'weather', 'student aid')] + [{'t': W('f436', 'third of one cent'), 'name': 'thud', 'gain': -15}, {'t': T('t407', 0.3), 'name': 'boing', 'gain': -19}, {'t': T('g408', 0.1), 'name': 'sparkle', 'gain': -18}]
+c += [{'t': W('f438', 'Borrowed'), 'name': 'boom', 'gain': -15}, {'t': W('f439', 'third biggest'), 'name': 'thud', 'gain': -15}, {'t': T('s402', 0.03), 'name': 'boing', 'gain': -18}, {'t': T('t408', 0.5), 'name': 'boing', 'gain': -19}, {'t': W('f441', 'whole pizza'), 'name': 'swoosh_up', 'gain': -18}, {'t': T('g409', 0.7), 'name': 'womp', 'gain': -19}]
+c += [{'t': T('f442', 0.3), 'name': 'powerup', 'gain': -18}, {'t': T('t409', 0.05), 'name': 'click', 'gain': -14}, {'t': T('f444', 0.02), 'name': 'thud', 'gain': -14}, {'t': T('r407', 0.02), 'name': 'click', 'gain': -14}, {'t': T('f446', 0.02), 'name': 'sparkle', 'gain': -17}, {'t': T('t410', 0.6), 'name': 'boing', 'gain': -19}]
+c += [{'t': T(k), 'name': 'pop', 'gain': -15} for k in ('f449', 'f450', 'f451', 'f452', 'f453', 'f454', 'f455', 'f456', 'f457')] + [{'t': T('t411', 0.6), 'name': 'boing', 'gain': -18}, {'t': T('s403', 0.03), 'name': 'boing', 'gain': -18}, {'t': T('r408', 0.05), 'name': 'thud', 'gain': -14}]
+c += [{'t': T('g410', 0.6), 'name': 'whoosh', 'gain': -18}, {'t': W('f458', 'appealing'), 'name': 'boing', 'gain': -19}, {'t': W('f459', 'If this'), 'name': 'powerup', 'gain': -18}]
+c.sort(key=lambda x: x['t'])
+cues = f'{D}/fin22_cues.json'; json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(cues, 'w'), indent=0)
+pre = '/tmp/fin22_pre.wav'
+subprocess.run(['python3', f'{TOOLS}/mix_stick.py', cues, f'{P}/vo.wav', f'{E}/public/sfx', pre], check=True)
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', pre, M + 'curious_explainer.wav', f'{P}/mix.wav', MUSIC_DB], check=True); print('fin22 -> mix.wav')

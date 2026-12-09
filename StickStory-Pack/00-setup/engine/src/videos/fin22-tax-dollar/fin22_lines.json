@@ -1,0 +1,677 @@
+{
+"duration": 614.07,
+"lines": [
+{
+"id": "f401",
+"who": "finn",
+"t": 0.4,
+"t2": 6.103,
+"text": "Every single second, the United States government spends about two hundred and thirty four thousand dollars."
+},
+{
+"id": "f402",
+"who": "finn",
+"t": 6.303,
+"t2": 11.042,
+"text": "Not every day. Not every hour. Every second. That's a brand new house, gone, while you blink."
+},
+{
+"id": "f403",
+"who": "finn",
+"t": 11.242,
+"t2": 16.705,
+"text": "Last year it spent seven point four trillion dollars. But it only collected five point four trillion."
+},
+{
+"id": "f404",
+"who": "finn",
+"t": 16.905,
+"t2": 22.661,
+"text": "So where does all that money actually go? And who is paying for the two trillion that's missing? Spoiler. Probably you."
+},
+{
+"id": "t401",
+"who": "tyler",
+"t": 22.861,
+"t2": 24.949,
+"text": "Me? I'm still paying off a pair of sneakers."
+},
+{
+"id": "f405",
+"who": "finn",
+"t": 26.549,
+"t2": 34.661,
+"text": "I'm Finn, I'm fourteen, and this is Finnomics. Not financial advice. I don't pay taxes yet. My moth doesn't either. We're both under investigation."
+},
+{
+"id": "f406",
+"who": "finn",
+"t": 34.861,
+"t2": 44.318,
+"text": "Today we follow one single dollar. Where it comes from, where it goes, the slice that surprises everyone, the myth almost every American believes, and what it all means for your wallet."
+},
+{
+"id": "f407",
+"who": "finn",
+"t": 45.318,
+"t2": 50.578,
+"text": "First, where does the government even get five point four trillion dollars? Let's split it into one dollar."
+},
+{
+"id": "f408",
+"who": "finn",
+"t": 50.778,
+"t2": 57.052,
+"text": "Fifty three cents comes from individual income tax. That's the tax on your paycheck, your side hustle, your investments."
+},
+{
+"id": "f409",
+"who": "finn",
+"t": 57.252,
+"t2": 63.756,
+"text": "Thirty four cents comes from payroll taxes. That's the money taken out of every paycheck for Social Security and Medicare."
+},
+{
+"id": "t402",
+"who": "tyler",
+"t": 63.956,
+"t2": 67.654,
+"text": "Okay, I have a question. Who is FICA? And why does he get paid before me?"
+},
+{
+"id": "f410",
+"who": "finn",
+"t": 67.854,
+"t2": 76.072,
+"text": "FICA isn't a guy, Tyler. It's the name of the payroll tax law. Six point two percent for Social Security, one point four five percent for Medicare."
+},
+{
+"id": "t403",
+"who": "tyler",
+"t": 76.272,
+"t2": 79.026,
+"text": "I've been mad at a law this whole time? I wrote him a letter."
+},
+{
+"id": "f411",
+"who": "finn",
+"t": 79.226,
+"t2": 86.117,
+"text": "Then seven cents comes from corporate income taxes, about three cents from tariffs and customs, and three cents from everything else."
+},
+{
+"id": "r401",
+"who": "ruth",
+"t": 86.317,
+"t2": 92.931,
+"text": "So it's mostly regular people. Corporations bring a little side salad, and everybody else brings the whole roast."
+},
+{
+"id": "f412",
+"who": "finn",
+"t": 93.131,
+"t2": 98.541,
+"text": "Exactly. Almost nine out of every ten tax dollars come from people's paychecks. Clue number one."
+},
+{
+"id": "f413",
+"who": "finn",
+"t": 99.541,
+"t2": 103.921,
+"text": "Let's make it personal. Say you're single, and you earn sixty thousand dollars a year."
+},
+{
+"id": "f414",
+"who": "finn",
+"t": 104.121,
+"t2": 112.937,
+"text": "After the standard deduction, you'd pay about five thousand and twenty dollars in federal income tax, plus about four thousand five hundred and ninety in payroll tax."
+},
+{
+"id": "f415",
+"who": "finn",
+"t": 113.137,
+"t2": 118.444,
+"text": "That's around nine thousand six hundred dollars a year. About eight hundred dollars a month, sent to Washington."
+},
+{
+"id": "t404",
+"who": "tyler",
+"t": 118.644,
+"t2": 122.242,
+"text": "Eight hundred a month? That's like two hundred tacos. They took my tacos."
+},
+{
+"id": "f416",
+"who": "finn",
+"t": 122.442,
+"t2": 126.414,
+"text": "So let's follow one of those dollars. And to help us, I found a professional."
+},
+{
+"id": "g401",
+"who": "greenie",
+"t": 126.614,
+"t2": 132.802,
+"text": "Hi! I'm Greenie. I'm a one dollar bill. I've been in eleven wallets, two washing machines, and one very scary vending machine."
+},
+{
+"id": "g402",
+"who": "greenie",
+"t": 133.002,
+"t2": 137.981,
+"text": "Today I'm getting sent to the government. I've never been to Washington. Do I need a little suitcase?"
+},
+{
+"id": "f417",
+"who": "finn",
+"t": 138.181,
+"t2": 144.598,
+"text": "Here's the deal, Greenie. When the government spends one dollar, you get cut into six slices. Let's see where each slice ends up."
+},
+{
+"id": "f417b",
+"who": "finn",
+"t": 144.798,
+"t2": 151.53,
+"text": "Quick heads up. We're splitting the money the government spends, not just the taxes. That difference matters, and we'll find out why at the end."
+},
+{
+"id": "g403",
+"who": "greenie",
+"t": 151.73,
+"t2": 153.703,
+"text": "Cut? Nobody said anything about cutting."
+},
+{
+"id": "f418",
+"who": "finn",
+"t": 154.703,
+"t2": 159.813,
+"text": "Slice number one. The biggest single slice. Twenty three cents goes to Social Security."
+},
+{
+"id": "f419",
+"who": "finn",
+"t": 160.013,
+"t2": 168.122,
+"text": "That's about one point six seven trillion dollars last year, paid out as monthly checks to retirees, disabled workers, and families who lost a parent."
+},
+{
+"id": "r402",
+"who": "ruth",
+"t": 168.322,
+"t2": 175.186,
+"text": "That's my slice, sweetie. And I'd like to thank everybody watching for their contribution. Very generous of you."
+},
+{
+"id": "f420",
+"who": "finn",
+"t": 175.386,
+"t2": 184.886,
+"text": "We made a whole video about Social Security and why its fund is running low. For today, just remember: almost a quarter of every federal dollar goes straight back to people as checks."
+},
+{
+"id": "g404",
+"who": "greenie",
+"t": 185.086,
+"t2": 190.504,
+"text": "Twenty three cents of me is going to grandmas? That's actually kind of sweet. Bye, left corner! Buy some yarn!"
+},
+{
+"id": "f421",
+"who": "finn",
+"t": 191.504,
+"t2": 195.708,
+"text": "Slice number two is actually two slices that belong together. Health care."
+},
+{
+"id": "f422",
+"who": "finn",
+"t": 195.908,
+"t2": 203.228,
+"text": "Fourteen cents goes to Medicare, the health insurance for people sixty five and older. That's about one point oh seven trillion dollars."
+},
+{
+"id": "f423",
+"who": "finn",
+"t": 203.428,
+"t2": 212.646,
+"text": "And ten cents goes to Medicaid, health coverage for millions of people with low incomes, kids, and people in nursing homes. Another seven hundred and twenty three billion."
+},
+{
+"id": "f424",
+"who": "finn",
+"t": 212.846,
+"t2": 218.209,
+"text": "Put them together, and health care takes about twenty four cents. That's even bigger than Social Security."
+},
+{
+"id": "t405",
+"who": "tyler",
+"t": 218.409,
+"t2": 222.032,
+"text": "Wait. So the government is basically a giant hospital with an army attached?"
+},
+{
+"id": "f425",
+"who": "finn",
+"t": 222.232,
+"t2": 225.106,
+"text": "Honestly, Tyler? That's not a terrible description."
+},
+{
+"id": "r403",
+"who": "ruth",
+"t": 225.306,
+"t2": 230.793,
+"text": "Health care is expensive, sweetie. My knee alone has cost the taxpayers a small boat."
+},
+{
+"id": "g405",
+"who": "greenie",
+"t": 230.993,
+"t2": 235.498,
+"text": "I'm already down to fifty three cents. I feel lighter. Is this what a diet feels like?"
+},
+{
+"id": "f426",
+"who": "finn",
+"t": 236.498,
+"t2": 241.363,
+"text": "Slice number three is the one that surprises everyone. Fourteen cents goes to interest."
+},
+{
+"id": "f427",
+"who": "finn",
+"t": 241.563,
+"t2": 248.5,
+"text": "Not to roads. Not to schools. Just interest on money the government already borrowed. About one point oh five trillion dollars."
+},
+{
+"id": "f428",
+"who": "finn",
+"t": 248.7,
+"t2": 255.408,
+"text": "For the first time ever, interest went over one trillion dollars in a single year. That's about two point nine billion dollars a day."
+},
+{
+"id": "s401",
+"who": "swipe",
+"t": 255.608,
+"t2": 264.385,
+"text": "Ahh. Interest. My favorite slice. It doesn't build anything, it doesn't fix anything, and it comes back every single month. Beautiful."
+},
+{
+"id": "f429",
+"who": "finn",
+"t": 264.585,
+"t2": 269.642,
+"text": "And here's the wild part. The government now spends more on interest than on the entire military."
+},
+{
+"id": "r404",
+"who": "ruth",
+"t": 269.842,
+"t2": 276.533,
+"text": "That's what happens when you carry a balance, sweetie. I told the government in nineteen eighty two. Nobody listens to me."
+},
+{
+"id": "g406",
+"who": "greenie",
+"t": 276.733,
+"t2": 281.919,
+"text": "Fourteen cents of me is going to... nobody? Just to pay for the past? That's the saddest thing I've ever heard."
+},
+{
+"id": "t413",
+"who": "tyler",
+"t": 282.119,
+"t2": 286.586,
+"text": "Hold on. If interest is bigger than the army, shouldn't the interest at least wear a uniform?"
+},
+{
+"id": "f430",
+"who": "finn",
+"t": 287.586,
+"t2": 294.985,
+"text": "Slice number four. Thirteen cents goes to national defense. Soldiers, ships, planes, bases, and a lot of very expensive equipment."
+},
+{
+"id": "f431",
+"who": "finn",
+"t": 295.185,
+"t2": 301.657,
+"text": "That's about nine hundred and sixty five billion dollars. More than the next several countries spend on their militaries combined."
+},
+{
+"id": "t406",
+"who": "tyler",
+"t": 301.857,
+"t2": 307.276,
+"text": "Nine hundred and sixty five billion. And I still can't get a refund on that drone I crashed into a tree."
+},
+{
+"id": "f432",
+"who": "finn",
+"t": 307.476,
+"t2": 314.956,
+"text": "Defense used to be the biggest slice of the budget. Back in the nineteen sixties, it took around half of all federal spending. Now it's thirteen cents."
+},
+{
+"id": "g407",
+"who": "greenie",
+"t": 315.156,
+"t2": 319.856,
+"text": "I hope my thirteen cents gets to ride on a boat. I've always wanted to see the ocean."
+},
+{
+"id": "f433",
+"who": "finn",
+"t": 320.856,
+"t2": 324.934,
+"text": "Slice number five is everything else. And it's still big. Twenty six cents."
+},
+{
+"id": "f434",
+"who": "finn",
+"t": 325.134,
+"t2": 334.133,
+"text": "About five cents goes to veterans, for their health care and their benefits. Then there's food help, tax credits for working families, and pensions for retired federal workers."
+},
+{
+"id": "f435",
+"who": "finn",
+"t": 334.333,
+"t2": 342.162,
+"text": "Then come the things most people think of first. Highways, airports, national parks, the FBI, the courts, scientists, weather satellites, student aid."
+},
+{
+"id": "f436",
+"who": "finn",
+"t": 342.362,
+"t2": 348.344,
+"text": "And space? NASA got about twenty four billion dollars. That sounds huge. But it's only about a third of one cent."
+},
+{
+"id": "t407",
+"who": "tyler",
+"t": 348.544,
+"t2": 353.995,
+"text": "A third of a cent? We're sending rockets to space with a third of a cent? Somebody give those people a raise."
+},
+{
+"id": "g408",
+"who": "greenie",
+"t": 354.195,
+"t2": 360.313,
+"text": "I'm just tiny crumbs now. One crumb went to a park ranger. One crumb went to a weather balloon. I'm everywhere and nowhere."
+},
+{
+"id": "r405",
+"who": "ruth",
+"t": 360.513,
+"t2": 365.158,
+"text": "That's how it feels after Christmas, sweetie. You're everywhere, and your wallet is nowhere."
+},
+{
+"id": "f436b",
+"who": "finn",
+"t": 365.358,
+"t2": 375.032,
+"text": "So the stuff people picture when they think of government, the roads and parks and science, is actually a pretty small part of each dollar. The giant slices are checks, health care, and interest."
+},
+{
+"id": "f437",
+"who": "finn",
+"t": 376.032,
+"t2": 383.045,
+"text": "Now count the slices again. Twenty three, twenty four, fourteen, thirteen, twenty six. That's one whole dollar. But here's the catch."
+},
+{
+"id": "f438",
+"who": "finn",
+"t": 383.245,
+"t2": 388.282,
+"text": "Taxes only paid for about seventy three cents of it. The other twenty seven cents? Borrowed."
+},
+{
+"id": "f439",
+"who": "finn",
+"t": 388.482,
+"t2": 398.148,
+"text": "Last year the government spent about one dollar and thirty seven cents for every dollar it brought in. The gap was almost two trillion dollars. The third biggest deficit in American history."
+},
+{
+"id": "s402",
+"who": "swipe",
+"t": 398.348,
+"t2": 403.817,
+"text": "Spend one thirty seven, earn one dollar. You know who does that? My very best customers."
+},
+{
+"id": "f440",
+"who": "finn",
+"t": 404.017,
+"t2": 412.586,
+"text": "Per person, that's about twenty one thousand six hundred dollars spent for every man, woman and child in America, but only about fifteen thousand eight hundred collected."
+},
+{
+"id": "t408",
+"who": "tyler",
+"t": 412.786,
+"t2": 416.757,
+"text": "So the country is doing what I did in college? Ramen money, steak lifestyle?"
+},
+{
+"id": "f441",
+"who": "finn",
+"t": 416.957,
+"t2": 424.697,
+"text": "Pretty much. And remember slice number three? Every borrowed dollar today makes the interest slice bigger tomorrow. That's how a slice turns into a whole pizza."
+},
+{
+"id": "g409",
+"who": "greenie",
+"t": 424.897,
+"t2": 430.455,
+"text": "Wait. If twenty seven cents of me was borrowed... then I'm not even a whole dollar. I'm a dollar on a payment plan."
+},
+{
+"id": "f442",
+"who": "finn",
+"t": 431.455,
+"t2": 435.695,
+"text": "Time for a game. It's called Myth or Money. Grandma, Tyler, buzzers ready."
+},
+{
+"id": "f443",
+"who": "finn",
+"t": 435.895,
+"t2": 443.252,
+"text": "Myth number one. Americans think foreign aid takes about twenty six percent of the budget. That's the average guess in surveys. True or myth?"
+},
+{
+"id": "t409",
+"who": "tyler",
+"t": 443.452,
+"t2": 447.837,
+"text": "True! We give away a quarter! That's why my road has a pothole the size of a hot tub!"
+},
+{
+"id": "f444",
+"who": "finn",
+"t": 448.037,
+"t2": 453.591,
+"text": "Myth! Foreign aid is about one percent or less. If we cut it to zero, it wouldn't come close to fixing the gap."
+},
+{
+"id": "r406",
+"who": "ruth",
+"t": 453.791,
+"t2": 458.849,
+"text": "I could've told you that, sweetie. A quarter of the budget? We'd notice. There would be parades."
+},
+{
+"id": "f445",
+"who": "finn",
+"t": 459.049,
+"t2": 465.199,
+"text": "Myth number two. Congress sits down every year and votes on all seven point four trillion dollars. True or myth?"
+},
+{
+"id": "r407",
+"who": "ruth",
+"t": 465.399,
+"t2": 467.749,
+"text": "Myth. Most of it runs on autopilot."
+},
+{
+"id": "f446",
+"who": "finn",
+"t": 467.949,
+"t2": 478.213,
+"text": "Correct! Social Security, Medicare, Medicaid and interest mostly pay out automatically under laws already on the books. Only about a quarter is decided in the yearly budget votes."
+},
+{
+"id": "t410",
+"who": "tyler",
+"t": 478.413,
+"t2": 482.314,
+"text": "So when they fight on the news about the budget, they're fighting over the side salad?"
+},
+{
+"id": "f447",
+"who": "finn",
+"t": 482.514,
+"t2": 489.035,
+"text": "A very expensive side salad, but yes. The big slices only change when Congress changes the laws behind them."
+},
+{
+"id": "f448",
+"who": "finn",
+"t": 490.035,
+"t2": 493.194,
+"text": "So what does all this mean for you? Here are five simple rules."
+},
+{
+"id": "f449",
+"who": "finn",
+"t": 493.394,
+"t2": 501.986,
+"text": "Rule one. Read your pay stub. Find the federal tax, the Social Security line, and the Medicare line. It takes two minutes, and you'll never look at a paycheck the same way."
+},
+{
+"id": "f450",
+"who": "finn",
+"t": 502.186,
+"t2": 511.611,
+"text": "Rule two. A tax refund is not free money. It's your own money, coming back late, with no interest. If your refund is huge every year, you could adjust your withholding with your employer."
+},
+{
+"id": "t411",
+"who": "tyler",
+"t": 511.811,
+"t2": 517.189,
+"text": "Wait. My refund was MY money? I threw a party for it. I bought a cake that said thank you, government."
+},
+{
+"id": "f451",
+"who": "finn",
+"t": 517.389,
+"t2": 526.07,
+"text": "Rule three. Use the accounts the tax code gives you. A workplace retirement plan or an I R A can lower your taxes today or let your money grow tax free later."
+},
+{
+"id": "f452",
+"who": "finn",
+"t": 526.27,
+"t2": 536.068,
+"text": "Rule four. Don't run your life like the federal budget. The government can borrow for a very long time. You can't. If you spend one thirty seven for every dollar you earn, that's not a plan, that's a cliff."
+},
+{
+"id": "s403",
+"who": "swipe",
+"t": 536.268,
+"t2": 540.809,
+"text": "Or! Hear me out. Pay your taxes with me. Low monthly payments. Forever."
+},
+{
+"id": "r408",
+"who": "ruth",
+"t": 541.009,
+"t2": 547.005,
+"text": "Absolutely not. Put that card back in your pocket, Mister Swipe, before I cut you into six slices."
+},
+{
+"id": "f453",
+"who": "finn",
+"t": 547.205,
+"t2": 553.98,
+"text": "Rule five. Know where your money goes, and vote like it. When someone promises to fix the budget, ask them one question. Which slice?"
+},
+{
+"id": "f454",
+"who": "finn",
+"t": 554.98,
+"t2": 561.788,
+"text": "Quick recap. The government gets most of its money from paychecks: fifty three cents income tax, thirty four cents payroll tax."
+},
+{
+"id": "f455",
+"who": "finn",
+"t": 561.988,
+"t2": 571.245,
+"text": "Each dollar it spends goes like this: twenty three cents Social Security, twenty four cents health care, fourteen cents interest, thirteen cents defense, twenty six cents everything else."
+},
+{
+"id": "f456",
+"who": "finn",
+"t": 571.445,
+"t2": 576.92,
+"text": "About twenty seven cents of every dollar is borrowed, and that's what keeps making the interest slice bigger."
+},
+{
+"id": "f457",
+"who": "finn",
+"t": 577.12,
+"t2": 583.59,
+"text": "Foreign aid is tiny, most spending runs on autopilot, and your best move is to read your pay stub and build your own plan."
+},
+{
+"id": "t412",
+"who": "tyler",
+"t": 584.59,
+"t2": 590.118,
+"text": "Okay. I'm reading my pay stub. I'm fixing my refund. And I'm writing FICA an apology letter."
+},
+{
+"id": "r409",
+"who": "ruth",
+"t": 590.318,
+"t2": 597.286,
+"text": "And I'm making a pie chart. With actual pie. Six slices, sweetie. One is interest, and nobody gets to eat it."
+},
+{
+"id": "g410",
+"who": "greenie",
+"t": 597.486,
+"t2": 602.066,
+"text": "I've been cut, borrowed, and sent to space. Best day of my life. Same time next year?"
+},
+{
+"id": "f458",
+"who": "finn",
+"t": 602.266,
+"t2": 606.456,
+"text": "And my moth? He finally filed his taxes. He owes one crumb. He's appealing."
+},
+{
+"id": "f459",
+"who": "finn",
+"t": 606.656,
+"t2": 612.666,
+"text": "If this helped you understand where your money goes, hit like and subscribe to Finnomics. I'll see you in the next one."
+}
+]
+}
