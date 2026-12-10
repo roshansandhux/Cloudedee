@@ -1,0 +1,75 @@
+{
+"duration": 49.89,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.49,
+"text": "Where does all your money go? One spaceship fuel gauge explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.73,
+"t2": 7.343,
+"text": "Three ships launch with the exact same tank of fuel for the whole month."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 7.582,
+"t2": 12.593,
+"text": "Ship one never looks at the gauge. Week three, the engines cough. Empty. Nobody knows why."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 12.833,
+"t2": 15.928,
+"text": "I checked! Once. At the end of the month. It said zero. Super helpful."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 16.168,
+"t2": 20.883,
+"text": "Ship three writes down every single burn in a log. Big ones, tiny ones, all of them."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 21.123,
+"t2": 26.228,
+"text": "And on day four, the log shows a leak. A snack stop here, a little boost there. Six bucks a day."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 26.468,
+"t2": 32.005,
+"text": "Six bucks sounds like nothing. But six a day is a hundred and eighty a month. Over two thousand a year."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 32.245,
+"t2": 36.635,
+"text": "Here's the twist. Ship three never had more fuel. It just saw the leak, so it could plug it."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 36.875,
+"t2": 41.315,
+"text": "Try it. Write down everything you spend for thirty days. You can't fix a leak you can't see."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 42.055,
+"t2": 46.848,
+"text": "Comment LEAK if you're starting your log today. And check out my channel, the link's in my bio!"
+}
+]
+}

@@ -1,0 +1,82 @@
+{
+"duration": 59.7,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.352,
+"text": "Why do smart people fall for scams? One fake royal messenger explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.592,
+"t2": 9.18,
+"text": "A stranger gallops into the village waving a shiny scroll. He says he's from the king."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.42,
+"t2": 13.814,
+"text": "Your taxes are late. Pay ten coins right now, or you lose your house. And tell no one."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 14.054,
+"t2": 19.165,
+"text": "Spot the trick: a famous name, a scary problem, a crazy deadline, and a weird way to pay."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 19.405,
+"t2": 23.371,
+"text": "I panicked and paid. In magic beans. He said the king only takes beans."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 23.611,
+"t2": 28.648,
+"text": "The second villager argues, then hands over his house key, so the messenger can check his records."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 28.888,
+"t2": 32.715,
+"text": "The third villager doesn't argue at all. She walks up to the castle and asks."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 32.955,
+"t2": 37.545,
+"text": "The king never sends strangers for beans. And he is never in that much of a hurry."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 37.785,
+"t2": 43.063,
+"text": "Here's the twist. The scam didn't work because people were dumb. It worked because they were scared and rushed."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 43.303,
+"t2": 50.605,
+"text": "In real life, the government won't demand gift cards, wire transfers or crypto. Hang up, and call the official number yourself."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 51.345,
+"t2": 56.66,
+"text": "Comment CASTLE if a scammer ever tried this on you. And check out my channel, the link's in my bio!"
+}
+]
+}
