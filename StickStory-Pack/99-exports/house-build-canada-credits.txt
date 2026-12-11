@@ -1,0 +1,9 @@
+How Houses Are Built in Canada – From Empty Land to Your Dream Home
+Finn Sticks
+
+Narration: AI text-to-speech voice (Kokoro, offline, voice "bm_lewis").
+Animation: all 3D scenes built in code (Remotion + three.js). No stock footage, no AI video.
+Music & sound effects: synthesized in code (numpy). No stock audio.
+Research sources: see the video description.
+
+Building codes vary by province and municipality. Educational content only, not construction or engineering advice.
