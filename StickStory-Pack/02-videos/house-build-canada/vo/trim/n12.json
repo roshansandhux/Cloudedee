@@ -1,0 +1,142 @@
+[
+ {
+  "word": "Now",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "watch",
+  "start": 0.23,
+  "end": 0.64
+ },
+ {
+  "word": "what",
+  "start": 0.64,
+  "end": 0.82
+ },
+ {
+  "word": "happens",
+  "start": 0.82,
+  "end": 1.27
+ },
+ {
+  "word": "inside",
+  "start": 1.27,
+  "end": 1.73
+ },
+ {
+  "word": "the",
+  "start": 1.73,
+  "end": 1.8
+ },
+ {
+  "word": "walls",
+  "start": 1.8,
+  "end": 2.31
+ },
+ {
+  "word": "Electricians",
+  "start": 2.73,
+  "end": 3.51
+ },
+ {
+  "word": "run",
+  "start": 3.51,
+  "end": 3.81
+ },
+ {
+  "word": "wires",
+  "start": 3.81,
+  "end": 4.4
+ },
+ {
+  "word": "to",
+  "start": 4.4,
+  "end": 4.53
+ },
+ {
+  "word": "every",
+  "start": 4.53,
+  "end": 4.83
+ },
+ {
+  "word": "switch",
+  "start": 4.83,
+  "end": 5.33
+ },
+ {
+  "word": "and",
+  "start": 5.33,
+  "end": 5.44
+ },
+ {
+  "word": "outlet",
+  "start": 5.44,
+  "end": 5.96
+ },
+ {
+  "word": "Plumbers",
+  "start": 6.28,
+  "end": 6.76
+ },
+ {
+  "word": "run",
+  "start": 6.76,
+  "end": 7.05
+ },
+ {
+  "word": "the",
+  "start": 7.05,
+  "end": 7.11
+ },
+ {
+  "word": "water",
+  "start": 7.11,
+  "end": 7.43
+ },
+ {
+  "word": "lines",
+  "start": 7.43,
+  "end": 7.97
+ },
+ {
+  "word": "and",
+  "start": 7.97,
+  "end": 8.11
+ },
+ {
+  "word": "drains",
+  "start": 8.11,
+  "end": 8.65
+ },
+ {
+  "word": "And",
+  "start": 9.03,
+  "end": 9.13
+ },
+ {
+  "word": "the",
+  "start": 9.13,
+  "end": 9.19
+ },
+ {
+  "word": "furnace",
+  "start": 9.19,
+  "end": 9.73
+ },
+ {
+  "word": "gets",
+  "start": 9.73,
+  "end": 10.08
+ },
+ {
+  "word": "its",
+  "start": 10.08,
+  "end": 10.31
+ },
+ {
+  "word": "ducts",
+  "start": 10.31,
+  "end": 10.79
+ }
+]

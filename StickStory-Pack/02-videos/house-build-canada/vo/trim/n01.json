@@ -1,0 +1,102 @@
+[
+ {
+  "word": "You",
+  "start": 0.0,
+  "end": 0.11
+ },
+ {
+  "word": "just",
+  "start": 0.11,
+  "end": 0.35
+ },
+ {
+  "word": "bought",
+  "start": 0.35,
+  "end": 0.64
+ },
+ {
+  "word": "an",
+  "start": 0.64,
+  "end": 0.72
+ },
+ {
+  "word": "empty",
+  "start": 0.72,
+  "end": 1.07
+ },
+ {
+  "word": "piece",
+  "start": 1.07,
+  "end": 1.38
+ },
+ {
+  "word": "of",
+  "start": 1.38,
+  "end": 1.48
+ },
+ {
+  "word": "land",
+  "start": 1.48,
+  "end": 1.86
+ },
+ {
+  "word": "in",
+  "start": 1.86,
+  "end": 1.99
+ },
+ {
+  "word": "Canada",
+  "start": 1.99,
+  "end": 2.52
+ },
+ {
+  "word": "In",
+  "start": 3.04,
+  "end": 3.13
+ },
+ {
+  "word": "a",
+  "start": 3.13,
+  "end": 3.16
+ },
+ {
+  "word": "few",
+  "start": 3.16,
+  "end": 3.37
+ },
+ {
+  "word": "months",
+  "start": 3.37,
+  "end": 3.77
+ },
+ {
+  "word": "this",
+  "start": 4.02,
+  "end": 4.23
+ },
+ {
+  "word": "could",
+  "start": 4.23,
+  "end": 4.42
+ },
+ {
+  "word": "be",
+  "start": 4.42,
+  "end": 4.57
+ },
+ {
+  "word": "your",
+  "start": 4.57,
+  "end": 4.73
+ },
+ {
+  "word": "dream",
+  "start": 4.73,
+  "end": 5.22
+ },
+ {
+  "word": "home",
+  "start": 5.22,
+  "end": 5.67
+ }
+]

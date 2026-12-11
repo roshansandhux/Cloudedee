@@ -1,0 +1,137 @@
+[
+ {
+  "word": "But",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "how",
+  "start": 0.1,
+  "end": 0.27
+ },
+ {
+  "word": "do",
+  "start": 0.27,
+  "end": 0.35
+ },
+ {
+  "word": "you",
+  "start": 0.35,
+  "end": 0.48
+ },
+ {
+  "word": "turn",
+  "start": 0.48,
+  "end": 0.77
+ },
+ {
+  "word": "a",
+  "start": 0.77,
+  "end": 0.82
+ },
+ {
+  "word": "pile",
+  "start": 0.82,
+  "end": 1.28
+ },
+ {
+  "word": "of",
+  "start": 1.28,
+  "end": 1.41
+ },
+ {
+  "word": "dirt",
+  "start": 1.41,
+  "end": 1.92
+ },
+ {
+  "word": "wood",
+  "start": 2.17,
+  "end": 2.75
+ },
+ {
+  "word": "and",
+  "start": 2.75,
+  "end": 2.91
+ },
+ {
+  "word": "concrete",
+  "start": 2.91,
+  "end": 3.54
+ },
+ {
+  "word": "into",
+  "start": 3.54,
+  "end": 3.74
+ },
+ {
+  "word": "a",
+  "start": 3.74,
+  "end": 3.79
+ },
+ {
+  "word": "house",
+  "start": 3.79,
+  "end": 4.25
+ },
+ {
+  "word": "that",
+  "start": 4.25,
+  "end": 4.39
+ },
+ {
+  "word": "survives",
+  "start": 4.39,
+  "end": 4.94
+ },
+ {
+  "word": "a",
+  "start": 4.94,
+  "end": 4.99
+ },
+ {
+  "word": "Canadian",
+  "start": 4.99,
+  "end": 5.65
+ },
+ {
+  "word": "winter",
+  "start": 5.65,
+  "end": 6.09
+ },
+ {
+  "word": "Let's",
+  "start": 6.79,
+  "end": 7.05
+ },
+ {
+  "word": "build",
+  "start": 7.05,
+  "end": 7.41
+ },
+ {
+  "word": "one",
+  "start": 7.41,
+  "end": 7.75
+ },
+ {
+  "word": "from",
+  "start": 8.01,
+  "end": 8.17
+ },
+ {
+  "word": "the",
+  "start": 8.17,
+  "end": 8.24
+ },
+ {
+  "word": "ground",
+  "start": 8.24,
+  "end": 8.65
+ },
+ {
+  "word": "up",
+  "start": 8.65,
+  "end": 8.97
+ }
+]

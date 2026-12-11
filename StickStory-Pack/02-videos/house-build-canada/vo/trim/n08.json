@@ -1,0 +1,57 @@
+[
+ {
+  "word": "Now",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "the",
+  "start": 0.29,
+  "end": 0.39
+ },
+ {
+  "word": "fun",
+  "start": 0.39,
+  "end": 0.74
+ },
+ {
+  "word": "part",
+  "start": 0.74,
+  "end": 1.16
+ },
+ {
+  "word": "Most",
+  "start": 1.53,
+  "end": 1.76
+ },
+ {
+  "word": "Canadian",
+  "start": 1.76,
+  "end": 2.34
+ },
+ {
+  "word": "houses",
+  "start": 2.34,
+  "end": 2.98
+ },
+ {
+  "word": "are",
+  "start": 2.98,
+  "end": 3.08
+ },
+ {
+  "word": "built",
+  "start": 3.08,
+  "end": 3.4
+ },
+ {
+  "word": "from",
+  "start": 3.4,
+  "end": 3.64
+ },
+ {
+  "word": "wood",
+  "start": 3.64,
+  "end": 4.09
+ }
+]

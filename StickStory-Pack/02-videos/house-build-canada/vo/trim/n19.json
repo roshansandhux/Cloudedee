@@ -1,0 +1,92 @@
+[
+ {
+  "word": "So",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "the",
+  "start": 0.13,
+  "end": 0.23
+ },
+ {
+  "word": "next",
+  "start": 0.23,
+  "end": 0.52
+ },
+ {
+  "word": "time",
+  "start": 0.52,
+  "end": 0.81
+ },
+ {
+  "word": "you",
+  "start": 0.81,
+  "end": 0.9
+ },
+ {
+  "word": "flip",
+  "start": 0.9,
+  "end": 1.17
+ },
+ {
+  "word": "a",
+  "start": 1.17,
+  "end": 1.25
+ },
+ {
+  "word": "light",
+  "start": 1.25,
+  "end": 1.55
+ },
+ {
+  "word": "switch",
+  "start": 1.55,
+  "end": 2.12
+ },
+ {
+  "word": "remember",
+  "start": 2.3,
+  "end": 2.7
+ },
+ {
+  "word": "There's",
+  "start": 3.26,
+  "end": 3.4
+ },
+ {
+  "word": "a",
+  "start": 3.4,
+  "end": 3.45
+ },
+ {
+  "word": "whole",
+  "start": 3.45,
+  "end": 3.84
+ },
+ {
+  "word": "hidden",
+  "start": 3.84,
+  "end": 4.15
+ },
+ {
+  "word": "world",
+  "start": 4.15,
+  "end": 4.6
+ },
+ {
+  "word": "inside",
+  "start": 4.6,
+  "end": 5.07
+ },
+ {
+  "word": "your",
+  "start": 5.07,
+  "end": 5.17
+ },
+ {
+  "word": "walls",
+  "start": 5.17,
+  "end": 5.72
+ }
+]

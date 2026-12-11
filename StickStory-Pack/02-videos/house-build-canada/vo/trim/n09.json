@@ -1,0 +1,152 @@
+[
+ {
+  "word": "First",
+  "start": 0.0,
+  "end": 0.44
+ },
+ {
+  "word": "the",
+  "start": 0.44,
+  "end": 0.57
+ },
+ {
+  "word": "floor",
+  "start": 0.57,
+  "end": 1.05
+ },
+ {
+  "word": "Then",
+  "start": 1.6,
+  "end": 1.78
+ },
+ {
+  "word": "the",
+  "start": 1.78,
+  "end": 1.84
+ },
+ {
+  "word": "walls",
+  "start": 1.84,
+  "end": 2.24
+ },
+ {
+  "word": "are",
+  "start": 2.24,
+  "end": 2.3
+ },
+ {
+  "word": "built",
+  "start": 2.3,
+  "end": 2.64
+ },
+ {
+  "word": "flat",
+  "start": 2.64,
+  "end": 3.12
+ },
+ {
+  "word": "on",
+  "start": 3.12,
+  "end": 3.23
+ },
+ {
+  "word": "the",
+  "start": 3.23,
+  "end": 3.3
+ },
+ {
+  "word": "deck",
+  "start": 3.3,
+  "end": 3.76
+ },
+ {
+  "word": "and",
+  "start": 3.97,
+  "end": 4.11
+ },
+ {
+  "word": "tilted",
+  "start": 4.11,
+  "end": 4.52
+ },
+ {
+  "word": "up",
+  "start": 4.52,
+  "end": 4.71
+ },
+ {
+  "word": "into",
+  "start": 4.71,
+  "end": 4.87
+ },
+ {
+  "word": "place",
+  "start": 4.87,
+  "end": 5.34
+ },
+ {
+  "word": "Each",
+  "start": 5.87,
+  "end": 6.1
+ },
+ {
+  "word": "wall",
+  "start": 6.1,
+  "end": 6.46
+ },
+ {
+  "word": "is",
+  "start": 6.46,
+  "end": 6.59
+ },
+ {
+  "word": "a",
+  "start": 6.59,
+  "end": 6.64
+ },
+ {
+  "word": "frame",
+  "start": 6.64,
+  "end": 7.12
+ },
+ {
+  "word": "of",
+  "start": 7.12,
+  "end": 7.25
+ },
+ {
+  "word": "wooden",
+  "start": 7.25,
+  "end": 7.6
+ },
+ {
+  "word": "studs",
+  "start": 7.6,
+  "end": 8.21
+ },
+ {
+  "word": "usually",
+  "start": 8.48,
+  "end": 8.93
+ },
+ {
+  "word": "about",
+  "start": 8.93,
+  "end": 9.2
+ },
+ {
+  "word": "sixteen",
+  "start": 9.2,
+  "end": 9.76
+ },
+ {
+  "word": "inches",
+  "start": 9.76,
+  "end": 10.13
+ },
+ {
+  "word": "apart",
+  "start": 10.13,
+  "end": 10.68
+ }
+]

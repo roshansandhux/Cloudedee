@@ -1,0 +1,62 @@
+[
+ {
+  "word": "First",
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "word": "the",
+  "start": 0.52,
+  "end": 0.63
+ },
+ {
+  "word": "diggers",
+  "start": 0.63,
+  "end": 1.09
+ },
+ {
+  "word": "arrive",
+  "start": 1.09,
+  "end": 1.63
+ },
+ {
+  "word": "And",
+  "start": 2.0,
+  "end": 2.12
+ },
+ {
+  "word": "they",
+  "start": 2.12,
+  "end": 2.22
+ },
+ {
+  "word": "dig",
+  "start": 2.22,
+  "end": 2.52
+ },
+ {
+  "word": "deeper",
+  "start": 2.52,
+  "end": 2.92
+ },
+ {
+  "word": "than",
+  "start": 2.92,
+  "end": 3.09
+ },
+ {
+  "word": "you",
+  "start": 3.09,
+  "end": 3.2
+ },
+ {
+  "word": "might",
+  "start": 3.2,
+  "end": 3.47
+ },
+ {
+  "word": "expect",
+  "start": 3.47,
+  "end": 4.09
+ }
+]

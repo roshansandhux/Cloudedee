@@ -1,0 +1,67 @@
+[
+ {
+  "word": "Then",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "on",
+  "start": 0.27,
+  "end": 0.42
+ },
+ {
+  "word": "the",
+  "start": 0.42,
+  "end": 0.48
+ },
+ {
+  "word": "warm",
+  "start": 0.48,
+  "end": 0.87
+ },
+ {
+  "word": "side",
+  "start": 0.87,
+  "end": 1.3
+ },
+ {
+  "word": "a",
+  "start": 1.62,
+  "end": 1.69
+ },
+ {
+  "word": "thin",
+  "start": 1.69,
+  "end": 2.06
+ },
+ {
+  "word": "plastic",
+  "start": 2.06,
+  "end": 2.58
+ },
+ {
+  "word": "sheet",
+  "start": 2.58,
+  "end": 2.96
+ },
+ {
+  "word": "called",
+  "start": 2.96,
+  "end": 3.3
+ },
+ {
+  "word": "a",
+  "start": 3.3,
+  "end": 3.33
+ },
+ {
+  "word": "vapour",
+  "start": 3.33,
+  "end": 3.69
+ },
+ {
+  "word": "barrier",
+  "start": 3.69,
+  "end": 4.19
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "roof",
+  "start": 0.1,
+  "end": 0.34
+ },
+ {
+  "word": "trusses",
+  "start": 0.34,
+  "end": 0.82
+ },
+ {
+  "word": "are",
+  "start": 0.82,
+  "end": 0.96
+ },
+ {
+  "word": "often",
+  "start": 0.96,
+  "end": 1.27
+ },
+ {
+  "word": "built",
+  "start": 1.27,
+  "end": 1.61
+ },
+ {
+  "word": "in",
+  "start": 1.61,
+  "end": 1.69
+ },
+ {
+  "word": "a",
+  "start": 1.69,
+  "end": 1.73
+ },
+ {
+  "word": "factory",
+  "start": 1.73,
+  "end": 2.34
+ },
+ {
+  "word": "then",
+  "start": 2.63,
+  "end": 2.83
+ },
+ {
+  "word": "lifted",
+  "start": 2.83,
+  "end": 3.22
+ },
+ {
+  "word": "up",
+  "start": 3.22,
+  "end": 3.44
+ },
+ {
+  "word": "by",
+  "start": 3.44,
+  "end": 3.64
+ },
+ {
+  "word": "a",
+  "start": 3.64,
+  "end": 3.67
+ },
+ {
+  "word": "crane",
+  "start": 3.67,
+  "end": 4.23
+ },
+ {
+  "word": "Wood",
+  "start": 4.86,
+  "end": 5.04
+ },
+ {
+  "word": "panels",
+  "start": 5.04,
+  "end": 5.59
+ },
+ {
+  "word": "cover",
+  "start": 5.59,
+  "end": 5.9
+ },
+ {
+  "word": "the",
+  "start": 5.9,
+  "end": 6.01
+ },
+ {
+  "word": "frame",
+  "start": 6.01,
+  "end": 6.55
+ },
+ {
+  "word": "and",
+  "start": 6.83,
+  "end": 6.94
+ },
+ {
+  "word": "a",
+  "start": 6.94,
+  "end": 6.97
+ },
+ {
+  "word": "house",
+  "start": 6.97,
+  "end": 7.32
+ },
+ {
+  "word": "wrap",
+  "start": 7.32,
+  "end": 7.65
+ },
+ {
+  "word": "keeps",
+  "start": 7.65,
+  "end": 7.95
+ },
+ {
+  "word": "the",
+  "start": 7.95,
+  "end": 8.03
+ },
+ {
+  "word": "wind",
+  "start": 8.03,
+  "end": 8.51
+ },
+ {
+  "word": "and",
+  "start": 8.51,
+  "end": 8.66
+ },
+ {
+  "word": "rain",
+  "start": 8.66,
+  "end": 8.99
+ },
+ {
+  "word": "out",
+  "start": 8.99,
+  "end": 9.35
+ }
+]

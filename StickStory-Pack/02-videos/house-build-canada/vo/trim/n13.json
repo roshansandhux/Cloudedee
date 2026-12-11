@@ -1,0 +1,67 @@
+[
+ {
+  "word": "Then",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "an",
+  "start": 0.22,
+  "end": 0.31
+ },
+ {
+  "word": "inspector",
+  "start": 0.31,
+  "end": 0.93
+ },
+ {
+  "word": "checks",
+  "start": 0.93,
+  "end": 1.31
+ },
+ {
+  "word": "the",
+  "start": 1.31,
+  "end": 1.39
+ },
+ {
+  "word": "work",
+  "start": 1.39,
+  "end": 1.76
+ },
+ {
+  "word": "before",
+  "start": 2.11,
+  "end": 2.38
+ },
+ {
+  "word": "any",
+  "start": 2.38,
+  "end": 2.58
+ },
+ {
+  "word": "of",
+  "start": 2.58,
+  "end": 2.7
+ },
+ {
+  "word": "it",
+  "start": 2.7,
+  "end": 2.79
+ },
+ {
+  "word": "gets",
+  "start": 2.79,
+  "end": 3.15
+ },
+ {
+  "word": "covered",
+  "start": 3.15,
+  "end": 3.55
+ },
+ {
+  "word": "up",
+  "start": 3.55,
+  "end": 3.89
+ }
+]

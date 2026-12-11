@@ -1,0 +1,42 @@
+[
+ {
+  "word": "If",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "you",
+  "start": 0.13,
+  "end": 0.28
+ },
+ {
+  "word": "enjoyed",
+  "start": 0.28,
+  "end": 0.77
+ },
+ {
+  "word": "this",
+  "start": 0.77,
+  "end": 1.06
+ },
+ {
+  "word": "hit",
+  "start": 1.35,
+  "end": 1.53
+ },
+ {
+  "word": "like",
+  "start": 1.53,
+  "end": 1.91
+ },
+ {
+  "word": "and",
+  "start": 1.91,
+  "end": 2.02
+ },
+ {
+  "word": "subscribe",
+  "start": 2.02,
+  "end": 2.83
+ }
+]
