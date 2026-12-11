@@ -1,0 +1,82 @@
+{
+"duration": 60.94,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.512,
+"text": "Why does the house always win? One village fair wheel explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.752,
+"t2": 8.281,
+"text": "The wheel has thirty-eight slots. Eighteen red, eighteen black, and two little green ones."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.521,
+"t2": 13.021,
+"text": "Bet a coin on red. Win, and you get two coins back. Sounds like fifty-fifty, right?"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 13.261,
+"t2": 18.77,
+"text": "Nope. Those two green slots belong to the wheel keeper. So you only win eighteen times out of thirty-eight."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 19.01,
+"t2": 22.687,
+"text": "I lost five times in a row. So the next one HAS to be red. I'm due!"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.927,
+"t2": 27.179,
+"text": "He's not due. The wheel has no memory. By sunrise, his coin pile is gone."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 27.419,
+"t2": 32.507,
+"text": "The second villager wins once, quits, and tells everyone he's a genius. Next week, he's back."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 32.747,
+"t2": 37.879,
+"text": "Me? I don't spin the wheel. I built my own stall next to it. Everybody needs snacks."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 38.119,
+"t2": 44.45,
+"text": "Here's the twist. The wheel keeper doesn't need luck at all. Every hundred coins played, the green slots keep about five."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 44.69,
+"t2": 52.318,
+"text": "In real life, casino games and lotteries are built the same way. If you play, use fun money you can afford to lose. Never your savings."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 53.058,
+"t2": 57.9,
+"text": "Comment WHEEL if someone you know thinks they're due. And check out my channel, the link's in my bio!"
+}
+]
+}

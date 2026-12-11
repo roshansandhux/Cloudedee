@@ -1,0 +1,82 @@
+{
+"duration": 63.13,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.167,
+"text": "Why do people who look rich go broke? One village hat contest explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.407,
+"t2": 9.674,
+"text": "Every villager earns the same ten coins a week, and every villager owns one plain straw hat."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.914,
+"t2": 13.45,
+"text": "Then one villager shows up with a feather on his hat. Everyone stares."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 13.69,
+"t2": 18.373,
+"text": "Oh, a feather? Cute. I got TWO feathers and a tiny gold bell. Borrowed the coins, but still."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 18.613,
+"t2": 22.636,
+"text": "Next week, the feather guy adds a bird. A real bird. Tyler adds a fountain."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.876,
+"t2": 28.444,
+"text": "The hats get taller. The coin chests get emptier. Nobody can see the chests, so nobody notices."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 28.684,
+"t2": 33.976,
+"text": "The third villager keeps her plain straw hat and drops a few coins in her chest, every single week."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 34.216,
+"t2": 39.924,
+"text": "Nobody claps for my hat. But my chest is full, and my hat has never owed anybody money."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 40.164,
+"t2": 45.97,
+"text": "Here's the twist. Everyone thought the fancy hats were rich. The plain hat was the only one who actually was."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 46.21,
+"t2": 53.759,
+"text": "In real life, rich isn't what you wear or drive. It's what you own minus what you owe. Spending to impress just hides an empty chest."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 54.499,
+"t2": 60.094,
+"text": "Comment HAT if you've seen a hat race like this. And check out my channel, the link's in my bio!"
+}
+]
+}
