@@ -18,6 +18,7 @@ import { RentVsBuy } from "./videos/rent-vs-buy/RentVsBuy";
 import { HouseBuild } from "./videos/house-build/HouseBuild";
 import { HouseStyles } from "./videos/house-build/HouseStyles";
 import { HouseReal } from "./videos/house-build/HouseReal";
+import { HouseBuildReal } from "./videos/house-build/HouseBuildReal";
 import { LotteryBroke } from "./videos/lottery-broke/LotteryBroke";
 import { CheapCars } from "./videos/cheap-cars/CheapCars";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
@@ -43,6 +44,7 @@ export const Root: React.FC = () => <>
   <Composition id="HouseBuild" component={HouseBuild} width={1920} height={1080} fps={30} durationInFrames={4830} />
   <Composition id="HouseStyles" component={HouseStyles} width={1920} height={1080} fps={30} durationInFrames={2740} />
   <Composition id="HouseReal" component={HouseReal} width={1920} height={1080} fps={30} durationInFrames={10} />
+  <Composition id="HouseBuildReal" component={HouseBuildReal} width={1920} height={1080} fps={30} durationInFrames={4830} />
       <Composition id="LotteryBroke" component={LotteryBroke} width={1920} height={1080} fps={30} durationInFrames={4560} />
       <Composition id="CheapCars" component={CheapCars} width={1920} height={1080} fps={30} durationInFrames={5340} />
   <Composition id="FinnLogo" component={FinnLogo} width={1920} height={1080} fps={30} durationInFrames={1} />

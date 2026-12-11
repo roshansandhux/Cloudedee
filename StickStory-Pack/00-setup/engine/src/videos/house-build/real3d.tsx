@@ -8,16 +8,16 @@ import { V3 } from "../coffee/three";
 import { Beam } from "./kit3d";
 
 // ---------- seeded noise ----------
-const rng = (seed: number) => { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); };
+export const rng = (seed: number) => { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); };
 const TEX = new Map<string, THREE.DataTexture>();
-const mk = (key: string, W: number, H: number, draw: (g: CanvasRenderingContext2D, R: () => number) => void) => {
+export const mk = (key: string, W: number, H: number, draw: (g: CanvasRenderingContext2D, R: () => number) => void) => {
   const hit = TEX.get(key); if (hit) return hit;
   const c = document.createElement("canvas"); c.width = W; c.height = H; const g = c.getContext("2d")!; draw(g, rng(key.length * 7919 + key.charCodeAt(0)));
   const img = g.getImageData(0, 0, W, H); const t = new THREE.DataTexture(new Uint8Array(img.data.buffer), W, H, THREE.RGBAFormat);
   t.flipY = true; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
   t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; TEX.set(key, t); return t;
 };
-const speck = (g: CanvasRenderingContext2D, R: () => number, W: number, H: number, n: number, cols: string[], a: number, sz = 2) => {
+export const speck = (g: CanvasRenderingContext2D, R: () => number, W: number, H: number, n: number, cols: string[], a: number, sz = 2) => {
   for (let i = 0; i < n; i++) { g.globalAlpha = a * (0.4 + R() * 0.6); g.fillStyle = cols[Math.floor(R() * cols.length)]; const s = sz * (0.5 + R()); g.fillRect(R() * W, R() * H, s, s); } g.globalAlpha = 1; };
 
 /** texture name -> [texture, metres per tile] */
@@ -50,10 +50,10 @@ export const TEXS = {
     g.strokeStyle = "rgba(180,190,195,0.35)"; for (let i = 0; i < 12; i++) { g.beginPath(); g.moveTo(0, R() * 256); g.bezierCurveTo(80, R() * 256, 170, R() * 256, 256, R() * 256); g.stroke(); } }), 1.5] as const,
   drywall: () => [mk("drywall", 256, 256, (g, R) => { g.fillStyle = "#ecebe6"; g.fillRect(0, 0, 256, 256); speck(g, R, 256, 256, 2500, ["#dcdad3", "#f7f6f2"], 0.5, 2); }), 1.2] as const,
 };
-type TexKey = keyof typeof TEXS;
+export type TexKey = keyof typeof TEXS;
 
 /** box with world-scaled UVs (texture tiles every `tile` metres on every face) */
-const boxGeo = (s: V3, tile: number) => { const g = new THREE.BoxGeometry(...s); const uv = g.getAttribute("uv") as THREE.BufferAttribute; const [x, y, z] = s;
+export const boxGeo = (s: V3, tile: number) => { const g = new THREE.BoxGeometry(...s); const uv = g.getAttribute("uv") as THREE.BufferAttribute; const [x, y, z] = s;
   const dims: [number, number][] = [[z, y], [z, y], [x, z], [x, z], [x, y], [x, y]];
   for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) { const i = f * 4 + k; uv.setXY(i, uv.getX(i) * dims[f][0] / tile, uv.getY(i) * dims[f][1] / tile); } uv.needsUpdate = true; return g; };
 export const TBox: React.FC<{ s: V3; p?: V3; r?: V3; t: TexKey; tint?: string; rough?: number; bump?: number; o?: number; col?: string; cast?: boolean; uvRot?: boolean }> = ({ s, p, r, t, tint = "#ffffff", rough = 0.85, bump = 0, o, col, cast = true }) => {
