@@ -17,7 +17,7 @@ const r = ramp;
 const mix = (a: string, b: string, u: number) => "#" + new THREE.Color(a).lerp(new THREE.Color(b), cl(u)).getHexString();
 
 // ---------------- house dimensions ----------------
-const HX = 5, HZ = 4;              // half footprint (10 x 8 m)
+export const HX = 5, HZ = 4;              // half footprint (10 x 8 m)
 const FTG = -2.7, SLAB = -2.4;     // footing bottom, basement floor
 const SILL = 0.4, DECK = 0.65, WH = 2.7, TOP = DECK + WH; // floor deck top, wall height, wall top
 const RISE = 2.4, OV = 0.45;       // roof rise, eave overhang
@@ -51,7 +51,7 @@ const Truss: React.FC<{ span: number }> = ({ span }) => { const h = span / 2;
   return <group>{[[pts.a, pts.b], [pts.a, pts.c], [pts.b, pts.c], [pts.d, pts.f], [pts.d, pts.c], [pts.e, pts.c], [pts.e, pts.g]].map(([a, b], i) => <Beam key={i} a={a} b={b} w={0.045} d={0.12} c={LUMBER} />)}</group>; };
 
 // ---------------- SITE timeline ----------------
-const useSite = (s: number) => {
+export const useSite = (s: number) => {
   const late = s > 138;
   return {
     ghost: Math.min(r(s, 5.3, 0.6), 1 - r(s, 8.6, 0.6)),
@@ -117,7 +117,7 @@ const Framing: React.FC<{ st: Site; sideC: string }> = ({ st, sideC }) => {
     {st.deck > 0 && <Box s={[2 * HX * st.deck, 0.03, 2 * HZ]} p={[-HX + HX * st.deck, DECK - 0.015, 0]} c={OSB} rough={0.9} />}
     {st.wallsOn && W.map(([p, ry, len, op], i) => <group key={i} position={p} rotation={[0, ry, 0]}><group rotation={[-Math.PI / 2 * (1 - st.walls[i]), 0, 0]}><WallFrame len={len} st={{ ...base, openings: op }} /></group></group>)}
     {Array.from({ length: nT }, (_, i) => { const u = st.truss(i); if (u <= 0) return null; return <group key={i} position={[-HX + 0.1 + i * (2 * HX - 0.2) / (nT - 1), TOP + (1 - u) * 4, 0]}><Truss span={2 * HZ + 2 * OV * 0.6} /></group>; })}
-    {st.roofSheath > 0 && [-1, 1].map((d) => <group key={d} position={[0, TOP + RISE / 2 + 0.06, d * HZ / 2]} rotation={[d * ang, 0, 0]}>
+    {st.roofSheath > 0 && [-1, 1].map((d) => <group key={d} position={[0, TOP + RISE / 2 + 0.06 + (st.siding > 0 ? 0.1 : 0), d * HZ / 2]} rotation={[d * ang, 0, 0]}>
       <Box s={[2 * HX + 0.6, 0.04, halfL * st.roofSheath]} p={[0, 0, d * halfL * (1 - st.roofSheath) / 2]} c={OSB} o={st.xray > 0.05 ? 1 - st.xray * 0.8 : undefined} />
       {st.shingles > 0 && <Box s={[2 * HX + 0.7, 0.06, halfL * st.shingles]} p={[0, 0.05, d * halfL * (1 - st.shingles) / 2]} c={roofC} rough={0.95} o={st.xray > 0.05 ? 1 - st.xray * 0.8 : undefined} />}</group>)}
     {st.sheath > 0.6 && [-1, 1].map((d) => <mesh key={d} position={[d * (HX + 0.09), TOP, 0]} rotation={[0, Math.PI / 2, 0]}><shapeGeometry args={[gable(2 * HZ + 0.2, RISE)]} />
@@ -125,7 +125,7 @@ const Framing: React.FC<{ st: Site; sideC: string }> = ({ st, sideC }) => {
     {st.jacket > 0 && <Box s={[2 * HX + 0.5, WH + 0.2, 2 * HZ + 0.5]} p={[0, DECK + WH / 2, 0]} c="#ff9db8" e="#ff7aa0" ei={0.6} o={0.28 * st.jacket} cast={false} />}
   </group>;
 };
-const SiteWorld: React.FC<{ st: Site }> = ({ st }) => { const { s } = useSec(); const sn = st.snow;
+export const SiteWorld: React.FC<{ st: Site }> = ({ st }) => { const { s } = useSec(); const sn = st.snow;
   const top = -st.dig; const bf = SLAB + 0.15 + (0 - SLAB - 0.15) * st.backfill;
   const dPhase = (s * 0.45) % 1; const digging = s > 16.6 && s < 39.5; const exX = 9.0 - 1.4 * r(s, 16.4, 1.4);
   return <group>
