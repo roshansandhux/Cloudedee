@@ -64,22 +64,27 @@ export const WallLab: React.FC<{ s: number }> = ({ s }) => { const fin = s > 148
       return <group key={i} position={[0, 0, (1 - eo(u)) * 0.9]}><TB s={[w, 2.32, 0.13]} p={[x0 + w / 2, 0.04 + 1.16, 0]} t="insul" bump={0.9} rough={1}
         o={insOp !== undefined ? Math.min(insOp, fo(u) ?? 1) : fo(u)} cast={false} /></group>; })}
     {/* moisture damage on the cold sheathing */}
-    {rot > 0 && [[-1.4, 1.5], [-0.95, 0.9], [-0.2, 1.8], [0.3, 1.1], [0.65, 1.6], [1.45, 0.8], [-1.65, 0.6], [1.5, 1.9]].map(([x, y], i) =>
-      <mesh key={i} position={[x, y, -0.0695]} scale={[0.13 * rot, 0.1 * rot, 0.001]}><sphereGeometry args={[1, 20, 12]} /><meshStandardMaterial color="#2b3122" roughness={1} transparent opacity={0.85} /></mesh>)}
+    {rot > 0 && [[-1.4, 1.5], [-0.95, 0.9], [-0.2, 1.8], [0.3, 1.1], [0.65, 1.6], [1.45, 0.8], [-1.65, 0.6], [1.5, 1.9]].map(([x, y], i) => <group key={i}>
+      {[[0, 0, 1], [0.07, 0.04, 0.6], [-0.06, -0.05, 0.55], [0.03, -0.07, 0.45], [-0.08, 0.06, 0.4]].map(([dx, dy, k], j) =>
+        <mesh key={j} position={[x + dx * rot, y + dy * rot, -0.0695 + j * 0.0002]} scale={[0.12 * k * rot, 0.095 * k * rot, 0.001]}><sphereGeometry args={[1, 20, 12]} />
+          <meshStandardMaterial color={j % 2 ? "#3c4a2c" : "#1f2619"} roughness={1} transparent opacity={0.9} /></mesh>)}</group>)}
     {(noVB || (s > 135.2 && s < 135.9)) && Array.from({ length: 26 }, (_, i) => { const t0 = 128.6 + i * 0.22; if (s < t0) return null; const x = -1.75 + ((i * 0.37) % 3.5), y = 0.45 + ((i * 0.53) % 1.7);
       const k = r(s, t0, 0.4) * (s > 135.2 ? 1 - r(s, 135.2, 0.5) : 1); return <mesh key={i} position={[x, y - Math.min(0.15, (s - t0) * 0.03), -0.066]} scale={k}><sphereGeometry args={[0.02, 14, 10]} />
         <meshStandardMaterial color="#9fd0ff" roughness={0.05} metalness={0.1} emissive="#2b7bff" emissiveIntensity={0.25} transparent opacity={0.9} /></mesh>; })}
     {/* stove + pot of soup, steam */}
     {stove > 0 && <group position={[1.35, (1 - eo(stove)) * 0.8, 1.25]}>
       <PB s={[0.6, 0.86, 0.55]} p={[0, 0.43, 0]} c="#dfe1e3" metal={0.6} rough={0.3} o={fo(stove)} /><PB s={[0.6, 0.02, 0.55]} p={[0, 0.87, 0]} c="#151618" rough={0.15} o={fo(stove)} />
-      {[-0.15, 0.15].map((x) => <PB key={x} s={[0.04, 0.04, 0.02]} p={[x, 0.75, 0.28]} c="#222" o={fo(stove)} />)}
+      <PB s={[0.5, 0.42, 0.012]} p={[0, 0.36, 0.278]} c="#15181c" rough={0.08} metal={0.3} o={fo(stove)} /><PB s={[0.42, 0.022, 0.03]} p={[0, 0.62, 0.3]} c="#b9bec6" metal={0.9} rough={0.25} o={fo(stove)} />
+      <PB s={[0.58, 0.1, 0.012]} p={[0, 0.78, 0.278]} c="#2a2d33" rough={0.3} o={fo(stove)} />
+      {[-0.21, -0.07, 0.07, 0.21].map((x) => <mesh key={x} position={[x, 0.78, 0.29]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.022, 0.022, 0.02, 16]} /><meshStandardMaterial color="#d6d9de" metalness={0.8} roughness={0.3} transparent={stove < 0.3} opacity={fo(stove) ?? 1} /></mesh>)}
       <mesh position={[0, 0.98, 0]} castShadow><cylinderGeometry args={[0.15, 0.14, 0.2, 32, 1, true]} /><meshStandardMaterial color="#c9ccd2" metalness={0.9} roughness={0.25} side={THREE.DoubleSide} transparent={stove < 0.3} opacity={fo(stove) ?? 1} /></mesh>
       <mesh position={[0, 1.05, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[0.145, 32]} /><meshStandardMaterial color="#c8743a" roughness={0.5} transparent={stove < 0.3} opacity={fo(stove) ?? 1} /></mesh></group>}
     {steam && Array.from({ length: 40 }, (_, i) => { const t0 = 123.2 + i * 0.3; const u = (s - t0) / 2.4; if (u < 0 || u > 1.25) return null;
       const tx = -1.6 + ((i * 0.61) % 3.0), ty = 0.6 + ((i * 0.41) % 1.6); const through = t0 > 126.4 && t0 < 133.0; const tz = through ? -0.04 : 0.1;
       const uu = Math.min(u, 1); const p: V3 = [lerp(1.35, tx, uu), lerp(1.1, ty, uu) + Math.sin(uu * 3.1) * 0.45, lerp(1.25, tz, uu)];
+      const near = s > 126.95 && s < 135.9 ? cl((0.55 - p[2]) / 0.3) : 1; if (near <= 0) return null; // close-up: only puffs right at the wall, none in front of the lens
       return <mesh key={i} position={p} scale={0.05 + 0.04 * uu}><sphereGeometry args={[1, 14, 10]} /><meshStandardMaterial color="#f2f8ff" emissive="#dfefff" emissiveIntensity={0.25} roughness={1} transparent depthWrite={false}
-        opacity={(u > 1 ? Math.max(0, 1 - (u - 1) * 4) : Math.min(1, u * 5)) * 0.55} /></mesh>; })}
+        opacity={(u > 1 ? Math.max(0, 1 - (u - 1) * 4) : Math.min(1, u * 5)) * 0.55 * near} /></mesh>; })}
     {/* vapour barrier (warm side) */}
     {vb > 0 && <group position={intr(1)}><mesh position={[-2 + 2 * vbIn, 1.22, 0.0712]}><planeGeometry args={[4 * vbIn, 2.44]} />
       <meshStandardMaterial color="#e9f3ff" roughness={0.12} metalness={0.05} transparent opacity={0.42 * vb} side={THREE.DoubleSide} depthWrite={false} /></mesh></group>}

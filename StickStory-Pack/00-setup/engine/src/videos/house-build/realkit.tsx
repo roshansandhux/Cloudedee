@@ -33,6 +33,9 @@ const EX = {
     g.fillStyle = "#050505"; for (let y = 4; y < 256; y += 32) for (let x = 4; x < 64; x += 16) g.fillRect(x + (y % 64 ? 8 : 0), y, 5, 2); void R; }), 0.4] as const,
   checklist: () => [mk("checklist", 256, 360, (g) => { g.fillStyle = "#f7f6f1"; g.fillRect(0, 0, 256, 360); g.fillStyle = "#3d7bf5"; g.fillRect(18, 18, 220, 10);
     for (let i = 0; i < 7; i++) { const y = 60 + i * 42; g.strokeStyle = "#555"; g.lineWidth = 3; g.strokeRect(22, y, 22, 22); g.fillStyle = "#b9b9b4"; g.fillRect(58, y + 6, 150 - (i % 3) * 25, 8); } }), 1] as const,
+  ice: () => [mk("ice", 256, 256, (g, R) => { g.fillStyle = "#cfeeff"; g.fillRect(0, 0, 256, 256); speck(g, R, 256, 256, 1800, ["#b4e2ff", "#e9f7ff", "#9fd6ff"], 0.7, 2.5);
+    for (let i = 0; i < 40; i++) { const x = R() * 256, y = R() * 256, L = 4 + R() * 9; g.strokeStyle = "rgba(255,255,255,0.95)"; g.lineWidth = 1.4;
+      for (let k = 0; k < 3; k++) { const a = k * Math.PI / 3 + R() * 0.2; g.beginPath(); g.moveTo(x - Math.cos(a) * L, y - Math.sin(a) * L); g.lineTo(x + Math.cos(a) * L, y + Math.sin(a) * L); g.stroke(); } } }), 0.9] as const,
   tape: () => [mk("tape", 512, 32, (g) => { g.fillStyle = "#f2c21d"; g.fillRect(0, 0, 512, 32); g.fillStyle = "#1a1a1a";
     for (let i = 0; i < 64; i++) { const x = i * 8; g.fillRect(x, 0, 1.5, i % 8 === 0 ? 18 : i % 4 === 0 ? 12 : 7); } }), 0.5] as const,
 };

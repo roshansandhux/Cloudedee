@@ -14,7 +14,7 @@ const mixc = (a: string, b: string, u: number) => "#" + new THREE.Color(a).lerp(
 
 // ---------- lights ----------
 export const Sun: React.FC<{ p?: V3; i?: number; c?: string; amb?: number; sky?: string; gnd?: string; box?: number; far?: number }> = ({ p = [14, 18, 10], i = 2.6, c = "#fff0d8", amb = 0.35, sky = "#dfe9ff", gnd = "#7a6a5a", box = 20, far = 90 }) => <>
-  <hemisphereLight args={[sky, gnd, amb]} />
+  <hemisphereLight args={[sky, gnd, amb]} /><directionalLight position={[-12, 6, 9]} intensity={0.35 * i / 2.6} color="#dfe8ff" />
   <directionalLight position={p} intensity={i} color={c} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0003} shadow-normalBias={0.03} shadow-radius={4}
     shadow-camera-left={-box} shadow-camera-right={box} shadow-camera-top={box} shadow-camera-bottom={-box} shadow-camera-near={0.5} shadow-camera-far={far} />
 </>;
@@ -24,10 +24,11 @@ export const Fog: React.FC<{ c: string; near: number; far: number }> = ({ c, nea
 
 // ---------- ground ----------
 /** layered soil column: grass / topsoil / subsoil, plus a snow skin */
-const Col: React.FC<{ x: [number, number]; z: [number, number]; top: number; bot?: number; snow?: number }> = ({ x, z, top, bot = -6, snow = 0 }) => <>
+const Col: React.FC<{ x: [number, number]; z: [number, number]; top: number; bot?: number; snow?: number }> = ({ x, z, top, bot = -40, snow = 0 }) => <>
   {top > -0.06 && <XBox x={x} z={z} y={[-0.06, top]} t="grass" rough={1} />}
   {top > -0.5 && <XBox x={x} z={z} y={[Math.max(-0.5, bot), Math.min(top, -0.06)]} t="soil" tint={TOPSOIL} rough={1} />}
-  {Math.min(top, -0.5) > bot && <XBox x={x} z={z} y={[bot, Math.min(top, -0.5)]} t="soil" rough={1} />}
+  {Math.min(top, -0.5) > Math.max(bot, -3.4) && <XBox x={x} z={z} y={[Math.max(bot, -3.4), Math.min(top, -0.5)]} t="soil" rough={1} />}
+  {Math.min(top, -3.4) > bot && <XBox x={x} z={z} y={[bot, Math.min(top, -3.4)]} t="soil" tint="#c4ad98" rough={1} />}
   {snow > 0 && top > -0.06 && <XBox x={x} z={z} y={[top, top + 0.03]} t="snow" rough={1} o={snow < 1 ? snow : undefined} cast={false} />}
 </>;
 export type GroundSt = { dig: number; backfill: number; snow: number; frost: number; walk: number };
@@ -35,13 +36,13 @@ export const Ground: React.FC<{ g: GroundSt }> = ({ g }) => { const top = -g.dig
   return <group>
     <Col x={[-60, -PX]} z={[-60, 60]} top={0} snow={g.snow} /><Col x={[PX, 60]} z={[-60, 60]} top={0} snow={g.snow} />
     <Col x={[-PX, PX]} z={[-60, -PZ]} top={0} snow={g.snow} /><Col x={[-PX, PX]} z={[PZ, 60]} top={0} snow={g.snow} />
-    <XBox x={[-PX, PX]} z={[-PZ, PZ]} y={[-6, FTG]} t="soil" rough={1} />
+    <XBox x={[-PX, PX]} z={[-PZ, PZ]} y={[-3.4, FTG]} t="soil" rough={1} /><XBox x={[-PX, PX]} z={[-PZ, PZ]} y={[-40, -3.4]} t="soil" tint="#c4ad98" rough={1} />
     {top > FTG + 0.01 && <Col x={[-PX, PX]} z={[-PZ, PZ]} top={top} bot={FTG} snow={g.snow} />}
     {g.backfill > 0 && [[[HX + 0.01, PX], [-PZ, PZ]], [[-PX, -HX - 0.01], [-PZ, PZ]], [[-HX - 0.01, HX + 0.01], [HZ + 0.01, PZ]], [[-HX - 0.01, HX + 0.01], [-PZ, -HZ - 0.01]]].map(([x, z], i) =>
       <Col key={i} x={x as [number, number]} z={z as [number, number]} top={bf} bot={-2.25} snow={g.snow * (g.backfill >= 1 ? 1 : 0)} />)}
     {/* frost band on the cut face (outside the pit, and over the pit while it is still shallow) */}
     {cut !== null && g.frost > 0 && [[-60, -PX], [PX, 60], ...(g.dig < 1.3 ? [[-PX, PX]] : [])].map(([a, b], i) => <group key={i}>
-      <PB s={[b - a, 1.28, 0.06]} p={[(a + b) / 2, -0.66, 0.031]} c="#9fd8ff" o={0.62 * g.frost} e="#5ab4ff" ei={0.45 * g.frost} cast={false} />
+      <TB s={[b - a, 1.28, 0.06]} p={[(a + b) / 2, -0.66, 0.031]} t="ice" tint="#bfe6ff" o={0.82 * g.frost} e="#3d9cff" ei={0.32 * g.frost} rough={0.35} cast={false} />
       <PB s={[b - a, 0.035, 0.07]} p={[(a + b) / 2, -1.3, 0.035]} c="#ffffff" e="#ffffff" ei={0.9} o={g.frost} cast={false} /></group>)}
     {/* street + walkway */}
     <XBox x={[-60, 60]} z={[10, 16]} y={[0, 0.04]} t="asphalt" rough={0.95} />
@@ -109,6 +110,6 @@ export const Ghost: React.FC<{ o: number }> = ({ o }) => { const ref = useRef<TH
     const l = new THREE.LineSegments(new THREE.EdgesGeometry(me.geometry, 30), GEDGE); l.userData.gh = 1; me.add(l); }); });
   if (o <= 0) return null;
   return <group ref={ref}><RealHouse st={{ ...HS_FULL, trim: 0 }} /></group>; };
-export const Trees: React.FC<{ snow?: number }> = ({ snow = 0 }) => <>{[[-15, -12, 1.5], [15, -14, 1.7], [-17, 6, 1.3], [17, 3, 1.4], [-6, -17, 1.6], [7, -19, 1.4], [-24, -4, 1.6], [24, -8, 1.5]].map(([x, z, k], i) =>
-  <Pine key={i} p={[x, 0, z]} s={k} snow={snow} />)}</>;
+export const Trees: React.FC<{ snow?: number; cut?: boolean }> = ({ snow = 0, cut = false }) => <>{[[-15, -12, 1.5], [15, -14, 1.7], [-17, 6, 1.3], [17, 3, 1.4], [-6, -17, 1.6], [7, -19, 1.4], [-24, -4, 1.6], [24, -8, 1.5]].map(([x, z, k], i) =>
+  cut && z > -1 ? null : <Pine key={i} p={[x, 0, z]} s={k} snow={snow} />)}</>;
 void TEXS;

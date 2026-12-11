@@ -11,7 +11,7 @@ import { clamp, useSec } from "../../styles/stickstory/core";
 import { UI } from "../paycheck-48h/kit";
 import { CamKey, CamRig, FontGate, V3, cl, lerp, ramp as R } from "../coffee/three";
 import { CutCtx, Crane, Excavator, Mixer, Pipe, Snow } from "./kit3d";
-import { HS, HS_FULL, HS_NONE, HX, HZ, RealHouse, TOP, TB, PB, eio, exAll } from "./realkit";
+import { HS, HS_FULL, HS_NONE, HX, HZ, RealHouse, SILL, TOP, TB, PB, eio, exAll } from "./realkit";
 import { DirtPile, FND_FULL, FTG, FndSt, Fog, Foundation, Ghost, Ground, GroundSt, LumberPile, Shed, Stakes, Sun, Trees } from "./realsite";
 import { WallLab } from "./realwall";
 
@@ -54,7 +54,7 @@ const ShotLot: React.FC = () => { const { s } = useSec();
     <Ghost o={R(s, 5.4, 0.8)} /></Canvas3>; };
 
 // 2. studio: the whole house as an exploded diagram that assembles itself (6.87 – 12.0)
-const STUDIO_CAM: CamKey[] = [ck(6.87, [20, 9, 23], [0, 3.0, 0], 40), ck(9.8, [9, 7.5, 26], [0, 2.2, 0], 40), ck(12.0, [-9, 6, 24], [0, 1.6, 0], 40)];
+const STUDIO_CAM: CamKey[] = [ck(6.87, [20, 9, 23], [0, 3.0, 0], 40), ck(9.8, [8, 6, 21], [0, 1.6, 0], 40), ck(12.0, [-7.5, 4.8, 19.5], [0, 1.3, 0], 40)];
 const ShotStudio: React.FC = () => { const { s } = useSec();
   const st: HS = { ...HS_FULL, gap: 0.9, ex: { floor: 1 - eio(R(s, 7.6, 0.7)), walls: 1 - eio(R(s, 8.3, 0.7)), skins: 1 - eio(R(s, 8.3, 0.7)), trusses: 1 - eio(R(s, 8.7, 0.75)), roof: 1 - eio(R(s, 9.05, 0.75)) } };
   return <Canvas3 bg="radial-gradient(ellipse at 50% 35%, #f4f5f7 0%, #d9dce1 55%, #b9bdc4 100%)"><Env i={0.9} /><CamRig keys={STUDIO_CAM} /><Sun p={[10, 20, 12]} i={2.2} c="#ffffff" />
@@ -62,7 +62,7 @@ const ShotStudio: React.FC = () => { const { s } = useSec();
     <mesh position={[0, FTG - 0.002, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[200, 200]} /><shadowMaterial opacity={0.28} /></mesh></Canvas3>; };
 
 // 3. the finished house survives winter, then flies apart: "let's build one" (12.0 – 15.84)
-const WINTER_CAM: CamKey[] = [ck(12.0, [-13, 3.2, 16], [0, 2.2, 0], 38), ck(14.3, [-9.5, 3.8, 18], [0, 2.6, 0], 40), ck(15.84, [-6, 6, 24], [0, 4.4, 0], 44)];
+const WINTER_CAM: CamKey[] = [ck(12.0, [-13, 3.2, 16], [0, 2.2, 0], 38), ck(14.3, [-10, 4.0, 19], [0, 2.8, 0], 40), ck(15.84, [-8, 6.5, 29], [0, 4.4, 0], 44)];
 const ShotWinter: React.FC = () => { const { s } = useSec(); const e = eio(R(s, 14.3, 1.1));
   return <Canvas3 bg={sky(SKY_WINTER)}><Env i={0.75} /><Fog c="#dde3e8" near={25} far={95} /><CamRig keys={WINTER_CAM} /><Sun i={1.3} c="#eef2ff" amb={0.6} sky="#e8eef8" />
     <Ground g={{ dig: 2.7, backfill: 1, snow: 1, frost: 0, walk: 1 }} /><Foundation f={FND_FULL} s={s} /><Shed heave={0} crack={false} snow={1} /><Trees snow={1} />
@@ -89,9 +89,11 @@ const ShotSection: React.FC = () => { const { s } = useSec();
     <CutCtx.Provider value={0}>
       <Ground g={{ dig: digAt(s), backfill: 0, snow: 0, frost, walk: 0 }} /><Foundation f={fndAt(s)} s={s} /><Shed heave={heave} crack={crack} />
       {heave > 0.05 && <PB s={[2.2, 0.4 + heave * 0.42, 0.05]} p={[-11.5, -0.75 + (0.4 + heave * 0.42) / 2, 0.026]} c="#e8f6ff" e="#cfeeff" ei={0.4} o={0.9} cast={false} />}
-      {gf > 0 && [-1, 1].map((d) => <PB key={d} s={[0.9, 0.3, 0.05]} p={[d * HX, FTG + 0.15, 0.03]} c="#ffffff" e="#ffffff" ei={0.7} o={0.65 * gf} cast={false} />)}
+      {gf > 0 && [-1, 1].map((d) => <group key={d}>
+        <PB s={[0.65, 0.3, 0.05]} p={[d * (HX - 0.125), FTG + 0.15, 0.03]} c="#eaffff" e="#bff3ff" ei={0.8} o={0.6 * gf} cast={false} />
+        <PB s={[0.25, SILL - FTG - 0.3, 0.05]} p={[d * (HX - 0.125), (FTG + 0.3 + SILL) / 2, 0.03]} c="#eaffff" e="#bff3ff" ei={0.8} o={0.45 * gf} cast={false} /></group>)}
     </CutCtx.Provider>
-    <Trees /><DirtPile p={[11, 0, -9]} h={pileH(s)} /><SiteMachines s={s} />
+    <Trees cut /><DirtPile p={[11, 0, -9]} h={pileH(s)} /><SiteMachines s={s} />
     {[[-6.6, -5.6], [6.6, -5.6]].map(([x, z], i) => <group key={i}><TB s={[0.05, 0.8, 0.05]} p={[x, 0.35, z]} t="lumber" /></group>)}
   </Canvas3>; };
 
@@ -100,14 +102,14 @@ const FRAME_CAM: CamKey[] = [
   ck(61.0, [19, 11, 17], [0, 0, 0], 36), ck(65.6, [15, 8, 15], [0, 0.6, 0], 36), ck(68.6, [12, 5.5, 16], [0, 1.4, 0], 38),
   ck(74.3, [4.5, 2.6, 8.5], [1.6, 2.0, 3.8], 32), ck(76.4, [5, 2.8, 9], [1.5, 2.0, 3.8], 32),
   ck(76.8, [-2, 9, 26], [-4, 4, 0], 40), ck(81.4, [6, 7, 22], [-1, 3.5, 0], 40), ck(81.6, [15, 5, 15], [0, 2.4, 0], 36), ck(86.3, [13, 4, 16], [0, 2.4, 0], 36),
-  ck(86.5, [0, 3.0, 19], [0, 2.6, 0], 36), ck(91.6, [0, 2.8, 16.5], [0, 2.5, 0], 36), ck(94.2, [3, 4.2, 18.5], [0, 3.4, 0], 40)];
+  ck(86.5, [0, 3.0, 19], [0, 2.6, 0], 36), ck(91.6, [0, 2.8, 16.5], [0, 2.5, 0], 36), ck(92.3, [0.4, 3.0, 16.8], [0, 2.7, 0], 37), ck(94.2, [4, 4.8, 21.5], [0, 3.7, 0], 42)];
 const houseFraming = (s: number): HS => {
   const wallIn = [R(s, 67.8, 0.5), R(s, 67.8, 0.5), R(s, 69.9, 0.35), R(s, 70.5, 0.35)]; const tilt = [R(s, 68.6, 0.8), R(s, 69.2, 0.8), R(s, 70.25, 0.75), R(s, 70.85, 0.75)];
   const exS = eio(R(s, 92.3, 1.1));
   return { ...HS_NONE, joists: R(s, 66.0, 1.5), deck: R(s, 66.9, 0.9), wallIn, tilt,
     truss: Array.from({ length: 17 }, (_, i) => R(s, 77.0 + i * 0.27, 0.45)), roofOsb: R(s, 81.7, 1.2), shingles: R(s, 86.5, 1.0),
     osb: [0, 1, 2, 3].map((i) => R(s, 81.8 + i * 0.35, 0.6)), wrap: [0, 1, 2, 3].map((i) => R(s, 83.8 + i * 0.25, 0.5)), units: [0, 1, 2, 3].map((i) => R(s, 87.0 + i * 0.18, 0.4)),
-    trim: 1, ex: { floor: 0, walls: 0, skins: exS, trusses: 0, roof: exS } }; };
+    trim: 1, ex: { floor: 0, walls: 0, skins: exS, trusses: 0, roof: exS }, gap: 0.65 }; };
 const ShotFraming: React.FC = () => { const { s } = useSec(); const st = houseFraming(s); const swing = s > 76.5 && s < 86.4;
   const tape = R(s, 74.7, 0.5);
   return <Canvas3 bg={sky(SKY_DAY)}><Env i={0.7} /><Fog c="#e3ecef" near={45} far={120} /><CamRig keys={FRAME_CAM} /><Sun />
@@ -132,7 +134,7 @@ const LAB_CAM: CamKey[] = [
   ck(122.6, [2.8, 1.6, 3.6], [0.4, 1.2, 0.4], 42), ck(126.8, [2.5, 1.6, 3.2], [0.3, 1.2, 0.2], 42),
   ck(127.0, [0.9, 1.35, 1.6], [0.2, 1.15, -0.05], 40), ck(134.8, [0.5, 1.3, 1.3], [0.0, 1.15, -0.05], 40),
   ck(135.9, [0.4, 1.6, 4.8], [0.3, 1.2, 0], 40), ck(138.3, [1.0, 1.5, 4.3], [0.4, 1.0, 0], 40),
-  ck(148.5, [1.45, 1.26, 0.95], [1.82, 1.18, 0.1], 36), ck(150.6, [1.3, 1.3, 1.3], [1.6, 1.18, 0.1], 38), ck(153.0, [4.8, 2.4, 3.6], [0.1, 1.2, 0], 40), ck(161, [5.4, 2.6, 4.4], [0.1, 1.2, 0], 40)];
+  ck(148.5, [1.45, 1.26, 0.95], [1.82, 1.18, 0.1], 36), ck(150.6, [1.3, 1.3, 1.3], [1.6, 1.18, 0.1], 38), ck(153.0, [6.34, 2.54, 2.75], [1.08, 1.2, -1.28], 40), ck(161, [7.06, 2.77, 3.7], [1.12, 1.2, -1.23], 40)];
 const ShotLab: React.FC = () => { const { s } = useSec(); const night = s > 148; const on = s > 149.65;
   return <Canvas3 bg={night ? "radial-gradient(ellipse at 50% 40%, #1d2433 0%, #0e121a 70%, #07090d 100%)" : "radial-gradient(ellipse at 50% 40%, #3a4150 0%, #1d222b 70%, #12151b 100%)"}>
     <Env i={night ? (on ? 0.45 : 0.2) : 0.8} /><CamRig keys={LAB_CAM} />
@@ -149,11 +151,11 @@ const ShotFinish: React.FC<{ cut: boolean }> = ({ cut }) => { const { s } = useS
   const st: HS = { ...HS_FULL, siding: [0, 1, 2, 3].map((i) => R(s, 138.4 + i * 0.2, 0.5)), snow: sn, lit: d, ins: cut ? 1 : 0, insGlow: cut ? 0.5 * bump(s, 146.4) : 0, ex: exAll(e), gap: 0.7 };
   return <Canvas3 bg={sky(skyMix(SKY_DAY, SKY_NIGHT, d))}><Env i={lerp(0.7, 0.22, d)} /><Fog c={mix("#e3ecef", "#3a4570", d)} near={40} far={115} /><CamRig keys={FIN_CAM} />
     <Sun i={lerp(2.6, 0.45, d)} c={mix("#fff0d8", "#9fb0ff", d)} amb={lerp(0.35, 0.3, d)} sky={mix("#dfe9ff", "#5a6aa8", d)} />
-    {d > 0 && <pointLight position={[0, 2.3, HZ + 0.9]} intensity={7 * d} distance={10} decay={1.6} color="#ffb85a" />}
+    {d > 0 && <pointLight position={[0, 2.7, HZ + 1.6]} intensity={4.5 * d} distance={10} decay={1.6} color="#ffb85a" />}
     <CutCtx.Provider value={cut ? 0 : null}>
       <Ground g={{ dig: 2.7, backfill: 1, snow: sn, frost, walk: R(s, 138.9, 0.5) }} /><Foundation f={FND_FULL} s={s} /><Shed heave={0} crack={false} snow={sn} />
     </CutCtx.Provider>
-    {cut ? <Trees snow={1} /> : <Trees snow={sn} />}
+    <Trees snow={sn} cut={cut} />
     <RealHouse st={st} /><Snow o={sn} n={300} size={[50, 20, 50]} r={0.05} /></Canvas3>; };
 
 // ---------- 2D: vignette, like/subscribe, fades ----------
