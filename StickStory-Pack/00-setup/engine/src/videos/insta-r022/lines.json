@@ -1,0 +1,82 @@
+{
+"duration": 66.6,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.321,
+"text": "Why isn't a big tax refund free money? One village tax jar explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.561,
+"t2": 8.685,
+"text": "Every month, the villagers drop their tax coins into the big jar at the town hall."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.925,
+"t2": 13.015,
+"text": "But one villager drops in a few extra coins every month. Just in case."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 13.255,
+"t2": 18.598,
+"text": "And then at the end of the year, the jar gives me a big pile of coins back! Best day ever. It's like a gift!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 18.838,
+"t2": 24.631,
+"text": "It's not a gift. It's his own coins. He lent them to the jar all year, and the jar paid him nothing for it."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 24.871,
+"t2": 31.234,
+"text": "The second villager pays exactly what he owes. No party at the end, but no extra coins stuck in the jar either."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 31.474,
+"t2": 37.878,
+"text": "The third villager does something smarter. She pays the right amount, and puts the extra coins in her own savings jar."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 38.118,
+"t2": 43.664,
+"text": "Same coins at the end of the year. Except mine were working for me, not sitting in the town hall."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 43.904,
+"t2": 49.816,
+"text": "Here's the twist. The big refund party feels amazing, but it's literally a party for getting your own money back."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 50.056,
+"t2": 57.926,
+"text": "In real life, a big refund means too much tax came out of your paychecks. You can adjust that, or save the extra yourself, every month."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 58.666,
+"t2": 63.56,
+"text": "Comment REFUND if you thought it was free money. And check out my channel, the link's in my bio!"
+}
+]
+}

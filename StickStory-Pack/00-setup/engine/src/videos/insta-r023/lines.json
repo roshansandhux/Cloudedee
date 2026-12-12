@@ -1,0 +1,82 @@
+{
+"duration": 63.69,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.6,
+"text": "Why do payday loans keep people broke? One village quick-coin lender explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.84,
+"t2": 8.694,
+"text": "On a rainy night, a booth opens in the alley. Quick coins. No questions."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.934,
+"t2": 14.32,
+"text": "Borrow a hundred coins tonight, pay back a hundred and fifteen in two weeks. Sounds small, right?"
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 14.56,
+"t2": 17.526,
+"text": "Fifteen coins? Easy. I'll just pay it back on payday."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 17.766,
+"t2": 22.941,
+"text": "But on payday, the rent is due too. So the lender smiles: just pay the fifteen, and roll it over."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 23.181,
+"t2": 30.201,
+"text": "Two weeks later, another fifteen. Then another. After ten weeks, he's paid seventy-five coins, and he still owes the whole hundred."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 30.441,
+"t2": 35.429,
+"text": "The third villager walks right past the booth. She has a little rainy-day jar for nights like this."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 35.669,
+"t2": 41.137,
+"text": "Small jar, boring jar. But it never charges me fifteen coins to borrow my own money."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 41.377,
+"t2": 45.89,
+"text": "Here's the twist. Fifteen coins every two weeks is almost four hundred percent a year."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 46.13,
+"t2": 54.146,
+"text": "In real life, payday loans often work exactly like this. Try a rainy-day fund, a credit union, or asking for a payment plan first."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 54.886,
+"t2": 60.649,
+"text": "Comment JAR if you're starting your rainy-day fund. And check out my channel, the link's in my bio!"
+}
+]
+}
