@@ -46,7 +46,7 @@ export const getTex = (t: AnyTex, col?: string): readonly [THREE.Texture, number
 
 type MatP = { t: AnyTex; col?: string; tint?: string; rough?: number; metal?: number; bump?: number; o?: number; e?: string; ei?: number };
 const TexMat: React.FC<MatP & { tex: THREE.Texture }> = ({ tex, tint = "#ffffff", rough = 0.85, metal = 0, bump = 0, o, e, ei = 0 }) =>
-  <meshStandardMaterial map={tex} color={tint} roughness={rough} metalness={metal} bumpMap={bump ? tex : undefined} bumpScale={bump} transparent={o !== undefined} opacity={o ?? 1}
+  <meshStandardMaterial key={o !== undefined ? "t" : "o"} map={tex} color={tint} roughness={rough} metalness={metal} bumpMap={bump ? tex : undefined} bumpScale={bump} transparent={o !== undefined} opacity={o ?? 1}
     emissive={e ?? "#000000"} emissiveIntensity={e ? ei : 0} />;
 
 /** world-aligned box given by extents, UVs from world coords (seamless between neighbours), clipped by the cut plane */
@@ -81,7 +81,7 @@ export const TB: React.FC<MatP & { s: V3; p?: V3; r?: V3; cast?: boolean }> = ({
 /** plain PBR box with opacity */
 export const PB: React.FC<{ s: V3; p?: V3; r?: V3; c: string; rough?: number; metal?: number; o?: number; e?: string; ei?: number; cast?: boolean }> = ({ s, p, r, c, rough = 0.6, metal = 0, o, e, ei = 0, cast = true }) =>
   <mesh position={p} rotation={r} castShadow={cast} receiveShadow><boxGeometry args={s} />
-    <meshStandardMaterial color={c} roughness={rough} metalness={metal} transparent={o !== undefined} opacity={o ?? 1} emissive={e ?? "#000000"} emissiveIntensity={e ? ei : 0} /></mesh>;
+    <meshStandardMaterial key={o !== undefined ? "t" : "o"} color={c} roughness={rough} metalness={metal} transparent={o !== undefined} opacity={o ?? 1} emissive={e ?? "#000000"} emissiveIntensity={e ? ei : 0} /></mesh>;
 
 /** textured pipe between two points (rings tile along the length) */
 export const TPipe: React.FC<{ a: V3; b: V3; r: number; t: AnyTex; e?: string; ei?: number }> = ({ a, b, r, t, e, ei }) => {
@@ -154,7 +154,7 @@ const Skin: React.FC<{ x0: number; x1: number; ops: Op[]; layer: keyof typeof LA
     for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / tile, uv.getY(i) / tile); uv.needsUpdate = true; return g; }, [x0, x1, ops, tile, z0, z1]);
   useEffect(() => () => geo.dispose(), [geo]);
   return <mesh geometry={geo} position={[0, 0, z0]} castShadow receiveShadow>
-    <meshStandardMaterial map={tex} bumpMap={layer === "siding" ? tex : undefined} bumpScale={0.6} roughness={layer === "wrap" ? 0.6 : 0.78} transparent={o !== undefined} opacity={o ?? 1} /></mesh>; };
+    <meshStandardMaterial key={o !== undefined ? "t" : "o"} map={tex} bumpMap={layer === "siding" ? tex : undefined} bumpScale={0.6} roughness={layer === "wrap" ? 0.6 : 0.78} transparent={o !== undefined} opacity={o ?? 1} /></mesh>; };
 const WHITE = "#f4f2ec";
 const Unit: React.FC<{ q: Op; lit: number; o?: number }> = ({ q, lit, o }) => { const t = 0.07, cx = q.x, b = q.door ? 0 : q.y0, cy = (b + q.y1) / 2, w = q.w, hh = q.y1 - b; const z = 0.075;
   const frame: [number, number, number, number][] = [[cx, q.y1 + t / 2, w + 2 * t, t], [cx - w / 2 - t / 2, cy, t, hh], [cx + w / 2 + t / 2, cy, t, hh], ...(q.door ? [] : [[cx, b - t / 2, w + 2 * t, t] as [number, number, number, number]])];
@@ -162,9 +162,9 @@ const Unit: React.FC<{ q: Op; lit: number; o?: number }> = ({ q, lit, o }) => { 
     {frame.map(([x, y, a, c], i) => <PB key={i} s={[a, c, 0.07]} p={[x, y, z - 0.01]} c={WHITE} rough={0.45} o={o} />)}
     {q.door ? <group><PB s={[w, hh, 0.05]} p={[cx, cy, 0.02]} c="#7a2a22" rough={0.45} o={o} />
       {[0.25, 0.75].map((k) => <PB key={k} s={[w * 0.7, hh * 0.32, 0.01]} p={[cx, b + hh * k, 0.05]} c="#6a231c" rough={0.5} o={o} />)}
-      <mesh position={[cx + w * 0.36, b + 1.0, 0.07]}><sphereGeometry args={[0.035, 16, 12]} /><meshStandardMaterial color="#d8b25a" metalness={1} roughness={0.25} transparent={o !== undefined} opacity={o ?? 1} /></mesh></group>
+      <mesh position={[cx + w * 0.36, b + 1.0, 0.07]}><sphereGeometry args={[0.035, 16, 12]} /><meshStandardMaterial key={o !== undefined ? "t" : "o"} color="#d8b25a" metalness={1} roughness={0.25} transparent={o !== undefined} opacity={o ?? 1} /></mesh></group>
       : <group><mesh position={[cx, cy, 0.0]}><boxGeometry args={[w, hh, 0.012]} />
-          <meshStandardMaterial color={lit > 0 ? "#ffd896" : "#9fb6c4"} emissive={lit > 0 ? "#ffb85a" : "#000000"} emissiveIntensity={lit * 1.2} metalness={0.1} roughness={0.04} envMapIntensity={1.6} transparent={o !== undefined} opacity={o ?? 1} /></mesh>
+          <meshStandardMaterial key={o !== undefined ? "t" : "o"} color={lit > 0 ? "#ffd896" : "#9fb6c4"} emissive={lit > 0 ? "#ffb85a" : "#000000"} emissiveIntensity={lit * 1.2} metalness={0.1} roughness={0.04} envMapIntensity={1.6} transparent={o !== undefined} opacity={o ?? 1} /></mesh>
         <PB s={[0.035, hh, 0.04]} p={[cx, cy, 0.02]} c={WHITE} o={o} /><PB s={[w, 0.035, 0.04]} p={[cx, cy, 0.02]} c={WHITE} o={o} /></group>}
   </group>; };
 
@@ -183,7 +183,7 @@ const Gable: React.FC<{ layer: keyof typeof LAY; col: string; o?: number }> = ({
   const geo = useMemo(() => { const g = new THREE.ExtrudeGeometry(gableShape(z1), { depth: z1 - z0, bevelEnabled: false }); const uv = g.getAttribute("uv") as THREE.BufferAttribute;
     for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / tile, uv.getY(i) / tile); uv.needsUpdate = true; return g; }, [z0, z1, tile]);
   useEffect(() => () => geo.dispose(), [geo]);
-  return <mesh geometry={geo} position={[0, 0, z0]} castShadow receiveShadow><meshStandardMaterial map={tex} bumpMap={layer === "siding" ? tex : undefined} bumpScale={0.6} roughness={0.78} transparent={o !== undefined} opacity={o ?? 1} /></mesh>; };
+  return <mesh geometry={geo} position={[0, 0, z0]} castShadow receiveShadow><meshStandardMaterial key={o !== undefined ? "t" : "o"} map={tex} bumpMap={layer === "siding" ? tex : undefined} bumpScale={0.6} roughness={0.78} transparent={o !== undefined} opacity={o ?? 1} /></mesh>; };
 
 // ---------- the house ----------
 export const RealHouse: React.FC<{ st: HS; sidingC?: string }> = ({ st, sidingC = "#9db0b8" }) => {
