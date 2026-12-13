@@ -1,0 +1,82 @@
+{
+"duration": 62.96,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.399,
+"text": "Why can signing for a friend's loan ruin you? One village loan scroll explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.639,
+"t2": 10.98,
+"text": "Tyler wants to borrow a hundred coins for a cart. But the lender says: I don't trust you. Get someone to sign with you."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 11.22,
+"t2": 15.147,
+"text": "Come on, buddy. It's just a signature. A formality. You'll never have to pay a thing."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 15.387,
+"t2": 20.008,
+"text": "The first villager signs. He doesn't borrow a single coin. He doesn't even ride the cart."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 20.247,
+"t2": 24.727,
+"text": "Three months later, Tyler stops paying. And guess whose door the lender knocks on next?"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 24.967,
+"t2": 30.576,
+"text": "The signer owes the whole loan, plus late fees. And the missed payments go into his own trust book too."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 30.816,
+"t2": 35.381,
+"text": "The second villager says no, and the friendship gets awkward for a week. Then it's fine."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 35.621,
+"t2": 41.36,
+"text": "I never sign. If a friend really needs help, I give what I can afford to lose, and call it a gift."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 41.6,
+"t2": 45.615,
+"text": "Here's the twist. Signing doesn't make you a helper. It makes you the backup borrower."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 45.855,
+"t2": 53.978,
+"text": "In real life, a co-signer can be on the hook for the full debt, the late fees, and the credit damage. Only sign if you could pay it all yourself."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 54.718,
+"t2": 59.921,
+"text": "Comment SIGN if someone ever asked you to co-sign. And check out my channel, the link's in my bio!"
+}
+]
+}

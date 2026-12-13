@@ -1,0 +1,82 @@
+{
+"duration": 67.88,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.615,
+"text": "Why do people keep paying for things that don't work? One leaky village boat explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.855,
+"t2": 9.728,
+"text": "Three villagers each buy an old fishing boat. And on day one, all three boats spring a leak."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.968,
+"t2": 15.249,
+"text": "The first villager pays five coins to patch it. Next week, another leak. Another five coins."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 15.489,
+"t2": 19.863,
+"text": "I've already put fifty coins into this boat. I can't quit now. That would waste the fifty!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 20.103,
+"t2": 25.718,
+"text": "So he pays again. And again. The boat still leaks. Every coin he adds makes it even harder to walk away."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 25.958,
+"t2": 31.485,
+"text": "The second villager gets so annoyed, he swears off boats forever, and never catches a single fish again."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 31.725,
+"t2": 37.288,
+"text": "The third villager asks one simple question. If I didn't own this boat already, would I buy it today?"
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 37.528,
+"t2": 43.369,
+"text": "The answer was no. So I sold it for wood, bought a small sturdy boat, and I've been fishing ever since."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 43.609,
+"t2": 49.624,
+"text": "Here's the twist. Those fifty coins were gone no matter what. The only coins he could still save were the next ones."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 49.864,
+"t2": 58.989,
+"text": "In real life, it's the gym you never use, the car that keeps breaking, the stock you won't sell until you're even. Decide on what happens next, not on what you already spent."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 59.729,
+"t2": 64.835,
+"text": "Comment BOAT if you've got a leaky boat of your own. And check out my channel, the link's in my bio!"
+}
+]
+}
