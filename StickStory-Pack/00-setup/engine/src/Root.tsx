@@ -1,3 +1,4 @@
+import {FilmFinnSheet} from './videos/cast/FilmFinnSheet';
 import {CastSheet} from './videos/cast/CastSheet';
 import React from "react";
 import { Composition } from "remotion";
@@ -112,6 +113,7 @@ export const Root: React.FC = () => <>
   <Composition id="Fin23Thumb2" component={F23T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin23Thumb3" component={F23T3} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="CastSheet" component={CastSheet} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="FilmFinnSheet" component={FilmFinnSheet} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin23LaterA" component={Fin23A} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(F23A_DUR * 30)} />
   <Composition id="Fin20Thumb1" component={F20T1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin20Thumb2" component={F20T2} width={1920} height={1080} fps={30} durationInFrames={1} />
