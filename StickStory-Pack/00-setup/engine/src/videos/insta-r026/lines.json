@@ -1,0 +1,82 @@
+{
+"duration": 75.03,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.768,
+"text": "Why can a four dollar coffee cost you thirty-nine dollars? One village bridge explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.008,
+"t2": 11.474,
+"text": "In this village, your coins live in a pouch at the bridge. Every time you cross to the market, the keeper takes what you spend."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.714,
+"t2": 15.896,
+"text": "One morning, Tyler's pouch has three coins. He buys a loaf of bread for four."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 16.136,
+"t2": 19.302,
+"text": "No problem! The keeper let me through anyway. What a nice guy!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 19.542,
+"t2": 27.335,
+"text": "Not so nice. The keeper covered the missing coin, then charged thirty-five coins for the favor. A four coin loaf now costs thirty-nine."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 27.575,
+"t2": 34.426,
+"text": "And Tyler crossed three more times that day. Thirty-five each time. One bad day, a hundred and forty coins in fees."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 34.666,
+"t2": 40.96,
+"text": "The second villager gets so scared of the bridge, he hides every coin under his bed, and stops going to the market at all."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 41.2,
+"t2": 47.733,
+"text": "I told the keeper: if my pouch is empty, just say no. And I wear a little bell that rings when I'm running low."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 47.973,
+"t2": 53.232,
+"text": "Here's the twist. Hearing no at the bridge costs nothing. Hearing yes cost Tyler way more than the bread."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 53.472,
+"t2": 66.575,
+"text": "In real life, that's an overdraft fee. Some banks still charge around thirty-five dollars, many have cut them, so check yours. In the US, you can turn off overdraft coverage for debit cards and ATMs, and set a low balance alert."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 67.315,
+"t2": 71.986,
+"text": "Comment ALERT if you're setting one up today. And check out my channel, the link's in my bio!"
+}
+]
+}
