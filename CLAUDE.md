@@ -380,6 +380,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Maths: $5/day ($150/mo) at 8%: start 20 → $791,181, start 30 → $344,082, gap $447,099; catch-up from 30 = $345/mo.
 - Thumbnails: night bedroom "LATER." towering shadow; "$447,000." shocked hero + coin; sunrise "TODAY." headband hero + snowball.
 
+### fin24 – "COMPARE. | The Instagram Life You Can't Afford (An Animated Short Film)" – two versions: A (3:00 short film) + B (10:24, Finn narrates)
+- Same film style as fin23 (bean hero, Patrick Hand, dark rooms, one-word chapter cards). Built in StickStory-Pack/00-setup/engine/src/videos/fin24-compare (FilmA.tsx = A, VideoB.tsx/scenesB.tsx/kitB.tsx = B). First video made under the "more premium" rule: Squash/spring on every move, motes, hearts, kinetic numbers, keyed cameras.
+- New villain **the Feed** (kit `Feed`: smug phone with an amber→pink→violet glow, screen face, floating likes counter; two-voice digital whisper am_onyx + af_nicole). It grows at 3 a.m., is scared when he flips the camera, and shrinks to pocket size and poofs on the bench. New friend **Jay** (bean, look 'friend' + blue `Beanie`, Kokoro am_puck): "Jay has a Feed too".
+- Story: scroll in bed → sneakers $180 → brunch receipts → $1,900 trip (4,000 likes) → car payment $489 → 3 a.m. $9,600 statement → twist (everyone in the building is awake, scrolling) → flip the camera → 5 moves (flip camera, mute buy-triggers, 48-hour rule, pay yourself first, be rich in private) → PAID OFF → $300/mo ≈ $1M → sunset bench "Enough is a number you choose."
+- Facts: LendingTree ~1 in 3 adults / 6 in 10 Gen Z feel pressure; Bankrate 2023 ~half impulse-bought from social media; Fed G.19 Q3 2026 ≈ 22.4%; $9,600 minimum-pay ≈ 296 mo / ≈ $26,444; $400/mo ≈ 33 mo / ≈ $12,852; $300/mo at 8%: 10y $54,884, 20y $176,706, 40y $1,047,302 ($144k in).
+- Music: film_musicbox (new, tools/make_music_film2.py). Thumbnails: split "THEM. / YOU.", magenta "WORTH IT?" giant Feed, sunset "ENOUGH.".
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.

@@ -1,0 +1,387 @@
+{
+"duration": 624.29,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -40,
+"loop": true
+},
+{
+"t": 0.2,
+"name": "whoosh",
+"gain": -20
+},
+{
+"t": 5.117,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 16.482,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 23.148,
+"name": "powerup",
+"gain": -18
+},
+{
+"t": 32.884,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 47.228,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 61.348,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 62.112,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 62.524,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 64.289,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 67.563,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 82.38,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 99.098,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 101.933,
+"name": "blip",
+"gain": -18
+},
+{
+"t": 121.974,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 126.97,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 136.554,
+"name": "click",
+"gain": -12
+},
+{
+"t": 137.154,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 144.456,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 151.564,
+"name": "womp",
+"gain": -18
+},
+{
+"t": 170.143,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 178.012,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 191.128,
+"name": "blip",
+"gain": -19
+},
+{
+"t": 192.436,
+"name": "blip",
+"gain": -19
+},
+{
+"t": 193.9,
+"name": "blip",
+"gain": -19
+},
+{
+"t": 195.678,
+"name": "blip",
+"gain": -19
+},
+{
+"t": 196.463,
+"name": "blip",
+"gain": -19
+},
+{
+"t": 212.111,
+"name": "whoosh",
+"gain": -20
+},
+{
+"t": 218.948,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 221.621,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 226.631,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 233.581,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 244.652,
+"name": "powerup",
+"gain": -20
+},
+{
+"t": 246.482,
+"name": "error",
+"gain": -18
+},
+{
+"t": 255.602,
+"name": "typekey",
+"gain": -16
+},
+{
+"t": 260.485,
+"name": "tick",
+"gain": -18
+},
+{
+"t": 269.388,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 273.843,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 280.626,
+"name": "error",
+"gain": -19
+},
+{
+"t": 282.287,
+"name": "error",
+"gain": -19
+},
+{
+"t": 285.658,
+"name": "error",
+"gain": -19
+},
+{
+"t": 286.502,
+"name": "whoosh",
+"gain": -20
+},
+{
+"t": 314.898,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 316.798,
+"name": "heartbeat",
+"gain": -16
+},
+{
+"t": 322.205,
+"name": "heartbeat",
+"gain": -16
+},
+{
+"t": 322.969,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 327.458,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 339.752,
+"name": "boom",
+"gain": -17
+},
+{
+"t": 354.018,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 366.887,
+"name": "womp",
+"gain": -18
+},
+{
+"t": 372.442,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 400.619,
+"name": "drone",
+"gain": -22
+},
+{
+"t": 415.567,
+"name": "crack",
+"gain": -18
+},
+{
+"t": 415.817,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 421.148,
+"name": "whoosh",
+"gain": -20
+},
+{
+"t": 436.197,
+"name": "swoosh_up",
+"gain": -16
+},
+{
+"t": 436.697,
+"name": "shadowin",
+"gain": -18
+},
+{
+"t": 443.263,
+"name": "boom",
+"gain": -14
+},
+{
+"t": 446.272,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 452.557,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 461.292,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 468.673,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 477.763,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 485.525,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 509.267,
+"name": "tick",
+"gain": -18
+},
+{
+"t": 514.972,
+"name": "slap",
+"gain": -12
+},
+{
+"t": 515.422,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 521.652,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 535.086,
+"name": "sparkle",
+"gain": -22
+},
+{
+"t": 548.714,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 574.218,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 578.498,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 591.837,
+"name": "shadowin",
+"gain": -22
+},
+{
+"t": 595.37,
+"name": "sparkle",
+"gain": -18
+},
+{
+"t": 617.926,
+"name": "pop",
+"gain": -14
+}
+],
+"ticks": []
+}

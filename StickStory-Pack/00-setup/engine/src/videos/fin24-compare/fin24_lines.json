@@ -1,0 +1,670 @@
+{
+"duration": 624.29,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 2.606,
+"text": "This photo got four thousand likes."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.206,
+"t2": 8.792,
+"text": "It took three seconds to take. It cost nineteen hundred dollars. And three years later, he is still paying for it."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 9.392,
+"t2": 16.032,
+"text": "This is not a story about a bad guy. It's a story about a normal guy. With a phone. And a voice inside that phone."
+},
+{
+"id": "s01",
+"who": "feed",
+"t": 16.632,
+"t2": 19.14,
+"text": "Look at them. They have more."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 19.741,
+"t2": 26.508,
+"text": "By the end of this story, that little voice will try to take more than one million dollars from him. And the scary part? He'll say thank you."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 27.108,
+"t2": 31.484,
+"text": "So how does a phone talk a normal person out of a million dollars? Let's find out."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 35.084,
+"t2": 42.163,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. It's a story. About you, maybe."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 42.763,
+"t2": 46.028,
+"text": "And about the thing that lives in your pocket. We call it the Feed."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 49.428,
+"t2": 54.638,
+"text": "Meet our hero. Twenty four. First real job. A small apartment. A good life, honestly."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 55.238,
+"t2": 60.63,
+"text": "Every night he does the same thing. Lies in bed. Opens the phone. And watches other people live."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 61.23,
+"t2": 67.113,
+"text": "A beach. A new car. A party he wasn't invited to. A friend holding keys to an apartment with a view."
+},
+{
+"id": "s02",
+"who": "feed",
+"t": 67.713,
+"t2": 70.962,
+"text": "Look at that view. What's your view? A wall?"
+},
+{
+"id": "y01",
+"who": "you",
+"t": 71.562,
+"t2": 73.963,
+"text": "I'm doing fine... right? I mean, I'm doing fine."
+},
+{
+"id": "f10b",
+"who": "finn",
+"t": 74.563,
+"t2": 81.93,
+"text": "Notice something? Nobody in the Feed is doing laundry. Nobody is eating cereal for dinner. Nobody's car is making that weird noise."
+},
+{
+"id": "s03",
+"who": "feed",
+"t": 82.53,
+"t2": 87.827,
+"text": "Fine? Everyone else is doing amazing. You're behind."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 88.427,
+"t2": 94.129,
+"text": "Here's what the Feed never tells you. You are comparing your whole messy life to everyone else's best three seconds."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 94.729,
+"t2": 99.45,
+"text": "Your behind the scenes. Against their highlight reel. Of course you lose. That game is rigged."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 100.05,
+"t2": 109.463,
+"text": "And it works on a lot of people. In one survey, about one in three American adults said they feel pressure to spend money to keep up with others. For Gen Z, it was about six in ten."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 110.063,
+"t2": 116.014,
+"text": "And almost half of social media users say they've bought something on impulse, just because they saw it in their feed."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 116.614,
+"t2": 120.774,
+"text": "So, what happens when a normal guy tries to win a rigged game? Let's watch."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 124.174,
+"t2": 126.52,
+"text": "It starts small. It always starts small."
+},
+{
+"id": "s04",
+"who": "feed",
+"t": 127.12,
+"t2": 134.206,
+"text": "Those sneakers. Everyone has them. Treat yourself. You work hard."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 134.806,
+"t2": 140.949,
+"text": "A hundred and eighty dollars. He taps buy. And for one beautiful second, his brain lights up like a pinball machine."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 141.549,
+"t2": 144.006,
+"text": "He takes the photo. Posts it. And waits."
+},
+{
+"id": "s05",
+"who": "feed",
+"t": 144.606,
+"t2": 150.964,
+"text": "Three likes? Only three? Wow. Maybe it's the shoes. Maybe it's you."
+},
+{
+"id": "f18b",
+"who": "finn",
+"t": 151.564,
+"t2": 156.924,
+"text": "One like. Two. Three. Then nothing. He refreshes. Still three. He refreshes again, like that's going to help."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 157.524,
+"t2": 164.215,
+"text": "And here's the trap. The good feeling from buying lasts about a day. The bad feeling from comparing comes right back. So you buy again."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 164.815,
+"t2": 168.943,
+"text": "It's like eating chips to fix being hungry. It works. For about four minutes."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 172.343,
+"t2": 177.562,
+"text": "Next, brunch. A tall stack of pancakes, perfectly lit, on a plate the size of a car tire."
+},
+{
+"id": "s06",
+"who": "feed",
+"t": 178.162,
+"t2": 184.34,
+"text": "Don't eat it yet. Post it first. Stand on the chair. Higher."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 184.94,
+"t2": 190.528,
+"text": "He stands on a chair in a restaurant for the right angle. The pancakes go cold. The photo looks warm."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 191.128,
+"t2": 198.398,
+"text": "Sixty four dollars. Then fifty eight next week. Then seventy one. A brunch here, a new shirt there, a delivery when he's too tired to cook."
+},
+{
+"id": "f23b",
+"who": "finn",
+"t": 198.998,
+"t2": 205.345,
+"text": "None of it feels big. That's the trick. Nobody goes broke on one pancake. You go broke on a thousand small yeses."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 205.945,
+"t2": 211.511,
+"text": "Now, I want to be very clear. Pancakes are not the problem. I love pancakes. Pancakes are innocent."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 212.111,
+"t2": 216.468,
+"text": "The problem is spending money to win a game against people who aren't even playing with you."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 217.068,
+"t2": 225.431,
+"text": "Add it all up and he's spending about ten extra dollars a day just keeping up. That's about three hundred dollars a month. Remember that number. It comes back. Big time."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 228.831,
+"t2": 233.131,
+"text": "Then his friend Jay posts a trip. Blue water. Sunset. Four thousand likes."
+},
+{
+"id": "s07",
+"who": "feed",
+"t": 233.731,
+"t2": 239.984,
+"text": "Everyone's going. Everyone. Do you want to be the one who stayed home?"
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 240.584,
+"t2": 246.889,
+"text": "So he books the trip. Nineteen hundred dollars. On the credit card. Because the card says yes when the bank account says no."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 247.489,
+"t2": 252.147,
+"text": "And the photo is perfect. Sunglasses. Sunset. Caption: living my best life."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 252.747,
+"t2": 259.885,
+"text": "But if you pull the camera back, really far back, you see the other half of the picture. The receipt. It's very long. And it doesn't fit in the frame."
+},
+{
+"id": "f30b",
+"who": "finn",
+"t": 260.485,
+"t2": 268.188,
+"text": "And the card doesn't care about the sunset. It only cares about one thing. The balance. And the balance grows every single month, even while he's asleep."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 271.588,
+"t2": 273.393,
+"text": "And then, the big one. The car."
+},
+{
+"id": "s08",
+"who": "feed",
+"t": 273.993,
+"t2": 279.195,
+"text": "Red. Shiny. Lease it. Now they'll finally respect you."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 279.795,
+"t2": 285.902,
+"text": "Four hundred and eighty nine dollars a month, plus insurance. Parked in front of a building where he can barely pay the rent."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 286.502,
+"t2": 294.544,
+"text": "There's a name for this. Lifestyle creep. Your life slowly gets more expensive, not because you need more, but because the Feed keeps moving the finish line."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 295.144,
+"t2": 302.47,
+"text": "And the finish line never stops moving. There is always a bigger house in the Feed. There's always a better beach. You can't win a race with no end."
+},
+{
+"id": "f34b",
+"who": "finn",
+"t": 303.07,
+"t2": 310.586,
+"text": "Quick question. Who is he actually trying to impress? People he scrolls past for half a second. People who, honestly, are busy scrolling past him."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 311.186,
+"t2": 313.698,
+"text": "It's fine. I'll pay it off next month. Probably."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 317.098,
+"t2": 321.605,
+"text": "Three years later. Three a.m. He can't sleep. And on the blanket, there's an envelope."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 322.205,
+"t2": 327.008,
+"text": "Card balance: nine thousand six hundred dollars. Minimum payment: two hundred and forty."
+},
+{
+"id": "s09",
+"who": "feed",
+"t": 327.608,
+"t2": 333.537,
+"text": "Keep up. Pay the minimum. And whatever you do, don't let them see."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 334.137,
+"t2": 341.044,
+"text": "So let's do the math the Feed doesn't want you to see. The average credit card interest rate right now is around twenty two percent a year."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 341.644,
+"t2": 350.237,
+"text": "On nine thousand six hundred dollars, that's about a hundred and eighty dollars a month. Just in interest. For a trip that's already over and shoes that already have mud on them."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 350.837,
+"t2": 358.512,
+"text": "And if he only ever pays the minimum? It would take him almost twenty five years to pay it off. And he'd pay about twenty six thousand dollars in total."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 359.112,
+"t2": 366.287,
+"text": "Twenty six thousand dollars. For about nine thousand dollars of stuff. That trip photo might be the most expensive photo he'll ever take."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 366.887,
+"t2": 371.242,
+"text": "The likes lasted a day. The payments last years. And that's not even the scariest part."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 374.642,
+"t2": 380.765,
+"text": "Because that same night, three a.m., Jay is awake too. Jay. The guy with the beach. The guy with four thousand likes."
+},
+{
+"id": "j01",
+"who": "jay",
+"t": 381.365,
+"t2": 387.063,
+"text": "Dude, I have to tell you something. That trip? I put the whole thing on two credit cards. I'm still paying for it."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 387.663,
+"t2": 388.774,
+"text": "Wait. You too?"
+},
+{
+"id": "j02",
+"who": "jay",
+"t": 389.374,
+"t2": 393.507,
+"text": "Every time I saw your sneakers, I bought more stuff. I thought you were doing great."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 394.107,
+"t2": 400.019,
+"text": "And there it is. The twist. Jay has a Feed too. It whispers the exact same words. You're behind. They have more."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 400.619,
+"t2": 407.802,
+"text": "Behind every perfect post, there's someone lying awake, comparing too. Look at all those windows. Every one of them thinks everyone else is winning."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 408.402,
+"t2": 415.367,
+"text": "Nobody posts their card statement. Nobody posts the three a.m. part. So everybody thinks they're the only one losing."
+},
+{
+"id": "s10",
+"who": "feed",
+"t": 415.967,
+"t2": 420.548,
+"text": "Don't listen to him. Look at them. Look at them!"
+},
+{
+"id": "f45b",
+"who": "finn",
+"t": 421.148,
+"t2": 429.509,
+"text": "Think about it. He was trying to keep up with Jay. Jay was trying to keep up with him. Two guys, running in circles, chasing each other's photos, both falling behind."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 431.509,
+"t2": 434.723,
+"text": "So our hero does the bravest thing you can do with a phone."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 435.323,
+"t2": 436.668,
+"text": "He flips the camera."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 437.268,
+"t2": 442.663,
+"text": "And for the first time in three years, he compares himself to only one person. Himself. Last year."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 443.263,
+"t2": 445.072,
+"text": "Okay. Day one. Let's fix this."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 448.472,
+"t2": 451.957,
+"text": "Here's what he did. Five moves. Simple. Not easy. But simple."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 452.557,
+"t2": 460.692,
+"text": "Move one. Flip the camera. The only fair comparison is you versus last year you. Less debt than last year? You're winning. Even if nobody likes the post."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 461.292,
+"t2": 468.073,
+"text": "Move two. Mute the accounts that make you want to buy things. You don't have to hate them. You just don't have to watch them every night in bed."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 468.673,
+"t2": 477.163,
+"text": "Move three. The forty eight hour rule. See something you want? Wait two days. If you still want it, and you can pay cash, go for it. Most of the time, the want just... leaves."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 477.763,
+"t2": 484.925,
+"text": "Move four. Pay yourself first. Set up an automatic transfer on payday, before the Feed gets a vote. You can't spend what you never see."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 485.525,
+"t2": 491.762,
+"text": "Move five. Be rich in private. Spend big on the things you actually love, and cut the things you only buy to post."
+},
+{
+"id": "f54b",
+"who": "finn",
+"t": 492.362,
+"t2": 499.563,
+"text": "Want the expensive coffee every day because it makes you happy? Great. Keep it. Just stop buying stuff whose main job is getting likes."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 500.163,
+"t2": 508.667,
+"text": "So he returns the sneakers he never wore. Gives back the car. Takes the bus. Makes pancakes at home for about four dollars. And honestly? They taste better warm."
+},
+{
+"id": "f56",
+"who": "finn",
+"t": 509.267,
+"t2": 514.972,
+"text": "He pays four hundred dollars a month at the card instead of the minimum. And in under three years, it's gone. Zero."
+},
+{
+"id": "s11",
+"who": "feed",
+"t": 515.572,
+"t2": 520.452,
+"text": "Wait. Where are you going? Look at them! Look at them..."
+},
+{
+"id": "f57",
+"who": "finn",
+"t": 523.852,
+"t2": 529.218,
+"text": "And remember that three hundred dollars a month he was spending to keep up? Here's where it comes back. Big time."
+},
+{
+"id": "f58",
+"who": "finn",
+"t": 529.818,
+"t2": 538.598,
+"text": "If he invests that same three hundred dollars a month instead, and the market grows around eight percent a year on average, which is not guaranteed, here is what happens."
+},
+{
+"id": "f59",
+"who": "finn",
+"t": 539.198,
+"t2": 545.576,
+"text": "After ten years, about fifty five thousand dollars. After twenty years, about a hundred and seventy seven thousand."
+},
+{
+"id": "f60",
+"who": "finn",
+"t": 546.176,
+"t2": 551.685,
+"text": "And from age twenty five to sixty five, that's forty years, it grows to more than one million dollars."
+},
+{
+"id": "f61",
+"who": "finn",
+"t": 552.285,
+"t2": 560.461,
+"text": "He only put in a hundred and forty four thousand. The rest is compound growth. Money making money while he sleeps. Way better than lying awake at three a.m."
+},
+{
+"id": "f61b",
+"who": "finn",
+"t": 561.061,
+"t2": 569.569,
+"text": "Ten dollars a day sounds like nothing. But in his twenties, those ten dollars are like little seeds. Plant them, and they grow into a whole forest by the time he's old."
+},
+{
+"id": "f62",
+"who": "finn",
+"t": 570.169,
+"t2": 577.298,
+"text": "So the Instagram life doesn't cost ten dollars a day. It costs about a million dollars. Slowly. Politely. One post at a time."
+},
+{
+"id": "f63",
+"who": "finn",
+"t": 580.698,
+"t2": 585.989,
+"text": "One year later. Sunset. A park bench. Our hero and Jay. No phones out. Just laughing."
+},
+{
+"id": "f64",
+"who": "finn",
+"t": 586.589,
+"t2": 591.387,
+"text": "The Feed is still there. It always will be. But now it's tiny. About the size of a pocket."
+},
+{
+"id": "s12",
+"who": "feed",
+"t": 591.987,
+"t2": 593.613,
+"text": "Psst. They have more..."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 594.213,
+"t2": 595.17,
+"text": "Good for them."
+},
+{
+"id": "f65",
+"who": "finn",
+"t": 595.77,
+"t2": 600.719,
+"text": "Maybe they do have more. But he has enough. And enough is a number you get to choose. Not the Feed."
+},
+{
+"id": "f66",
+"who": "finn",
+"t": 602.719,
+"t2": 609.236,
+"text": "So next time you're lying in bed, scrolling, and that little voice says you're behind, remember. Their highlight reel. Your real life."
+},
+{
+"id": "f66b",
+"who": "finn",
+"t": 609.836,
+"t2": 615.804,
+"text": "And if you ever want to compare with someone, compare with yourself last year. That's the only race where you can always win."
+},
+{
+"id": "f67",
+"who": "finn",
+"t": 616.404,
+"t2": 622.492,
+"text": "Flip the camera. If this story helped, subscribe to Finnomics. And go eat some warm pancakes. See you next time."
+}
+]
+}
