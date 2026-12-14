@@ -373,6 +373,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Looks: Finn forest-green varsity jacket + cream tee; Tyler burnt orange; Ruth periwinkle. Locations: night green hook stage, green studio, mint coin room, brown desk office, sunny porch, clinic, red % room, sea with ship, park with trees, ledger room, purple game-show stage (buzzers), corkboard room, chalkboard recap, sunset columns.
 - Thumbnails: dark emerald "WHO TOOK IT?" (5 hands tearing a dollar), yellow "YOUR $1 RECEIPT" itemised receipt, comic halftone "14¢ FOR NOTHING?" INTEREST shredder. Music: curious_explainer.
 
+### fin23 – "LATER. | The Word That Costs You $447,000 (An Animated Short Film)" – two versions: A (2:59 short film) + B (10:02, Finn narrates)
+- NEW film style (owner asked to copy the minimalist "animated short film" look of a self-improvement channel, on a finance topic): flat dark side-view rooms, white **bean hero** with stick limbs (kit `Egg`), the villain is his shadow **"Later"** (black copy with magenta glow + grin, kit `Later`), green Finnomics headband when he changes, Patrick Hand font (Latin subset embedded in fontdata.ts), AGE/INVESTED counter top-left, "DAY 1"-style "MONTH 1." comeback, title card at the END. Built in StickStory-Pack/00-setup/engine/src/videos/fin23-later (FilmA.tsx = A, Video.tsx/scenes.tsx = B).
+- A: voice-over remake on owner request – quiet narrator (am_echo pitched +22%, echo) + shadow horror whisper (am_onyx pitched down, layered breath, reverb); new film SFX (tools/make_sfx_film.py: heartbeat, alarm, buzz, step, rain, drone, crack, slap, subhit, typekey, breath, shadowin); screen shake on hits, heartbeat vignette, dust, rain, shadow dissolves into particles. Music: film_piano (tools/make_music_film.py).
+- Maths: $5/day ($150/mo) at 8%: start 20 → $791,181, start 30 → $344,082, gap $447,099; catch-up from 30 = $345/mo.
+- Thumbnails: night bedroom "LATER." towering shadow; "$447,000." shocked hero + coin; sunrise "TODAY." headband hero + snowball.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
