@@ -1,0 +1,747 @@
+{
+"duration": 601.49,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 3.855,
+"text": "This is you. Twenty years old. Your very first real paycheck."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.305,
+"t2": 7.226,
+"text": "And this... is the most expensive word you will ever hear."
+},
+{
+"id": "l01",
+"who": "later",
+"t": 7.676,
+"t2": 8.251,
+"text": "Later."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.701,
+"t2": 13.962,
+"text": "It doesn't sound expensive. It sounds kind. It sounds like a warm blanket on a cold morning."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 14.412,
+"t2": 20.392,
+"text": "But by the end of this story, that one little word is going to cost you four hundred and forty seven thousand dollars."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 20.842,
+"t2": 25.658,
+"text": "Not in one day. Not in one bad decision. Quietly. Politely. A little bit at a time."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 26.108,
+"t2": 30.046,
+"text": "So, how does a word steal almost half a million dollars? Let me show you."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 33.496,
+"t2": 39.564,
+"text": "Hi. I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. It's a story."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 40.014,
+"t2": 43.325,
+"text": "A story about you. And the thing that lives under your blanket."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 45.975,
+"t2": 49.864,
+"text": "Age twenty. The paycheck lands. It's not huge. But it's yours."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 50.314,
+"t2": 54.113,
+"text": "And for one second, a very small, very smart thought walks into your head."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 54.563,
+"t2": 58.681,
+"text": "What if I saved five dollars a day? Just five. And put it somewhere it can grow."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 59.131,
+"t2": 64.49,
+"text": "Five dollars a day. That's about one hundred and fifty dollars a month. One fancy coffee and a muffin."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 64.94,
+"t2": 67.429,
+"text": "And right then, something moves under the blanket."
+},
+{
+"id": "l02",
+"who": "later",
+"t": 67.879,
+"t2": 71.466,
+"text": "Shhh. You're twenty. You have so much time. Start later."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 71.916,
+"t2": 76.713,
+"text": "And here is the scary part. It's not wrong. You do have time. That's exactly why it works."
+},
+{
+"id": "l03",
+"who": "later",
+"t": 77.163,
+"t2": 81.971,
+"text": "You worked hard. You deserve the shoes. Money is for living. Saving is for old people."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 82.421,
+"t2": 84.683,
+"text": "Yeah... yeah. Next month. I'll start next month."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 85.133,
+"t2": 87.975,
+"text": "Next month. The two most comfortable words in the world."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 88.425,
+"t2": 93.824,
+"text": "Now, this story is not about coffee. Buy the coffee. Enjoy the coffee. This story is about the word."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 94.274,
+"t2": 99.691,
+"text": "Because 'later' never says no. It just says not yet. Over and over. Until not yet becomes never."
+},
+{
+"id": "f16b",
+"who": "finn",
+"t": 100.141,
+"t2": 105.641,
+"text": "The blanket doesn't win with one big lie. It wins with a thousand tiny, reasonable ones."
+},
+{
+"id": "f16c",
+"who": "finn",
+"t": 108.291,
+"t2": 116.041,
+"text": "Age twenty two. Your friends post vacations. New cars. Big nights out. Your phone is a window into everyone else's best day."
+},
+{
+"id": "l03b",
+"who": "later",
+"t": 116.491,
+"t2": 121.741,
+"text": "See? Everyone is living. You're the only one thinking about money. That's so boring."
+},
+{
+"id": "f16d",
+"who": "finn",
+"t": 122.191,
+"t2": 129.441,
+"text": "Here's what the phone doesn't show you. The card statements. The payment plans. The later hiding behind every photo."
+},
+{
+"id": "y02b",
+"who": "you",
+"t": 129.891,
+"t2": 132.016,
+"text": "Maybe they know something I don't."
+},
+{
+"id": "f16e",
+"who": "finn",
+"t": 132.466,
+"t2": 137.903,
+"text": "Maybe. Or maybe they have a blanket too. Most people do. They just never post about it."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 140.553,
+"t2": 144.647,
+"text": "Age twenty five. You got a raise. A real one. You're doing better than ever."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 145.097,
+"t2": 146.53,
+"text": "And so is the blanket."
+},
+{
+"id": "l04",
+"who": "later",
+"t": 146.98,
+"t2": 153.213,
+"text": "Look at you! Bigger paycheck, bigger life. New phone. Nicer apartment. You can start saving when you earn more."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 153.663,
+"t2": 155.217,
+"text": "But... I do earn more now."
+},
+{
+"id": "l05",
+"who": "later",
+"t": 155.667,
+"t2": 157.802,
+"text": "Then you deserve more. Obviously."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 158.252,
+"t2": 163.951,
+"text": "This one has a name. Lifestyle creep. Your income grows, and your spending quietly follows it up the stairs."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 164.401,
+"t2": 168.23,
+"text": "Every raise gets eaten before it even gets a chance to sit down."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 168.68,
+"t2": 174.038,
+"text": "Notifications buzz all night. Sale. Free shipping. Only three left. Buy now, pay later."
+},
+{
+"id": "l06",
+"who": "later",
+"t": 174.488,
+"t2": 177.936,
+"text": "Oh, I love that last one. Pay later. They named it after me."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 178.386,
+"t2": 184.905,
+"text": "And every single time, the little thought comes back. Five dollars a day. And every single time, the blanket gets a bit heavier."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 187.555,
+"t2": 191.006,
+"text": "Age thirty. Five a.m. You can't sleep. You open the banking app."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 191.456,
+"t2": 195.962,
+"text": "Checking account. Savings account. Invested. Zero dollars. Zero cents."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 196.412,
+"t2": 198.481,
+"text": "Ten years. How did ten years go by?"
+},
+{
+"id": "f24b",
+"who": "finn",
+"t": 198.931,
+"t2": 206.619,
+"text": "Not because you were lazy. You worked every single day. You just never got around to the one thing that would work for you."
+},
+{
+"id": "l07",
+"who": "later",
+"t": 207.069,
+"t2": 211.552,
+"text": "Hey, don't be sad. Thirty is young. Start at forty. Forty is the new twenty."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 213.202,
+"t2": 216.674,
+"text": "And now let me show you someone. Someone who looks exactly like you."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 217.124,
+"t2": 221.67,
+"text": "This is the other you. Same job. Same paycheck. Same coffee. One difference."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 222.12,
+"t2": 225.877,
+"text": "When the blanket said later, this version said one word back. Today."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 226.327,
+"t2": 231.909,
+"text": "Five dollars a day, every day, since age twenty. Into a boring, simple index fund. Automatically."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 232.359,
+"t2": 238.361,
+"text": "Ten years later, the other you put in eighteen thousand dollars. And today it's worth about twenty seven thousand."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 238.811,
+"t2": 241.37,
+"text": "Okay. That's nice. But it's not life changing."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 241.82,
+"t2": 245.168,
+"text": "You're right. Not yet. Because the magic hasn't even started."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 247.818,
+"t2": 255.563,
+"text": "Let's fast forward. Both of you invest the same five dollars a day until you're sixty five. Same fund. Let's say eight percent a year on average."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 256.013,
+"t2": 263.57,
+"text": "That's a careful guess. The stock market has averaged more than that over the last hundred years, but some years crash hard. Nothing is guaranteed."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 264.02,
+"t2": 270.93,
+"text": "You, starting at thirty, put in sixty three thousand dollars. At sixty five you have about three hundred and forty four thousand."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 271.38,
+"t2": 274.656,
+"text": "Not bad at all. Seriously. Starting at thirty is great."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 275.106,
+"t2": 282.331,
+"text": "The other you put in eighty one thousand. Only eighteen thousand more. And ends up with... seven hundred and ninety one thousand dollars."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 282.781,
+"t2": 288.031,
+"text": "Wait. Eighteen thousand more turned into four hundred and forty seven thousand more?"
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 288.481,
+"t2": 295.731,
+"text": "Yep. Those first ten years, the ones the blanket told you to skip, became the most valuable years of the whole plan."
+},
+{
+"id": "l08",
+"who": "later",
+"t": 296.181,
+"t2": 298.556,
+"text": "Okay, that number is... a little rude."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 299.006,
+"t2": 307.006,
+"text": "This is compound growth. Your money earns money. Then that money earns money too. Like a snowball rolling down a very long hill."
+},
+{
+"id": "f37b",
+"who": "finn",
+"t": 307.456,
+"t2": 315.331,
+"text": "In the first years, the snowball is tiny. You push it, and it barely moves. It's boring. That's exactly when most people quit."
+},
+{
+"id": "f37c",
+"who": "finn",
+"t": 315.781,
+"t2": 326.031,
+"text": "But then it starts picking up snow on its own. One day, the snowball grows more in a year than you put in. That's when your money starts working harder than you do."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 326.481,
+"t2": 333.769,
+"text": "At eight percent, money roughly doubles every nine years. So a dollar you invest at twenty can double five times before you retire."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 334.219,
+"t2": 341.279,
+"text": "A dollar you invest at thirty only gets about four doubles. One missing double at the end. And the last double is the biggest one."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 341.729,
+"t2": 347.121,
+"text": "That's the real price of later. You don't lose the money you didn't save. You lose the time it would have grown."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 347.571,
+"t2": 356.559,
+"text": "And if you wanted to catch up starting at thirty, you'd need about three hundred and forty five dollars a month instead of one fifty. More than double. Every month. For thirty five years."
+},
+{
+"id": "l09",
+"who": "later",
+"t": 357.009,
+"t2": 359.422,
+"text": "See? Too hard now. Might as well give up."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 359.872,
+"t2": 364.492,
+"text": "And that's the blanket's final trick. First it says you're too young. Then it says it's too late."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 367.142,
+"t2": 369.926,
+"text": "Because let's say you listen. Again. Age forty."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 370.376,
+"t2": 376.099,
+"text": "Start at forty with five dollars a day, and you'd have about one hundred and forty three thousand at sixty five."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 376.549,
+"t2": 381.778,
+"text": "Still real money. Still worth it. But every ten years you wait, the blanket takes more than half of what's left."
+},
+{
+"id": "f45b",
+"who": "finn",
+"t": 382.228,
+"t2": 390.978,
+"text": "And the you who starts at forty is not a failure. One hundred and forty three thousand is a lot more than zero. The only real loss is never."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 391.428,
+"t2": 393.606,
+"text": "So the best time to start was at twenty."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 394.056,
+"t2": 401.045,
+"text": "Yes. And the second best time is today. Not because today is magic. Because today is the only day you can actually do anything with."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 403.695,
+"t2": 408.653,
+"text": "So how do you fight a monster made of comfort? You can't punch a blanket. Trust me. I've tried."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 409.103,
+"t2": 416.688,
+"text": "Move one. Make it automatic. Set your money to move on payday, before you even see it. The blanket can't talk you out of something that already happened."
+},
+{
+"id": "f48b",
+"who": "finn",
+"t": 417.138,
+"t2": 426.2,
+"text": "Most banks and apps let you set this up in a few minutes. Payday arrives, a slice moves to investing, and the rest is yours to spend. Guilt free."
+},
+{
+"id": "l10",
+"who": "later",
+"t": 426.65,
+"t2": 428.981,
+"text": "Wait, it just... left? Without asking me?"
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 429.431,
+"t2": 438.84,
+"text": "Move two. Start tiny. If five a day is too much, do one. One dollar a day from age twenty grows to about one hundred and fifty eight thousand. Tiny beats later. Every time."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 439.29,
+"t2": 448.05,
+"text": "Move three. Keep it boring. A simple, low-cost index fund that owns a little bit of everything. No hot tips. No guessing. Boring is how slow money gets big."
+},
+{
+"id": "f50b",
+"who": "finn",
+"t": 448.5,
+"t2": 453.688,
+"text": "You don't need to find the needle in the haystack. You just buy the whole haystack."
+},
+{
+"id": "l11",
+"who": "later",
+"t": 454.138,
+"t2": 458.082,
+"text": "Boring? Ugh. Let's at least pick a cool stock your friend saw on the internet."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 458.532,
+"t2": 465.035,
+"text": "Move four. Raise your saving when your pay goes up. Next raise, give a slice to future you before the lifestyle creep grabs it."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 465.485,
+"t2": 471.04,
+"text": "Move five. Have a little emergency fund, so one flat tire doesn't send you running back to a credit card."
+},
+{
+"id": "f52b",
+"who": "finn",
+"t": 471.49,
+"t2": 477.802,
+"text": "Three to six months of basic costs is the usual goal. But even five hundred dollars is a great start."
+},
+{
+"id": "l12",
+"who": "later",
+"t": 478.252,
+"t2": 482.136,
+"text": "Credit card? Now you're speaking my language. Swipe now. Think later."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 482.586,
+"t2": 488.901,
+"text": "And move six. The most important one. When you hear the word later, answer with today. Even if today is just one dollar."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 489.351,
+"t2": 495.12,
+"text": "Every time you do it, the blanket gets a little smaller. It never fully disappears. But it stops being the boss."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 497.77,
+"t2": 502.396,
+"text": "So let's go back. Age twenty. First paycheck. Five a.m. The alarm rings."
+},
+{
+"id": "f56",
+"who": "finn",
+"t": 502.846,
+"t2": 508.325,
+"text": "The blanket is warm. The bed is soft. And a quiet voice whispers the same word it always whispers."
+},
+{
+"id": "l13",
+"who": "later",
+"t": 508.775,
+"t2": 510.644,
+"text": "Later. Stay. Just one more month."
+},
+{
+"id": "y08",
+"who": "you",
+"t": 511.094,
+"t2": 511.61,
+"text": "No."
+},
+{
+"id": "f57",
+"who": "finn",
+"t": 512.06,
+"t2": 517.657,
+"text": "You sit up. You open the app. You set up one automatic transfer. Five dollars a day. It takes four minutes."
+},
+{
+"id": "f58",
+"who": "finn",
+"t": 518.107,
+"t2": 523.361,
+"text": "That's it. No movie music. No fireworks. Nobody claps. It feels like nothing happened."
+},
+{
+"id": "f59",
+"who": "finn",
+"t": 523.811,
+"t2": 528.496,
+"text": "But something did. You just picked up a snowball and put it on top of a forty five year hill."
+},
+{
+"id": "f58b",
+"who": "finn",
+"t": 528.946,
+"t2": 537.946,
+"text": "Tomorrow, the voice comes back. And the next day. Some days you'll listen. That's okay. The transfer keeps going anyway. That's the whole trick."
+},
+{
+"id": "f59b",
+"who": "finn",
+"t": 539.796,
+"t2": 547.046,
+"text": "Age sixty five. Somewhere far in the future, an older you sits on a porch at sunrise. Coffee in hand. The fancy one."
+},
+{
+"id": "y10",
+"who": "you",
+"t": 547.496,
+"t2": 548.246,
+"text": "Thanks, kid."
+},
+{
+"id": "f59c",
+"who": "finn",
+"t": 548.696,
+"t2": 553.384,
+"text": "Not a million things done right. One thing done early. And then left alone."
+},
+{
+"id": "l14",
+"who": "later",
+"t": 553.834,
+"t2": 558.205,
+"text": "Fine. I'll be here. I'm always here. Next time you get a raise, I'll be waiting."
+},
+{
+"id": "y09",
+"who": "you",
+"t": 558.655,
+"t2": 560.566,
+"text": "I know. And I'll say the same thing."
+},
+{
+"id": "f60",
+"who": "finn",
+"t": 561.016,
+"t2": 561.678,
+"text": "Today."
+},
+{
+"id": "f61",
+"who": "finn",
+"t": 564.328,
+"t2": 569.458,
+"text": "Later isn't a time. It's a place. A soft, comfy place where good plans go to fall asleep."
+},
+{
+"id": "f62",
+"who": "finn",
+"t": 569.908,
+"t2": 576.021,
+"text": "And the crazy thing is, the person who wins this story isn't smarter, or richer, or luckier. They just started sooner."
+},
+{
+"id": "f63",
+"who": "finn",
+"t": 576.471,
+"t2": 583.361,
+"text": "Even my piggy bank moth started. One crumb a day. Right now he has fourteen crumbs. He says it's a compounding situation."
+},
+{
+"id": "f64",
+"who": "finn",
+"t": 583.811,
+"t2": 589.913,
+"text": "If you're twenty, start today. If you're thirty, start today. If you're fourteen, like me, tell an adult about the blanket."
+},
+{
+"id": "f65",
+"who": "finn",
+"t": 590.363,
+"t2": 594.443,
+"text": "And if this story made you think of someone, send it to them. The blanket hates that."
+},
+{
+"id": "f66",
+"who": "finn",
+"t": 594.893,
+"t2": 599.84,
+"text": "I'm Finn. This is Finnomics. Subscribe if you want more money stories. Not later. Today."
+}
+]
+}
