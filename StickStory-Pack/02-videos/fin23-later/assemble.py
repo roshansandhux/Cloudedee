@@ -2,7 +2,7 @@
 import json, sys, os, numpy as np, soundfile as sf
 from script import L
 E = '/home/user/Cloudedee/StickStory-Pack/00-setup/engine'; OUTD = f'{E}/src/videos/fin23-later'; PUB = f'{E}/public/fin23-later'
-CH = {k: 2.2 for k in ['f09','f16c','f17','f23','f31','f43','f47','f55','f61']}; CH['f07'] = 3.0; CH['f25'] = 1.2; CH['f59b'] = 1.4
+CH = {k: 2.8 for k in ['f09','f16c','f17','f23','f31','f43','f47','f55','f61']}; CH['f07'] = 3.0; CH['f25'] = 1.2; CH['f59b'] = 1.4
 def envelope(x, sr, fps=30):
     n = int(len(x) / sr * fps) + 1; hop = sr // fps; v = np.zeros(n)
     for i in range(n):
@@ -29,4 +29,4 @@ def build(lines, name, wav, lead=0.4, gap=0.2, cta=None, tail=1.2):
     json.dump({'fps': 30, 'v': envelope(vo, sr)}, open(f'{OUTD}/{name}_env.json', 'w'))
     print(name, round(t, 1), 's =', f'{int(t // 60)}:{t % 60:04.1f}')
 os.makedirs(PUB, exist_ok=True); os.makedirs(OUTD, exist_ok=True)
-build(L, 'fin23', 'vo.wav', gap=0.45)
+build(L, 'fin23', 'vo.wav', gap=0.6)

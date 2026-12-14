@@ -2,7 +2,7 @@
 import React from 'react';
 import {AbsoluteFill, interpolate} from 'remotion';
 import {clamp, prog, useSec} from '../../styles/stickstory/core';
-import {Bed, Clock, COLD, Egg, Grain, Hand, HAND, INK, Later, LED, MAG, Phone, Pill, Room, T, T2, useTalk, W, WARM, lerp} from './kit';
+import {Bed, Blanket, lieX, Clock, COLD, Egg, Grain, Hand, HAND, INK, Later, LED, MAG, Phone, Pill, Room, T, T2, useTalk, W, WARM, lerp} from './kit';
 
 type K = {t: number; x: number; y: number; z: number};
 const smooth = (u: number) => u * u * (3 - 2 * u);
@@ -21,7 +21,7 @@ export const OpenScene: React.FC = () => { const {s} = useSec(); const ty = useT
   const eyes = fadeIn(s, T('l01') - 0.3, 0.6);
   const cam = [k(0, 960, 520, 1), k(T('f02'), 760, 520, 1.3), k(T('l01'), 930, 470, 1.45), k(T('f03', 0.6), 900, 500, 1.15), k(T('f04'), 960, 520, 1), k(T('f06'), 960, 520, 1.02), k(T2('f06'), 930, 470, 1.6)];
   return <Stage cam={cam}><Room tone="night" />
-    <Later x={940} y={790} s={1.05} talk={ty} eyes={eyes} mood="sly" />
+    <Later x={1120} y={790} s={0.78} talk={ty} eyes={eyes} mood="sly" />
     <Bed x={820} y={860} w={1040} />
     <Egg x={700} y={880} s={1} sit mood={s < T('l01') ? 'smile' : s < T('f04') ? 'neutral' : 'worried'} pose="hold" prop={<g transform="translate(-40,-10)"><Paycheck /></g>} lookX={s > T('l01') ? 0.8 : 0} lookY={0.3} />
     <Clock x={1420} y={740} s={0.8} txt="6:02" />
@@ -50,7 +50,7 @@ export const FinnStage: React.FC<{outro?: boolean}> = ({outro}) => { const {s} =
     {outro && crumbs > 0 && <Hand x={1520} y={760} txt="14 crumbs." t={T('f63', 0.5)} size={56} />}
     {!outro && shadow > 0 && <Later x={260} y={980} s={0.55} eyes={shadow} />}
     {outro && <Hand x={960} y={230} txt="Later is a place." t={T('f61', 0.2)} size={110} />}
-    {outro && s > T('f66') && <g transform={`translate(960,${300}) scale(${0.8 + 0.2 * prog(s, T('f66', 0.4), 0.3)})`} opacity={prog(s, T('f66', 0.4), 0.3)}>
+    {outro && s > T('f66') && <g transform={`translate(960,${430}) scale(${0.8 + 0.2 * prog(s, T('f66', 0.4), 0.3)})`} opacity={prog(s, T('f66', 0.4), 0.3)}>
       <rect x={-230} y={-55} width={460} height={110} rx={55} fill="#e8262b" stroke={INK} strokeWidth={6} />
       <text x={0} y={22} textAnchor="middle" fontFamily={HAND} fontSize={64} fill="#fff">SUBSCRIBE</text></g>}
   </Stage>; };
@@ -63,9 +63,9 @@ export const Age20: React.FC = () => { const {s} = useSec(); const ty = useTalk(
   const cam = [k(T('f09') - 0.3, 960, 540, 1), k(T('y01'), 760, 560, 1.3), k(T('f11'), 1050, 520, 1), k(T('l02'), 900, 480, 1.25), k(T('f13'), 960, 540, 1), k(T('y02'), 760, 560, 1.25), k(T('f14'), 960, 520, 1), k(T('f16b'), 960, 540, 1.08)];
   const tiny = ['later', 'next month', 'after the trip', 'Monday', 'when I earn more', 'after the holidays', "I'm young", 'one more time', 'next year', 'it\'s only $5'];
   return <Stage cam={cam}><Room tone="dawn" />
-    <Later x={900} y={800} s={grow} talk={tl} eyes={fadeIn(s, T('f12', 0.5), 0.6)} mood={s > T('l03') ? 'smug' : 'sly'} />
+    <Later x={1080} y={800} s={grow * 0.8} talk={tl} eyes={fadeIn(s, T('f12', 0.5), 0.6)} mood={s > T('l03') ? 'smug' : 'sly'} />
     <Bed x={820} y={860} w={1040} />
-    <Egg x={700} y={880} sit pose="phone" talk={ty} mood={s < T('l02') ? 'smile' : s < T('y02') ? 'worried' : 'tired'} lookX={s > T('l02') && s < T('y02') ? 0.8 : -0.3} lookY={-0.2} prop={<Phone s={0.3} x={-6} y={-30} />} />
+    <Egg x={700} y={880} sit pose="phone" talk={ty} mood={s < T('l02') ? 'smile' : s < T('y02') ? 'worried' : 'tired'} lookX={s > T('l02') && s < T('y02') ? 0.8 : -0.3} lookY={-0.2} prop={<Phone s={0.22} x={4} y={-24} />} />
     <Pill x={660} y={290} txt="$5 a day?" t={T('y01', 0.1)} dark={false} />
     {s > T('f11') && s < T('f13') && <g opacity={fadeIn(s, T('f11'))}>
       <Hand x={1440} y={330} txt="$5 a day" t={T('f11')} size={84} />
@@ -95,16 +95,16 @@ const Post: React.FC<{x: number; y: number; kind: number; t: number; flip: numbe
     {!back ? <>{pics[kind]}<text x={-120} y={78} fontFamily={HAND} fontSize={34} fill={LED}>♥ 2.1k</text></> : <text x={0} y={-10} textAnchor="middle" fontFamily={HAND} fontSize={30} fill="#ffb4b4">{backs[kind]}</text>}
   </g>; };
 export const Age22: React.FC = () => { const {s} = useSec(); const ty = useTalk('you'), tl = useTalk('later');
-  const cam = [k(T('f16c') - 0.3, 960, 540, 1), k(T('l03b'), 700, 560, 1.15), k(T('f16d'), 1150, 460, 1.1), k(T('y02b'), 760, 600, 1.2), k(T('f16e'), 960, 520, 1)];
+  const cam = [k(T('f16c') - 0.3, 960, 540, 1), k(T('l03b'), 700, 560, 1.15), k(T('f16d'), 1100, 520, 1.05), k(T('y02b'), 760, 600, 1.2), k(T('f16e'), 960, 520, 1)];
   const flip = (i: number) => prog(s, W('f16d', 'card') + i * 0.5, 0.5);
   return <Stage cam={cam}><Room tone="blue" window={false} />
     <Later x={360} y={760} s={0.7} talk={tl} eyes={fadeIn(s, T('l03b') - 0.4)} mood="smug" />
     <g filter="url(#wob)"><rect x={360} y={700} width={720} height={150} rx={30} fill="#3a3044" stroke={INK} strokeWidth={6} /><rect x={340} y={600} width={760} height={120} rx={40} fill="#4a3e56" stroke={INK} strokeWidth={6} /></g>
-    <Egg x={720} y={860} sit pose="phone" talk={ty} mood={s < T('f16d') ? 'neutral' : 'worried'} lookX={0.6} lookY={-0.4} prop={<Phone s={0.3} x={-6} y={-30} />} glow={COLD} />
-    <Post x={1180} y={360} kind={0} t={W('f16c', 'vacations')} flip={flip(0)} r={-5} />
-    <Post x={1500} y={330} kind={1} t={W('f16c', 'cars')} flip={flip(1)} r={4} />
-    <Post x={1640} y={640} kind={2} t={W('f16c', 'nights')} flip={flip(2)} r={-3} />
-    {[[1180, 520], [1500, 490], [1640, 800]].map(([x, y], i) => <Later key={i} x={x} y={y} s={0.16} eyes={fadeIn(s, T('f16e', 0.3) + i * 0.3)} />)}
+    <Egg x={720} y={860} sit pose="phone" talk={ty} mood={s < T('f16d') ? 'neutral' : 'worried'} lookX={0.6} lookY={-0.4} prop={<Phone s={0.22} x={4} y={-24} />} glow={COLD} />
+    <Post x={1120} y={440} kind={0} t={W('f16c', 'vacations')} flip={flip(0)} r={-5} />
+    <Post x={1420} y={420} kind={1} t={W('f16c', 'cars')} flip={flip(1)} r={4} />
+    <Post x={1500} y={700} kind={2} t={W('f16c', 'nights')} flip={flip(2)} r={-3} />
+    {[[1120, 600], [1420, 580], [1500, 860]].map(([x, y], i) => <Later key={i} x={x} y={y} s={0.16} eyes={fadeIn(s, T('f16e', 0.3) + i * 0.3)} />)}
   </Stage>; };
 
 // ======================= 5. AGE 25 – lifestyle creep =======================
@@ -113,14 +113,14 @@ export const Age25: React.FC = () => { const {s} = useSec(); const ty = useTalk(
   const cam = [k(T('f17') - 0.3, 960, 540, 1), k(T('l04'), 1250, 520, 1.15), k(T('f19'), 760, 540, 1.05), k(T('f21'), 960, 540, 1), k(T('l06'), 1250, 480, 1.2), k(T('f22'), 960, 540, 1)];
   return <Stage cam={cam}><Room tone="warm" lamp={1} />
     {/* bars */}
-    <g filter="url(#wob)"><path d="M180,880 L860,880" stroke="#cfc8bc" strokeWidth={6} />
-      <rect x={260} y={880 - inc * 560} width={180} height={inc * 560} fill="#4fbf6a" stroke={INK} strokeWidth={6} />
-      <rect x={560} y={880 - sp * 560} width={180} height={sp * 560} fill="#e8564a" stroke={INK} strokeWidth={6} /></g>
-    <Hand x={350} y={950} txt="INCOME" t={T('f17')} size={54} />
-    <Hand x={650} y={950} txt="SPENDING" t={T('f18')} size={54} />
-    <Hand x={520} y={200} txt="lifestyle creep." t={W('f19', 'Lifestyle')} size={90} color={WARM} />
+    <g filter="url(#wob)"><path d="M380,880 L1060,880" stroke="#cfc8bc" strokeWidth={6} />
+      <rect x={460} y={880 - inc * 560} width={180} height={inc * 560} fill="#4fbf6a" stroke={INK} strokeWidth={6} />
+      <rect x={760} y={880 - sp * 560} width={180} height={sp * 560} fill="#e8564a" stroke={INK} strokeWidth={6} /></g>
+    <Hand x={550} y={950} txt="INCOME" t={T('f17')} size={54} />
+    <Hand x={850} y={950} txt="SPENDING" t={T('f18')} size={54} />
+    <Hand x={720} y={220} txt="lifestyle creep." t={W('f19', 'Lifestyle')} size={90} color={WARM} />
     <Later x={1300} y={660} s={lerp(s, [T('f17'), T('f22', 0.8)], [0.62, 0.92])} talk={tl} eyes={fadeIn(s, T('f18'))} mood={s > T('l05') ? 'smug' : 'sly'} />
-    <Egg x={1300} y={900} pose={s > T('f21') ? 'phone' : 'shrug'} talk={ty} mood={s > T('y03') && s < T('f19') ? 'worried' : s > T('f22') ? 'tired' : 'smile'} lookX={-0.3} prop={s > T('f21') ? <Phone s={0.3} x={-6} y={-30} /> : undefined} />
+    <Egg x={1300} y={900} pose={s > T('f21') ? 'phone' : 'shrug'} talk={ty} mood={s > T('y03') && s < T('f19') ? 'worried' : s > T('f22') ? 'tired' : 'smile'} lookX={-0.3} prop={s > T('f21') ? <Phone s={0.22} x={4} y={-24} /> : undefined} />
     <Pill x={1000} y={240} txt="SALE -40%" t={W('f21', 'Sale')} dark={false} />
     <Pill x={1620} y={200} txt="FREE SHIPPING" t={W('f21', 'Free')} dark={false} />
     <Pill x={1060} y={400} txt="ONLY 3 LEFT!" t={W('f21', 'Only three')} dark={false} />
@@ -135,8 +135,8 @@ export const Age30: React.FC = () => { const {s} = useSec(); const ty = useTalk(
   return <Stage cam={cam}><Room tone="night" />
     {door > 0 && <g opacity={door}><rect x={1560} y={300} width={300} height={560} fill={WARM} /><path d="M1560,860 L1860,860 L2140,1100 L1300,1100 Z" fill={WARM} opacity={0.25} /></g>}
     <Bed x={760} y={860} w={980} />
-    <Egg x={700} y={760} body pose="phone" talk={ty} mood={s < T('f24') ? 'tired' : s < T('l07') ? 'sad' : s > T('y05') ? 'neutral' : 'shock'} lookX={0.5} lookY={-0.3} prop={<Phone s={0.3} x={-6} y={-30} />} glow={COLD} />
-    <Later x={760} y={880} s={0.95} talk={tl} eyes={fadeIn(s, T('l07') - 0.5)} mood="smug" />
+    <Egg x={700} y={760} body pose="phone" talk={ty} mood={s < T('f24') ? 'tired' : s < T('l07') ? 'sad' : s > T('y05') ? 'neutral' : 'shock'} lookX={0.5} lookY={-0.3} prop={<Phone s={0.22} x={4} y={-24} />} glow={COLD} />
+    <Later x={1020} y={800} s={0.75} talk={tl} eyes={fadeIn(s, T('l07') - 0.5)} mood="smug" />
     <Clock x={1330} y={740} s={0.8} txt="5:00" />
     {s > T('f24') - 0.3 && s < T('f25') && <g transform="translate(1150,420)" opacity={fadeIn(s, T('f24') - 0.3)}><Phone s={1.5}><text x={0} y={-50} textAnchor="middle" fontFamily={HAND} fontSize={22} fill={INK}>INVESTED</text><text x={0} y={0} textAnchor="middle" fontFamily={HAND} fontSize={36} fill={LED}>$0.00</text></Phone></g>}
     {door > 0 && <Egg x={1700} y={860} talk={0} mood="smile" pose="hold" glow={WARM} prop={<g transform="translate(-40,-20)" filter="url(#wob)"><rect x={-40} y={-80} width={80} height={100} rx={12} fill="rgba(220,240,255,0.35)" stroke={INK} strokeWidth={4} /><rect x={-36} y={20 - jar * 96} width={72} height={jar * 96} fill="#f2c14e" /></g>} />}
@@ -171,7 +171,7 @@ export const Maths: React.FC = () => { const {s} = useSec(); const ty = useTalk(
       <Hand x={X(32)} y={Y(640000)} txt="only $18,000 more put in" t={W('f35', 'Only eighteen')} size={50} anchor="middle" />
       <Hand x={X(32)} y={Y(520000)} txt="the first 10 years" t={T('f36', 0.2)} size={58} color={WARM} />
       <Egg x={1730} y={1030} s={0.6} talk={ty} mood={s > T('y06') ? 'shock' : 'neutral'} lookX={-1} lookY={-0.6} />
-      <Later x={1640} y={300} s={0.32} talk={tl} eyes={fadeIn(s, T('l08') - 0.5)} mood="mad" />
+      <Later x={1800} y={560} s={0.3} talk={tl} eyes={fadeIn(s, T('l08') - 0.5)} mood="mad" />
       <Hand x={960} y={110} txt="not guaranteed." t={W('f32', 'Nothing')} size={60} color="#cfd8cf" />
     </g>}
     {snow && <g>
@@ -209,14 +209,14 @@ const Jar: React.FC<{x: number; fill: number; label: string; val: string; t: num
     <text x={x} y={930} textAnchor="middle" fontFamily={HAND} fontSize={44} fill="#cfc8bc">{label}</text>
     <text x={x} y={420} textAnchor="middle" fontFamily={HAND} fontSize={60} fill="#fff" stroke={INK} strokeWidth={6} paintOrder="stroke">{val}</text></g>; };
 export const Age40: React.FC = () => { const {s} = useSec(); const ty = useTalk('you');
-  const cam = [k(T('f43') - 0.3, 1060, 540, 1), k(T('f44'), 1060, 560, 1.05), k(T('y07'), 760, 600, 1.1), k(T('f46'), 960, 540, 1)];
+  const cam = [k(T('f43') - 0.3, 960, 540, 1), k(T('f44'), 960, 560, 1.02), k(T('y07'), 800, 580, 1.06), k(T('f46'), 960, 540, 1)];
   return <Stage cam={cam}><rect x={-300} y={-300} width={2520} height={1680} fill="#15131a" />
-    <Jar x={760} fill={1} label="start at 20" val="$791K" t={T('f43', 0.2)} c={WARM} />
-    <Jar x={1080} fill={0.435} label="start at 30" val="$344K" t={T('f43', 0.5)} c="#8fb4ff" />
-    <Jar x={1400} fill={0.18} label="start at 40" val="$143K" t={T('f44')} c="#b98fff" />
-    <Jar x={1720} fill={0.0} label="never" val="$0" t={T('f45b', 0.6)} c="#666" />
-    <Hand x={1240} y={160} txt="every 10 years: more than half gone" t={T('f45', 0.3)} size={60} color={LED} />
-    <Egg x={330} y={930} talk={ty} mood={s > T('f46') ? 'determined' : 'worried'} lookX={1} lookY={-0.4} />
+    <Jar x={560} fill={1} label="start at 20" val="$791K" t={T('f43', 0.2)} c={WARM} />
+    <Jar x={880} fill={0.435} label="start at 30" val="$344K" t={T('f43', 0.5)} c="#8fb4ff" />
+    <Jar x={1200} fill={0.18} label="start at 40" val="$143K" t={T('f44')} c="#b98fff" />
+    <Jar x={1520} fill={0.0} label="never" val="$0" t={T('f45b', 0.6)} c="#666" />
+    <Hand x={1040} y={180} txt="every 10 years: more than half gone" t={T('f45', 0.3)} size={60} color={LED} />
+    <Egg x={250} y={930} talk={ty} mood={s > T('f46') ? 'determined' : 'worried'} lookX={1} lookY={-0.4} />
     <Hand x={960} y={1050} txt="2nd best time: TODAY." t={W('f46', 'second best')} size={74} color={WARM} />
   </Stage>; };
 
@@ -225,12 +225,12 @@ const MOVES: [string, string][] = [['f48', '1. make it AUTOMATIC'], ['f49', '2. 
 export const Moves: React.FC = () => { const {s} = useSec(); const ty = useTalk('you'), tl = useTalk('later');
   const n = MOVES.filter(([id]) => s >= T(id)).length; const size = lerp(s, MOVES.map(([id]) => T(id) + 0.3).concat([T('f54', 0.6)]), [0.95, 0.85, 0.76, 0.68, 0.6, 0.52, 0.42]);
   const punch = s > T('f47', 0.6) && s < T('f47', 0.9);
-  const cam = [k(T('f47') - 0.3, 960, 540, 1), k(T('f48'), 1000, 540, 1.02), k(T('f54'), 1060, 560, 1.08)];
+  const cam = [k(T('f47') - 0.3, 960, 540, 1), k(T('f48'), 1000, 540, 1.02), k(T('f54'), 1000, 550, 1.03)];
   return <Stage cam={cam}><rect x={-300} y={-300} width={2520} height={1680} fill="#17121c" />
     <ellipse cx={1150} cy={900} rx={900} ry={90} fill="#000" opacity={0.35} />
     <Egg x={760} y={920} talk={ty} pose={punch ? 'fist' : n >= 6 ? 'point' : 'down'} mood={punch ? 'angry' : 'determined'} lookX={1} />
     <Later x={1450} y={860} s={size} talk={tl} eyes={1} mood={s > T('l10') && s < T('f49') ? 'mad' : 'smug'} />
-    {MOVES.map(([id, txt], i) => <Hand key={id} x={90} y={150 + i * 84} txt={txt} t={T(id)} size={60} color={i === n - 1 ? WARM : '#cfc8bc'} anchor="start" />)}
+    {MOVES.map(([id, txt], i) => <Hand key={id} x={190} y={170 + i * 80} txt={txt} t={T(id)} size={60} color={i === n - 1 ? WARM : '#cfc8bc'} anchor="start" />)}
     {s > T('f48b') && s < T('f49') && <g transform="translate(1250,300)" opacity={fadeIn(s, T('f48b'))}><Phone s={1.1}><text x={0} y={-40} textAnchor="middle" fontFamily={HAND} fontSize={24} fill={INK}>PAYDAY</text><text x={0} y={0} textAnchor="middle" fontFamily={HAND} fontSize={26} fill="#2e6b3f">→ invest ✓</text></Phone></g>}
     <Hand x={1300} y={300} txt="$1/day from 20 ≈ $158,000" t={W('f49', 'One dollar')} size={52} color={WARM} />
     <Hand x={1320} y={380} txt="buy the whole haystack" t={T('f50b')} size={54} />
@@ -249,13 +249,14 @@ export const Climax: React.FC = () => { const {s} = useSec(); const ty = useTalk
       <path d="M560,780 L560,620 L760,620 L760,780 M580,700 L740,700" stroke={INK} strokeWidth={10} fill="none" /></g>
     <Later x={1100} y={1000} s={0.22} talk={tl} eyes={fadeIn(s, T('l14') - 0.6)} mood="sly" />
     <Egg x={660} y={790} sit look="old" talk={ty} mood={s > T('l14') ? 'smile' : 'happy'} pose="cup" lookX={s > T('l14') && s < T('f60') ? 1 : 0.6} lookY={-0.3} prop={<g filter="url(#wob)"><rect x={-16} y={-24} width={32} height={30} rx={4} fill="#f3eee2" stroke={INK} strokeWidth={4} /></g>} />
-    <Hand x={1300} y={200} txt="age 65." t={T('f59b')} size={80} color="#3a2216" />
+    <Hand x={1300} y={320} txt="age 65." t={T('f59b')} size={80} color="#3a2216" />
     <Hand x={960} y={420} txt="TODAY." t={T('f60')} size={220} />
   </Stage>;
   return <Stage cam={cam}><Room tone="dawn" />
     <Bed x={820} y={860} w={1040} />
-    <Egg x={720} y={940 - up * 120} body={up > 0.3} talk={ty} pose={s > T('f57') ? 'phone' : 'down'} mood={s < W('y08', 'No') ? 'tired' : 'determined'} lookX={0.5} tilt={(1 - up) * -70} prop={s > T('f57') ? <Phone s={0.3} x={-6} y={-30} /> : undefined} />
-    <Later x={820 + up * 260} y={900 + up * 30} s={1 - up * 0.35} talk={tl} eyes={fadeIn(s, T('f56'))} mood={up > 0.5 ? 'mad' : 'sly'} />
+    {up < 0.5 ? <><Egg x={lieX(820, 1040)} y={770} tilt={-90} body={false} talk={ty} mood={s < W('y08', 'No') ? 'tired' : 'determined'} lookX={-0.5} /><Blanket x={820} y={860} w={1040} /></>
+      : <Egg x={560} y={820} sit talk={ty} pose={s > T('f57') ? 'phone' : 'down'} mood="determined" lookX={0.5} band="#3fbf6a" prop={s > T('f57') ? <Phone s={0.22} x={4} y={-24} /> : undefined} />}
+    <Later x={1100 + up * 260} y={830} s={0.75 - up * 0.3} talk={tl} eyes={fadeIn(s, T('f56'))} mood={up > 0.5 ? 'mad' : 'sly'} />
     <Clock x={1420} y={740} s={0.8} txt="5:00" ring={s > T('f55', 0.6) && s < T('f56')} />
     {s > T('f57', 0.3) && s < T('f58b') && <g transform="translate(1250,380)" opacity={fadeIn(s, T('f57', 0.3))}><Phone s={1.4}><text x={0} y={-50} textAnchor="middle" fontFamily={HAND} fontSize={22} fill={INK}>AUTO-INVEST</text><text x={0} y={-6} textAnchor="middle" fontFamily={HAND} fontSize={32} fill="#2e6b3f">$5 / day</text><text x={0} y={46} textAnchor="middle" fontFamily={HAND} fontSize={36} fill="#2e6b3f">✓</text></Phone></g>}
     {s > T('f58b') && <g transform="translate(1300,380)">{[0, 1, 2, 3, 4, 5].map((i) => <g key={i} opacity={prog(s, T('f58b') + i * 0.5, 0.3)} transform={`translate(${(i % 3) * 130 - 130},${Math.floor(i / 3) * 140 - 70})`} filter="url(#wob)"><rect x={-55} y={-55} width={110} height={110} rx={8} fill="#f3eee2" stroke={INK} strokeWidth={4} /><text x={0} y={22} textAnchor="middle" fontFamily={HAND} fontSize={60} fill="#2e6b3f">✓</text></g>)}</g>}

@@ -1,0 +1,217 @@
+{
+"duration": 601.75,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -40,
+"loop": true
+},
+{
+"t": 7.676,
+"name": "boom",
+"gain": -17
+},
+{
+"t": 18.661,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 21.592,
+"name": "sparkle",
+"gain": -26
+},
+{
+"t": 22.142,
+"name": "sparkle",
+"gain": -26
+},
+{
+"t": 22.692,
+"name": "sparkle",
+"gain": -26
+},
+{
+"t": 23.242,
+"name": "sparkle",
+"gain": -26
+},
+{
+"t": 23.792,
+"name": "sparkle",
+"gain": -26
+},
+{
+"t": 24.342,
+"name": "sparkle",
+"gain": -26
+},
+{
+"t": 32.346,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 45.725,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 68.734,
+"name": "whoosh",
+"gain": -22
+},
+{
+"t": 88.433,
+"name": "thud",
+"gain": -17
+},
+{
+"t": 110.068,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 139.934,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 173.159,
+"name": "blip",
+"gain": -18
+},
+{
+"t": 173.529,
+"name": "blip",
+"gain": -18
+},
+{
+"t": 174.452,
+"name": "blip",
+"gain": -18
+},
+{
+"t": 175.5,
+"name": "blip",
+"gain": -18
+},
+{
+"t": 189.037,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 197.991,
+"name": "error",
+"gain": -17
+},
+{
+"t": 216.956,
+"name": "swoosh_up",
+"gain": -20
+},
+{
+"t": 249.98,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 284.867,
+"name": "powerup",
+"gain": -18
+},
+{
+"t": 287.893,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 336.061,
+"name": "womp",
+"gain": -18
+},
+{
+"t": 349.675,
+"name": "thud",
+"gain": -16
+},
+{
+"t": 364.875,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 401.998,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 407.173,
+"name": "thud",
+"gain": -13
+},
+{
+"t": 409.756,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 429.339,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 439.348,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 457.631,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 464.734,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 481.472,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 495.356,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 500.331,
+"name": "tick",
+"gain": -14
+},
+{
+"t": 511.33,
+"name": "boom",
+"gain": -14
+},
+{
+"t": 514.125,
+"name": "click",
+"gain": -12
+},
+{
+"t": 559.628,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 596.984,
+"name": "pop",
+"gain": -14
+}
+],
+"ticks": []
+}
