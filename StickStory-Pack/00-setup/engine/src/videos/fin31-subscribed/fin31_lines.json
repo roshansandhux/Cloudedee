@@ -1,0 +1,607 @@
+{
+"duration": 642.35,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 7.901,
+"text": "Quick question. How much do you spend on subscriptions every month? Don't look. Just guess. Got a number? Most people say about eighty-six dollars."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 8.501,
+"t2": 15.903,
+"text": "Then they actually add it up. And the real number is about two hundred and nineteen dollars. Every month. That's over two and a half times their guess."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 16.503,
+"t2": 22.718,
+"text": "This is him. He's twenty-six. Good job, small apartment, very comfortable couch. And he would guess eighty bucks too."
+},
+{
+"id": "o01",
+"who": "otto",
+"t": 23.318,
+"t2": 27.323,
+"text": "Hi! I'm Otto. I live in his phone. I'm basically a free trial with arms."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 27.923,
+"t2": 39.471,
+"text": "That's Otto. Otto is cute. Otto is friendly. And by the end of this video, Otto will have his arms around two hundred and nineteen dollars of this guy's money, every single month. Let's see how that happened, and how he got it back."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 40.071,
+"t2": 47.645,
+"text": "Because this video is not about cutting everything fun out of your life. It's about one question that finds the money you're paying for and forgot about."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 51.245,
+"t2": 60.482,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. Today's story is about the bills that never feel like bills. Subscriptions."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 63.882,
+"t2": 71.939,
+"text": "It always starts the same way. A free trial. Seven days, sometimes thirty. No commitment. Cancel anytime. And a tiny button that says start."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 72.539,
+"t2": 80.833,
+"text": "But before you press it, they ask for one thing. Your card. Why does a free thing need your card? Because the free part has an end date, and the paid part starts by itself."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 81.433,
+"t2": 83.666,
+"text": "It's free, though. I'll just cancel before it ends."
+},
+{
+"id": "o02",
+"who": "otto",
+"t": 84.266,
+"t2": 87.361,
+"text": "Of course you will! Everybody says that. I love everybody."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 87.961,
+"t2": 95.413,
+"text": "This is the whole trick. The company doesn't need you to decide to pay. It needs you to forget to decide. Doing nothing is the same as saying yes."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 96.013,
+"t2": 104.679,
+"text": "Day eight. Fifteen ninety-nine. He didn't notice. There was no bill in the mail, no cashier, no moment where he handed over money. Just a line on a statement he didn't read."
+},
+{
+"id": "f10b",
+"who": "finn",
+"t": 105.279,
+"t2": 113.705,
+"text": "And notice how the email was written. Not your card was charged. It said: welcome to premium! Like a party. Nobody checks their bank account after a party."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 114.305,
+"t2": 119.044,
+"text": "And Otto grew his first arm. Wrapped right around the wallet. Not tight. Just a little hug."
+},
+{
+"id": "o03",
+"who": "otto",
+"t": 119.644,
+"t2": 121.917,
+"text": "It's not a grab. It's a hug. Huge difference."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 125.317,
+"t2": 132.528,
+"text": "Then it happened again. Another show, because everyone at work was talking about it. Then music. Then a second music app, because of one song."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 133.128,
+"t2": 141.17,
+"text": "January brought a gym. He went twice. Both times to use the shower, honestly. Then a meal kit, because cooking would make him a new person. It did not."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 141.77,
+"t2": 149.799,
+"text": "A cloud for his photos. An app for editing those photos. A news site, to read one article. A game pass. And an app to help him relax about money."
+},
+{
+"id": "o04",
+"who": "otto",
+"t": 150.399,
+"t2": 155.712,
+"text": "Every trial is a new arm! I have so many arms now. I'm basically a hug that never ends."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 156.312,
+"t2": 164.767,
+"text": "And here's the sneaky part. None of them felt big. Nine ninety-nine. Eleven ninety-nine. Nobody panics over eleven ninety-nine. That's the whole design."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 165.367,
+"t2": 171.185,
+"text": "A big purchase makes you stop and think. A small one, every month, forever, skips the thinking part completely."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 174.585,
+"t2": 184.316,
+"text": "So why do smart people forget? Three reasons. First: no pain. Paying with cash hurts a tiny bit. Paying automatically doesn't hurt at all. Your brain only notices pain."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 184.916,
+"t2": 193.296,
+"text": "Second: every charge is small. Your brain judges them one at a time. Never all together. Eleven small numbers never get added into one big scary one."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 193.896,
+"t2": 200.901,
+"text": "Third: they're spread out. One on the third, one on the twelfth, one on the twenty-ninth. They never show up in the same place at the same time."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 201.501,
+"t2": 205.418,
+"text": "So it's not that I'm bad with money. It's that it's designed to be invisible?"
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 206.018,
+"t2": 215.982,
+"text": "Exactly. In one survey, about three out of four people said it's easy to forget about recurring charges. And most people pay for them automatically. Out of sight. Out of mind. Out of wallet."
+},
+{
+"id": "o05",
+"who": "otto",
+"t": 216.582,
+"t2": 219.987,
+"text": "I'm not invisible. I'm just very, very quiet. Shh."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 220.587,
+"t2": 228.011,
+"text": "And remember the guess? Eighty-six dollars. People aren't lying. They just remember the big three or four. The rest are hiding behind Otto's back."
+},
+{
+"id": "f21b",
+"who": "finn",
+"t": 228.611,
+"t2": 237.623,
+"text": "So let's do what almost nobody does. Let's add it up. All of it. In one place. It's the most boring five minutes in personal finance, and probably the most valuable."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 241.023,
+"t2": 244.815,
+"text": "Then one night a friend asked him how much he spends on subscriptions."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 245.415,
+"t2": 247.216,
+"text": "I don't know. Eighty bucks? Ninety?"
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 247.816,
+"t2": 255.231,
+"text": "So he did the boring thing that changes everything. He opened his bank app, scrolled back three months, and wrote down every charge that repeats."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 255.831,
+"t2": 260.569,
+"text": "Eleven subscriptions. Two hundred and eighteen dollars and eighty-nine cents. Every month."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 261.169,
+"t2": 268.886,
+"text": "That's two thousand six hundred and twenty-seven dollars a year. In ten years, over twenty-six thousand dollars. That's a car. A used one, but a car."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 269.486,
+"t2": 271.342,
+"text": "Otto. How many arms do you have?"
+},
+{
+"id": "o06",
+"who": "otto",
+"t": 271.942,
+"t2": 274.431,
+"text": "Octopuses have eight. I have eleven. I've been busy!"
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 275.031,
+"t2": 285.471,
+"text": "And one of them he'd completely forgotten. A photo app he used once, for one picture of a sandwich. Fifteen ninety-nine a month. Three years. Five hundred and seventy-six dollars. For one sandwich."
+},
+{
+"id": "f26b",
+"who": "finn",
+"t": 286.071,
+"t2": 294.623,
+"text": "He wasn't mad at the companies. Most of these things were actually good. He was mad that he'd been paying for things he wasn't using, just because nobody ever asked him."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 298.023,
+"t2": 306.354,
+"text": "Now, the companies have a few more tricks. Trick one: price creep. The plan starts cheap, and then goes up a dollar or two, quietly, with an email nobody opens."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 306.954,
+"t2": 313.067,
+"text": "Trick two: the yearly renewal. You signed up for a year, a year ago. Tomorrow it renews. For the whole year. In one go."
+},
+{
+"id": "o07",
+"who": "otto",
+"t": 313.667,
+"t2": 315.112,
+"text": "Surprise! Happy anniversary!"
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 315.712,
+"t2": 325.404,
+"text": "Trick three: easy in, hard out. Signing up takes one tap. Cancelling takes a menu, a sub-menu, a survey, a special offer, a second special offer, and sometimes a phone call."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 326.004,
+"t2": 333.71,
+"text": "Trick four: the pause button. Instead of cancel, they offer pause. Which feels like you did something. And then, a few months later, it quietly starts again."
+},
+{
+"id": "o08",
+"who": "otto",
+"t": 334.31,
+"t2": 336.144,
+"text": "Pause isn't goodbye. It's see you soon!"
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 336.744,
+"t2": 345.431,
+"text": "And trick five: it's not even on your card. Some subscriptions are hiding inside your phone's app store account, so they don't look like a company at all. They just say app store."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 348.831,
+"t2": 355.654,
+"text": "Down the street there's a library. Ida has run it for forty-one years. Everything inside is free. You just have to bring it back."
+},
+{
+"id": "i01",
+"who": "ida",
+"t": 356.254,
+"t2": 361.359,
+"text": "Subscriptions are like library books, dear. Fine to borrow. Terrible to forget."
+},
+{
+"id": "f32b",
+"who": "finn",
+"t": 361.959,
+"t2": 371.188,
+"text": "Ida's library has a simple rule. You borrow a book for three weeks. If you forget it, you get a little reminder card. Subscriptions never send a reminder card. They just keep going."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 371.788,
+"t2": 377.874,
+"text": "Ida has watched people for forty-one years. She knows the difference between something you use and something you just keep."
+},
+{
+"id": "i02",
+"who": "ida",
+"t": 378.474,
+"t2": 385.462,
+"text": "Here's my question. Ask it for each one. If it charged you today, for the very first time, would you sign up again?"
+},
+{
+"id": "y05",
+"who": "you",
+"t": 386.062,
+"t2": 387.61,
+"text": "And if the answer is no?"
+},
+{
+"id": "i03",
+"who": "ida",
+"t": 388.21,
+"t2": 390.906,
+"text": "Then it's not a subscription. It's a leak."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 391.506,
+"t2": 399.958,
+"text": "That question is powerful because it flips the default. Right now, a subscription has to convince you to cancel it. Ida's question makes it convince you to keep it."
+},
+{
+"id": "i04",
+"who": "ida",
+"t": 400.558,
+"t2": 406.035,
+"text": "And don't feel guilty about the fun ones, dear. Keep what you love. Just love it on purpose."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 406.635,
+"t2": 414.674,
+"text": "And if you're not sure? Ida has a second rule. When in doubt, cancel it. If you really miss it in a month, you can always sign up again. It'll be there. It always is."
+},
+{
+"id": "i05",
+"who": "ida",
+"t": 415.274,
+"t2": 419.771,
+"text": "Same with library books. Nobody's ever been sad they returned one."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 420.371,
+"t2": 426.726,
+"text": "She also told him one more thing. Write the list on paper. Not in your head. Your head is exactly where Otto likes to hide."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 430.126,
+"t2": 437.707,
+"text": "So he asked. Eleven times. The gym? No. The meal kit? No. Two shows he never watched? No and no. The money app and the photo app? No and no."
+},
+{
+"id": "o09",
+"who": "otto",
+"t": 438.307,
+"t2": 440.997,
+"text": "Wait. Wait! What about our memories? Day eight? The music?"
+},
+{
+"id": "y06",
+"who": "you",
+"t": 441.597,
+"t2": 444.579,
+"text": "The music stays. And the photos. You can keep five arms."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 445.179,
+"t2": 451.785,
+"text": "Six cancelled. A hundred and fifty-six dollars a month back in his pocket. About eighteen hundred and seventy dollars a year."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 452.385,
+"t2": 463.016,
+"text": "How did he actually cancel? For the ones on his card, he went to each website, found account, then subscription, then cancel. For the app store ones, he went to his phone's settings, tapped his name, then subscriptions."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 463.616,
+"t2": 471.895,
+"text": "Two of them offered him a discount to stay. One offered half price for three months. He said no, because Ida's question still said no. A cheaper leak is still a leak."
+},
+{
+"id": "o10",
+"who": "otto",
+"t": 472.495,
+"t2": 473.825,
+"text": "I feel lighter. I hate it."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 477.225,
+"t2": 485.833,
+"text": "Now, isn't there a law that makes cancelling easy? Kind of. In twenty twenty-four, the government announced a click to cancel rule: cancelling should be as easy as signing up."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 486.433,
+"t2": 497.007,
+"text": "But in twenty twenty-five, a court blocked it. So right now there's no single national rule. Some states, like California, have their own rules that make companies offer an easy online cancel button."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 497.607,
+"t2": 503.245,
+"text": "The rules keep changing. So the best protection isn't a law. It's a list, a calendar, and Ida's question."
+},
+{
+"id": "i06",
+"who": "ida",
+"t": 503.845,
+"t2": 506.522,
+"text": "Laws are nice, dear. Habits are faster."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 507.122,
+"t2": 515.295,
+"text": "And if a company really won't let you leave? Keep a screenshot of your cancellation, and if they keep charging, call your bank and dispute it. That's what that button is for."
+},
+{
+"id": "f44b",
+"who": "finn",
+"t": 515.895,
+"t2": 524.343,
+"text": "One more thing. Watch out for the ones you share. Family plans, a friend's login, a club. They're often great value. Just make sure someone is actually still using them."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 527.743,
+"t2": 534.65,
+"text": "So here are five moves. Move one. Do the bank scroll. Look back three months and list everything that repeats. Today, not someday."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 535.25,
+"t2": 541.711,
+"text": "Move two. Ask Ida's question for every line. Would I sign up again today? If not, cancel. If you're not sure, cancel."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 542.311,
+"t2": 552.753,
+"text": "Move three. Every time you start a free trial, put a reminder in your calendar two days before it ends. Or cancel right away. Many services let you keep the trial until the end anyway. Check first."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 553.353,
+"t2": 560.811,
+"text": "Move four. Rotate. You don't need every show at the same time. Pick one, watch what you want, cancel, switch to the next one. The shows will wait."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 561.411,
+"t2": 568.359,
+"text": "Move five. Put every subscription on one card, so they live in one place, and check it once a month. Ten minutes. That's your new subscription."
+},
+{
+"id": "i07",
+"who": "ida",
+"t": 568.959,
+"t2": 573.991,
+"text": "And move six, dear. Don't let the money you saved just wander off. Give it a job."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 574.591,
+"t2": 578.337,
+"text": "Wait, that's six moves. Ida added one. Ida always adds one."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 581.737,
+"t2": 592.174,
+"text": "So what did he do with his hundred and fifty-six dollars? He kept six dollars for snacks. Important. And set up one more automatic payment. A hundred and fifty dollars a month, into an index fund."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 592.774,
+"t2": 603.648,
+"text": "The only subscription that pays him. Ten years at seven percent: about twenty-six thousand dollars. Twenty years: about seventy-eight thousand. Thirty years: about a hundred and eighty-three thousand dollars."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 604.248,
+"t2": 610.308,
+"text": "Same habit. Automatic, every month, forgettable. He just turned it around. Now it's an octopus working for him."
+},
+{
+"id": "o11",
+"who": "otto",
+"t": 610.908,
+"t2": 612.143,
+"text": "Can I subscribe to that?"
+},
+{
+"id": "y07",
+"who": "you",
+"t": 612.743,
+"t2": 614.216,
+"text": "You can watch. For free."
+},
+{
+"id": "f53b",
+"who": "finn",
+"t": 614.816,
+"t2": 622.694,
+"text": "And the five subscriptions he kept? He enjoys them more now. Because he chose them. Every month, on purpose. That's the difference between a hug and a grip."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 623.294,
+"t2": 630.157,
+"text": "Remember: if you'd never sign up for it today, stop paying for it tomorrow. Otto's not evil. He's just hungry. Feed him on purpose."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 632.157,
+"t2": 640.552,
+"text": "That's it! If this made you check your subscriptions, it was worth it. Subscribe for more money stories. Yes, I know. Subscribe. The irony. This one's free though. Bye!"
+}
+]
+}
