@@ -1,0 +1,586 @@
+{
+"duration": 613.59,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 10.025,
+"text": "One percent. It might be the most boring number in all of money. And over forty years, it can quietly take three hundred and sixteen thousand dollars from one completely normal person."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 10.625,
+"t2": 16.065,
+"text": "No robbery. No bill. No angry email. Just a tiny straw, in a jar you never look inside."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 16.665,
+"t2": 23.171,
+"text": "This is him. He's twenty-five. Every month he puts five hundred dollars into an investment fund. He's doing everything right."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 23.771,
+"t2": 29.205,
+"text": "And one day, something lands on the rim of his jar. Small. Polite. Wearing a very tiny bow tie."
+},
+{
+"id": "s01",
+"who": "sip",
+"t": 29.805,
+"t2": 33.892,
+"text": "Oh! Terribly sorry. Don't mind me. I'm Sip. I'll only take one percent."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 34.492,
+"t2": 41.905,
+"text": "Only one percent. Every year. Forever. So how does a polite little mosquito end up with more than three hundred thousand dollars? Let's find out."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 45.505,
+"t2": 54.265,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. Today's story is about the smallest number on your statement. Fees."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 54.865,
+"t2": 61.709,
+"text": "Meet Sip. Sip is a fee. He doesn't steal. He doesn't yell. He just drinks. A little. Every single day. And he never, ever sends a bill."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 65.109,
+"t2": 72.06,
+"text": "Here's how it works. When you put money into a fund, the fund has costs. People to run it, computers, paperwork, and, of course, profit."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 72.66,
+"t2": 80.169,
+"text": "Those costs are called the expense ratio. It's a percent of all your money in the fund, taken every year. A little bit at a time, straight out of the jar."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 80.769,
+"t2": 83.658,
+"text": "Wait, so where's the bill? I've never paid anyone for this."
+},
+{
+"id": "s02",
+"who": "sip",
+"t": 84.258,
+"t2": 88.14,
+"text": "Oh, you have, darling. You just didn't notice. That's rather the point."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 88.74,
+"t2": 96.58,
+"text": "That's the sneaky part. You never write a check. The fee comes out of the fund itself, so your balance just grows a little slower. You can't miss what you never see."
+},
+{
+"id": "f10b",
+"who": "finn",
+"t": 97.18,
+"t2": 104.062,
+"text": "Think of a leaky bucket. One drip doesn't look like much. Leave it dripping for forty years, and one day you look down and see the bottom."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 107.462,
+"t2": 114.287,
+"text": "So let's see it. One percent sounds tiny. If you had ten thousand dollars in a fund, one percent is a hundred dollars a year."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 114.887,
+"t2": 118.392,
+"text": "A hundred bucks? That's fine. That's like, two pizzas and a sad salad."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 118.992,
+"t2": 125.808,
+"text": "But here's the trick. It's not one percent of your profit. It's one percent of everything. Your money, plus your growth, every single year."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 126.408,
+"t2": 133.791,
+"text": "Let's say the market grows seven percent in a year. Sip takes one. So you keep six. That's not a tiny slice. That's one seventh of your growth."
+},
+{
+"id": "s03",
+"who": "sip",
+"t": 134.391,
+"t2": 138.162,
+"text": "One seventh. Such a modest number. I'm practically on a diet."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 138.762,
+"t2": 146.584,
+"text": "And it gets worse, because of compounding. Every dollar Sip drinks is a dollar that can never grow again. Not next year. Not in twenty years. Never."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 149.984,
+"t2": 157.149,
+"text": "So let's run it forward. Five hundred dollars a month. Forty years. That's two hundred and forty thousand dollars of his own money going in."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 157.749,
+"t2": 164.359,
+"text": "If his fund grows seven percent a year with no fees, at sixty-five he'd have about one point three one million dollars."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 164.959,
+"t2": 173.341,
+"text": "Now add Sip. One percent a year. Same money, same market, but he keeps six percent. At sixty-five, he'd have about nine hundred and ninety-six thousand."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 173.941,
+"t2": 176.012,
+"text": "Nine ninety-six? Where did the rest go?"
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 176.612,
+"t2": 183.33,
+"text": "Three hundred and sixteen thousand dollars. That's almost a quarter of his whole jar. More than all the money he ever put in himself."
+},
+{
+"id": "s04",
+"who": "sip",
+"t": 183.93,
+"t2": 187.866,
+"text": "I've grown. Thank you for noticing. I've had a lovely forty years."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 188.466,
+"t2": 196.071,
+"text": "And look at the last year. By year forty, Sip is drinking almost ten thousand dollars a year. From one little straw, that started at a few dollars."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 196.671,
+"t2": 205.795,
+"text": "Here's the weird part. Sip only took about a hundred and twenty-seven thousand dollars in actual fees. The other two hundred thousand? That's the growth those dollars would have made."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 206.395,
+"t2": 208.64,
+"text": "So he took the money, and the money's babies."
+},
+{
+"id": "s05",
+"who": "sip",
+"t": 209.24,
+"t2": 211.819,
+"text": "I prefer to call them my retirement."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 215.219,
+"t2": 221.882,
+"text": "This isn't just a cartoon idea. The U.S. Securities and Exchange Commission shows the same thing in its own investor guide."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 222.482,
+"t2": 230.71,
+"text": "Their example: a hundred thousand dollars, growing four percent a year, for twenty years. With a quarter percent in fees, it ends near two hundred and eight thousand."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 231.31,
+"t2": 239.762,
+"text": "With one percent in fees, about one hundred and seventy-nine thousand. Same money, same years. Almost thirty thousand dollars, gone to a slightly bigger straw."
+},
+{
+"id": "s06",
+"who": "sip",
+"t": 240.362,
+"t2": 243.911,
+"text": "The government drew a chart about me? I'm honored. Is it in color?"
+},
+{
+"id": "f23b",
+"who": "finn",
+"t": 244.511,
+"t2": 252.763,
+"text": "And remember, that example was only twenty years, and only one deposit. Stretch it to forty years of saving every month, and the gap gets much, much bigger."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 256.163,
+"t2": 264.36,
+"text": "And the expense ratio isn't Sip's only cousin. Some funds charge a sales load, a fee just for buying in. Some accounts charge yearly account fees."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 264.96,
+"t2": 273.282,
+"text": "Some advisers charge a percent of everything you have, every year, on top of the fund fees. And some workplace retirement plans add their own costs too."
+},
+{
+"id": "s07",
+"who": "sip",
+"t": 273.882,
+"t2": 277.588,
+"text": "Big family. We do holidays together. Everyone brings a straw."
+},
+{
+"id": "f25b",
+"who": "finn",
+"t": 278.188,
+"t2": 284.521,
+"text": "None of these are secret, and none are illegal. They're all written down somewhere. They're just counting on you never reading that somewhere."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 287.921,
+"t2": 297.75,
+"text": "So how big is a normal straw? According to the Investment Company Institute, the average stock mutual fund charged about zero point four zero percent in twenty twenty-four."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 298.35,
+"t2": 308.665,
+"text": "Index funds, the simple ones that just copy the whole market, charged much less. Stock index mutual funds averaged about zero point zero five percent. Five hundredths of a percent."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 309.265,
+"t2": 318.252,
+"text": "Even zero point four percent matters. On our five hundred dollars a month for forty years, that average fee would still cost about a hundred and thirty-eight thousand dollars."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 318.852,
+"t2": 323.268,
+"text": "So my straw is twenty times bigger than the cheap one? Sip, why is your straw so big?"
+},
+{
+"id": "s08",
+"who": "sip",
+"t": 323.868,
+"t2": 328.882,
+"text": "Define... big. Some would say it's a perfectly normal straw. Mostly me. I would say that."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 332.282,
+"t2": 338.773,
+"text": "That's when he met Bea. Bea has kept bees on his street for fifty years. Her honey is famous. Her opinions are even more famous."
+},
+{
+"id": "b01",
+"who": "bea",
+"t": 339.373,
+"t2": 347.109,
+"text": "Every jar has a straw in it, sugar. Somebody always takes a little. You can't stop that. But you can choose a smaller straw."
+},
+{
+"id": "b02",
+"who": "bea",
+"t": 347.709,
+"t2": 355.416,
+"text": "My bees take a little honey too. But they pollinate the whole garden. They give back more than they take. Mosquitoes just take."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 356.016,
+"t2": 358.673,
+"text": "So a fee is okay, if it actually gives me something?"
+},
+{
+"id": "b03",
+"who": "bea",
+"t": 359.273,
+"t2": 365.022,
+"text": "That's it, honey. Pay for what helps you. Don't pay for what just sits on the rim of your jar and drinks."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 365.622,
+"t2": 373.132,
+"text": "And that's a fair point. Not every fee is a mosquito. Good advice can be worth paying for, especially if it stops you from panic-selling in a crash."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 373.732,
+"t2": 380.74,
+"text": "The problem isn't paying. The problem is paying without knowing. Most people have no idea what their straw costs. So let's find yours."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 384.14,
+"t2": 391.658,
+"text": "Step one. Look up your fund. Every fund has a fact sheet, and somewhere on it, often in very small print, is a number called the expense ratio."
+},
+{
+"id": "b04",
+"who": "bea",
+"t": 392.258,
+"t2": 396.282,
+"text": "Small print is where the mosquitoes live, sugar. Bring your glasses."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 396.882,
+"t2": 405.328,
+"text": "If you have a workplace plan like a four oh one k, your plan has to give you a fee disclosure. It lists every fund and what it costs. It's boring. Read it anyway."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 405.928,
+"t2": 412.889,
+"text": "If you have an adviser, ask one simple question. What do I pay you, in dollars, every year? A good adviser will be happy you asked."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 413.489,
+"t2": 418.366,
+"text": "Okay. Found it. Growth fund. Expense ratio, one point zero zero percent."
+},
+{
+"id": "s09",
+"who": "sip",
+"t": 418.966,
+"t2": 421.87,
+"text": "Please don't read it out loud. It's very personal."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 425.27,
+"t2": 432.856,
+"text": "One percent. Twenty times bigger than a basic index fund. So he did something very simple. He moved his money to a low-cost index fund."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 433.456,
+"t2": 442.587,
+"text": "Inside a retirement account, switching funds usually doesn't cost any tax. In a normal account, selling can create taxes, so check first. His was a retirement account."
+},
+{
+"id": "s10",
+"who": "sip",
+"t": 443.187,
+"t2": 446.736,
+"text": "Five cents on every hundred dollars? I can't live on that!"
+},
+{
+"id": "y08",
+"who": "you",
+"t": 447.336,
+"t2": 448.221,
+"text": "Then don't."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 448.821,
+"t2": 457.675,
+"text": "Same five hundred dollars a month. Same forty years. Same market. But now his straw is tiny. At sixty-five, his jar would hold about one point two nine million."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 458.274,
+"t2": 465.889,
+"text": "Sip's whole forty-year drink went from three hundred and sixteen thousand dollars to about eighteen thousand. He didn't earn more. He just stopped leaking."
+},
+{
+"id": "s11",
+"who": "sip",
+"t": 466.489,
+"t2": 473.221,
+"text": "Eighteen thousand. Over forty years. Do you know what that does to a mosquito? I'll have to downsize. To a smaller leaf."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 476.621,
+"t2": 485.368,
+"text": "Here's the part that surprised me. A cheaper fund isn't a worse fund. An index fund owns the whole market, so it gets the market's return, minus a tiny fee."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 485.968,
+"t2": 494.556,
+"text": "Lots of expensive funds try to beat the market, and many don't manage it after fees. So paying more doesn't mean getting more. Sometimes it just means a bigger straw."
+},
+{
+"id": "b06",
+"who": "bea",
+"t": 495.156,
+"t2": 501.114,
+"text": "A fancy jar doesn't make sweeter honey, sugar. The bees do the work. The jar just holds it."
+},
+{
+"id": "y09",
+"who": "you",
+"t": 501.714,
+"t2": 507.364,
+"text": "So the expensive one wasn't a fancy restaurant. It was just a regular sandwich, with a very large tip."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 510.764,
+"t2": 515.69,
+"text": "Exactly. Okay, let's make this simple. Five moves to keep the mosquitoes out of your jar."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 516.29,
+"t2": 522.608,
+"text": "Move one. Find your straw. Look up the expense ratio of every fund you own. If you can't find it, that's already a clue."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 523.208,
+"t2": 531.115,
+"text": "Move two. Compare it. Next to a simple index fund that does the same job. If yours costs ten or twenty times more, ask what you're getting for it."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 531.715,
+"t2": 538.532,
+"text": "Move three. Hunt the cousins. Sales loads, account fees, adviser fees, plan fees. Add them all up, in dollars, per year."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 539.132,
+"t2": 546.09,
+"text": "Move four. Think in decades, not in years. One percent this year is small. One percent of everything, for forty years, is a house."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 546.69,
+"t2": 553.886,
+"text": "Move five. Check once a year. Fees can change, and life changes. A five-minute check is the cheapest money job you will ever do."
+},
+{
+"id": "b05",
+"who": "bea",
+"t": 554.486,
+"t2": 558.813,
+"text": "And then leave it alone, honey. A jar you keep shaking doesn't grow either."
+},
+{
+"id": "f46b",
+"who": "finn",
+"t": 559.413,
+"t2": 565.403,
+"text": "Five minutes, once a year. That's the whole homework. Even I can do that, and I still lose my house keys every week."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 568.803,
+"t2": 575.649,
+"text": "So how did it end? He kept putting in his five hundred dollars. Every month. The jar kept growing. And Sip got smaller, and smaller."
+},
+{
+"id": "s12",
+"who": "sip",
+"t": 576.249,
+"t2": 579.653,
+"text": "I'll just be over here. On the rim. Being very, very small."
+},
+{
+"id": "y10",
+"who": "you",
+"t": 580.253,
+"t2": 582.586,
+"text": "You can stay, Sip. Just with that tiny straw."
+},
+{
+"id": "s13",
+"who": "sip",
+"t": 583.185,
+"t2": 586.205,
+"text": "That's... actually very kind. I'll bring my own leaf."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 586.805,
+"t2": 592.97,
+"text": "Remember: the biggest fees aren't the ones that hurt today. They're the ones you never see, that quietly drink for forty years."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 593.57,
+"t2": 600.705,
+"text": "One percent is not one percent. It's one percent of everything, every year, forever. So find the straw in your jar, and make it small."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 602.705,
+"t2": 611.794,
+"text": "That's it! If this made you check your fund, it was worth it. Subscribe for more money stories, and tell me in the comments how big your straw turned out to be. I'm Finn. See you next time."
+}
+]
+}

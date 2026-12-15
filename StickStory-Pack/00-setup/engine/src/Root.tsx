@@ -43,6 +43,9 @@ import { Fin25VideoB, B_DUR as F25B_DUR } from "./videos/fin25-oneday/VideoB";
 import { FilmA as Fin27A, A_DUR as F27A_DUR } from "./videos/fin27-free/FilmA";
 import { FilmA as Fin28A, A_DUR as F28A_DUR } from "./videos/fin28-rent/FilmA";
 import { Fin28VideoB, B_DUR as F28B_DUR } from "./videos/fin28-rent/VideoB";
+import { FilmA as Fin29A, A_DUR as F29A_DUR } from "./videos/fin29-fees/FilmA";
+import { Fin29VideoB, B_DUR as F29B_DUR } from "./videos/fin29-fees/VideoB";
+import { Thumb1 as F29T1, Thumb2 as F29T2, Thumb3 as F29T3 } from "./videos/fin29-fees/Thumbs";
 import { Thumb1 as F28T1, Thumb2 as F28T2, Thumb3 as F28T3 } from "./videos/fin28-rent/Thumbs";
 import { Fin27VideoB, B_DUR as F27B_DUR } from "./videos/fin27-free/VideoB";
 import { Thumb1 as F27T1, Thumb2 as F27T2, Thumb3 as F27T3 } from "./videos/fin27-free/Thumbs";
@@ -151,6 +154,11 @@ export const Root: React.FC = () => <>
       <Composition id="Fin27Thumb2" component={F27T2} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin27Thumb3" component={F27T3} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin28RentA" component={Fin28A} durationInFrames={F28A_DUR * 30} fps={30} width={1920} height={1080} />
+      <Composition id="Fin29FeesA" component={Fin29A} durationInFrames={F29A_DUR * 30} fps={30} width={1920} height={1080} />
+      <Composition id="Fin29FeesB" component={Fin29VideoB} durationInFrames={Math.ceil(F29B_DUR * 30)} fps={30} width={1920} height={1080} />
+      <Composition id="Fin29Thumb1" component={F29T1} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="Fin29Thumb2" component={F29T2} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="Fin29Thumb3" component={F29T3} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin28RentB" component={Fin28VideoB} durationInFrames={Math.ceil(F28B_DUR * 30)} fps={30} width={1920} height={1080} />
       <Composition id="Fin28Thumb1" component={F28T1} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin28Thumb2" component={F28T2} durationInFrames={1} fps={30} width={1920} height={1080} />
