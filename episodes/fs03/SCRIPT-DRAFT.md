@@ -1,81 +1,82 @@
-# fs03 – CRYPTO. — "You Bought The Top."  (DRAFT v1, for owner review)
+# fs03 – CRYPTO. — "You Bought The Top."  (DRAFT v2 – story, not explanation)
 
-Shadow = HYPE / FOMO. ≈ 3:45. All numbers illustrative; ROCKETCOIN is fictional.
-Continuity: one year after PANIC. Finn is debt-free, still investing $300/month, and his money tree is bigger. He has a $6,000 emergency fund and the STORM PLAN on the fridge.
+Owner's direction (v1 → v2): an animated STORY people feel (struggle → fall → bottom → discipline → escape), motivational ending,
+very little explaining. Narrator speaks rarely, in short poetic lines. Pictures and silence carry the story.
+Shadow = HYPE (gold sunglasses, rocket glow). ≈ 3:45. ROCKETCOIN is fictional; all numbers are illustrative.
 
-## 0. Cold open – "The top" (night, a giant glowing green candle)
-VISUAL: Finn sits in a cardboard rocket at the very top of a huge green price candle. A faceless crowd chants "TO THE MOON!" Red eyes open in the clouds.
-- NARRATOR: Every bubble sounds the same right before it pops.
-- NARRATOR: Loud. Happy. Certain.
-- SHADOW: Hold on tight, Finn. We're going to the moon.
-VISUAL: The rocket tips over the edge, and the cut goes to black on the drop.
-TITLE: **CRYPTO.** – You Bought The Top.
+## 0. THE BOTTOM (cold open) — 3:12 AM, dark floor, rain
+Finn sits on the floor; the only light is his phone: **$150**. Silence. A slow heartbeat.
+- NARRATOR: Nobody tells you what the bottom sounds like.
+- NARRATOR: It sounds… like nothing.
+Shadow rises behind him.
+- SHADOW: You were so close, Finn.
+TITLE: **CRYPTO.**
 
-## 1. The quiet forest (sunny hill, money tree, one year later)
-- NARRATOR: One year after the storm, Finn's forest was still growing. Slowly. Quietly. Boringly.
-- FINN: Three hundred dollars a month. Like clockwork.
-VISUAL: The phone buzzes non-stop. A group chat shows a green chart: "ROCKETCOIN +400% 🚀" (a new side character, MAX, a green notebook).
-- NARRATOR: Then the messages started.
+## 1. THE GRIND — "Eight months earlier"
+Montage, no narrator: 6:00 alarm → crowded bus → work → instant noodles → Finn drops $300 into the EMERGENCY jar / waters a small money tree.
+- FINN (tired, small smile): One more month.
+- NARRATOR: Finn was doing everything right.
+- NARRATOR: It just didn't feel like it.
 
-## 2. Everyone is getting rich (the phone feed comes alive)
-VISUAL: Influencers with sunglasses (coloured-book side characters), screenshots of gains, a coin chart going straight up. Shadow appears in the phone glow with gold sunglasses: HYPE.
-- SHADOW: Look at them, Finn. They're getting rich… while you're planting trees.
-- FINN: My plan works. It's just… slow.
-- SHADOW: Slow is for people who missed it.
-- NARRATOR: It has a name. FOMO. The fear of missing out.
-- NARRATOR: It doesn't feel like greed. It feels like being left behind.
+## 2. THE NOISE
+Bus window at night. The phone buzzes non-stop: MAX (a green notebook) in a new car — "QUIT MY JOB LOL 🚀".
+Outside the window, other people ride glowing rockets across the sky. Finn's reflection: tired, small.
+Shadow appears in the window glass, wearing gold sunglasses.
+- SHADOW: They didn't work harder than you, Finn.
+- SHADOW: They were just… braver.
+- FINN: Maybe I'm just slow.
+- SHADOW: Or maybe you're scared.
 
-## 3. The emergency fund (night kitchen, the STORM PLAN on the fridge)
-VISUAL: A glass jar labelled EMERGENCY FUND $6,000.
-- SHADOW: That money is just sitting there. Doing nothing.
-- FINN: That's for emergencies.
-- SHADOW: Isn't missing this… an emergency?
-VISUAL: Finn turns the STORM PLAN face down. The phone shows: BUY 5,000 ROCKET @ $1.00.
-- NARRATOR: Finn didn't know what the coin actually did.
-- NARRATOR: Nobody in the group chat did either. They only knew one thing: the price went up.
+## 3. THE PROMISE — night kitchen
+The jar: **EMERGENCY – DO NOT TOUCH. $6,000**. The STORM PLAN from PANIC is on the fridge. Finn's hand shakes over the phone.
+- SHADOW (soft, close): Just this once.
+Finn turns the plan face down. Tap: **BUY**.
+- NARRATOR: It takes one second to break a promise you made to yourself.
 
-## 4. To the moon (Finn rides the rocket up)
-VISUAL: The price rises from $1.20 to $1.40. Confetti, the crowd cheers, Finn wears sunglasses.
-- FINN: I'm up two thousand dollars! I'm a genius!
-- SHADOW: Buy more.
-- NARRATOR: But here's what nobody in the chat said out loud.
-- NARRATOR: When a price rises only because people expect it to rise… it needs new buyers to keep going.
-- NARRATOR: And by the time everyone is talking about it… the early buyers are looking for someone to sell to.
-- NARRATOR: That someone was Finn.
+## 4. THE HIGH
+Finn rides a glowing rocket up through the clouds. Confetti, cheering crowd, "+$2,000".
+He laughs like a kid; for the first time he feels like he's winning. Behind him, unseen, his little money tree is wilting.
+- FINN: I'm finally winning!
+- SHADOW: Higher, Finn. Higher.
 
-## 5. The drop (3:12 AM, red room)
-VISUAL: The price falls 40%. The group chat goes silent, and the influencers' posts vanish one by one.
-- FINN: It's just a dip. Everyone says hold.
-VISUAL: A screen reads "CREATOR WALLET: SOLD 100%", and the price falls 80% and then 97%. The rocket breaks apart.
-- NARRATOR: Overnight, the people who created the coin sold everything. It has a name too. A rug pull.
+## 5. THE FALL — 3:12 AM
+Everything goes quiet. The group chat stops. Posts vanish one by one. The rocket cracks.
+Finn falls through a black sky full of red, crashes into a desert of broken rockets.
 - FINN: Where did everyone go?
-- SHADOW: Some of them were never here, Finn. (fake hype accounts and bots)
-VISUAL: The balance drops from $5,000 to $150.
+- SHADOW: They left, Finn. With your money.
+(Back to the cold-open shot: $150.)
 
-## 6. The rocket graveyard (a desert of broken rockets and coin tombstones)
-- NARRATOR: Thousands of coins have been created. Many are now worth almost nothing.
-- NARRATOR: Not every crypto project is a scam. But hype is never a reason to buy anything.
-VISUAL: The phone rings with a real emergency: a $1,200 dental bill. The emergency jar holds only $1,000.
-- SHADOW (calm, the DEBT callback): You could always… use the card.
-- FINN: No. Not again.
+## 6. THE CHOICE — rocket graveyard, rain
+The phone rings: a real emergency – a $1,200 bill. The jar holds what's left: $1,000.
+- SHADOW (warm, like an old friend): Use the card. Like old times.
+Finn reaches for the card. In a puddle he sees his reflection: his red scarf turning grey.
+Flashes: the chains of DEBT, the waiting room of PANIC.
+- FINN (whisper): No.
+- FINN (louder, standing up): No.
+Shadow's glow flickers for the first time.
+- NARRATOR: The bottom isn't where you lose.
+- NARRATOR: It's where you decide.
 
-## 7. The rules (kitchen, morning light)
-VISUAL: Finn turns the STORM PLAN back over and writes new lines:
-"BEFORE I BUY ANYTHING:
-1. Do I understand how it makes money?
-2. Would I buy it if nobody was talking about it?
-3. Can I afford to lose ALL of it?
-4. Never emergency money. Never borrowed money."
-- NARRATOR: Taking a risk isn't always wrong.
-- NARRATOR: Gambling with money you need… is.
-VISUAL: The hill again. While Finn was chasing rockets, the quiet forest kept growing.
-- NARRATOR: The forest never made headlines. It never went to the moon. It just kept growing.
+## 7. DAY 1 — the discipline montage (the heart of the film)
+Big white day counters, rising music, every day the same small fight – and every day Shadow is a little smaller.
+- **DAY 1** – 5:30 alarm. Finn pays the bill: the last $1,000 + an extra shift. Deletes the app. Mutes the chat.
+  He turns the plan face up and adds one line: *"Never buy what I can't afford to lose."*
+- **DAY 7** – Cooks rice. Walks instead of the bus. Puts $20 in the jar.
+- **DAY 30** – Night. Shadow taps on the window: "Just one coin…" Finn closes the curtain.
+- **DAY 90** – The jar line climbs. Finn runs up the hill in the rain.
+- **DAY 180** – Finn kneels by the wilted money tree and waters it. One green leaf.
+- NARRATOR: Discipline isn't one big decision.
+- NARRATOR: It's the same small one… made again tomorrow.
+- FINN (strong now): One more month.
 
-## 8. The next rocket (a few months later)
-VISUAL: The phone buzzes: "ROCKETCOIN 2.0 🚀🚀".
-- SHADOW: This one's different.
-- FINN: That's what you said last time.
-VISUAL: Finn mutes the group chat. Red eyes show in the phone's black screen.
+## 8. THE ESCAPE — DAY 365, sunrise on the hill
+The tree is bigger than ever, full of golden fruit. The jar is full again. Finn's scarf is bright red.
+The phone buzzes: **ROCKETCOIN 2.0 🚀🚀**. Finn smiles, puts the phone face down in the grass.
+Shadow, now tiny, at his feet:
 - SHADOW: There's always another rocket, Finn.
-END CARD: **IF EVERYONE'S TALKING ABOUT IT… YOU'RE LATE.**
-Disclaimer: Illustrative story. Fictional coin. Not financial advice.
+- FINN: Let it fly. I'm staying.
+Shadow fades into the morning light.
+- NARRATOR: Fast money will always find you.
+- NARRATOR: Freedom… is built slowly.
+END CARD: **THE ROCKET FALLS. THE FOREST STAYS.**
+Small print: Illustrative story. Fictional coin. Not financial advice.
