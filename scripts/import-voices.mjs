@@ -58,6 +58,17 @@ const VOICE_FX = {
     af: 'aresample=24000,asetrate=24000*0.7937,aresample=44100,atempo=1.26,',
     js: (x, sr) => echo(demon(onePole(x, sr, 5200), sr), sr, [[0.09, 0.3], [0.21, 0.19], [0.37, 0.11], [0.55, 0.06], [0.8, 0.035]]),
   },
+  // fs02 re-render+ (owner picked sample "B – Demon Double"): Finn −4 semitones (clean, rubberband) + a growl one octave lower
+  // underneath, presence EQ so words stay clear, only a short room (the old long echo smeared the words).
+  shadowDemon2: {
+    af:
+      'aresample=44100,asplit[a][b];[a]rubberband=pitch=0.794:pitchq=quality[x];' +
+      '[b]rubberband=pitch=0.5:pitchq=quality,lowpass=f=1400,volume=4,asoftclip=type=tanh,volume=0.3[y];' +
+      '[x][y]amix=inputs=2:weights=1 0.6:normalize=0,highpass=f=55,equalizer=f=320:t=o:w=1:g=-3,' +
+      'equalizer=f=2900:t=o:w=1.2:g=5,acompressor=threshold=-22dB:ratio=3:attack=5:release=120:makeup=3,' +
+      'aecho=0.85:0.6:32|58:0.13|0.08,',
+    js: (x) => x,
+  },
   narrator: {af: '', js: (x, sr) => echo(warmth(x, sr, 0.35), sr, [[0.035, 0.07], [0.06, 0.05]])},
 };
 function onePole(x, sr, fc) {

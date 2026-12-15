@@ -81,7 +81,7 @@ export const AudioTracks: React.FC<{schedule: Schedule}> = ({schedule}) => {
 };
 
 /** Renders a whole episode: every scene in order, plus all voices, sfx and music. */
-export const EpisodePlayer: React.FC<{episodeId: string; letterbox?: boolean}> = ({episodeId, letterbox = true}) => {
+export const EpisodePlayer: React.FC<{episodeId: string; letterbox?: boolean; audio?: boolean}> = ({episodeId, letterbox = true, audio = true}) => {
   const ep = buildEpisode(getEpisode(episodeId));
   const {width, height} = useVideoConfig();
   return (
@@ -93,7 +93,7 @@ export const EpisodePlayer: React.FC<{episodeId: string; letterbox?: boolean}> =
           </SceneProvider>
         </Sequence>
       ))}
-      <AudioTracks schedule={ep.global} />
+      {audio && <AudioTracks schedule={ep.global} />}
       {letterbox && <Letterbox size={width >= height ? 34 : 22} />}
     </AbsoluteFill>
   );

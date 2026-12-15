@@ -161,7 +161,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   Score: nightRain warmPiano shopping interest prison sadPiano rising dawn.
 - **Voices = free local TTS (owner's request, no ElevenLabs for this series)**: Kokoro (open-source) via `scripts/tts-local.py`.
   Narrator `fsNarrator` = am_michael at speed 0.95 (owner asked for a bit faster after fs01, which used 0.86); Finn = am_puck; Shadow = Finn's voice pitched down 4 semitones + ghostly echo
-  (`voiceFx` in cast.json, applied by the importer; from fs02 `shadowDemon` adds a growl + whisper layer). Never change these voices.
+  (`voiceFx` in cast.json, applied by the importer; from fs02 `shadowDemon2` = owner-picked sample "B – Demon Double": clean −4 st + octave-down growl, presence EQ, short room only; fs02 first render used `shadowDemon`). Never change these voices.
   Pipeline: `npm run lines -- fsXX` → `python3 scripts/tts-local.py fsXX` → `npm run voices:import -- fsXX`.
   First time on a new computer: `pip install kokoro-onnx soundfile` (model ~350 MB downloads itself into `.kokoro/`).
   Delivery tags only change speed (slow/whisper → slower, excited/desperate → faster); write the emotion into the words.
@@ -178,7 +178,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Locations used: bedroom (night storm / morning / prison / dawn), electronics store, boutique, restaurant, furniture showroom,
   beach, midnight desk, under-the-bed void, corridor of windows, street. Side characters: coloured-book passers-by.
 
-### fs02 – "PANIC." – The Day You Sold Everything (≈ 3:56)
+### fs02 – "PANIC." – The Day You Sold Everything (≈ 3:55, re-rendered with voice B)
 - Shadow = FEAR (receptionist name plate "FEAR"). Two years after fs01 Finn is debt-free and invests $300/month in an index fund
   ("planting a forest") → $20,000 = 200 shares × $100 (illustrative). Crash −35% → $13,000; he checks 47 times a day; nightmare
   paper boat on a sea of falling red candles; sells everything at 2:14 AM ("LOSS: LOCKED IN"). Waits in a waiting room
@@ -188,7 +188,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   Shadow's eyes in the pond: "See you next storm, Finn." End: "DON'T LET FEAR PRESS THE BUTTON."
 - Money tree on the hill = Finn's investments (keep it growing in later episodes). Price path: `pricePath()` in `src/episodes/fs02/kit.tsx`.
 - Locations used: night living room (red), sunny hill + pond + money tree (day / storm / clearing), storm sea, waiting room, kitchen.
-- Audio firsts: CC0 SFX Kit sounds (`public/sfx-free/`), Shadow voiceFx `shadowDemon`, sfx crowdPanic waves wind distantScream
+- Audio firsts: CC0 SFX Kit sounds (`public/sfx-free/`), Shadow voiceFx `shadowDemon2`, long sfx duck under speech, sfx crowdPanic waves wind distantScream
   whisperSwarm tickerFall, music panic storm waitRoom steady.
 
 ## 7. Environment notes

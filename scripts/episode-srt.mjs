@@ -26,3 +26,4 @@ const srt = data.lines.map((l, i) => `${i + 1}\n${ts(l.start)} --> ${ts(l.end)}\
 fs.writeFileSync(`out/${ep}.srt`, srt);
 fs.writeFileSync(`out/${ep}.lines.json`, JSON.stringify(data, null, 1));
 console.log(`out/${ep}.srt  (${data.lines.length} lines, ${data.duration.toFixed(1)} s)`);
+if (data.chapters) console.log(`chapters:\n${data.chapters.join("\n")}`);
