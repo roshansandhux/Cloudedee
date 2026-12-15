@@ -50,6 +50,7 @@ import { FilmA as Fin30A, A_DUR as F30A_DUR } from "./videos/fin30-match/FilmA";
 import { Fin30VideoB, B_DUR as F30B_DUR } from "./videos/fin30-match/VideoB";
 import { Thumb1 as F30T1, Thumb2 as F30T2, Thumb3 as F30T3 } from "./videos/fin30-match/Thumbs";
 import { FilmA as Fin31A, A_DUR as F31A_DUR } from "./videos/fin31-subscribed/FilmA";
+import { PosterCompare, PosterOneDay, PosterMinimum, PosterFree, PosterRent, PosterFees, PosterMatch } from "./videos/film-posters/Posters";
 import { DayOneSheet } from "./videos/style-dayone/Sheet";
 import { Fin31VideoB, B_DUR as F31B_DUR } from "./videos/fin31-subscribed/VideoB";
 import { Thumb1 as F31T1, Thumb2 as F31T2, Thumb3 as F31T3 } from "./videos/fin31-subscribed/Thumbs";
@@ -174,6 +175,13 @@ export const Root: React.FC = () => <>
       <Composition id="Fin31Thumb2" component={F31T2} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin31Thumb3" component={F31T3} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin31SubsB" component={Fin31VideoB} durationInFrames={Math.ceil(F31B_DUR * 30)} fps={30} width={1920} height={1080} />
+      <Composition id="PosterCompare" component={PosterCompare} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="PosterOneDay" component={PosterOneDay} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="PosterMinimum" component={PosterMinimum} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="PosterFree" component={PosterFree} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="PosterRent" component={PosterRent} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="PosterFees" component={PosterFees} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="PosterMatch" component={PosterMatch} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="DayOneSheet" component={DayOneSheet} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin31SubsA" component={Fin31A} durationInFrames={F31A_DUR * 30} fps={30} width={1920} height={1080} />
       <Composition id="Fin30MatchB" component={Fin30VideoB} durationInFrames={Math.ceil(F30B_DUR * 30)} fps={30} width={1920} height={1080} />
