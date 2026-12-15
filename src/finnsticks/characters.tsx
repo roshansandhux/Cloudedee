@@ -372,6 +372,8 @@ export type ShadowProps = {
   shades?: number;
   /** STAY look (fs04): office lanyard + ID badge with this text */
   badge?: string;
+  /** call-centre headset (fs05 "bank security officer") */
+  headset?: boolean;
 };
 
 export const Shadow: React.FC<ShadowProps> = (p) => {
@@ -500,13 +502,22 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
         strokeWidth={3}
         strokeLinejoin="round"
       />
+      {p.headset && (
+        <g>
+          <path d="M -128 -372 Q -132 -530 0 -532 Q 132 -530 128 -372" stroke="#2a2a33" strokeWidth={12} fill="none" />
+          <rect x={-146} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke="#ff2b2b" strokeWidth={3} />
+          <rect x={116} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke="#ff2b2b" strokeWidth={3} />
+          <path d="M -132 -350 Q -110 -300 -50 -306" stroke="#2a2a33" strokeWidth={7} fill="none" />
+          <circle cx={-46} cy={-306} r={10} fill="#3a3a44" stroke="#ff2b2b" strokeWidth={2} />
+        </g>
+      )}
       {p.badge && (
         <g>
           <path d="M -60 -262 L -6 -170 M 60 -262 L 6 -170" stroke="#c9a33a" strokeWidth={7} strokeLinecap="round" />
           <rect x={-46} y={-176} width={92} height={112} rx={8} fill="#f1ece0" stroke="#ff2b2b" strokeWidth={4} />
           <rect x={-46} y={-176} width={92} height={26} rx={6} fill="#d1001c" />
           <circle cx={0} cy={-124} r={20} fill="#0e080b" />
-          <text x={0} y={-80} textAnchor="middle" fontFamily="Bebas Neue, Impact, sans-serif" fontSize={30} fill="#16111a">{p.badge}</text>
+          <text x={0} y={-80} textAnchor="middle" fontFamily="Bebas Neue, Impact, sans-serif" fontSize={Math.min(30, 190 / p.badge.length)} fill="#16111a">{p.badge}</text>
         </g>
       )}
       <Arm side={-1} spec={arms[0]} color="#0e080b" glove="#0e080b" claw />

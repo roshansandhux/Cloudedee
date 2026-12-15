@@ -1112,6 +1112,81 @@ music.finale = () => {
   return sequence({bpm: 76, bars: 8}, ev, {reverb: 0.45});
 };
 
+// ---------- FINN STICKS #5 "SCAM." (the call) ----------
+/** Grocery store: fridge hum, soft distant till beeps. */
+sfx.storeHum = () => {
+  const len = 6;
+  const x = lowpass(noiseBuf(len), 400);
+  mix(x, osc(len, 60, 'tri'), 0, 0.05);
+  mix(x, osc(len, 120, 'sine'), 0, 0.03);
+  [0.8, 2.9, 4.6].forEach((t, i) => mix(x, env(osc(0.12, 1900 + i * 80), expDecay(30)), t, 0.06));
+  return x;
+};
+/** The world freezing: a reversed swell that stops dead, plus a glassy shimmer. */
+sfx.freeze = () => {
+  const len = 2.4;
+  const sw = env(mix(osc(len, (t) => 200 + 600 * (t / len), 'saw'), lowpass(noiseBuf(len), 1500), 0, 0.3), (t) => (t / len) ** 2);
+  const x = lowpass(sw, 2200);
+  for (let i = 0; i < 6; i++) mix(x, env(osc(1.2, midi(84 + i * 2)), expDecay(4)), 1.9 + i * 0.03, 0.08);
+  return reverb(x, 0.4, 1.3);
+};
+/** Line goes dead: click, then the flat disconnect tone. */
+sfx.lineDead = () => {
+  const x = buf(2.2);
+  mix(x, env(noiseBuf(0.02), expDecay(200)), 0, 0.6);
+  for (let i = 0; i < 3; i++) mix(x, env(osc(0.35, 480, 'sine'), adsr(0.01, 0.02, 0.8, 0.02)), 0.3 + i * 0.6, 0.35);
+  return x;
+};
+/** "This number is not in service": three rising tones, then a cold hum. */
+sfx.notInService = () => {
+  const x = buf(3);
+  [913.8, 1370.6, 1776.7].forEach((f, i) => mix(x, env(osc(0.3, f), adsr(0.01, 0.02, 0.9, 0.03)), i * 0.33, 0.25));
+  mix(x, env(lowpass(osc(2, 55, 'saw'), 200), adsr(0.3, 0.2, 0.7, 0.5)), 1.0, 0.3);
+  return x;
+};
+
+// Scam pulse: a polite, glossy "hold music" pulse with a clock that never stops (calm on top, wrong underneath).
+music.scamPulse = () => {
+  const ev = [];
+  const prog = [[50, 57, 62, 65], [49, 56, 61, 64], [47, 54, 59, 62], [46, 53, 58, 65]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(lowpass(osc(0.3, midi(ch[0] - 12), 'saw'), 500), expDecay(8)), 0.2]);
+    for (let s = 0; s < 4; s++) ev.push([bar * 4 + s, tick, 0.16]);
+    ch.forEach((n) => ev.push([bar * 4, (b) => env(osc(b * 4, midi(n + 12), 'tri'), adsr(1, 0.4, 0.6, 1)), 0.03]));
+    ev.push([bar * 4 + 2, () => glock(ch[2] + 24), 0.05]);
+    ev.push([bar * 4, () => sfx.heartbeat(), 0.18]);
+  }
+  return sequence({bpm: 96, bars: 8}, ev, {reverb: 0.3});
+};
+// Fight back: determined minor drive – steady drums, rising cello line.
+music.fightBack = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[45, 52, 57, 60], [48, 55, 60, 64], [43, 50, 55, 59], [41, 48, 53, 57]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    [0, 1.5, 2.5].forEach((b) => ev.push([bar * 4 + b, k.kick, 0.45]));
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, k.snare, 0.22]));
+    for (let b = 0; b < 8; b++) ev.push([bar * 4 + b * 0.5, k.hat, 0.07]);
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => piano(ch[(s % 3) + 1] + 12, 0.7, 0.9), 0.08]);
+    ev.push([bar * 4, (b) => cello(ch[1] + 12, b * 4, 5), 0.07]);
+  }
+  return sequence({bpm: 104, bars: 8}, ev, {reverb: 0.3});
+};
+// Home light: small, warm, a little sad – piano and soft pad (calling Mum at night).
+music.homeLight = () => {
+  const ev = [];
+  const prog = [[53, 60, 65, 69], [48, 55, 60, 64], [50, 57, 62, 65], [46, 53, 58, 62]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4, 0.6), 0.28]);
+    [0, 1.5, 2, 3].forEach((b, i) => ev.push([bar * 4 + b, () => piano(ch[(i % 3) + 1] + 12, 2, 0.5), 0.09]));
+    ev.push([bar * 4, (b) => env(mix(osc(b * 4, midi(ch[1]), 'tri'), osc(b * 4, midi(ch[2]) * 1.003, 'tri'), 0, 0.8), adsr(1.2, 0.5, 0.7, 1.2)), 0.05]);
+  }
+  return sequence({bpm: 70, bars: 8}, ev, {reverb: 0.45});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

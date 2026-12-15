@@ -340,6 +340,22 @@
       "file": "sfx/laundry.wav",
       "duration": 6
     },
+    "storeHum": {
+      "file": "sfx/storeHum.wav",
+      "duration": 6
+    },
+    "freeze": {
+      "file": "sfx/freeze.wav",
+      "duration": 3.96
+    },
+    "lineDead": {
+      "file": "sfx/lineDead.wav",
+      "duration": 2.2
+    },
+    "notInService": {
+      "file": "sfx/notInService.wav",
+      "duration": 3
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -569,6 +585,18 @@
     "finale": {
       "file": "music/finale.wav",
       "duration": 25.263
+    },
+    "scamPulse": {
+      "file": "music/scamPulse.wav",
+      "duration": 20
+    },
+    "fightBack": {
+      "file": "music/fightBack.wav",
+      "duration": 18.462
+    },
+    "homeLight": {
+      "file": "music/homeLight.wav",
+      "duration": 27.429
     }
   }
 }

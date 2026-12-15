@@ -216,5 +216,27 @@
       "speed": 0.95
     },
     "note": "Finn Sticks side character – kind teal book, Finn's new boss."
+  },
+  "agent": {
+    "name": "Bank Agent (fs05)",
+    "voice": "Kokoro af_heart (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "speed": 1.0
+    },
+    "note": "Finn Sticks side character – Finn's REAL bank's fraud agent, warm sky-blue book with headset."
+  },
+  "mum": {
+    "name": "Finn's Mum (fs05)",
+    "voice": "Kokoro bf_isabella (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "bf_isabella",
+      "speed": 0.95
+    },
+    "note": "Finn Sticks side character – Finn's mum, lavender book with bun and glasses."
   }
 }
