@@ -1,0 +1,263 @@
+[
+  {
+    "id": "n01",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet, slow] Nobody tells you what the bottom sounds like.",
+    "chars": 59,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[whisper, slow] It sounds… like nothing.",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "s01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, cruel] You were so close, Finn.",
+    "chars": 38,
+    "hasAudio": false
+  },
+  {
+    "id": "f01",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[tired, small smile] One more month.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, quiet] Finn was doing everything right.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "n04",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] It just didn't feel like it.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "s02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[warm, smooth] They didn't work harder than you, Finn.",
+    "chars": 54,
+    "hasAudio": false
+  },
+  {
+    "id": "s03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smiling] They were just… braver.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "f02",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, hurt] Maybe I'm just slow.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "s04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft] Or maybe you're scared.",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "s05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, close] Just this once.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, heavy] It takes one second to break a promise you made to yourself.",
+    "chars": 74,
+    "hasAudio": false
+  },
+  {
+    "id": "f03",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[excited, laughing] I'm finally winning!",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "s06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[delighted] Higher, Finn. Higher.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "f04",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[shaking, quiet] Where did everyone go?",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "s07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[calm] They left, Finn. With your money.",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "s08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[warm, like an old friend] Use the card. Like old times.",
+    "chars": 56,
+    "hasAudio": false
+  },
+  {
+    "id": "f05",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[whisper] No.",
+    "chars": 13,
+    "hasAudio": false
+  },
+  {
+    "id": "f06",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[firm, louder] No.",
+    "chars": 18,
+    "hasAudio": false
+  },
+  {
+    "id": "n06",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] The bottom isn't where you lose.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "n07",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, strong] It's where you decide.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "s09",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering at the window] Just one coin…",
+    "chars": 41,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, slow] Discipline isn't one big decision.",
+    "chars": 47,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, strong] It's the same small one… made again tomorrow.",
+    "chars": 60,
+    "hasAudio": false
+  },
+  {
+    "id": "f07",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[strong, quiet smile] One more month.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "s10",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[small, fading] There's always another rocket, Finn.",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "f08",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm, smiling] Let it fly. I'm staying.",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm] Fast money will always find you.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, slow] Freedom… is built slowly.",
+    "chars": 38,
+    "hasAudio": false
+  }
+]

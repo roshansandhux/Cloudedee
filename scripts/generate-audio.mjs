@@ -884,6 +884,103 @@ sfx.tickerFall = () => {
   return x;
 };
 
+// ---------- FINN STICKS #3 "CRYPTO." (hype, fall, discipline) ----------
+/** Rocket launch: low engine roar rising into a whoosh. */
+sfx.rocketLaunch = () => {
+  const len = 3.2;
+  const roar = lowpass(noiseBuf(len), (t) => 300 + 2200 * (t / len) ** 2);
+  const x = env(roar, (t) => Math.min(1, t * 2) * (1 - Math.max(0, t - 2.6) / 0.6));
+  mix(x, env(osc(len, (t) => 40 + 90 * (t / len) ** 2, 'saw'), adsr(0.3, 0.5, 0.8, 0.6)), 0, 0.25);
+  return lowpass(x, 5000);
+};
+/** Happy crowd cheering "to the moon" (toned voices, no hiss). */
+sfx.crowdCheer = () => {
+  const len = 4;
+  const x = buf(len);
+  for (let i = 0; i < 26; i++) {
+    const l = 0.6 + rnd() * 1.1;
+    const p = 170 + rnd() * 220;
+    mix(x, env(voice(l, (t) => p * (1 + 0.35 * (t / l)), 600 + rnd() * 500, 1300 + rnd() * 600, {breath: 0.15}), (t, L) => Math.sin((Math.PI * t) / L)), rnd() * (len - l), 0.16);
+  }
+  return reverb(lowpass(x, 3000), 0.3, 1);
+};
+/** Something big cracking (the rocket breaking). */
+sfx.crack = () => {
+  const x = buf(1.4);
+  for (let i = 0; i < 9; i++) mix(x, env(lowpass(noiseBuf(0.08), 2500 - i * 150), expDecay(60)), i * 0.035 + rnd() * 0.02, 0.6);
+  mix(x, env(osc(1.2, (t) => 70 * Math.exp(-t * 2)), expDecay(4)), 0, 0.7);
+  return reverb(x, 0.3, 1.2);
+};
+/** Long fall: a deep descending whoosh. */
+sfx.fall = () => {
+  const len = 3;
+  const x = bandpass(noiseBuf(len), (t) => 1400 * Math.pow(0.15, t / len) + 120, 2);
+  mix(x, env(osc(len, (t) => 300 * Math.pow(0.2, t / len), 'sine'), adsr(0.2, 0.4, 0.7, 0.6)), 0, 0.25);
+  return env(x, adsr(0.3, 0.5, 0.9, 0.8));
+};
+/** Group chat going off: rapid little pings. */
+sfx.pings = () => {
+  const x = buf(2.6);
+  for (let i = 0; i < 11; i++) mix(x, env(osc(0.18, midi(84 + (i % 4) * 3)), expDecay(25)), i * 0.21 + rnd() * 0.05, 0.4);
+  return reverb(x, 0.15, 0.6);
+};
+/** Inside a night bus: engine hum + soft road rumble. */
+sfx.bus = () => {
+  const len = 5;
+  const x = lowpass(noiseBuf(len), 260);
+  mix(x, osc(len, (t) => 52 + 3 * Math.sin(TAU * 0.3 * t), 'saw'), 0, 0.06);
+  return env(lowpass(x, 400), (t) => 0.8 + 0.2 * Math.sin(TAU * 0.5 * t));
+};
+
+// Hype: glossy, euphoric four-on-the-floor (temptation).
+music.hype = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[57, 61, 64, 69], [52, 56, 59, 64], [54, 57, 61, 66], [50, 54, 57, 62]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    for (let b = 0; b < 4; b++) ev.push([bar * 4 + b, k.kick, 0.55]);
+    for (let b = 0; b < 4; b++) ev.push([bar * 4 + b + 0.5, k.hat, 0.12]);
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, k.snare, 0.22]));
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(lowpass(osc(0.3, midi(ch[0] - 24), 'saw'), 700), expDecay(9)), 0.22]);
+    [0, 1.5, 3].forEach((b) => ch.forEach((n) => ev.push([bar * 4 + b, () => env(lowpass(osc(0.35, midi(n), 'saw'), 2600), expDecay(7)), 0.05])));
+    for (let s = 0; s < 16; s++) ev.push([bar * 4 + s * 0.25, () => env(osc(0.12, midi(ch[s % 4] + 12), 'tri'), expDecay(20)), 0.06]);
+  }
+  return sequence({bpm: 124, bars: 8}, ev, {reverb: 0.3});
+};
+// Grind: tired, gentle minor piano over a soft clock (daily struggle).
+music.grind = () => {
+  const ev = [];
+  const prog = [[45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59], [40, 47, 52, 55]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4, 0.6), 0.3]);
+    [0, 1, 2, 3].forEach((b) => ev.push([bar * 4 + b, () => piano(ch[1 + (b % 3)] + 12, 1.5, 0.5), 0.1]));
+    for (let b = 0; b < 8; b++) ev.push([bar * 4 + b * 0.5, () => highpass(env(osc(0.03, 2400, 'sine'), expDecay(200)), 1200), 0.05]);
+  }
+  return sequence({bpm: 72, bars: 8}, ev, {reverb: 0.4});
+};
+// Day One: motivational build – piano ostinato, then drums + strings climb (discipline montage).
+music.dayOne = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[50, 57, 62, 65], [46, 53, 58, 62], [53, 60, 65, 69], [48, 55, 60, 64]];
+  for (let bar = 0; bar < 16; bar++) {
+    const ch = prog[bar % 4];
+    const lift = bar / 15;
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => piano(ch[(s % 3) + 1] + 12, 0.8, 0.8), 0.1 + lift * 0.04]);
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4), 0.28]);
+    if (bar >= 4) ch.forEach((n) => ev.push([bar * 4, (b) => cello(n, b * 4, 5), 0.05 + lift * 0.05]));
+    if (bar >= 8) {
+      [0, 2.5].forEach((b) => ev.push([bar * 4 + b, k.kick, 0.5]));
+      [1, 3].forEach((b) => ev.push([bar * 4 + b, k.snare, 0.3 + lift * 0.1]));
+      for (let b = 0; b < 8; b++) ev.push([bar * 4 + b * 0.5, k.hat, 0.08]);
+    }
+    if (bar >= 12) ev.push([bar * 4, () => env(osc(0.9, (t) => midi(ch[0] - 24) * (1 + 0.1 * Math.exp(-t * 20))), expDecay(4)), 0.45]);
+  }
+  return sequence({bpm: 96, bars: 16}, ev, {reverb: 0.35});
+};
+
 // Panic: fast clock, ticker clicks, heartbeat, low pulsing strings that keep climbing.
 music.panic = () => {
   const ev = [];

@@ -304,6 +304,30 @@
       "file": "sfx/tickerFall.wav",
       "duration": 2.2
     },
+    "rocketLaunch": {
+      "file": "sfx/rocketLaunch.wav",
+      "duration": 3.2
+    },
+    "crowdCheer": {
+      "file": "sfx/crowdCheer.wav",
+      "duration": 5.2
+    },
+    "crack": {
+      "file": "sfx/crack.wav",
+      "duration": 2.84
+    },
+    "fall": {
+      "file": "sfx/fall.wav",
+      "duration": 3
+    },
+    "pings": {
+      "file": "sfx/pings.wav",
+      "duration": 3.32
+    },
+    "bus": {
+      "file": "sfx/bus.wav",
+      "duration": 5
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -493,6 +517,18 @@
     "dawn": {
       "file": "music/dawn.wav",
       "duration": 25.263
+    },
+    "hype": {
+      "file": "music/hype.wav",
+      "duration": 15.484
+    },
+    "grind": {
+      "file": "music/grind.wav",
+      "duration": 26.667
+    },
+    "dayOne": {
+      "file": "music/dayOne.wav",
+      "duration": 40
     },
     "panic": {
       "file": "music/panic.wav",
