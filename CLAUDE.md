@@ -63,7 +63,9 @@ add an entry to `src/cast.json` with a `look`, add a row here, then check the mo
 8. **Render**: `npm run render -- epXX` → `out/epXX.mp4` (auto-mastered to −14 LUFS, −1.5 dBTP; voices are
    loudness-matched to −16 LUFS on import; music default volume 0.4 and ducks under speech). Send it to the owner.
 9. **Update §5 continuity notes**, commit.
-10. **On request**: 3 thumbnails (episode badge, big readable text, soft – not over-sharpened), title ideas,
+10. **After EVERY finished video (owner's standing request)**: give the owner, as copy-ready text in chat, a title (+2 alternatives)
+    and a YouTube description with chapter timestamps taken from the final render (`chapters()` in `src/engine/episode.ts`).
+11. **On request**: 3 thumbnails (episode badge, big readable text, soft – not over-sharpened), title ideas,
     YouTube description with chapter timestamps (`chapters()` in `src/engine/episode.ts`, scene `title`s),
     9:16 Shorts in `src/shorts.ts` (render `npm run render -- epXX-short1`; includes "Full episode on YouTube" button).
 

@@ -6,7 +6,7 @@
     "voice_id": "",
     "text": "[quiet, disturbing] There's a monster living in your house.",
     "chars": 59,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n02",
@@ -15,7 +15,7 @@
     "voice_id": "",
     "text": "[slow] It doesn't need food.",
     "chars": 28,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n03",
@@ -24,7 +24,7 @@
     "voice_id": "",
     "text": "[slow] It doesn't need sleep.",
     "chars": 29,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n04",
@@ -33,7 +33,7 @@
     "voice_id": "",
     "text": "[low, deliberate] And every morning you wake up... it owns a little more of your future.",
     "chars": 88,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s01",
@@ -42,7 +42,7 @@
     "voice_id": "",
     "text": "[whispering into his ear] Tomorrow is payday.",
     "chars": 45,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s02",
@@ -51,7 +51,7 @@
     "voice_id": "",
     "text": "[whispering, hungry] I'm hungry.",
     "chars": 32,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f01",
@@ -60,7 +60,7 @@
     "voice_id": "",
     "text": "[excited, disbelieving] Ten thousand dollars? Seriously?",
     "chars": 56,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s03",
@@ -69,7 +69,7 @@
     "voice_id": "",
     "text": "[warm, friendly] You work hard, Finn.",
     "chars": 37,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s04",
@@ -78,7 +78,7 @@
     "voice_id": "",
     "text": "[soothing] You deserve something nice.",
     "chars": 38,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n05",
@@ -87,7 +87,7 @@
     "voice_id": "",
     "text": "[calm, ominous] That was the first time Finn fed it.",
     "chars": 52,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n06",
@@ -96,7 +96,7 @@
     "voice_id": "",
     "text": "[quiet] He didn't know it yet.",
     "chars": 30,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n07",
@@ -105,7 +105,7 @@
     "voice_id": "",
     "text": "[slow, knowing] Because the most dangerous monsters don't introduce themselves as monsters.",
     "chars": 91,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n08",
@@ -114,7 +114,7 @@
     "voice_id": "",
     "text": "[quiet] They introduce themselves as opportunities.",
     "chars": 51,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f02",
@@ -123,7 +123,7 @@
     "voice_id": "",
     "text": "[hesitant] I probably shouldn't buy this.",
     "chars": 41,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s05",
@@ -132,7 +132,7 @@
     "voice_id": "",
     "text": "[casual] It's only fifty dollars.",
     "chars": 33,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f03",
@@ -141,7 +141,7 @@
     "voice_id": "",
     "text": "[convincing himself] I'll pay it off next month.",
     "chars": 48,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s06",
@@ -150,7 +150,7 @@
     "voice_id": "",
     "text": "[approving] Exactly.",
     "chars": 20,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f04",
@@ -159,7 +159,7 @@
     "voice_id": "",
     "text": "[quiet, hesitant] I don't really need it.",
     "chars": 41,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s07",
@@ -168,7 +168,7 @@
     "voice_id": "",
     "text": "[intimate, slow] But you want it.",
     "chars": 33,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s08",
@@ -177,7 +177,7 @@
     "voice_id": "",
     "text": "[reassuring, smooth] Relax. You only have to pay $250.",
     "chars": 54,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n09",
@@ -186,7 +186,7 @@
     "voice_id": "",
     "text": "[low, building suspense] Here's the terrifying part.",
     "chars": 52,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n10",
@@ -195,7 +195,7 @@
     "voice_id": "",
     "text": "[measured] When you stop working, interest doesn't.",
     "chars": 51,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n11",
@@ -204,7 +204,7 @@
     "voice_id": "",
     "text": "[measured] When you go on vacation, interest doesn't.",
     "chars": 53,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n12",
@@ -213,7 +213,7 @@
     "voice_id": "",
     "text": "[quiet, slow] When you sleep... interest keeps accumulating.",
     "chars": 60,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n13",
@@ -222,7 +222,7 @@
     "voice_id": "",
     "text": "[clear, serious] At a 24 percent annual interest rate, a ten-thousand-dollar balance can generate about two hundred dollars in interest in a single month.",
     "chars": 154,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f05",
@@ -231,7 +231,7 @@
     "voice_id": "",
     "text": "[confused, upset] I paid two hundred and fifty dollars. Why is almost everything still there?",
     "chars": 93,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s09",
@@ -240,7 +240,7 @@
     "voice_id": "",
     "text": "[satisfied, slow] Because I got paid first.",
     "chars": 43,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n14",
@@ -249,7 +249,7 @@
     "voice_id": "",
     "text": "[slow, heavy] Imagine working forty hours a week...",
     "chars": 51,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n15",
@@ -258,7 +258,7 @@
     "voice_id": "",
     "text": "[slow] and realizing that some of those hours belong to things you bought months ago.",
     "chars": 85,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n16",
@@ -267,7 +267,7 @@
     "voice_id": "",
     "text": "[quiet] The phone you barely notice anymore.",
     "chars": 44,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n17",
@@ -276,7 +276,7 @@
     "voice_id": "",
     "text": "[quiet] The dinner you can't remember.",
     "chars": 38,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n18",
@@ -285,7 +285,7 @@
     "voice_id": "",
     "text": "[quiet] The clothes sitting at the bottom of your closet.",
     "chars": 57,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n19",
@@ -294,7 +294,7 @@
     "voice_id": "",
     "text": "[heavy] The happiness disappeared.",
     "chars": 34,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n20",
@@ -303,7 +303,7 @@
     "voice_id": "",
     "text": "[heavy, slow] But the payments stayed.",
     "chars": 38,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f06",
@@ -312,7 +312,7 @@
     "voice_id": "",
     "text": "[desperate] How do I get out?",
     "chars": 29,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s10",
@@ -321,7 +321,7 @@
     "voice_id": "",
     "text": "[calm, tempting] Take another loan.",
     "chars": 35,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s11",
@@ -330,7 +330,7 @@
     "voice_id": "",
     "text": "[smooth] You can use it to pay the first one.",
     "chars": 45,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f07",
@@ -339,7 +339,7 @@
     "voice_id": "",
     "text": "[heartbroken] Those were my dreams.",
     "chars": 35,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s12",
@@ -348,7 +348,7 @@
     "voice_id": "",
     "text": "[cold] They were expensive.",
     "chars": 27,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n21",
@@ -357,7 +357,7 @@
     "voice_id": "",
     "text": "[slow, emotional] Debt doesn't only take money.",
     "chars": 47,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n22",
@@ -366,7 +366,7 @@
     "voice_id": "",
     "text": "[slow] It can take choices.",
     "chars": 27,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n23",
@@ -375,7 +375,7 @@
     "voice_id": "",
     "text": "[gentle] The choice to leave a job you hate.",
     "chars": 44,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n24",
@@ -384,7 +384,7 @@
     "voice_id": "",
     "text": "[gentle] The choice to start something new.",
     "chars": 43,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n25",
@@ -393,7 +393,7 @@
     "voice_id": "",
     "text": "[gentle] The choice to spend your time with the people you love.",
     "chars": 64,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n26",
@@ -402,7 +402,7 @@
     "voice_id": "",
     "text": "[slow, intense] Sometimes, the real price of something isn't printed on its price tag.",
     "chars": 86,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n27",
@@ -411,7 +411,7 @@
     "voice_id": "",
     "text": "[quiet, devastating] It's measured in the years of your life you spend paying for it.",
     "chars": 85,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s13",
@@ -420,7 +420,7 @@
     "voice_id": "",
     "text": "[whispering, inviting] One more time?",
     "chars": 37,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f08",
@@ -429,7 +429,7 @@
     "voice_id": "",
     "text": "[quietly, firm] No.",
     "chars": 19,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n28",
@@ -438,7 +438,7 @@
     "voice_id": "",
     "text": "[warm, resolved] Finn finally understood.",
     "chars": 41,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n29",
@@ -447,7 +447,7 @@
     "voice_id": "",
     "text": "[measured] He couldn't defeat the monster by pretending it didn't exist.",
     "chars": 72,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n30",
@@ -456,7 +456,7 @@
     "voice_id": "",
     "text": "[firm] He had to stop feeding it.",
     "chars": 33,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n31",
@@ -465,7 +465,7 @@
     "voice_id": "",
     "text": "[building] Every unnecessary purchase he avoided weakened it.",
     "chars": 61,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n32",
@@ -474,7 +474,7 @@
     "voice_id": "",
     "text": "[building] Every extra payment toward the balance made it smaller.",
     "chars": 66,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n33",
@@ -483,7 +483,7 @@
     "voice_id": "",
     "text": "[building, hopeful] Every dollar he saved gave him back a little more control.",
     "chars": 78,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s14",
@@ -492,7 +492,7 @@
     "voice_id": "",
     "text": "[weak, pleading] But... you deserve nice things.",
     "chars": 48,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f09",
@@ -501,7 +501,7 @@
     "voice_id": "",
     "text": "[calm, strong] I deserve freedom.",
     "chars": 33,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s15",
@@ -510,7 +510,7 @@
     "voice_id": "",
     "text": "[barely audible whisper] Miss me?",
     "chars": 33,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n34",
@@ -519,7 +519,7 @@
     "voice_id": "",
     "text": "[warm, calm] Debt isn't always evil.",
     "chars": 36,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n35",
@@ -528,7 +528,7 @@
     "voice_id": "",
     "text": "[warm] Used carefully, borrowing can help you build a future.",
     "chars": 61,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n36",
@@ -537,7 +537,7 @@
     "voice_id": "",
     "text": "[serious] But when you borrow without a plan, your future can become the thing you're selling.",
     "chars": 94,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n37",
@@ -546,7 +546,7 @@
     "voice_id": "",
     "text": "[slow] Before you buy something you can't afford, ask yourself one question.",
     "chars": 76,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n38",
@@ -555,7 +555,7 @@
     "voice_id": "",
     "text": "[slow, deliberate] Do you own it?",
     "chars": 33,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "n39",
@@ -564,6 +564,6 @@
     "voice_id": "",
     "text": "[almost a whisper] Or will it own you?",
     "chars": 38,
-    "hasAudio": false
+    "hasAudio": true
   }
 ]
