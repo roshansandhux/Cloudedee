@@ -1,0 +1,45 @@
+# fin26 version B (Finn narrates, ~10.8 min): button/chain/coin SFX + film_clockwork bed at -12 dB (owner rule).
+import json, subprocess
+E = '/home/user/Cloudedee/StickStory-Pack/00-setup/engine'; TOOLS = '/home/user/Cloudedee/StickStory-Pack/00-setup/tools'; M = '/home/user/Cloudedee/StickStory-Pack/01-assets/music/'
+D = f'{E}/src/videos/fin26-minimum'; P = f'{E}/public/fin26-minimum'
+J = json.load(open(f'{D}/fin26_lines.json')); I = {l['id']: l for l in J['lines']}
+T = lambda k, fr=0: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * fr, 3)
+T2 = lambda k: I[k]['t2']
+W = lambda k, w: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * max(0, I[k]['text'].lower().find(w.lower())) / len(I[k]['text']), 3)
+c = [{'t': 0.0, 'name': 'roomtone', 'gain': -40, 'loop': True}]
+def a(t, n, g): c.append({'t': round(t, 3), 'name': n, 'gain': g})
+for k in ['f06', 'f08', 'f11', 'f15', 'f19', 'f22', 'f26', 'f29', 'f31', 'f36', 'f40', 'f45', 'f50', 'f56', 'f59']: a(T(k) - 2.2, 'boom', -20)
+for l in J['lines']:
+    if l['who'] == 'min': a(l['t'] - 0.25, 'button', -16)
+a(0.2, 'whoosh', -20); a(W('f01', 'One'), 'thud', -14); a(W('f01', 'record'), 'stamp', -14); a(W('f02', 'tiny'), 'pop', -15)
+a(W('f03', 'five thousand'), 'thud', -16); a(W('f05', 'twenty'), 'heartbeat', -18)
+for w in ['couch', 'laptop', 'flight', 'dentist', 'takeout']: a(W('f09', w), 'kaching', -18)
+a(T('f10'), 'whoosh', -18); a(W('f10', 'Interest'), 'thud', -15)
+a(W('f11', 'one hundred'), 'pop', -14); a(T('f13', 0.05), 'whoosh', -18); a(W('f13', 'Only fifty'), 'coin', -15); a(W('f14', 'four thousand'), 'error', -17)
+for i in range(6): a(T('f15') + 1 + i * (T('m04') - T('f15') - 1) / 6, 'shrink', -18)
+a(W('f18', 'treadmill'), 'whip', -18)
+a(W('f19', 'small box'), 'sparkle', -18); a(W('f20', 'law'), 'stamp', -14); a(W('f21', 'how long'), 'blip', -16); a(T('m05'), 'pop', -16)
+for k in ['One year', 'Five years', 'Ten years']: a(W('f23', k), 'chain', -14)
+a(T('f22'), 'tick', -20); a(W('f24', 'still owes'), 'thud', -14); a(W('f25', 'nineteen'), 'subhit', -10); a(W('f25b', 'thirteen'), 'stamp', -12); a(T('y06'), 'heartbeat', -16)
+a(T('f26', 0.3), 'coin', -18); a(W('f27', 'favor'), 'kaching', -16); a(T('f28', 0.5), 'tick', -20)
+a(W('f29', 'Dot'), 'pop', -15); a(W('d02', 'Pick'), 'click', -12); a(T('f30', 0.5), 'shrink', -16); a(T('d03', 0.6), 'coin', -15)
+a(T('f31', 0.4), 'whoosh', -18); a(W('f32', 'fifty-seven'), 'powerup', -16); a(W('f33', 'five thousand'), 'kaching', -12)
+a(W('f34', 'three-year'), 'sparkle', -17); a(W('f35', 'Two hundred'), 'pop', -15)
+a(W('f36', 'three'), 'thud', -12)
+for w in ['store', 'blue', 'gold']: a(W('f37', w), 'cardswipe', -14)
+a(W('y09', 'lamp'), 'pop', -15); a(W('f38', 'Eight thousand'), 'thud', -14); a(T('m09'), 'button', -16)
+a(W('f41', 'avalanche'), 'thunder', -18); a(W('f41', 'kill'), 'stamp', -14); a(W('f42', 'snowball'), 'whoosh', -16)
+for i in range(3): a(T('f42') + 1.5 + i * 2.2, 'stamp', -16)
+a(T('f43', 0.2), 'blip', -16); a(T('m10'), 'error', -18)
+a(W('f45', 'disguise'), 'sparkle', -17); a(W('f46', 'zero'), 'powerup', -18); a(W('f47', 'hundred and fifty'), 'kaching', -16); a(W('y11', 'six'), 'cardswipe', -15)
+a(W('f49', 'clock'), 'tick', -16); a(W('f49', 'regular rate'), 'subhit', -12); a(T('m11') - 0.4, 'shadowin', -20)
+for k in ['f51', 'f52', 'f53', 'f54', 'f55']: a(T(k), 'pop', -14)
+a(W('f52', 'autopay'), 'click', -14); a(W('f54', 'card out'), 'whip', -16); a(T('f55', 0.3), 'phoneRing' if False else 'blip', -16)
+a(W('f57', 'sixteen'), 'chain', -12); a(W('f57', 'sixteen') + 0.2, 'stamp', -12); a(W('f58', 'blue'), 'stamp', -14); a(W('f58', 'Twenty-three'), 'powerup', -14)
+a(T('m13'), 'shrink', -16)
+for i in range(8): a(T('d07') + 0.5 + i * 0.5, 'coin', -20)
+a(W('f59', "It's the"), 'thud', -14); a(W('f60', 'Pick'), 'stamp', -14); a(W('f61', 'box'), 'sparkle', -18); a(T('f62', 0.25), 'pop', -14)
+c.sort(key=lambda x: x['t'])
+json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(f'{D}/fin26_cues.json', 'w'), indent=0)
+subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{D}/fin26_cues.json', f'{P}/vo.wav', f'{E}/public/sfx', '/tmp/fin26_pre.wav'], check=True)
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin26_pre.wav', M + 'film_clockwork.wav', f'{P}/mix.wav', '-12'], check=True); print('fin26 B -> mix.wav')

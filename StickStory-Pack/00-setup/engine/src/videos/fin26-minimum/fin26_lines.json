@@ -1,0 +1,684 @@
+{
+"duration": 646.77,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 6.398,
+"text": "One point two nine trillion dollars. That's how much Americans owe on their credit cards right now. A new record."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 6.998,
+"t2": 12.617,
+"text": "And the easiest way to keep owing it? Isn't a scary bank. It's a tiny, friendly button. It says: minimum."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 13.217,
+"t2": 19.4,
+"text": "This is him. He owes five thousand dollars on one card. And every month, a cute little button tells him he's doing great."
+},
+{
+"id": "m01",
+"who": "min",
+"t": 20.0,
+"t2": 22.295,
+"text": "Hi! I'm Min. Just pay me. Only me."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 22.895,
+"t2": 27.853,
+"text": "Sounds harmless, right? Paying the minimum on time. That's responsible. That's what grown-ups do."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 28.453,
+"t2": 33.46,
+"text": "So why would paying it every single month keep him in debt for almost twenty years? Let's find out."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 37.06,
+"t2": 44.524,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. It's a story about a very nice button."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 45.124,
+"t2": 52.546,
+"text": "Meet Min. Min lives on every credit card statement. Min is polite. Min is small. And Min is the most expensive thing on the page."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 55.946,
+"t2": 62.233,
+"text": "Let's rewind. How do you end up with five thousand dollars on a card? Usually, not with one big crazy purchase."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 62.833,
+"t2": 69.551,
+"text": "A new apartment needs a couch. The laptop dies. A friend's wedding needs a flight. Then a dentist, then a few takeout nights."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 70.151,
+"t2": 72.463,
+"text": "It's fine. It's all stuff I needed. Mostly."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 73.062,
+"t2": 80.409,
+"text": "And one day the statement says: balance, five thousand dollars. Interest rate, about twenty-two percent. That's normal for cards right now."
+},
+{
+"id": "m02",
+"who": "min",
+"t": 81.009,
+"t2": 84.605,
+"text": "Don't look at that big scary number. Look at me. I'm tiny!"
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 88.005,
+"t2": 93.755,
+"text": "Here's Min's offer. The minimum payment this month: one hundred and forty-three dollars and thirty-three cents."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 94.355,
+"t2": 96.108,
+"text": "That's it? I can do that. Easy."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 96.708,
+"t2": 102.745,
+"text": "Easy. And he pays it on time. Gold star. But let's open the payment up and see where his money actually goes."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 103.345,
+"t2": 109.868,
+"text": "Ninety-three dollars goes to interest. That's just the bank's fee for the month. Only fifty dollars actually pays down the debt."
+},
+{
+"id": "m03",
+"who": "min",
+"t": 110.468,
+"t2": 113.045,
+"text": "Fifty is still a number! Numbers are great!"
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 113.645,
+"t2": 119.659,
+"text": "So after a whole month, and a hundred and forty-three dollars, he owes four thousand nine hundred and fifty. Hm."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 123.059,
+"t2": 128.969,
+"text": "And then something that feels amazing happens. Next month, Min gets smaller. And the month after, smaller again."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 129.569,
+"t2": 132.271,
+"text": "It's going down. The payment is going down! I'm winning!"
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 132.871,
+"t2": 139.703,
+"text": "Here's why it shrinks. Min is built from the interest plus about one percent of what you owe. Owe a bit less, Min gets a bit smaller."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 140.303,
+"t2": 146.047,
+"text": "Which sounds great. Except, a smaller payment means less money hitting the debt. So the debt slows down, too."
+},
+{
+"id": "m04",
+"who": "min",
+"t": 146.647,
+"t2": 149.857,
+"text": "Don't think about it. Just enjoy how tiny I am."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 150.457,
+"t2": 156.47,
+"text": "It's like running on a treadmill that gets slower every time you speed up. You're moving. You're sweating. You're going nowhere."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 159.87,
+"t2": 165.229,
+"text": "Then one night, he actually reads his statement. Not the big number. The small box nobody reads."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 165.829,
+"t2": 171.434,
+"text": "Since a law in two thousand nine, card statements have to show it. It's called the minimum payment warning."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 172.034,
+"t2": 177.148,
+"text": "It says: if you only pay the minimum, here's how long it takes, and here's how much you'll pay in total."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 177.748,
+"t2": 180.006,
+"text": "Okay. How bad can it be? Like, two years?"
+},
+{
+"id": "m05",
+"who": "min",
+"t": 180.606,
+"t2": 183.992,
+"text": "Don't read that part. It's boring. Look, a cat video!"
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 187.392,
+"t2": 193.339,
+"text": "Let's take a little trip into his future. He's twenty-four. He keeps paying exactly what Min asks. Nothing more."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 193.939,
+"t2": 200.632,
+"text": "One year later, Min is a hundred and twenty-eight. Five years later, seventy-nine. Ten years later, forty-three dollars."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 201.232,
+"t2": 203.151,
+"text": "Forty-three! Basically done, right?"
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 203.751,
+"t2": 209.107,
+"text": "Ten years in, he still owes almost fifteen hundred dollars. On the couch. That he doesn't even have anymore."
+},
+{
+"id": "m06",
+"who": "min",
+"t": 209.707,
+"t2": 214.061,
+"text": "You're my favorite customer. Ten years! We should get matching sweaters."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 214.661,
+"t2": 220.008,
+"text": "The final answer from the box: about nineteen years. He'll be forty-three when he makes the last payment."
+},
+{
+"id": "f25b",
+"who": "finn",
+"t": 220.608,
+"t2": 227.865,
+"text": "And the total? About thirteen thousand two hundred dollars. For five thousand dollars of stuff. More than eight thousand of that is pure interest."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 228.465,
+"t2": 231.417,
+"text": "Nineteen... years? I'll have grey hair before I own my couch."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 234.817,
+"t2": 241.077,
+"text": "So why does the bank make the minimum so small? Because a small minimum is the friendliest way to keep you paying interest."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 241.677,
+"t2": 247.688,
+"text": "Every month you carry a balance is a month the bank earns. A tiny payment isn't a favor. It's a business plan."
+},
+{
+"id": "m07",
+"who": "min",
+"t": 248.288,
+"t2": 252.315,
+"text": "I prefer the word relationship. A long, long relationship."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 252.915,
+"t2": 260.771,
+"text": "And here's the sneaky part. Paying the minimum on time doesn't feel like a problem. No late fees. No angry calls. Just a quiet nineteen years."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 264.171,
+"t2": 270.148,
+"text": "This is Dot. Dot was a bank teller for forty-one years. She has seen every kind of debt that exists. Twice."
+},
+{
+"id": "d01",
+"who": "dot",
+"t": 270.748,
+"t2": 279.897,
+"text": "Forty-one years behind that counter, honey. People paid the minimum like it was rent. Some of them paid it longer than they paid their actual rent."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 280.497,
+"t2": 284.451,
+"text": "So what do I do? Pay it all off tomorrow? I don't have five thousand dollars."
+},
+{
+"id": "d02",
+"who": "dot",
+"t": 285.051,
+"t2": 291.951,
+"text": "Nobody's asking you to. Here's the trick the bank won't put in big letters. Pick a payment. And never let it shrink."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 292.551,
+"t2": 298.274,
+"text": "That's it. That's the whole trick. Min shrinks every month. You don't follow Min down. You keep paying the same number."
+},
+{
+"id": "d03",
+"who": "dot",
+"t": 298.874,
+"t2": 304.653,
+"text": "When the minimum goes down, your extra goes up. Every dollar of that extra hits the debt itself."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 308.053,
+"t2": 316.183,
+"text": "Let's run it. Same card, same five thousand dollars, same rate. But he pays one hundred forty-three dollars and thirty-three cents every month. Forever."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 316.783,
+"t2": 324.471,
+"text": "Paid off in fifty-seven months. Four years and nine months, instead of nineteen years. And about eight thousand one hundred and sixty dollars total."
+},
+{
+"id": "y08",
+"who": "you",
+"t": 325.071,
+"t2": 328.451,
+"text": "Wait. Same first payment. And I save five thousand dollars?"
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 329.051,
+"t2": 334.039,
+"text": "About five thousand ninety-five dollars. Just by refusing to follow the button down."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 334.639,
+"t2": 341.543,
+"text": "And remember that box on the statement? It also shows the three-year number. For him, it's about a hundred and ninety-two dollars a month."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 342.143,
+"t2": 348.713,
+"text": "Pay that, and he's done in exactly three years, for about six thousand nine hundred. Two hundred fifty a month? Twenty-six months."
+},
+{
+"id": "f35b",
+"who": "finn",
+"t": 349.313,
+"t2": 356.76,
+"text": "Researchers have found that when people see that three-year number, some of them start paying it. Turns out a better number on the page actually helps."
+},
+{
+"id": "m08",
+"who": "min",
+"t": 357.36,
+"t2": 361.604,
+"text": "Who told him about the box? Was it the old lady? It was the old lady."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 365.004,
+"t2": 370.146,
+"text": "But wait. Plot twist. When he finally opens all his mail, it isn't one card. It's three."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 370.746,
+"t2": 378.357,
+"text": "A store card with nine hundred dollars. A blue card with twenty-six hundred. And a gold card with forty-five hundred, at twenty-nine percent."
+},
+{
+"id": "y09",
+"who": "you",
+"t": 378.957,
+"t2": 382.982,
+"text": "I forgot about the store card. I got it for a ten percent discount on a lamp."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 383.582,
+"t2": 390.874,
+"text": "Eight thousand dollars in total. And three little Mins. On minimums only, the gold card alone would take him around nineteen years. Again."
+},
+{
+"id": "m09",
+"who": "min",
+"t": 391.474,
+"t2": 393.983,
+"text": "We're a family now. Say hi, cousins!"
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 394.583,
+"t2": 400.384,
+"text": "Okay. He can put four hundred fifty dollars a month toward all three. So which card gets the extra money first?"
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 403.784,
+"t2": 411.21,
+"text": "There are two famous ways to do this. Both start the same. Pay every minimum on time, every month. Then all the extra goes to one card."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 411.81,
+"t2": 420.29,
+"text": "Method one: the avalanche. Extra money goes to the card with the highest interest rate first. That's the gold card. It's the most expensive, so you kill it first."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 420.89,
+"t2": 428.502,
+"text": "Method two: the snowball. Extra money goes to the smallest balance first. That's the store card. It's gone in five months, and you get a little win."
+},
+{
+"id": "d04",
+"who": "dot",
+"t": 429.102,
+"t2": 438.492,
+"text": "Then you roll that payment into the next card. It gets bigger, like a snowball rolling downhill. Very satisfying. I used to cheer at the counter."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 439.092,
+"t2": 447.456,
+"text": "So who wins? On our example, both finish in about twenty-three months. The avalanche pays about two thousand in interest. The snowball, about twenty-three hundred."
+},
+{
+"id": "y10",
+"who": "you",
+"t": 448.056,
+"t2": 450.285,
+"text": "So the avalanche is better. Done. Easy."
+},
+{
+"id": "d05",
+"who": "dot",
+"t": 450.885,
+"t2": 458.969,
+"text": "On paper, yes. But the best plan is the one you actually stick with. Some people need to see a card die early. That's okay."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 459.569,
+"t2": 467.438,
+"text": "Studies on debt payoff have found that wins like closing a card can help people keep going. So pick the one that fits your brain. Either one beats Min."
+},
+{
+"id": "m10",
+"who": "min",
+"t": 468.038,
+"t2": 471.882,
+"text": "Both of these are terrible for me. I'd like to speak to a manager."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 475.282,
+"t2": 479.276,
+"text": "Now, one more tool. And Min's favorite disguise. The balance transfer."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 479.876,
+"t2": 486.33,
+"text": "Some cards offer zero percent interest for a while, often twelve to twenty-one months, if you move your old balance onto them."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 486.93,
+"t2": 493.84,
+"text": "There's usually a fee, around three to five percent. On five thousand dollars at three percent, that's a hundred and fifty dollars."
+},
+{
+"id": "y11",
+"who": "you",
+"t": 494.44,
+"t2": 497.59,
+"text": "Zero percent? That's free money. Sign me up for six of them."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 498.19,
+"t2": 506.13,
+"text": "Careful. It only works if you pay it off before the deal ends. Five thousand one hundred fifty, over eighteen months, is about two hundred eighty-six a month."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 506.73,
+"t2": 513.314,
+"text": "If he only pays the minimum, the clock runs out, the regular rate comes back, and Min is waiting at the door in sunglasses."
+},
+{
+"id": "m11",
+"who": "min",
+"t": 513.914,
+"t2": 517.961,
+"text": "Surprise! Zero percent was just my vacation. I'm back."
+},
+{
+"id": "d06",
+"who": "dot",
+"t": 518.561,
+"t2": 526.672,
+"text": "And the big mistake: moving the debt, then filling the old card right back up. Now you have two problems and one fancy name for it."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 530.072,
+"t2": 532.924,
+"text": "Okay. Here's what to actually do. Five moves."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 533.524,
+"t2": 540.701,
+"text": "Move one: pick a fixed payment. Look at the three-year number on your statement, or the first minimum. Pay that every month, even when Min shrinks."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 541.301,
+"t2": 549.388,
+"text": "Move two: set autopay for at least the minimum, so you never miss one. Then add your extra on top. A late payment can cost a fee, and hurt your credit score."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 549.988,
+"t2": 556.573,
+"text": "Move three: if you have more than one card, choose. Avalanche to save the most. Snowball to win early. Write the order down."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 557.173,
+"t2": 564.117,
+"text": "Move four: stop the leak. Take the card out of your phone, out of your wallet, maybe out of your house. You can't bail out a boat that's still filling."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 564.717,
+"t2": 571.357,
+"text": "Move five: call and ask for a lower rate. It's one phone call. The worst they can say is no. And Min hates phone calls."
+},
+{
+"id": "m12",
+"who": "min",
+"t": 571.957,
+"t2": 574.696,
+"text": "Please don't call. I get nervous. I'm a button."
+},
+{
+"id": "f56",
+"who": "finn",
+"t": 578.096,
+"t2": 584.949,
+"text": "Back to our guy. He picks avalanche. Gold card first. Four hundred fifty a month, every month, on autopay. Card in a drawer."
+},
+{
+"id": "f57",
+"who": "finn",
+"t": 585.549,
+"t2": 591.199,
+"text": "Month five, nothing exciting. Month twelve, the gold card is getting thin. Month sixteen... it's gone."
+},
+{
+"id": "y12",
+"who": "you",
+"t": 591.799,
+"t2": 594.161,
+"text": "One down. Two to go. I'm actually doing this."
+},
+{
+"id": "f58",
+"who": "finn",
+"t": 594.761,
+"t2": 600.921,
+"text": "Then the blue card. Then, finally, the store card with the lamp. Twenty-three months. Paid off. Instead of nineteen years."
+},
+{
+"id": "m13",
+"who": "min",
+"t": 601.521,
+"t2": 604.305,
+"text": "But... I was so nice to you. I was so small."
+},
+{
+"id": "y13",
+"who": "you",
+"t": 604.905,
+"t2": 606.735,
+"text": "That's exactly the problem, Min."
+},
+{
+"id": "d07",
+"who": "dot",
+"t": 607.335,
+"t2": 614.053,
+"text": "Now keep paying that four hundred fifty. Just pay it to yourself. Into savings. Same habit, better owner."
+},
+{
+"id": "f59",
+"who": "finn",
+"t": 617.453,
+"t2": 623.15,
+"text": "So here's the thing about the minimum. It isn't a plan. It's the bank's plan. And it was designed to feel nice."
+},
+{
+"id": "f60",
+"who": "finn",
+"t": 623.75,
+"t2": 628.776,
+"text": "Your plan is simple. Pick a number. Keep it. Don't follow the button down. And watch the years fall off."
+},
+{
+"id": "f61",
+"who": "finn",
+"t": 629.376,
+"t2": 636.09,
+"text": "If you have a card right now, go look for that little box on your statement tonight. It might be the most important thing you read all year."
+},
+{
+"id": "f62",
+"who": "finn",
+"t": 638.09,
+"t2": 644.971,
+"text": "Thanks for watching. If this helped, subscribe. And next time a tiny button tells you you're doing amazing, ask it: for how many years?"
+}
+]
+}
