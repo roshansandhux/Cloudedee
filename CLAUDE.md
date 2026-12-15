@@ -424,6 +424,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Facts: ICI 2025 stock MF ≈ 0.40%, index MF ≈ 0.05%, index ETF ≈ 0.14%; SEC $100k 4% 20 yrs ≈ $208k (0.25%) vs ≈ $179k (1%); $500/mo 40 yrs: 7% $1,312,407 vs 6% $995,745 (gap $316,661 ≈ 24%), fees paid ≈ $126.6k, year-40 fee ≈ $9,900; 0.40% gap $138,570; 0.05% gap $18,283.
 - New music film_meadow (tools/make_music_film7.py, G-major plucks + marimba + bassoon), new SFX tools/make_sfx_fees.py (mosq, slurp, honey, swap, hum, pfft – NOTE: never name a new sfx `buzz`, that file belongs to make_sfx_film.py). Thumbnails: sunny meadow "1% FEE? −$316K" giant Sip, blueprint straws "20× BIGGER.", honey-label poster "SIP. SIP. SIP.".
 
+### fin30 – "MATCH. | The Free $328,000 Most People Never Pick Up (An Animated Short Film)" – two versions: A (≈2:44, full-video CTA) + B (10:41, Finn narrates)
+- Same film style as fin23–29. Built in StickStory-Pack/00-setup/engine/src/videos/fin30-match (FilmA.tsx = A, VideoB.tsx/scenesB.tsx/kitB.tsx = B); audio in StickStory-Pack/02-videos/fin30-match.
+- New villain **Lefty** (kit `Lefty`: smug raccoon with a sack, ringed tail, collects the unclaimed gold MATCH envelopes under the office table; Kokoro am_eric ×1.04 pitched ×1.16, nasal EQ + whisper double). New **Gus** (kit `Gus`: old bean, flat cap, moustache, cardigan, MAIL badge, mailroom since 1988 – "38 years"; Kokoro am_michael ×0.88 pitched ×0.9): "most of them come back unopened", the one form.
+- Story: payday two envelopes (white paycheck + gold MATCH) → he only picks up the white one → Lefty → why people skip it → $125/mo → $328K → Gus → one form (6%) → auto-enroll 3% trap → vesting → 5 moves → both envelopes go home ($984,305).
+- Facts: Vanguard most common match 50¢ on the first 6%; Financial Engines 2015 ≈ 1 in 4 miss the full match, ≈ $1,336/yr, ≈ $24B/yr, under-30 30% vs over-60 16%, <$40k 42% vs >$100k 10%; IRS 2026 limit $24,500; SECURE 2.0 auto-enroll 3–10% for new plans from 2025; vesting ≤ 3-yr cliff / 2–6 graded; $125/mo 40 yrs 7% ≈ $328,102 ($60k in), $375/mo ≈ $984,305, 3% leaves ≈ $164,051; $250 pre-tax ≈ −$220 take-home at 12%.
+- New music film_office (tools/make_music_film8.py, F-major office bossa), new SFX tools/make_sfx_match.py (envelope, rustle, chitter, munch, scribble, jingle, copier). Thumbnails: dark teal giant Lefty "FREE MONEY? IGNORED.", wooden-desk pay stub "$0.00?!", yellow/green split coins "+50% FREE.".
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.

@@ -1,0 +1,1017 @@
+{
+"duration": 641.0,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -40,
+"loop": true
+},
+{
+"t": 0.3,
+"name": "subhit",
+"gain": -14
+},
+{
+"t": 2.713,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 2.863,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 3.013,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 3.081,
+"name": "kaching",
+"gain": -16
+},
+{
+"t": 7.34,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 8.466,
+"name": "envelope",
+"gain": -16
+},
+{
+"t": 10.339,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 10.839,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 11.339,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 11.839,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 12.339,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 12.839,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 13.339,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 13.839,
+"name": "whoosh",
+"gain": -28
+},
+{
+"t": 15.309,
+"name": "copier",
+"gain": -28
+},
+{
+"t": 17.629,
+"name": "step",
+"gain": -22
+},
+{
+"t": 24.758,
+"name": "thud",
+"gain": -16
+},
+{
+"t": 30.054,
+"name": "rustle",
+"gain": -16
+},
+{
+"t": 30.104,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 30.354,
+"name": "boing",
+"gain": -22
+},
+{
+"t": 39.19,
+"name": "jingle",
+"gain": -16
+},
+{
+"t": 45.147,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 54.292,
+"name": "envelope",
+"gain": -18
+},
+{
+"t": 56.128,
+"name": "sparkle",
+"gain": -16
+},
+{
+"t": 57.902,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 65.884,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 71.887,
+"name": "whoosh",
+"gain": -20
+},
+{
+"t": 75.0,
+"name": "coin",
+"gain": -16
+},
+{
+"t": 83.93,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 92.392,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 96.654,
+"name": "latch",
+"gain": -14
+},
+{
+"t": 99.274,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 105.44,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 111.867,
+"name": "sparkle",
+"gain": -16
+},
+{
+"t": 113.859,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 119.234,
+"name": "coin",
+"gain": -14
+},
+{
+"t": 121.16,
+"name": "kaching",
+"gain": -14
+},
+{
+"t": 125.536,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 132.748,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 138.876,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 143.609,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 148.732,
+"name": "buzz",
+"gain": -16
+},
+{
+"t": 154.603,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 156.41,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 159.518,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 164.471,
+"name": "kaching",
+"gain": -16
+},
+{
+"t": 166.514,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 168.714,
+"name": "envelope",
+"gain": -16
+},
+{
+"t": 173.157,
+"name": "sparkle",
+"gain": -16
+},
+{
+"t": 181.644,
+"name": "rustle",
+"gain": -16
+},
+{
+"t": 181.694,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 181.944,
+"name": "boing",
+"gain": -22
+},
+{
+"t": 183.808,
+"name": "womp",
+"gain": -22
+},
+{
+"t": 184.798,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 186.692,
+"name": "jingle",
+"gain": -16
+},
+{
+"t": 192.54,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 197.371,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 197.721,
+"name": "chitter",
+"gain": -22
+},
+{
+"t": 201.902,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 202.102,
+"name": "munch",
+"gain": -24
+},
+{
+"t": 202.366,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 202.566,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 202.83,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 203.03,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 203.294,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 203.494,
+"name": "munch",
+"gain": -24
+},
+{
+"t": 203.759,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 203.959,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 204.223,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 204.423,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 204.687,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 204.887,
+"name": "munch",
+"gain": -24
+},
+{
+"t": 205.151,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 205.351,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 205.615,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 205.815,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 206.079,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 206.279,
+"name": "munch",
+"gain": -24
+},
+{
+"t": 206.544,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 206.744,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 207.008,
+"name": "envelope",
+"gain": -24
+},
+{
+"t": 207.208,
+"name": "rustle",
+"gain": -24
+},
+{
+"t": 207.722,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 210.346,
+"name": "jingle",
+"gain": -16
+},
+{
+"t": 213.819,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 222.76,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 228.084,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 231.815,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 238.802,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 241.617,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 242.566,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 248.942,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 253.204,
+"name": "kaching",
+"gain": -16
+},
+{
+"t": 258.276,
+"name": "subhit",
+"gain": -12
+},
+{
+"t": 264.117,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 269.712,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 271.745,
+"name": "jingle",
+"gain": -16
+},
+{
+"t": 274.627,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 276.827,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 277.627,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 278.427,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 279.227,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 280.027,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 280.827,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 281.627,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 282.427,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 283.227,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 284.027,
+"name": "envelope",
+"gain": -28
+},
+{
+"t": 298.243,
+"name": "riser",
+"gain": -18
+},
+{
+"t": 303.825,
+"name": "kaching",
+"gain": -14
+},
+{
+"t": 304.425,
+"name": "heartbeat",
+"gain": -18
+},
+{
+"t": 310.814,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 313.024,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 316.778,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 316.828,
+"name": "whoosh",
+"gain": -18
+},
+{
+"t": 318.967,
+"name": "jingle",
+"gain": -16
+},
+{
+"t": 321.406,
+"name": "subhit",
+"gain": -12
+},
+{
+"t": 323.077,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 323.689,
+"name": "stamp",
+"gain": -12
+},
+{
+"t": 329.406,
+"name": "kaching",
+"gain": -14
+},
+{
+"t": 336.347,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 338.354,
+"name": "powerup",
+"gain": -14
+},
+{
+"t": 343.673,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 346.619,
+"name": "step",
+"gain": -22
+},
+{
+"t": 348.11,
+"name": "step",
+"gain": -22
+},
+{
+"t": 356.016,
+"name": "envelope",
+"gain": -14
+},
+{
+"t": 362.641,
+"name": "pop",
+"gain": -18
+},
+{
+"t": 368.631,
+"name": "heartbeat",
+"gain": -20
+},
+{
+"t": 387.515,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 393.172,
+"name": "register",
+"gain": -16
+},
+{
+"t": 401.231,
+"name": "coin",
+"gain": -16
+},
+{
+"t": 405.916,
+"name": "kaching",
+"gain": -14
+},
+{
+"t": 422.642,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 423.142,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 423.642,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 424.142,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 430.52,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 438.402,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 441.485,
+"name": "marker",
+"gain": -18
+},
+{
+"t": 442.811,
+"name": "scribble",
+"gain": -10
+},
+{
+"t": 444.366,
+"name": "typekey",
+"gain": -20
+},
+{
+"t": 446.587,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 446.737,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 450.278,
+"name": "subhit",
+"gain": -12
+},
+{
+"t": 450.378,
+"name": "slap",
+"gain": -18
+},
+{
+"t": 451.616,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 451.966,
+"name": "womp",
+"gain": -18
+},
+{
+"t": 455.2,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 458.925,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 460.923,
+"name": "beam",
+"gain": -18
+},
+{
+"t": 461.223,
+"name": "scribble",
+"gain": -14
+},
+{
+"t": 472.406,
+"name": "womp",
+"gain": -16
+},
+{
+"t": 474.832,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 476.111,
+"name": "munch",
+"gain": -16
+},
+{
+"t": 484.652,
+"name": "stamp",
+"gain": -12
+},
+{
+"t": 487.12,
+"name": "bell",
+"gain": -18
+},
+{
+"t": 491.14,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 494.906,
+"name": "tick",
+"gain": -18
+},
+{
+"t": 503.395,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 505.709,
+"name": "swoosh_up",
+"gain": -18
+},
+{
+"t": 518.953,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 520.99,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 523.467,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 527.045,
+"name": "marker",
+"gain": -16
+},
+{
+"t": 537.422,
+"name": "thud",
+"gain": -16
+},
+{
+"t": 542.194,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 549.588,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 549.638,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 558.461,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 558.511,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 565.055,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 565.105,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 571.476,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 571.526,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 578.575,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 578.625,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 591.562,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 594.062,
+"name": "envelope",
+"gain": -22
+},
+{
+"t": 595.062,
+"name": "envelope",
+"gain": -22
+},
+{
+"t": 596.062,
+"name": "envelope",
+"gain": -22
+},
+{
+"t": 597.062,
+"name": "envelope",
+"gain": -22
+},
+{
+"t": 598.062,
+"name": "envelope",
+"gain": -22
+},
+{
+"t": 599.062,
+"name": "envelope",
+"gain": -22
+},
+{
+"t": 604.504,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 604.704,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 605.004,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 605.304,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 605.604,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 605.904,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 606.204,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 606.504,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 606.804,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 607.104,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 607.404,
+"name": "coin",
+"gain": -22
+},
+{
+"t": 609.626,
+"name": "kaching",
+"gain": -14
+},
+{
+"t": 615.308,
+"name": "whoosh",
+"gain": -18
+},
+{
+"t": 616.5,
+"name": "chitter",
+"gain": -24
+},
+{
+"t": 618.907,
+"name": "munch",
+"gain": -16
+},
+{
+"t": 628.315,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 633.04,
+"name": "pop",
+"gain": -14
+}
+],
+"ticks": []
+}

@@ -1,0 +1,600 @@
+{
+"duration": 641.0,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 7.866,
+"text": "Imagine your boss walks up to you and says: here's fifteen hundred dollars. Every year. For free. And about one in four people say: no thanks."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 8.466,
+"t2": 14.709,
+"text": "They don't actually say no thanks. They just never fill in one form. And the money sits there. On the table. Year after year."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 15.309,
+"t2": 23.043,
+"text": "This is him. He's twenty-three. First real job. Fifty thousand dollars a year, a desk, a badge, and a welcome packet the size of a phone book."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 23.643,
+"t2": 29.854,
+"text": "And somewhere around page forty-one, there's free money. He doesn't read page forty-one. Nobody reads page forty-one."
+},
+{
+"id": "l01",
+"who": "lefty",
+"t": 30.454,
+"t2": 33.445,
+"text": "I read page forty-one. Every time. It's my favorite page."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 34.045,
+"t2": 43.747,
+"text": "That's Lefty. Lefty lives off whatever people leave on the table. And by the end of this video, he wants three hundred and twenty-eight thousand dollars of this guy's money. Let's see if he gets it."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 47.347,
+"t2": 56.702,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. Today's story is about the only free lunch in personal finance. The match."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 60.102,
+"t2": 69.648,
+"text": "Let's start simple. A lot of jobs come with a retirement plan. In America the most common one is called a four oh one k. Weird name. It's just a section number in the tax law."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 70.248,
+"t2": 81.008,
+"text": "Think of it as a jar at work. Every payday, a slice of your paycheck goes into the jar automatically, before you ever see it. And the jar gets invested, usually in funds that own lots of companies."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 81.608,
+"t2": 91.792,
+"text": "The money in a normal four oh one k goes in before income tax. You pay the tax later, when you take it out in retirement. So it grows for decades without the tax bill getting a bite every year."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 92.392,
+"t2": 95.269,
+"text": "So it's a savings jar that I can't touch until I'm old?"
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 95.869,
+"t2": 103.722,
+"text": "Mostly, yes. Taking money out early usually costs taxes and a penalty. That's the point. It's money for future you, protected from present you."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 104.322,
+"t2": 112.659,
+"text": "And there's a limit. In twenty twenty-six you can put in up to twenty-four thousand five hundred dollars a year. But don't worry about the limit. Worry about the part that's free."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 116.059,
+"t2": 124.283,
+"text": "Here's the magic part. Many companies match what you put in. You save some money, and the company adds more money on top. For nothing. Just because you saved."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 124.883,
+"t2": 131.418,
+"text": "His company's deal is one of the most common ones. Fifty cents for every dollar he puts in, up to six percent of his pay."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 132.018,
+"t2": 143.01,
+"text": "So if he saves six percent of his fifty thousand dollars, that's three thousand a year, about two hundred and fifty a month. And the company adds half of that. Fifteen hundred dollars a year. A hundred and twenty-five a month."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 143.609,
+"t2": 145.704,
+"text": "Wait. They just give it to me? What's the catch?"
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 146.304,
+"t2": 153.439,
+"text": "The catch is you have to put in your part first. No saving, no match. The company doesn't send it to you some other way. It just never shows up."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 154.039,
+"t2": 165.314,
+"text": "Other companies have other deals. Some match dollar for dollar, up to three or four percent. Some match nothing at all. Your plan's summary tells you exactly. It's usually boring. It's also usually worth thousands."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 168.714,
+"t2": 176.742,
+"text": "So on his very first payday, there were two envelopes on the table. His paycheck. And a gold one. Matching money. With his name on it. But he hadn't signed up."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 177.342,
+"t2": 181.444,
+"text": "Retirement? I'm twenty-three. I need my whole paycheck. I'll do it when I'm older."
+},
+{
+"id": "l02",
+"who": "lefty",
+"t": 182.044,
+"t2": 183.208,
+"text": "Ooh. You gonna eat that?"
+},
+{
+"id": "y04",
+"who": "you",
+"t": 183.808,
+"t2": 184.548,
+"text": "Eat what?"
+},
+{
+"id": "l03",
+"who": "lefty",
+"t": 185.148,
+"t2": 188.237,
+"text": "The gold one. Finders keepers. Name's Lefty. I'm in leftovers."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 188.837,
+"t2": 197.121,
+"text": "Quick honesty note. In real life, there's no raccoon. Money you don't claim just stays with the company. But it's gone from your life either way, so let's call him Lefty."
+},
+{
+"id": "l04",
+"who": "lefty",
+"t": 197.721,
+"t2": 199.91,
+"text": "I prefer the term, independent collector."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 200.51,
+"t2": 207.472,
+"text": "And it kept happening. Every payday. Paycheck in his pocket, gold envelope on the table, Lefty with a sack. Twelve times a year."
+},
+{
+"id": "l05",
+"who": "lefty",
+"t": 208.072,
+"t2": 212.619,
+"text": "Twelve envelopes a year. You're a very generous guy. I'm thinking of naming a snack after you."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 216.019,
+"t2": 222.16,
+"text": "Why would a normal person skip free money? It's not because people are dumb. There are real reasons, and he had all of them."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 222.76,
+"t2": 231.215,
+"text": "Reason one. It feels like a pay cut. Six percent less in your paycheck sounds scary when rent is due. Reason two. Retirement feels like it's a hundred years away."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 231.815,
+"t2": 241.367,
+"text": "Reason three. The form. It's on page forty-one, or on a website with a password you made on your first day and never saw again. Reason four. Nobody explains it in plain words."
+},
+{
+"id": "l06",
+"who": "lefty",
+"t": 241.967,
+"t2": 243.963,
+"text": "Reason five. Me. I'm very charming."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 244.563,
+"t2": 251.775,
+"text": "And this isn't rare. A big study of four point four million workers found that about one in four didn't save enough to get their full match."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 252.375,
+"t2": 260.667,
+"text": "On average, they left about thirteen hundred dollars a year on the table. Across the whole country, that was around twenty-four billion dollars. Every single year."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 261.267,
+"t2": 269.462,
+"text": "And guess who missed it the most? Young workers. People under thirty were about twice as likely to miss their match as people over sixty. Lower-paid workers too."
+},
+{
+"id": "l07",
+"who": "lefty",
+"t": 270.062,
+"t2": 273.427,
+"text": "Twenty-four billion. That's a lot of sacks. I'm gonna need a bigger tree."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 276.827,
+"t2": 285.87,
+"text": "So let's do the math, because this is where it gets painful. A hundred and twenty-five dollars a month doesn't sound life-changing. But it's not just a hundred and twenty-five dollars."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 286.47,
+"t2": 295.25,
+"text": "That money goes into the jar and gets invested. Let's say it grows seven percent a year on average. That's a careful guess. Some years go up a lot, some years go down."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 295.85,
+"t2": 303.825,
+"text": "A hundred and twenty-five dollars a month, for forty years, growing seven percent. At sixty-three, that's about three hundred and twenty-eight thousand dollars."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 304.425,
+"t2": 307.573,
+"text": "Three hundred twenty-eight thousand? From the gold envelopes?"
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 308.173,
+"t2": 316.528,
+"text": "From only the gold envelopes. The company put in sixty thousand dollars over forty years. Compounding did the rest. That's the part Lefty walked away with."
+},
+{
+"id": "l08",
+"who": "lefty",
+"t": 317.128,
+"t2": 320.806,
+"text": "Retirement looks good on me, huh? I got a beach chair. I got little sunglasses."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 321.406,
+"t2": 322.827,
+"text": "That's MY retirement!"
+},
+{
+"id": "l09",
+"who": "lefty",
+"t": 323.427,
+"t2": 325.264,
+"text": "Was. You left it on the table, pal."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 325.864,
+"t2": 333.846,
+"text": "And here's another way to see it. Getting the match is like an instant fifty percent return on your money. The same day. Before the market does anything at all."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 334.446,
+"t2": 342.473,
+"text": "The stock market has averaged about ten percent a year over the long run. Fifty percent, on day one, just for saving? You won't find that anywhere else."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 345.873,
+"t2": 353.329,
+"text": "That's when he met Gus. Gus has worked in the mailroom for thirty-eight years. He has delivered every envelope in this building. Including the gold ones."
+},
+{
+"id": "g01",
+"who": "gus",
+"t": 353.929,
+"t2": 360.886,
+"text": "First rule of the mailroom, kid. Never leave an envelope unopened. Especially the gold ones."
+},
+{
+"id": "g02",
+"who": "gus",
+"t": 361.486,
+"t2": 368.031,
+"text": "I signed up on my first day in nineteen eighty-eight. Didn't know much. But I knew free when I saw it."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 368.631,
+"t2": 371.52,
+"text": "But six percent of my pay? I'll be broke. I need that money."
+},
+{
+"id": "g03",
+"who": "gus",
+"t": 372.12,
+"t2": 378.591,
+"text": "You think it costs you six percent. It doesn't. It comes out before taxes. Let me show you."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 379.191,
+"t2": 386.171,
+"text": "This is the part most people don't know. Because the money goes in before income tax, your take-home pay doesn't drop by the full amount."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 386.771,
+"t2": 396.893,
+"text": "If he's in the twelve percent federal tax bracket, putting in two hundred and fifty dollars a month only shrinks his paycheck by about two hundred and twenty. State taxes can make the gap a little bigger."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 397.493,
+"t2": 408.258,
+"text": "So he gives up about two hundred and twenty dollars of spending money. And his jar gets two hundred and fifty from him, plus a hundred and twenty-five from the company. Three hundred and seventy-five dollars a month."
+},
+{
+"id": "g04",
+"who": "gus",
+"t": 408.858,
+"t2": 416.548,
+"text": "Pay two twenty, get three seventy-five. I've been doing that trade since before you were born. Never got old."
+},
+{
+"id": "y08",
+"who": "you",
+"t": 417.148,
+"t2": 419.966,
+"text": "Okay but what if I really can't afford six percent?"
+},
+{
+"id": "g05",
+"who": "gus",
+"t": 420.566,
+"t2": 428.249,
+"text": "Then start smaller and climb. Three percent this year. Every raise, bump it up a notch. You won't even feel it."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 428.849,
+"t2": 437.202,
+"text": "That's a great trick. Many plans even let you set it to rise by one percent every year by itself. The goal is to reach the full match as soon as you can."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 440.602,
+"t2": 446.487,
+"text": "So he filled in the form. One form. Six percent. It took four minutes. Three of them were finding the password."
+},
+{
+"id": "l10",
+"who": "lefty",
+"t": 447.087,
+"t2": 449.678,
+"text": "Wait. Wait, wait, wait. What are you doing with my envelope?"
+},
+{
+"id": "y09",
+"who": "you",
+"t": 450.278,
+"t2": 451.366,
+"text": "My envelope."
+},
+{
+"id": "l11",
+"who": "lefty",
+"t": 451.966,
+"t2": 454.0,
+"text": "This is a very sad day for raccoons."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 457.4,
+"t2": 465.024,
+"text": "But here's a twist. A lot of newer workplace plans now sign you up automatically. Since twenty twenty-five, most brand new plans have to do that."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 465.624,
+"t2": 474.582,
+"text": "That sounds perfect, right? Except the starting amount is often just three percent. And with a fifty percent match up to six percent, three percent only gets you half the match."
+},
+{
+"id": "l12",
+"who": "lefty",
+"t": 475.182,
+"t2": 477.504,
+"text": "Half a sandwich is still a sandwich. I'll take it."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 478.104,
+"t2": 489.94,
+"text": "Half the match left behind is about seven hundred and fifty dollars a year for our guy. Over forty years at seven percent, that's about a hundred and sixty-four thousand dollars. So even if you were signed up for you, check the number."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 493.34,
+"t2": 501.171,
+"text": "Next twist. Vesting. Your own money in the jar is always one hundred percent yours. But the company's matching money can come with a waiting period."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 501.771,
+"t2": 510.139,
+"text": "Some plans say you get all of it after up to three years. Others give it to you a bit at a time, over up to six years. Leave before that, and some of the match goes back."
+},
+{
+"id": "g06",
+"who": "gus",
+"t": 510.739,
+"t2": 518.703,
+"text": "Before you quit, check your vesting date. I've seen people leave two weeks too early. Two weeks. Thousands of dollars."
+},
+{
+"id": "l13",
+"who": "lefty",
+"t": 519.303,
+"t2": 522.115,
+"text": "Those are my favorite people. I send them a fruit basket."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 522.715,
+"t2": 530.231,
+"text": "That doesn't mean never change jobs. A better job can be worth way more. It just means knowing the date, and maybe waiting a few weeks if you're close."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 530.831,
+"t2": 540.994,
+"text": "And one more question people ask. What if I have credit card debt? Many experts still say grab at least the match first, because a fifty percent instant boost is hard to beat. Then attack the debt hard."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 544.394,
+"t2": 548.988,
+"text": "Okay. Let's make this simple. Five moves so Lefty never eats your envelope again."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 549.588,
+"t2": 557.861,
+"text": "Move one. Find out if your job has a match, and what the exact formula is. Ask HR one sentence: what's the match, and how much do I need to put in to get all of it?"
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 558.461,
+"t2": 564.455,
+"text": "Move two. Put in at least that much. Not less. Even one percent below the line means leaving free money behind."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 565.055,
+"t2": 570.876,
+"text": "Move three. If you were signed up automatically, check your number. Three percent might not be enough to get the whole match."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 571.476,
+"t2": 577.975,
+"text": "Move four. Can't do it all yet? Start where you can and turn on automatic increases, so you climb to the full match by yourself."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 578.575,
+"t2": 584.485,
+"text": "Move five. Know your vesting date before you leave a job. One look at your plan website can save you thousands."
+},
+{
+"id": "g07",
+"who": "gus",
+"t": 585.085,
+"t2": 590.362,
+"text": "And then forget about it, kid. Best money I ever made, I never had to think about."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 593.762,
+"t2": 600.644,
+"text": "So how did it end? Every payday after that, both envelopes went home with him. The paycheck, and the gold one. Every single time."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 601.244,
+"t2": 613.765,
+"text": "His two hundred and fifty, plus their hundred and twenty-five. Forty years at seven percent. At sixty-three, about nine hundred and eighty-four thousand dollars. Almost a million. And about a third of it came from envelopes he almost ignored."
+},
+{
+"id": "y10",
+"who": "you",
+"t": 614.365,
+"t2": 616.25,
+"text": "Lefty. Hey. Want half my sandwich?"
+},
+{
+"id": "l14",
+"who": "lefty",
+"t": 616.85,
+"t2": 620.963,
+"text": "Real food? From a human? I don't know how to process this. Yes. Obviously yes."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 621.563,
+"t2": 629.5,
+"text": "Remember: the match is the closest thing to free money you'll ever see in a paycheck. But free money only works if you pick it up. So read page forty-one."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 631.5,
+"t2": 639.199,
+"text": "That's it! If this made you check your match, it was worth it. Subscribe for more money stories, and tell me in the comments what your company's match is. Bye!"
+}
+]
+}
