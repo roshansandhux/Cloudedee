@@ -9,3 +9,6 @@ public/music/
 deliverables/
 # free local TTS model (downloaded automatically by scripts/tts-local.py)
 .kokoro/
+
+# local tool installs (AutoClip venv)
+.tools/

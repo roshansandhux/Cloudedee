@@ -197,3 +197,18 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   headless Chrome under `/opt/pw-browsers` when present (on the owner's computer Remotion downloads its own).
 - Contact sheets need a system `ffmpeg` (the Remotion one has no `tile` filter); skipped gracefully if missing.
 - ElevenLabs plan: Starter, 80,017 credits/month. ep01 used ≈ 11.4k credits (158 lines); ≈ 54.9k left after ep01 (2026-11-24).
+
+## 8. Extra tools (installed on owner's request, Dec 2026)
+
+- **FFmpeg** – full build via npm `ffmpeg-static` (has aecho, equalizer, afftdn, tile…). `scripts/lib/ffmpeg.mjs` picks
+  `$FFMPEG_PATH` → ffmpeg-static → system ffmpeg → Remotion's ffmpeg. Use it for voice FX, mastering, contact sheets.
+- **Remotion Skills** – `.agents/skills/remotion-*` (linked in `.claude/skills/`): official best-practice notes; read before new engine work.
+- **HyperFrames** (HeyGen, HTML → video) – `npm run hf -- <command>` (telemetry OFF via `scripts/hf.mjs`; never send its "usage note"
+  without the owner's OK). Use for extra motion-graphics pieces (kinetic title cards, data charts, transitions) rendered to MP4/PNG
+  sequences and layered in Remotion. Must stay code-drawn: no HeyGen avatars, no AI/genai media, no stock music.
+- **Video Shotcraft** – `.agents/skills/video-shotcraft` shot cards = camera/edit vocabulary for planning varied shots (rule 6).
+  Its bundled stock music was not copied; don't use its screenshots or templates' media.
+- **AutoClip** – cuts vertical Shorts out of our finished episodes with ZERO API keys: `npm run srt -- <ep>` (exact timing from the
+  script) → `autoclip ingest` → `autoclip render --plan … --no-subtitles`. Details: `.agents/skills/autoclip/CLOUDEDEE-NOTES.md`.
+  Installed in a venv at `.tools/autoclip-venv` (gitignored; recreate: `python3 -m venv .tools/autoclip-venv &&
+  .tools/autoclip-venv/bin/pip install -U pip setuptools wheel autoclip-mcp`). Hand-made Remotion Shorts stay the first choice.
