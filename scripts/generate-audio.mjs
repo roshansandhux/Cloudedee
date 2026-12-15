@@ -586,6 +586,252 @@ music.muzak = () => {
   return sequence({bpm: 100, bars: 8}, ev, {reverb: 0.2});
 };
 
+// ---------- FINN STICKS: horror SFX + score (added fs01 "DEBT.") ----------
+/** Soft felt piano: a few inharmonic partials, hammer thump, slow decay. */
+function piano(n, len = 3, bright = 1) {
+  const f = midi(n);
+  const x = buf(len);
+  [[1, 1], [2.003, 0.45 * bright], [3.01, 0.2 * bright], [4.02, 0.08 * bright], [0.5, 0.06]].forEach(([m, g], i) =>
+    mix(x, env(osc(len, f * m), expDecay(1.1 + i * 0.9)), 0, g),
+  );
+  mix(x, lowpass(env(noiseBuf(0.03), expDecay(120)), 900), 0, 0.15);
+  return env(x, adsr(0.004, 0.05, 1, 0.2));
+}
+/** Bowed low string (cello): detuned saws, slow attack, vibrato. */
+function cello(n, len, vib = 5) {
+  const f = (t) => midi(n) * (1 + 0.005 * Math.sin(TAU * vib * t) * Math.min(1, t * 1.5));
+  const x = mix(osc(len, f, 'saw'), osc(len, (t) => f(t) * 1.004, 'saw'), 0, 0.7);
+  return env(lowpass(x, 900), adsr(Math.min(0.5, len * 0.25), 0.3, 0.85, Math.min(0.8, len * 0.3)));
+}
+/** Breathy whisper: noise through moving vowel formants. */
+function whisper(len, seedShift = 0) {
+  const x = noiseBuf(len);
+  const a = bandpass(Float32Array.from(x), (t) => 900 + 500 * Math.sin(TAU * (2.3 + seedShift) * t), 6);
+  const b = bandpass(Float32Array.from(x), (t) => 2300 + 700 * Math.sin(TAU * (3.1 + seedShift) * t + 1), 7);
+  const out = buf(len);
+  for (let i = 0; i < out.length; i++) out[i] = a[i] + b[i] * 0.7;
+  // syllable-ish amplitude chops
+  return env(out, (t, l) => (0.35 + 0.65 * Math.abs(Math.sin(TAU * (2.6 + seedShift) * t))) * Math.sin((Math.PI * t) / l));
+}
+const reversed = (x) => Float32Array.from(x).reverse();
+/** Rain bed (also used inside the night music). */
+function rain(len) {
+  const x = highpass(lowpass(noiseBuf(len), 5000), 400);
+  for (let i = 0; i < x.length; i++) x[i] *= 0.25;
+  for (let d = 0; d < len * 45; d++) mix(x, env(highpass(noiseBuf(0.02), 2500), expDecay(250)), rnd() * len, 0.25 + rnd() * 0.35);
+  return x;
+}
+const tick = () => highpass(env(mix(noiseBuf(0.03), osc(0.03, 3200, 'sine'), 0, 0.4), expDecay(260)), 1500);
+
+// Shadow Finn's signature: a reversed whisper swelling into a low rumble. Use it whenever he appears.
+sfx.shadowSig = () => {
+  const x = buf(3.2);
+  mix(x, reverb(reversed(reverb(whisper(1.6, 0.4), 0.6, 1.4)), 0.3, 1), 0, 0.9);
+  mix(x, lowpass(env(mix(noiseBuf(3.2), osc(3.2, (t) => 38 + 4 * Math.sin(t * 3)), 0, 1.2), adsr(1.2, 0.6, 0.6, 1)), 180), 0, 0.9);
+  return x;
+};
+sfx.bassImpact = () => {
+  const x = buf(4.5);
+  mix(x, env(osc(4.5, (t) => 30 + 55 * Math.exp(-t * 7)), expDecay(0.9)), 0, 1);
+  mix(x, lowpass(env(noiseBuf(1), expDecay(5)), 400), 0, 0.6);
+  return reverb(x, 0.35, 1.6);
+};
+sfx.stinger = () => {
+  const x = buf(3);
+  [34, 35, 40, 46, 47].forEach((n) => mix(x, env(osc(3, (t) => midi(n) * (1 + 0.01 * Math.sin(TAU * 7 * t)), 'saw'), adsr(0.005, 0.3, 0.4, 1.8)), 0, 0.18));
+  mix(x, highpass(env(noiseBuf(1.2), expDecay(3)), 3000), 0, 0.3);
+  return reverb(lowpass(x, (t) => 3000 * Math.exp(-t * 1.2) + 300), 0.4, 1.4);
+};
+sfx.cardBeep = () => {
+  const x = buf(0.45);
+  mix(x, env(osc(0.12, 1975), adsr(0.003, 0.02, 0.9, 0.02)), 0, 0.7);
+  mix(x, env(osc(0.18, 2637), adsr(0.003, 0.02, 0.9, 0.04)), 0.16, 0.7);
+  return x;
+};
+sfx.notify = () => {
+  const x = buf(1.2);
+  [[0, 88], [0.12, 93], [0.24, 100]].forEach(([t, n]) => mix(x, env(mix(osc(0.6, midi(n)), osc(0.6, midi(n) * 2), 0, 0.2), expDecay(9)), t, 0.6));
+  return reverb(x, 0.2, 0.6);
+};
+sfx.buzzPhone = () => {
+  const x = buf(1.1);
+  [0, 0.55].forEach((t) => mix(x, env(lowpass(osc(0.4, (tt) => 160 + 10 * Math.sin(TAU * 30 * tt), 'square'), 600), adsr(0.01, 0.05, 0.8, 0.05)), t, 0.6));
+  return x;
+};
+sfx.chains = () => {
+  const x = buf(2.2);
+  for (let i = 0; i < 26; i++) {
+    const t = Math.pow(rnd(), 0.8) * 1.9;
+    const f = 2500 + rnd() * 4500;
+    mix(x, env(mix(osc(0.2, f), osc(0.2, f * 1.47), 0, 0.6), expDecay(30 + rnd() * 20)), t, 0.18 + rnd() * 0.2);
+  }
+  mix(x, lowpass(env(noiseBuf(2.2), adsr(0.05, 0.4, 0.3, 1)), 1200), 0, 0.3);
+  return reverb(x, 0.3, 1.2);
+};
+sfx.paper = () => {
+  const x = noiseBuf(0.6);
+  bandpass(x, (t) => 2500 + 2000 * Math.sin(TAU * 5 * t), 1.5);
+  return env(x, (t, l) => Math.sin((Math.PI * t) / l) * (0.5 + 0.5 * Math.abs(Math.sin(TAU * 9 * t))));
+};
+sfx.paperSlide = () => {
+  const x = noiseBuf(1.1);
+  bandpass(x, (t) => 1800 + 900 * t, 1.2);
+  return env(x, adsr(0.05, 0.2, 0.7, 0.3));
+};
+sfx.shutter = () => {
+  const x = buf(1.6);
+  mix(x, lowpass(env(noiseBuf(0.35), expDecay(6)), 2500), 0, 0.4);
+  mix(x, sfx.slam(), 0.18, 1);
+  return reverb(x, 0.45, 1.6);
+};
+sfx.doorRattle = () => {
+  const x = buf(1.4);
+  for (let i = 0; i < 7; i++) mix(x, mix(lowpass(env(noiseBuf(0.08), expDecay(50)), 1500), env(osc(0.1, 2200 + rnd() * 600), expDecay(60)), 0, 0.3), i * 0.15 + rnd() * 0.04, 0.7);
+  return reverb(x, 0.2, 0.8);
+};
+sfx.coins = () => {
+  const x = buf(1.4);
+  for (let i = 0; i < 9; i++) {
+    const f = 3000 + rnd() * 3000;
+    mix(x, env(mix(osc(0.4, f), osc(0.4, f * 2.4), 0, 0.4), expDecay(14)), i * 0.09 + rnd() * 0.05, 0.3);
+  }
+  return x;
+};
+sfx.chomp = () => {
+  const x = buf(0.8);
+  mix(x, sfx.bite(), 0, 0.8);
+  mix(x, lowpass(env(osc(0.6, (t) => 70 - 30 * t, 'saw'), expDecay(6)), 300), 0.05, 0.8);
+  return x;
+};
+sfx.pencil = () => {
+  const x = buf(2.4);
+  for (let i = 0; i < 9; i++) mix(x, env(bandpass(noiseBuf(0.18), 3500 + rnd() * 1500, 2), (t, l) => Math.sin((Math.PI * t) / l)), i * 0.25 + rnd() * 0.05, 0.5);
+  return x;
+};
+sfx.birds = () => {
+  const x = buf(4);
+  for (let i = 0; i < 7; i++) {
+    const t0 = rnd() * 3.4;
+    const base = 2800 + rnd() * 1600;
+    for (let k = 0; k < 3; k++) mix(x, env(osc(0.09, (t) => base + 1400 * Math.sin((Math.PI * t) / 0.09)), (t, l) => Math.sin((Math.PI * t) / l)), t0 + k * 0.12, 0.25);
+  }
+  return reverb(x, 0.25, 0.8);
+};
+sfx.swell = () => {
+  const x = buf(3);
+  [60, 64, 67, 72, 76].forEach((n) => mix(x, env(osc(3, midi(n), 'tri'), adsr(1.6, 0.4, 0.8, 0.9)), 0, 0.15));
+  return reverb(x, 0.4, 1.4);
+};
+sfx.shrink = () => reverb(env(osc(1.6, (t) => 400 * Math.pow(0.2, t / 1.6), 'tri'), adsr(0.02, 0.3, 0.6, 0.6)), 0.4, 1.2);
+sfx.tickTock = () => {
+  const x = buf(2);
+  [0, 0.5, 1, 1.5].forEach((t) => mix(x, tick(), t, 0.6));
+  return x;
+};
+
+// Night bedroom: rain, a clock, a bass drone that never resolves.
+music.nightRain = () => {
+  const len = 16;
+  const x = rain(len);
+  for (let t = 0; t < len; t += 1) mix(x, tick(), t, 0.25);
+  mix(x, lowpass(env(mix(osc(len, (t) => midi(26) * (1 + 0.003 * Math.sin(t))), osc(len, midi(33) * 1.002, 'saw'), 0, 0.25), adsr(3, 1, 0.9, 3)), 220), 0, 0.5);
+  const loop = buf(len);
+  for (let i = 0; i < x.length; i++) loop[i % loop.length] += x[i];
+  return normalize(loop, 0.6);
+};
+// Flashback: warm piano with a minor note that doesn't belong.
+music.warmPiano = () => {
+  const ev = [];
+  const prog = [[60, 64, 67, 72], [57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4), 0.35]);
+    [0, 1, 2, 3].forEach((i) => ev.push([bar * 4 + i * 0.75 + (i > 1 ? 0.5 : 0), () => piano(ch[i] + 12, 2.5, 0.8), 0.16]));
+    if (bar === 3 || bar === 7) ev.push([bar * 4 + 3, () => piano(ch[0] + 13, 3, 0.5), 0.12]); // the wrong note
+  }
+  ev.push([0, (b) => lowpass(env(osc(b * 32, midi(36), 'saw'), adsr(4, 1, 0.6, 4)), 200), 0.1]);
+  return sequence({bpm: 84, bars: 8}, ev, {reverb: 0.4});
+};
+// Shopping montage: glossy, rhythmic, accelerating pulse.
+music.shopping = () => {
+  const ev = [];
+  const k = drumKit();
+  const prog = [57, 57, 53, 55, 57, 57, 53, 52];
+  prog.forEach((r, bar) => {
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(lowpass(osc(0.25, midi(r - 24), 'saw'), 700), expDecay(9)), 0.4]);
+    [0, 1, 2, 3].forEach((b) => ev.push([bar * 4 + b, k.kick, 0.5]));
+    [0.5, 1.5, 2.5, 3.5].forEach((b) => ev.push([bar * 4 + b, k.hat, 0.2]));
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, k.snare, 0.25]));
+    for (let s = 0; s < 16; s++) ev.push([bar * 4 + s * 0.25, () => env(osc(0.12, midi(r + [12, 15, 19, 24][s % 4]), 'tri'), expDecay(20)), 0.07]);
+    if (bar % 2) ev.push([bar * 4 + 3.5, () => env(osc(0.6, (t) => midi(r + 24) * (1 + t), 'sine'), expDecay(5)), 0.06]);
+  });
+  return sequence({bpm: 128, bars: 8}, ev, {reverb: 0.15});
+};
+// Interest: clock, heartbeat, distorted whispers over a low drone.
+music.interest = () => {
+  const len = 12;
+  const x = buf(len);
+  for (let t = 0; t < len; t += 0.5) mix(x, tick(), t, 0.35);
+  for (let t = 0; t < len; t += 1.5) mix(x, sfx.heartbeat(), t, 0.5);
+  for (let i = 0; i < 6; i++) mix(x, reverb(rnd() > 0.5 ? reversed(whisper(1.2, rnd())) : whisper(1.2, rnd()), 0.5, 1.3), rnd() * (len - 2), 0.12);
+  mix(x, lowpass(env(mix(osc(len, midi(29), 'saw'), osc(len, midi(30) * 1.001, 'saw'), 0, 0.7), adsr(2, 1, 0.9, 2)), 260), 0, 0.3);
+  const loop = buf(len);
+  for (let i = 0; i < x.length; i++) loop[i % loop.length] += x[i];
+  return normalize(loop, 0.6);
+};
+// Debt prison: low cello, distant chains, echoes.
+music.prison = () => {
+  const ev = [];
+  const notes = [38, 37, 38, 34, 38, 37, 41, 40];
+  notes.forEach((n, bar) => {
+    ev.push([bar * 4, (b) => cello(n, b * 4), 0.35]);
+    if (bar % 2 === 0) ev.push([bar * 4 + 2, (b) => cello(n + 15, b * 2.2, 4), 0.12]);
+    if (bar % 4 === 1) ev.push([bar * 4 + 1.5, () => sfx.chains(), 0.12]);
+    ev.push([bar * 4, () => lowpass(env(osc(1.2, midi(n - 12)), expDecay(3)), 200), 0.4]);
+  });
+  return sequence({bpm: 60, bars: 8}, ev, {reverb: 0.5});
+};
+// Stolen future: slow, emotional piano.
+music.sadPiano = () => {
+  const ev = [];
+  const prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]];
+  const mel = [76, 74, 72, 71, 72, 69, 67, null, 76, 74, 72, 74, 71, 69, 68, null];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 5, 0.7), 0.3]);
+    ch.forEach((n, i) => ev.push([bar * 4 + 1 + i * 0.66, () => piano(n, 3, 0.6), 0.13]));
+    [0, 2].forEach((h) => {
+      const n = mel[(bar * 2 + h) % mel.length];
+      if (n) ev.push([bar * 4 + h * 2, () => piano(n, 3.5, 0.9), 0.2]);
+    });
+  }
+  return sequence({bpm: 66, bars: 8}, ev, {reverb: 0.5});
+};
+// Fighting back: rising strings, pulse, timpani – builds hope.
+music.rising = () => {
+  const ev = [];
+  const prog = [[50, 57, 62, 65], [46, 53, 58, 62], [48, 55, 60, 64], [45, 52, 57, 61], [50, 57, 62, 65], [46, 53, 58, 62], [43, 50, 55, 59], [45, 52, 57, 64]];
+  prog.forEach((ch, bar) => {
+    ch.forEach((n) => ev.push([bar * 4, (b) => cello(n, b * 4, 5.5), 0.08 + bar * 0.008]));
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(lowpass(osc(0.3, midi(ch[0] - 12), 'saw'), 900), expDecay(8)), 0.2 + bar * 0.02]);
+    ev.push([bar * 4, () => env(osc(0.9, (t) => midi(ch[0] - 24) * (1 + 0.1 * Math.exp(-t * 20))), expDecay(4)), 0.4]);
+    if (bar >= 4) ev.push([bar * 4 + 2, () => piano(ch[3] + 12, 2.5, 1), 0.18]);
+  });
+  return sequence({bpm: 92, bars: 8}, ev, {reverb: 0.35});
+};
+// Freedom / dawn: open major piano + pad.
+music.dawn = () => {
+  const ev = [];
+  const prog = [[62, 66, 69, 74], [59, 62, 66, 71], [55, 59, 62, 67], [57, 61, 64, 69]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4), 0.3]);
+    ch.forEach((n, i) => ev.push([bar * 4 + i * 0.5, () => piano(n + 12, 3, 0.7), 0.12]));
+    ev.push([bar * 4, (b) => env(mix(osc(b * 4, midi(ch[1]), 'tri'), osc(b * 4, midi(ch[2]) * 1.003, 'tri'), 0, 0.8), adsr(1.5, 0.5, 0.7, 1.5)), 0.08]);
+  }
+  return sequence({bpm: 76, bars: 8}, ev, {reverb: 0.45});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

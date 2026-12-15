@@ -1,0 +1,569 @@
+[
+  {
+    "id": "n01",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet, disturbing] There's a monster living in your house.",
+    "chars": 59,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] It doesn't need food.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] It doesn't need sleep.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "n04",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low, deliberate] And every morning you wake up... it owns a little more of your future.",
+    "chars": 88,
+    "hasAudio": false
+  },
+  {
+    "id": "s01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering into his ear] Tomorrow is payday.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "s02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering, hungry] I'm hungry.",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "f01",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[excited, disbelieving] Ten thousand dollars? Seriously?",
+    "chars": 56,
+    "hasAudio": false
+  },
+  {
+    "id": "s03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[warm, friendly] You work hard, Finn.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "s04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soothing] You deserve something nice.",
+    "chars": 38,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[calm, ominous] That was the first time Finn fed it.",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "n06",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] He didn't know it yet.",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "n07",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, knowing] Because the most dangerous monsters don't introduce themselves as monsters.",
+    "chars": 91,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] They introduce themselves as opportunities.",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "f02",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[hesitant] I probably shouldn't buy this.",
+    "chars": 41,
+    "hasAudio": false
+  },
+  {
+    "id": "s05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[casual] It's only fifty dollars.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "f03",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[convincing himself] I'll pay it off next month.",
+    "chars": 48,
+    "hasAudio": false
+  },
+  {
+    "id": "s06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[approving] Exactly.",
+    "chars": 20,
+    "hasAudio": false
+  },
+  {
+    "id": "f04",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, hesitant] I don't really need it.",
+    "chars": 41,
+    "hasAudio": false
+  },
+  {
+    "id": "s07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[intimate, slow] But you want it.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "s08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[reassuring, smooth] Relax. You only have to pay $250.",
+    "chars": 54,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low, building suspense] Here's the terrifying part.",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[measured] When you stop working, interest doesn't.",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[measured] When you go on vacation, interest doesn't.",
+    "chars": 53,
+    "hasAudio": false
+  },
+  {
+    "id": "n12",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet, slow] When you sleep... interest keeps accumulating.",
+    "chars": 60,
+    "hasAudio": false
+  },
+  {
+    "id": "n13",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[clear, serious] At a 24 percent annual interest rate, a ten-thousand-dollar balance can generate about two hundred dollars in interest in a single month.",
+    "chars": 154,
+    "hasAudio": false
+  },
+  {
+    "id": "f05",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[confused, upset] I paid two hundred and fifty dollars. Why is almost everything still there?",
+    "chars": 93,
+    "hasAudio": false
+  },
+  {
+    "id": "s09",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[satisfied, slow] Because I got paid first.",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "n14",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, heavy] Imagine working forty hours a week...",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "n15",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] and realizing that some of those hours belong to things you bought months ago.",
+    "chars": 85,
+    "hasAudio": false
+  },
+  {
+    "id": "n16",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] The phone you barely notice anymore.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "n17",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] The dinner you can't remember.",
+    "chars": 38,
+    "hasAudio": false
+  },
+  {
+    "id": "n18",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] The clothes sitting at the bottom of your closet.",
+    "chars": 57,
+    "hasAudio": false
+  },
+  {
+    "id": "n19",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[heavy] The happiness disappeared.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "n20",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[heavy, slow] But the payments stayed.",
+    "chars": 38,
+    "hasAudio": false
+  },
+  {
+    "id": "f06",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[desperate] How do I get out?",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "s10",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[calm, tempting] Take another loan.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "s11",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smooth] You can use it to pay the first one.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "f07",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[heartbroken] Those were my dreams.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "s12",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[cold] They were expensive.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "n21",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, emotional] Debt doesn't only take money.",
+    "chars": 47,
+    "hasAudio": false
+  },
+  {
+    "id": "n22",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] It can take choices.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "n23",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[gentle] The choice to leave a job you hate.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "n24",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[gentle] The choice to start something new.",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "n25",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[gentle] The choice to spend your time with the people you love.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "n26",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, intense] Sometimes, the real price of something isn't printed on its price tag.",
+    "chars": 86,
+    "hasAudio": false
+  },
+  {
+    "id": "n27",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet, devastating] It's measured in the years of your life you spend paying for it.",
+    "chars": 85,
+    "hasAudio": false
+  },
+  {
+    "id": "s13",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering, inviting] One more time?",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "f08",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quietly, firm] No.",
+    "chars": 19,
+    "hasAudio": false
+  },
+  {
+    "id": "n28",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, resolved] Finn finally understood.",
+    "chars": 41,
+    "hasAudio": false
+  },
+  {
+    "id": "n29",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[measured] He couldn't defeat the monster by pretending it didn't exist.",
+    "chars": 72,
+    "hasAudio": false
+  },
+  {
+    "id": "n30",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[firm] He had to stop feeding it.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "n31",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[building] Every unnecessary purchase he avoided weakened it.",
+    "chars": 61,
+    "hasAudio": false
+  },
+  {
+    "id": "n32",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[building] Every extra payment toward the balance made it smaller.",
+    "chars": 66,
+    "hasAudio": false
+  },
+  {
+    "id": "n33",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[building, hopeful] Every dollar he saved gave him back a little more control.",
+    "chars": 78,
+    "hasAudio": false
+  },
+  {
+    "id": "s14",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[weak, pleading] But... you deserve nice things.",
+    "chars": 48,
+    "hasAudio": false
+  },
+  {
+    "id": "f09",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm, strong] I deserve freedom.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "s15",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[barely audible whisper] Miss me?",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "n34",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, calm] Debt isn't always evil.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "n35",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm] Used carefully, borrowing can help you build a future.",
+    "chars": 61,
+    "hasAudio": false
+  },
+  {
+    "id": "n36",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[serious] But when you borrow without a plan, your future can become the thing you're selling.",
+    "chars": 94,
+    "hasAudio": false
+  },
+  {
+    "id": "n37",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] Before you buy something you can't afford, ask yourself one question.",
+    "chars": 76,
+    "hasAudio": false
+  },
+  {
+    "id": "n38",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, deliberate] Do you own it?",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "n39",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[almost a whisper] Or will it own you?",
+    "chars": 38,
+    "hasAudio": false
+  }
+]

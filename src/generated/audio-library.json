@@ -207,6 +207,78 @@
     "crunch": {
       "file": "sfx/crunch.wav",
       "duration": 0.7
+    },
+    "shadowSig": {
+      "file": "sfx/shadowSig.wav",
+      "duration": 3.2
+    },
+    "bassImpact": {
+      "file": "sfx/bassImpact.wav",
+      "duration": 6.42
+    },
+    "stinger": {
+      "file": "sfx/stinger.wav",
+      "duration": 4.68
+    },
+    "cardBeep": {
+      "file": "sfx/cardBeep.wav",
+      "duration": 0.45
+    },
+    "notify": {
+      "file": "sfx/notify.wav",
+      "duration": 1.92
+    },
+    "buzzPhone": {
+      "file": "sfx/buzzPhone.wav",
+      "duration": 1.1
+    },
+    "chains": {
+      "file": "sfx/chains.wav",
+      "duration": 3.64
+    },
+    "paper": {
+      "file": "sfx/paper.wav",
+      "duration": 0.6
+    },
+    "paperSlide": {
+      "file": "sfx/paperSlide.wav",
+      "duration": 1.1
+    },
+    "shutter": {
+      "file": "sfx/shutter.wav",
+      "duration": 3.52
+    },
+    "doorRattle": {
+      "file": "sfx/doorRattle.wav",
+      "duration": 2.36
+    },
+    "coins": {
+      "file": "sfx/coins.wav",
+      "duration": 1.4
+    },
+    "chomp": {
+      "file": "sfx/chomp.wav",
+      "duration": 0.8
+    },
+    "pencil": {
+      "file": "sfx/pencil.wav",
+      "duration": 2.4
+    },
+    "birds": {
+      "file": "sfx/birds.wav",
+      "duration": 4.96
+    },
+    "swell": {
+      "file": "sfx/swell.wav",
+      "duration": 4.68
+    },
+    "shrink": {
+      "file": "sfx/shrink.wav",
+      "duration": 3.04
+    },
+    "tickTock": {
+      "file": "sfx/tickTock.wav",
+      "duration": 2
     }
   },
   "music": {
@@ -257,6 +329,38 @@
     "muzak": {
       "file": "music/muzak.wav",
       "duration": 19.2
+    },
+    "nightRain": {
+      "file": "music/nightRain.wav",
+      "duration": 16
+    },
+    "warmPiano": {
+      "file": "music/warmPiano.wav",
+      "duration": 22.857
+    },
+    "shopping": {
+      "file": "music/shopping.wav",
+      "duration": 15
+    },
+    "interest": {
+      "file": "music/interest.wav",
+      "duration": 12
+    },
+    "prison": {
+      "file": "music/prison.wav",
+      "duration": 32
+    },
+    "sadPiano": {
+      "file": "music/sadPiano.wav",
+      "duration": 29.091
+    },
+    "rising": {
+      "file": "music/rising.wav",
+      "duration": 20.87
+    },
+    "dawn": {
+      "file": "music/dawn.wav",
+      "duration": 25.263
     }
   }
 }

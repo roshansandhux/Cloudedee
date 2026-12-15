@@ -20,11 +20,13 @@ const str = String.raw`('(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*"|\x60(?:[^\x60\\]|\\.
 const re = new RegExp(String.raw`\b(say|narrate)\(\s*` + str + String.raw`\s*,\s*` + str + String.raw`(?:\s*,\s*` + str + ')?', 'g');
 const unq = (s) => (s ? s.slice(1, -1).replace(/\\(.)/g, '$1') : s);
 
+// a series can name its own narrator: export const NARRATOR = 'fsNarrator'
+const narratorKey = src.match(/NARRATOR\s*=\s*['"](\w+)['"]/)?.[1] ?? 'narrator';
 const lines = [];
 for (const m of src.matchAll(re)) {
   const kind = m[1];
   const id = unq(m[2]);
-  const who = kind === 'narrate' ? 'narrator' : unq(m[3]);
+  const who = kind === 'narrate' ? narratorKey : unq(m[3]);
   const text = kind === 'narrate' ? unq(m[3]) : unq(m[4]);
   const c = cast[who];
   lines.push({id, who, voice: c?.voice ?? '??', voice_id: c?.voice_id ?? '', text, chars: text.length, hasAudio: !!have[id]});
@@ -33,7 +35,7 @@ const ids = new Set();
 for (const l of lines) {
   if (ids.has(l.id)) console.error(`!! duplicate line id ${l.id}`);
   ids.add(l.id);
-  if (!l.voice_id) console.error(`!! no voice_id for "${l.who}" (line ${l.id}) – add them to src/cast.json`);
+  if (!l.voice_id && !cast[l.who]?.tts) console.error(`!! no voice_id for "${l.who}" (line ${l.id}) – add them to src/cast.json`);
 }
 fs.mkdirSync(path.join('episodes', ep), {recursive: true});
 fs.writeFileSync(path.join('episodes', ep, 'lines.json'), JSON.stringify(lines, null, 2));

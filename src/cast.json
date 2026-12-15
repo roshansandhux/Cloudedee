@@ -135,5 +135,42 @@
       "hairColor": "#5a4030",
       "head": 90
     }
+  },
+  "fsNarrator": {
+    "name": "Narrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "am_michael",
+      "speed": 0.86
+    },
+    "voiceFx": "narrator",
+    "note": "Finn Sticks series narrator. NEVER change this voice."
+  },
+  "finn": {
+    "name": "Finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "speed": 0.95
+    },
+    "bubble": "finn",
+    "note": "Finn Sticks protagonist – cream notebook, red scarf."
+  },
+  "shadow": {
+    "name": "Shadow Finn",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "speed": 0.8
+    },
+    "voiceFx": "shadow",
+    "bubble": "shadow",
+    "note": "Finn Sticks antagonist – corrupted Finn. Signature sfx: shadowSig."
   }
 }

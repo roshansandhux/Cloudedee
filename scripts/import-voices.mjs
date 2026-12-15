@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {ffmpeg} from './lib/ffmpeg.mjs';
-import {readWav} from './lib/wav.mjs';
+import {readWav, writeWav} from './lib/wav.mjs';
 
 const FPS = 30;
 const ep = process.argv[2];
@@ -37,6 +37,42 @@ const manifestFile = path.join('src', 'generated', 'voices', `${ep}.json`);
 fs.mkdirSync(rawDir, {recursive: true});
 fs.mkdirSync(outDir, {recursive: true});
 fs.mkdirSync(path.dirname(manifestFile), {recursive: true});
+
+// Free local TTS (scripts/tts-local.py) leaves WAVs in raw/ – import those too.
+for (const f of fs.existsSync(rawDir) ? fs.readdirSync(rawDir) : []) {
+  const m = f.match(/^(.+)\.wav$/);
+  if (m && !downloads[m[1]]) downloads[m[1]] = 'local';
+}
+// Per-character voice effects (cast.json "voiceFx"). Shadow Finn = Finn pitched down 4 semitones + ghostly echo.
+const cast = JSON.parse(fs.readFileSync('src/cast.json', 'utf8'));
+const linesFile = path.join(epDir, 'lines.json');
+const whoOf = fs.existsSync(linesFile) ? Object.fromEntries(JSON.parse(fs.readFileSync(linesFile, 'utf8')).map((l) => [l.id, l.who])) : {};
+// ffmpeg part (pitch) + JS part (echo/warmth – the ffmpeg inside Remotion has no echo/EQ filters).
+const VOICE_FX = {
+  shadow: {
+    af: 'aresample=24000,asetrate=24000*0.7937,aresample=44100,atempo=1.26,',
+    js: (x, sr) => echo(onePole(x, sr, 4800), sr, [[0.09, 0.32], [0.21, 0.2], [0.37, 0.12], [0.55, 0.07]]),
+  },
+  narrator: {af: '', js: (x, sr) => echo(warmth(x, sr, 0.35), sr, [[0.035, 0.07], [0.06, 0.05]])},
+};
+function onePole(x, sr, fc) {
+  const a = 1 - Math.exp((-2 * Math.PI * fc) / sr);
+  let y = 0;
+  return x.map((v) => (y += a * (v - y)));
+}
+/** add a low-passed copy = gentle bass warmth */
+function warmth(x, sr, amt) {
+  const lo = onePole(x, sr, 180);
+  return x.map((v, i) => v + lo[i] * amt);
+}
+function echo(x, sr, taps) {
+  const out = Float32Array.from(x);
+  for (const [d, g] of taps) {
+    const o = Math.round(d * sr);
+    for (let i = o; i < out.length; i++) out[i] += x[i - o] * g;
+  }
+  return out;
+}
 
 const manifest = fs.existsSync(manifestFile) ? JSON.parse(fs.readFileSync(manifestFile, 'utf8')) : {};
 
@@ -80,14 +116,24 @@ function trimInfo(data, sr) {
 for (const [id, url] of Object.entries(downloads)) {
   if (!url) continue;
   if (manifest[id] && fs.existsSync(path.join(outDir, `${id}.wav`))) continue; // already imported
-  const raw = path.join(rawDir, `${id}.mp3`);
+  const local = url === 'local';
+  const raw = path.join(rawDir, local ? `${id}.wav` : `${id}.mp3`);
   const wav = path.join(outDir, `${id}.wav`);
   if (!fs.existsSync(raw)) {
     console.log(`downloading ${id}`);
     execFileSync('curl', ['-sSL', '--fail', '--retry', '3', '-o', raw, url], {stdio: 'inherit'});
   }
   // mono, 44.1 kHz, loudness-matched so every character sits at the same level
-  ffmpeg(['-i', raw, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ac', '1', '-ar', '44100', '-c:a', 'pcm_s16le', wav]);
+  const fx = VOICE_FX[cast[whoOf[id]]?.voiceFx];
+  if (fx) {
+    // 1) pitch + padding (so echoes are not cut off)  2) echo/warmth in JS  3) loudness below
+    const tmp = path.join(rawDir, `${id}.fx.wav`);
+    ffmpeg(['-i', raw, '-af', `${fx.af}apad=pad_dur=0.6`, '-ac', '1', '-ar', '44100', '-c:a', 'pcm_s16le', tmp]);
+    const w = readWav(tmp);
+    writeWav(tmp, fx.js(w.data, w.sampleRate).map((v) => v * 0.7), w.sampleRate);
+    ffmpeg(['-i', tmp, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ac', '1', '-ar', '44100', '-c:a', 'pcm_s16le', wav]);
+    fs.rmSync(tmp);
+  } else ffmpeg(['-i', raw, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ac', '1', '-ar', '44100', '-c:a', 'pcm_s16le', wav]);
   const {sampleRate, data} = readWav(wav);
   const duration = data.length / sampleRate;
   manifest[id] = {

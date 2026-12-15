@@ -7,3 +7,5 @@ episodes/*/raw/
 public/sfx/
 public/music/
 deliverables/
+# free local TTS model (downloaded automatically by scripts/tts-local.py)
+.kokoro/
