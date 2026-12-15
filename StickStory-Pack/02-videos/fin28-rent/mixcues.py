@@ -43,4 +43,4 @@ a(W('f54', 'Interest paid'), 'register', -13); a(T('r07'), 'bell', -16); a(T('f5
 c.sort(key=lambda x: x['t'])
 json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(f'{D}/fin28_cues.json', 'w'), indent=0)
 subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{D}/fin28_cues.json', f'{P}/vo.wav', f'{E}/public/sfx', '/tmp/fin28_pre.wav'], check=True)
-subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin28_pre.wav', M + 'film_lounge.wav', f'{P}/mix.wav', '-12'], check=True); print('fin28 B -> mix.wav')
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin28_pre.wav', M + 'film_lounge.wav', f'{P}/mix.wav', '-21'], check=True); print('fin28 B -> mix.wav')
