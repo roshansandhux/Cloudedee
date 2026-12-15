@@ -210,10 +210,18 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   "Just one coin…") / 90 (storm) / 180 (sprout revives) / 365 (sunrise, tree with fruit, jar $6,000 again).
   "ROCKETCOIN 2.0 is launching!" – phone face down: "Let it fly. I'm staying." End: "THE ROCKET FALLS. THE FOREST STAYS."
 - **Owner's standing permission (after fs03):** Claude may change each script a little on its own to keep every film different
-  (structure, twist, opening, ending, Shadow's form, camera language). Engagement checklist for every script: hook with a
-  number/question in the first 3 s, title card by ~0:10, a visible ticking clock/deadline, something new every 15–20 s,
+  (structure, twist, opening, ending, Shadow's form, camera language). Engagement checklist for every script: hook = see OPENING HOOK RULE below, a visible ticking clock/deadline, something new every 15–20 s,
   an early setup paid off at the end, a twist at ~2/3, a slow Shadow-reveal shot, relatable real-life details, one quotable
   line, last shot asks the viewer a question (comments).
+- **OPENING HOOK RULE (owner's standing request after fs04 – apply to every new Finn Sticks script):** a 15–20 s cold open
+  BEFORE the title card (replaces "title card by ~0:10"). First- and second-person ("I, me, my, you, your, we"), spoken
+  straight to the viewer so they imagine it happening to THEM ("This could happen to me"). Start on the most shocking /
+  emotional / mysterious moment; a specific money loss, consequence or terrifying situation within the first 3 s. One
+  relatable question that triggers curiosity or fear; an open loop (don't reveal what happened or how it ends). Build
+  tension with short sentences, dramatic pauses, unsettling sfx, cinematic camera moves, Finn's expressive reactions and a
+  subtle supernatural touch from Shadow. Natural, conversational, human narration. No greetings, intros, explanations or
+  generic motivation. End on a hard cliffhanger, then cut into the story via a flashback card. Every second must earn
+  the next. (The "narrator speaks rarely" rule applies to the story AFTER the hook.)
 - Topics already offered (don't repeat): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY.
