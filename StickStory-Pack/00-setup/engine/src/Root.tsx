@@ -40,6 +40,9 @@ import { FilmA as Fin23A, A_DUR as F23A_DUR } from "./videos/fin23-later/FilmA";
 import { Fin24VideoB, B_DUR as F24B_DUR } from "./videos/fin24-compare/VideoB";
 import { Thumb1 as F24T1, Thumb2 as F24T2, Thumb3 as F24T3 } from "./videos/fin24-compare/Thumbs";
 import { Fin25VideoB, B_DUR as F25B_DUR } from "./videos/fin25-oneday/VideoB";
+import { FilmA as Fin27A, A_DUR as F27A_DUR } from "./videos/fin27-free/FilmA";
+import { Fin27VideoB, B_DUR as F27B_DUR } from "./videos/fin27-free/VideoB";
+import { Thumb1 as F27T1, Thumb2 as F27T2, Thumb3 as F27T3 } from "./videos/fin27-free/Thumbs";
 import { Fin26VideoB, B_DUR as F26B_DUR } from "./videos/fin26-minimum/VideoB";
 import { Thumb1 as F26T1, Thumb2 as F26T2, Thumb3 as F26T3 } from "./videos/fin26-minimum/Thumbs";
 import { FilmA as Fin26A, A_DUR as F26A_DUR } from "./videos/fin26-minimum/FilmA";
@@ -139,6 +142,11 @@ export const Root: React.FC = () => <>
       <Composition id="Fin26Thumb1" component={F26T1} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin26Thumb2" component={F26T2} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin26Thumb3" component={F26T3} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="Fin27FreeA" component={Fin27A} durationInFrames={F27A_DUR * 30} fps={30} width={1920} height={1080} />
+      <Composition id="Fin27FreeB" component={Fin27VideoB} durationInFrames={Math.ceil(F27B_DUR * 30)} fps={30} width={1920} height={1080} />
+      <Composition id="Fin27Thumb1" component={F27T1} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="Fin27Thumb2" component={F27T2} durationInFrames={1} fps={30} width={1920} height={1080} />
+      <Composition id="Fin27Thumb3" component={F27T3} durationInFrames={1} fps={30} width={1920} height={1080} />
   <Composition id="Fin20Thumb1" component={F20T1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin20Thumb2" component={F20T2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="Fin20Thumb3" component={F20T3} width={1920} height={1080} fps={30} durationInFrames={1} />

@@ -1,0 +1,656 @@
+{
+"duration": 608.08,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 8.882,
+"text": "Over one billion dollars. In a single day. That's how much Americans spent online with buy now, pay later on Cyber Monday last year. The biggest day ever."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 9.482,
+"t2": 14.2,
+"text": "And nearly half of the people who use it paid at least one bill late in the past year. Half."
+},
+{
+"id": "f02b",
+"who": "finn",
+"t": 14.8,
+"t2": 21.843,
+"text": "And this holiday season, shoppers are expected to split around twenty-one billion dollars of shopping this way. In just two months."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 22.443,
+"t2": 29.453,
+"text": "This is him. He wants sneakers. Two hundred dollars. Too much. So he puts them back. And then, something tiny jumps out of the price tag."
+},
+{
+"id": "q01",
+"who": "four",
+"t": 30.053,
+"t2": 33.608,
+"text": "Don't pay two hundred! Pay fifty! Four times! Zero interest!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 34.208,
+"t2": 38.685,
+"text": "Fifty dollars. Zero interest. No scary bank. It sounds like free money, right?"
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 39.285,
+"t2": 46.172,
+"text": "So why did a guy who only spent fifty dollars end up with a bounced payment, two fees, and a very bad Friday? Let's find out."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 49.772,
+"t2": 57.842,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. It's a story about four very small price tags."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 58.442,
+"t2": 65.18,
+"text": "Meet the Fours. They live on every checkout page. They always talk at the same time. And they think everything should be split into four."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 68.58,
+"t2": 74.989,
+"text": "Here's how pay in four works. You pay a quarter today. Then another quarter every two weeks. Four payments, six weeks, done."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 75.589,
+"t2": 82.366,
+"text": "Usually there's no interest. And often only a quick, soft credit check. You tap one button, and the sneakers are yours today."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 82.966,
+"t2": 87.0,
+"text": "Fifty dollars today? For two-hundred-dollar sneakers? That's basically free."
+},
+{
+"id": "q02",
+"who": "four",
+"t": 87.6,
+"t2": 89.583,
+"text": "Basically free! We love that word!"
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 90.183,
+"t2": 95.748,
+"text": "And to be fair, if you pay all four on time, it really can cost zero interest. So where's the catch?"
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 99.148,
+"t2": 107.032,
+"text": "Good question. If you pay no interest, who pays the buy now, pay later company? The store does. It pays a fee, usually a few percent of the price."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 107.632,
+"t2": 112.449,
+"text": "Why would a store pay money to let you pay later? Because people who split their payments buy more."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 113.049,
+"t2": 121.042,
+"text": "Researchers studied a big American store. After it added pay later, shoppers were more likely to buy, and their baskets were about ten percent bigger."
+},
+{
+"id": "q03",
+"who": "four",
+"t": 121.642,
+"t2": 124.007,
+"text": "Bigger baskets! Bigger smiles! Bigger us!"
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 127.407,
+"t2": 133.575,
+"text": "Here's the trick. Your brain doesn't see two hundred dollars. It sees fifty. Fifty feels small. Fifty feels like a snack."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 134.175,
+"t2": 137.191,
+"text": "Okay but fifty really is small. I can do fifty."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 137.791,
+"t2": 143.433,
+"text": "And that's true. Once. But fifty feels so easy that you start saying yes to things you would have said no to."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 146.833,
+"t2": 150.249,
+"text": "Headphones. One hundred sixty. Split into four, that's forty."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 150.849,
+"t2": 156.783,
+"text": "Concert tickets. Two hundred forty. That's sixty. A new jacket, thirty. And even groceries, twenty-five."
+},
+{
+"id": "q04",
+"who": "four",
+"t": 157.383,
+"t2": 159.903,
+"text": "Split it! Split it! Split it! We're a family now!"
+},
+{
+"id": "y03",
+"who": "you",
+"t": 160.503,
+"t2": 164.023,
+"text": "Look at this. Nothing costs more than sixty bucks. I'm basically rich."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 164.623,
+"t2": 171.063,
+"text": "Five little plans. Each one tiny. Add them up, and he just spent eight hundred and twenty dollars, with money he doesn't have yet."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 174.463,
+"t2": 179.285,
+"text": "This has a name. Stacking. Lots of small plans at the same time. And it's really common."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 179.885,
+"t2": 188.502,
+"text": "When the government's consumer watchdog looked at the data, about six in ten borrowers had more than one of these loans at the same time. About a third used different apps."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 189.102,
+"t2": 196.267,
+"text": "And for years, those loans didn't even show up on credit reports. So the next app couldn't see the first one. Each one thought it was the only one."
+},
+{
+"id": "q05",
+"who": "four",
+"t": 196.867,
+"t2": 199.551,
+"text": "We don't talk to the other Fours. It's complicated."
+},
+{
+"id": "f21b",
+"who": "finn",
+"t": 200.151,
+"t2": 206.782,
+"text": "Imagine five friends each lending you money, and none of them knows about the others. That's what stacking looks like from the inside."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 210.182,
+"t2": 214.133,
+"text": "Now here's the part nobody draws on the checkout page. The calendar."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 214.733,
+"t2": 221.309,
+"text": "Every plan wants money every two weeks. And because he bought everything in the same week, they all come due on the same Friday."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 221.909,
+"t2": 229.003,
+"text": "Fifty plus forty plus sixty plus twenty-five plus thirty. Two hundred and five dollars. Every other Friday. For six weeks."
+},
+{
+"id": "q06",
+"who": "four",
+"t": 229.603,
+"t2": 232.149,
+"text": "Knock knock! It's Friday! Who wants to pay us?"
+},
+{
+"id": "f24b",
+"who": "finn",
+"t": 232.749,
+"t2": 238.195,
+"text": "Here's what the checkout page showed him: fifty dollars. Here's what Friday showed him: two hundred and five."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 238.795,
+"t2": 244.815,
+"text": "His bank account that Friday? One hundred and sixty dollars. Because rent also came out, like it does every month."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 245.415,
+"t2": 247.936,
+"text": "Wait. They take it automatically? All of them? Today?"
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 248.536,
+"t2": 255.854,
+"text": "One payment bounces. In our example, the app charges a ten-dollar late fee. And his bank charges thirty-five for the failed payment."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 256.454,
+"t2": 260.586,
+"text": "That's forty-five dollars in fees. On a plan that was supposed to be free."
+},
+{
+"id": "y04b",
+"who": "you",
+"t": 261.186,
+"t2": 264.758,
+"text": "Forty-five dollars? That's almost a whole extra payment. For nothing."
+},
+{
+"id": "q07",
+"who": "four",
+"t": 265.358,
+"t2": 269.106,
+"text": "Oopsie! That's not free anymore. But it's not our fault. We just knocked."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 272.506,
+"t2": 281.786,
+"text": "And he's not alone. In a big survey this year, forty-seven percent of buy now, pay later users said they paid late at least once in the past year. Two years ago it was thirty-four."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 282.386,
+"t2": 288.185,
+"text": "Some apps charge late fees, some don't. But a missed payment can still cost you, through your bank, or through your credit."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 288.785,
+"t2": 296.703,
+"text": "Because things are changing. Some of these loans now get reported to the credit bureaus, and newer credit scores can count them. Pay late, and it can follow you."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 297.303,
+"t2": 301.003,
+"text": "So the free thing can hurt my credit score? That feels like a plot twist."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 304.403,
+"t2": 308.121,
+"text": "And there's an even bigger plot twist. Look at what people are splitting now."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 308.721,
+"t2": 314.608,
+"text": "Not just sneakers and concerts. In a recent survey, about one in four users said they used it for groceries."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 315.208,
+"t2": 321.675,
+"text": "When you split groceries into four, you're paying for this week's food with money from next month. And next month needs food too."
+},
+{
+"id": "q08",
+"who": "four",
+"t": 322.275,
+"t2": 324.762,
+"text": "Bananas in four payments! It's a lifestyle!"
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 328.162,
+"t2": 336.578,
+"text": "And then there are the bigger plans. Pay monthly for a laptop, a couch, a phone. Those are often loans with interest. Sometimes up to thirty-six percent a year."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 337.178,
+"t2": 347.441,
+"text": "A twelve-hundred-dollar laptop at thirty percent over one year is about a hundred seventeen a month. Total, around fourteen hundred. Two hundred dollars of interest, hiding behind the word later."
+},
+{
+"id": "f35b",
+"who": "finn",
+"t": 348.041,
+"t2": 357.038,
+"text": "So later isn't one thing. Pay in four is usually interest-free. Pay monthly is often a real loan. Same button, very different deal. Always read which one you're tapping."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 357.638,
+"t2": 360.743,
+"text": "Okay. I need someone who isn't a price tag to explain this."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 364.142,
+"t2": 371.529,
+"text": "Good idea. This is Mo. Mo has fixed shoes in the same little shop since nineteen seventy-nine. And Mo has a sign in his window. Layaway."
+},
+{
+"id": "o01",
+"who": "mo",
+"t": 372.129,
+"t2": 379.742,
+"text": "Layaway is the old way, son. You pick the shoes. I keep them in the back. You pay a little every week. When they're paid, they go home with you."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 380.342,
+"t2": 383.399,
+"text": "So you pay first, and get the stuff later? That's backwards."
+},
+{
+"id": "o02",
+"who": "mo",
+"t": 383.999,
+"t2": 391.11,
+"text": "No. That's forwards. Buy now, pay later is the one that's backwards. You take the shoes home, and the money comes after you."
+},
+{
+"id": "y07b",
+"who": "you",
+"t": 391.71,
+"t2": 394.41,
+"text": "Okay, but then I'd have to wait weeks for my shoes."
+},
+{
+"id": "o02b",
+"who": "mo",
+"t": 395.01,
+"t2": 400.601,
+"text": "Waiting is cheap, son. Fees are not. And shoes feel better on your feet when they're already yours."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 401.201,
+"t2": 407.246,
+"text": "Same small payments. Same rhythm. The only difference is who's holding the shoes while you pay. And who's holding you."
+},
+{
+"id": "o03",
+"who": "mo",
+"t": 407.846,
+"t2": 413.494,
+"text": "Here's my rule. Forty years, never changed. If you can't pay it once, you can't pay it four times."
+},
+{
+"id": "q09",
+"who": "four",
+"t": 414.094,
+"t2": 416.655,
+"text": "Rude! We're adorable! Look at our little faces!"
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 417.255,
+"t2": 426.545,
+"text": "Mo isn't saying the tool is evil. Paying in four can be fine. Some people use it like a free short loan and pay on time. The problem is when it decides what you can afford."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 429.945,
+"t2": 434.479,
+"text": "So let's play a game. Split it, or skip it? Three questions. Before you tap the button."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 435.079,
+"t2": 441.812,
+"text": "Question one. Could I pay the full price today, with money I already have? If not, it's not a split, it's a loan you can't afford."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 442.412,
+"t2": 447.586,
+"text": "Question two. Is this my only plan right now? If you already have one running, the answer is wait."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 448.186,
+"t2": 454.912,
+"text": "Question three. Will I still want this in six weeks, when I'm paying the last part? Because the payments stay, even when the hype leaves."
+},
+{
+"id": "f42b",
+"who": "finn",
+"t": 455.512,
+"t2": 461.591,
+"text": "If you get even one no, close the tab. Go for a walk. If you still want it tomorrow, it'll still be there. Probably."
+},
+{
+"id": "y08",
+"who": "you",
+"t": 462.191,
+"t2": 466.289,
+"text": "Sneakers? I could pay today, no other plans, and I'll wear them for a year. Split it."
+},
+{
+"id": "y09",
+"who": "you",
+"t": 466.889,
+"t2": 471.03,
+"text": "Concert while I have two plans running? Skip it. Groceries? Definitely skip it."
+},
+{
+"id": "o04",
+"who": "mo",
+"t": 471.63,
+"t2": 475.245,
+"text": "See? You don't need me. You need three questions and a calendar."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 478.645,
+"t2": 481.62,
+"text": "Okay. Five moves, if you use buy now, pay later."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 482.22,
+"t2": 487.272,
+"text": "Move one: only split what you could pay in full today. Then splitting is a choice, not a rescue."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 487.872,
+"t2": 492.033,
+"text": "Move two: one plan at a time. When it's finished, then the next one. No stacking."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 492.633,
+"t2": 499.761,
+"text": "Move three: put every due date in your calendar, and keep a little buffer in your account on those days. Autopay only works if the money is there."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 500.361,
+"t2": 506.393,
+"text": "Move four: turn off the temptation. Remove saved cards, log out of the apps, and wait one day before any split."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 506.993,
+"t2": 515.418,
+"text": "Move five: flip it. Pay in four to yourself first. Save the four payments, then buy it once. Mo calls that layaway. I call it having your money before you spend it."
+},
+{
+"id": "q10",
+"who": "four",
+"t": 516.018,
+"t2": 517.993,
+"text": "Please don't flip us. We get dizzy."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 521.393,
+"t2": 526.366,
+"text": "Back to our guy. He uses Mo's rule. Every Friday, he pays what he owes. No new plans."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 526.966,
+"t2": 534.387,
+"text": "Two weeks later, the groceries plan is done. Then the jacket. Six weeks after that bad Friday, the last plan is paid. Every Four is gone."
+},
+{
+"id": "f50b",
+"who": "finn",
+"t": 534.987,
+"t2": 542.013,
+"text": "And something weird happens. With nobody knocking, he stops checking his bank app every morning. Money stops feeling like a surprise."
+},
+{
+"id": "y10",
+"who": "you",
+"t": 542.613,
+"t2": 545.777,
+"text": "No more knocking. I never thought silence would sound this good."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 546.377,
+"t2": 553.934,
+"text": "But here's the best part. He keeps the Friday habit. Two hundred and five dollars, every other Friday. Except now, it goes into his own jar."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 554.534,
+"t2": 561.838,
+"text": "Four Fridays later, that's eight hundred and twenty dollars. The exact same amount he spent on all those plans. Only this time, it's his."
+},
+{
+"id": "o05",
+"who": "mo",
+"t": 562.438,
+"t2": 567.066,
+"text": "Told you, son. Same payments. You just moved them to the right side of the shoes."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 570.466,
+"t2": 575.482,
+"text": "Two months later, he walks back into the sneaker store. And he pays two hundred dollars. Once."
+},
+{
+"id": "f53b",
+"who": "finn",
+"t": 576.082,
+"t2": 580.182,
+"text": "Same sneakers. Same price. But this time, nobody knocks on Friday."
+},
+{
+"id": "q11",
+"who": "four",
+"t": 580.782,
+"t2": 583.411,
+"text": "One payment? Who does that? Is that even legal?"
+},
+{
+"id": "y11",
+"who": "you",
+"t": 584.011,
+"t2": 585.141,
+"text": "Me. I do that."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 585.741,
+"t2": 591.567,
+"text": "So here's the thing about free. Zero interest is real. But four small payments are still one big price."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 592.167,
+"t2": 598.205,
+"text": "Pay it once, or wait. And if you split it, split it like Mo would. One plan. A calendar. And money you already have."
+},
+{
+"id": "f56",
+"who": "finn",
+"t": 600.205,
+"t2": 606.28,
+"text": "Thanks for watching. If this helped, subscribe. And next time a tiny price tag says split it, ask it: split it with what?"
+}
+]
+}
