@@ -80,9 +80,11 @@ type StageProps = {
   speakers?: Record<string, {x: number; y: number}>;
   /** rim-light colour on characters (key light) */
   rim?: string;
+  /** 'horror' = Finn Sticks look: film subtitles for the narrator, per-character bubble skins */
+  theme?: 'horror';
 };
 
-export const Stage: React.FC<StageProps> = ({set, cam = WIDE, vcam, actors = [], children, front, overlay, bubbles = true, offscreen = {}, background = '#000', speakers = {}, rim}) => {
+export const Stage: React.FC<StageProps> = ({set, cam = WIDE, vcam, actors = [], children, front, overlay, bubbles = true, offscreen = {}, background = '#000', speakers = {}, rim, theme}) => {
   const {width: W, height: H} = useVideoConfig();
   const sc = useScene();
   const portrait = H > W;
@@ -108,7 +110,7 @@ export const Stage: React.FC<StageProps> = ({set, cam = WIDE, vcam, actors = [],
   for (const l of active) {
     const appear = Math.min(1, (sc.frame - (l.start - 2)) / 6) * Math.min(1, (l.end + 5 - sc.frame) / 5);
     if (l.who === 'narrator') {
-      narratorEl = <NarratorCaption key={l.id} text={l.text} appear={appear} portrait={portrait} bottom={bar + (portrait ? 250 : 26)} />;
+      narratorEl = <NarratorCaption key={l.id} text={l.text} appear={appear} portrait={portrait} bottom={bar + (portrait ? 250 : 26)} cinema={theme === 'horror'} />;
       continue;
     }
     if (!bubbles) continue;
@@ -126,7 +128,7 @@ export const Stage: React.FC<StageProps> = ({set, cam = WIDE, vcam, actors = [],
     const prefer: 1 | -1 = a ? ((a.facing ?? 1) as 1 | -1) : offscreen[l.who] ?? 1;
     const layout = layoutBubble(l.text, head, safe, portrait, prefer, placed);
     placed.push(layout);
-    bubbleEls.push(<SpeechBubble key={l.id} layout={layout} appear={appear} shout={l.loud} frame={sc.frame} name={head ? undefined : CAST[l.who]?.name ?? l.who} />);
+    bubbleEls.push(<SpeechBubble key={l.id} layout={layout} appear={appear} shout={l.loud} frame={sc.frame} name={head ? undefined : CAST[l.who]?.name ?? l.who} variant={(CAST[l.who] as {bubble?: 'finn' | 'shadow'})?.bubble} />);
   }
 
   return (

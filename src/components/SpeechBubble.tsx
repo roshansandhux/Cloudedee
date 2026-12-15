@@ -1,5 +1,13 @@
 import React from 'react';
-import {FONT, INK, PAPER} from '../lib/theme';
+import {FONT, INK, PAPER, SUB_FONT} from '../lib/theme';
+
+/** Bubble skins. 'finn' = cream paper; 'shadow' = black with a crimson glow. */
+export type BubbleVariant = 'default' | 'finn' | 'shadow';
+const SKIN: Record<BubbleVariant, {bg: string; ink: string; text: string; font: string; glow: string; weight: number}> = {
+  default: {bg: PAPER, ink: INK, text: INK, font: FONT, glow: '0 8px 22px rgba(30,20,40,0.22)', weight: 600},
+  finn: {bg: '#f7efdc', ink: '#16111a', text: '#16111a', font: SUB_FONT, glow: '0 10px 30px rgba(0,0,0,0.45)', weight: 600},
+  shadow: {bg: '#0b0609', ink: '#d0141f', text: '#ffd7d0', font: SUB_FONT, glow: '0 0 28px rgba(255,30,40,0.55), 0 10px 30px rgba(0,0,0,0.6)', weight: 600},
+};
 
 export type BubbleLayout = {left: number; top: number; w: number; h: number; tail: {x: number; y: number} | null; fs: number; lines: string[]};
 
@@ -61,10 +69,12 @@ export function layoutBubble(text: string, head: {x: number; y: number} | null, 
   return {left: pick.left, top, w, h, tail: {x: head.x, y: head.y - 6}, fs, lines};
 }
 
-export const SpeechBubble: React.FC<{layout: BubbleLayout; appear: number; shout?: boolean; name?: string; frame: number}> = ({layout, appear, shout, name, frame}) => {
+export const SpeechBubble: React.FC<{layout: BubbleLayout; appear: number; shout?: boolean; name?: string; frame: number; variant?: BubbleVariant}> = ({layout, appear, shout, name, frame, variant = 'default'}) => {
   const {left, top, w, h, tail, fs, lines} = layout;
+  const sk = SKIN[variant];
+  const jitter = variant === 'shadow' ? Math.sin(frame * 1.7) * 0.8 : 0;
   const s = 0.6 + 0.4 * Math.min(1, appear) + (appear < 1 ? Math.sin(appear * Math.PI) * 0.08 : 0);
-  const shake = shout ? Math.sin(frame * 2.1) * 2 : 0;
+  const shake = (shout ? Math.sin(frame * 2.1) * 2 : 0) + jitter;
   // tail base sits on the bubble edge nearest to the speaker
   let tailEl: React.ReactNode = null;
   if (tail) {
@@ -80,20 +90,20 @@ export const SpeechBubble: React.FC<{layout: BubbleLayout; appear: number; shout
       const by = Math.max(top + 26, Math.min(top + h - 26, tail.y - 10));
       b1 = [ex, by - 16];
       b2 = [ex, by + 16];
-      cover = <rect x={ex - 4} y={by - 13} width={8} height={26} fill={PAPER} />;
+      cover = <rect x={ex - 4} y={by - 13} width={8} height={26} fill={sk.bg} />;
     } else {
       const bx = Math.max(left + 34, Math.min(left + w - 34, (tail.x * 0.6 + cx * 0.4)));
       const ey = below ? top + h - 2 : top + 2;
       b1 = [bx - 17, ey];
       b2 = [bx + 17, ey];
-      cover = <rect x={bx - 14} y={ey - 4} width={28} height={8} fill={PAPER} />;
+      cover = <rect x={bx - 14} y={ey - 4} width={28} height={8} fill={sk.bg} />;
     }
     // stop the tail a little short of the head
     const tx = tail.x + (cx - tail.x) * 0.12;
     const ty = tail.y + (cy - tail.y) * 0.12;
     tailEl = (
       <svg style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}} width={1} height={1}>
-        <path d={`M ${b1[0]} ${b1[1]} Q ${(b1[0] + tx) / 2} ${(b1[1] + ty) / 2 + 4} ${tx} ${ty} Q ${(b2[0] + tx) / 2} ${(b2[1] + ty) / 2} ${b2[0]} ${b2[1]} Z`} fill={PAPER} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+        <path d={`M ${b1[0]} ${b1[1]} Q ${(b1[0] + tx) / 2} ${(b1[1] + ty) / 2 + 4} ${tx} ${ty} Q ${(b2[0] + tx) / 2} ${(b2[1] + ty) / 2} ${b2[0]} ${b2[1]} Z`} fill={sk.bg} stroke={sk.ink} strokeWidth={4} strokeLinejoin="round" />
         {cover}
       </svg>
     );
@@ -111,19 +121,21 @@ export const SpeechBubble: React.FC<{layout: BubbleLayout; appear: number; shout
             width: w,
             height: h,
             boxSizing: 'border-box',
-            background: PAPER,
-            border: `${shout ? 5 : 4}px solid ${INK}`,
+            background: sk.bg,
+            border: `${shout ? 5 : 4}px solid ${sk.ink}`,
             borderRadius: shout ? 18 : Math.min(46, h / 2),
-            boxShadow: '0 8px 22px rgba(30,20,40,0.22)',
+            boxShadow: sk.glow,
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'center',
             alignItems: 'center',
-            fontFamily: FONT,
-            fontWeight: shout ? 700 : 600,
-            fontSize: fs,
+            fontFamily: sk.font,
+            fontWeight: shout ? 700 : sk.weight,
+            fontSize: variant === 'default' ? fs : fs * 0.86,
             lineHeight: 1.22,
-            color: INK,
+            color: sk.text,
+            textShadow: variant === 'shadow' ? '0 0 12px rgba(255,40,40,0.7)' : undefined,
+            fontStyle: variant === 'shadow' ? 'italic' : undefined,
             textAlign: 'center',
           }}
         >
@@ -139,9 +151,9 @@ export const SpeechBubble: React.FC<{layout: BubbleLayout; appear: number; shout
               position: 'absolute',
               left: left + 18,
               top: top - 22,
-              background: INK,
-              color: PAPER,
-              fontFamily: FONT,
+              background: sk.ink,
+              color: variant === 'shadow' ? '#fff' : PAPER,
+              fontFamily: sk.font,
               fontWeight: 600,
               fontSize: fs * 0.55,
               padding: '2px 14px',
@@ -156,8 +168,34 @@ export const SpeechBubble: React.FC<{layout: BubbleLayout; appear: number; shout
   );
 };
 
-/** Narrator lines: a calm caption strip at the bottom. */
-export const NarratorCaption: React.FC<{text: string; appear: number; portrait: boolean; bottom: number}> = ({text, appear, portrait, bottom}) => (
+/** Narrator lines: a calm caption strip at the bottom. style 'cinema' = film subtitles (no box). */
+export const NarratorCaption: React.FC<{text: string; appear: number; portrait: boolean; bottom: number; cinema?: boolean}> = ({text, appear, portrait, bottom, cinema}) =>
+  cinema ? (
+    <div
+      style={{
+        position: 'absolute',
+        left: '50%',
+        bottom: bottom + (portrait ? 0 : 10),
+        transform: `translate(-50%, ${(1 - Math.min(1, appear)) * 10}px)`,
+        opacity: Math.min(1, appear * 1.3),
+        maxWidth: portrait ? 940 : 1380,
+        width: 'max-content',
+        color: '#f4ede4',
+        fontFamily: SUB_FONT,
+        fontWeight: 500,
+        fontSize: portrait ? 48 : 42,
+        lineHeight: 1.3,
+        padding: '10px 30px',
+        textAlign: 'center',
+        letterSpacing: 0.2,
+        textShadow: '0 2px 4px rgba(0,0,0,0.9)',
+        background: 'rgba(6,4,8,0.62)',
+        borderRadius: 12,
+      }}
+    >
+      {text}
+    </div>
+  ) : (
   <div
     style={{
       position: 'absolute',
@@ -181,4 +219,4 @@ export const NarratorCaption: React.FC<{text: string; appear: number; portrait: 
   >
     {text}
   </div>
-);
+  );

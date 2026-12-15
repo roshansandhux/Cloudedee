@@ -17,3 +17,7 @@ export const PALETTE = {
   purple: '#7b5ea7',
   green: '#4caf7a',
 };
+
+// Finn Sticks (horror series)
+export const TITLE_FONT = '"Bebas Neue", Impact, sans-serif';
+export const SUB_FONT = 'Inter, "Helvetica Neue", Arial, sans-serif';

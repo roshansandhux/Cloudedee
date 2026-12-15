@@ -1,0 +1,489 @@
+// FINN STICKS – permanent characters, drawn entirely in code.
+// Finn: cream notebook, red scarf, brown backpack + bedroll, white gloves, brown boots, thick black outlines.
+// Shadow Finn: his corrupted twin – black notebook, glowing crimson eyes, torn scarf + cloak, long claws, red aura.
+// Both: origin = between the feet, ~480 px tall at s=1. Arm angles in degrees: 0 = hanging down, 90 = straight out, 180 = up.
+import React from 'react';
+
+export const OUT = '#16111a';
+const SW = 7; // outline width
+
+export type FinnMood = 'neutral' | 'happy' | 'determined' | 'scared' | 'sad' | 'surprised' | 'confused' | 'worried' | 'tired' | 'smile';
+
+const mixHex = (a: string, b: string, t: number) => {
+  const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const A = p(a);
+  const B = p(b);
+  return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, t))).toString(16).padStart(2, '0')).join('');
+};
+
+// body geometry (front cover)
+const BX0 = -96;
+const BX1 = 96;
+const BY0 = -478;
+const BY1 = -128;
+const DEPTH = {x: 18, y: -12};
+
+/** Blink: closed for 4 frames every ~3.5 s (offset per character). */
+export const blinkAt = (frame: number, seed = 0) => {
+  const p = (frame + seed * 37) % 105;
+  return p < 4;
+};
+
+type ArmSpec = {a: number; len?: number; bend?: number};
+
+const Arm: React.FC<{side: -1 | 1; spec: ArmSpec; color: string; glove: string; claw?: boolean; children?: React.ReactNode}> = ({side, spec, color, glove, claw, children}) => {
+  const len = spec.len ?? 72;
+  const a = ((spec.a * side) * Math.PI) / 180; // mirror for left arm
+  const sx = side * 90;
+  const sy = -232;
+  const bend = (spec.bend ?? 0) * side;
+  // direction: 0° = down
+  const ex = sx + Math.sin(a) * len;
+  const ey = sy + Math.cos(a) * len;
+  const mx = (sx + ex) / 2 + Math.cos(a) * bend;
+  const my = (sy + ey) / 2 - Math.sin(a) * bend;
+  const deg = (Math.atan2(ey - my, ex - mx) * 180) / Math.PI;
+  return (
+    <g>
+      <path d={`M ${sx} ${sy} Q ${mx} ${my} ${ex} ${ey}`} stroke={claw ? '#ff2b2b' : OUT} strokeWidth={claw ? 15 : 30} fill="none" strokeLinecap="round" />
+      <path d={`M ${sx} ${sy} Q ${mx} ${my} ${ex} ${ey}`} stroke={color} strokeWidth={claw ? 10 : 17} fill="none" strokeLinecap="round" />
+      <g transform={`translate(${ex} ${ey}) rotate(${deg - 90})`}>
+        {claw ? (
+          // long sharp fingers
+          <g>
+            {[-30, -10, 10, 30].map((o, i) => (
+              <path key={i} d={`M ${o * 0.4 - 5} 0 Q ${o * 1.0} ${40} ${o * 1.45} ${92 + (i % 3) * 10} L ${o * 1.45 + 4} ${84 + (i % 3) * 10} Q ${o * 0.8 + 6} ${34} ${o * 0.4 + 7} 0 Z`} fill="#0a0608" stroke="#ff2b2b" strokeWidth={2.5} strokeLinejoin="round" />
+            ))}
+            <ellipse cx={0} cy={4} rx={22} ry={16} fill="#0a0608" stroke="#ff2b2b" strokeWidth={3} />
+          </g>
+        ) : (
+          <g>
+            <circle cx={0} cy={16} r={31} fill={glove} stroke={OUT} strokeWidth={SW} />
+            <path d="M -12 4 Q -14 18 -8 28 M 2 2 Q 1 18 6 28" stroke={OUT} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.55} />
+            <ellipse cx={-9} cy={4} rx={8} ry={5} fill="#fff" opacity={0.55} />
+          </g>
+        )}
+        {children && <g transform={`translate(0 ${claw ? 30 : 30}) rotate(${-(deg - 90)})`}>{children}</g>}
+      </g>
+    </g>
+  );
+};
+
+const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}; blink: boolean; ink?: string}> = ({mood, talk, look, blink, ink = OUT}) => {
+  const ey = -378;
+  const lx = look.x * 7;
+  const ly = look.y * 6;
+  const brows: Record<FinnMood, [number, number, number, number]> = {
+    // [inner y, outer y, lift both, curve]
+    neutral: [-428, -430, 0, 0],
+    happy: [-436, -432, -4, 6],
+    smile: [-432, -432, 0, 4],
+    determined: [-414, -438, 0, 0],
+    scared: [-446, -428, -2, -2],
+    worried: [-440, -428, 0, -2],
+    sad: [-440, -424, 0, -3],
+    surprised: [-452, -448, -6, 6],
+    confused: [-428, -444, 0, 2],
+    tired: [-424, -424, 0, 0],
+  };
+  const [bi, bo, lift, curve] = brows[mood];
+  const eyeR = mood === 'surprised' || mood === 'scared' ? 1.18 : 1;
+  const squint = mood === 'happy' ? 0.62 : mood === 'tired' ? 0.5 : mood === 'determined' ? 0.82 : 1;
+  const eye = (cx: number) => {
+    if (blink) return <path d={`M ${cx - 18} ${ey + 4} Q ${cx} ${ey + 12} ${cx + 18} ${ey + 4}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+    const rx = 17 * eyeR;
+    const ry = 25 * eyeR * squint;
+    return (
+      <g>
+        <ellipse cx={cx + lx} cy={ey + ly} rx={rx} ry={ry} fill={ink} />
+        <ellipse cx={cx + lx + 5} cy={ey + ly - ry * 0.42} rx={6} ry={7 * Math.max(0.6, squint)} fill="#fff" />
+        <circle cx={cx + lx - 6} cy={ey + ly + ry * 0.35} r={2.6} fill="#fff" opacity={0.8} />
+        {mood === 'happy' && <rect x={cx - 24} y={ey + ry * 0.35} width={48} height={20} fill="#efe3c6" />}
+      </g>
+    );
+  };
+  // mouth
+  let mouth: React.ReactNode;
+  const my = -318;
+  if (talk > 0.06) {
+    const h = 6 + talk * 30;
+    const w = 22 + talk * 8;
+    mouth = (
+      <g>
+        <path d={`M ${-w} ${my - 4} Q 0 ${my - 8} ${w} ${my - 4} Q ${w * 0.8} ${my + h} 0 ${my + h + 2} Q ${-w * 0.8} ${my + h} ${-w} ${my - 4} Z`} fill="#3a1418" stroke={ink} strokeWidth={5} strokeLinejoin="round" />
+        <ellipse cx={0} cy={my + h * 0.7} rx={w * 0.45} ry={h * 0.28} fill="#d9545c" />
+      </g>
+    );
+  } else if (mood === 'happy' || mood === 'smile') mouth = <path d={`M -30 ${my - 6} Q 0 ${my + 22} 30 ${my - 6}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  else if (mood === 'determined') mouth = <path d={`M -26 ${my} Q 2 ${my + 12} 30 ${my - 8}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  else if (mood === 'sad' || mood === 'tired') mouth = <path d={`M -22 ${my + 8} Q 0 ${my - 8} 22 ${my + 8}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  else if (mood === 'surprised') mouth = <ellipse cx={0} cy={my + 4} rx={11} ry={15} fill="#3a1418" stroke={ink} strokeWidth={5} />;
+  else if (mood === 'scared' || mood === 'worried') mouth = <path d={`M -24 ${my + 4} Q -12 ${my - 4} 0 ${my + 4} Q 12 ${my + 12} 24 ${my + 2}`} stroke={ink} strokeWidth={5.5} fill="none" strokeLinecap="round" />;
+  else if (mood === 'confused') mouth = <path d={`M -20 ${my + 4} L 22 ${my - 2}`} stroke={ink} strokeWidth={6} strokeLinecap="round" />;
+  else mouth = <path d={`M -18 ${my + 2} Q 0 ${my + 8} 18 ${my + 2}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  const brow = (side: -1 | 1) => {
+    const xi = side * 14;
+    const xo = side * 56;
+    const yi = bi + lift;
+    const yo = bo + lift;
+    return <path d={`M ${xi} ${yi} Q ${(xi + xo) / 2} ${(yi + yo) / 2 - curve - 4} ${xo} ${yo}`} stroke={ink} strokeWidth={11} fill="none" strokeLinecap="round" />;
+  };
+  return (
+    <g>
+      {eye(-40)}
+      {eye(40)}
+      {brow(-1)}
+      {brow(1)}
+      {mouth}
+    </g>
+  );
+};
+
+const Legs: React.FC<{walkPhase?: number; walking?: boolean; pose?: 'stand' | 'sit' | 'kneel'; leg: string; boot: string; bootDark: string}> = ({walkPhase = 0, walking, pose = 'stand', leg, boot, bootDark}) => {
+  if (pose === 'kneel') {
+    return (
+      <g>
+        {[-1, 1].map((s) => (
+          <g key={s}>
+            <ellipse cx={s * 48} cy={-14} rx={48} ry={22} fill={boot} stroke={OUT} strokeWidth={SW} />
+            <path d={`M ${s * 20} -30 Q ${s * 48} -40 ${s * 80} -26`} stroke={bootDark} strokeWidth={6} fill="none" />
+          </g>
+        ))}
+      </g>
+    );
+  }
+  return (
+    <g>
+      {([-1, 1] as const).map((s) => {
+        const sw = walking ? Math.sin(walkPhase + (s > 0 ? Math.PI : 0)) : 0;
+        const lift = walking ? Math.max(0, -Math.cos(walkPhase + (s > 0 ? Math.PI : 0))) * 16 : 0;
+        const fx = s * 44 + sw * 26;
+        const fy = -lift;
+        const top = pose === 'sit' ? -150 : -150;
+        return (
+          <g key={s}>
+            <path d={`M ${s * 40} ${top} L ${fx} ${fy - 60}`} stroke={OUT} strokeWidth={26} strokeLinecap="round" />
+            <path d={`M ${s * 40} ${top} L ${fx} ${fy - 60}`} stroke={leg} strokeWidth={13} strokeLinecap="round" />
+            {/* chunky boot: shaft + cuff + toe pointing outward */}
+            <g transform={`translate(${fx} ${fy}) scale(${s} 1)`}>
+              <path d="M -24 -70 L 24 -70 L 26 -34 Q 62 -36 66 -14 Q 68 2 50 2 L -26 2 Q -30 -16 -24 -70 Z" fill={boot} stroke={OUT} strokeWidth={SW} strokeLinejoin="round" />
+              <rect x={-30} y={-84} width={60} height={22} rx={6} fill={bootDark} stroke={OUT} strokeWidth={SW} />
+              <path d="M -24 -5 L 60 -5" stroke={bootDark} strokeWidth={7} strokeLinecap="round" />
+              <ellipse cx={34} cy={-22} rx={12} ry={6} fill="#fff" opacity={0.22} />
+            </g>
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+/** The book body: back cover + page edges + front cover. */
+const BookBody: React.FC<{front: [string, string]; back: string; pages: string; pageLine: string; uid: string; stroke?: string; old?: number}> = ({front, back, pages, pageLine, uid, stroke = OUT, old = 0}) => {
+  const {x: dx, y: dy} = DEPTH;
+  return (
+    <g>
+      <defs>
+        <linearGradient id={`${uid}-cover`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor={front[0]} />
+          <stop offset="1" stopColor={front[1]} />
+        </linearGradient>
+      </defs>
+      {/* back cover */}
+      <rect x={BX0 + dx} y={BY0 + dy} width={BX1 - BX0} height={BY1 - BY0} rx={14} fill={back} stroke={stroke} strokeWidth={SW} />
+      {/* page block (right side + top) */}
+      <path d={`M ${BX1 - 4} ${BY0 + 6} L ${BX1 + dx - 4} ${BY0 + dy + 6} L ${BX1 + dx} ${BY1 + dy - 8} L ${BX1} ${BY1 - 8} Z`} fill={pages} stroke={stroke} strokeWidth={5} strokeLinejoin="round" />
+      {[0.25, 0.5, 0.75].map((t) => (
+        <path key={t} d={`M ${BX1 + dx * t} ${BY0 + dy * t + 14} L ${BX1 + dx * t} ${BY1 + dy * t - 12}`} stroke={pageLine} strokeWidth={2.5} />
+      ))}
+      <path d={`M ${BX0 + 8} ${BY0 + 2} L ${BX0 + dx + 8} ${BY0 + dy + 2} L ${BX1 + dx - 8} ${BY0 + dy + 2} L ${BX1 - 8} ${BY0 + 2} Z`} fill={pages} stroke={stroke} strokeWidth={4} strokeLinejoin="round" />
+      {/* front cover */}
+      <rect x={BX0} y={BY0} width={BX1 - BX0} height={BY1 - BY0} rx={16} fill={`url(#${uid}-cover)`} stroke={stroke} strokeWidth={SW} />
+      {/* soft cel shading: darker right edge, highlight top-left */}
+      <path d={`M ${BX1 - 30} ${BY0 + 12} Q ${BX1 - 8} ${BY0 + 12} ${BX1 - 8} ${BY0 + 40} L ${BX1 - 8} ${BY1 - 24} Q ${BX1 - 8} ${BY1 - 10} ${BX1 - 30} ${BY1 - 10} Z`} fill="#000" opacity={0.08} />
+      <path d={`M ${BX0 + 16} ${BY0 + 40} Q ${BX0 + 16} ${BY0 + 16} ${BX0 + 44} ${BY0 + 16}`} stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.35} />
+      {old > 0 && (
+        <g opacity={old}>
+          <circle cx={50} cy={-180} r={24} fill="none" stroke="#8a6a3a" strokeWidth={4} opacity={0.5} />
+          <path d={`M ${BX1 - 4} ${BY0 + 30} L ${BX1 - 30} ${BY0 + 6}`} stroke={stroke} strokeWidth={4} />
+          <path d={`M -70 -200 L -40 -190 M -60 -160 L -30 -170`} stroke="#7a6a50" strokeWidth={3} opacity={0.5} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+export type FinnProps = {
+  frame: number;
+  x?: number;
+  y?: number;
+  s?: number;
+  facing?: 1 | -1;
+  mood?: FinnMood;
+  talk?: number;
+  look?: {x: number; y: number};
+  arms?: [ArmSpec, ArmSpec]; // [left, right]
+  walking?: boolean;
+  walkPhase?: number;
+  legs?: 'stand' | 'sit' | 'kneel';
+  /** 1 = bright red scarf, 0 = drained grey */
+  scarf?: number;
+  /** 0..1 scarf turns into a chain */
+  chain?: number;
+  /** backpack full of heavy black stones */
+  stones?: boolean;
+  /** older, faded Finn */
+  old?: number;
+  hold?: React.ReactNode; // in right hand
+  holdL?: React.ReactNode;
+  lean?: number;
+  squash?: number;
+  blinkSeed?: number;
+  eyesClosed?: boolean;
+  /** 0..1 colour drain (whole character greyer) */
+  drain?: number;
+  uid?: string;
+  /** hide backpack + scarf tail (lying down) */
+  noPack?: boolean;
+};
+
+export const Finn: React.FC<FinnProps> = (p) => {
+  const {frame, x = 0, y = 0, s = 1, facing = 1, mood = 'neutral', talk = 0, look = {x: 0, y: 0}, walking, legs = 'stand', scarf = 1, chain = 0, stones, old = 0, lean = 0, squash = 1, drain = 0, uid = 'finn'} = p;
+  const arms = p.arms ?? [{a: 12}, {a: 12}];
+  const walkPhase = p.walkPhase ?? frame * 0.32;
+  const breathe = Math.sin(frame / 22) * 0.012;
+  const bob = walking ? -Math.abs(Math.sin(walkPhase)) * 8 : 0;
+  const kneel = legs === 'kneel' ? 110 : 0;
+  const dr = Math.max(drain, old * 0.6);
+  const cover: [string, string] = [mixHex('#fbf3df', '#b9b2a6', dr), mixHex('#e6d6b2', '#8f877b', dr)];
+  const red = mixHex(mixHex('#d8262b', '#7a7476', 1 - scarf), '#6a6466', dr * 0.6);
+  const redDark = mixHex(mixHex('#9c1218', '#4e494b', 1 - scarf), '#4e494b', dr * 0.6);
+  const redHi = mixHex(mixHex('#f2574a', '#9a9597', 1 - scarf), '#8a8587', dr * 0.6);
+  const brown = mixHex('#b06d2e', '#6e6258', dr);
+  const brownDark = mixHex('#7a4519', '#4a4038', dr);
+  const glove = mixHex('#fbf8f0', '#c9c6c0', dr);
+  const blink = p.eyesClosed || blinkAt(frame, p.blinkSeed ?? 0);
+  const tailWave = (k: number) => Math.sin(frame / 9 + k) * 10 + (walking ? 14 : 0);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s * facing} ${s})`}>
+      {/* contact shadow */}
+      <ellipse cx={8} cy={2} rx={130} ry={16} fill="#000" opacity={0.28} />
+      {legs !== 'kneel' && <Legs walkPhase={walkPhase} walking={walking} pose={legs} leg={mixHex('#2a2430', '#3a3a3e', dr)} boot={brown} bootDark={brownDark} />}
+      {legs === 'kneel' && <Legs pose="kneel" leg="#2a2430" boot={brown} bootDark={brownDark} />}
+      <g transform={`translate(0 ${bob + kneel}) rotate(${lean} 0 -130) scale(${1 / Math.sqrt(squash)} ${squash * (1 + breathe)})`} style={{transformOrigin: '0px -130px'}}>
+        {/* scarf tails flowing behind (left side) */}
+        <path
+          d={`M -100 -284 Q -150 ${-270 + tailWave(0)} -196 ${-238 + tailWave(1)} Q -226 ${-214 + tailWave(2)} -246 ${-180 + tailWave(2.5)} Q -206 ${-196 + tailWave(1.6)} -176 ${-206 + tailWave(1.2)} Q -136 ${-222 + tailWave(0.5)} -104 -250 Z`}
+          fill={red}
+          stroke={OUT}
+          strokeWidth={SW}
+          strokeLinejoin="round"
+          opacity={p.noPack ? 0 : 1 - chain}
+        />
+        {/* backpack + bedroll behind body (right) */}
+        <g opacity={p.noPack ? 0 : 1}>
+          {stones ? (
+            <g>
+              <rect x={56} y={-360} width={118} height={210} rx={28} fill={brownDark} stroke={OUT} strokeWidth={SW} />
+              {[[86, -372, 30], [128, -380, 34], [160, -362, 24], [104, -394, 22]].map(([cx, cy, r], i) => (
+                <ellipse key={i} cx={cx} cy={cy} rx={r} ry={r * 0.82} fill="#1b171c" stroke={OUT} strokeWidth={5} />
+              ))}
+            </g>
+          ) : (
+            <g>
+              <rect x={60} y={-346} width={96} height={196} rx={22} fill={brown} stroke={OUT} strokeWidth={SW} />
+              <rect x={112} y={-300} width={52} height={70} rx={12} fill={brownDark} stroke={OUT} strokeWidth={5} />
+              <rect x={60} y={-390} width={116} height={52} rx={26} fill="#c98a3e" stroke={OUT} strokeWidth={SW} />
+              <circle cx={162} cy={-364} r={22} fill="#d39a4e" stroke={OUT} strokeWidth={5} />
+              <path d="M 162 -364 m -3 0 a 3 3 0 1 1 6 0 a 8 8 0 1 1 -14 2 a 13 13 0 1 1 22 -3" stroke={brownDark} strokeWidth={4} fill="none" />
+            </g>
+          )}
+        </g>
+        <BookBody uid={uid} front={cover} back={mixHex('#d8c59c', '#7e776c', dr)} pages={mixHex('#fff8e8', '#c8c3ba', dr)} pageLine={mixHex('#cbb88e', '#8c867c', dr)} old={old} />
+        {/* backpack straps */}
+        {[-62, 62].map((sx) => (
+          <g key={sx}>
+            <rect x={sx - 10} y={-262} width={20} height={130} fill={brown} stroke={OUT} strokeWidth={5} />
+            <rect x={sx - 15} y={-208} width={30} height={26} rx={4} fill="#d9a441" stroke={OUT} strokeWidth={5} />
+            <rect x={sx - 6} y={-201} width={12} height={12} fill={brownDark} />
+          </g>
+        ))}
+        <Face mood={mood} talk={talk} look={look} blink={blink} />
+        {old > 0 && (
+          <g opacity={old} stroke={OUT} strokeWidth={5} fill="none">
+            <circle cx={-40} cy={-378} r={30} />
+            <circle cx={40} cy={-378} r={30} />
+            <path d="M -10 -380 L 10 -380" />
+          </g>
+        )}
+        {/* scarf wrap */}
+        <g opacity={1 - chain}>
+          <path d={`M -108 -298 Q 0 -278 110 -300 L 112 -252 Q 0 -232 -110 -250 Z`} fill={red} stroke={OUT} strokeWidth={SW} strokeLinejoin="round" />
+          <path d="M -98 -286 Q 0 -266 100 -288" stroke={redHi} strokeWidth={6} fill="none" opacity={0.8} />
+          <path d="M -60 -258 Q 0 -246 70 -260" stroke={redDark} strokeWidth={6} fill="none" />
+          {/* knot */}
+          <path d={`M -112 -296 Q -140 -280 -126 -246 Q -104 -238 -96 -262 Z`} fill={redDark} stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+        </g>
+        {chain > 0 && (
+          <g opacity={chain}>
+            {Array.from({length: 9}).map((_, i) => {
+              const cx = -100 + i * 25;
+              return <ellipse key={i} cx={cx} cy={-274 + (i % 2) * 2} rx={i % 2 ? 14 : 16} ry={i % 2 ? 6 : 14} fill="none" stroke="#5d5a62" strokeWidth={8} />;
+            })}
+            {/* dangling chain to the floor */}
+            {Array.from({length: 9}).map((_, i) => (
+              <ellipse key={`d${i}`} cx={-118 - i * 4} cy={-262 + i * 26} rx={i % 2 ? 6 : 12} ry={i % 2 ? 13 : 12} fill="none" stroke="#4d4a52" strokeWidth={7} />
+            ))}
+          </g>
+        )}
+        <Arm side={-1} spec={arms[0]} color={glove} glove={glove}>
+          {p.holdL}
+        </Arm>
+        <Arm side={1} spec={arms[1]} color={glove} glove={glove}>
+          {p.hold}
+        </Arm>
+      </g>
+    </g>
+  );
+};
+
+export type ShadowProps = {
+  frame: number;
+  x?: number;
+  y?: number;
+  s?: number;
+  facing?: 1 | -1;
+  /** 0..1 fade in out of the darkness */
+  emerge?: number;
+  /** 0..1 crescent grin */
+  smile?: number;
+  talk?: number;
+  arms?: [ArmSpec, ArmSpec];
+  /** aura strength 0..1.5 */
+  aura?: number;
+  eyes?: 'narrow' | 'wide' | 'sad';
+  uid?: string;
+  lean?: number;
+  /** look direction for the eye glow */
+  look?: {x: number; y: number};
+  /** draw only the eyes (hidden body in darkness) */
+  eyesOnly?: boolean;
+};
+
+export const Shadow: React.FC<ShadowProps> = (p) => {
+  const {frame, x = 0, y = 0, s = 1, facing = 1, emerge = 1, smile = 0, talk = 0, aura = 1, eyes = 'narrow', uid = 'shadow', lean = 0, look = {x: 0, y: 0}} = p;
+  const arms = p.arms ?? [{a: 22, len: 130, bend: 18}, {a: 22, len: 130, bend: 18}];
+  const flick = 0.75 + 0.25 * Math.sin(frame / 3.1) * Math.sin(frame / 5.3 + 1);
+  const hover = Math.sin(frame / 25) * 6;
+  const lx = look.x * 8;
+  const ly = look.y * 6;
+  const eyeShape = (side: -1 | 1) => {
+    const cx = side * 40 + lx;
+    const cy = -376 + ly;
+    if (eyes === 'wide') return `M ${cx - 22} ${cy} Q ${cx} ${cy - 26} ${cx + 22} ${cy} Q ${cx} ${cy + 22} ${cx - 22} ${cy} Z`;
+    if (eyes === 'sad') return `M ${cx - side * 24} ${cy - 2} Q ${cx} ${cy - 12} ${cx + side * 22} ${cy + 8} Q ${cx} ${cy + 14} ${cx - side * 24} ${cy - 2} Z`;
+    // narrow, angry: top edge slopes down toward the nose
+    const d = -side; // toward centre
+    return `M ${cx - d * 26} ${cy - 12} L ${cx + d * 22} ${cy + 6} Q ${cx + d * 10} ${cy + 22} ${cx - d * 8} ${cy + 16} Q ${cx - d * 26} ${cy + 8} ${cx - d * 26} ${cy - 12} Z`;
+  };
+  const tatter = (n: number, x0: number, x1: number, yb: number, amp: number, ph: number) =>
+    Array.from({length: n + 1})
+      .map((_, i) => {
+        const t = i / n;
+        const xx = x0 + (x1 - x0) * t;
+        const yy = yb + (i % 2 ? -amp : amp * 0.3) + Math.sin(frame / 7 + i * 1.7 + ph) * 8;
+        return `L ${xx} ${yy}`;
+      })
+      .join(' ');
+  const filt = `${uid}-glow`;
+  const smoke = `${uid}-smoke`;
+  if (p.eyesOnly) {
+    return (
+      <g transform={`translate(${x} ${y}) scale(${s * facing} ${s})`} opacity={emerge}>
+        <defs>
+          <filter id={filt} x="-100%" y="-100%" width="300%" height="300%">
+            <feGaussianBlur stdDeviation="9" />
+          </filter>
+        </defs>
+        {([-1, 1] as const).map((sd) => (
+          <g key={sd}>
+            <path d={eyeShape(sd)} fill="#ff1a1a" filter={`url(#${filt})`} opacity={0.9 * flick} />
+            <path d={eyeShape(sd)} fill="#ff3b30" />
+            <path d={eyeShape(sd)} fill="#ffd0c8" transform={`translate(${sd * 40 + lx} ${-376 + ly}) scale(0.4) translate(${-(sd * 40 + lx)} ${376 - ly})`} />
+          </g>
+        ))}
+      </g>
+    );
+  }
+  return (
+    <g transform={`translate(${x} ${y + (1 - emerge) * 40 + hover * 0.4}) scale(${s * facing} ${s}) rotate(${lean} 0 -130)`} opacity={Math.min(1, emerge * 1.2)}>
+      <defs>
+        <filter id={filt} x="-60%" y="-60%" width="220%" height="220%">
+          <feGaussianBlur stdDeviation="14" />
+        </filter>
+        <filter id={smoke} x="-60%" y="-60%" width="220%" height="220%">
+          <feGaussianBlur stdDeviation="5" />
+        </filter>
+        <linearGradient id={`${uid}-cloak`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#1c1216" />
+          <stop offset="1" stopColor="#060305" />
+        </linearGradient>
+      </defs>
+      {/* aura: blurred red silhouette behind */}
+      <g opacity={0.85 * aura * flick} filter={`url(#${filt})`}>
+        <rect x={-120} y={-500} width={250} height={390} rx={30} fill="#d1001c" />
+        <path d={`M -170 -280 Q -200 -100 -150 0 L 170 0 Q 210 -100 170 -280 Z`} fill="#a00016" />
+      </g>
+      {/* smoke / flame wisps above */}
+      <g filter={`url(#${smoke})`} opacity={0.9 * aura}>
+        {[0, 1, 2, 3, 4].map((i) => {
+          const t = ((frame / 70 + i * 0.21) % 1);
+          const bx = -80 + i * 42 + Math.sin(frame / 13 + i) * 14;
+          return <path key={i} d={`M ${bx} -480 Q ${bx + 30 * Math.sin(i + frame / 20)} ${-520 - t * 60} ${bx - 10} ${-560 - t * 110}`} stroke="#e0182c" strokeWidth={10 * (1 - t) + 2} fill="none" strokeLinecap="round" opacity={1 - t} />;
+        })}
+      </g>
+      <path d={`M -60 -500 Q -100 -560 -40 -590 Q 10 -620 -10 -650 Q 60 -610 30 -560 Q 80 -580 90 -620 Q 130 -560 70 -510 Z`} fill="none" stroke="#e0182c" strokeWidth={8} opacity={0.75 * aura * flick} strokeLinejoin="round" transform={`translate(${Math.sin(frame / 15) * 6} 0)`} />
+      {/* cloak – tattered, covers the legs */}
+      <path
+        d={`M -110 -280 Q -160 -150 -150 -20 ${tatter(12, -150, 150, -6, 40, 0)} Q 165 -150 110 -280 Z`}
+        fill={`url(#${uid}-cloak)`}
+        stroke="#ff2b2b"
+        strokeWidth={3}
+        strokeLinejoin="round"
+      />
+      {/* legs peeking out: jagged dark shins */}
+      <BookBody uid={uid} front={['#231820', '#09060a']} back="#120b10" pages="#2a1219" pageLine="#7a1424" stroke="#ff2b2b" />
+      {/* red rim on page edges */}
+      <path d={`M ${BX1 + DEPTH.x} ${BY0 + DEPTH.y + 10} L ${BX1 + DEPTH.x} ${BY1 + DEPTH.y - 10}`} stroke="#ff2b2b" strokeWidth={3} opacity={0.8} />
+      {/* eyes */}
+      {([-1, 1] as const).map((sd) => (
+        <g key={sd}>
+          <path d={eyeShape(sd)} fill="#ff1a1a" filter={`url(#${filt})`} opacity={0.9 * flick} />
+          <path d={eyeShape(sd)} fill="#ff3b30" />
+          <path d={eyeShape(sd)} fill="#ffd0c8" opacity={0.85} transform={`translate(${sd * 40 + lx} ${-374 + ly}) scale(0.45) translate(${-(sd * 40 + lx)} ${374 - ly})`} />
+        </g>
+      ))}
+      {/* grin / mouth */}
+      {talk > 0.06 ? (
+        <path d={`M -34 -318 Q 0 ${-312 + talk * 34} 34 -318 Q 0 ${-308 + talk * 10} -34 -318 Z`} fill="#ff2b2b" stroke="#ff8a7a" strokeWidth={2} />
+      ) : smile > 0.02 ? (
+        <g opacity={Math.min(1, smile * 1.5)}>
+          <path d={`M ${-46 * smile} ${-322} Q 0 ${-322 + 30 * smile} ${46 * smile} ${-322} Q 0 ${-322 + 14 * smile} ${-46 * smile} -322 Z`} fill="#ff2b2b" />
+          <path d={`M ${-46 * smile} ${-322} Q 0 ${-322 + 30 * smile} ${46 * smile} ${-322} Q 0 ${-322 + 14 * smile} ${-46 * smile} -322 Z`} fill="#ff2b2b" filter={`url(#${filt})`} opacity={0.6} />
+          {smile > 0.6 && [-24, -8, 8, 24].map((tx) => <path key={tx} d={`M ${tx - 4} ${-318 + 4} L ${tx} ${-318 + 14} L ${tx + 4} ${-318 + 4}`} fill="#1a0a0e" />)}
+        </g>
+      ) : null}
+      {/* torn scarf collar */}
+      <path d={`M -112 -300 Q 0 -276 112 -302 L 118 -248 Q 0 -228 -116 -250 Z`} fill="#140b10" stroke="#ff2b2b" strokeWidth={3} strokeLinejoin="round" />
+      <path
+        d={`M -100 -290 Q -160 ${-300 + Math.sin(frame / 8) * 14} -220 ${-330 + Math.sin(frame / 6) * 18} L -200 ${-300 + Math.sin(frame / 7) * 12} L -240 ${-290 + Math.sin(frame / 5) * 16} L -190 -270 L -230 ${-250 + Math.sin(frame / 9) * 14} L -150 -256 Z`}
+        fill="#140b10"
+        stroke="#ff2b2b"
+        strokeWidth={3}
+        strokeLinejoin="round"
+      />
+      <Arm side={-1} spec={arms[0]} color="#0e080b" glove="#0e080b" claw />
+      <Arm side={1} spec={arms[1]} color="#0e080b" glove="#0e080b" claw />
+    </g>
+  );
+};
