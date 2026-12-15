@@ -156,7 +156,9 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   The cloud container can only reach some sites (GitHub, npm, PyPI…); if no CC0 source is reachable, synthesize the sound in
   `generate-audio.mjs` instead, or ask the owner to drop CC0 files (e.g. Freesound filtered to CC0) into `public/sfx-free/`.
   Also push the horror voices further: layered/demonic Shadow variants, whispered narrator asides via `voiceFx`.
-- **Sound**: Shadow's signature sfx `shadowSig` (reversed whisper + low rumble) EVERY time he appears.
+- **Sound**: Shadow's signature sfx `shadowSig` (reversed dark chord + low rumble) EVERY time he appears.
+  **No hissy whisper/"shhhh" layers behind the monster** (owner's request after fs02): `shadowSig` and `whisperSwarm` were rebuilt
+  hiss-free; don't add breath/whisper noise to Shadow's voice or his sfx.
   Horror sfx: bassImpact stinger cardBeep notify buzzPhone chains paper paperSlide shutter doorRattle coins chomp pencil birds swell shrink tickTock.
   Score: nightRain warmPiano shopping interest prison sadPiano rising dawn.
 - **Voices = free local TTS (owner's request, no ElevenLabs for this series)**: Kokoro (open-source) via `scripts/tts-local.py`.
@@ -189,6 +191,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   stayed $23,000 vs sold $14,950. MY STORM PLAN: emergency fund 3–6 months, money not needed for 5+ years, broad index fund,
   keep investing $300/month, price alerts OFF. A year later (−20%) Shadow says "Sell." – Finn says "No." and keeps planting.
   Shadow's eyes in the pond: "See you next storm, Finn." End: "DON'T LET FEAR PRESS THE BUTTON."
+- **Short `fs02-short1`** (≈ 1:55): RemixShort edit list `src/remix/fs02s.ts`, voices `fs02s` ("If you have money in the stock market…").
 - Money tree on the hill = Finn's investments (keep it growing in later episodes). Price path: `pricePath()` in `src/episodes/fs02/kit.tsx`.
 - Locations used: night living room (red), sunny hill + pond + money tree (day / storm / clearing), storm sea, waiting room, kitchen.
 - Audio firsts: CC0 SFX Kit sounds (`public/sfx-free/`), Shadow voiceFx `shadowDemon2`, long sfx duck under speech, sfx crowdPanic waves wind distantScream

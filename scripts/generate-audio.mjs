@@ -623,11 +623,14 @@ function rain(len) {
 }
 const tick = () => highpass(env(mix(noiseBuf(0.03), osc(0.03, 3200, 'sine'), 0, 0.4), expDecay(260)), 1500);
 
-// Shadow Finn's signature: a reversed whisper swelling into a low rumble. Use it whenever he appears.
+// Shadow Finn's signature: a reversed dark chord swelling into a low rumble. Use it whenever he appears.
+// (No whisper/noise layer – owner asked to remove the "shhhh" behind the monster after fs02.)
 sfx.shadowSig = () => {
   const x = buf(3.2);
-  mix(x, reverb(reversed(reverb(whisper(1.6, 0.4), 0.6, 1.4)), 0.3, 1), 0, 0.9);
-  mix(x, lowpass(env(mix(noiseBuf(3.2), osc(3.2, (t) => 38 + 4 * Math.sin(t * 3)), 0, 1.2), adsr(1.2, 0.6, 0.6, 1)), 180), 0, 0.9);
+  const chord = buf(1.6);
+  [33, 34, 40].forEach((n) => mix(chord, env(lowpass(osc(1.6, midi(n), 'saw'), 520), expDecay(2.2)), 0, 0.22));
+  mix(x, reversed(reverb(chord, 0.6, 1.4)), 0, 0.9);
+  mix(x, env(mix(osc(3.2, (t) => 38 + 4 * Math.sin(t * 3)), osc(3.2, 57, 'sine'), 0, 0.25), adsr(1.2, 0.6, 0.6, 1)), 0, 0.8);
   return x;
 };
 sfx.bassImpact = () => {
@@ -865,12 +868,12 @@ sfx.distantScream = () => {
   const v = voice(len, (t) => 520 * (1 + 0.25 * Math.sin((Math.PI * t) / len) - 0.45 * (t / len)) * (1 + 0.02 * Math.sin(TAU * 7 * t)), 900, 1500, {breath: 0.6, lp: 3200});
   return reverb(lowpass(env(v, adsr(0.08, 0.2, 0.8, 0.8)), 2600), 0.65, 1.8);
 };
-/** Many whispering voices at once. */
+/** Was "many whispering voices"; now a dark low hum of many voices (no breath/hiss – owner's request). */
 sfx.whisperSwarm = () => {
   const x = buf(4);
-  for (let i = 0; i < 12; i++) {
-    const w = whisper(0.8 + rnd() * 0.8, rnd());
-    mix(x, rnd() > 0.5 ? reversed(w) : w, rnd() * 3, 0.35);
+  for (let i = 0; i < 8; i++) {
+    const n = [31, 33, 34, 36, 38][i % 5] + 12;
+    mix(x, env(lowpass(osc(2.5, (t) => midi(n) * (1 + 0.012 * Math.sin(TAU * (4 + i) * t)), 'saw'), 700), adsr(0.6, 0.3, 0.7, 1)), rnd() * 1.5, 0.1);
   }
   return reverb(x, 0.5, 1.4);
 };
