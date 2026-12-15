@@ -1,0 +1,75 @@
+{
+"duration": 68.69,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.462,
+"text": "Should you buy the protection plan at checkout? One village pottery stall explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.702,
+"t2": 11.997,
+"text": "Every pot at this stall costs ten coins. And every time, the seller leans in and whispers: crack protection, only three coins."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 12.237,
+"t2": 15.637,
+"text": "Three coins to never worry again? Yes please. Protect everything!"
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 15.877,
+"t2": 19.99,
+"text": "So Tyler buys ten pots, and ten plans. That's thirty coins of protection."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 20.23,
+"t2": 27.155,
+"text": "One pot cracks. The plan replaces it. Tyler feels like a genius. But the seller kept thirty coins and paid out ten."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 27.395,
+"t2": 32.965,
+"text": "The second villager is so worried about cracks, he never buys a pot at all, and carries water in his hands."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 33.205,
+"t2": 41.915,
+"text": "I skip the plan, and drop those three coins into my own protection jar. When a pot cracks, I pay for it myself, and the rest stays mine."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 42.155,
+"t2": 50.951,
+"text": "Here's the twist. Ruth's jar had thirty coins, paid ten for the cracked pot, and still had twenty left. The seller's plan is a business, and the business is winning."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 51.191,
+"t2": 60.156,
+"text": "In real life, check if the maker's warranty already covers it, see if your credit card adds warranty protection, and for cheap stuff, your emergency fund is the plan."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 60.896,
+"t2": 65.651,
+"text": "Comment CRACK if you've bought one of these plans. And check out my channel, the link's in my bio!"
+}
+]
+}

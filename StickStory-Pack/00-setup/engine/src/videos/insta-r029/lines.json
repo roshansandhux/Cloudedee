@@ -1,0 +1,82 @@
+{
+"duration": 72.76,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 5.886,
+"text": "Can a tiny one percent fee really cost you seventeen thousand dollars? Two orchard keepers explain it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 6.126,
+"t2": 11.468,
+"text": "Two villagers plant the same orchard, with the same trees. And each hires a keeper to look after it."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.708,
+"t2": 16.967,
+"text": "Tyler's keeper has a fancy hat and takes just one apple out of every hundred, every single year."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 17.207,
+"t2": 20.489,
+"text": "One percent? That's nothing! He has a fancy hat. He must be good."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 20.729,
+"t2": 25.421,
+"text": "Ruth's keeper wears an old cap, and takes one apple out of every two thousand. Tiny."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 25.661,
+"t2": 31.876,
+"text": "The third villager doesn't trust keepers at all. He locks his apples in the cellar, where they don't grow a single new tree."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 32.116,
+"t2": 37.558,
+"text": "Thirty years go by. Every apple the fancy keeper took was an apple that never grew into more trees."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 37.798,
+"t2": 44.747,
+"text": "Same trees, same rain, same thirty years. My orchard is almost a third bigger. The only difference was the keeper."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 44.987,
+"t2": 56.038,
+"text": "In real money: ten thousand dollars growing at an example seven percent for thirty years. A one percent fee leaves about fifty-seven thousand. A tiny fee leaves about seventy-five thousand."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 56.278,
+"t2": 64.313,
+"text": "Before you invest, find the expense ratio. Many index funds charge well under a tenth of a percent. The hat doesn't make the apples grow."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 65.053,
+"t2": 69.716,
+"text": "Comment FEES if you're checking yours tonight. And check out my channel, the link's in my bio!"
+}
+]
+}
