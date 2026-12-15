@@ -209,6 +209,14 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - DAY 1 (5:30 alarm, delete app, plan + "NEVER BUY WHAT I CAN'T AFFORD TO LOSE") / 7 (walks) / 30 (curtain on Shadow,
   "Just one coin…") / 90 (storm) / 180 (sprout revives) / 365 (sunrise, tree with fruit, jar $6,000 again).
   "ROCKETCOIN 2.0 is launching!" – phone face down: "Let it fly. I'm staying." End: "THE ROCKET FALLS. THE FOREST STAYS."
+- **Owner's standing permission (after fs03):** Claude may change each script a little on its own to keep every film different
+  (structure, twist, opening, ending, Shadow's form, camera language). Engagement checklist for every script: hook with a
+  number/question in the first 3 s, title card by ~0:10, a visible ticking clock/deadline, something new every 15–20 s,
+  an early setup paid off at the end, a twist at ~2/3, a slow Shadow-reveal shot, relatable real-life details, one quotable
+  line, last shot asks the viewer a question (comments).
+- Topics already offered (don't repeat): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+  BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
+  SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY.
 - Locations used: studio apartment (night/morning), night bus, office, night kitchen, rocket sky, rocket graveyard (rain/dawn),
   curtain window, street (day 7), hill (sunrise/storm/day).
 - New audio: music hype grind dayOne; sfx rocketLaunch crowdCheer crack fall pings bus.
