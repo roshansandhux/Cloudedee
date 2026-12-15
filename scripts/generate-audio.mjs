@@ -832,6 +832,115 @@ music.dawn = () => {
   return sequence({bpm: 76, bars: 8}, ev, {reverb: 0.45});
 };
 
+
+// ---------- FINN STICKS #2 "PANIC." (market crash) ----------
+/** Murmuring panicked crowd: many formant voices + whispers. */
+sfx.crowdPanic = () => {
+  const len = 5;
+  const x = buf(len);
+  for (let i = 0; i < 22; i++) {
+    const l = 0.5 + rnd() * 1.2;
+    const p = 110 + rnd() * 140;
+    mix(x, env(voice(l, (t) => p * (1 + 0.25 * Math.sin(TAU * (2 + rnd() * 3) * t)), 500 + rnd() * 400, 1100 + rnd() * 700, {breath: 0.5}), (t, L) => Math.sin((Math.PI * t) / L)), rnd() * (len - l), 0.18);
+  }
+  for (let i = 0; i < 8; i++) mix(x, whisper(1, rnd()), rnd() * (len - 1), 0.25);
+  return reverb(lowpass(x, 2200), 0.3, 1);
+};
+/** Black ocean: slow swells of filtered noise. */
+sfx.waves = () => {
+  const len = 6;
+  const n = noiseBuf(len);
+  const x = lowpass(n, (t) => 300 + 900 * Math.pow(Math.sin((Math.PI * t) / 3), 2));
+  return env(x, (t) => 0.25 + 0.75 * Math.pow(Math.sin((Math.PI * t) / 3), 2));
+};
+/** Howling wind. */
+sfx.wind = () => {
+  const len = 5;
+  const x = bandpass(noiseBuf(len), (t) => 500 + 350 * Math.sin(TAU * 0.4 * t) + 150 * Math.sin(TAU * 1.3 * t), 5);
+  return env(x, adsr(1, 0.5, 0.8, 1.5));
+};
+/** A distant scream that falls away into reverb. */
+sfx.distantScream = () => {
+  const len = 1.8;
+  const v = voice(len, (t) => 520 * (1 + 0.25 * Math.sin((Math.PI * t) / len) - 0.45 * (t / len)) * (1 + 0.02 * Math.sin(TAU * 7 * t)), 900, 1500, {breath: 0.6, lp: 3200});
+  return reverb(lowpass(env(v, adsr(0.08, 0.2, 0.8, 0.8)), 2600), 0.65, 1.8);
+};
+/** Many whispering voices at once. */
+sfx.whisperSwarm = () => {
+  const x = buf(4);
+  for (let i = 0; i < 12; i++) {
+    const w = whisper(0.8 + rnd() * 0.8, rnd());
+    mix(x, rnd() > 0.5 ? reversed(w) : w, rnd() * 3, 0.35);
+  }
+  return reverb(x, 0.5, 1.4);
+};
+/** Stock-ticker click train (falling pitch). */
+sfx.tickerFall = () => {
+  const x = buf(2.2);
+  for (let i = 0; i < 18; i++) mix(x, env(osc(0.05, 1400 - i * 55, 'square'), expDecay(70)), i * 0.11, 0.25);
+  return x;
+};
+
+// Panic: fast clock, ticker clicks, heartbeat, low pulsing strings that keep climbing.
+music.panic = () => {
+  const ev = [];
+  const roots = [38, 38, 39, 39, 40, 40, 41, 42];
+  roots.forEach((r, bar) => {
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(lowpass(osc(0.35, midi(r - 12), 'saw'), 600), expDecay(7)), 0.28 + bar * 0.02]);
+    for (let s = 0; s < 16; s++) ev.push([bar * 4 + s * 0.25, tick, 0.12]);
+    ev.push([bar * 4, () => sfx.heartbeat(), 0.35]);
+    ev.push([bar * 4, (b) => cello(r + 12, b * 4, 7), 0.1]);
+    if (bar % 2) ev.push([bar * 4 + 2, (b) => cello(r + 13, b * 2, 8), 0.07]);
+  });
+  return sequence({bpm: 120, bars: 8}, ev, {reverb: 0.25});
+};
+// Storm at sea: waves, wind and a drone that never resolves.
+music.storm = () => {
+  const len = 18;
+  const x = buf(len);
+  for (let t = 0; t < len; t += 3) mix(x, sfx.waves(), t, 0.5);
+  for (let t = 0; t < len; t += 4.5) mix(x, sfx.wind(), t, 0.25);
+  mix(x, lowpass(env(mix(osc(len, midi(25), 'saw'), osc(len, midi(32) * 1.003, 'saw'), 0, 0.6), adsr(3, 1, 0.9, 3)), 240), 0, 0.35);
+  const loop = buf(len);
+  for (let i = 0; i < x.length; i++) loop[i % loop.length] += x[i];
+  return normalize(loop, 0.6);
+};
+// Waiting room: cheerful elevator music, slightly out of tune – wrong in a creepy way.
+music.waitRoom = () => {
+  const ev = [];
+  const ep = (n, len) => {
+    const out = buf(len);
+    let ph = 0;
+    for (let i = 0; i < out.length; i++) {
+      const t = i / SR;
+      ph += (midi(n) * (1 + 0.012 * Math.sin(TAU * 0.7 * t))) / SR;
+      out[i] = Math.sin(TAU * ph + 1.2 * Math.exp(-t * 6) * Math.sin(TAU * ph * 2)) * Math.exp(-t * 2);
+    }
+    return out;
+  };
+  const prog = [[60, 64, 67, 71], [57, 60, 64, 67], [62, 65, 69, 72], [55, 59, 62, 66]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    [0, 2].forEach((b) => ch.forEach((n) => ev.push([bar * 4 + b, () => ep(n, 1.6), 0.05])));
+    ev.push([bar * 4, () => env(osc(0.9, midi(ch[0] - 24)), expDecay(3)), 0.35]);
+    ev.push([bar * 4 + 3, () => ep(ch[3] + 12, 1), 0.07]);
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, () => highpass(env(noiseBuf(0.06), expDecay(60)), 5000), 0.06]));
+  }
+  return sequence({bpm: 92, bars: 8}, ev, {reverb: 0.3});
+};
+// Planting / steady: patient plucked melody over a warm pad.
+music.steady = () => {
+  const ev = [];
+  const prog = [[57, 61, 64, 69], [54, 57, 61, 66], [50, 54, 57, 62], [52, 56, 59, 64]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4, 0.8), 0.3]);
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => pluck(midi(ch[s % 4] + 12), 1.2, 0.4), 0.1]);
+    ev.push([bar * 4, (b) => env(mix(osc(b * 4, midi(ch[1]), 'tri'), osc(b * 4, midi(ch[2]) * 1.003, 'tri'), 0, 0.8), adsr(1.2, 0.5, 0.7, 1.2)), 0.07]);
+  }
+  return sequence({bpm: 84, bars: 8}, ev, {reverb: 0.4});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {
@@ -843,6 +952,29 @@ for (const [group, table] of [['sfx', sfx], ['music', music]]) {
     writeWav(path.join(dir, `${name}.wav`), x);
     lib[group][name] = {file: `${group}/${name}.wav`, duration: Math.round((x.length / SR) * 1000) / 1000};
     console.log(`${group}/${name}.wav  ${(x.length / SR).toFixed(2)}s`);
+  }
+}
+// Free CC0 / public-domain files (Finn Sticks only; every file logged in public/sfx-free/LICENSES.md)
+const freeDir = path.join('public', 'sfx-free');
+if (fs.existsSync(freeDir)) {
+  for (const f of fs.readdirSync(freeDir).filter((n) => n.endsWith('.wav')).sort()) {
+    const b = fs.readFileSync(path.join(freeDir, f));
+    let byteRate = 0;
+    let dataLen = 0;
+    for (let o = 12; o + 8 <= b.length; ) {
+      const id = b.toString('ascii', o, o + 4);
+      const size = b.readUInt32LE(o + 4);
+      if (id === 'fmt ') byteRate = b.readUInt32LE(o + 16);
+      if (id === 'data') {
+        dataLen = Math.min(size, b.length - o - 8);
+        break;
+      }
+      o += 8 + size + (size % 2);
+    }
+    const name = f.replace(/\.wav$/, '');
+    if (lib.sfx[name]) throw new Error(`free sound ${f} clashes with a generated sfx name`);
+    lib.sfx[name] = {file: `sfx-free/${f}`, duration: byteRate ? Math.round((dataLen / byteRate) * 1000) / 1000 : 1};
+    console.log(`sfx-free/${f}  ${lib.sfx[name].duration}s (CC0)`);
   }
 }
 fs.mkdirSync('src/generated', {recursive: true});

@@ -279,6 +279,138 @@
     "tickTock": {
       "file": "sfx/tickTock.wav",
       "duration": 2
+    },
+    "crowdPanic": {
+      "file": "sfx/crowdPanic.wav",
+      "duration": 6.2
+    },
+    "waves": {
+      "file": "sfx/waves.wav",
+      "duration": 6
+    },
+    "wind": {
+      "file": "sfx/wind.wav",
+      "duration": 5
+    },
+    "distantScream": {
+      "file": "sfx/distantScream.wav",
+      "duration": 3.96
+    },
+    "whisperSwarm": {
+      "file": "sfx/whisperSwarm.wav",
+      "duration": 5.68
+    },
+    "tickerFall": {
+      "file": "sfx/tickerFall.wav",
+      "duration": 2.2
+    },
+    "alarmClock": {
+      "file": "sfx-free/alarmClock.wav",
+      "duration": 2.314
+    },
+    "alert": {
+      "file": "sfx-free/alert.wav",
+      "duration": 0.657
+    },
+    "boomDrop": {
+      "file": "sfx-free/boomDrop.wav",
+      "duration": 4.293
+    },
+    "clock": {
+      "file": "sfx-free/clock.wav",
+      "duration": 3.037
+    },
+    "clockFast": {
+      "file": "sfx-free/clockFast.wav",
+      "duration": 2.534
+    },
+    "coinsPour": {
+      "file": "sfx-free/coinsPour.wav",
+      "duration": 1.125
+    },
+    "corrupt": {
+      "file": "sfx-free/corrupt.wav",
+      "duration": 0.649
+    },
+    "deepRumble": {
+      "file": "sfx-free/deepRumble.wav",
+      "duration": 4.679
+    },
+    "errorBeep": {
+      "file": "sfx-free/errorBeep.wav",
+      "duration": 0.905
+    },
+    "failFall": {
+      "file": "sfx-free/failFall.wav",
+      "duration": 1.318
+    },
+    "faller4": {
+      "file": "sfx-free/faller4.wav",
+      "duration": 3.87
+    },
+    "glitch": {
+      "file": "sfx-free/glitch.wav",
+      "duration": 0.24
+    },
+    "metalHit": {
+      "file": "sfx-free/metalHit.wav",
+      "duration": 2.115
+    },
+    "powerDown": {
+      "file": "sfx-free/powerDown.wav",
+      "duration": 0.882
+    },
+    "register": {
+      "file": "sfx-free/register.wav",
+      "duration": 0.912
+    },
+    "riser4": {
+      "file": "sfx-free/riser4.wav",
+      "duration": 4.191
+    },
+    "signalDrop": {
+      "file": "sfx-free/signalDrop.wav",
+      "duration": 0.793
+    },
+    "slamHit": {
+      "file": "sfx-free/slamHit.wav",
+      "duration": 3.143
+    },
+    "staticNoise": {
+      "file": "sfx-free/staticNoise.wav",
+      "duration": 0.646
+    },
+    "subDrop": {
+      "file": "sfx-free/subDrop.wav",
+      "duration": 3.909
+    },
+    "successWarm": {
+      "file": "sfx-free/successWarm.wav",
+      "duration": 0.68
+    },
+    "suckIn": {
+      "file": "sfx-free/suckIn.wav",
+      "duration": 1.358
+    },
+    "tap": {
+      "file": "sfx-free/tap.wav",
+      "duration": 0.024
+    },
+    "thunder": {
+      "file": "sfx-free/thunder.wav",
+      "duration": 3.813
+    },
+    "thunderBig": {
+      "file": "sfx-free/thunderBig.wav",
+      "duration": 4.939
+    },
+    "vibrateHand": {
+      "file": "sfx-free/vibrateHand.wav",
+      "duration": 0.344
+    },
+    "vibrateTable": {
+      "file": "sfx-free/vibrateTable.wav",
+      "duration": 1.116
     }
   },
   "music": {
@@ -361,6 +493,22 @@
     "dawn": {
       "file": "music/dawn.wav",
       "duration": 25.263
+    },
+    "panic": {
+      "file": "music/panic.wav",
+      "duration": 16
+    },
+    "storm": {
+      "file": "music/storm.wav",
+      "duration": 18
+    },
+    "waitRoom": {
+      "file": "music/waitRoom.wav",
+      "duration": 20.87
+    },
+    "steady": {
+      "file": "music/steady.wav",
+      "duration": 22.857
     }
   }
 }

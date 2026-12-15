@@ -169,8 +169,8 @@
       "voice": "am_puck",
       "speed": 0.8
     },
-    "voiceFx": "shadow",
+    "voiceFx": "shadowDemon",
     "bubble": "shadow",
-    "note": "Finn Sticks antagonist – corrupted Finn. Signature sfx: shadowSig."
+    "note": "Finn Sticks antagonist – corrupted Finn. Signature sfx: shadowSig. fs01 used voiceFx \"shadow\"; from fs02 the owner asked for horror voices → \"shadowDemon\"."
   }
 }

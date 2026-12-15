@@ -53,6 +53,11 @@ const VOICE_FX = {
     af: 'aresample=24000,asetrate=24000*0.7937,aresample=44100,atempo=1.26,',
     js: (x, sr) => echo(onePole(x, sr, 4800), sr, [[0.09, 0.32], [0.21, 0.2], [0.37, 0.12], [0.55, 0.07]]),
   },
+  // fs02+: "horror voice" – same pitch-down, plus a demonic ring-modulated undertone and a breathy whisper double.
+  shadowDemon: {
+    af: 'aresample=24000,asetrate=24000*0.7937,aresample=44100,atempo=1.26,',
+    js: (x, sr) => echo(demon(onePole(x, sr, 5200), sr), sr, [[0.09, 0.3], [0.21, 0.19], [0.37, 0.11], [0.55, 0.06], [0.8, 0.035]]),
+  },
   narrator: {af: '', js: (x, sr) => echo(warmth(x, sr, 0.35), sr, [[0.035, 0.07], [0.06, 0.05]])},
 };
 function onePole(x, sr, fc) {
@@ -64,6 +69,25 @@ function onePole(x, sr, fc) {
 function warmth(x, sr, amt) {
   const lo = onePole(x, sr, 180);
   return x.map((v, i) => v + lo[i] * amt);
+}
+/** demonic layers: ring-mod growl (sub-audio wobble) + whisper made from the voice's own envelope */
+function demon(x, sr) {
+  let seed = 99;
+  const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1;
+  let envF = 0;
+  const lo = onePole(x, sr, 220);
+  const out = new Float32Array(x.length);
+  let n1 = 0;
+  for (let i = 0; i < x.length; i++) {
+    const t = i / sr;
+    envF += (Math.abs(x[i]) - envF) * 0.004;
+    const growl = x[i] * Math.sin(2 * Math.PI * 47 * t) * 0.32 + lo[i] * Math.sin(2 * Math.PI * 23 * t) * 0.5;
+    const nz = rnd();
+    n1 += (nz - n1) * 0.35; // darker noise
+    const breath = (nz - n1) * envF * 1.6;
+    out[i] = x[i] + growl + breath;
+  }
+  return out;
 }
 function echo(x, sr, taps) {
   const out = Float32Array.from(x);

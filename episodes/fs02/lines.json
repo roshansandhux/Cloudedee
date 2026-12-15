@@ -1,0 +1,533 @@
+[
+  {
+    "id": "n01",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] Fear is the oldest monster there is.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] It doesn't steal your money.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low, deliberate] It convinces you to hand it over.",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "s01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering] Sell. Before it's all gone.",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "s02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering] Do it now, Finn.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "n04",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm] Two years earlier, Finn had beaten his debt.",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "And for the first time in his life, he had money left over at the end of the month.",
+    "chars": 83,
+    "hasAudio": false
+  },
+  {
+    "id": "f01",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[proud] Three hundred dollars a month. Into an index fund. Every month, no matter what.",
+    "chars": 87,
+    "hasAudio": false
+  },
+  {
+    "id": "n06",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[calm] An index fund is like planting a whole forest instead of one tree.",
+    "chars": 73,
+    "hasAudio": false
+  },
+  {
+    "id": "n07",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "Hundreds of companies at once. Some grow. Some fall. But over time, the forest has tended to grow.",
+    "chars": 98,
+    "hasAudio": false
+  },
+  {
+    "id": "f02",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[delighted] Twenty thousand dollars. And I didn't even do anything!",
+    "chars": 67,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[calm, knowing] That was the secret. He didn't do anything.",
+    "chars": 59,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low] And that was exactly what the monster hated.",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "s03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, from the pond] Don't you want to check on it?",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[ominous] Then, one Monday, the storm came.",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "f03",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[nervous, reassuring himself] It's fine. This money is for twenty years from now.",
+    "chars": 81,
+    "hasAudio": false
+  },
+  {
+    "id": "s04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering] Check it.",
+    "chars": 22,
+    "hasAudio": false
+  },
+  {
+    "id": "s05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering] Check it again.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] The market didn't change much in an hour.",
+    "chars": 48,
+    "hasAudio": false
+  },
+  {
+    "id": "n12",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "But Finn checked it forty-seven times that day.",
+    "chars": 47,
+    "hasAudio": false
+  },
+  {
+    "id": "n13",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low] And every time he looked, the monster grew.",
+    "chars": 49,
+    "hasAudio": false
+  },
+  {
+    "id": "f04",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[desperate] It's down thirty-five percent! Seven thousand dollars, gone!",
+    "chars": 72,
+    "hasAudio": false
+  },
+  {
+    "id": "s06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[calm] Not gone. Not yet.",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "s07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow] Everyone is selling, Finn. Are you smarter than everyone?",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "s08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soothing] Get out now. You can buy back when it's safe.",
+    "chars": 56,
+    "hasAudio": false
+  },
+  {
+    "id": "f05",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[shaking] When is it safe?",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "s09",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smiling] I'll tell you.",
+    "chars": 24,
+    "hasAudio": false
+  },
+  {
+    "id": "n14",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] Panic never asks what is true.",
+    "chars": 38,
+    "hasAudio": false
+  },
+  {
+    "id": "n15",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] It only asks what is fast.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "s10",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whispering] Press it.",
+    "chars": 22,
+    "hasAudio": false
+  },
+  {
+    "id": "f06",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[exhaling, relieved] It's over. I'm safe.",
+    "chars": 41,
+    "hasAudio": false
+  },
+  {
+    "id": "s11",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[warm] See? Now you can sleep.",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "n16",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "And for one night, Finn slept like a baby.",
+    "chars": 42,
+    "hasAudio": false
+  },
+  {
+    "id": "n17",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] But here's what fear never tells you.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "n18",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] When you sell in a crash, you don't escape the loss.",
+    "chars": 59,
+    "hasAudio": false
+  },
+  {
+    "id": "n19",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low, final] You make it permanent.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "n20",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "So Finn waited for it to feel safe.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "f07",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[hopeful] It's going back up. Should I buy back in?",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "s12",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[politely, like a receptionist] Not yet. It's a trap. Please, take a seat.",
+    "chars": 74,
+    "hasAudio": false
+  },
+  {
+    "id": "n21",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] Weeks passed. Then months.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "n22",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "Some of the market's best days came right after its worst ones.",
+    "chars": 63,
+    "hasAudio": false
+  },
+  {
+    "id": "n23",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet] Finn missed them. Sitting in cash. Waiting to feel safe.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "s13",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[delighted] Now it is safe.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "f08",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, horrified] I sold two hundred shares. And I got back a hundred and thirty.",
+    "chars": 82,
+    "hasAudio": false
+  },
+  {
+    "id": "s14",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft laugh] Safety isn't free, Finn.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "n24",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[measured] Same investment. Same crash. Same recovery.",
+    "chars": 54,
+    "hasAudio": false
+  },
+  {
+    "id": "n25",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "The only difference was one button, pressed at the worst possible moment.",
+    "chars": 73,
+    "hasAudio": false
+  },
+  {
+    "id": "f09",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[determined] Never again. I need a plan before the storm, not during it.",
+    "chars": 72,
+    "hasAudio": false
+  },
+  {
+    "id": "n26",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "An emergency fund, so a storm can never force him to sell.",
+    "chars": 58,
+    "hasAudio": false
+  },
+  {
+    "id": "n27",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "Only money he won't need for years, so he can wait out the bad ones.",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "n28",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "And when prices fall, his three hundred dollars a month simply buys more shares.",
+    "chars": 80,
+    "hasAudio": false
+  },
+  {
+    "id": "s15",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[weaker] You will panic again. Everyone does.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "f10",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] Maybe. But fear doesn't get to press the button anymore.",
+    "chars": 63,
+    "hasAudio": false
+  },
+  {
+    "id": "s16",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[booming whisper] Sell.",
+    "chars": 23,
+    "hasAudio": false
+  },
+  {
+    "id": "f11",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] No.",
+    "chars": 10,
+    "hasAudio": false
+  },
+  {
+    "id": "n29",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "The market will always have storms.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "n30",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "The question isn't whether you will feel fear.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "n31",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] It's whether fear gets to press the button.",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "s17",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whisper, close] See you next storm, Finn.",
+    "chars": 42,
+    "hasAudio": false
+  }
+]
