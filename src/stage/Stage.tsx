@@ -109,6 +109,8 @@ export const Stage: React.FC<StageProps> = ({set, cam = WIDE, vcam, actors = [],
   const active = sc.schedule.lines.filter((l) => sc.frame >= l.start - 2 && sc.frame < l.end + 5);
   for (const l of active) {
     const appear = Math.min(1, (sc.frame - (l.start - 2)) / 6) * Math.min(1, (l.end + 5 - sc.frame) / 5);
+    // Finn Sticks (horror theme): owner asked for NO captions at all – no subtitles, no speech bubbles.
+    if (theme === 'horror') continue;
     if (l.who === 'narrator') {
       narratorEl = <NarratorCaption key={l.id} text={l.text} appear={appear} portrait={portrait} bottom={bar + (portrait ? 250 : 26)} cinema={theme === 'horror'} />;
       continue;
