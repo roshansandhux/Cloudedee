@@ -1,0 +1,656 @@
+{
+"duration": 630.43,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 7.252,
+"text": "Your bank pays you zero point three nine percent to hold your money. Then it charges you about twenty-two percent to borrow money back."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 7.852,
+"t2": 15.703,
+"text": "Same bank. Same dollars. About fifty-six times the price. And most people never notice, because it doesn't feel like shopping. It feels like nothing."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 16.303,
+"t2": 22.281,
+"text": "This is him. Three thousand dollars on a credit card. No big mistake. Just a few months of, I'll pay it later."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 22.881,
+"t2": 27.879,
+"text": "And one night, something moves into his wallet. Small. Polite. Wearing a very tiny top hat."
+},
+{
+"id": "p01",
+"who": "percy",
+"t": 28.479,
+"t2": 33.364,
+"text": "Good evening. I'm Percy. I'll be living here now. Rent is fifty-five dollars a month."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 33.964,
+"t2": 40.696,
+"text": "Fifty-five dollars. Every month. For nothing he can eat, wear, or sit on. So what exactly is he paying for? Let's find out."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 44.296,
+"t2": 52.212,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. It's a story about rent. Not for a home. For money."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 52.812,
+"t2": 59.39,
+"text": "Meet Percy. Percy is a percent sign. He collects rent on every dollar you borrow. And he is extremely good at his job."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 62.79,
+"t2": 68.701,
+"text": "Here's the simplest way to understand interest. It's rent. When you rent a bike, you pay for every day you keep it."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 69.301,
+"t2": 75.587,
+"text": "Money works the same way. When you borrow a dollar, you pay rent for every day you keep it. The rent is called interest."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 76.187,
+"t2": 79.447,
+"text": "So I'm renting money? Like an apartment? Where's my apartment?"
+},
+{
+"id": "p02",
+"who": "percy",
+"t": 80.047,
+"t2": 83.679,
+"text": "There is no apartment. There is only me. Isn't that cozy?"
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 84.279,
+"t2": 90.184,
+"text": "And it works both ways. When the bank holds your money, the bank pays you rent. Just... a lot less. We'll get to that."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 93.584,
+"t2": 98.995,
+"text": "Now, how much is the rent? On credit cards, it's written as A P R. The annual percentage rate."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 99.595,
+"t2": 107.667,
+"text": "Right now, cards that charge interest average about twenty-two percent. That means for every dollar you owe for a whole year, about twenty-two cents of rent."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 108.267,
+"t2": 115.041,
+"text": "On three thousand dollars, that's about six hundred and sixty dollars a year. Fifty-five a month. About a dollar eighty-one a day."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 115.641,
+"t2": 118.61,
+"text": "A dollar eighty-one a day? I'm paying rent while I sleep?"
+},
+{
+"id": "p03",
+"who": "percy",
+"t": 119.21,
+"t2": 123.864,
+"text": "Especially while you sleep. Nights are my favorite. Very quiet. Very profitable."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 124.464,
+"t2": 133.353,
+"text": "Most cards actually charge it daily. Twenty-two percent divided by three hundred sixty-five days is about zero point zero six percent. Every single day."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 136.753,
+"t2": 140.691,
+"text": "And here's the thing that surprised me. Percy doesn't have to move in at all."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 141.291,
+"t2": 149.871,
+"text": "Most cards give you a grace period. If you pay the full statement balance by the due date, you usually pay zero interest on your purchases. No rent. No Percy."
+},
+{
+"id": "p04",
+"who": "percy",
+"t": 150.471,
+"t2": 154.422,
+"text": "Please don't tell people about the grace period. It's bad for business."
+},
+{
+"id": "f16b",
+"who": "finn",
+"t": 155.022,
+"t2": 161.364,
+"text": "Percy only gets the keys when you carry a balance. When you pay part, and leave the rest for later. Later is his front door."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 161.964,
+"t2": 164.964,
+"text": "So if I pay it all every month, he just... can't come in?"
+},
+{
+"id": "f16c",
+"who": "finn",
+"t": 165.564,
+"t2": 173.482,
+"text": "Exactly. He stands outside with his little suitcase and waits. But this guy already carried a balance. So Percy is inside. And Percy has a trick."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 176.882,
+"t2": 182.794,
+"text": "If you don't pay the rent, it doesn't disappear. It gets added to what you owe. And next month, you pay rent on that too."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 183.394,
+"t2": 191.268,
+"text": "Month one: fifty-five dollars of interest. Month two: interest on three thousand and fifty-five. That's rent on rent. It's called compound interest."
+},
+{
+"id": "p05",
+"who": "percy",
+"t": 191.868,
+"t2": 194.909,
+"text": "Rent on rent. I like to call it a family business."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 195.509,
+"t2": 205.227,
+"text": "Left completely alone, with no payments, three thousand dollars at twenty-two percent would turn into almost nine thousand in five years. It doubles about every three and a half years."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 205.827,
+"t2": 213.931,
+"text": "There's a quick trick for this. It's called the rule of seventy-two. Divide seventy-two by the interest rate, and you get roughly how many years it takes to double."
+},
+{
+"id": "f20b",
+"who": "finn",
+"t": 214.531,
+"t2": 221.452,
+"text": "Seventy-two divided by twenty-two is a little over three. So for a debt like this, every three-ish years, the problem doubles."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 222.052,
+"t2": 224.065,
+"text": "That's not a rule. That's a horror movie."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 227.465,
+"t2": 232.472,
+"text": "Now let's flip it. Because he also has savings. One thousand dollars, sitting at his big bank."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 233.072,
+"t2": 241.014,
+"text": "The national average savings rate is about zero point three nine percent. On a thousand dollars, that's three dollars and ninety cents. For a whole year."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 241.614,
+"t2": 244.914,
+"text": "Three ninety? That's a sandwich. A small sandwich. With no cheese."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 245.514,
+"t2": 253.254,
+"text": "And the rule of seventy-two? Seventy-two divided by zero point three nine. His savings would double in about a hundred and seventy-eight years."
+},
+{
+"id": "p06",
+"who": "percy",
+"t": 253.854,
+"t2": 256.897,
+"text": "Meanwhile, I double in three. We are not the same."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 260.297,
+"t2": 267.229,
+"text": "So here's what's actually happening. The bank rents his money for less than half a percent. And rents money to people like him for twenty-two."
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 267.829,
+"t2": 274.269,
+"text": "The difference between those two numbers is called the spread. It's one of the main ways banks make money. They're landlords. Of money."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 274.869,
+"t2": 282.752,
+"text": "And the wild part? He's paying both sides. He's renting money from the bank at twenty-two percent, while he lends his own savings to the bank at almost zero."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 283.352,
+"t2": 286.285,
+"text": "Wait. So I'm the tenant. Everywhere. In both directions."
+},
+{
+"id": "p07",
+"who": "percy",
+"t": 286.885,
+"t2": 288.228,
+"text": "Welcome home."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 291.628,
+"t2": 294.827,
+"text": "That's the moment he needed someone who actually owns a building."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 295.427,
+"t2": 302.489,
+"text": "This is Pearl. Pearl bought a little four-apartment building on his street in nineteen seventy-one. She's been collecting rent for over fifty years."
+},
+{
+"id": "r01",
+"who": "pearl",
+"t": 303.089,
+"t2": 308.786,
+"text": "In this life, honey, you either pay rent, or you collect it. Most people do both and only notice one."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 309.386,
+"t2": 313.982,
+"text": "I'm paying a percent sign fifty-five dollars a month. And my bank pays me a sandwich."
+},
+{
+"id": "r02",
+"who": "pearl",
+"t": 314.582,
+"t2": 321.16,
+"text": "Then first, you evict your most expensive tenant. That's Percy. He's loud, he never leaves, and he eats everything."
+},
+{
+"id": "p08",
+"who": "percy",
+"t": 321.76,
+"t2": 324.039,
+"text": "I resent that. I eat neatly."
+},
+{
+"id": "r03",
+"who": "pearl",
+"t": 324.639,
+"t2": 333.921,
+"text": "Every dollar you pay on that card stops costing you twenty-two percent. That's like earning twenty-two percent. Guaranteed. Nobody on Wall Street can promise you that."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 334.521,
+"t2": 342.116,
+"text": "Pearl's right. Paying off a twenty-two percent debt is one of the best guaranteed returns there is. No stock market, no luck. Just less rent."
+},
+{
+"id": "y08",
+"who": "you",
+"t": 342.716,
+"t2": 347.28,
+"text": "Okay but what about my thousand dollars of savings? Should I throw that at Percy too?"
+},
+{
+"id": "r04",
+"who": "pearl",
+"t": 347.88,
+"t2": 353.902,
+"text": "Keep a cushion, honey. A small one. If the car breaks and you have nothing, Percy moves right back in. Through the window."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 357.302,
+"t2": 363.946,
+"text": "So here's the plan he made. Keep a small emergency cushion. And pay a fixed amount on the card every month. No matter what."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 364.546,
+"t2": 371.597,
+"text": "If he pays one hundred dollars a month, he's free in forty-four months, and pays about thirteen hundred and ninety-five dollars of interest."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 372.197,
+"t2": 381.017,
+"text": "If he pays two hundred a month, he's free in eighteen months, and pays about five hundred and forty. That's around eight hundred and fifty dollars he keeps, just by paying faster."
+},
+{
+"id": "p09",
+"who": "percy",
+"t": 381.617,
+"t2": 385.474,
+"text": "Eighteen months? That's barely a lease. I was going to put up curtains."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 386.074,
+"t2": 393.879,
+"text": "He found the extra hundred by doing something Pearl calls rent shopping. Looking at everything he pays every month, and asking: is this worth the rent?"
+},
+{
+"id": "y09",
+"who": "you",
+"t": 394.479,
+"t2": 401.346,
+"text": "Three streaming apps, a gym I visit on my birthday, and a phone plan from the year I was born. Evicted. Evicted. Evicted."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 401.946,
+"t2": 409.705,
+"text": "And one more trick. He called his card company and asked for a lower rate. It doesn't always work. But sometimes, it does. Five minutes, one question."
+},
+{
+"id": "p10",
+"who": "percy",
+"t": 410.305,
+"t2": 413.06,
+"text": "Who calls anymore? That's illegal. Probably."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 416.46,
+"t2": 420.943,
+"text": "Now the second half of Pearl's plan. Become a landlord. Not with a building. With money."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 421.543,
+"t2": 429.179,
+"text": "Step one is boring, and that's good. Move savings to a high-yield savings account. Right now, the best ones pay around four point four percent."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 429.779,
+"t2": 437.392,
+"text": "On the same thousand dollars, that's about forty-four dollars a year instead of three ninety. About eleven times more. Same money. Same sleep."
+},
+{
+"id": "y10",
+"who": "you",
+"t": 437.992,
+"t2": 441.723,
+"text": "Eleven times more for clicking a few buttons? Why didn't anyone tell me?"
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 442.323,
+"t2": 450.222,
+"text": "Just check that the bank is FDIC insured. That means your deposits are protected up to two hundred fifty thousand dollars, even if the bank fails."
+},
+{
+"id": "r05",
+"who": "pearl",
+"t": 450.822,
+"t2": 455.106,
+"text": "I check the roof every spring. You check the insurance. Same thing, honey."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 458.506,
+"t2": 468.125,
+"text": "Step two is for money you won't need for years. Investing. When you buy a piece of many companies, like with an index fund, the companies kind of pay you rent, through their growth and dividends."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 468.725,
+"t2": 478.347,
+"text": "Over the long run, the US stock market has averaged about ten percent a year. But it goes up and down, sometimes a lot, and nothing is guaranteed. So let's use a careful seven."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 478.947,
+"t2": 486.389,
+"text": "At seven percent, the rule of seventy-two says your money doubles about every ten years. Now Percy's trick works for you instead of against you."
+},
+{
+"id": "p11",
+"who": "percy",
+"t": 486.989,
+"t2": 489.772,
+"text": "Excuse me. That's my trick. I'd like it back."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 490.372,
+"t2": 500.4,
+"text": "Here's the same two hundred dollars a month, two ways. Paid as rent to Percy, it's gone. Collected for thirty years at seven percent, it grows to about two hundred forty-four thousand dollars."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 501.0,
+"t2": 505.098,
+"text": "He only put in seventy-two thousand. The rest is rent. Paid to him."
+},
+{
+"id": "y11",
+"who": "you",
+"t": 505.698,
+"t2": 510.318,
+"text": "Two hundred forty-four thousand. From the same two hundred I was giving a percent sign."
+},
+{
+"id": "r06",
+"who": "pearl",
+"t": 510.918,
+"t2": 513.792,
+"text": "Told you. Same money, honey. Different side of the door."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 517.192,
+"t2": 519.986,
+"text": "Okay. Five moves to stop paying rent on money."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 520.586,
+"t2": 526.506,
+"text": "Move one: pay your full statement balance every month if you can. The grace period is a free apartment. Live in it."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 527.106,
+"t2": 532.011,
+"text": "Move two: if you already carry a balance, pick a fixed payment and evict the highest rate first."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 532.611,
+"t2": 537.587,
+"text": "Move three: keep a small emergency cushion, so Percy can't climb back in through the window."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 538.187,
+"t2": 542.883,
+"text": "Move four: move your savings to a high-yield account, and check that it's FDIC insured."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 543.483,
+"t2": 550.172,
+"text": "Move five: pay yourself rent. On payday, automatically move a little money to savings or investing, before you can spend it."
+},
+{
+"id": "p12",
+"who": "percy",
+"t": 550.772,
+"t2": 554.777,
+"text": "These moves are very rude. I'm writing a strongly worded receipt."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 558.177,
+"t2": 562.665,
+"text": "Back to our guy. Two hundred dollars a month. Every month. Like rent, but backwards."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 563.265,
+"t2": 570.365,
+"text": "Month six, Percy's rent drops to about forty-one dollars. Month twelve, under twenty-five. Month eighteen, the balance hits zero."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 570.965,
+"t2": 573.013,
+"text": "And Percy packs his little suitcase."
+},
+{
+"id": "p13",
+"who": "percy",
+"t": 573.613,
+"t2": 579.116,
+"text": "Fine. I know when I'm not wanted. But if you ever carry a balance again, call me. I'll bring snacks."
+},
+{
+"id": "y12",
+"who": "you",
+"t": 579.716,
+"t2": 581.744,
+"text": "Bye, Percy. Please don't bring snacks."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 585.144,
+"t2": 589.495,
+"text": "Then the best part. The two hundred dollars didn't stop. It just changed direction."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 590.095,
+"t2": 599.941,
+"text": "Into a high-yield account, and into an index fund. And at the end of the first month, a tiny line appeared on his statement. Interest paid. To him. Three dollars and sixty-seven cents."
+},
+{
+"id": "y13",
+"who": "you",
+"t": 600.541,
+"t2": 604.086,
+"text": "Three sixty-seven. It's the most beautiful number I've ever seen."
+},
+{
+"id": "r07",
+"who": "pearl",
+"t": 604.686,
+"t2": 608.489,
+"text": "Small at first, honey. Then not small. That's how my building started too."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 609.089,
+"t2": 616.322,
+"text": "So here's the thing about interest. It's not good or bad. It's just rent. The only question is which side of the door you're standing on."
+},
+{
+"id": "f56",
+"who": "finn",
+"t": 616.922,
+"t2": 619.625,
+"text": "Stop paying rent on money. Start collecting it."
+},
+{
+"id": "f57",
+"who": "finn",
+"t": 621.625,
+"t2": 628.629,
+"text": "Thanks for watching. If this helped, subscribe. And next time you see a tiny percent sign on your statement, check if he's wearing a top hat."
+}
+]
+}

@@ -1,0 +1,662 @@
+{
+"duration": 630.43,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -40,
+"loop": true
+},
+{
+"t": 0.2,
+"name": "whoosh",
+"gain": -20
+},
+{
+"t": 1.364,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 5.222,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 9.485,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 17.009,
+"name": "cardswipe",
+"gain": -15
+},
+{
+"t": 23.705,
+"name": "latch",
+"gain": -12
+},
+{
+"t": 27.44,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 28.179,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 31.353,
+"name": "register",
+"gain": -14
+},
+{
+"t": 42.096,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 60.59,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 65.257,
+"name": "stamp",
+"gain": -15
+},
+{
+"t": 67.57,
+"name": "coin",
+"gain": -19
+},
+{
+"t": 68.07,
+"name": "coin",
+"gain": -19
+},
+{
+"t": 68.57,
+"name": "coin",
+"gain": -19
+},
+{
+"t": 69.07,
+"name": "coin",
+"gain": -19
+},
+{
+"t": 72.915,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 73.115,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 73.315,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 73.515,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 73.715,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 73.915,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 74.115,
+"name": "coin",
+"gain": -20
+},
+{
+"t": 74.749,
+"name": "thud",
+"gain": -15
+},
+{
+"t": 79.747,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 87.282,
+"name": "whoosh",
+"gain": -18
+},
+{
+"t": 91.384,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 102.269,
+"name": "subhit",
+"gain": -14
+},
+{
+"t": 110.351,
+"name": "register",
+"gain": -16
+},
+{
+"t": 112.331,
+"name": "register",
+"gain": -16
+},
+{
+"t": 113.79,
+"name": "register",
+"gain": -16
+},
+{
+"t": 115.641,
+"name": "drip",
+"gain": -16
+},
+{
+"t": 116.941,
+"name": "drip",
+"gain": -16
+},
+{
+"t": 118.241,
+"name": "drip",
+"gain": -16
+},
+{
+"t": 118.91,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 119.541,
+"name": "drip",
+"gain": -16
+},
+{
+"t": 124.664,
+"name": "drip",
+"gain": -19
+},
+{
+"t": 125.264,
+"name": "drip",
+"gain": -19
+},
+{
+"t": 125.864,
+"name": "drip",
+"gain": -19
+},
+{
+"t": 126.464,
+"name": "drip",
+"gain": -19
+},
+{
+"t": 127.064,
+"name": "drip",
+"gain": -19
+},
+{
+"t": 127.664,
+"name": "drip",
+"gain": -19
+},
+{
+"t": 134.553,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 142.486,
+"name": "sparkle",
+"gain": -16
+},
+{
+"t": 147.102,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 150.171,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 156.761,
+"name": "latch",
+"gain": -12
+},
+{
+"t": 160.137,
+"name": "keys",
+"gain": -16
+},
+{
+"t": 174.682,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 183.394,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 185.682,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 190.31,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 191.568,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 200.896,
+"name": "subhit",
+"gain": -14
+},
+{
+"t": 208.199,
+"name": "blip",
+"gain": -15
+},
+{
+"t": 214.531,
+"name": "typekey",
+"gain": -16
+},
+{
+"t": 222.052,
+"name": "heartbeat",
+"gain": -18
+},
+{
+"t": 225.265,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 238.47,
+"name": "coin",
+"gain": -15
+},
+{
+"t": 241.614,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 251.522,
+"name": "error",
+"gain": -17
+},
+{
+"t": 253.554,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 255.375,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 258.097,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 270.453,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 276.426,
+"name": "thud",
+"gain": -14
+},
+{
+"t": 286.585,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 286.885,
+"name": "keys",
+"gain": -16
+},
+{
+"t": 289.428,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 292.268,
+"name": "bell",
+"gain": -15
+},
+{
+"t": 315.497,
+"name": "evict",
+"gain": -13
+},
+{
+"t": 321.46,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 330.864,
+"name": "stamp",
+"gain": -14
+},
+{
+"t": 353.556,
+"name": "latch",
+"gain": -16
+},
+{
+"t": 355.102,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 365.1,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 372.739,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 377.863,
+"name": "kaching",
+"gain": -13
+},
+{
+"t": 381.317,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 399.87,
+"name": "stamp",
+"gain": -13
+},
+{
+"t": 400.37,
+"name": "stamp",
+"gain": -13
+},
+{
+"t": 400.87,
+"name": "stamp",
+"gain": -13
+},
+{
+"t": 403.136,
+"name": "click",
+"gain": -14
+},
+{
+"t": 407.274,
+"name": "sparkle",
+"gain": -17
+},
+{
+"t": 410.005,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 414.26,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 427.897,
+"name": "powerup",
+"gain": -16
+},
+{
+"t": 432.084,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 432.384,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 432.684,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 432.984,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 443.838,
+"name": "stamp",
+"gain": -15
+},
+{
+"t": 456.306,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 464.031,
+"name": "pop",
+"gain": -15
+},
+{
+"t": 481.944,
+"name": "powerup",
+"gain": -17
+},
+{
+"t": 486.689,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 497.527,
+"name": "kaching",
+"gain": -13
+},
+{
+"t": 501.917,
+"name": "blip",
+"gain": -16
+},
+{
+"t": 514.992,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 520.586,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 527.106,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 532.611,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 538.187,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 543.483,
+"name": "pop",
+"gain": -14
+},
+{
+"t": 550.472,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 552.374,
+"name": "typekey",
+"gain": -16
+},
+{
+"t": 555.977,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 558.677,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 560.213,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 561.749,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 563.285,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 564.821,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 566.357,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 567.893,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 568.604,
+"name": "stamp",
+"gain": -12
+},
+{
+"t": 569.429,
+"name": "coin",
+"gain": -17
+},
+{
+"t": 570.965,
+"name": "suitcase",
+"gain": -13
+},
+{
+"t": 573.313,
+"name": "keys",
+"gain": -20
+},
+{
+"t": 579.416,
+"name": "latch",
+"gain": -14
+},
+{
+"t": 582.944,
+"name": "boom",
+"gain": -20
+},
+{
+"t": 588.551,
+"name": "whoosh",
+"gain": -17
+},
+{
+"t": 590.495,
+"name": "coin",
+"gain": -18
+},
+{
+"t": 591.095,
+"name": "coin",
+"gain": -18
+},
+{
+"t": 591.695,
+"name": "coin",
+"gain": -18
+},
+{
+"t": 592.295,
+"name": "coin",
+"gain": -18
+},
+{
+"t": 592.895,
+"name": "coin",
+"gain": -18
+},
+{
+"t": 596.784,
+"name": "register",
+"gain": -13
+},
+{
+"t": 604.686,
+"name": "bell",
+"gain": -16
+},
+{
+"t": 617.192,
+"name": "sparkle",
+"gain": -15
+},
+{
+"t": 623.026,
+"name": "pop",
+"gain": -14
+}
+],
+"ticks": []
+}

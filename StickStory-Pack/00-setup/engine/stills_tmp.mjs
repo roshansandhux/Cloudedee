@@ -10,4 +10,4 @@ const c = await selectComposition({ serveUrl, id: comp, browserExecutable: b });
 fs.mkdirSync(out, { recursive: true });
 for (const f of frames.split(",").map(Number)) { const fr = Math.min(f, c.durationInFrames - 1);
   await renderStill({ serveUrl, composition: c, frame: fr, output: `${out}/${comp}_${String(fr).padStart(5, "0")}.jpg`, imageFormat: "jpeg", jpegQuality: 80, scale: Number(scale), browserExecutable: b }); process.stdout.write(fr + " "); }
-console.log("done");
+fs.rmSync(serveUrl, { recursive: true, force: true }); console.log("done");
