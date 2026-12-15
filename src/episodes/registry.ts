@@ -4,8 +4,9 @@ import {ep00} from './ep00';
 import {ep01} from './ep01';
 import {fs01} from './fs01';
 import {fs02} from './fs02';
+import {fs03} from './fs03';
 
-export const EPISODES: EpisodeDef[] = [ep00, ep01, fs01, fs02];
+export const EPISODES: EpisodeDef[] = [ep00, ep01, fs01, fs02, fs03];
 
 export const getEpisode = (id: string) => {
   const ep = EPISODES.find((e) => e.id === id);

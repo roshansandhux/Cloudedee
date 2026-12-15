@@ -224,7 +224,7 @@ export const s9 = [
   sfx('shadowSig', {vol: 0.25}),
   say('s10', 'shadow', "[small, fading] There's always another rocket, Finn."),
   wait(0.4),
-  say('f08', 'finn', "[calm, smiling] Let it fly. I'm staying.", {mood: 'smile'}),
+  say('f08', 'finn', "[calm, smiling] Let it fly. I'm staying.", {mood: 'happy'}),
   cue('fade'),
   sfx('suckIn', {vol: 0.35}),
   beat('gone', 1.6),

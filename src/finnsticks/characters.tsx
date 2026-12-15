@@ -368,6 +368,8 @@ export type ShadowProps = {
   look?: {x: number; y: number};
   /** draw only the eyes (hidden body in darkness) */
   eyesOnly?: boolean;
+  /** HYPE look (fs03): gold sunglasses over the eyes, 0..1 */
+  shades?: number;
 };
 
 export const Shadow: React.FC<ShadowProps> = (p) => {
@@ -463,6 +465,20 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
           <path d={eyeShape(sd)} fill="#ffd0c8" opacity={0.85} transform={`translate(${sd * 40 + lx} ${-374 + ly}) scale(0.45) translate(${-(sd * 40 + lx)} ${374 - ly})`} />
         </g>
       ))}
+      {/* HYPE: gold sunglasses (eyes glow through the lenses' edge) */}
+      {(p.shades ?? 0) > 0 && (
+        <g opacity={p.shades}>
+          <path d="M -98 -398 L 98 -398 L 92 -380 L 4 -380 L 0 -372 L -4 -380 L -92 -380 Z" fill="#f2c14e" stroke="#2a1a05" strokeWidth={3} />
+          {([-1, 1] as const).map((sd) => (
+            <g key={sd}>
+              <path d={`M ${sd * 8} -384 L ${sd * 92} -384 Q ${sd * 90} -340 ${sd * 52} -338 Q ${sd * 14} -340 ${sd * 8} -384 Z`} fill="#17080c" stroke="#f2c14e" strokeWidth={5} />
+              <path d={`M ${sd * 24} -376 L ${sd * 50} -376 L ${sd * 34} -352 Z`} fill="#ffffff" opacity={0.35} />
+              <path d={`M ${sd * 60} -352 Q ${sd * 74} -350 ${sd * 82} -362`} stroke="#ff3b30" strokeWidth={4} fill="none" opacity={0.9} />
+            </g>
+          ))}
+          <path d="M -98 -392 L -124 -404 M 98 -392 L 124 -404" stroke="#f2c14e" strokeWidth={6} strokeLinecap="round" />
+        </g>
+      )}
       {/* grin / mouth */}
       {talk > 0.06 ? (
         <path d={`M -34 -318 Q 0 ${-312 + talk * 34} 34 -318 Q 0 ${-308 + talk * 10} -34 -318 Z`} fill="#ff2b2b" stroke="#ff8a7a" strokeWidth={2} />
