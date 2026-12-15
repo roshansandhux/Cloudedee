@@ -222,7 +222,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   subtle supernatural touch from Shadow. Natural, conversational, human narration. No greetings, intros, explanations or
   generic motivation. End on a hard cliffhanger, then cut into the story via a flashback card. Every second must earn
   the next. (The "narrator speaks rarely" rule applies to the story AFTER the hook.)
-- Topics already offered (don't repeat): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY.
 - Locations used: studio apartment (night/morning), night bus, office, night kitchen, rocket sky, rocket graveyard (rain/dawn),
@@ -242,6 +242,18 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   "You follow me now." End: "FREEDOM IS MEASURED IN MONTHS." + "How many months could YOU last?"
 - Locations used: cage office, HR glass room, laundromat (night), dream forge, small flat, street + office tower, kind office, dusk desk, hill.
 - New audio: music cage forge finale; sfx anvil keyTurn laundry. New cast: boss hr nora manager (Kokoro).
+
+### fs05 – "SCAM." – The Call That Took Everything (≈ 2:40)
+- Shadow = TRUST: a calm "bank security" caller named **Daniel** (`headset` + `badge` "SECURITY", later "RECOVERY"); calls are
+  split screens Finn | Shadow in a dark call room. Hook: "TRANSFER COMPLETE −$14,800", $200 left, grey frozen park – "Would YOU have hung up?"
+- Nine minutes on a visible clock (2:38 → 2:47): grocery checkout call → fake fraud alerts → he reads out the 6-digit code
+  despite "Never share this code" → "move it to a safe account" → transfer. Line dead, number "not in service".
+- Fight back: flips his card, calls the REAL number (Real Bank Agent, af_heart): account frozen, fraud report, passwords;
+  bank stopped $9,000, lost $5,800 – freedom gauge 10 → 6 months. Twist: Daniel calls again as a "funds recovery" agent
+  ("for a small fee") – Finn hangs up: "We're not finished." Sticky note rules (HANG UP / CALL BACK on the card number / never share codes);
+  calls **Mum** (bf_isabella) to warn her. End: "HANG UP. CALL BACK." + "Has a scammer ever called YOU?"
+- Locations used: grey park, grocery checkout, call room, bank fraud desk, night balcony, Mum's room.
+- New audio: sfx storeHum freeze lineDead notInService; music scamPulse fightBack homeLight. New cast: agent mum (Kokoro).
 
 ## 7. Environment notes
 
