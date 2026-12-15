@@ -197,6 +197,22 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Audio firsts: CC0 SFX Kit sounds (`public/sfx-free/`), Shadow voiceFx `shadowDemon2`, long sfx duck under speech, sfx crowdPanic waves wind distantScream
   whisperSwarm tickerFall, music panic storm waitRoom steady.
 
+### fs03 – "CRYPTO." – You Bought The Top (≈ 3:04)
+- Owner's direction from fs03 on: **emotional story, not explanation** (struggle → fall → escape, motivational ending about
+  discipline); narrator speaks rarely, pictures carry the story.
+- Shadow = HYPE, wears **gold sunglasses** (`shades` prop). Cold open: 3:12 AM, coins worth $150, "You were so close, Finn."
+- Eight months earlier: Finn grinds (6:00 alarm, night bus, office, noodles), emergency jar $6,000, money tree replanted as a sprout.
+  Group chat "MOON SQUAD (48)" (MAX, JESS, DEV) hypes **ROCKETCOIN** (fictional). Shadow: "Just this once." → $5,000 at $1.00
+  (jar → $1,000), fridge "MY STORM PLAN" flipped. Rides the rocket (+$1,983), sprout wilts. Chat goes quiet, creator wallet
+  sold 100%, rocket cracks, falls → rocket graveyard ($ROCKET, $MOONX9, $LAMBO99 … tombstones). $1,200 dental bill;
+  Shadow offers the card "like old times"; puddle reflection + memory flashes (DEBT chains, PANIC waiting room); Finn: "No." ×2.
+- DAY 1 (5:30 alarm, delete app, plan + "NEVER BUY WHAT I CAN'T AFFORD TO LOSE") / 7 (walks) / 30 (curtain on Shadow,
+  "Just one coin…") / 90 (storm) / 180 (sprout revives) / 365 (sunrise, tree with fruit, jar $6,000 again).
+  "ROCKETCOIN 2.0 is launching!" – phone face down: "Let it fly. I'm staying." End: "THE ROCKET FALLS. THE FOREST STAYS."
+- Locations used: studio apartment (night/morning), night bus, office, night kitchen, rocket sky, rocket graveyard (rain/dawn),
+  curtain window, street (day 7), hill (sunrise/storm/day).
+- New audio: music hype grind dayOne; sfx rocketLaunch crowdCheer crack fall pings bus.
+
 ## 7. Environment notes
 
 - In the cloud container Remotion can't download its own browser; `scripts/lib/browser.mjs` uses the pre-installed
