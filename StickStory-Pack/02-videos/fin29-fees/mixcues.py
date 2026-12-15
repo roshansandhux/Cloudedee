@@ -58,4 +58,4 @@ a(T('s12') - 0.2, 'pfft', -20); a(T('y10'), 'sparkle', -20); a(T('f49', 0.6), 's
 c.sort(key=lambda x: x['t'])
 json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(f'{D}/fin29_cues.json', 'w'), indent=0)
 subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{D}/fin29_cues.json', f'{P}/vo.wav', f'{E}/public/sfx', '/tmp/fin29_pre.wav'], check=True)
-subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin29_pre.wav', M + 'film_meadow.wav', f'{P}/mix.wav', '-12'], check=True); print('fin29 B -> mix.wav')
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin29_pre.wav', M + 'film_meadow.wav', f'{P}/mix.wav', '-18'], check=True); print('fin29 B -> mix.wav')

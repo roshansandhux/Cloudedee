@@ -59,4 +59,4 @@ a(W('f52', 'Almost a million'), 'kaching', -14); a(W('y10', 'half'), 'whoosh', -
 c.sort(key=lambda x: x['t'])
 json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(f'{D}/fin30_cues.json', 'w'), indent=0)
 subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{D}/fin30_cues.json', f'{P}/vo.wav', f'{E}/public/sfx', '/tmp/fin30_pre.wav'], check=True)
-subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin30_pre.wav', M + 'film_office.wav', f'{P}/mix.wav', '-12'], check=True); print('fin30 B -> mix.wav')
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin30_pre.wav', M + 'film_office.wav', f'{P}/mix.wav', '-18'], check=True); print('fin30 B -> mix.wav')

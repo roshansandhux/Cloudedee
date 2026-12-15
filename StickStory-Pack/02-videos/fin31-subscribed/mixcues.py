@@ -64,4 +64,4 @@ a(W('f55', 'Subscribe for'), 'pop', -14); a(W('f55', 'free though'), 'kaching', 
 c.sort(key=lambda x: x['t'])
 json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(f'{D}/fin31_cues.json', 'w'), indent=0)
 subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{D}/fin31_cues.json', f'{P}/vo.wav', f'{E}/public/sfx', '/tmp/fin31_pre.wav'], check=True)
-subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin31_pre.wav', M + 'film_bubble.wav', f'{P}/mix.wav', '-12'], check=True); print('fin31 B -> mix.wav')
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin31_pre.wav', M + 'film_bubble.wav', f'{P}/mix.wav', '-18'], check=True); print('fin31 B -> mix.wav')
