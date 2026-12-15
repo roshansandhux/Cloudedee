@@ -172,5 +172,49 @@
     "voiceFx": "shadowDemon2",
     "bubble": "shadow",
     "note": "Finn Sticks antagonist – corrupted Finn. Signature sfx: shadowSig. fs01 used voiceFx \"shadow\"; from fs02 the owner asked for horror voices → \"shadowDemon\"; owner then picked sample B → \"shadowDemon2\" (fs02 re-render on)."
+  },
+  "boss": {
+    "name": "The Boss (fs04)",
+    "voice": "Kokoro bm_george (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "bm_george",
+      "speed": 0.9
+    },
+    "note": "Finn Sticks side character – big dark-green ledger book with a tie."
+  },
+  "hr": {
+    "name": "HR (fs04)",
+    "voice": "Kokoro bf_emma (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "speed": 1.0
+    },
+    "note": "Finn Sticks side character – thin grey binder, polite and flat."
+  },
+  "nora": {
+    "name": "Nora (fs04)",
+    "voice": "Kokoro af_bella (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "af_bella",
+      "speed": 1.0
+    },
+    "note": "Finn Sticks side character – Finn's coworker, small pink notebook."
+  },
+  "manager": {
+    "name": "The Manager (fs04)",
+    "voice": "Kokoro am_eric (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "am_eric",
+      "speed": 0.95
+    },
+    "note": "Finn Sticks side character – kind teal book, Finn's new boss."
   }
 }

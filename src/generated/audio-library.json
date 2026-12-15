@@ -328,6 +328,18 @@
       "file": "sfx/bus.wav",
       "duration": 5
     },
+    "anvil": {
+      "file": "sfx/anvil.wav",
+      "duration": 3.04
+    },
+    "keyTurn": {
+      "file": "sfx/keyTurn.wav",
+      "duration": 2.92
+    },
+    "laundry": {
+      "file": "sfx/laundry.wav",
+      "duration": 6
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -545,6 +557,18 @@
     "steady": {
       "file": "music/steady.wav",
       "duration": 22.857
+    },
+    "cage": {
+      "file": "music/cage.wav",
+      "duration": 24
+    },
+    "forge": {
+      "file": "music/forge.wav",
+      "duration": 38.4
+    },
+    "finale": {
+      "file": "music/finale.wav",
+      "duration": 25.263
     }
   }
 }

@@ -370,6 +370,8 @@ export type ShadowProps = {
   eyesOnly?: boolean;
   /** HYPE look (fs03): gold sunglasses over the eyes, 0..1 */
   shades?: number;
+  /** STAY look (fs04): office lanyard + ID badge with this text */
+  badge?: string;
 };
 
 export const Shadow: React.FC<ShadowProps> = (p) => {
@@ -498,6 +500,15 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
         strokeWidth={3}
         strokeLinejoin="round"
       />
+      {p.badge && (
+        <g>
+          <path d="M -60 -262 L -6 -170 M 60 -262 L 6 -170" stroke="#c9a33a" strokeWidth={7} strokeLinecap="round" />
+          <rect x={-46} y={-176} width={92} height={112} rx={8} fill="#f1ece0" stroke="#ff2b2b" strokeWidth={4} />
+          <rect x={-46} y={-176} width={92} height={26} rx={6} fill="#d1001c" />
+          <circle cx={0} cy={-124} r={20} fill="#0e080b" />
+          <text x={0} y={-80} textAnchor="middle" fontFamily="Bebas Neue, Impact, sans-serif" fontSize={30} fill="#16111a">{p.badge}</text>
+        </g>
+      )}
       <Arm side={-1} spec={arms[0]} color="#0e080b" glove="#0e080b" claw />
       <Arm side={1} spec={arms[1]} color="#0e080b" glove="#0e080b" claw />
     </g>

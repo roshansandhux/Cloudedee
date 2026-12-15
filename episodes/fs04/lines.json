@@ -1,0 +1,299 @@
+[
+  {
+    "id": "n01",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[quiet, slow] If you lost your job today… how long could you last?",
+    "chars": 66,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] Finn knew his answer.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "b01",
+    "who": "boss",
+    "voice": "Kokoro bm_george (free, local)",
+    "voice_id": "",
+    "text": "[cold, bored] Weekend shift again, Finn. Unless you'd rather not have a job.",
+    "chars": 76,
+    "hasAudio": false
+  },
+  {
+    "id": "f01",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, defeated] …Yes, sir.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "s01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, kind] Good. Where else would you go?",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "o01",
+    "who": "nora",
+    "voice": "Kokoro af_bella (free, local)",
+    "voice_id": "",
+    "text": "[whispering] They're cutting jobs this year. Did you hear?",
+    "chars": 58,
+    "hasAudio": false
+  },
+  {
+    "id": "f02",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[worried, quiet] How long could you last… without this?",
+    "chars": 55,
+    "hasAudio": false
+  },
+  {
+    "id": "o02",
+    "who": "nora",
+    "voice": "Kokoro af_bella (free, local)",
+    "voice_id": "",
+    "text": "[nervous laugh] Me? Two weeks. Maybe.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "s02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[amused] Three months, Finn. Then you come crawling back.",
+    "chars": 57,
+    "hasAudio": false
+  },
+  {
+    "id": "f03",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow, thinking] Three months… of freedom.",
+    "chars": 42,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, slow] Freedom isn't a number of dollars.",
+    "chars": 47,
+    "hasAudio": false
+  },
+  {
+    "id": "n04",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, slow] It's a number of months.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[low] He cut what he didn’t need. Every month got cheaper.",
+    "chars": 58,
+    "hasAudio": false
+  },
+  {
+    "id": "s03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[mocking] People like you don't get to leave.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "f04",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[determined, breathless] Watch me.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "h01",
+    "who": "hr",
+    "voice": "Kokoro bf_emma (free, local)",
+    "voice_id": "",
+    "text": "[flat, polite] Finn, we're restructuring. Your position is gone. Effective today.",
+    "chars": 81,
+    "hasAudio": false
+  },
+  {
+    "id": "s04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[delighted, huge] Now, Finn. Now you see what you are without me.",
+    "chars": 65,
+    "hasAudio": false
+  },
+  {
+    "id": "f05",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm, quiet] Okay.",
+    "chars": 19,
+    "hasAudio": false
+  },
+  {
+    "id": "h02",
+    "who": "hr",
+    "voice": "Kokoro bf_emma (free, local)",
+    "voice_id": "",
+    "text": "[surprised] …Okay?",
+    "chars": 18,
+    "hasAudio": false
+  },
+  {
+    "id": "f06",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm, warm] I'll be fine. I have ten months.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "n06",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] The email everyone fears… had finally come.",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "n07",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, warm] And for the first time, it wasn't an ending. It was a door.",
+    "chars": 72,
+    "hasAudio": false
+  },
+  {
+    "id": "s05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[pleading, smaller] You'll be back. Everyone needs a cage.",
+    "chars": 58,
+    "hasAudio": false
+  },
+  {
+    "id": "f07",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[polite, firm] Weekends unpaid? No, thank you.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "m01",
+    "who": "manager",
+    "voice": "Kokoro am_eric (free, local)",
+    "voice_id": "",
+    "text": "[warm] We liked you, Finn. When can you start?",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "f08",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[happy, surprised] Monday.",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm] He never got rich.",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[warm, slow] He got something better. He got to choose.",
+    "chars": 55,
+    "hasAudio": false
+  },
+  {
+    "id": "s06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[small, tired] I'm still here, Finn.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "f09",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[gentle] I know. You're my shadow.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "f10",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[smiling] You follow me now.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow] Freedom isn't having everything.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "fsNarrator",
+    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "voice_id": "",
+    "text": "[slow, warm] It's being able to walk away.",
+    "chars": 42,
+    "hasAudio": false
+  }
+]

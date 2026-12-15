@@ -1041,6 +1041,77 @@ music.steady = () => {
   return sequence({bpm: 84, bars: 8}, ev, {reverb: 0.4});
 };
 
+// ---------- FINN STICKS #4 "FREEDOM." (the last chain) ----------
+/** Hammer on an anvil: bright metallic ring + thump. */
+sfx.anvil = () => {
+  const len = 1.6;
+  const x = buf(len);
+  [1, 2.76, 5.4, 8.9].forEach((m, i) => mix(x, env(osc(len, 620 * m), expDecay(3 + i * 2)), 0, 0.5 / (i + 1)));
+  mix(x, env(osc(0.3, (t) => 120 * Math.exp(-t * 15) + 50), expDecay(14)), 0, 0.8);
+  mix(x, highpass(env(noiseBuf(0.04), expDecay(120)), 2500), 0, 0.3);
+  return reverb(lowpass(x, 6000), 0.3, 1.2);
+};
+/** A big key turning in a lock, then a heavy latch releasing. */
+sfx.keyTurn = () => {
+  const x = buf(1.6);
+  for (let i = 0; i < 5; i++) mix(x, env(bandpass(noiseBuf(0.05), 2200 + i * 150, 6), expDecay(70)), 0.05 + i * 0.07, 0.6);
+  mix(x, env(osc(0.5, (t) => 160 * Math.exp(-t * 6) + 60), expDecay(8)), 0.55, 0.9);
+  mix(x, env(bandpass(noiseBuf(0.25), 900, 3), expDecay(14)), 0.55, 0.6);
+  return reverb(x, 0.35, 1.1);
+};
+/** Laundromat at night: washer drum hum and soft tumbling thumps. */
+sfx.laundry = () => {
+  const len = 6;
+  const x = lowpass(noiseBuf(len), 220);
+  mix(x, osc(len, (t) => 48 + 2 * Math.sin(TAU * 0.25 * t), 'tri'), 0, 0.12);
+  for (let t = 0.3; t < len; t += 0.85) mix(x, env(osc(0.2, 70), expDecay(18)), t, 0.25);
+  return env(x, (t) => 0.85 + 0.15 * Math.sin(TAU * 0.4 * t));
+};
+
+// Cage: office muzak gone wrong – a numb, ticking minor loop with a low drone (the comfortable trap).
+music.cage = () => {
+  const ev = [];
+  const prog = [[48, 55, 58, 63], [44, 51, 55, 60], [46, 53, 56, 62], [43, 50, 55, 59]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ch.forEach((n) => ev.push([bar * 4, (b) => env(lowpass(osc(b * 4, midi(n), 'saw'), 900), adsr(0.6, 0.4, 0.6, 1)), 0.035]));
+    for (let s = 0; s < 4; s++) ev.push([bar * 4 + s, tick, 0.14]);
+    ev.push([bar * 4 + 2, () => glock(ch[3] + 12), 0.08]);
+    ev.push([bar * 4, () => env(osc(2, midi(ch[0] - 24)), adsr(0.2, 0.5, 0.5, 1)), 0.25]);
+  }
+  return sequence({bpm: 80, bars: 8}, ev, {reverb: 0.35});
+};
+// Forge: anvil-driven build – each bar heavier (forging the freedom key).
+music.forge = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[45, 52, 57, 60], [41, 48, 53, 57], [48, 55, 60, 64], [43, 50, 55, 62]];
+  for (let bar = 0; bar < 16; bar++) {
+    const ch = prog[bar % 4];
+    const lift = bar / 15;
+    [0, 1.5, 2, 3].forEach((b) => ev.push([bar * 4 + b, k.kick, 0.45 + lift * 0.15]));
+    ev.push([bar * 4 + 1, () => env(mix(osc(0.6, 1240), osc(0.6, 3420), 0, 0.4), expDecay(9)), 0.06 + lift * 0.05]);
+    ev.push([bar * 4 + 3, k.snare, 0.2 + lift * 0.15]);
+    ch.forEach((n) => ev.push([bar * 4, (b) => cello(n, b * 4, 5), 0.05 + lift * 0.06]));
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(lowpass(osc(0.3, midi(ch[0] - 12), 'saw'), 500 + lift * 900), expDecay(8)), 0.2]);
+    if (bar >= 8) for (let s = 0; s < 4; s++) ev.push([bar * 4 + s, () => piano(ch[(s % 3) + 1] + 12, 1, 1), 0.1]);
+  }
+  return sequence({bpm: 100, bars: 16}, ev, {reverb: 0.3});
+};
+// Finale: warm, open major – piano + strings + soft bells (freedom, sunrise).
+music.finale = () => {
+  const ev = [];
+  const prog = [[48, 55, 60, 64], [43, 50, 55, 59], [45, 52, 57, 60], [41, 48, 53, 57]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4, 0.7), 0.3]);
+    [0, 1, 2, 3].forEach((b) => ev.push([bar * 4 + b, () => piano(ch[(b % 3) + 1] + 12, 2, 0.6), 0.1]));
+    ch.forEach((n) => ev.push([bar * 4, (b) => cello(n + 12, b * 4, 4), 0.045]));
+    if (bar % 2) ev.push([bar * 4 + 2, () => glock(ch[2] + 24), 0.06]);
+  }
+  return sequence({bpm: 76, bars: 8}, ev, {reverb: 0.45});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {
