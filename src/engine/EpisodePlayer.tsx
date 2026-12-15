@@ -64,7 +64,16 @@ export const AudioTracks: React.FC<{schedule: Schedule}> = ({schedule}) => {
         ))}
       {schedule.sfx.map((x, i) => (
         <Sequence key={`s${i}`} from={x.start} name={`sfx:${x.name}`} layout="none" durationInFrames={Math.ceil(audioLibrary.sfx[x.name].duration * FPS) + 2}>
-          <Html5Audio src={staticFile(audioLibrary.sfx[x.name].file)} volume={x.vol} />
+          <Html5Audio
+            src={staticFile(audioLibrary.sfx[x.name].file)}
+            volume={(f) => {
+              // longer sounds (wind, waves, whispers, drones) dip under speech too, so voices stay on top;
+              // short hits/stingers keep their punch
+              if (audioLibrary.sfx[x.name].duration < 1.2) return x.vol;
+              const d = duck[Math.max(0, Math.min(duck.length - 1, Math.floor(x.start + f)))] ?? 1;
+              return x.vol * (0.45 + 0.55 * ((d - 0.38) / 0.62));
+            }}
+          />
         </Sequence>
       ))}
     </>
