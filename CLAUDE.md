@@ -221,6 +221,20 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   curtain window, street (day 7), hill (sunrise/storm/day).
 - New audio: music hype grind dayOne; sfx rocketLaunch crowdCheer crack fall pings bus.
 
+### fs04 – "FREEDOM." – The Last Chain (≈ 2:45)
+- Shadow = STAY (office lanyard badge "STAY", `badge` prop); gold chain "PAYCHECK" on Finn's wrist. Everyone at GREYSTONE CORP
+  works inside golden birdcages. Hook: 9:59 AM, calendar invite "10:00 · Meeting with HR" – "If you lost your job today… how long could you last?"
+- Ten months earlier: Boss (dark-green ledger book, red tie, voice bm_george) – "Weekend shift again, Finn." Coworker **Nora**
+  (pink notebook, af_bella): "Two weeks. Maybe." Laundromat napkin maths: costs $2,000/month, $6,000 ÷ $2,000 = 3 MONTHS;
+  "FREEDOM = MONTHS I CAN SAY NO". Dream forge: each hammer strike = progress; smaller flat + cooking → $1,500/month;
+  gauge 3 → 10 months ($15,000). Twist: HR (grey binder, bf_emma) lays him off – Shadow grows huge – Finn: "Okay… I have ten months."
+  Chain falls, cage door opens. Walks out; Month 1 applications, Month 2 declines "Weekends unpaid", Month 3 kind
+  **Manager** (teal book, am_eric) hires him. Writes **FINN'S BOOK** (chapters DEBT / PANIC / CRYPTO / FREEDOM) – callback to fs01.
+  Hill at sunrise: tree with fruit, key hanging on a branch, jar "FREEDOM $15,000"; Shadow is just Finn's ground shadow:
+  "You follow me now." End: "FREEDOM IS MEASURED IN MONTHS." + "How many months could YOU last?"
+- Locations used: cage office, HR glass room, laundromat (night), dream forge, small flat, street + office tower, kind office, dusk desk, hill.
+- New audio: music cage forge finale; sfx anvil keyTurn laundry. New cast: boss hr nora manager (Kokoro).
+
 ## 7. Environment notes
 
 - In the cloud container Remotion can't download its own browser; `scripts/lib/browser.mjs` uses the pre-installed
