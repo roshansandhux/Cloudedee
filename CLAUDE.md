@@ -175,6 +175,9 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   Corridor of stolen futures (home, travel, "FINN'S BOOKS", retirement) → older Finn still paying at 65. Declines a $15,000 offer,
   writes a plan, $600/month → paid off in ~21 months, scarf turns red again. Twist: $25,000 pre-approval, red eyes in the phone's
   reflection – "Miss me?" – Finn dismisses it. End: "DON'T SELL YOUR TOMORROW FOR TODAY."
+- **Short `fs01-short1`** (≈ 1:56, 9:16): RemixShort (`src/engine/RemixShort.tsx`, edit list `src/remix/fs01s.ts`) = DEBT pictures +
+  NEW second-person narration ("If you have a credit card…", voices `fs01s`, lines in `episodes/fs01s/lines.json`) + kept Finn/Shadow lines.
+  Use this for every Finn Sticks Short: hook + 'you/your' in every narration line, end card + Full-episode button in the last 7 s.
 - Locations used: bedroom (night storm / morning / prison / dawn), electronics store, boutique, restaurant, furniture showroom,
   beach, midnight desk, under-the-bed void, corridor of windows, street. Side characters: coloured-book passers-by.
 

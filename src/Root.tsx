@@ -10,6 +10,8 @@ import {SHORTS} from './shorts';
 import {CAST} from './cast';
 import {Test3D, test3dDuration} from './three/Test3D';
 import {FinnSheet} from './finnsticks/ModelSheet';
+import {RemixShort, buildRemix} from './engine/RemixShort';
+import {REMIXES} from './remix';
 
 const ShortComp: React.FC<{episodeId: string; from: number; hook?: string}> = ({episodeId, from, hook}) => (
   <ClipPlayer episodeId={episodeId} from={from}>
@@ -36,6 +38,9 @@ export const Root: React.FC = () => (
         width={1080}
         height={1920}
       />
+    ))}
+    {REMIXES.map((r) => (
+      <Composition key={r.id} id={r.id} component={RemixShort} defaultProps={{def: r}} durationInFrames={buildRemix(r).duration} fps={FPS} width={1080} height={1920} />
     ))}
     <Composition id="Test3D" component={Test3D} durationInFrames={test3dDuration()} fps={FPS} width={1920} height={1080} />
     <Still id="FinnSheet" component={FinnSheet} width={1920} height={1080} />
