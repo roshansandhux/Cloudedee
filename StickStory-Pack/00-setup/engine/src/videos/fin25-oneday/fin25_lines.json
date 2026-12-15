@@ -1,0 +1,754 @@
+{
+"duration": 619.35,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.4,
+"t2": 6.002,
+"text": "Thirty-seven out of every hundred adults in America couldn't pay a four hundred dollar surprise with cash."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 6.602,
+"t2": 11.621,
+"text": "Not a vacation. Not a new phone. A surprise. A flat tire. A tooth. A broken fridge."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 12.221,
+"t2": 19.303,
+"text": "This is one of them. He has a job. He has a car. He has a nice life. And he has exactly zero dollars between him and a bad day."
+},
+{
+"id": "m01",
+"who": "murph",
+"t": 19.903,
+"t2": 22.259,
+"text": "Sunny today. For now."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 22.859,
+"t2": 28.336,
+"text": "And that little cloud? It's been waiting for him for years. Because sooner or later, it always gets its one day."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 28.936,
+"t2": 34.407,
+"text": "So what happens when it finally comes? And how do you stop one day from wrecking a whole year? Let's find out."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 38.007,
+"t2": 44.999,
+"text": "Hi, I'm Finn. I'm fourteen, I make videos about money, and this is not financial advice. It's a story about a storm."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 45.599,
+"t2": 51.21,
+"text": "And about the cloud that follows almost everybody. We call him Murph. As in, whatever can go wrong, will."
+},
+{
+"id": "f08",
+"who": "finn",
+"t": 54.61,
+"t2": 59.827,
+"text": "Meet our guy. Every other Friday, payday. The money lands, and for about one hour, he feels rich."
+},
+{
+"id": "f09",
+"who": "finn",
+"t": 60.427,
+"t2": 68.593,
+"text": "Then the money starts leaving. Rent. Phone. The car payment. Streaming. Takeout. Takeout again. A game that was on sale, so technically he saved money."
+},
+{
+"id": "f09b",
+"who": "finn",
+"t": 69.193,
+"t2": 75.776,
+"text": "Oh, and a gym membership he used twice in March. And a music app he forgot he even had. They all get a little bite of payday."
+},
+{
+"id": "f10",
+"who": "finn",
+"t": 76.376,
+"t2": 81.302,
+"text": "By Thursday, the account says forty-three dollars. By the next payday, it says nothing at all."
+},
+{
+"id": "y01",
+"who": "you",
+"t": 81.902,
+"t2": 84.363,
+"text": "It's fine. I always make it to the next paycheck."
+},
+{
+"id": "f11",
+"who": "finn",
+"t": 84.963,
+"t2": 91.492,
+"text": "And he's right. He always does. That's the trick. Living paycheck to paycheck feels totally fine. Right up until the day it doesn't."
+},
+{
+"id": "f12",
+"who": "finn",
+"t": 92.092,
+"t2": 98.778,
+"text": "Because his plan only works if nothing ever goes wrong. Not once. Not ever. And in real life, things go wrong all the time."
+},
+{
+"id": "f12b",
+"who": "finn",
+"t": 99.378,
+"t2": 105.326,
+"text": "Think of it like walking a tightrope with no net. You can walk it every single day. But you only have to slip once."
+},
+{
+"id": "m02",
+"who": "murph",
+"t": 105.926,
+"t2": 107.147,
+"text": "Tick tock."
+},
+{
+"id": "f13",
+"who": "finn",
+"t": 110.547,
+"t2": 116.707,
+"text": "So, why doesn't he save? It's not because he's lazy. It's because saving for a problem that hasn't happened yet feels silly."
+},
+{
+"id": "y02",
+"who": "you",
+"t": 117.307,
+"t2": 119.188,
+"text": "Nothing bad ever happens to me."
+},
+{
+"id": "m03",
+"who": "murph",
+"t": 119.788,
+"t2": 121.685,
+"text": "Famous last words."
+},
+{
+"id": "f14",
+"who": "finn",
+"t": 122.285,
+"t2": 128.306,
+"text": "Our brains are great at worrying about tigers. They're terrible at worrying about a car that might break in six months."
+},
+{
+"id": "f15",
+"who": "finn",
+"t": 128.906,
+"t2": 136.765,
+"text": "And he's not alone. Only about half of Americans say they could cover a one thousand dollar emergency. A third say they'd go into debt to pay it."
+},
+{
+"id": "f16",
+"who": "finn",
+"t": 137.365,
+"t2": 142.742,
+"text": "So when the sun is shining, nobody buys an umbrella. And that's exactly what Murph is counting on."
+},
+{
+"id": "f16b",
+"who": "finn",
+"t": 143.342,
+"t2": 150.843,
+"text": "And Murph never sends a warning. He doesn't book an appointment. He just shows up, usually on the worst possible day, usually right before payday."
+},
+{
+"id": "f17",
+"who": "finn",
+"t": 154.243,
+"t2": 160.388,
+"text": "Then came one day. A normal Tuesday. Alarm. Coffee. Keys. He's driving to work, singing in the car, and then..."
+},
+{
+"id": "f18",
+"who": "finn",
+"t": 160.988,
+"t2": 164.472,
+"text": "Clunk. Smoke. A noise that cars only make when they want money."
+},
+{
+"id": "m04",
+"who": "murph",
+"t": 165.072,
+"t2": 166.593,
+"text": "Hello again."
+},
+{
+"id": "f19",
+"who": "finn",
+"t": 167.193,
+"t2": 173.005,
+"text": "The mechanic wipes his hands, looks at the engine for a very long time, and says the scariest number in the world."
+},
+{
+"id": "f20",
+"who": "finn",
+"t": 173.605,
+"t2": 178.163,
+"text": "Twelve hundred dollars. He checks his bank app. Forty-three dollars and twelve cents."
+},
+{
+"id": "y03",
+"who": "you",
+"t": 178.763,
+"t2": 180.774,
+"text": "Twelve hundred? I can't. I don't have it."
+},
+{
+"id": "m05",
+"who": "murph",
+"t": 181.374,
+"t2": 184.2,
+"text": "Just swipe it. Worry later."
+},
+{
+"id": "f21",
+"who": "finn",
+"t": 184.8,
+"t2": 190.568,
+"text": "So he does what most people do. He puts it on the credit card. Problem solved, right? Wrong. Problem moved."
+},
+{
+"id": "f22",
+"who": "finn",
+"t": 193.968,
+"t2": 198.729,
+"text": "Here's the thing about one bad day. It's never just one thing. It's a row of dominoes."
+},
+{
+"id": "f23",
+"who": "finn",
+"t": 199.329,
+"t2": 205.386,
+"text": "No car, so he's late to work. Late twice, and he loses a shift. Lose a shift, and the next paycheck is smaller."
+},
+{
+"id": "f24",
+"who": "finn",
+"t": 205.986,
+"t2": 212.735,
+"text": "Smaller paycheck, so the rent is late. Late rent means a late fee. His account dips below zero, and that's another fee."
+},
+{
+"id": "f24b",
+"who": "finn",
+"t": 213.335,
+"t2": 219.676,
+"text": "Then his phone bill bounces, so his phone gets cut off. Now he can't even call the mechanic to ask if the car is ready."
+},
+{
+"id": "f24c",
+"who": "finn",
+"t": 220.276,
+"t2": 226.092,
+"text": "He asks a friend for money. It's awkward. They're both staring at the floor. Nobody enjoys this conversation."
+},
+{
+"id": "y04",
+"who": "you",
+"t": 226.692,
+"t2": 228.695,
+"text": "How is being broke this expensive?"
+},
+{
+"id": "f25",
+"who": "finn",
+"t": 229.295,
+"t2": 235.938,
+"text": "Great question. Being broke is expensive. When you have no cushion, every problem comes with a little extra charge on top."
+},
+{
+"id": "f26",
+"who": "finn",
+"t": 236.538,
+"t2": 241.143,
+"text": "One bad day became a bad month. And Murph? Murph is having the best month of his life."
+},
+{
+"id": "m06",
+"who": "murph",
+"t": 241.743,
+"t2": 244.419,
+"text": "Rain, rain, don't go away."
+},
+{
+"id": "f27",
+"who": "finn",
+"t": 247.819,
+"t2": 253.246,
+"text": "And now a friendly sign appears. It says cash now. No credit check. Easy. And the cloud loves it."
+},
+{
+"id": "m07",
+"who": "murph",
+"t": 253.846,
+"t2": 259.853,
+"text": "Need cash fast? Only fifteen dollars for every hundred."
+},
+{
+"id": "f28",
+"who": "finn",
+"t": 260.453,
+"t2": 266.124,
+"text": "Fifteen dollars for every hundred. That sounds small. But that's for two weeks. Do the math for a whole year."
+},
+{
+"id": "f29",
+"who": "finn",
+"t": 266.724,
+"t2": 272.768,
+"text": "Fifteen dollars, every two weeks, twenty-six times a year. That's almost four hundred percent interest. Four hundred."
+},
+{
+"id": "f30",
+"who": "finn",
+"t": 273.368,
+"t2": 279.783,
+"text": "And most people can't pay it back in two weeks, because if they had the money, they wouldn't need the loan. So they roll it over. And over."
+},
+{
+"id": "f30b",
+"who": "finn",
+"t": 280.383,
+"t2": 283.85,
+"text": "That's not a shortcut. That's a trapdoor with a nice sign on it."
+},
+{
+"id": "y05",
+"who": "you",
+"t": 284.45,
+"t2": 286.734,
+"text": "No. Not that. I'll figure something else out."
+},
+{
+"id": "f31",
+"who": "finn",
+"t": 290.134,
+"t2": 295.491,
+"text": "Good call. But let's look at the card he already used. Twelve hundred dollars at about twenty-two percent."
+},
+{
+"id": "f32",
+"who": "finn",
+"t": 296.091,
+"t2": 301.291,
+"text": "If he only pays the minimum, it takes him about seven and a half years to pay off one car repair."
+},
+{
+"id": "f33",
+"who": "finn",
+"t": 301.891,
+"t2": 307.516,
+"text": "And he pays about two thousand three hundred and sixty dollars in total. Almost double. For one Tuesday."
+},
+{
+"id": "f34",
+"who": "finn",
+"t": 308.116,
+"t2": 314.452,
+"text": "If he pays one hundred a month instead, it's gone in fourteen months. Better. But still, the storm took a year of his life."
+},
+{
+"id": "f34b",
+"who": "finn",
+"t": 315.052,
+"t2": 323.884,
+"text": "Now imagine the same Tuesday with thirteen hundred dollars in a jar. He pays twelve hundred. Interest: zero. Fees: zero. Years of his life: zero."
+},
+{
+"id": "f35",
+"who": "finn",
+"t": 324.484,
+"t2": 329.923,
+"text": "And here's the part that hurts. It wasn't the car that broke him. Cars break. Everybody's car breaks."
+},
+{
+"id": "f36",
+"who": "finn",
+"t": 330.523,
+"t2": 333.092,
+"text": "It was having nothing between him and the storm."
+},
+{
+"id": "m08",
+"who": "murph",
+"t": 333.692,
+"t2": 335.311,
+"text": "Nothing at all."
+},
+{
+"id": "f37",
+"who": "finn",
+"t": 338.711,
+"t2": 343.694,
+"text": "So that Sunday, soaked and grumpy, he goes to see the smartest person he knows. His Gran."
+},
+{
+"id": "g01",
+"who": "gran",
+"t": 344.294,
+"t2": 348.001,
+"text": "You look like a wet sock, sweetheart. Sit down. Have some soup."
+},
+{
+"id": "y06",
+"who": "you",
+"t": 348.601,
+"t2": 352.569,
+"text": "Gran, how come bad stuff never wrecks you? Your car broke last year too."
+},
+{
+"id": "g02",
+"who": "gran",
+"t": 353.169,
+"t2": 357.464,
+"text": "Because storms always come, sweetheart. You buy the umbrella when it's sunny."
+},
+{
+"id": "f38",
+"who": "finn",
+"t": 358.064,
+"t2": 362.9,
+"text": "And she points at an old jar on the shelf. On the jar, in her handwriting: rainy day."
+},
+{
+"id": "g03",
+"who": "gran",
+"t": 363.5,
+"t2": 368.796,
+"text": "Every week since nineteen seventy-four. A little bit. Never touched it unless it rained."
+},
+{
+"id": "g03b",
+"who": "gran",
+"t": 369.396,
+"t2": 375.662,
+"text": "In nineteen eighty-two my furnace died in January. Your grandpa panicked. I just walked to the jar."
+},
+{
+"id": "y06b",
+"who": "you",
+"t": 376.262,
+"t2": 377.701,
+"text": "You had a furnace fund?"
+},
+{
+"id": "g03c",
+"who": "gran",
+"t": 378.301,
+"t2": 382.251,
+"text": "I had an everything fund. Furnaces don't make appointments either."
+},
+{
+"id": "y07",
+"who": "you",
+"t": 382.851,
+"t2": 385.257,
+"text": "But I can't save. I barely make it to payday."
+},
+{
+"id": "g04",
+"who": "gran",
+"t": 385.857,
+"t2": 390.312,
+"text": "Then start smaller than you think. Tiny is fine. Zero is the problem."
+},
+{
+"id": "f39",
+"who": "finn",
+"t": 390.912,
+"t2": 395.001,
+"text": "And that, right there, is the whole secret. Not a big number. A small habit."
+},
+{
+"id": "f40",
+"who": "finn",
+"t": 398.401,
+"t2": 402.588,
+"text": "So here's how he builds his umbrella. Five moves. Anyone can copy them."
+},
+{
+"id": "f41",
+"who": "finn",
+"t": 403.188,
+"t2": 409.761,
+"text": "Move one: start tiny. Twenty-five dollars a week. That's about one takeout dinner. He picks one and swaps it for a jar."
+},
+{
+"id": "f42",
+"who": "finn",
+"t": 410.361,
+"t2": 416.578,
+"text": "Move two: make it automatic. The money moves on payday, before he sees it. You can't spend what never lands in your hand."
+},
+{
+"id": "f43",
+"who": "finn",
+"t": 417.178,
+"t2": 422.998,
+"text": "Move three: give it its own home. A separate savings account, with a boring name. Not for fun. Only for rain."
+},
+{
+"id": "f44",
+"who": "finn",
+"t": 423.598,
+"t2": 430.253,
+"text": "Move four: aim for a first goal of one thousand dollars. Then keep going, until he has three to six months of basic costs."
+},
+{
+"id": "f45",
+"who": "finn",
+"t": 430.853,
+"t2": 436.906,
+"text": "Move five: if he ever uses it, he refills it. An umbrella only works if you close it and keep it by the door."
+},
+{
+"id": "f45b",
+"who": "finn",
+"t": 437.506,
+"t2": 445.484,
+"text": "And where does he keep it? Not under the bed, and not in stocks. Stocks can drop right when you need them. It goes somewhere boring and safe, where he can reach it in a day."
+},
+{
+"id": "f45c",
+"who": "finn",
+"t": 448.884,
+"t2": 454.986,
+"text": "But careful. The umbrella only works if he uses it for rain. So let's play a quick game. Emergency, or not?"
+},
+{
+"id": "f45d",
+"who": "finn",
+"t": 455.586,
+"t2": 462.244,
+"text": "Concert tickets, front row? Not an emergency. Sneakers, fifty percent off? Not an emergency. Sales are not storms."
+},
+{
+"id": "m09b",
+"who": "murph",
+"t": 462.844,
+"t2": 464.853,
+"text": "But it's limited edition..."
+},
+{
+"id": "f45e",
+"who": "finn",
+"t": 465.453,
+"t2": 471.647,
+"text": "Broken tooth? Emergency. Car won't start? Emergency. Lost your job? Big emergency. That's what it's for."
+},
+{
+"id": "y08b",
+"who": "you",
+"t": 472.247,
+"t2": 475.296,
+"text": "So basically, if I'm excited, it's not an emergency."
+},
+{
+"id": "f45f",
+"who": "finn",
+"t": 475.896,
+"t2": 478.018,
+"text": "Honestly? That's a pretty good rule."
+},
+{
+"id": "y08",
+"who": "you",
+"t": 478.618,
+"t2": 481.573,
+"text": "Okay. Twenty-five a week. I can do twenty-five a week."
+},
+{
+"id": "m09",
+"who": "murph",
+"t": 482.173,
+"t2": 485.03,
+"text": "Twenty-five? Ha. I'll be back."
+},
+{
+"id": "f46",
+"who": "finn",
+"t": 488.43,
+"t2": 493.097,
+"text": "Week one. Twenty-five dollars. It feels like nothing. Honestly, it is almost nothing."
+},
+{
+"id": "f47",
+"who": "finn",
+"t": 493.697,
+"t2": 497.276,
+"text": "Week ten. Two hundred and fifty. He notices he doesn't even miss it."
+},
+{
+"id": "f48",
+"who": "finn",
+"t": 497.876,
+"t2": 504.54,
+"text": "Week twenty. Five hundred. A flat tire comes. He pays it from the jar, refills it, and nobody even knows it happened."
+},
+{
+"id": "f48b",
+"who": "finn",
+"t": 505.14,
+"t2": 510.753,
+"text": "Week thirty. He gets a small raise. Half goes to fun. Half goes to the jar. He calls it the Gran rule."
+},
+{
+"id": "f49",
+"who": "finn",
+"t": 511.353,
+"t2": 516.577,
+"text": "Week fifty-two. Thirteen hundred dollars. A whole year. And something weird happens. He sleeps better."
+},
+{
+"id": "y09",
+"who": "you",
+"t": 517.177,
+"t2": 518.885,
+"text": "I didn't know money could be quiet."
+},
+{
+"id": "f50",
+"who": "finn",
+"t": 519.485,
+"t2": 525.376,
+"text": "That's the part nobody tells you. An emergency fund doesn't just pay for emergencies. It pays for calm."
+},
+{
+"id": "f50b",
+"who": "finn",
+"t": 525.976,
+"t2": 531.859,
+"text": "And if he keeps it in a savings account that pays a little interest, the umbrella even grows a little by itself."
+},
+{
+"id": "f50c",
+"who": "finn",
+"t": 532.459,
+"t2": 538.077,
+"text": "Murph still floats by sometimes. But now he's small. Grumpy. Like a cloud that forgot why it came."
+},
+{
+"id": "f51",
+"who": "finn",
+"t": 541.477,
+"t2": 543.267,
+"text": "And then, of course... one day."
+},
+{
+"id": "f52",
+"who": "finn",
+"t": 543.867,
+"t2": 548.509,
+"text": "Same road. Same car. Same noise. Clunk. Smoke. Twelve hundred dollars."
+},
+{
+"id": "m10",
+"who": "murph",
+"t": 549.109,
+"t2": 550.376,
+"text": "Remember me?"
+},
+{
+"id": "y10",
+"who": "you",
+"t": 550.976,
+"t2": 552.587,
+"text": "Yeah. I was expecting you."
+},
+{
+"id": "f53",
+"who": "finn",
+"t": 553.187,
+"t2": 559.086,
+"text": "He opens the umbrella. Pays the mechanic. Takes the bus for two days. And goes home and refills the jar."
+},
+{
+"id": "f54",
+"who": "finn",
+"t": 559.686,
+"t2": 564.792,
+"text": "No card. No fees. No trapdoor. No seven and a half years. Just one annoying Tuesday."
+},
+{
+"id": "m11",
+"who": "murph",
+"t": 565.392,
+"t2": 566.936,
+"text": "That's no fun."
+},
+{
+"id": "f55",
+"who": "finn",
+"t": 567.536,
+"t2": 572.716,
+"text": "Same storm. Completely different day. The only thing that changed was what he did when it was sunny."
+},
+{
+"id": "f55b",
+"who": "finn",
+"t": 573.316,
+"t2": 579.981,
+"text": "And look at Murph. He's not even scary anymore. He's just a little cloud, raining on an umbrella, wondering why nobody is screaming."
+},
+{
+"id": "f56",
+"who": "finn",
+"t": 583.381,
+"t2": 590.037,
+"text": "So, here's the thing. Thirty-seven out of a hundred people can't handle a four hundred dollar surprise. You don't have to be one of them."
+},
+{
+"id": "f57",
+"who": "finn",
+"t": 590.637,
+"t2": 596.557,
+"text": "Start this week. Pick one number, any number. Five dollars. Ten. Twenty-five. And move it before you can spend it."
+},
+{
+"id": "f57b",
+"who": "finn",
+"t": 597.157,
+"t2": 603.343,
+"text": "Name the account rainy day. Set the transfer for payday. Then forget about it. Future you will be very, very grateful."
+},
+{
+"id": "f58",
+"who": "finn",
+"t": 603.943,
+"t2": 607.186,
+"text": "Because the storm isn't a maybe. It's not if. It's when."
+},
+{
+"id": "g05",
+"who": "gran",
+"t": 607.786,
+"t2": 610.732,
+"text": "And when it comes, you'll be standing there, dry, with soup."
+},
+{
+"id": "f59",
+"who": "finn",
+"t": 612.732,
+"t2": 617.548,
+"text": "Thanks for watching. If this helped, subscribe. And go buy yourself an umbrella. While it's sunny."
+}
+]
+}

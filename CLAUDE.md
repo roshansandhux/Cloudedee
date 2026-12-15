@@ -387,6 +387,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Facts: LendingTree ~1 in 3 adults / 6 in 10 Gen Z feel pressure; Bankrate 2023 ~half impulse-bought from social media; Fed G.19 Q3 2026 ≈ 22.4%; $9,600 minimum-pay ≈ 296 mo / ≈ $26,444; $400/mo ≈ 33 mo / ≈ $12,852; $300/mo at 8%: 10y $54,884, 20y $176,706, 40y $1,047,302 ($144k in).
 - Music: film_musicbox (new, tools/make_music_film2.py). Thumbnails: split "THEM. / YOU.", magenta "WORTH IT?" giant Feed, sunset "ENOUGH.".
 
+### fin25 – "ONE DAY. | The $400 Surprise That Breaks 37% of Americans (An Animated Short Film)" – two versions: A (3:00 short film) + B (10:19, Finn narrates)
+- Same film style as fin23/fin24 (bean hero, Patrick Hand, one-word chapter cards). Built in StickStory-Pack/00-setup/engine/src/videos/fin25-oneday (FilmA.tsx = A, VideoB.tsx/scenesB.tsx/kitB.tsx = B); audio in StickStory-Pack/02-videos/fin25-oneday.
+- New villain **Murph** (kit `Murph`: smug grey storm cloud, rains bills, lightning bolt, shrinks and drifts off when the umbrella opens; Kokoro bm_george pitched down + tremolo + af_nicole whisper layer, long echo). New **Gran** (bean look 'old' + bun + round glasses, af_heart): jar on the kitchen shelf since 1982 (the furnace died), "buy the umbrella while it's sunny", "tiny is fine, zero is the problem". Green umbrella (kit `Umbrella`) = emergency fund; jar `Jar` "RAINY DAY".
+- Story: payday → $0 left → sunny street → Tuesday car "clunk" ($1,200, $43.12 in checking, card) → dominoes (late, lost shift, rent late, fees, overdraft, phone off, borrow from friend) → CASH NOW payday sign (≈ 390%) → minimum-payment maths → Gran → 5 moves ($25/wk, automatic, own account, $1,000 → 3–6 months, refill) → "emergency or not?" quiz → week 1–52 jar ($1,300) → storm again, umbrella opens, PAID → "Be ready."
+- Facts: Fed SHED May 2026 63% cover $400 with cash (37% not, ≈ 12% couldn't at all); Bankrate Jan 2026 47% can cover $1,000, ≈ 1 in 3 would borrow; CFPB payday $15/$100 per 2 weeks ≈ 390% APR; $1,200 at 22.4% min pay ≈ 89 months / ≈ $2,364, $100/mo → 14 months / ≈ $1,371; $25/wk = $1,300/yr.
+- New music film_rain (tools/make_music_film3.py), new SFX tools/make_sfx_storm.py (thunder, clunk, coin, umbrella, domino, cardswipe). Thumbnails: dark storm "ONE DAY.", notebook "$400? / 37% CAN'T.", diagonal sunny/storm split "BE READY.".
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.

@@ -1,0 +1,47 @@
+# fin25 version B (Finn narrates, ~10 min): storm SFX + film_rain bed at -12 dB (owner rule).
+import json, subprocess
+E = '/home/user/Cloudedee/StickStory-Pack/00-setup/engine'; TOOLS = '/home/user/Cloudedee/StickStory-Pack/00-setup/tools'; M = '/home/user/Cloudedee/StickStory-Pack/01-assets/music/'
+D = f'{E}/src/videos/fin25-oneday'; P = f'{E}/public/fin25-oneday'
+J = json.load(open(f'{D}/fin25_lines.json')); I = {l['id']: l for l in J['lines']}
+T = lambda k, fr=0: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * fr, 3)
+T2 = lambda k: I[k]['t2']
+W = lambda k, w: round(I[k]['t'] + (I[k]['t2'] - I[k]['t']) * max(0, I[k]['text'].lower().find(w.lower())) / len(I[k]['text']), 3)
+c = [{'t': 0.0, 'name': 'roomtone', 'gain': -40, 'loop': True}]
+def a(t, n, g): c.append({'t': round(t, 3), 'name': n, 'gain': g})
+for k in ['f06', 'f08', 'f13', 'f17', 'f22', 'f27', 'f31', 'f37', 'f40', 'f45c', 'f46', 'f51', 'f56']: a(T(k) - 2.2, 'boom', -20)
+murph = [l['id'] for l in J['lines'] if l['who'] == 'murph']
+for k in murph: a(T(k) - 0.15, 'shadowin', -22)
+a(0.2, 'whoosh', -20); a(W('f01', 'four hundred'), 'thud', -15)
+for w in ['tire', 'tooth', 'fridge']: a(W('f02', w), 'pop', -17)
+a(T('f04', 0.6), 'thunder', -14)
+a(T('f08', 0.2), 'coin', -14); a(T('f08', 0.4), 'coin', -16)
+for i in range(9): a(W('f09', 'rent') + i * (T2('f09b') - W('f09', 'rent')) / 9, 'coin', -20)
+a(W('f10', 'nothing'), 'womp', -18); a(T('f12b'), 'drone', -22); a(T('m02'), 'tick', -18)
+a(W('f15', 'half'), 'pop', -16); a(W('f15', 'third'), 'thud', -15); a(T('f16b'), 'whoosh', -18)
+a(W('f18', 'clunk'), 'clunk', -10); a(T('m04') - 0.6, 'thunder', -12); a(T('m04') - 0.6, 'rain', -20)
+a(W('f20', 'twelve'), 'thud', -14); a(W('f20', 'checks'), 'error', -17); a(W('f21', 'credit'), 'cardswipe', -14)
+for k, w in [('f23', 'late'), ('f23', 'loses'), ('f23', 'smaller'), ('f24', 'rent is late'), ('f24', 'late fee'), ('f24', 'another fee'), ('f24b', 'cut off'), ('f24c', 'friend')]: a(W(k, w) + 0.25, 'domino', -14)
+a(T('f26', 0.5), 'thunder', -14); a(W('f25', 'being broke'), 'thud', -15)
+a(T('f27'), 'rain', -22); a(T('f28', 0.05), 'pop', -16); a(W('f29', 'twenty-six'), 'blip', -17); a(W('f29', 'almost four'), 'thud', -13)
+a(W('f30', 'roll'), 'whip', -18); a(W('f30b', 'trapdoor'), 'crack', -16)
+a(T('f32'), 'tick', -20); a(W('f32', 'seven'), 'thud', -14); a(W('f33', 'two thousand'), 'error', -16); a(W('f34', 'hundred a month'), 'pop', -16)
+for w in ['Interest', 'Fees', 'Years']: a(W('f34b', w), 'sparkle', -20)
+a(T('f35'), 'rain', -18); a(T('f36', 0.2), 'thunder', -12); a(T('f36'), 'heartbeat', -16)
+a(W('g02', 'umbrella'), 'umbrella', -12); a(T('g03b'), 'whoosh', -20); a(T('g03c'), 'whoosh', -20); a(W('g04', 'tiny'), 'sparkle', -20)
+for k in ['f41', 'f42', 'f43', 'f44', 'f45']: a(T(k), 'pop', -15)
+a(W('f41', 'swaps'), 'coin', -15); a(W('f45b', 'boring'), 'click', -14)
+a(T('f45c', 0.5), 'powerup', -18)
+for k, w in [('f45d', 'Concert'), ('f45d', 'Sneakers')]: a(W(k, w) + 0.7, 'error', -17)
+for k, w in [('f45e', 'tooth'), ('f45e', 'Car'), ('f45e', 'job')]: a(W(k, w) + 0.7, 'blip', -16)
+for i in range(24): a(T('f46') + i * ((T('f49') - T('f46')) / 24) + 0.45, 'coin', -22)
+a(T('f48'), 'rain', -22); a(T('f49'), 'tick', -22); a(T('f50b'), 'sparkle', -18)
+a(W('f52', 'clunk'), 'clunk', -10); a(T('m10') - 0.5, 'thunder', -12); a(T('m10') - 0.5, 'rain', -20)
+a(W('f53', 'opens'), 'umbrella', -10); a(W('f53', 'pays') + 0.8, 'slap', -12); a(W('f53', 'refills'), 'coin', -15)
+a(T('f55'), 'whoosh', -18); a(T('f56', 0.05), 'powerup', -20)
+for i in range(3): a(T('f57', 0.35 + i * 0.12), 'pop', -17)
+a(T('f57b'), 'click', -14); a(T('f58', 0.5), 'thunder', -14); a(W('g05', 'tea') if 'tea' in I['g05']['text'].lower() else T('g05'), 'sparkle', -20)
+a(T('f59', 0.5), 'pop', -14)
+c.sort(key=lambda x: x['t'])
+json.dump({'duration': J['duration'], 'cues': c, 'ticks': []}, open(f'{D}/fin25_cues.json', 'w'), indent=0)
+subprocess.run(['python3', f'{TOOLS}/mix_stick.py', f'{D}/fin25_cues.json', f'{P}/vo.wav', f'{E}/public/sfx', '/tmp/fin25_pre.wav'], check=True)
+subprocess.run(['bash', f'{TOOLS}/add_music.sh', '/tmp/fin25_pre.wav', M + 'film_rain.wav', f'{P}/mix.wav', '-12'], check=True); print('fin25 B -> mix.wav')
