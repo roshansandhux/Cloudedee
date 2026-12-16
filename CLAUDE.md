@@ -234,7 +234,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   (`Counter`) + black line cards (`LinesCard`) + title with red wavy underline (`TitleCard`) – all in `src/episodes/fs07/kit.tsx`.
   Much more expression: Finn rig moods `crying laugh gritted hopeful hurt blank pleading` + `tears` `blush` `sweat`,
   `legs="sit"`, `skin`/`cap` recolours (Leo). Expression sheet: `npm run stills -- FinnFaces`.
-- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET GURU): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET GURU DOPAMINE): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
   AUTO-RENEW OVERDRAFT COSIGN RAISE HOUSE COLLECTIONS LOOT BOX DELIVERY TIMESHARE DOWNLINE SCORE PAWN TUITION ·
@@ -331,7 +331,26 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   street, rental lot, weekend market, Rosa's bakery (inside 6 AM / day, shop front at sunrise).
 - New audio: sfx liveHearts refresh applause; music guruHype bakery.
 
-### NEXT VIDEOS QUEUE (owner's list, Dec 2026 – use the EXACT thumbnail words; owner's pick first: DOPAMINE)
+### fs10 – "DOPAMINE." – I Spent $3,847 Trying to Feel Better (≈ 7:50, OWNER'S SCRIPT, voiced)
+- Owner wrote the script: Finn narrates in first person (`finnVO`) + speaks on screen (`finn`, lip-sync), Mum (bf_isabella)
+  on the phone at the end. Only Shadow's lines get words on screen – **purple** (`ShadowWords` in fs10/kit wraps long lines).
+- Shadow = DOPAMINE: **purple eyes/aura** (`purple` prop), tiny pink "BUY" bag (`bag`), grows with every purchase (shoulder-size
+  → Finn's height → enormous with receipts, discount stickers, bags + golden glow = `stickers`), eats the golden spark from
+  Finn's chest after each purchase, shrinks to kitten size once Finn breaks the loop. Fictional shop app **SNAPCART**.
+- Story: hook among unopened boxes ($4.17 left, purple eyes, "let's order something else.", boxes grow eyes) → 3 months earlier:
+  car savings $3,851.17 of $5,000 (jar with car drawing), dream car's wheel falls off, burnt sandwich → terrible Tuesday (boss,
+  missed bus, cancelled plans, sandwich stolen "Twice.") → $79.99 headphones ("saving forty") → tracking notifications,
+  delivery driver **Gus** (orange notebook, purple cap) → shopping montage → brain control room of mini Shadows + habit loop
+  (FEEL BAD → BROWSE → BUY → FEEL BETTER → REPEAT; dopamine worded carefully) → app world (ONLY 2 LEFT, 04:59 flash sale,
+  4 × $30, spend $15 to save $5 shipping) → numbers $847 + $1,264 + $1,736 = $3,847 → monster ("long enough for you to come
+  back.") → 4 rules: WAIT 48 HOURS / REMOVE THE SHORTCUTS / GIVE FUN A BUDGET ($50 a month, illustrative) / WHAT AM I ACTUALLY
+  FEELING? → returns, cooking, park, savings back to $640 (illustrative) → another Tuesday: camera in the work fridge, calls
+  Mum → "DO I WANT THIS… OR DO I WANT TO FEEL BETTER?" → box with purple eyes: "but… free shipping." + "What do YOU buy when you feel bad?"
+- Locations used: box-filled night apartment, day apartment, dream road, bathroom mirror, office, rainy bus stop, work fridge,
+  front door/landing, street with SNAPCART van, brain control room, app world, kitchen stove, park.
+- New audio: sfx orderDing doorbell tapeRip; music craving. New cast: Gus (no voice).
+
+### NEXT VIDEOS QUEUE (owner's list, Dec 2026 – use the EXACT thumbnail words; DOPAMINE made as fs10)
 | Thumbnail text | YouTube title | Story |
 |---|---|---|
 | DOPAMINE. | DOPAMINE \| An Animated Short Film About Impulse Buying | After a bad day Finn buys something online; the rush wears off before the package arrives; tower of unopened boxes, still scrolling. Open on Finn among unopened boxes: "I thought I liked getting packages. Turns out I liked pressing Buy." |

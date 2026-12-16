@@ -1,0 +1,947 @@
+[
+  {
+    "id": "n01",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, exhausted] I spent three thousand, eight hundred and forty-seven dollars buying things I didn't need.",
+    "chars": 109,
+    "hasAudio": false
+  },
+  {
+    "id": "n02",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] And you know what's worse? I can't even remember what half of them are.",
+    "chars": 79,
+    "hasAudio": false
+  },
+  {
+    "id": "n03",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, to the viewer] Have you ever ordered something online… and felt happier waiting for it than actually owning it?",
+    "chars": 119,
+    "hasAudio": false
+  },
+  {
+    "id": "b01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whisper] let's order something else.",
+    "chars": 37,
+    "hasAudio": true
+  },
+  {
+    "id": "n04",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm] Three months earlier, I actually had a plan.",
+    "chars": 51,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm] I was saving five thousand dollars for my first car.",
+    "chars": 59,
+    "hasAudio": false
+  },
+  {
+    "id": "n06",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[dry] Nothing fancy. Four wheels, working brakes… and preferably something that didn't make mysterious noises.",
+    "chars": 110,
+    "hasAudio": false
+  },
+  {
+    "id": "f01",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[deadpan] Okay. Maybe a few more requirements.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "n07",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[proud] I'd picked up extra shifts. Started making coffee at home. Even learned how to cook.",
+    "chars": 92,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[sheepish] Well… technically.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm] Every week, I put something aside. And for once, my future was starting to look pretty good.",
+    "chars": 99,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[ominous] Then came Tuesday.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "f02",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[flat] Someone ate my sandwich.",
+    "chars": 31,
+    "hasAudio": false
+  },
+  {
+    "id": "f03",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[flat] It was inside a container.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "f04",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[flat] With my name on it.",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "f05",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[flat] Twice.",
+    "chars": 13,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[tired] You know those days when nothing particularly terrible happens… but somehow everything feels terrible? That was my Tuesday.",
+    "chars": 131,
+    "hasAudio": false
+  },
+  {
+    "id": "n12",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[tired] I didn't want to cook. I didn't want to talk. I didn't even want to watch anything. I just wanted something good to happen.",
+    "chars": 131,
+    "hasAudio": false
+  },
+  {
+    "id": "b02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[friendly] rough day?",
+    "chars": 21,
+    "hasAudio": true
+  },
+  {
+    "id": "f06",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[tired] Yeah.",
+    "chars": 13,
+    "hasAudio": false
+  },
+  {
+    "id": "b03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[warm] you deserve a little happiness.",
+    "chars": 38,
+    "hasAudio": true
+  },
+  {
+    "id": "f07",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[confused] Who are you?",
+    "chars": 23,
+    "hasAudio": false
+  },
+  {
+    "id": "b04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smug] someone with excellent taste.",
+    "chars": 36,
+    "hasAudio": true
+  },
+  {
+    "id": "f08",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[unsure] I already have headphones.",
+    "chars": 35,
+    "hasAudio": false
+  },
+  {
+    "id": "b05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[mock] those? they're practically ancient.",
+    "chars": 42,
+    "hasAudio": true
+  },
+  {
+    "id": "f09",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[defensive] I bought them last year.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "b06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smooth] exactly.",
+    "chars": 17,
+    "hasAudio": true
+  },
+  {
+    "id": "b07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[salesman, quick] noise cancellation. better sound. longer battery life. and look! you're saving forty dollars.",
+    "chars": 111,
+    "hasAudio": true
+  },
+  {
+    "id": "f10",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[dry] I'm spending eighty.",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "b08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[dismissive] details.",
+    "chars": 21,
+    "hasAudio": true
+  },
+  {
+    "id": "n13",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow] It was only eighty dollars. I'd worked hard. I'd been responsible. Surely one little purchase wouldn't hurt.",
+    "chars": 115,
+    "hasAudio": false
+  },
+  {
+    "id": "n14",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[soft, relieved] And suddenly… I felt better.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "n15",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[excited] For the next two days, I had something to look forward to. Every notification was exciting. Every delivery truck outside my window was potentially mine.",
+    "chars": 162,
+    "hasAudio": false
+  },
+  {
+    "id": "n16",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[amused] I checked the tracking page so many times… I probably knew the package's location better than the driver.",
+    "chars": 114,
+    "hasAudio": false
+  },
+  {
+    "id": "f11",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[excited] They're here!",
+    "chars": 23,
+    "hasAudio": false
+  },
+  {
+    "id": "f12",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[impressed] Wow.",
+    "chars": 16,
+    "hasAudio": false
+  },
+  {
+    "id": "f13",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[less sure] They're really nice.",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "f14",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[flat] Yeah.",
+    "chars": 12,
+    "hasAudio": false
+  },
+  {
+    "id": "n17",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[flat] And that was it. Two days of excitement. About thirty seconds of happiness. Then they were just headphones.",
+    "chars": 114,
+    "hasAudio": false
+  },
+  {
+    "id": "b09",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bright] have you seen the new speakers?",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "n18",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quick] After that, shopping became my answer to almost everything.",
+    "chars": 67,
+    "hasAudio": false
+  },
+  {
+    "id": "n19",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quick] Bad day?",
+    "chars": 16,
+    "hasAudio": false
+  },
+  {
+    "id": "b10",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bright] buy something.",
+    "chars": 23,
+    "hasAudio": false
+  },
+  {
+    "id": "f15",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quick] Good day?",
+    "chars": 17,
+    "hasAudio": false
+  },
+  {
+    "id": "b11",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bright] celebrate!",
+    "chars": 19,
+    "hasAudio": false
+  },
+  {
+    "id": "f16",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quick] Bored?",
+    "chars": 14,
+    "hasAudio": false
+  },
+  {
+    "id": "b12",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bright] let's browse.",
+    "chars": 22,
+    "hasAudio": false
+  },
+  {
+    "id": "f17",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] Lonely?",
+    "chars": 15,
+    "hasAudio": false
+  },
+  {
+    "id": "b13",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft] same-day delivery.",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "f18",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[confused] I don't even eat waffles.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "b14",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[sly] yet.",
+    "chars": 10,
+    "hasAudio": false
+  },
+  {
+    "id": "f19",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[confused] What's this for?",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "b15",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bright] cleaning your keyboard.",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "f20",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[dry] I already have one.",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "b16",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bright] now you have a spare.",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "n20",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[faster] I started ordering things during lunch breaks. Before bed. Even while waiting for other things I'd already ordered.",
+    "chars": 124,
+    "hasAudio": false
+  },
+  {
+    "id": "n21",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[uneasy] Sometimes I would receive a package… and have absolutely no idea what was inside.",
+    "chars": 90,
+    "hasAudio": false
+  },
+  {
+    "id": "b17",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[sweet] surprises are fun, aren't they?",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "n22",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[to the viewer] Let me ask you something. Have you ever spent twenty minutes choosing something online… even though you had absolutely no intention of buying anything? Then somehow found yourself entering your delivery address?",
+    "chars": 227,
+    "hasAudio": false
+  },
+  {
+    "id": "n23",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm, clear] Part of what drives that feeling involves a chemical messenger in your brain called dopamine. It helps your brain learn about rewards… and motivates you to pursue things you expect to feel good.",
+    "chars": 208,
+    "hasAudio": false
+  },
+  {
+    "id": "n24",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] Even anticipating a reward can be exciting. And when shopping repeatedly makes you feel better, even temporarily… your brain can start connecting those two things.",
+    "chars": 170,
+    "hasAudio": false
+  },
+  {
+    "id": "f21",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] Eventually, I didn't even need a reason to shop. I just needed an uncomfortable feeling. And I had plenty of those.",
+    "chars": 123,
+    "hasAudio": false
+  },
+  {
+    "id": "b18",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[busy] let's see. he looked at these shoes yesterday. show them again.",
+    "chars": 70,
+    "hasAudio": false
+  },
+  {
+    "id": "b19",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[impatient] still thinking? add a countdown.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "b20",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smooth] too expensive? split the payment.",
+    "chars": 42,
+    "hasAudio": false
+  },
+  {
+    "id": "n25",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[wry] Suddenly, a hundred-and-twenty-dollar purchase felt like thirty dollars. And spending another fifteen dollars to qualify for free shipping somehow sounded financially responsible.",
+    "chars": 185,
+    "hasAudio": false
+  },
+  {
+    "id": "f22",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[thinking] Shipping costs five dollars.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "b21",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[proud] exactly. spend fifteen and save five.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "f23",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[to camera, dry] It made sense at the time.",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "n26",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow] I was so busy looking at what I was saving… I stopped looking at what I was spending.",
+    "chars": 92,
+    "hasAudio": false
+  },
+  {
+    "id": "f24",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[startled] Wait.",
+    "chars": 16,
+    "hasAudio": false
+  },
+  {
+    "id": "f25",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] No.",
+    "chars": 11,
+    "hasAudio": false
+  },
+  {
+    "id": "f26",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[shaky] That can't be right.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "f27",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quietly] Three thousand eight hundred and forty-seven dollars.",
+    "chars": 63,
+    "hasAudio": false
+  },
+  {
+    "id": "n27",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[soft] I remembered every shift I worked for that money. Every freezing morning at the bus stop. Every time I said no to something because I wanted that car.",
+    "chars": 157,
+    "hasAudio": false
+  },
+  {
+    "id": "n28",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[soft, broken] And somehow… I couldn't remember why I wanted this.",
+    "chars": 66,
+    "hasAudio": false
+  },
+  {
+    "id": "f28",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[scared] What happened to you?",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "b22",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, huge] you fed me.",
+    "chars": 24,
+    "hasAudio": false
+  },
+  {
+    "id": "b23",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow] every time you were tired. every time you felt lonely. every time you thought buying something would make tomorrow a little better.",
+    "chars": 138,
+    "hasAudio": false
+  },
+  {
+    "id": "f29",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[hurt] You said you'd make me happy.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "b24",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow] and I did.",
+    "chars": 17,
+    "hasAudio": false
+  },
+  {
+    "id": "f30",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] For how long?",
+    "chars": 21,
+    "hasAudio": false
+  },
+  {
+    "id": "b25",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[cold] long enough for you to come back.",
+    "chars": 40,
+    "hasAudio": false
+  },
+  {
+    "id": "n29",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow realisation] That was the moment I understood. I had spent three months trying to fix how I felt… with things that couldn't possibly fix it.",
+    "chars": 146,
+    "hasAudio": false
+  },
+  {
+    "id": "f31",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[determined] I couldn't undo every purchase. But I could make the next one harder.",
+    "chars": 82,
+    "hasAudio": false
+  },
+  {
+    "id": "n30",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] Whenever I wanted something unnecessary, I wrote it down and waited two days.",
+    "chars": 84,
+    "hasAudio": false
+  },
+  {
+    "id": "b26",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[excited] that jacket is fifty percent off!",
+    "chars": 43,
+    "hasAudio": false
+  },
+  {
+    "id": "f32",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] Let's see if I still want it on Thursday.",
+    "chars": 48,
+    "hasAudio": false
+  },
+  {
+    "id": "f33",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[genuinely] What jacket?",
+    "chars": 24,
+    "hasAudio": false
+  },
+  {
+    "id": "n31",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] Suddenly, buying something took a little effort. Sometimes that was enough time to change my mind.",
+    "chars": 105,
+    "hasAudio": false
+  },
+  {
+    "id": "n32",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm] I gave myself a small monthly allowance for things I enjoyed. Because I knew a plan that made me miserable wouldn't last.",
+    "chars": 128,
+    "hasAudio": false
+  },
+  {
+    "id": "n33",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[reflective] Was I tired? Bored? Lonely? Sometimes I needed a walk. Sometimes I needed sleep. Sometimes I just needed somebody to talk to.",
+    "chars": 138,
+    "hasAudio": false
+  },
+  {
+    "id": "n34",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[gentle] The first week was uncomfortable. I kept reaching for my phone without even thinking. Sometimes I'd open a shopping app… remember what I was doing… and close it again.",
+    "chars": 176,
+    "hasAudio": false
+  },
+  {
+    "id": "f34",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[light] I still wanted things. I still bought things. But slowly, I started enjoying things I already owned.",
+    "chars": 108,
+    "hasAudio": false
+  },
+  {
+    "id": "n35",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm] And something strange happened. The less I bought… the more room I had to breathe.",
+    "chars": 89,
+    "hasAudio": false
+  },
+  {
+    "id": "f35",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[deadpan] I'm putting a camera in here.",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "b27",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[gentle] rough day?",
+    "chars": 19,
+    "hasAudio": false
+  },
+  {
+    "id": "f36",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[tired] Yeah.",
+    "chars": 13,
+    "hasAudio": false
+  },
+  {
+    "id": "b28",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[gentle] you deserve something nice.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "f37",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow] You know what? I do.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "m01",
+    "who": "mum",
+    "voice": "Kokoro bf_isabella (free, local)",
+    "voice_id": "",
+    "text": "[warm] Hello, sweetheart.",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "f38",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[soft] Hey, Mum. Can I tell you about my day?",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "f39",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[softly, to the viewer] That first night, when I bought those headphones… I think I just wanted someone to listen.",
+    "chars": 114,
+    "hasAudio": false
+  },
+  {
+    "id": "f40",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[softly] It cost me three thousand, eight hundred and forty-seven dollars to figure that out. So the next time you reach for your wallet… ask yourself one question.",
+    "chars": 164,
+    "hasAudio": false
+  },
+  {
+    "id": "b29",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[quiet whisper] but… free shipping.",
+    "chars": 35,
+    "hasAudio": false
+  }
+]
