@@ -234,10 +234,11 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   (`Counter`) + black line cards (`LinesCard`) + title with red wavy underline (`TitleCard`) – all in `src/episodes/fs07/kit.tsx`.
   Much more expression: Finn rig moods `crying laugh gritted hopeful hurt blank pleading` + `tears` `blush` `sweat`,
   `legs="sit"`, `skin`/`cap` recolours (Leo). Expression sheet: `npm run stills -- FinnFaces`.
-- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
-  AUTO-RENEW OVERDRAFT COSIGN RAISE HOUSE COLLECTIONS LOOT BOX DELIVERY TIMESHARE DOWNLINE SCORE PAWN TUITION.
+  AUTO-RENEW OVERDRAFT COSIGN RAISE HOUSE COLLECTIONS LOOT BOX DELIVERY TIMESHARE DOWNLINE SCORE PAWN TUITION ·
+  BET ER BILL.
 - Locations used: studio apartment (night/morning), night bus, office, night kitchen, rocket sky, rocket graveyard (rain/dawn),
   curtain window, street (day 7), hill (sunrise/storm/day).
 - New audio: music hype grind dayOne; sfx rocketLaunch crowdCheer crack fall pings bus.
@@ -292,6 +293,25 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - **Short `fs07-short1`** (≈ 2:00, 9:16): RemixShort edit list `src/remix/fs07s.ts`, SILENT style – no new narration; the
   "you" hook is on-screen text (`texts` on a RemixPart: big boxed lines at the top), Shadow lines kept. fs07 kit's Caption /
   Whisper / Counter are portrait-aware (bigger, above YouTube's buttons, red words clamped inside the frame).
+
+### fs08 – "BET." – Everything I Had Was In The Air (≈ 3:00, SILENT-FILM STYLE like COSIGN)
+- Only Shadow speaks (8 lines b01–b08, usual voice) + red words; white boxed lines; new counter **$ BALANCE** (`Balance` in
+  fs08/kit) then DAY 1 / 7 / 30 / 90 / 120. Shadow = LUCK: **referee** look (`referee` stripes + whistle, `blow` = whistle at mouth).
+- Hook (new style: FROZEN MOMENT + REWIND): last-second shot freezes mid-air on the TV (arena drawn at 1920 scale inside the
+  TV, camera pulls out of the screen), parlay slip "$500 → $5,600", balance $0.00, Shadow "it's going in.", ball touches the
+  rim, VHS rewind → "BET." → "47 DAYS EARLIER".
+- Best buddy **Jay** (Finn rig recolour: green notebook, white sports headband = new `band` prop, purple scarf). Fictional app
+  **LUCKYLINE**, teams HAWKS vs WOLVES. $50 free bet → $90; streak (meetings, 3 AM table tennis, BET BROS chat) to $1,340;
+  losses → "win it back." → savings jar $4,000 drained; lies to Jay; RENT $1,200 due Friday slid over by claws; 4-leg parlay
+  (about 1 in 16) → ball rolls out → $0.00, "next one's yours." Twist: Jay crying at 4 AM, history −$9,300, "I only ever posted
+  the wins." Cards: "Every screenshot was a win. / Every loss was a secret. / The app never loses." + money card (−110 odds,
+  52.4% break-even). DAY 1 delete apps + self-exclusion + helpline together; DAY 7 "we miss you, finn." swiped; DAY 30 late rent
+  paid to landlord; DAY 90 jar $1,150; DAY 120 championship night, "$100 FREE BET – JUST FOR YOU" → "one more." → "No. I just
+  want to watch the game." → Shadow shatters into chips. End: the same shot goes in, nothing on it, Finn cheers loudest;
+  "The house always wins. So I stopped playing." + "Have YOU ever chased a loss?"
+- Locations used: arena (on TV), night/day living room with TV + couch, meeting room, 3 AM bedroom, night kitchen + fridge,
+  rent-envelope table macro, Jay's night room, apartment hallway door, kitchen jar.
+- New audio: sfx arenaRoar crowdGroan whistle rewind rimClank chips; music streak house. New cast: Jay (no voice), landlord, friends.
 
 ### fs06 – "GIFTS." – The Christmas I Couldn't Afford (≈ 2:44)
 - Standalone (no references to earlier episodes – owner's request). Finn narrates in first person (`finnVO`).
