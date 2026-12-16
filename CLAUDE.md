@@ -222,7 +222,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   subtle supernatural touch from Shadow. Natural, conversational, human narration. No greetings, intros, explanations or
   generic motivation. End on a hard cliffhanger, then cut into the story via a flashback card. Every second must earn
   the next. (The "narrator speaks rarely" rule applies to the story AFTER the hook.)
-- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY.
 - Locations used: studio apartment (night/morning), night bus, office, night kitchen, rocket sky, rocket graveyard (rain/dawn),
@@ -256,6 +256,24 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Owner rewrote the script: **Finn narrates his own story** in first person (cast key `finnVO` = Finn's voice, no lip-sync; no narrator lines).
   Twist line: "You know what's worse than getting scammed? Someone trying to sell you your own money back."
 - New audio: sfx storeHum freeze lineDead notInService; music scamPulse fightBack homeLight. New cast: agent mum (Kokoro).
+
+### fs06 – "GIFTS." – The Christmas I Couldn't Afford (≈ 2:44)
+- Standalone (no references to earlier episodes – owner's request). Finn narrates in first person (`finnVO`).
+- Shadow = GUILT: smiling gift-wrapper behind a "FREE GIFT WRAP" counter at the mall (badge "GUILT"); every upgrade ties a red
+  ribbon around Finn (`ribbons` prop on Finn, 0..4, bow at 4). Hook: JAN 3 · 2:11 AM, dead tree, statement $3,412.67, the last
+  box's bow turns and red eyes open: "Same time next year, Finn?"
+- Dec 14 ("11 DAYS TO CHRISTMAS"): list Ivy / Mom / Dad / Secret Santa ($20 limit), BUDGET $400. Upgrades (spend meter):
+  scarf → $329 tablet, mug → $180 watch, socks → $140 headphones, $20 Secret Santa → $120; cart montage → $3,412.67, "PAY IN 4".
+  Dec 23 tied up, Shadow ties the bow. Dec 25: little sister **Ivy** (yellow notebook, pigtails, af_sky) gives a crayon coupon
+  "ONE WHOLE DAY WITH ME (FREE!)"; "Payment 1 of 4 due $853.17"; "Can we build a fort?" – "Maybe later, Ivy."
+- Twist: Jan 3 statement 24% APR, minimum $102.38 → ≈ 16 years, ≈ $5,700 interest (illustrative). **Mom** (teal notebook, bun,
+  bf_alice): "Same as you, sweetheart." – street where every window's tree has red eyes. New rule: $50 limit, one homemade gift,
+  gift fund $40/month, card $400/month → 10 months. Coupon day: snowy park blanket fort, ribbons fall off. One year later: cash
+  envelope "GIFT FUND $480"; Shadow: "Is that all they're worth to you?" – Finn: "They're worth more than a January I can't pay for."
+  End: "GIVE WHAT YOU HAVE. NOT WHAT YOU OWE." + "What's the best gift YOU ever got that cost nothing?"
+- Locations used: January night flat (dead tree), glossy mall, wrap counter, wrapping room, Mom's living room (Christmas morning),
+  Mom's night kitchen, snowy street of houses, snowy park.
+- New audio: sfx ribbonPull paperRip sleighSting tillRing; music mallCarol musicBox. New cast: ivy mom (Kokoro).
 
 ## 7. Environment notes
 
