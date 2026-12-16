@@ -356,6 +356,22 @@
       "file": "sfx/notInService.wav",
       "duration": 3
     },
+    "ribbonPull": {
+      "file": "sfx/ribbonPull.wav",
+      "duration": 0.7
+    },
+    "paperRip": {
+      "file": "sfx/paperRip.wav",
+      "duration": 0.9
+    },
+    "sleighSting": {
+      "file": "sfx/sleighSting.wav",
+      "duration": 4.04
+    },
+    "tillRing": {
+      "file": "sfx/tillRing.wav",
+      "duration": 1.2
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -597,6 +613,14 @@
     "homeLight": {
       "file": "music/homeLight.wav",
       "duration": 27.429
+    },
+    "mallCarol": {
+      "file": "music/mallCarol.wav",
+      "duration": 20.87
+    },
+    "musicBox": {
+      "file": "music/musicBox.wav",
+      "duration": 25.946
     }
   }
 }

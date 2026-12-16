@@ -250,5 +250,29 @@
     },
     "bubble": "finn",
     "note": "Finn narrating his own story – same voice as finn, no lip-sync on screen."
+  },
+  "ivy": {
+    "name": "Ivy",
+    "voice": "Kokoro af_sky (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "af_sky",
+      "speed": 1.05
+    },
+    "bubble": "ivy",
+    "note": "Finn Sticks fs06 – Finn's little sister (8), small yellow notebook, pigtails."
+  },
+  "mom": {
+    "name": "Mom",
+    "voice": "Kokoro bf_alice (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "bf_alice",
+      "speed": 0.95
+    },
+    "bubble": "mom",
+    "note": "Finn Sticks fs06 – Finn's mom, teal notebook, bun."
   }
 }

@@ -1187,6 +1187,80 @@ music.homeLight = () => {
   return sequence({bpm: 70, bars: 8}, ev, {reverb: 0.45});
 };
 
+// ---------- FINN STICKS #6 "GIFTS." (guilt) ----------
+/** Ribbon pulled tight: a fast rising zip of filtered noise, then a soft snap. */
+sfx.ribbonPull = () => {
+  const len = 0.7;
+  const x = env(bandpass(noiseBuf(len), 2400, 3), (t) => (t / len) ** 1.5);
+  for (let i = 0; i < x.length; i++) x[i] *= 1 + 0.5 * Math.sin(TAU * (30 + 60 * (i / x.length)) * (i / SR));
+  mix(x, highpass(env(noiseBuf(0.04), expDecay(120)), 1500), len - 0.05, 0.6);
+  return x;
+};
+/** Wrapping paper torn open: crackly noise bursts. */
+sfx.paperRip = () => {
+  const len = 0.9;
+  const x = buf(len);
+  for (let i = 0; i < 26; i++) {
+    const t = (i / 26) * 0.75 + rnd() * 0.02;
+    mix(x, bandpass(env(noiseBuf(0.05), expDecay(70)), 1800 + rnd() * 2500, 2), t, 0.5 + rnd() * 0.5);
+  }
+  return highpass(x, 600);
+};
+/** Sleigh-bell shimmer that falls into a low hit (horror Christmas sting). */
+sfx.sleighSting = () => {
+  const len = 2.6;
+  const x = buf(len);
+  for (let i = 0; i < 18; i++) mix(x, highpass(env(mix(osc(0.25, 3100 + rnd() * 900), osc(0.25, 4700 + rnd() * 700), 0, 0.6), expDecay(18)), 2000), i * 0.035, 0.25 * (1 - i / 18));
+  mix(x, env(osc(2, (t) => 70 * Math.exp(-t * 0.6) + 30, 'sine'), expDecay(1.6)), 0.6, 0.9);
+  mix(x, env(lowpass(noiseBuf(1.5), 300), expDecay(3)), 0.6, 0.4);
+  return reverb(x, 0.35, 1.2);
+};
+/** Cash register: drawer thunk + bright bell. */
+sfx.tillRing = () => {
+  const x = buf(1.2);
+  mix(x, env(lowpass(noiseBuf(0.1), 600), expDecay(40)), 0, 0.7);
+  mix(x, env(osc(0.1, 90, 'tri'), expDecay(30)), 0, 0.5);
+  mix(x, env(mix(osc(1, 2093), osc(1, 2093 * 2.4), 0, 0.3), expDecay(5)), 0.08, 0.5);
+  return x;
+};
+
+// Mall carol: a glossy music-box tune in a minor key that keeps slipping out of tune (temptation with a smile).
+music.mallCarol = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59], [40, 47, 52, 56]];
+  const tune = [76, 74, 72, 74, 76, 76, 76, null, 74, 74, 76, 74, 72, 71, 72, null];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 3, 0.5), 0.22]);
+    for (let b = 0; b < 4; b++) ev.push([bar * 4 + b, k.shaker, 0.08]);
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, () => piano(ch[2], 1, 0.6), 0.08]));
+    for (let q = 0; q < 2; q++) {
+      const n = tune[((bar * 2 + q) * 1) % tune.length];
+      if (n) ev.push([bar * 4 + q * 2, () => {
+        const detune = bar % 4 === 3 ? 0.985 : 1;
+        return env(mix(osc(1.4, midi(n) * detune), osc(1.4, midi(n) * 2.76 * detune), 0, 0.22), expDecay(3.5));
+      }, 0.16]);
+    }
+    if (bar % 2) ev.push([bar * 4 + 3, () => glock(ch[3] + 24), 0.05]);
+  }
+  return sequence({bpm: 92, bars: 8}, ev, {reverb: 0.4});
+};
+// Music box: small, warm, major – the coupon day and the ending.
+music.musicBox = () => {
+  const ev = [];
+  const prog = [[48, 55, 60, 64], [45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59]];
+  const tune = [72, 76, 79, 76, 77, 74, 72, 71];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4, 0.5), 0.24]);
+    [0, 1, 2, 3].forEach((b) => ev.push([bar * 4 + b + 0.5, () => piano(ch[(b % 3) + 1] + 12, 1.5, 0.4), 0.06]));
+    [0, 2].forEach((b, i) => ev.push([bar * 4 + b, () => glock(tune[(bar * 2 + i) % tune.length]), 0.09]));
+    ev.push([bar * 4, (b) => env(mix(osc(b * 4, midi(ch[1]), 'tri'), osc(b * 4, midi(ch[2]) * 1.003, 'tri'), 0, 0.8), adsr(1.2, 0.5, 0.7, 1.2)), 0.04]);
+  }
+  return sequence({bpm: 74, bars: 8}, ev, {reverb: 0.5});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

@@ -245,6 +245,44 @@ export type FinnProps = {
   uid?: string;
   /** hide backpack + scarf tail (lying down) */
   noPack?: boolean;
+  /** GIFTS (fs06): red gift ribbons wrapped around the body, 0..4 (fractions fade the next band in); 4+ adds a bow */
+  ribbons?: number;
+};
+
+/** Gift ribbons around Finn's body (drawn in body space). */
+const RibbonWrap: React.FC<{n: number}> = ({n}) => {
+  const bands = [
+    'M -114 -214 Q 0 -196 114 -216',
+    'M -114 -168 Q 0 -150 114 -170',
+    'M -112 -236 L 112 -138',
+    'M 112 -236 L -112 -140',
+  ];
+  return (
+    <g>
+      {bands.map((d, i) => {
+        const o = Math.max(0, Math.min(1, n - i));
+        if (o <= 0) return null;
+        return (
+          <g key={i} opacity={o}>
+            <path d={d} stroke={OUT} strokeWidth={30} fill="none" strokeLinecap="round" />
+            <path d={d} stroke="#d4142a" strokeWidth={22} fill="none" strokeLinecap="round" />
+            <path d={d} stroke="#ff5a6a" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} transform="translate(0 -5)" />
+          </g>
+        );
+      })}
+      {n >= 4 && (
+        <g transform="translate(0 -188)" opacity={Math.min(1, n - 3)}>
+          {[-1, 1].map((sd) => (
+            <path key={sd} d={`M 0 0 Q ${sd * 60} -50 ${sd * 70} -10 Q ${sd * 60} 30 0 0 Z`} fill="#d4142a" stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+          ))}
+          {[-1, 1].map((sd) => (
+            <path key={`t${sd}`} d={`M 0 4 L ${sd * 34} 60 L ${sd * 20} 64 Z`} fill="#b10f22" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
+          ))}
+          <circle r={16} fill="#e02236" stroke={OUT} strokeWidth={6} />
+        </g>
+      )}
+    </g>
+  );
 };
 
 export const Finn: React.FC<FinnProps> = (p) => {
@@ -309,6 +347,7 @@ export const Finn: React.FC<FinnProps> = (p) => {
           </g>
         ))}
         <Face mood={mood} talk={talk} look={look} blink={blink} />
+        {(p.ribbons ?? 0) > 0 && <RibbonWrap n={p.ribbons ?? 0} />}
         {old > 0 && (
           <g opacity={old} stroke={OUT} strokeWidth={5} fill="none">
             <circle cx={-40} cy={-378} r={30} />

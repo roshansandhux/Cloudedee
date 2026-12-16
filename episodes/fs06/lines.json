@@ -1,0 +1,272 @@
+[
+  {
+    "id": "f01",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[whisper, shaking] Three thousand four hundred dollars. For one morning.",
+    "chars": 72,
+    "hasAudio": false
+  },
+  {
+    "id": "f02",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[whisper] I just wanted everyone to feel loved.",
+    "chars": 47,
+    "hasAudio": false
+  },
+  {
+    "id": "f03",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow, quiet] So be honest… how much did your last Christmas really cost?",
+    "chars": 73,
+    "hasAudio": false
+  },
+  {
+    "id": "s01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[calm, soft] Same time next year, Finn?",
+    "chars": 39,
+    "hasAudio": false
+  },
+  {
+    "id": "v01",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] Four hundred dollars. I had a plan. I had a list.",
+    "chars": 56,
+    "hasAudio": false
+  },
+  {
+    "id": "v02",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] I didn't have a plan for him.",
+    "chars": 37,
+    "hasAudio": false
+  },
+  {
+    "id": "s02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[warm, friendly] Free gift wrapping! Ooh… who's the little scarf for?",
+    "chars": 69,
+    "hasAudio": false
+  },
+  {
+    "id": "f04",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[shy] My little sister. Ivy.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "s03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, sad] Twenty dollars. For Ivy.",
+    "chars": 36,
+    "hasAudio": false
+  },
+  {
+    "id": "s04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whisper] She'll remember this one, you know.",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "s05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[gentle] Mom works so hard.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "s06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[gentle] Your dad never asks for anything.",
+    "chars": 42,
+    "hasAudio": false
+  },
+  {
+    "id": "s07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft] And everyone at the office will see it.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "v03",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] It didn't feel like spending. It felt like love.",
+    "chars": 56,
+    "hasAudio": false
+  },
+  {
+    "id": "s08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[whisper] There. Now you look like someone who loves them.",
+    "chars": 58,
+    "hasAudio": false
+  },
+  {
+    "id": "i01",
+    "who": "ivy",
+    "voice": "Kokoro af_sky (free, local)",
+    "voice_id": "",
+    "text": "[excited] Whoa! A tablet!",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "i02",
+    "who": "ivy",
+    "voice": "Kokoro af_sky (free, local)",
+    "voice_id": "",
+    "text": "[proud] And this one's from me! It's a coupon! You can use it any day. Even a boring day.",
+    "chars": 89,
+    "hasAudio": false
+  },
+  {
+    "id": "i03",
+    "who": "ivy",
+    "voice": "Kokoro af_sky (free, local)",
+    "voice_id": "",
+    "text": "[hopeful] Can we build a fort?",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "f05",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[distracted] Maybe later, Ivy.",
+    "chars": 30,
+    "hasAudio": false
+  },
+  {
+    "id": "v04",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow] Paying only the minimum… about sixteen years.",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "f06",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] Mom… that watch you gave me. How did you pay for it?",
+    "chars": 60,
+    "hasAudio": false
+  },
+  {
+    "id": "m01",
+    "who": "mom",
+    "voice": "Kokoro bf_alice (free, local)",
+    "voice_id": "",
+    "text": "[quiet, ashamed] Same as you, sweetheart.",
+    "chars": 41,
+    "hasAudio": false
+  },
+  {
+    "id": "v05",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[slow] It wasn't just me. Everyone was buying love… with money they didn't have.",
+    "chars": 80,
+    "hasAudio": false
+  },
+  {
+    "id": "v06",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm] So I wrote a new rule. For all of us.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "f07",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm, smiling] Today?",
+    "chars": 22,
+    "hasAudio": false
+  },
+  {
+    "id": "i04",
+    "who": "ivy",
+    "voice": "Kokoro af_sky (free, local)",
+    "voice_id": "",
+    "text": "[gasps, happy] Today!",
+    "chars": 21,
+    "hasAudio": false
+  },
+  {
+    "id": "i05",
+    "who": "ivy",
+    "voice": "Kokoro af_sky (free, local)",
+    "voice_id": "",
+    "text": "[happy, cosy] This is the best present ever.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "v07",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[warm, quiet] She didn't remember the tablet. She remembered the fort.",
+    "chars": 70,
+    "hasAudio": false
+  },
+  {
+    "id": "s09",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, sad] Is that all they're worth to you?",
+    "chars": 45,
+    "hasAudio": false
+  },
+  {
+    "id": "f08",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[calm, firm] They're worth more than a January I can't pay for.",
+    "chars": 63,
+    "hasAudio": false
+  }
+]
