@@ -1,7 +1,7 @@
 // FINN STICKS #7 "COSIGN." – silent-film kit: on-screen text (white story lines, red Shadow words that break apart),
 // MONTH counter, text cards, title, and the sets (contract macro, rooftop, bus stop, loan office, night room, showroom).
 import React from 'react';
-import {AbsoluteFill, interpolate} from 'remotion';
+import {AbsoluteFill, interpolate, useVideoConfig} from 'remotion';
 import {OUT} from '../../finnsticks/characters';
 import {Glow, Rain} from '../../finnsticks/kit';
 import {HAND_FONT, SUB_FONT, TITLE_FONT} from '../../lib/theme';
@@ -11,21 +11,37 @@ const WHITE = '#F0F0EB';
 const RED = '#FF4433';
 
 // ───────────────────────── on-screen text ─────────────────────────
+const usePortrait = () => {
+  const {width, height} = useVideoConfig();
+  return height > width;
+};
 /** White story line, bottom centre. t = frames since it appeared, dur = frames on screen. */
-export const Caption: React.FC<{text: string; t: number; dur: number; bottom?: number; top?: number; size?: number}> = ({text, t, dur, bottom = 92, top, size = 50}) => {
+export const Caption: React.FC<{text: string; t: number; dur: number; bottom?: number; top?: number; size?: number}> = ({text, t, dur, bottom: b0 = 92, top, size: s0 = 50}) => {
+  const portrait = usePortrait();
   if (t < 0 || t > dur) return null;
+  // 9:16 Shorts: bigger, and above the YouTube buttons/title strip
+  const size = portrait ? s0 * 1.25 : s0;
+  const bottom = portrait && top === undefined ? 430 : b0;
   const o = interpolate(t, [0, 15], [0, 1], clamp) * interpolate(t, [dur - 12, dur], [1, 0], clamp);
   const y = interpolate(t, [0, 15], [8, 0], clamp);
   return (
     <AbsoluteFill style={{justifyContent: top === undefined ? 'flex-end' : 'flex-start', alignItems: 'center', paddingBottom: bottom, paddingTop: top ?? 0, pointerEvents: 'none'}}>
-      <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: WHITE, opacity: o, transform: `translateY(${y}px)`, textAlign: 'center', maxWidth: 1500, lineHeight: 1.2, background: 'rgba(0,0,0,0.88)', padding: '2px 16px 6px', borderRadius: 6}}>{text}</div>
+      <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: WHITE, opacity: o, transform: `translateY(${y}px)`, textAlign: 'center', maxWidth: portrait ? 960 : 1500, lineHeight: 1.2, background: 'rgba(0,0,0,0.88)', padding: '2px 16px 6px', borderRadius: 6}}>{text}</div>
     </AbsoluteFill>
   );
 };
 
 /** Shadow's words: red, lowercase, near him (screen px). At the end every letter drifts, spins and fades (~2 s). */
-export const Whisper: React.FC<{text: string; t: number; dur: number; x: number; y: number; size?: number; align?: 'left' | 'center' | 'right'}> = ({text, t, dur, x, y, size = 54, align = 'center'}) => {
+export const Whisper: React.FC<{text: string; t: number; dur: number; x: number; y: number; size?: number; align?: 'left' | 'center' | 'right'}> = ({text, t, dur, x: x0, y: y0, size: s0 = 54, align: a0 = 'center'}) => {
   const BREAK = 60;
+  const portrait = usePortrait();
+  // 9:16 Shorts see the middle of the 16:9 frame ×1.5: map the spot, keep the whole word on screen
+  const size = portrait ? s0 * 1.2 : s0;
+  const hw = text.length * size * 0.27;
+  const align = portrait ? 'center' : a0;
+  const ax = a0 === 'left' ? x0 + hw / 1.2 : a0 === 'right' ? x0 - hw / 1.2 : x0;
+  const x = portrait ? Math.min(1040 - hw, Math.max(40 + hw, 540 + (ax - 960) * 1.5)) : x0;
+  const y = portrait ? Math.min(1380, Math.max(300, (y0 + 100) * 1.5)) : y0;
   if (t < 0 || t > dur + BREAK) return null;
   const tin = interpolate(t, [0, 12], [0, 1], clamp);
   const k = Math.max(0, t - dur) / BREAK; // 0..1 breaking
@@ -52,8 +68,9 @@ export const Whisper: React.FC<{text: string; t: number; dur: number; x: number;
 /** "MONTH N" counter, top-left. pop = frames since the number changed (click pop). */
 export const Counter: React.FC<{label: string; pop?: number; o?: number}> = ({label, pop = 99, o = 1}) => {
   const sc = 1 + 0.25 * Math.max(0, 1 - pop / 8);
+  const portrait = usePortrait();
   return (
-    <div style={{position: 'absolute', left: 90, top: 64, fontFamily: HAND_FONT, fontWeight: 700, fontSize: 40, color: '#e4e2dc', opacity: o, transform: `scale(${sc})`, transformOrigin: 'left center', letterSpacing: 2, textShadow: '0 2px 8px #000'}}>
+    <div style={{position: 'absolute', left: portrait ? 70 : 90, top: portrait ? 190 : 64, fontFamily: HAND_FONT, fontWeight: 700, fontSize: portrait ? 52 : 40, color: '#e4e2dc', opacity: o, transform: `scale(${sc})`, transformOrigin: 'left center', letterSpacing: 2, textShadow: '0 2px 8px #000'}}>
       {label}
     </div>
   );

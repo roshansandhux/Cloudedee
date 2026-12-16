@@ -6,7 +6,8 @@ import {AudioTracks, EpisodePlayer} from './EpisodePlayer';
 import {FPS, type Line, type MusicName, type Schedule, type VoiceManifest} from './timeline';
 import {Letterbox} from '../components/Letterbox';
 import {FullEpisodeButton} from '../fx/fx';
-import {useCurrentFrame} from 'remotion';
+import {interpolate, useCurrentFrame} from 'remotion';
+import {HAND_FONT} from '../lib/theme';
 
 /**
  * A 9:16 Short REWRITTEN for social: the pictures come from windows of a finished episode (re-framed vertically
@@ -22,6 +23,8 @@ export type RemixPart = {
   musicVol?: number;
   sfx?: boolean; // keep the episode's sfx in this window (default true)
   sfxVol?: number;
+  // on-screen hook lines for silent-style Shorts (no new narration): seconds into the part, shown near the top
+  texts?: {text: string; at: number; dur: number; red?: boolean}[];
 };
 export type RemixDef = {id: string; episode: string; voices: VoiceManifest; parts: RemixPart[]; tail?: number};
 
@@ -32,6 +35,7 @@ export function buildRemix(def: RemixDef) {
   const sfx: Schedule['sfx'] = [];
   const music: Schedule['music'] = [];
   const parts: {start: number; len: number; from: number}[] = [];
+  const texts: {text: string; start: number; end: number; red?: boolean}[] = [];
   let t = 0;
   for (const p of def.parts) {
     const from = Math.round(p.from * FPS);
@@ -52,12 +56,13 @@ export function buildRemix(def: RemixDef) {
     if (p.sfx !== false)
       for (const x of g.sfx) if (x.start >= from && x.start < from + len - 6) sfx.push({...x, start: x.start - from + t, vol: x.vol * (p.sfxVol ?? 1)});
     if (p.music !== undefined) music.push({name: p.music, start: t, vol: p.musicVol ?? 0.5});
+    for (const x of p.texts ?? []) texts.push({text: x.text, red: x.red, start: t + Math.round(x.at * FPS), end: t + Math.round((x.at + x.dur) * FPS)});
     parts.push({start: t, len, from});
     t += len;
   }
   const duration = t + Math.round((def.tail ?? 0) * FPS);
   const schedule: Schedule = {duration, lines, sfx, music, cues: {}, beats: {}};
-  return {parts, schedule, duration};
+  return {parts, schedule, duration, texts};
 }
 
 export const RemixShort: React.FC<{def: RemixDef}> = ({def}) => {
@@ -73,8 +78,23 @@ export const RemixShort: React.FC<{def: RemixDef}> = ({def}) => {
         </Sequence>
       ))}
       <AudioTracks schedule={r.schedule} />
+      {r.texts.map((x, i) => (f >= x.start && f < x.end ? <HookText key={i} text={x.text} red={x.red} t={f - x.start} dur={x.end - x.start} /> : null))}
       {f > r.duration - 7 * FPS && <FullEpisodeButton frame={f} />}
       <Letterbox size={22} />
+    </AbsoluteFill>
+  );
+};
+
+const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+/** Big boxed hook line near the top of a 9:16 frame (white, or red for Shadow-coloured words). */
+const HookText: React.FC<{text: string; red?: boolean; t: number; dur: number}> = ({text, red, t, dur}) => {
+  const o = interpolate(t, [0, 8], [0, 1], clamp) * interpolate(t, [dur - 8, dur], [1, 0], clamp);
+  const sc = interpolate(t, [0, 8], [0.92, 1], clamp);
+  return (
+    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 290, pointerEvents: 'none'}}>
+      <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: 70, lineHeight: 1.15, color: red ? '#FF4433' : '#F0F0EB', textAlign: 'center', maxWidth: 940, background: 'rgba(0,0,0,0.88)', padding: '6px 22px 12px', borderRadius: 8, opacity: o, transform: `scale(${sc})`, textShadow: red ? '0 0 16px rgba(255,40,20,0.6)' : 'none'}}>
+        {text}
+      </div>
     </AbsoluteFill>
   );
 };

@@ -289,6 +289,9 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Locations used: contract macro, sunset rooftop, polaroid, rainy bus stop, Cityline Bank, night bedroom, Sunny Autos
   showroom, mailbox wall, kitchen, couch room, Parkview Rentals, Mel's Diner (night street + day booth), day street, break room.
 - New audio: sfx penScratch stamp keysJingle msgPop textBreak; music friends unease. New cast: Leo, Sam (no voices).
+- **Short `fs07-short1`** (≈ 2:00, 9:16): RemixShort edit list `src/remix/fs07s.ts`, SILENT style – no new narration; the
+  "you" hook is on-screen text (`texts` on a RemixPart: big boxed lines at the top), Shadow lines kept. fs07 kit's Caption /
+  Whisper / Counter are portrait-aware (bigger, above YouTube's buttons, red words clamped inside the frame).
 
 ### fs06 – "GIFTS." – The Christmas I Couldn't Afford (≈ 2:44)
 - Standalone (no references to earlier episodes – owner's request). Finn narrates in first person (`finnVO`).
