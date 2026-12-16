@@ -1,0 +1,75 @@
+{
+"duration": 71.56,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.814,
+"text": "Should you open the store card to save twenty percent today? One village tailor explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.054,
+"t2": 12.701,
+"text": "A warm coat at the village tailor costs ten coins. And at the counter, the tailor smiles: join my club today, and get two coins off."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 12.941,
+"t2": 15.791,
+"text": "Two coins off? Free money! Sign me up. Put it on my tab!"
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 16.031,
+"t2": 22.388,
+"text": "Tyler's coat goes on the club tab. He pays a little each month, and every month, the tailor adds a bit extra for waiting."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 22.628,
+"t2": 29.62,
+"text": "Almost two years later, the coat is finally paid off. He saved two coins at the counter, and paid way more than that in extras."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 29.86,
+"t2": 35.599,
+"text": "The second villager is so scared of tabs, he never buys a coat at all, and spends the whole winter shivering."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 35.839,
+"t2": 42.235,
+"text": "I saved up ten coins and paid for my coat. No club, no tab. My coat has never sent me a bill."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 42.475,
+"t2": 49.108,
+"text": "Here's the twist. The discount only wins if you pay the whole tab right away. Otherwise, the two coins off is just bait."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 49.349,
+"t2": 62.587,
+"text": "In real life: a two hundred dollar cart, twenty percent off, a hundred sixty on a store card at an example thirty percent APR. Pay ten a month, and it takes twenty-one months and about forty-seven dollars in interest. More than the forty you saved."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 63.327,
+"t2": 68.517,
+"text": "Comment STORE if a cashier ever offered you one. And check out my channel, the link's in my bio!"
+}
+]
+}

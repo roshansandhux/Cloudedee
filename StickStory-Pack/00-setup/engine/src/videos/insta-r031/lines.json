@@ -1,0 +1,75 @@
+{
+"duration": 62.61,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.802,
+"text": "Are you paying more than your neighbor for the exact same thing? One village windmill explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.042,
+"t2": 9.968,
+"text": "The miller grinds everyone's wheat. New customers pay five coins a sack. Nice and cheap."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 10.208,
+"t2": 16.108,
+"text": "But every year, the miller quietly adds a coin for his old customers. Six coins. Then seven. Then eight."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 16.348,
+"t2": 19.193,
+"text": "I've been loyal for years! He must give me the best price. Right?"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 19.433,
+"t2": 24.59,
+"text": "Wrong. Tyler now pays eight coins for the exact same flour his new neighbor gets for five."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 24.83,
+"t2": 30.747,
+"text": "The second villager gets so mad at millers, he grinds his wheat at home with two rocks. It takes him all week."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 30.987,
+"t2": 39.63,
+"text": "Once a year, I ask the miller one question: what do new customers pay? I'm thinking of trying the other mill. He drops me back to five, every time."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 39.87,
+"t2": 44.095,
+"text": "Here's the twist. The price was never fixed. It was just waiting for someone to ask."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 44.335,
+"t2": 54.089,
+"text": "In real life, call your phone, internet and insurance companies once a year. Ask for their best price, and say you're comparing offers. Be polite, and be ready to actually switch."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 54.829,
+"t2": 59.567,
+"text": "Comment CALL if you're making one this week. And check out my channel, the link's in my bio!"
+}
+]
+}
