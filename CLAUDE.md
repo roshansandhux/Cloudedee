@@ -234,7 +234,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   (`Counter`) + black line cards (`LinesCard`) + title with red wavy underline (`TitleCard`) – all in `src/episodes/fs07/kit.tsx`.
   Much more expression: Finn rig moods `crying laugh gritted hopeful hurt blank pleading` + `tears` `blush` `sweat`,
   `legs="sit"`, `skin`/`cap` recolours (Leo). Expression sheet: `npm run stills -- FinnFaces`.
-- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET GURU): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
   AUTO-RENEW OVERDRAFT COSIGN RAISE HOUSE COLLECTIONS LOOT BOX DELIVERY TIMESHARE DOWNLINE SCORE PAWN TUITION ·
@@ -312,6 +312,34 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Locations used: arena (on TV), night/day living room with TV + couch, meeting room, 3 AM bedroom, night kitchen + fridge,
   rent-envelope table macro, Jay's night room, apartment hallway door, kitchen jar.
 - New audio: sfx arenaRoar crowdGroan whistle rewind rimClank chips; music streak house. New cast: Jay (no voice), landlord, friends.
+
+### fs09 – "GURU." – The Course That Would Make Me Rich (≈ 2:55, SILENT-FILM STYLE)
+- Only Shadow speaks (b01–b08) + red words; white boxed lines; counter **STORE SALES / SPENT** (`StoreCounter` in fs09/kit),
+  then DAY 1 / 30 / 90 / 180. Shadow = MENTOR: fictional online guru **KADE MAXX** (`guru` prop: gold-streaked quiff, face mic,
+  gold $ chain). Hook (new style: PHONE-SCREEN POV of a live stream – comments, hearts, Finn's comment "I'm in. Took the loan.",
+  THIS LIVE HAS ENDED, Finn's face + red eyes in the black glass) → "5 MONTHS EARLIER".
+- New side character **Rosa** (old baker next door: lilac notebook, chef's hat + apron = new Finn rig props `toque`, `apron`).
+- Story: café closing shift ($14 tips), ad, offer "$1,997 – PRICE GOES UP IN 14:59" (fake timer = setup), car jar $2,000 →
+  course; modules, 5 AM mirror affirmations, store GALAXY LAMP ($9 → $39); ads $406, sales $78; group chat "it's your mindset.";
+  Rosa brings bread (ignored); 1-star review; live → Inner Circle $4,997 declined → financed "0% for 6 months*" → SPENT $7,400,
+  SALES $312. Twist: same gold car at MAXX RENTALS "$89/HR"; timer resets to 14:59 on refresh. Cards "His car was rented… /
+  If it really worked… he wouldn't need to sell it." Final test: affiliate 40% "now you be me." gold chain → "No." → delete,
+  Shadow cracks. DAY 1 payment plan, Shadow shatters into chocolate coins; DAY 30 lamps $5; DAY 90 Rosa teaches him; DAY 180
+  first cake order $40, loan $4,997 → $2,100. End: free video, kind comments, bakery window reflection without red eyes;
+  "Nobody sells the shortcut. They sell the ticket." + "Have YOU ever bought a 'get rich' course?"
+- Locations used: phone live stream, café at closing, Finn's desk room (night/day, boxes), bathroom mirror, laptop screens,
+  street, rental lot, weekend market, Rosa's bakery (inside 6 AM / day, shop front at sunrise).
+- New audio: sfx liveHearts refresh applause; music guruHype bakery.
+
+### NEXT VIDEOS QUEUE (owner's list, Dec 2026 – use the EXACT thumbnail words; owner's pick first: DOPAMINE)
+| Thumbnail text | YouTube title | Story |
+|---|---|---|
+| DOPAMINE. | DOPAMINE \| An Animated Short Film About Impulse Buying | After a bad day Finn buys something online; the rush wears off before the package arrives; tower of unopened boxes, still scrolling. Open on Finn among unopened boxes: "I thought I liked getting packages. Turns out I liked pressing Buy." |
+| DAY 1. | DISCIPLINE \| An Animated Short Film About Money | Payday: Finn puts $25 aside first; Shadow says it's too little to matter; months later the car won't start and that habit pays the repair. |
+| THE PRICE OF LUST. | Lust Is Killing Your Wallet. | Finn wants his coworker's car, signs on a Friday; the car sits untouched in the driveway while he works another weekend shift to pay for it. |
+| YOU'RE ROTTING. | YOUR PAYCHECK IS ROTTING | Finn thinks he can't save; at 3 AM the statement shows subscriptions for apps untouched for months. |
+| 30 DAYS. | What Happens When You Quit Impulse Buying for 30 Days | Every impulse buy goes on a list; essentials only; day 29 the whole cart goes on sale; next morning he can't remember why he wanted half of it. |
+| DISCIPLINE. | Motivation Will Fail Your Budget. | "Save what's left" → zero every month while Shadow watches; then an automatic payday transfer saves his first $25 while he sleeps. |
 
 ### fs06 – "GIFTS." – The Christmas I Couldn't Afford (≈ 2:44)
 - Standalone (no references to earlier episodes – owner's request). Finn narrates in first person (`finnVO`).
