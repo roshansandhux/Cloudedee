@@ -562,6 +562,9 @@ export type ShadowProps = {
   bag?: number;
   /** DOPAMINE grown huge: discount stickers, dangling receipts, shopping bags + golden glow inside, 0..1 */
   stickers?: number;
+  /** TOO SMALL look (fs11): a giant magnifying glass held up at his side, 0..1; magTilt = degrees */
+  magnifier?: number;
+  magTilt?: number;
 };
 
 /** tiny sparkle on gold */
@@ -758,6 +761,15 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
               <path d="M -18 -60 Q 0 -96 18 -60" stroke="#1a0a12" strokeWidth={4} fill="none" />
             </g>
           ))}
+        </g>
+      )}
+      {(p.magnifier ?? 0) > 0 && (
+        <g opacity={p.magnifier} transform={`translate(175 -120) rotate(${(p.magTilt ?? -20) + Math.sin(frame / 14) * 3})`}>
+          <rect x={-9} y={-10} width={18} height={130} rx={8} fill="#3a2418" stroke="#1a0a12" strokeWidth={3} />
+          <circle cx={0} cy={-90} r={84} fill="#cfe4ff" opacity={0.25} />
+          <circle cx={0} cy={-90} r={84} fill="none" stroke="#c9a24a" strokeWidth={14} />
+          <circle cx={0} cy={-90} r={84} fill="none" stroke="#1a0a12" strokeWidth={3} />
+          <path d="M -46 -130 Q -30 -150 -6 -152" stroke="#ffffff" strokeWidth={8} fill="none" opacity={0.6} strokeLinecap="round" />
         </g>
       )}
       {(p.bag ?? 0) > 0 && (

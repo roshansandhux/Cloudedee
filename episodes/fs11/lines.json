@@ -1,0 +1,65 @@
+[
+  {
+    "id": "b01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, cold] you still can't.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "b02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[mocking] twenty-five dollars? that's not saving. that's a sandwich.",
+    "chars": 68,
+    "hasAudio": false
+  },
+  {
+    "id": "b03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[dry] it's a rounding error.",
+    "chars": 28,
+    "hasAudio": false
+  },
+  {
+    "id": "b04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[bored] you'll be a hundred before it buys anything.",
+    "chars": 52,
+    "hasAudio": false
+  },
+  {
+    "id": "b05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft] it's only a hundred and seventy-five. it doesn't matter.",
+    "chars": 63,
+    "hasAudio": false
+  },
+  {
+    "id": "b06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smooth] just borrow it. like everyone does.",
+    "chars": 44,
+    "hasAudio": false
+  },
+  {
+    "id": "b07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[small, unsure] it was too small…",
+    "chars": 33,
+    "hasAudio": false
+  }
+]

@@ -12,8 +12,9 @@ import {fs07} from './fs07';
 import {fs08} from './fs08';
 import {fs09} from './fs09';
 import {fs10} from './fs10';
+import {fs11} from './fs11';
 
-export const EPISODES: EpisodeDef[] = [ep00, ep01, fs01, fs02, fs03, fs04, fs05, fs06, fs07, fs08, fs09, fs10];
+export const EPISODES: EpisodeDef[] = [ep00, ep01, fs01, fs02, fs03, fs04, fs05, fs06, fs07, fs08, fs09, fs10, fs11];
 
 export const getEpisode = (id: string) => {
   const ep = EPISODES.find((e) => e.id === id);
