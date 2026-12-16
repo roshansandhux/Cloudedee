@@ -222,6 +222,12 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   subtle supernatural touch from Shadow. Natural, conversational, human narration. No greetings, intros, explanations or
   generic motivation. End on a hard cliffhanger, then cut into the story via a flashback card. Every second must earn
   the next. (The "narrator speaks rarely" rule applies to the story AFTER the hook.)
+- **Owner's standing requests (after fs06):** (1) NEVER reuse a hook style – every film opens a new way (script AND
+  animation: e.g. mid-action, a sound before picture, an object POV, a countdown, a voicemail, a reversed scene), and the
+  opening 15 s get the richest animation of the film. (2) **Shadow's lines only** get a small caption (on him or under the
+  picture); everyone else stays caption-free. (3) Narration voice trial: Microsoft Edge neural voices via `edge-tts`
+  (wrapper server `travisvn/openai-edge-tts` cloned in `.tools/openai-edge-tts`; needs host speech.platform.bing.com,
+  pass `--proxy "$HTTPS_PROXY"` in the cloud). Samples in `out/voice-samples/` – owner picks one before COSIGN.
 - Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
