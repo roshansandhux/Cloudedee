@@ -1,0 +1,74 @@
+[
+  {
+    "id": "b01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, warm] you're not like them.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "b02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, urgent] only 3 spots left.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "b03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, kind] invest in yourself.",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "b04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[cold, smooth] it's your mindset.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "b05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, close] winners don't wait.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "b06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, slow] nobody believes in you like I do.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "b07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, huge] now you be me.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "b08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[desperate whisper] you're one step away.",
+    "chars": 41,
+    "hasAudio": false
+  }
+]
