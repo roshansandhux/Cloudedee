@@ -416,6 +416,18 @@
       "file": "sfx/chips.wav",
       "duration": 2.64
     },
+    "liveHearts": {
+      "file": "sfx/liveHearts.wav",
+      "duration": 2.12
+    },
+    "refresh": {
+      "file": "sfx/refresh.wav",
+      "duration": 0.5
+    },
+    "applause": {
+      "file": "sfx/applause.wav",
+      "duration": 3.8
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -681,6 +693,14 @@
     "house": {
       "file": "music/house.wav",
       "duration": 27.429
+    },
+    "guruHype": {
+      "file": "music/guruHype.wav",
+      "duration": 16
+    },
+    "bakery": {
+      "file": "music/bakery.wav",
+      "duration": 22.857
     }
   }
 }

@@ -1413,6 +1413,63 @@ music.house = () => {
   return sequence({bpm: 70, bars: 8}, ev, {reverb: 0.6});
 };
 
+// ---------- FINN STICKS #9 "GURU." (the live stream, the fake timer, the bakery) ----------
+/** Live-stream hearts: a quick burst of bubbly pops rising in pitch. */
+sfx.liveHearts = () => {
+  const x = buf(1.4);
+  for (let i = 0; i < 12; i++) {
+    const t0 = i * 0.09 + rnd() * 0.04;
+    const f0 = 700 + i * 60 + rnd() * 200;
+    mix(x, env(osc(0.12, (t) => f0 * (1 + 3 * t), 'sine'), expDecay(30)), t0, 0.35);
+  }
+  return reverb(x, 0.2, 0.6);
+};
+/** Page refresh: a tiny swish + UI tick. */
+sfx.refresh = () => {
+  const x = buf(0.5);
+  mix(x, env(bandpass(noiseBuf(0.25), 2200, 2), (t, l) => Math.sin((Math.PI * t) / l)), 0, 0.35);
+  mix(x, env(osc(0.05, 1800, 'sine'), expDecay(90)), 0.24, 0.5);
+  return x;
+};
+/** Applause on the live stream (soft clap cloud). */
+sfx.applause = () => {
+  const len = 2.6;
+  const x = buf(len);
+  for (let i = 0; i < 260; i++) {
+    const t0 = rnd() * (len - 0.1);
+    mix(x, env(bandpass(noiseBuf(0.03), 1200 + rnd() * 1400, 1.5), expDecay(120)), t0, 0.25 * Math.sin((Math.PI * t0) / len));
+  }
+  return reverb(x, 0.3, 1);
+};
+/** Fake-inspirational guru anthem: big bright pads, four-on-the-floor, rising arps. */
+music.guruHype = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[48, 55, 60, 64], [55, 59, 62, 67], [57, 60, 64, 69], [53, 57, 60, 65]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    for (let b = 0; b < 4; b++) ev.push([bar * 4 + b, k.kick, 0.5]);
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, k.snare, 0.18]));
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5 + 0.5, k.hat, 0.07]);
+    ch.forEach((n) => ev.push([bar * 4, () => env(mix(osc(3.8, midi(n) * 1.003, 'saw'), osc(3.8, midi(n) * 0.997, 'saw'), 0, 1), adsr(0.3, 0.5, 0.6, 0.6)), 0.025]));
+    ev.push([bar * 4, () => env(lowpass(osc(3.6, midi(ch[0] - 12), 'saw'), 400), adsr(0.02, 0.3, 0.7, 0.4)), 0.12]);
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(osc(0.25, midi(ch[s % 4] + 12), 'tri'), expDecay(9)), 0.05]);
+  }
+  return sequence({bpm: 120, bars: 8}, ev, {reverb: 0.35});
+};
+/** Early-morning bakery: warm plucked guitar-ish loop, gentle and hopeful. */
+music.bakery = () => {
+  const ev = [];
+  const prog = [[50, 57, 62, 66], [47, 54, 59, 62], [43, 50, 55, 59], [45, 52, 57, 61]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5].forEach((b, i) => ev.push([bar * 4 + b, () => pluck(midi(ch[[0, 2, 1, 3, 2, 1, 3, 2][i]]), 1.4, 0.4), 0.18]));
+    ev.push([bar * 4, () => env(osc(3.8, midi(ch[0] - 12), 'sine'), adsr(0.05, 0.5, 0.6, 0.6)), 0.12]);
+    if (bar % 2 === 1) ev.push([bar * 4 + 2, () => glock(ch[3] + 12), 0.06]);
+  }
+  return sequence({bpm: 84, bars: 8}, ev, {reverb: 0.3});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

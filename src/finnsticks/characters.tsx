@@ -336,6 +336,9 @@ export type FinnProps = {
   skin?: Skin;
   /** headwear: backwards cap (Leo) */
   cap?: string;
+  /** fs09 baker (Rosa / Finn at the bakery): puffy white chef's hat + apron colour */
+  toque?: boolean;
+  apron?: string;
   /** GIFTS (fs06): red gift ribbons wrapped around the body, 0..4 (fractions fade the next band in); 4+ adds a bow */
   ribbons?: number;
 };
@@ -448,6 +451,21 @@ export const Finn: React.FC<FinnProps> = (p) => {
             <circle cx={0} cy={-544} r={9} fill={p.cap} stroke={OUT} strokeWidth={4} />
           </g>
         )}
+        {p.toque && (
+          <g>
+            <rect x={-92} y={-520} width={184} height={60} rx={10} fill="#fbf8f2" stroke={OUT} strokeWidth={SW} />
+            <path d="M -96 -516 Q -150 -560 -110 -610 Q -90 -660 -30 -640 Q 0 -690 50 -650 Q 110 -670 120 -610 Q 160 -560 96 -516 Z" fill="#fbf8f2" stroke={OUT} strokeWidth={SW} strokeLinejoin="round" />
+            <path d="M -40 -600 Q -30 -560 -40 -530 M 30 -610 Q 40 -570 30 -530" stroke="#d8d2c4" strokeWidth={5} fill="none" />
+          </g>
+        )}
+        {p.apron && (
+          <g>
+            <path d="M -50 -262 Q -30 -300 0 -300 Q 30 -300 50 -262" stroke={OUT} strokeWidth={6} fill="none" />
+            <path d={`M -80 -250 L 80 -250 L 92 -80 Q 0 -66 -92 -80 Z`} fill={p.apron} stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+            <rect x={-40} y={-190} width={80} height={46} rx={6} fill="none" stroke={OUT} strokeWidth={4} opacity={0.5} />
+            <path d="M -70 -240 L 70 -240" stroke="#fff" strokeWidth={4} opacity={0.3} />
+          </g>
+        )}
         {/* backpack straps */}
         {!noPack && [-62, 62].map((sx) => (
           <g key={sx}>
@@ -534,7 +552,12 @@ export type ShadowProps = {
   referee?: number;
   /** whistle at the mouth (blowing), 0..1 */
   blow?: number;
+  /** MENTOR look (fs09 "online guru"): slick gold-streaked quiff, face-mic headset, gold chain with a $ medallion, 0..1 */
+  guru?: number;
 };
+
+/** tiny sparkle on gold */
+const Glow2: React.FC<{x: number; y: number}> = ({x, y}) => <path d={`M ${x} ${y - 12} L ${x + 3} ${y - 3} L ${x + 12} ${y} L ${x + 3} ${y + 3} L ${x} ${y + 12} L ${x - 3} ${y + 3} L ${x - 12} ${y} L ${x - 3} ${y - 3} Z`} fill="#fff8e0" />;
 
 export const Shadow: React.FC<ShadowProps> = (p) => {
   const {frame, x = 0, y = 0, s = 1, facing = 1, emerge = 1, smile = 0, talk = 0, aura = 1, eyes = 'narrow', uid = 'shadow', lean = 0, look = {x: 0, y: 0}} = p;
@@ -695,6 +718,22 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
               <circle cx={18} cy={-170} r={12} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
             </g>
           )}
+        </g>
+      )}
+      {(p.guru ?? 0) > 0 && (
+        <g opacity={p.guru}>
+          {/* slick quiff */}
+          <path d={`M -96 -488 Q -120 -560 -40 -586 Q 40 -612 120 -566 Q ${150 + Math.sin(frame / 20) * 4} -540 108 -500 Q 60 -540 -10 -528 Q -60 -520 -96 -488 Z`} fill="#0e080b" stroke="#ff2b2b" strokeWidth={3} strokeLinejoin="round" />
+          <path d="M -50 -566 Q 30 -598 104 -560" stroke="#f2c14e" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.9} />
+          {/* face mic */}
+          <path d="M -124 -396 Q -128 -340 -96 -322 L -46 -318" stroke="#e8d2b0" strokeWidth={5} fill="none" strokeLinecap="round" />
+          <rect x={-136} y={-414} width={22} height={40} rx={10} fill="#e8d2b0" stroke="#2a1a05" strokeWidth={3} />
+          <circle cx={-44} cy={-318} r={8} fill="#3a3440" stroke="#e8d2b0" strokeWidth={3} />
+          {/* gold chain + $ medallion */}
+          <path d="M -70 -268 Q -40 -186 0 -176 Q 40 -186 70 -268" stroke="#f2c14e" strokeWidth={8} fill="none" strokeDasharray="10 5" />
+          <circle cx={0} cy={-160} r={30} fill="#f2c14e" stroke="#8a6410" strokeWidth={4} />
+          <text x={0} y={-146} textAnchor="middle" fontFamily="Bebas Neue, Impact, sans-serif" fontSize={40} fill="#5a3e06">$</text>
+          <Glow2 x={-18} y={-176} />
         </g>
       )}
       {p.badge && (
