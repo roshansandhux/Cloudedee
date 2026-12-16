@@ -428,6 +428,18 @@
       "file": "sfx/applause.wav",
       "duration": 3.8
     },
+    "orderDing": {
+      "file": "sfx/orderDing.wav",
+      "duration": 2.92
+    },
+    "doorbell": {
+      "file": "sfx/doorbell.wav",
+      "duration": 2.68
+    },
+    "tapeRip": {
+      "file": "sfx/tapeRip.wav",
+      "duration": 0.7
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -701,6 +713,10 @@
     "bakery": {
       "file": "music/bakery.wav",
       "duration": 22.857
+    },
+    "craving": {
+      "file": "music/craving.wav",
+      "duration": 26.667
     }
   }
 }
