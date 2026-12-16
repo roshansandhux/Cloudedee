@@ -17,7 +17,7 @@ import {CallSplit, FinnPhone, INS, INSERT, PhoneShot, clamp} from './scenesA';
 export const S6: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const wide = f >= s.at('n03') - 4;
+  const wide = f >= s.at('v06') - 4;
   if (!wide)
     return (
       <Stage
@@ -39,7 +39,7 @@ export const S6: React.FC = () => {
   return (
     <Stage
       theme="horror"
-      cam={drift(camKeys(f, [{f: s.at('n03') - 4, cam: {x: 960, y: 600, zoom: 1.5}}, {f: s.line('n03').end + 18, cam: {x: 960, y: 300, zoom: 0.75}}]), f, 0.3)}
+      cam={drift(camKeys(f, [{f: s.at('v06') - 4, cam: {x: 960, y: 600, zoom: 1.5}}, {f: s.line('v06').end + 18, cam: {x: 960, y: 300, zoom: 0.75}}]), f, 0.3)}
       set={<GreyPark frame={s.cue('callback')} grey={1} frozen />}
       front={
         <>
@@ -183,7 +183,7 @@ export const S8: React.FC = () => {
         theme="horror"
         cam={drift(camKeys(f, [{f: s.beat('think').start, cam: {x: 960, y: 560, zoom: 1.7}}, {f: s.at('f07'), cam: {x: 960, y: 520, zoom: 2.2}}]), f, 0.3)}
         set={<GreyPark frame={f} grey={0.2} />}
-        front={<FinnPhone uid="t-f" frame={f} x={960} mood={f >= s.at('f07') - 4 ? 'determined' : 'confused'} talk={s.mouth('finn')} scarf={0.8} />}
+        front={<FinnPhone uid="t-f" frame={f} x={960} mood={f >= s.at('f07') - 4 ? 'determined' : 'confused'} talk={s.mouth('finn')} scarf={0.8} look={f >= s.at('f07') - 4 ? {x: 0, y: 0} : {x: 0.2, y: 0.4}} />}
         overlay={
           <>
             <FilmLook frame={f} vignette={0.5} />
@@ -207,7 +207,7 @@ export const S9: React.FC = () => {
   const f = s.frame;
   const end = s.after('end');
   const note = f < s.cue('callMum');
-  const call = s.after('callMum') && f < s.at('n04') - 4;
+  const call = s.after('callMum') && f < s.at('f10') - 4;
   if (note)
     return (
       <Stage
@@ -251,9 +251,9 @@ export const S9: React.FC = () => {
   return (
     <Stage
       theme="horror"
-      cam={drift(camKeys(f, [{f: s.at('n04') - 4, cam: {x: 960, y: 560, zoom: 1.4}}, {f: s.cue('end'), cam: {x: 1200, y: 200, zoom: 0.85}}]), f, 0.3)}
+      cam={drift(camKeys(f, [{f: s.at('f10') - 4, cam: {x: 960, y: 530, zoom: 1.8}}, {f: s.line('f10').end, cam: {x: 960, y: 550, zoom: 2.1}}, {f: s.cue('end'), cam: {x: 1200, y: 200, zoom: 0.85}}]), f, 0.3)}
       set={<Balcony frame={f} />}
-      front={<Finn uid="e-f" frame={f} x={960} y={905} facing={1} mood="happy" look={{x: 0.6, y: -0.6}} arms={[{a: 14}, {a: 20, len: 72, bend: 20}]} scarf={1} blinkSeed={8} />}
+      front={<Finn uid="e-f" frame={f} x={960} y={905} facing={1} mood={f < s.line('f10').end ? 'sad' : 'happy'} talk={s.mouth('finn')} look={f < s.line('f10').end ? {x: 0, y: 0} : {x: 0.6, y: -0.6}} arms={[{a: 14}, {a: 20, len: 72, bend: 20}]} scarf={1} blinkSeed={8} />}
       overlay={
         <>
           <Light kind="night" strength={0.2} />
@@ -272,6 +272,7 @@ const EndCard: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill style={{background: '#000', opacity: o, justifyContent: 'center', alignItems: 'center', flexDirection: 'column'}}>
       <div style={{fontFamily: TITLE_FONT, fontSize: 150, color: '#ffffff', letterSpacing: 10, lineHeight: 1.05, opacity: 1 - q * 0.6}}>HANG UP.</div>
       <div style={{fontFamily: TITLE_FONT, fontSize: 150, color: '#ff3b30', letterSpacing: 10, lineHeight: 1.05, opacity: interpolate(t, [20, 36], [0, 1], clamp) * (1 - q * 0.6)}}>CALL BACK.</div>
+      <div style={{fontFamily: SUB_FONT, fontWeight: 700, fontSize: 40, color: '#ffffff', letterSpacing: 6, marginTop: 18, opacity: interpolate(t, [36, 52], [0, 1], clamp) * (1 - q * 0.6)}}>NEVER SHARE VERIFICATION CODES.</div>
       <div style={{fontFamily: SUB_FONT, fontWeight: 700, fontSize: 46, color: '#ffffff', letterSpacing: 3, marginTop: 46, opacity: q}}>Has a scammer ever called YOU?</div>
       <div style={{fontFamily: SUB_FONT, fontWeight: 500, fontSize: 26, color: '#b8b0b8', letterSpacing: 4, marginTop: 10, opacity: q}}>Tell Finn in the comments.</div>
       <div style={{fontFamily: SUB_FONT, fontWeight: 600, fontSize: 28, color: '#d8d0d8', letterSpacing: 12, marginTop: 46, opacity: interpolate(t, [50, 70], [0, 1], clamp)}}>FINN STICKS</div>

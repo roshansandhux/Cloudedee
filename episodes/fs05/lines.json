@@ -4,35 +4,26 @@
     "who": "finn",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[whisper, shaking] Fourteen thousand eight hundred dollars. Gone. In nine minutes.",
-    "chars": 82,
-    "hasAudio": false
-  },
-  {
-    "id": "n01",
-    "who": "fsNarrator",
-    "voice": "Kokoro am_michael (free, local) – deep, slow",
-    "voice_id": "",
-    "text": "[quiet, close] You think you'd hang up. Everyone thinks that.",
-    "chars": 61,
-    "hasAudio": false
+    "text": "[whisper, shaking] I just transferred fourteen thousand eight hundred dollars to a stranger. And I thanked him for helping me.",
+    "chars": 126,
+    "hasAudio": true
   },
   {
     "id": "f02",
     "who": "finn",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[whisper] He knew my name. My bank. The last four numbers on my card.",
-    "chars": 69,
-    "hasAudio": false
+    "text": "[whisper] You probably think you'd never fall for something like that. So did I.",
+    "chars": 80,
+    "hasAudio": true
   },
   {
-    "id": "n02",
-    "who": "fsNarrator",
-    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "id": "f09",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[slow, low] So tell me… if your bank called you right now… would you know?",
-    "chars": 74,
+    "text": "[slow, whisper] But what if he knew your name? Your bank? Even the last four digits of your card?",
+    "chars": 97,
     "hasAudio": false
   },
   {
@@ -41,6 +32,24 @@
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
     "text": "[calm, polite] Finn. We're not finished.",
+    "chars": 40,
+    "hasAudio": true
+  },
+  {
+    "id": "v01",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, calm] It was an ordinary afternoon. Then my bank called.",
+    "chars": 64,
+    "hasAudio": false
+  },
+  {
+    "id": "v02",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] Or at least… I thought they did.",
     "chars": 40,
     "hasAudio": false
   },
@@ -51,7 +60,7 @@
     "voice_id": "",
     "text": "[warm, professional] Hi Finn, this is Daniel from your bank's fraud team.",
     "chars": 73,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s03",
@@ -60,7 +69,7 @@
     "voice_id": "",
     "text": "[concerned] Did you just spend twelve hundred and forty dollars in another city?",
     "chars": 80,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f03",
@@ -69,7 +78,7 @@
     "voice_id": "",
     "text": "[shocked] What? No!",
     "chars": 19,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s04",
@@ -78,7 +87,7 @@
     "voice_id": "",
     "text": "[calm, soothing] Okay. Stay calm. I'm going to help you.",
     "chars": 56,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s05",
@@ -87,7 +96,7 @@
     "voice_id": "",
     "text": "[urgent, low] Someone is inside your account right now.",
     "chars": 55,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f04",
@@ -96,7 +105,7 @@
     "voice_id": "",
     "text": "[scared] How do you know my card numbers?",
     "chars": 41,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s06",
@@ -105,7 +114,7 @@
     "voice_id": "",
     "text": "[gentle] Because I'm your bank, Finn.",
     "chars": 37,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s07",
@@ -114,15 +123,15 @@
     "voice_id": "",
     "text": "[soft] Read me the code so I can block them.",
     "chars": 44,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
-    "id": "s08",
-    "who": "shadow",
-    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "id": "v03",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[pressing, quiet] Every second, they're taking more.",
-    "chars": 52,
+    "text": "[slow, quiet] The answer was literally written in front of me. But I was too scared to read it.",
+    "chars": 95,
     "hasAudio": false
   },
   {
@@ -132,33 +141,42 @@
     "voice_id": "",
     "text": "[slow, shaky] Four. Eight. One. Nine. Zero. Two.",
     "chars": 48,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s09",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[calm] Your account isn't safe. We need to move your savings to a safe account.",
-    "chars": 79,
+    "text": "[calm] Your savings aren't safe. We need to move them.",
+    "chars": 54,
+    "hasAudio": true
+  },
+  {
+    "id": "v04",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, heavy] That money took me months to save. All those early mornings. All those extra shifts. All those things I told myself I couldn't afford.",
+    "chars": 149,
     "hasAudio": false
   },
   {
-    "id": "s10",
-    "who": "shadow",
-    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "id": "v05",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[whisper] Don't tell anyone at the branch. Some of them are involved.",
-    "chars": 69,
+    "text": "[slow, broken] And in nine minutes… I gave it away.",
+    "chars": 51,
     "hasAudio": false
   },
   {
-    "id": "n03",
-    "who": "fsNarrator",
-    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "id": "v06",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[slow, quiet] The scariest part of a scam… is how polite it is.",
-    "chars": 63,
+    "text": "[slow, quiet] That's when I realized something. The man I trusted to stop the scam… was the scammer.",
+    "chars": 100,
     "hasAudio": false
   },
   {
@@ -166,17 +184,35 @@
     "who": "agent",
     "voice": "Kokoro af_heart (free, local)",
     "voice_id": "",
-    "text": "[warm, firm] Finn, we will never ask you to move money, or read us a code.",
-    "chars": 74,
-    "hasAudio": false
+    "text": "[warm, firm] Finn, never share a verification code with a caller. And never move money to protect it.",
+    "chars": 101,
+    "hasAudio": true
   },
   {
     "id": "a02",
     "who": "agent",
     "voice": "Kokoro af_heart (free, local)",
     "voice_id": "",
-    "text": "[warm, quick] Let's move fast. I'm freezing your account now.",
-    "chars": 61,
+    "text": "[warm, quick] I'm freezing your account now.",
+    "chars": 44,
+    "hasAudio": true
+  },
+  {
+    "id": "v07",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet] The bank managed to stop nine thousand dollars. But fifty-eight hundred was gone.",
+    "chars": 89,
+    "hasAudio": false
+  },
+  {
+    "id": "v08",
+    "who": "finnVO",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "text": "[quiet, tired] My ten months of freedom became six.",
+    "chars": 51,
     "hasAudio": false
   },
   {
@@ -184,9 +220,9 @@
     "who": "finn",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[quiet, tired] Six months. Not ten. But not zero.",
-    "chars": 49,
-    "hasAudio": false
+    "text": "[quiet, determined] At least… I still had six.",
+    "chars": 46,
+    "hasAudio": true
   },
   {
     "id": "s11",
@@ -195,60 +231,60 @@
     "voice_id": "",
     "text": "[calm, polite] Finn. We're not finished.",
     "chars": 40,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s12",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[kind] We can get your fifty-eight hundred back. Small fee. Five hundred dollars.",
-    "chars": 81,
-    "hasAudio": false
+    "text": "[kind] We can recover your fifty-eight hundred dollars. There's just a small processing fee. Five hundred dollars.",
+    "chars": 114,
+    "hasAudio": true
   },
   {
     "id": "f07",
     "who": "finn",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[firm, calm] Real help doesn't call me first.",
-    "chars": 45,
-    "hasAudio": false
+    "text": "[firm, calm] You know what's worse than getting scammed? Someone trying to sell you your own money back.",
+    "chars": 104,
+    "hasAudio": true
   },
   {
     "id": "m01",
     "who": "mum",
     "voice": "Kokoro bf_isabella (free, local)",
     "voice_id": "",
-    "text": "[warm, surprised] Finn? Is everything okay, sweetheart?",
-    "chars": 55,
-    "hasAudio": false
+    "text": "[warm, surprised] Finn? Is everything alright, sweetheart?",
+    "chars": 58,
+    "hasAudio": true
   },
   {
     "id": "f08",
     "who": "finn",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[gentle] Mum? If the bank ever calls you… hang up. Then call me.",
-    "chars": 64,
-    "hasAudio": false
+    "text": "[gentle] Mum… if someone calls saying they're your bank, hang up. Call the number on your card yourself. Promise me?",
+    "chars": 116,
+    "hasAudio": true
   },
   {
     "id": "m02",
     "who": "mum",
     "voice": "Kokoro bf_isabella (free, local)",
     "voice_id": "",
-    "text": "[soft laugh] Okay. I promise.",
-    "chars": 29,
-    "hasAudio": false
+    "text": "[soft] I promise.",
+    "chars": 17,
+    "hasAudio": true
   },
   {
-    "id": "n04",
-    "who": "fsNarrator",
-    "voice": "Kokoro am_michael (free, local) – deep, slow",
+    "id": "f10",
+    "who": "finn",
+    "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[slow, warm] They don't steal your money. They borrow your trust… and never give it back.",
-    "chars": 89,
+    "text": "[slow, quiet] You think you'd recognize a scammer. I thought I would, too. But they don't always sound dangerous. Sometimes… they sound like someone who wants to help.",
+    "chars": 167,
     "hasAudio": false
   }
 ]

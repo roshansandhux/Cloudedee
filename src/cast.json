@@ -238,5 +238,17 @@
       "speed": 0.95
     },
     "note": "Finn Sticks side character – Finn's mum, lavender book with bun and glasses."
+  },
+  "finnVO": {
+    "name": "Finn (voice-over)",
+    "voice": "Kokoro am_puck (free, local)",
+    "voice_id": "",
+    "tts": {
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "speed": 0.95
+    },
+    "bubble": "finn",
+    "note": "Finn narrating his own story – same voice as finn, no lip-sync on screen."
   }
 }

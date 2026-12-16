@@ -82,14 +82,13 @@ export const CallSplit: React.FC<{
 export const S1: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const phoneShot = f < s.cue('bench') || (s.after('eyes') && f < s.at('n02') - 4) || s.after('ring');
+  const phoneShot = f < s.cue('bench') || (s.after('eyes') && f < s.at('f09') - 4) || s.after('ring');
   const ringing = s.after('ring');
   const eyesO = s.after('eyes') && !s.after('ring') ? (Math.sin((f - s.cue('eyes')) * 0.7) > -0.2 ? 0.7 : 0.1) : 0;
   let cam: Cam;
   if (phoneShot) cam = ringing ? shake({...INS, zoom: 1.05 + (f - s.cue('ring')) * 0.002}, f, s.cue('ring'), 16, 6) : {...INS, zoom: 1.02 + f * 0.0012};
-  else if (f >= s.at('n02') - 4) cam = camKeys(f, [{f: s.at('n02') - 4, cam: {x: 960, y: 640, zoom: 1.5}}, {f: s.cue('ring'), cam: {x: 960, y: 560, zoom: 2.4}}]);
-  else if (f >= s.at('f02') - 4) cam = {x: 960, y: 540, zoom: 2.0};
-  else cam = camKeys(f, [{f: s.cue('bench'), cam: {x: 960, y: 480, zoom: 0.95}}, {f: s.at('f02'), cam: {x: 960, y: 520, zoom: 1.25}}]);
+  else if (f >= s.at('f09') - 4) cam = camKeys(f, [{f: s.at('f09') - 4, cam: {x: 960, y: 640, zoom: 1.5}}, {f: s.cue('ring'), cam: {x: 960, y: 560, zoom: 2.4}}]);
+  else cam = camKeys(f, [{f: s.cue('bench'), cam: {x: 960, y: 480, zoom: 0.95}}, {f: s.line('f02').end, cam: {x: 960, y: 540, zoom: 1.9}}]);
   cam = drift(cam, f, 0.35);
   return (
     <Stage
@@ -234,14 +233,14 @@ export const S3: React.FC = () => {
 export const S4: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const textShot = (s.after('text') && f < s.at('s07') - 4) || (s.after('pause') && f < s.at('s08') - 4);
+  const textShot = (s.after('text') && f < s.at('s07') - 4) || (s.after('pause') && f < s.at('f05') - 4);
   const sentFlash = s.after('sent') ? Math.max(0, 0.6 - (f - s.cue('sent')) / 15) : 0;
   if (textShot) {
     const pause = s.after('pause');
     return (
       <Stage
         theme="horror"
-        cam={pause ? camKeys(f, [{f: s.cue('pause'), cam: {x: INSERT, y: 560, zoom: 1.2}}, {f: s.at('s08') - 4, cam: {x: INSERT, y: 570, zoom: 2.0}}]) : {...INS, zoom: 1.03}}
+        cam={pause ? camKeys(f, [{f: s.cue('pause'), cam: {x: INSERT, y: 560, zoom: 1.2}}, {f: s.at('f05') - 4, cam: {x: INSERT, y: 570, zoom: 2.0}}]) : {...INS, zoom: 1.03}}
         front={
           <PhoneShot glow="#ffffff">
             <CodeTextScreen glowWarn={pause ? 0.5 + 0.5 * Math.sin(f / 5) : 0} />
@@ -256,7 +255,7 @@ export const S4: React.FC = () => {
       />
     );
   }
-  if (f >= s.at('s08') - 4 && f < s.at('f05') - 4)
+  if (s.after('sent') && f >= s.cue('sent') + 14)
     return (
       <Stage
         theme="horror"
@@ -264,7 +263,7 @@ export const S4: React.FC = () => {
         set={<CallRoom frame={f} />}
         front={
           <>
-            <Shadow uid="k-sh" frame={f} x={900} y={1000} s={1.5} emerge={1} smile={0.7} talk={s.mouth('shadow')} aura={1} badge="SECURITY" headset lean={10} look={{x: 0, y: 0.2}} />
+            <Shadow uid="k-sh" frame={f} x={900} y={1000} s={1.5} emerge={1} smile={0.7} talk={0} aura={1} badge="SECURITY" headset lean={10} look={{x: 0, y: 0.2}} />
             <Dark id="k-d" o={0.6} holes={[{x: 900, y: 450, r: 300}]} color="#020104" />
           </>
         }
@@ -318,7 +317,7 @@ export const S5: React.FC = () => {
   if (seg === 'call')
     return (
       <AbsoluteFill>
-        <CallSplit f={f} left={<GroceryStore frame={f} />} finnX={900} finnMood="worried" finnTalk={0} shTalk={s.mouth('shadow')} zl={1.7} zr={f >= s.at('s10') - 4 ? 2.1 : 1.6} lean={f >= s.at('s10') - 4 ? 12 : 0} smile={0.5} />
+        <CallSplit f={f} left={<GroceryStore frame={f} />} finnX={900} finnMood="worried" finnTalk={0} shTalk={s.mouth('shadow')} zl={1.7} zr={interpolate(f, [s.at('s09'), s.cue('outside')], [1.6, 2.1], clamp)} lean={12} smile={0.5} />
         <FilmLook frame={f} vignette={0.6} />
         <ClockBadge time={time} frame={f} />
       </AbsoluteFill>
