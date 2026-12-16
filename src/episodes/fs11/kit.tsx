@@ -5,7 +5,7 @@ import {AbsoluteFill, interpolate} from 'remotion';
 import {Finn, OUT, type FinnProps, type Skin} from '../../finnsticks/characters';
 import {Glow} from '../../finnsticks/kit';
 import {HAND_FONT, SUB_FONT, TITLE_FONT} from '../../lib/theme';
-import {clamp} from '../fs07/kit';
+import {Car, clamp} from '../fs07/kit';
 
 export const rnd = (i: number) => {
   const r = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
@@ -18,7 +18,7 @@ export const Marco: React.FC<FinnProps> = (p) => <Finn {...p} skin={MARCO_SKIN} 
 
 // ───────── the envelope ─────────
 /** Savings envelope "DAY 1" with tally marks (marks), thickness 0..1, amount label (optional). */
-export const SaveEnvelope: React.FC<{x: number; y: number; s?: number; rot?: number; marks?: number; fat?: number; label?: string; glow?: number}> = ({x, y, s = 1, rot = 0, marks = 0, fat = 0, label = 'DAY 1', glow = 0}) => (
+export const SaveEnvelope: React.FC<{x: number; y: number; s?: number; rot?: number; marks?: number; fat?: number; label?: string; glow?: number; crossed?: number; torn?: boolean; crumpled?: boolean}> = ({x, y, s = 1, rot = 0, marks = 0, fat = 0, label = 'DAY 1', glow = 0, crossed = 0, torn, crumpled}) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     {glow > 0 && <Glow x={0} y={0} r={360} color="#ffd87a" o={0.5 * glow} id={`env-g-${Math.round(x)}`} />}
     {/* bulge */}
@@ -26,6 +26,14 @@ export const SaveEnvelope: React.FC<{x: number; y: number; s?: number; rot?: num
     {fat > 0.2 && [0, 1, 2].map((i) => <rect key={i} x={-150 + i * 6} y={-112 - fat * 18 - i * 4} width={110} height={30} rx={4} fill="#8fc78a" stroke={OUT} strokeWidth={3} transform={`rotate(${-8 + i * 5})`} />)}
     <path d={`M -160 ${-100 - fat * 18} L 0 ${10} L 160 ${-100 - fat * 18}`} fill="none" stroke={OUT} strokeWidth={5} />
     <text x={-120} y={70} fontFamily={HAND_FONT} fontWeight={700} fontSize={54} fill="#1d2a6a">{label}</text>
+    {Array.from({length: Math.floor(crossed)}).map((_, i) => (
+      <g key={`x${i}`} transform={`translate(${-130 + (i % 2) * 120} ${-40 - Math.floor(i / 2) * 44}) rotate(${(i % 3) * 4 - 4})`}>
+        <text x={0} y={0} fontFamily={HAND_FONT} fontWeight={700} fontSize={38} fill="#1d2a6a" opacity={0.75}>DAY 1</text>
+        <path d="M -6 -12 L 104 -14" stroke="#b3121f" strokeWidth={5} strokeLinecap="round" />
+      </g>
+    ))}
+    {torn && <path d={`M -160 ${-100 - fat * 18} L -120 ${-120 - fat * 18} L -90 ${-96 - fat * 18} L -50 ${-124 - fat * 18} L -10 ${-98 - fat * 18} L 30 ${-126 - fat * 18} L 70 ${-100 - fat * 18} L 110 ${-122 - fat * 18} L 160 ${-100 - fat * 18}`} fill="#e8d6a8" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />}
+    {crumpled && [[-120, -60, 60, 30], [-20, 40, 90, -10], [40, -70, 130, 20], [-140, 20, -60, 80]].map(([a, b, c, d], i) => <path key={`c${i}`} d={`M ${a} ${b} L ${c} ${d}`} stroke="#b8a678" strokeWidth={4} />)}
     {Array.from({length: Math.floor(marks)}).map((_, i) => {
       const g = Math.floor(i / 5);
       const k = i % 5;
@@ -51,7 +59,7 @@ export const Bill: React.FC<{x: number; y: number; s?: number; rot?: number; v?:
 );
 
 // ───────── "what $25 could buy" pictures (local, ~200 wide) ─────────
-export type Treat = 'pizza' | 'game' | 'movie' | 'tacos' | 'sandwich';
+export type Treat = 'pizza' | 'game' | 'movie' | 'tacos' | 'sandwich' | 'concert' | 'sneakers';
 export const TreatArt: React.FC<{kind: Treat}> = ({kind}) => (
   <g>
     {kind === 'pizza' && (
@@ -87,6 +95,22 @@ export const TreatArt: React.FC<{kind: Treat}> = ({kind}) => (
             <path d="M -40 14 Q 0 -40 40 14" stroke="#d0342c" strokeWidth={8} fill="none" />
           </g>
         ))}
+      </g>
+    )}
+    {kind === 'concert' && (
+      <g>
+        <rect x={-130} y={-110} width={260} height={220} fill="#1a0e2a" />
+        {[-70, 0, 70].map((bx, i) => <path key={bx} d={`M ${bx} -110 L ${bx - 60} 60 L ${bx + 60} 60 Z`} fill={['#ff4a8a', '#5ad0ff', '#ffd060'][i]} opacity={0.55} />)}
+        <rect x={-110} y={30} width={220} height={20} fill="#3a2a4a" />
+        {Array.from({length: 9}).map((_, i) => <circle key={i} cx={-100 + i * 25} cy={80 + (i % 2) * 8} r={16} fill="#0a0612" />)}
+        {[-60, 20, 80].map((hx) => <path key={hx} d={`M ${hx} 70 L ${hx + 8} 20`} stroke="#0a0612" strokeWidth={8} strokeLinecap="round" />)}
+      </g>
+    )}
+    {kind === 'sneakers' && (
+      <g>
+        <path d="M -100 30 L -90 -30 Q -40 -30 -20 -60 L 30 -50 Q 40 0 100 10 L 100 40 Z" fill="#f2f2f6" stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M -100 40 L 100 40" stroke="#d0342c" strokeWidth={14} />
+        <path d="M -60 -10 Q 0 -30 40 0" stroke="#3a8aff" strokeWidth={10} fill="none" />
       </g>
     )}
     {kind === 'sandwich' && (
@@ -428,5 +452,212 @@ export const WallClock: React.FC<{x: number; y: number; h: number; m: number; s?
     <path d="M 0 0 L 0 -52" stroke={OUT} strokeWidth={10} strokeLinecap="round" transform={`rotate(${(h % 12) * 30 + m * 0.5})`} />
     <path d="M 0 0 L 0 -80" stroke={OUT} strokeWidth={6} strokeLinecap="round" transform={`rotate(${m * 6})`} />
     <circle r={8} fill="#b3121f" />
+  </g>
+);
+
+// ═════════ remake additions: snow road, tow truck, estimate, claw fog writing, screens, concert, envelope stack ═════════
+
+/** Night (or dawn) highway shoulder in falling snow. Car parked; hazards blink; hood smoke (smoke 0..1). */
+export const SnowRoad: React.FC<{frame: number; dawn?: number; smoke?: number; hazards?: boolean; tow?: number; carX?: number}> = ({frame, dawn = 0, smoke = 0, hazards = true, tow = -1, carX = 900}) => {
+  const blink = hazards && Math.floor(frame / 9) % 2 === 0;
+  const mix = (a: string, b: string) => (dawn > 0.5 ? b : a);
+  return (
+    <g>
+      <defs>
+        <linearGradient id="snr-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={mix('#070a18', '#3a4a8a')} />
+          <stop offset="0.7" stopColor={mix('#1a2440', '#f6a070')} />
+          <stop offset="1" stopColor={mix('#2a3456', '#ffd8a0')} />
+        </linearGradient>
+      </defs>
+      <rect x={-400} y={-300} width={2720} height={1300} fill="url(#snr-sky)" />
+      {dawn > 0 && <circle cx={1500} cy={690 - dawn * 120} r={130} fill="#ffe8a0" opacity={dawn} />}
+      {/* far pines */}
+      {Array.from({length: 22}).map((_, i) => {
+        const px = -380 + i * 130 + rnd(i) * 40;
+        const h = 160 + rnd(i + 5) * 140;
+        return <path key={i} d={`M ${px} 700 L ${px + 50} ${700 - h} L ${px + 100} 700 Z`} fill={mix('#0e1424', '#3a3050')} />;
+      })}
+      <rect x={-400} y={700} width={2720} height={130} fill={mix('#d8e2f0', '#fff0e0')} />
+      <rect x={-400} y={830} width={2720} height={400} fill={mix('#2a2e3a', '#5a5060')} />
+      {Array.from({length: 10}).map((_, i) => <rect key={i} x={-400 + i * 300} y={1000} width={160} height={14} fill="#f4f0e8" opacity={0.6} />)}
+      {/* guard rail */}
+      <rect x={-400} y={760} width={2720} height={18} fill="#9aa2b0" stroke={OUT} strokeWidth={3} />
+      {Array.from({length: 14}).map((_, i) => <rect key={i} x={-380 + i * 200} y={760} width={14} height={80} fill="#7a8290" />)}
+      {/* street lamp */}
+      <g>
+        <rect x={180} y={260} width={18} height={580} fill="#3a3e4a" />
+        <path d="M 189 260 Q 189 220 260 220 L 300 220" stroke="#3a3e4a" strokeWidth={14} fill="none" />
+        <ellipse cx={300} cy={232} rx={40} ry={14} fill="#ffd08a" />
+        <path d="M 270 240 L 120 840 L 480 840 L 330 240 Z" fill="#ffd08a" opacity={0.12 * (1 - dawn)} />
+      </g>
+      {/* car on the shoulder (tow lifts it) */}
+      <g transform={tow >= 0 ? `translate(${tow * 1400} 0) rotate(${-6 * Math.min(1, tow * 6)} ${carX + 380} 900)` : undefined}>
+        <Car x={carX} y={900} s={0.9} color="#4e7fd8" frame={frame} />
+        {[carX + 330, carX - 330].map((hx) => <Glow key={hx} x={hx} y={790} r={blink ? 120 : 40} color="#ff9a2a" o={blink ? 0.9 : 0.2} id={`hz-${Math.round(hx)}`} />)}
+        {smoke > 0 && Array.from({length: 6}).map((_, i) => {
+          const t = ((frame + i * 14) % 84) / 84;
+          return <circle key={i} cx={carX + 280 + t * 60 + Math.sin(t * 6 + i) * 20} cy={760 - t * 300} r={30 + t * 70} fill="#c8ccd6" opacity={smoke * 0.55 * (1 - t)} />;
+        })}
+      </g>
+      {/* snow */}
+      {Array.from({length: 90}).map((_, i) => (
+        <circle key={i} cx={((rnd(i) * 2800 + frame * (0.8 + rnd(i + 2)) * 2 + Math.sin(frame / 20 + i) * 20) % 2800) - 440} cy={((rnd(i + 1) * 1300 + frame * (2 + rnd(i + 3) * 2.5)) % 1300) - 260} r={2 + rnd(i + 4) * 5} fill="#fff" opacity={0.8} />
+      ))}
+    </g>
+  );
+};
+
+/** Tow truck (world, feet at y). Beacons sweep. */
+export const TowTruck: React.FC<{x: number; y: number; frame: number; s?: number}> = ({x, y, frame, s = 1}) => {
+  const on = Math.floor(frame / 6) % 2 === 0;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <Glow x={-140} y={-360} r={on ? 420 : 200} color="#ff9a2a" o={on ? 0.55 : 0.25} id="tow-g" />
+      <path d="M -420 -60 L -420 -300 L -260 -300 L -200 -200 L -40 -200 L -40 -60 Z" fill="#e8a02a" stroke={OUT} strokeWidth={8} strokeLinejoin="round" />
+      <rect x={-400} y={-280} width={120} height={80} rx={8} fill="#9fc0d8" stroke={OUT} strokeWidth={5} />
+      <rect x={-40} y={-120} width={420} height={60} fill="#5a5e66" stroke={OUT} strokeWidth={6} />
+      <path d="M 40 -120 L 300 -330 L 330 -310 L 80 -120 Z" fill="#3a3e4a" stroke={OUT} strokeWidth={5} />
+      <path d="M 315 -320 L 360 -120" stroke={OUT} strokeWidth={4} />
+      <rect x={-320} y={-330} width={110} height={30} rx={10} fill={on ? '#ffb03a' : '#8a5a1a'} stroke={OUT} strokeWidth={4} />
+      <text x={-230} y={-150} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={34} fill="#16111a">DALE'S</text>
+      {[-320, 220].map((wx) => <circle key={wx} cx={wx} cy={-50} r={56} fill="#1c1c22" stroke={OUT} strokeWidth={7} />)}
+    </g>
+  );
+};
+
+/** Estimate slip under a wiper (world). */
+export const Estimate: React.FC<{x: number; y: number; s?: number; rot?: number; flap?: number}> = ({x, y, s = 1, rot = 0, flap = 0}) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot + flap}) scale(${s})`}>
+    <rect x={-170} y={-220} width={340} height={440} fill="#fffaf0" stroke={OUT} strokeWidth={6} />
+    <rect x={-170} y={-220} width={340} height={70} fill="#e8c24e" stroke={OUT} strokeWidth={6} />
+    <text x={0} y={-172} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={46} fill="#16111a">DALE'S GARAGE</text>
+    <text x={-140} y={-100} fontFamily={SUB_FONT} fontWeight={800} fontSize={26} fill="#5a5464">ESTIMATE</text>
+    <text x={-140} y={-50} fontFamily={HAND_FONT} fontWeight={700} fontSize={34} fill="#1d2a6a">Alternator</text>
+    <text x={-140} y={0} fontFamily={HAND_FONT} fontWeight={700} fontSize={34} fill="#1d2a6a">+ tow + labour</text>
+    <path d="M -140 40 L 140 40" stroke="#c8c0b0" strokeWidth={3} />
+    <text x={0} y={130} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={120} fill="#d0342c">$612</text>
+    <text x={0} y={190} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={22} fill="#5a5464">PAY BEFORE RELEASE</text>
+    <rect x={-200} y={-250} width={400} height={26} rx={10} fill="#1a1a22" />
+  </g>
+);
+
+/** Fogged car window close-up (fills 1920×1080): night outside, fog, a claw writes `text` (p 0..1). */
+export const FogWindow: React.FC<{frame: number; p: number; text: string; dawn?: boolean}> = ({frame, p, text, dawn}) => {
+  const W = 1500;
+  const tipX = 220 + p * W * 0.92;
+  return (
+    <g>
+      <rect x={-400} y={-300} width={2720} height={1400} fill={dawn ? '#5a4a6a' : '#0a0e1c'} />
+      {Array.from({length: 30}).map((_, i) => <circle key={i} cx={rnd(i) * 1920} cy={((rnd(i + 1) * 1100 + frame * 3) % 1100) - 20} r={3 + rnd(i + 2) * 4} fill="#fff" opacity={0.5} />)}
+      <Glow x={1500} y={300} r={500} color="#ff9a2a" o={Math.floor(frame / 9) % 2 ? 0.35 : 0.1} id="fw-hz" />
+      <defs>
+        <clipPath id="fw-clip">
+          <rect x={0} y={0} width={220 + p * W} height={1080} />
+        </clipPath>
+      </defs>
+      <rect x={60} y={120} width={1800} height={760} rx={90} fill="#c8d4e4" opacity={0.78} />
+      {Array.from({length: 26}).map((_, i) => <circle key={i} cx={120 + rnd(i + 9) * 1680} cy={150 + rnd(i + 11) * 700} r={6 + rnd(i) * 12} fill="#eef4fa" opacity={0.5} />)}
+      <g clipPath="url(#fw-clip)">
+        <text x={220} y={560} fontFamily={HAND_FONT} fontWeight={700} fontSize={170} fill={dawn ? '#3a2a4a' : '#0e1428'} opacity={0.92}>{text}</text>
+      </g>
+      <rect x={60} y={120} width={1800} height={760} rx={90} fill="none" stroke="#1a1c24" strokeWidth={44} />
+      {p > 0 && p < 1 && (
+        <g transform={`translate(${tipX} ${520 + Math.sin(p * 40) * 40}) rotate(-30)`}>
+          {[-26, 0, 26].map((cx, i) => <path key={i} d={`M ${cx} 0 Q ${cx + 10} 120 ${cx + 30} 320 L ${cx + 60} 320 Q ${cx + 30} 120 ${cx + 14} -10 Z`} fill="#0a0610" stroke="#ff3b30" strokeWidth={2} />)}
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** Bank app screen (phone-local): battery %, balance. */
+export const BankScreen: React.FC<{t: number; amount: string; battery?: number; red?: boolean; note?: string}> = ({t, amount, battery = 4, red = true, note}) => (
+  <g>
+    <rect x={-246} y={-476} width={492} height={952} rx={44} fill="#0e1a2a" />
+    <text x={-200} y={-430} fontFamily={SUB_FONT} fontWeight={800} fontSize={24} fill="#f2f4fa">9:47 PM</text>
+    <g transform="translate(150 -440)">
+      <rect x={0} y={0} width={60} height={28} rx={6} fill="none" stroke={battery < 10 ? '#ff3b30' : '#f2f4fa'} strokeWidth={3} />
+      <rect x={4} y={4} width={Math.max(3, (52 * battery) / 100)} height={20} rx={3} fill={battery < 10 ? '#ff3b30' : '#7fe8a8'} />
+      <text x={-10} y={23} textAnchor="end" fontFamily={SUB_FONT} fontWeight={800} fontSize={22} fill={battery < 10 ? '#ff3b30' : '#f2f4fa'}>{battery}%</text>
+    </g>
+    <text x={0} y={-300} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={30} fill="#8fb0d8">MY BANK</text>
+    <text x={0} y={-220} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={700} fontSize={28} fill="#8a8a9a">Available balance</text>
+    <text x={0} y={-100} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={160} fill={red ? '#ff6a5a' : '#7fe8a8'} opacity={interpolate(t, [0, 10], [0, 1], clamp)}>{amount}</text>
+    {note && <text x={0} y={20} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={700} fontSize={28} fill="#8a8a9a">{note}</text>}
+  </g>
+);
+
+/** Group chat (phone-local). msgs reveal over t. */
+export const ChatScreen: React.FC<{t: number; title: string; msgs: {who: string; text: string; me?: boolean; color?: string}[]; every?: number}> = ({t, title, msgs, every = 16}) => (
+  <g>
+    <rect x={-246} y={-476} width={492} height={952} rx={44} fill="#f4f0fa" />
+    <rect x={-246} y={-476} width={492} height={130} rx={44} fill="#2a2440" />
+    <text x={0} y={-390} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={32} fill="#fff">{title}</text>
+    {msgs.map((m, i) => {
+      const k = interpolate(t, [i * every, i * every + 6], [0, 1], clamp);
+      if (k <= 0) return null;
+      const y = -300 + i * 150;
+      const w = Math.min(400, 60 + m.text.length * 17);
+      const x = m.me ? 220 - w : -220;
+      return (
+        <g key={i} opacity={k} transform={`translate(0 ${(1 - k) * 20})`}>
+          {!m.me && <text x={x + 10} y={y - 8} fontFamily={SUB_FONT} fontWeight={800} fontSize={20} fill={m.color ?? '#6a5a8a'}>{m.who}</text>}
+          <rect x={x} y={y} width={w} height={84} rx={24} fill={m.me ? '#3a8aff' : '#fff'} stroke="#ddd6ea" strokeWidth={2} />
+          <text x={x + 24} y={y + 54} fontFamily={SUB_FONT} fontWeight={700} fontSize={30} fill={m.me ? '#fff' : '#16111a'}>{m.text}</text>
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Concert (world): stage, sweeping beams, crowd silhouettes. */
+export const Concert: React.FC<{frame: number}> = ({frame}) => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1400} fill="#0e061a" />
+    <rect x={260} y={300} width={1400} height={260} fill="#2a1a3a" stroke="#0a0410" strokeWidth={8} />
+    {[0, 1, 2, 3, 4].map((i) => {
+      const a = Math.sin(frame / 12 + i * 1.3) * 28;
+      return <path key={i} d={`M ${400 + i * 280} 300 L ${400 + i * 280 - 260} 1100 L ${400 + i * 280 + 260} 1100 Z`} fill={['#ff4a8a', '#5ad0ff', '#ffd060', '#a06aff', '#4aff9a'][i]} opacity={0.22 + 0.12 * Math.sin(frame / 5 + i)} transform={`rotate(${a} ${400 + i * 280} 300)`} />;
+    })}
+    {Array.from({length: 40}).map((_, i) => <circle key={i} cx={rnd(i) * 1920} cy={rnd(i + 2) * 300} r={4} fill="#fff" opacity={Math.abs(Math.sin(frame / 6 + i))} />)}
+    {Array.from({length: 30}).map((_, i) => {
+      const hx = -300 + i * 90 + rnd(i) * 30;
+      const bob = Math.abs(Math.sin(frame / 5 + i)) * 26;
+      return (
+        <g key={i} transform={`translate(${hx} ${1000 - bob - (i % 2) * 30})`}>
+          <ellipse cx={0} cy={0} rx={48} ry={140} fill="#07030c" />
+          <circle cx={0} cy={-150} r={42} fill="#07030c" />
+          {i % 3 === 0 && <path d={`M 20 -100 L 50 ${-260 + bob}`} stroke="#07030c" strokeWidth={22} strokeLinecap="round" />}
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Savings app (phone-local) – Marco's. */
+export const SavingsScreen: React.FC<{t: number; amount: number; label?: string}> = ({t, amount, label = 'PAYDAY ENVELOPES'}) => (
+  <g>
+    <rect x={-246} y={-476} width={492} height={952} rx={44} fill="#0e2a22" />
+    <text x={0} y={-340} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={28} fill="#8fd8b8">{label}</text>
+    <text x={0} y={-200} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={150} fill="#7fe8a8">${Math.round(interpolate(t, [0, 40], [0, amount], clamp)).toLocaleString('en-US')}</text>
+    {Array.from({length: 12}).map((_, i) => {
+      const h = 30 + i * 22;
+      return <rect key={i} x={-200 + i * 34} y={250 - h * interpolate(t, [i * 2, i * 2 + 20], [0, 1], clamp)} width={24} height={h * interpolate(t, [i * 2, i * 2 + 20], [0, 1], clamp)} rx={4} fill="#3ac88a" />;
+    })}
+    <text x={0} y={320} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={700} fontSize={26} fill="#8fd8b8">$25 every payday</text>
+  </g>
+);
+
+/** Pile of envelopes in the drawer / in hand. n = how many. */
+export const EnvelopeStack: React.FC<{x: number; y: number; n: number; s?: number; glow?: number}> = ({x, y, n, s = 1, glow = 0}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    {glow > 0 && <Glow x={0} y={-40} r={420} color="#ffd87a" o={0.6 * glow} id={`es-${Math.round(x)}`} />}
+    {Array.from({length: Math.min(n, 26)}).map((_, i) => (
+      <g key={i} transform={`translate(${(rnd(i) - 0.5) * 30} ${-i * 9}) rotate(${(rnd(i + 3) - 0.5) * 8})`}>
+        <rect x={-160} y={-24} width={320} height={48} rx={6} fill={i % 2 ? '#e8d6a8' : '#dcc898'} stroke={OUT} strokeWidth={4} />
+        {i === Math.min(n, 26) - 1 && <text x={-120} y={14} fontFamily={HAND_FONT} fontWeight={700} fontSize={30} fill="#1d2a6a">DAY 1</text>}
+      </g>
+    ))}
   </g>
 );

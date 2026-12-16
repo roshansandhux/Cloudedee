@@ -1,307 +1,494 @@
-// FINN STICKS #11 "DAY 1." – scenes 4–7 (the doubt, five o'clock, the garage, day 1 again).
+// FINN STICKS #11 "DAY 1." (remake) – scenes 4–8 (the fall, everyone misses one, 26 paydays, back to the snow, day 1 again).
 import React from 'react';
-import {Easing} from 'remotion';
+import {Easing, interpolate} from 'remotion';
 import {useScene} from '../../engine/SceneContext';
 import {Stage} from '../../stage/Stage';
-import {camKeys, drift, type Cam} from '../../stage/camera';
+import {camKeys, drift, shake, type Cam} from '../../stage/camera';
 import {Finn, Shadow} from '../../finnsticks/characters';
 import {Dark, FilmLook, Glow} from '../../finnsticks/kit';
 import {BookPerson} from '../fs04/kit';
 import {SL} from '../fs07/scenes';
-import {Caption, Car, Counter, LinesCard, TitleCard} from '../fs07/kit';
+import {BusStop, Caption, Counter, LinesCard, TitleCard, Whisper, clamp} from '../fs07/kit';
+import {Balance} from '../fs08/kit';
 import {PhoneShot} from '../fs09/scenes';
-import {Bill, Garage, Kiosk, Kitchen, LoanAd, Marco, PayScreen, SaveEnvelope, SunsetRoad, WallClock, Warehouse} from './kit';
-import {PH, PHONE_HOLD, SHOLD, lensAt, lerp} from './scenes';
+import {Bill, ChatScreen, Concert, EnvelopeStack, Garage, Kitchen, LensView, LoanAd, Marco, SaveEnvelope, SnowRoad, Warehouse} from './kit';
+import {ENV_HOLD, PH, lensAt, lerp} from './scenes';
 
-// ════════════ 4. THE DOUBT ════════════
+const SH_ARMS: [{a: number; len?: number; bend?: number}, {a: number; len?: number; bend?: number}] = [{a: 30, len: 160, bend: 10}, {a: 70, len: 200, bend: 20}];
+
+/** Close-up of the open kitchen drawer with n envelopes inside (fills the frame). */
+const DrawerClose: React.FC<{n: number; glow?: number}> = ({n, glow = 0}) => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1400} fill="#4a4a5e" />
+    <rect x={260} y={180} width={1400} height={760} rx={20} fill="#2a2a38" stroke="#16111a" strokeWidth={14} />
+    <rect x={300} y={220} width={1320} height={680} fill="#14141c" />
+    <rect x={260} y={900} width={1400} height={140} fill="#5a5a6e" stroke="#16111a" strokeWidth={10} />
+    <rect x={880} y={950} width={160} height={30} rx={12} fill="#2a2a33" />
+    {glow > 0 && <Glow x={960} y={600} r={700} color="#ffd87a" o={0.4 * glow} id="dc-g" />}
+    {Array.from({length: n}).map((_, i) => (
+      <g key={i} transform={`translate(${520 + (i % 4) * 300 + (Math.floor(i / 4) % 2) * 60} ${800 - Math.floor(i / 4) * 70}) rotate(${((i * 37) % 14) - 7})`}>
+        <rect x={-150} y={-55} width={300} height={110} rx={8} fill={i % 2 ? '#e8d6a8' : '#dcc898'} stroke="#16111a" strokeWidth={4} />
+        <text x={-120} y={20} fontFamily="'Comic Neue', cursive" fontWeight={700} fontSize={36} fill="#1d2a6a">DAY 1</text>
+      </g>
+    ))}
+  </g>
+);
+
+// ════════════ 4. THE FALL ════════════
 export const S5: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const MA = s.cue('marco');
-  const TH = s.cue('thin');
-  const KI = s.cue('kiosk');
-  const BA = s.cue('back');
-  const phase = s.after('back') ? 'back' : s.after('kiosk') ? 'kiosk' : s.after('thin') ? 'thin' : 'marco';
+  const CH = s.cue('chat');
+  const TE = s.cue('tempt');
+  const RI = s.cue('rip');
+  const CO = s.cue('concert');
+  const HU = s.cue('hush');
+  const MO = s.cue('morning');
+  const HG = s.cue('huge');
+  const DR = s.cue('drawer');
+  const phase = s.after('drawer') ? 'drawer' : s.after('huge') ? 'huge' : s.after('morning') ? 'morning' : s.after('hush') ? 'hush' : s.after('concert') ? 'concert' : s.after('rip') ? 'rip' : s.after('tempt') ? 'tempt' : 'chat';
   let cam: Cam;
   switch (phase) {
-    case 'marco':
-      cam = camKeys(f, [{f: MA, cam: {x: 960, y: 520, zoom: 1.2}}, {f: TH, cam: {x: 980, y: 500, zoom: 1.35}}]);
+    case 'chat':
+      cam = PH;
       break;
-    case 'thin':
-      cam = camKeys(f, [{f: TH, cam: {x: 760, y: 620, zoom: 2.0}}, {f: KI, cam: {x: 760, y: 640, zoom: 2.3}}]);
+    case 'tempt':
+      cam = camKeys(f, [{f: TE, cam: {x: 960, y: 540, zoom: 1.05}}, {f: RI, cam: {x: 1000, y: 500, zoom: 1.25}}]);
       break;
-    case 'kiosk':
-      cam = camKeys(f, [{f: KI, cam: {x: 1000, y: 520, zoom: 1.1}}, {f: BA, cam: {x: 960, y: 500, zoom: 1.3}}]);
+    case 'rip':
+      cam = shake({x: 720, y: 600, zoom: 2.4}, f, RI + 4, 16, 10);
+      break;
+    case 'concert':
+      cam = shake(camKeys(f, [{f: CO, cam: {x: 960, y: 600, zoom: 1.0}}, {f: HU, cam: {x: 960, y: 640, zoom: 1.2}}]), f, CO, 100, 3);
+      break;
+    case 'morning':
+      cam = camKeys(f, [{f: MO, cam: {x: 820, y: 600, zoom: 1.9}}, {f: HG, cam: {x: 860, y: 560, zoom: 1.45}}]);
+      break;
+    case 'huge':
+      cam = camKeys(f, [{f: HG, cam: {x: 960, y: 560, zoom: 1.2}}, {f: HG + 40, cam: {x: 1000, y: 500, zoom: 0.95}, ease: Easing.out(Easing.cubic)}]);
+      break;
+    case 'drawer':
+      cam = camKeys(f, [{f: DR, cam: {x: 1000, y: 620, zoom: 1.5}}, {f: DR + 90, cam: {x: 1010, y: 660, zoom: 1.8}}]);
       break;
     default:
-      cam = camKeys(f, [{f: BA, cam: {x: 860, y: 560, zoom: 1.7}}, {f: BA + 130, cam: {x: 900, y: 520, zoom: 1.3}}]);
+      cam = {x: 960, y: 540, zoom: 1};
   }
-  const lens = lensAt(1560, 905, 1.1, -1);
-  const putBack = phase === 'back' ? lerp(f, BA + 10, BA + 40, 0, 1) : 0;
+  const SX = 1360;
+  const lens = lensAt(SX, 905, 1.3, -1);
+  const toss = phase === 'drawer' ? lerp(f, DR + 20, DR + 40, 0, 1) : 0;
+  const open = phase === 'drawer' ? (f < DR + 60 ? lerp(f, DR, DR + 14, 0, 1) : lerp(f, DR + 60, DR + 66, 1, 0)) : 0;
   return (
     <Stage
       theme="horror"
       cam={drift(cam, f, 0.25)}
       set={
-        phase === 'marco' || phase === 'thin' ? (
+        phase === 'chat' ? (
+          <PhoneShot f={f} bg={<Kitchen frame={f} sunset />} glow="#ff8ad0">
+            <ChatScreen
+              t={f - CH - 6}
+              title="THE CREW (6)"
+              msgs={[
+                {who: 'MARCO', text: 'CONCERT TONIGHT!!', color: '#2f8a7c'},
+                {who: 'JESS', text: '2 seats left', color: '#c0392b'},
+                {who: 'DEV', text: '$175 each', color: '#5a3ab8'},
+                {who: 'MARCO', text: 'finn you in??', color: '#2f8a7c'},
+              ]}
+            />
+          </PhoneShot>
+        ) : phase === 'concert' ? (
           <>
-            <Warehouse frame={f} />
-            <Marco frame={f} x={1180} y={905} facing={-1} mood="laugh" look={{x: -0.8, y: 0}} arms={[{a: 14}, {a: 150, len: 120, bend: 10}]} hold={<g transform="rotate(-20)"><rect x={-60} y={-60} width={120} height={60} rx={6} fill="#ffcf4a" stroke="#16111a" strokeWidth={4} /><text x={0} y={-22} textAnchor="middle" fontFamily="'Bebas Neue', Impact, sans-serif" fontSize={30} fill="#b3121f">FLOOR</text></g>} blinkSeed={7} />
-            <Finn uid="mc-f" frame={f} x={760} y={905} mood={phase === 'thin' ? 'sad' : 'smile'} look={phase === 'thin' ? {x: 0, y: 0.8} : {x: 0.8, y: -0.2}} arms={[{a: 14}, {a: 70, len: 110, bend: 30}]} hold={<g transform="translate(10 40) scale(0.3)"><SaveEnvelope x={0} y={0} marks={14} fat={0.3} /></g>} blinkSeed={4} />
+            <Concert frame={f} />
+            <Finn uid="cc-f" frame={f} x={820} y={1080 - Math.abs(Math.sin(f / 5)) * 30} mood="laugh" look={{x: 0.2, y: -0.6}} arms={[{a: 160, len: 120, bend: 10}, {a: 170, len: 120, bend: 10}]} noPack blinkSeed={4} />
+            <Marco frame={f} x={1180} y={1080 - Math.abs(Math.sin(f / 5 + 1)) * 30} facing={-1} mood="laugh" look={{x: -0.2, y: -0.6}} arms={[{a: 160, len: 120, bend: 10}, {a: 14}]} blinkSeed={7} />
+          </>
+        ) : phase === 'hush' ? (
+          <rect x={-400} y={-300} width={2720} height={1400} fill="#000" />
+        ) : phase === 'rip' ? (
+          <>
+            <Kitchen frame={f} night />
+            <SaveEnvelope x={720} y={600} s={0.7} rot={-6} marks={8} fat={lerp(f, RI + 4, RI + 12, 0.3, 0)} torn={f > RI + 4} />
+            {f > RI + 4 &&
+              Array.from({length: 8}).map((_, i) => {
+                const t = (f - RI - 4) / 30;
+                return <Bill key={i} x={720 + (i - 3.5) * 60 * t * 3} y={520 - t * 300 + t * t * 260 + i * 6} s={0.45} rot={i * 40 + t * 200} v="20" />;
+              })}
           </>
         ) : (
           <>
-            <Kiosk frame={f} />
+            <Kitchen frame={f} night={phase !== 'morning'} open={open} />
+            {phase === 'morning' && <SaveEnvelope x={1060} y={575} s={0.42} rot={8} marks={8} fat={0} torn crumpled />}
+            {phase === 'drawer' && toss > 0 && toss < 1 && <SaveEnvelope x={lerp(f, DR + 20, DR + 40, 760, 1010)} y={lerp(f, DR + 20, DR + 40, 560, 700) - Math.sin(toss * Math.PI) * 120} s={0.3} rot={toss * 300} marks={8} torn crumpled />}
             <Finn
-              uid="ks-f"
+              uid="fa-f"
               frame={f}
-              x={phase === 'back' ? 860 : 900}
+              x={phase === 'drawer' ? 760 : 640}
               y={905}
-              mood={phase === 'back' ? 'determined' : 'worried'}
-              look={phase === 'back' ? {x: -0.2, y: 0.6} : {x: 1, y: -0.3}}
-              arms={phase === 'back' ? [{a: 50, len: 100, bend: 40}, {a: 60, len: 110, bend: 40}] : [{a: 14}, {a: 90, len: 160, bend: 0}]}
-              hold={phase === 'back' ? <g transform={`translate(10 ${40 - putBack * 20}) scale(0.32)`}><SaveEnvelope x={0} y={0} marks={14} fat={0.3} /></g> : <Bill x={40} y={10} s={0.7} rot={-20} v="20" />}
-              scarf={0.8}
+              legs={phase === 'morning' ? 'sit' : 'stand'}
+              mood={phase === 'tempt' ? (f > s.at('b05') + 30 ? 'smile' : 'pleading') : phase === 'morning' ? 'blank' : phase === 'huge' ? 'scared' : 'crying'}
+              tears={phase === 'drawer' ? 1 : phase === 'huge' ? 0.5 : 0}
+              look={phase === 'tempt' ? {x: 1, y: -0.4} : phase === 'huge' ? {x: 1, y: -0.8} : {x: 0.6, y: 0.6}}
+              arms={phase === 'drawer' ? [{a: 14}, {a: toss > 0 && toss < 1 ? 110 : 40, len: 140, bend: 20}] : [{a: 40, len: 100, bend: 40}, {a: 60, len: 110, bend: 40}]}
+              hold={phase === 'tempt' ? ENV_HOLD(0.3, 8) : phase === 'drawer' && toss === 0 ? ENV_HOLD(0, 8, {torn: true}) : undefined}
+              drain={phase === 'morning' || phase === 'huge' ? 0.5 : 0}
+              scarf={phase === 'morning' || phase === 'huge' || phase === 'drawer' ? 0.4 : 1}
+              noPack
               blinkSeed={4}
             />
-            {phase === 'kiosk' && (
+            {phase === 'tempt' && (
               <>
-                <Shadow uid="ks-sh" frame={f} x={1560} y={905} s={1.1} facing={-1} emerge={lerp(f, KI + 20, KI + 50, 0, 1)} smile={0.8} talk={s.mouth('shadow')} aura={0.9} magnifier={1} look={{x: -0.8, y: 0.3}} arms={[{a: 30, len: 150, bend: 10}, {a: 70, len: 200, bend: 20}]} />
-                <g opacity={lerp(f, KI + 40, KI + 56, 0, 1)}>
-                  <circle cx={lens.x} cy={lens.y} r={lens.r} fill="#fff6e0" />
-                  <text x={lens.x} y={lens.y + 20} textAnchor="middle" fontFamily="'Bebas Neue', Impact, sans-serif" fontSize={64} fill="#16111a">$350</text>
-                  <circle cx={lens.x} cy={lens.y} r={lens.r} fill="none" stroke="#c9a24a" strokeWidth={16} />
-                </g>
+                <Shadow uid="te-sh" frame={f} x={SX} y={905} s={1.3} facing={-1} emerge={lerp(f, TE, TE + 24, 0, 1)} smile={0.9} talk={s.mouth('shadow')} aura={1} magnifier={1} magTilt={-16} look={{x: -0.8, y: 0.3}} arms={SH_ARMS} />
+                <LensView x={lens.x} y={lens.y} r={lens.r} kind="concert" price="$175" o={lerp(f, TE + 16, TE + 30, 0, 1)} id="te-lens" />
               </>
             )}
-            <Dark id="ks-d" o={0.4} holes={[{x: 1000, y: 560, r: 640}]} />
+            {phase === 'huge' && <Shadow uid="hg-sh" frame={f} x={1380} y={1010} s={1.95} facing={-1} emerge={lerp(f, HG, HG + 26, 0.2, 1)} smile={0.9} eyes="narrow" talk={s.mouth('shadow')} aura={1.2} magnifier={1} magTilt={-30} look={{x: -0.9, y: 0.5}} arms={SH_ARMS} />}
+            <Dark id="fa-d" o={phase === 'morning' ? 0.15 : 0.45} holes={[{x: 900, y: 600, r: 700}]} />
           </>
         )
       }
       overlay={
         <>
-          <FilmLook frame={f} vignette={0.6} grain={0.07} tint={phase === 'kiosk' || phase === 'back' ? '#2a3a6a' : undefined} tintMode="soft-light" />
-          <Counter label="PAYDAY 14" pop={phase === 'marco' ? f - MA : 99} />
-          {phase === 'marco' && <Caption text="Marco got floor seats for the tour." t={f - MA - 14} dur={TH - MA - 14} />}
-          {phase === 'thin' && <Caption text="I had $350. In an envelope." t={f - TH - 6} dur={KI - TH - 6} />}
-          {phase === 'kiosk' && !s.after('b05') && <Caption text="Two tickets: $175." t={f - KI - 6} dur={s.at('b05') - KI - 6} />}
-          {phase === 'kiosk' && <SL id="b05" x={1180} y={180} size={52} />}
-          {phase === 'back' && (
+          <FilmLook frame={f} vignette={0.6} grain={0.07} tint={phase === 'morning' ? '#7a8aa0' : phase === 'concert' ? undefined : '#3a3a7a'} tintMode="soft-light" />
+          {phase === 'chat' && <Counter label="PAYDAY 9" pop={f - CH} />}
+          {phase === 'tempt' && <SL id="b05" x={1000} y={160} size={56} />}
+          {phase === 'concert' && <Caption text="For three hours, I felt rich." t={f - CO - 16} dur={HU - CO - 16} />}
+          {phase === 'hush' && <Caption text="Then the lights came on." t={f - HU} dur={40} />}
+          {phase === 'morning' && (
             <>
-              <Caption text="It didn't look like much." t={f - BA - 6} dur={60} />
-              <Caption text="But it came back every two weeks." t={f - BA - 70} dur={52} />
-              <Caption text="And so did I." t={f - BA - 126} dur={s.duration - BA - 126} size={64} />
+              <Balance amount={0} dir={-1} pop={f - MO} />
+              <Caption text="Eight paydays. Gone in one night." t={f - MO - 10} dur={HG - MO - 10} />
             </>
           )}
+          {phase === 'huge' && <SL id="b06" x={760} y={180} size={62} />}
+          {phase === 'drawer' && <Caption text="So I quit." t={f - DR - 50} dur={s.duration - DR - 50} size={64} />}
         </>
       }
     />
   );
 };
 
-// ════════════ 5. FIVE O'CLOCK ════════════
+// ════════════ 5. EVERYONE MISSES ONE ════════════
 export const S6: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const CL = s.cue('clock');
-  const AD = s.cue('ad');
-  const DR = s.cue('drawer');
-  const FT = s.cue('fat');
-  const MT = s.cue('math');
-  const phase = s.after('math') ? 'math' : s.after('fat') ? 'fat' : s.after('drawer') ? 'drawer' : s.after('ad') ? 'ad' : 'clock';
+  const ST = s.cue('steps');
+  const EN = s.cue('envs');
+  const CA = s.cue('card');
+  const AG = s.cue('again');
+  const phase = s.after('again') ? 'again' : s.after('card') ? 'card' : s.after('envs') ? 'envs' : 'steps';
   let cam: Cam;
   switch (phase) {
-    case 'clock':
-      cam = camKeys(f, [{f: CL, cam: {x: 960, y: 300, zoom: 2.2}}, {f: CL + 40, cam: {x: 900, y: 520, zoom: 1.1}, ease: Easing.inOut(Easing.cubic)}]);
+    case 'steps':
+      cam = camKeys(f, [{f: ST, cam: {x: 960, y: 560, zoom: 1.1}}, {f: EN, cam: {x: 940, y: 560, zoom: 1.3}}]);
       break;
-    case 'ad':
-      cam = PH;
+    case 'envs':
+      cam = camKeys(f, [{f: EN, cam: {x: 960, y: 540, zoom: 1.0}}, {f: CA, cam: {x: 960, y: 540, zoom: 1.12}}]);
       break;
-    case 'drawer':
-      cam = camKeys(f, [{f: DR, cam: {x: 1010, y: 640, zoom: 1.3}}, {f: FT, cam: {x: 1010, y: 700, zoom: 2.0}}]);
-      break;
-    case 'fat':
-      cam = camKeys(f, [{f: FT, cam: {x: 960, y: 500, zoom: 1.3}}, {f: MT, cam: {x: 960, y: 480, zoom: 1.55}}]);
+    case 'again':
+      cam = camKeys(f, [{f: AG, cam: {x: 960, y: 540, zoom: 1.0}}, {f: AG + 120, cam: {x: 960, y: 520, zoom: 1.15}}]);
       break;
     default:
-      cam = {x: 960, y: 480, zoom: 1.55};
+      cam = {x: 960, y: 540, zoom: 1};
   }
-  const open = phase === 'drawer' ? lerp(f, DR + 4, DR + 26, 0, 1) : phase === 'clock' || phase === 'ad' ? 0 : 1;
+  const marcoX = phase === 'steps' ? lerp(f, ST, ST + 50, 1700, 1120) : 1120;
+  const write = phase === 'again' ? lerp(f, AG + 30, AG + 90, 0, 1) : 0;
   return (
     <Stage
       theme="horror"
       cam={drift(cam, f, 0.25)}
       set={
-        phase === 'ad' ? (
-          <PhoneShot f={f} bg={<Kitchen frame={f} />} glow="#ffcf2a">
-            <LoanAd frame={f} />
-            <Shadow uid="ad-sh" frame={f} x={175} y={230} s={0.2} facing={-1} smile={0.8} talk={s.mouth('shadow')} aura={0.5} look={{x: -0.6, y: 0.3}} arms={[{a: 30, len: 120, bend: 10}, {a: 150, len: 130, bend: 10}]} />
-          </PhoneShot>
-        ) : (
+        phase === 'steps' ? (
           <>
-            <Kitchen frame={f} open={open} />
-            <WallClock x={960} y={300} h={3} m={10} />
-            <Finn
-              uid="fo-f"
-              frame={f}
-              x={phase === 'fat' || phase === 'math' ? 960 : 1260}
-              y={905}
-              facing={phase === 'fat' || phase === 'math' ? 1 : -1}
-              mood={phase === 'fat' || phase === 'math' ? 'hopeful' : phase === 'drawer' ? 'determined' : 'scared'}
-              sweat={phase === 'clock' ? 0.8 : 0}
-              look={phase === 'drawer' ? {x: -0.6, y: 0.7} : phase === 'fat' || phase === 'math' ? {x: 0, y: 0.6} : {x: -0.4, y: -0.6}}
-              arms={phase === 'fat' || phase === 'math' ? [{a: 50, len: 100, bend: 40}, {a: 50, len: 100, bend: 40}] : phase === 'drawer' ? [{a: 14}, {a: 70, len: 160, bend: 10}] : SHOLD}
-              hold={phase === 'fat' || phase === 'math' ? <g transform="translate(-60 40) scale(0.55)"><SaveEnvelope x={0} y={0} marks={26} fat={1} glow={1} /></g> : phase === 'clock' ? PHONE_HOLD : undefined}
-              blinkSeed={4}
-            />
-            {phase === 'drawer' && <SaveEnvelope x={1010} y={700 - open * 6} s={0.4} rot={4} marks={26} fat={1} glow={open} />}
+            <Warehouse frame={f} dusk />
+            <rect x={400} y={840} width={1100} height={70} fill="#5a5a66" stroke="#16111a" strokeWidth={5} />
+            <Finn uid="st-f" frame={f} x={780} y={905} legs="sit" mood="sad" tears={0.4} look={{x: f > ST + 50 ? 0.8 : 0, y: 0.6}} arms={[{a: 30, len: 90, bend: 40}, {a: 30, len: 90, bend: 40}]} scarf={0.4} noPack blinkSeed={4} />
+            <Marco frame={f} x={marcoX} y={905} legs={f > ST + 50 ? 'sit' : 'stand'} walking={f <= ST + 50} walkPhase={f / 5} facing={-1} mood="neutral" look={{x: -0.9, y: 0.2}} arms={[{a: 14}, {a: 60, len: 110, bend: 30}]} blinkSeed={7} />
           </>
+        ) : phase === 'envs' ? (
+          <>
+            <rect x={-400} y={-300} width={2720} height={1400} fill="#4a4a5c" />
+            <Glow x={960} y={560} r={800} color="#ffd8a0" o={0.25} id="ev-g" />
+            {[
+              {x: 560, rot: -10, crossed: 4},
+              {x: 960, rot: 2, crossed: 2},
+              {x: 1360, rot: 10, crossed: 1},
+            ].map((e, i) => (
+              <g key={i} opacity={lerp(f, EN + i * 12, EN + i * 12 + 10, 0, 1)}>
+                <SaveEnvelope x={e.x} y={560 + lerp(f, EN + i * 12, EN + i * 12 + 14, 60, 0)} s={1.0} rot={e.rot} label="DAY 1" crossed={e.crossed} crumpled torn={i === 0} fat={0.15} />
+              </g>
+            ))}
+          </>
+        ) : phase === 'again' ? (
+          <>
+            <rect x={-400} y={-300} width={2720} height={1400} fill="#3a3a4e" />
+            <SaveEnvelope x={960} y={560} s={1.3} rot={-3} marks={0} fat={0} torn crumpled crossed={1} label={write > 0.5 ? 'DAY 1' : ''} />
+            <g transform={`translate(${780 + write * 260 + Math.sin(f / 3) * 14} ${640 + Math.cos(f / 4) * 6}) rotate(-40)`}>
+              <rect x={-12} y={-200} width={24} height={200} fill="#e8c24e" stroke="#16111a" strokeWidth={4} />
+              <path d="M -12 0 L 0 26 L 12 0 Z" fill="#2a2433" />
+            </g>
+          </>
+        ) : (
+          <rect x={-400} y={-300} width={2720} height={1400} fill="#000" />
         )
       }
       overlay={
         <>
-          <FilmLook frame={f} vignette={0.5} grain={0.07} tint={phase === 'fat' || phase === 'math' ? undefined : '#5a6a8a'} tintMode="soft-light" />
-          {phase === 'clock' && <Counter label="TODAY · 3:10 PM" pop={f - CL} />}
-          {phase === 'clock' && <Caption text="Two hours left. $0 in my account." t={f - CL - 20} dur={AD - CL - 20} />}
-          {phase === 'ad' && <SL id="b06" x={1400} y={240} size={54} />}
-          {phase === 'drawer' && <Caption text="Then I remembered the drawer." t={f - DR - 6} dur={FT - DR - 6} />}
-          {phase === 'fat' && <Caption text="26 paydays. 26 envelopes' worth." t={f - FT - 10} dur={MT - FT - 10} />}
-          {phase === 'math' && <LinesCard t={f - MT} dur={s.beat('math').end - MT + 10} size={84} lines={[{text: '$25 × 26 PAYDAYS', at: 2}, {text: '= $650', at: 26, red: true}]} />}
+          <FilmLook frame={f} vignette={0.55} grain={0.07} />
+          {phase === 'steps' && <Caption text="Marco found me on the loading dock." t={f - ST - 10} dur={EN - ST - 10} />}
+          {phase === 'envs' && <Caption text="He kept every one of his." t={f - EN - 40} dur={CA - EN - 40} />}
+          {phase === 'card' && (
+            <LinesCard
+              t={f - CA}
+              dur={AG - CA}
+              size={70}
+              lines={[
+                {text: "Marco's envelope was empty four times.", at: 4},
+                {text: 'Everyone misses a payday.', at: 56},
+                {text: 'Quitting is what makes it zero.', at: 104, red: true},
+              ]}
+            />
+          )}
+          {phase === 'again' && <Counter label="DAY 1" pop={f - AG - 46} />}
+          {phase === 'again' && <Caption text="So I wrote it again." t={f - AG - 20} dur={s.duration - AG - 20} />}
         </>
       }
     />
   );
 };
 
-// ════════════ 6. THE GARAGE ════════════
+// ════════════ 6. 26 PAYDAYS ════════════
 export const S7: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const GA = s.cue('garage');
-  const CO = s.cue('count');
-  const LE = s.cue('left');
-  const DA = s.cue('dale');
-  const SH = s.cue('shrink');
-  const RE = s.cue('reply');
-  const phase = s.after('reply') ? 'reply' : s.after('shrink') ? 'shrink' : s.after('dale') ? 'dale' : s.after('left') ? 'left' : s.after('count') ? 'count' : 'garage';
+  const RA = s.cue('rain');
+  const SF = s.cue('shift');
+  const KI = s.cue('kitchen');
+  const AD = s.cue('ad');
+  const SW = s.cue('swipe');
+  const FI = s.cue('fill');
+  const phase = s.after('fill') ? 'fill' : s.after('swipe') ? 'swipe' : s.after('ad') ? 'ad' : s.after('kitchen') ? 'kitchen' : s.after('shift') ? 'shift' : 'rain';
+  const st = {rain: RA, shift: SF, kitchen: KI, ad: AD, swipe: SW, fill: FI}[phase];
+  const n =
+    phase === 'rain' ? Math.floor(lerp(f, RA, SF - 4, 1, 5.99)) : phase === 'shift' ? Math.floor(lerp(f, SF, KI - 4, 6, 10.99)) : phase === 'kitchen' ? Math.floor(lerp(f, KI, AD - 4, 11, 14.99)) : phase === 'fill' ? Math.floor(lerp(f, FI, FI + 70, 15, 26.99)) : 14;
   let cam: Cam;
   switch (phase) {
-    case 'garage':
-      cam = camKeys(f, [{f: GA, cam: {x: 960, y: 520, zoom: 1.0}}, {f: CO, cam: {x: 1400, y: 560, zoom: 1.2}}]);
+    case 'rain':
+      cam = camKeys(f, [{f: RA, cam: {x: 760, y: 560, zoom: 1.3}}, {f: SF, cam: {x: 820, y: 560, zoom: 1.4}}]);
       break;
-    case 'count':
-    case 'left':
-      cam = camKeys(f, [{f: CO, cam: {x: 1600, y: 620, zoom: 2.0}}, {f: DA, cam: {x: 1620, y: 620, zoom: 2.2}}]);
+    case 'shift':
+      cam = camKeys(f, [{f: SF, cam: {x: 1100, y: 560, zoom: 1.25}}, {f: KI, cam: {x: 1000, y: 560, zoom: 1.35}}]);
       break;
-    case 'dale':
-      cam = camKeys(f, [{f: DA, cam: {x: 1500, y: 520, zoom: 1.4}}, {f: SH, cam: {x: 1480, y: 520, zoom: 1.5}}]);
+    case 'kitchen':
+      cam = camKeys(f, [{f: KI, cam: {x: 820, y: 580, zoom: 1.6}}, {f: AD, cam: {x: 840, y: 580, zoom: 1.75}}]);
       break;
-    case 'shrink':
-      cam = camKeys(f, [{f: SH, cam: {x: 1560, y: 520, zoom: 1.6}}, {f: RE, cam: {x: 1560, y: 560, zoom: 2.4}}]);
+    case 'ad':
+    case 'swipe':
+      cam = PH;
       break;
     default:
-      cam = camKeys(f, [{f: RE, cam: {x: 1300, y: 480, zoom: 1.7}}, {f: RE + 120, cam: {x: 1300, y: 500, zoom: 1.4}}]);
+      cam = camKeys(f, [{f: FI, cam: {x: 960, y: 560, zoom: 1.0}}, {f: FI + 100, cam: {x: 960, y: 600, zoom: 1.15}}]);
   }
-  const nBills = phase === 'garage' ? 0 : phase === 'count' ? Math.min(31, Math.floor((f - CO) / 3)) : 31;
-  const shS = phase === 'shrink' || phase === 'reply' ? lerp(f, SH, SH + 30, 1.0, 0.16) : 1.0;
+  const swipe = phase === 'swipe' ? lerp(f, SW + 2, SW + 14, 0, 1) : 0;
   return (
     <Stage
       theme="horror"
       cam={drift(cam, f, 0.25)}
       set={
-        <>
-          <Garage frame={f} />
-          <BookPerson x={1820} y={905} s={1.0} color="#6a7a8a" frame={f} facing={-1} mood={phase === 'dale' || phase === 'shrink' || phase === 'reply' ? 'happy' : 'neutral'} talk={phase === 'dale' && f < DA + 60 ? Math.max(0, Math.sin(f / 2.6)) * 0.7 : 0} arm={phase === 'dale' ? 60 : 20} />
-          {Array.from({length: nBills}).map((_, i) => <Bill key={i} x={1460 + (i % 8) * 34 + (i % 3) * 4} y={612 - Math.floor(i / 8) * 6} s={0.55} rot={(i * 37) % 20 - 10} v="20" />)}
-          {(phase === 'left' || phase === 'dale' || phase === 'shrink' || phase === 'reply') && <Bill x={1250} y={560} s={0.5} rot={-6} v="38" />}
-          <Finn
-            uid="ga-f"
-            frame={f}
-            x={phase === 'garage' ? lerp(f, GA, GA + 50, 500, 1200) : 1200}
-            y={905}
-            walking={phase === 'garage' && f < GA + 50}
-            walkPhase={f / 4}
-            mood={phase === 'reply' ? 'smile' : phase === 'dale' ? 'happy' : 'determined'}
-            look={phase === 'shrink' ? {x: 1, y: 0.4} : {x: 1, y: 0}}
-            arms={phase === 'count' ? [{a: 14}, {a: 90, len: 180, bend: 10}] : [{a: 14}, {a: 14}]}
-            blinkSeed={4}
-          />
-          {(phase === 'dale' || phase === 'shrink' || phase === 'reply') && (
-            <Shadow uid="ga-sh" frame={f} x={phase === 'dale' ? 1560 : 1560} y={phase === 'dale' ? 905 : lerp(f, SH, SH + 30, 905, 620)} s={shS} facing={-1} emerge={phase === 'dale' ? lerp(f, DA + 40, DA + 70, 0, 1) : 1} smile={phase === 'dale' ? 0.7 : 0} eyes={phase === 'dale' ? 'narrow' : 'sad'} talk={s.mouth('shadow')} aura={0.4 * shS + 0.2} magnifier={1} look={{x: -0.6, y: 0.4}} arms={[{a: 30, len: 150, bend: 10}, {a: 70, len: 190, bend: 20}]} />
-          )}
-        </>
+        phase === 'rain' ? (
+          <>
+            <BusStop frame={f} busX={-3000} />
+            <Finn uid="ra-f" frame={f} x={760} y={905} mood="determined" look={{x: 0.3, y: 0.5}} arms={[{a: 14}, {a: 60, len: 110, bend: 30}]} hold={ENV_HOLD(0.1 + n * 0.02, n)} blinkSeed={4} />
+            <Shadow uid="ra-sh" frame={f} x={1250} y={905} s={0.8} facing={-1} smile={0.5} aura={0.5} magnifier={1} look={{x: -0.8, y: 0.3}} arms={SH_ARMS} />
+          </>
+        ) : phase === 'shift' ? (
+          <>
+            <Warehouse frame={f} dusk />
+            <Finn uid="sf-f" frame={f} x={lerp(f, SF, KI, 700, 1150)} y={905} walking walkPhase={f / 5} mood="gritted" sweat={0.5} look={{x: 1, y: 0.2}} arms={[{a: 80, len: 110, bend: 30}, {a: 80, len: 110, bend: 30}]} hold={<rect x={-80} y={20} width={160} height={120} fill="#c8955a" stroke="#16111a" strokeWidth={5} />} blinkSeed={4} />
+            <Shadow uid="sf-sh" frame={f} x={1500} y={905} s={0.55} facing={-1} smile={0.3} aura={0.4} magnifier={1} look={{x: -0.8, y: 0.3}} arms={SH_ARMS} />
+          </>
+        ) : phase === 'kitchen' ? (
+          <>
+            <Kitchen frame={f} sunset />
+            <SaveEnvelope x={1040} y={565} s={0.42} rot={-4} label="DAY 1" marks={n} fat={0.1 + n * 0.03} torn crossed={1} />
+            <Bill x={lerp(f, KI + 6, KI + 26, 720, 1040)} y={560} s={0.5} rot={-10} v="20" />
+            <Finn uid="kk-f" frame={f} x={620} y={905} mood="smile" look={{x: 0.8, y: 0.5}} arms={[{a: 14}, {a: 90, len: 130, bend: 20}]} blinkSeed={4} />
+            <Shadow uid="kk-sh" frame={f} x={1180} y={600} s={0.3} facing={-1} smile={0} eyes="sad" aura={0.3} magnifier={1} look={{x: -0.8, y: 0.3}} arms={SH_ARMS} />
+          </>
+        ) : phase === 'fill' ? (
+          <DrawerClose n={n} glow={lerp(f, FI + 40, FI + 80, 0, 1)} />
+        ) : (
+          <PhoneShot f={f} bg={<Kitchen frame={f} night />} glow="#ffcf2a">
+            <g transform={`translate(${-swipe * 700} 0) rotate(${-swipe * 12})`} opacity={1 - swipe}>
+              <LoanAd frame={f} />
+              <Shadow uid="ad-sh" frame={f} x={175} y={230} s={0.2} facing={-1} smile={0.8} talk={s.mouth('shadow')} aura={0.5} look={{x: -0.6, y: 0.3}} arms={[{a: 30, len: 120, bend: 10}, {a: 150, len: 130, bend: 10}]} />
+            </g>
+          </PhoneShot>
+        )
       }
       overlay={
         <>
-          <FilmLook frame={f} vignette={0.4} grain={0.06} />
-          <Counter label="4:41 PM" pop={phase === 'garage' ? f - GA : 99} />
-          {phase === 'count' && <Caption text="$612." t={f - CO - 70} dur={LE - CO - 70} size={70} />}
-          {phase === 'left' && <Caption text="$38 left over." t={f - LE - 4} dur={DA - LE - 4} />}
-          {phase === 'dale' && (
+          <FilmLook frame={f} vignette={0.5} grain={0.07} tint={phase === 'rain' ? '#4a6a9a' : undefined} tintMode="soft-light" />
+          {phase !== 'ad' && phase !== 'swipe' && <Counter label={`PAYDAY ${n}`} pop={(f - st) % 12} />}
+          {phase === 'ad' && <Counter label="PAYDAY 14" pop={f - AD} />}
+          {phase === 'ad' && (
             <>
-              <Caption text={'"Huh. Most folks put this on a card."'} t={f - DA - 4} dur={70} />
-              <Caption text={'"I used to."'} t={f - DA - 78} dur={SH - DA - 78} size={60} />
+              <Whisper text="or just borrow it." t={f - s.line('b07').start + 4} dur={s.line('b07').end - s.line('b07').start + 16} x={1560} y={460} size={52} />
+              <Whisper text="like everyone does." t={f - s.line('b07').start - 26} dur={s.line('b07').end - s.line('b07').start - 14} x={1560} y={560} size={52} />
             </>
           )}
-          {phase === 'shrink' && <SL id="b07" x={1200} y={220} size={58} />}
-          {phase === 'reply' && (
-            <>
-              <Caption text="It was. Every time." t={f - RE - 4} dur={64} size={60} />
-              <Caption text="That's why it worked." t={f - RE - 72} dur={s.duration - RE - 72} size={60} />
-            </>
-          )}
+          {phase === 'swipe' && <Caption text="Not this time." t={f - SW - 10} dur={FI - SW - 10} size={64} />}
+          {phase === 'rain' && <Caption text="Rain or not. $25 first." t={f - RA - 8} dur={SF - RA - 8} />}
+          {phase === 'kitchen' && <Caption text="Every payday, he got a little smaller." t={f - KI - 8} dur={AD - KI - 8} />}
+          {phase === 'fill' && <Caption text="One year. Twenty-six paydays." t={f - FI - 20} dur={s.duration - FI - 20} />}
         </>
       }
     />
   );
 };
 
-// ════════════ 7. DAY 1 (AGAIN) ════════════
+// ════════════ 7. BACK TO THE SNOW ════════════
 export const S8: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const PY = s.cue('payday');
-  const FI = s.cue('fifty');
-  const DV = s.cue('drive');
-  const CA = s.cue('card');
-  const T = s.cue('title');
-  const phase = s.after('title') ? 'title' : s.after('card') ? 'card' : s.after('drive') ? 'drive' : s.after('fifty') ? 'fifty' : 'payday';
-  const cam: Cam =
-    phase === 'payday'
-      ? PH
-      : phase === 'fifty'
-        ? camKeys(f, [{f: FI, cam: {x: 860, y: 620, zoom: 1.8}}, {f: DV, cam: {x: 860, y: 620, zoom: 2.0}}])
-        : camKeys(f, [{f: DV, cam: {x: 960, y: 560, zoom: 1.0}}, {f: CA, cam: {x: 1100, y: 540, zoom: 1.15}}]);
+  const SN = s.cue('snow');
+  const HG = s.cue('huge');
+  const CT = s.cue('coat');
+  const MT = s.cue('math');
+  const GA = s.cue('garage');
+  const DA = s.cue('dale');
+  const SU = s.cue('sun');
+  const phase = s.after('sun') ? 'sun' : s.after('dale') ? 'dale' : s.after('garage') ? 'garage' : s.after('math') ? 'math' : s.after('coat') ? 'coat' : s.after('huge') ? 'huge' : 'snow';
+  let cam: Cam;
+  switch (phase) {
+    case 'snow':
+      cam = camKeys(f, [{f: SN, cam: {x: 1100, y: 540, zoom: 1.0}}, {f: HG, cam: {x: 1250, y: 580, zoom: 1.25}}]);
+      break;
+    case 'huge':
+      cam = camKeys(f, [{f: HG, cam: {x: 1100, y: 520, zoom: 1.15}}, {f: CT, cam: {x: 1000, y: 480, zoom: 0.95}}]);
+      break;
+    case 'coat':
+      cam = camKeys(f, [{f: CT, cam: {x: 1300, y: 600, zoom: 1.4}}, {f: MT, cam: {x: 1350, y: 620, zoom: 1.8}}]);
+      break;
+    case 'garage':
+      cam = camKeys(f, [{f: GA, cam: {x: 1500, y: 560, zoom: 1.5}}, {f: DA, cam: {x: 1560, y: 600, zoom: 1.9}}]);
+      break;
+    case 'dale':
+      cam = camKeys(f, [{f: DA, cam: {x: 1480, y: 520, zoom: 1.35}}, {f: SU, cam: {x: 1460, y: 520, zoom: 1.45}}]);
+      break;
+    case 'sun':
+      cam = camKeys(f, [{f: SU, cam: {x: 960, y: 540, zoom: 1.0}}, {f: SU + 60, cam: {x: 960, y: 520, zoom: 1.2}}]);
+      break;
+    default:
+      cam = {x: 960, y: 540, zoom: 1};
+  }
+  const nBills = phase === 'garage' ? Math.min(31, Math.floor((f - GA) / 2)) : 31;
+  const burn = phase === 'sun' ? lerp(f, SU + 20, s.duration - 10, 0, 1) : 0;
+  const shS = 1.0 - burn * 0.94;
+  const SX = 1180;
+  const lens = lensAt(SX, 905, shS, -1);
   return (
     <Stage
       theme="horror"
       cam={drift(cam, f, 0.25)}
       set={
-        phase === 'payday' ? (
-          <PhoneShot f={f} bg={<Kitchen frame={f} sunset />} glow="#7fe8a8">
-            <PayScreen t={f - PY - 6} />
-          </PhoneShot>
-        ) : phase === 'fifty' ? (
+        phase === 'garage' || phase === 'dale' ? (
           <>
-            <Kitchen frame={f} sunset />
-            <Glow x={1510} y={315} r={700} color="#ffb070" o={0.35} id="fi-g" />
-            <SaveEnvelope x={860} y={600} s={0.6} rot={-3} marks={1} fat={0.1} />
-            <Bill x={720} y={520} s={0.6} rot={-14} v="50" />
-            <Finn uid="fi-f" frame={f} x={1220} y={905} facing={-1} mood="smile" look={{x: -0.8, y: 0.5}} arms={[{a: 14}, {a: 90, len: 150, bend: 10}]} blinkSeed={4} />
+            <Garage frame={f} />
+            <BookPerson x={1820} y={905} s={1.0} color="#6a7a8a" frame={f} facing={-1} mood={phase === 'dale' ? 'happy' : 'neutral'} talk={phase === 'dale' && f < DA + 60 ? Math.max(0, Math.sin(f / 2.6)) * 0.7 : 0} arm={phase === 'dale' ? 60 : 20} />
+            {Array.from({length: nBills}).map((_, i) => <Bill key={i} x={1460 + (i % 8) * 34 + (i % 3) * 4} y={612 - Math.floor(i / 8) * 6} s={0.55} rot={((i * 37) % 20) - 10} v="20" />)}
+            {(phase === 'dale' || f > GA + 70) && <Bill x={1250} y={560} s={0.5} rot={-6} v="38" />}
+            <Finn uid="ga-f" frame={f} x={1200} y={905} mood={phase === 'dale' ? (f > DA + 70 ? 'smile' : 'neutral') : 'determined'} look={{x: 1, y: phase === 'garage' ? 0.5 : 0}} arms={phase === 'garage' ? [{a: 14}, {a: 90, len: 180, bend: 10}] : [{a: 14}, {a: 14}]} blinkSeed={4} />
           </>
+        ) : phase === 'sun' ? (
+          <>
+            <SnowRoad frame={f} dawn={1} hazards={false} carX={-300} />
+            <Finn uid="su-f" frame={f} x={520} y={905} mood={burn > 0.5 ? 'smile' : 'neutral'} look={{x: 1, y: 0}} arms={[{a: 14}, {a: 14}]} blinkSeed={4} />
+            {burn < 0.98 && (
+              <>
+                {/* sun → lens → focus on Shadow's chest */}
+                <path d={`M 1500 570 L ${lens.x} ${lens.y - lens.r} L ${lens.x} ${lens.y + lens.r} Z`} fill="#fff2b0" opacity={0.55 * (1 - burn)} />
+                <path d={`M ${lens.x} ${lens.y - lens.r} L ${SX - 10 * shS} ${905 - 260 * shS} L ${lens.x} ${lens.y + lens.r} Z`} fill="#ffd060" opacity={0.9 * (1 - burn)} />
+                <Glow x={SX - 10 * shS} y={905 - 260 * shS} r={160 * shS + 40} color="#ff9a2a" o={0.9 * (1 - burn)} id="su-hot" />
+                <Shadow uid="su-sh" frame={f} x={SX} y={905} s={shS} facing={-1} smile={0} eyes="sad" talk={s.mouth('shadow')} aura={0.6 * (1 - burn)} magnifier={1} magTilt={-20} look={{x: -0.8, y: 0.2}} arms={SH_ARMS} />
+                {Array.from({length: 10}).map((_, i) => {
+                  const t = ((f + i * 9) % 50) / 50;
+                  return <circle key={i} cx={SX + Math.sin(i * 2 + t * 5) * 40 * shS} cy={905 - 260 * shS - t * 260} r={(20 + t * 40) * (0.4 + shS)} fill="#2a2433" opacity={0.5 * (1 - t) * (1 - burn * 0.5)} />;
+                })}
+              </>
+            )}
+          </>
+        ) : phase === 'math' ? (
+          <rect x={-400} y={-300} width={2720} height={1400} fill="#000" />
         ) : (
           <>
-            <SunsetRoad frame={f} />
-            <Car x={lerp(f, DV, CA + 60, 300, 1500)} y={905} s={0.8} color="#4e7fd8" frame={f} moving />
+            <SnowRoad frame={f} smoke={phase === 'snow' ? 1 : 0.5} />
+            {(phase === 'huge' || phase === 'coat') && (
+              <Shadow uid="sn-sh" frame={f} x={560} y={1000} s={1.9} facing={1} emerge={phase === 'huge' ? lerp(f, HG, HG + 26, 0.2, 1) : 1} smile={phase === 'coat' ? interpolate(f, [CT, CT + 40], [0.9, 0], clamp) : 0.9} eyes={phase === 'coat' && f > CT + 40 ? 'wide' : 'narrow'} talk={s.mouth('shadow')} aura={1.1} magnifier={1} magTilt={-10} look={{x: 0.9, y: 0.5}} arms={SH_ARMS} />
+            )}
+            <Finn
+              uid="sn-f"
+              frame={f}
+              x={1420}
+              y={905}
+              facing={-1}
+              mood={phase === 'coat' ? 'determined' : phase === 'huge' ? 'worried' : 'neutral'}
+              look={phase === 'coat' ? {x: -1, y: 0} : {x: -0.8, y: phase === 'huge' ? -0.6 : 0.2}}
+              arms={phase === 'coat' ? [{a: 14}, {a: 110, len: 140, bend: 20}] : [{a: 14}, {a: 30, len: 100, bend: 20}]}
+              hold={phase === 'coat' ? <g transform="translate(20 10)"><EnvelopeStack x={0} y={0} n={26} s={0.3} glow={lerp(f, CT + 10, CT + 40, 0, 1)} /></g> : undefined}
+              blinkSeed={4}
+            />
           </>
         )
+      }
+      overlay={
+        <>
+          <FilmLook frame={f} vignette={phase === 'sun' ? 0.35 : 0.6} grain={0.06} tint={phase === 'sun' || phase === 'garage' || phase === 'dale' ? undefined : '#3a5a9a'} tintMode="soft-light" />
+          {phase === 'snow' && <Counter label="TONIGHT · 9:47 PM" pop={f - SN} />}
+          {phase === 'snow' && <Caption text="Same road. Same snow. Same $612." t={f - SN - 14} dur={HG - SN - 14} />}
+          {phase === 'huge' && <SL id="b08" x={1100} y={170} size={66} />}
+          {phase === 'coat' && <Caption text="But this time, I had the drawer." t={f - CT - 20} dur={MT - CT - 20} />}
+          {phase === 'math' && <LinesCard t={f - MT} dur={GA - MT} size={84} lines={[{text: '$25 × 26 PAYDAYS', at: 2}, {text: '= $650', at: 30, red: true}]} />}
+          {phase === 'garage' && <Counter label="NEXT MORNING" pop={f - GA} />}
+          {phase === 'garage' && <Caption text="$612. Paid. $38 left over." t={f - GA - 40} dur={DA - GA - 40} />}
+          {phase === 'dale' && (
+            <>
+              <Caption text={'"Huh. Most folks put this on a card."'} t={f - DA - 4} dur={68} />
+              <Caption text={'"I used to."'} t={f - DA - 76} dur={SU - DA - 76} size={62} />
+            </>
+          )}
+          {phase === 'sun' && <SL id="b09" x={1180} y={200} size={58} />}
+        </>
+      }
+    />
+  );
+};
+
+// ════════════ 8. DAY 1 (AGAIN) ════════════
+export const S9: React.FC = () => {
+  const s = useScene();
+  const f = s.frame;
+  const PY = s.cue('payday');
+  const CA = s.cue('card');
+  const T = s.cue('title');
+  const phase = s.after('title') ? 'title' : s.after('card') ? 'card' : 'payday';
+  const cam: Cam = camKeys(f, [{f: PY, cam: {x: 860, y: 620, zoom: 1.8}}, {f: CA, cam: {x: 900, y: 580, zoom: 1.5}}]);
+  return (
+    <Stage
+      theme="horror"
+      cam={drift(cam, f, 0.25)}
+      set={
+        <>
+          <Kitchen frame={f} sunset />
+          <Glow x={1510} y={315} r={700} color="#ffb070" o={0.35} id="fi-g" />
+          <SaveEnvelope x={860} y={570} s={0.6} rot={-3} marks={f > PY + 50 ? 1 : 0} fat={0.1} />
+          <Bill x={lerp(f, PY + 20, PY + 46, 700, 860)} y={lerp(f, PY + 20, PY + 46, 480, 560)} s={0.6} rot={-14} v="50" />
+          <Finn uid="fi-f" frame={f} x={1220} y={905} facing={-1} mood="smile" look={{x: -0.8, y: 0.5}} arms={[{a: 14}, {a: 90, len: 150, bend: 10}]} blinkSeed={4} />
+        </>
       }
       overlay={
         <>
           <FilmLook frame={f} vignette={0.4} grain={0.05} />
-          {phase === 'payday' && <Counter label="NEXT PAYDAY" pop={f - PY} />}
-          {phase === 'fifty' && <Counter label="DAY 1" pop={f - FI} />}
-          {phase === 'fifty' && <Caption text="New envelope. $50 this time." t={f - FI - 10} dur={DV - FI - 10} />}
+          {phase === 'payday' && <Counter label="NEXT PAYDAY · DAY 1" pop={f - PY} />}
+          {phase === 'payday' && <Caption text="New envelope. $50 this time." t={f - PY - 30} dur={CA - PY - 30} />}
           {phase === 'card' && <LinesCard t={f - CA} dur={T - CA} size={84} lines={[{text: "SMALL ISN'T NOTHING.", at: 4}, {text: "IT'S HOW YOU START.", at: 40, red: true}]} />}
           {phase === 'title' && <TitleCard t={f - T} dur={s.beat('title').end - T} word="DAY 1." sub="AN ANIMATED SHORT FILM" cta="What's YOUR Day 1 amount?" />}
         </>

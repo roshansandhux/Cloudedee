@@ -4,57 +4,75 @@
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[slow, cold] you still can't.",
-    "chars": 29,
-    "hasAudio": false
+    "text": "[slow, cold] you can't pay this.",
+    "chars": 32,
+    "hasAudio": true
   },
   {
     "id": "b02",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[mocking] twenty-five dollars? that's not saving. that's a sandwich.",
-    "chars": 68,
-    "hasAudio": false
+    "text": "[soft, kind] you'll save next month.",
+    "chars": 36,
+    "hasAudio": true
   },
   {
     "id": "b03",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[dry] it's a rounding error.",
-    "chars": 28,
-    "hasAudio": false
+    "text": "[mocking] twenty-five dollars? that's a pizza.",
+    "chars": 46,
+    "hasAudio": true
   },
   {
     "id": "b04",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[bored] you'll be a hundred before it buys anything.",
-    "chars": 52,
-    "hasAudio": false
+    "text": "[dry] it's a rounding error.",
+    "chars": 28,
+    "hasAudio": true
   },
   {
     "id": "b05",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[soft] it's only a hundred and seventy-five. it doesn't matter.",
-    "chars": 63,
-    "hasAudio": false
+    "text": "[sweet, slow] you deserve this. you've been so good.",
+    "chars": 52,
+    "hasAudio": true
   },
   {
     "id": "b06",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[smooth] just borrow it. like everyone does.",
-    "chars": 44,
-    "hasAudio": false
+    "text": "[slow, cruel] see? people like you don't save.",
+    "chars": 46,
+    "hasAudio": true
   },
   {
     "id": "b07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smooth] or just borrow it. like everyone does.",
+    "chars": 47,
+    "hasAudio": true
+  },
+  {
+    "id": "b08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, cold] you still can't.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "b09",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
