@@ -32,7 +32,7 @@ export const Caption: React.FC<{text: string; t: number; dur: number; bottom?: n
 };
 
 /** Shadow's words: red, lowercase, near him (screen px). At the end every letter drifts, spins and fades (~2 s). */
-export const Whisper: React.FC<{text: string; t: number; dur: number; x: number; y: number; size?: number; align?: 'left' | 'center' | 'right'}> = ({text, t, dur, x: x0, y: y0, size: s0 = 54, align: a0 = 'center'}) => {
+export const Whisper: React.FC<{text: string; t: number; dur: number; x: number; y: number; size?: number; align?: 'left' | 'center' | 'right'; purple?: boolean}> = ({text, t, dur, x: x0, y: y0, size: s0 = 54, align: a0 = 'center', purple}) => {
   const BREAK = 60;
   const portrait = usePortrait();
   // 9:16 Shorts see the middle of the 16:9 frame ×1.5: map the spot, keep the whole word on screen
@@ -48,7 +48,7 @@ export const Whisper: React.FC<{text: string; t: number; dur: number; x: number;
   const chars = text.split('');
   const tx = align === 'center' ? '-50%' : align === 'right' ? '-100%' : '0%';
   return (
-    <div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}, -50%)`, whiteSpace: 'pre', fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: RED, WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 0 14px rgba(255,40,20,0.75), 0 0 34px rgba(255,0,0,0.35)', opacity: tin, pointerEvents: 'none'}}>
+    <div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}, -50%)`, whiteSpace: 'pre', fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: purple ? '#c58cff' : RED, WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: purple ? '0 0 14px rgba(170,80,255,0.8), 0 0 34px rgba(140,40,255,0.4)' : '0 0 14px rgba(255,40,20,0.75), 0 0 34px rgba(255,0,0,0.35)', opacity: tin, pointerEvents: 'none'}}>
       {chars.map((c, i) => {
         const r = Math.sin(i * 12.9898 + text.length) * 43758.5453;
         const rnd = r - Math.floor(r);

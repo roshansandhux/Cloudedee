@@ -554,6 +554,14 @@ export type ShadowProps = {
   blow?: number;
   /** MENTOR look (fs09 "online guru"): slick gold-streaked quiff, face-mic headset, gold chain with a $ medallion, 0..1 */
   guru?: number;
+  /** THE RUSH look (fs10): glowing pink BUY button for a heart + sparkles around him, 0..1 (pulse = beat strength) */
+  rush?: number;
+  /** DOPAMINE look (fs10): purple eyes / aura / rim instead of red */
+  purple?: boolean;
+  /** tiny shopping bag in his hand-side, 0..1 */
+  bag?: number;
+  /** DOPAMINE grown huge: discount stickers, dangling receipts, shopping bags + golden glow inside, 0..1 */
+  stickers?: number;
 };
 
 /** tiny sparkle on gold */
@@ -584,6 +592,9 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
         return `L ${xx} ${yy}`;
       })
       .join(' ');
+  const C = p.purple
+    ? {rim: '#b46bff', aura: '#7a1cff', aura2: '#5a12c0', smoke: '#9a4dff', eyeGlow: '#a64dff', eye: '#c58cff', eyeHi: '#f0e0ff', mouthHi: '#d8b0ff'}
+    : {rim: '#ff2b2b', aura: '#d1001c', aura2: '#a00016', smoke: '#e0182c', eyeGlow: '#ff1a1a', eye: '#ff3b30', eyeHi: '#ffd0c8', mouthHi: '#ff8a7a'};
   const filt = `${uid}-glow`;
   const smoke = `${uid}-smoke`;
   if (p.eyesOnly) {
@@ -596,9 +607,9 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
         </defs>
         {([-1, 1] as const).map((sd) => (
           <g key={sd}>
-            <path d={eyeShape(sd)} fill="#ff1a1a" filter={`url(#${filt})`} opacity={0.9 * flick} />
-            <path d={eyeShape(sd)} fill="#ff3b30" />
-            <path d={eyeShape(sd)} fill="#ffd0c8" transform={`translate(${sd * 40 + lx} ${-376 + ly}) scale(0.4) translate(${-(sd * 40 + lx)} ${376 - ly})`} />
+            <path d={eyeShape(sd)} fill={C.eyeGlow} filter={`url(#${filt})`} opacity={0.9 * flick} />
+            <path d={eyeShape(sd)} fill={C.eye} />
+            <path d={eyeShape(sd)} fill={C.eyeHi} transform={`translate(${sd * 40 + lx} ${-376 + ly}) scale(0.4) translate(${-(sd * 40 + lx)} ${376 - ly})`} />
           </g>
         ))}
       </g>
@@ -620,45 +631,45 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
       </defs>
       {/* aura: blurred red silhouette behind */}
       <g opacity={0.85 * aura * flick} filter={`url(#${filt})`}>
-        <rect x={-120} y={-500} width={250} height={390} rx={30} fill="#d1001c" />
-        <path d={`M -170 -280 Q -200 -100 -150 0 L 170 0 Q 210 -100 170 -280 Z`} fill="#a00016" />
+        <rect x={-120} y={-500} width={250} height={390} rx={30} fill={C.aura} />
+        <path d={`M -170 -280 Q -200 -100 -150 0 L 170 0 Q 210 -100 170 -280 Z`} fill={C.aura2} />
       </g>
       {/* smoke / flame wisps above */}
       <g filter={`url(#${smoke})`} opacity={0.9 * aura}>
         {[0, 1, 2, 3, 4].map((i) => {
           const t = ((frame / 70 + i * 0.21) % 1);
           const bx = -80 + i * 42 + Math.sin(frame / 13 + i) * 14;
-          return <path key={i} d={`M ${bx} -480 Q ${bx + 30 * Math.sin(i + frame / 20)} ${-520 - t * 60} ${bx - 10} ${-560 - t * 110}`} stroke="#e0182c" strokeWidth={10 * (1 - t) + 2} fill="none" strokeLinecap="round" opacity={1 - t} />;
+          return <path key={i} d={`M ${bx} -480 Q ${bx + 30 * Math.sin(i + frame / 20)} ${-520 - t * 60} ${bx - 10} ${-560 - t * 110}`} stroke={C.smoke} strokeWidth={10 * (1 - t) + 2} fill="none" strokeLinecap="round" opacity={1 - t} />;
         })}
       </g>
-      <path d={`M -60 -500 Q -100 -560 -40 -590 Q 10 -620 -10 -650 Q 60 -610 30 -560 Q 80 -580 90 -620 Q 130 -560 70 -510 Z`} fill="none" stroke="#e0182c" strokeWidth={8} opacity={0.75 * aura * flick} strokeLinejoin="round" transform={`translate(${Math.sin(frame / 15) * 6} 0)`} />
+      <path d={`M -60 -500 Q -100 -560 -40 -590 Q 10 -620 -10 -650 Q 60 -610 30 -560 Q 80 -580 90 -620 Q 130 -560 70 -510 Z`} fill="none" stroke={C.smoke} strokeWidth={8} opacity={0.75 * aura * flick} strokeLinejoin="round" transform={`translate(${Math.sin(frame / 15) * 6} 0)`} />
       {/* cloak – tattered, covers the legs */}
       <path
         d={`M -110 -280 Q -160 -150 -150 -20 ${tatter(12, -150, 150, -6, 40, 0)} Q 165 -150 110 -280 Z`}
         fill={`url(#${uid}-cloak)`}
-        stroke="#ff2b2b"
+        stroke={C.rim}
         strokeWidth={3}
         strokeLinejoin="round"
       />
       {/* legs peeking out: jagged dark shins */}
-      <BookBody uid={uid} front={['#231820', '#09060a']} back="#120b10" pages="#2a1219" pageLine="#7a1424" stroke="#ff2b2b" />
+      <BookBody uid={uid} front={['#231820', '#09060a']} back="#120b10" pages="#2a1219" pageLine="#7a1424" stroke={C.rim} />
       {/* LUCK: referee stripes (below the face) */}
       {(p.referee ?? 0) > 0 && (
         <g opacity={p.referee}>
           {[-72, -36, 0, 36, 72].map((sx) => (
             <rect key={sx} x={sx - 9} y={-300} width={18} height={168} fill="#d9d4cc" opacity={0.85} />
           ))}
-          <rect x={BX0} y={-300} width={BX1 - BX0} height={10} fill="#ff2b2b" opacity={0.8} />
+          <rect x={BX0} y={-300} width={BX1 - BX0} height={10} fill={C.rim} opacity={0.8} />
         </g>
       )}
       {/* red rim on page edges */}
-      <path d={`M ${BX1 + DEPTH.x} ${BY0 + DEPTH.y + 10} L ${BX1 + DEPTH.x} ${BY1 + DEPTH.y - 10}`} stroke="#ff2b2b" strokeWidth={3} opacity={0.8} />
+      <path d={`M ${BX1 + DEPTH.x} ${BY0 + DEPTH.y + 10} L ${BX1 + DEPTH.x} ${BY1 + DEPTH.y - 10}`} stroke={C.rim} strokeWidth={3} opacity={0.8} />
       {/* eyes */}
       {([-1, 1] as const).map((sd) => (
         <g key={sd}>
-          <path d={eyeShape(sd)} fill="#ff1a1a" filter={`url(#${filt})`} opacity={0.9 * flick} />
-          <path d={eyeShape(sd)} fill="#ff3b30" />
-          <path d={eyeShape(sd)} fill="#ffd0c8" opacity={0.85} transform={`translate(${sd * 40 + lx} ${-374 + ly}) scale(0.45) translate(${-(sd * 40 + lx)} ${374 - ly})`} />
+          <path d={eyeShape(sd)} fill={C.eyeGlow} filter={`url(#${filt})`} opacity={0.9 * flick} />
+          <path d={eyeShape(sd)} fill={C.eye} />
+          <path d={eyeShape(sd)} fill={C.eyeHi} opacity={0.85} transform={`translate(${sd * 40 + lx} ${-374 + ly}) scale(0.45) translate(${-(sd * 40 + lx)} ${374 - ly})`} />
         </g>
       ))}
       {/* HYPE: gold sunglasses (eyes glow through the lenses' edge) */}
@@ -669,7 +680,7 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
             <g key={sd}>
               <path d={`M ${sd * 8} -384 L ${sd * 92} -384 Q ${sd * 90} -340 ${sd * 52} -338 Q ${sd * 14} -340 ${sd * 8} -384 Z`} fill="#17080c" stroke="#f2c14e" strokeWidth={5} />
               <path d={`M ${sd * 24} -376 L ${sd * 50} -376 L ${sd * 34} -352 Z`} fill="#ffffff" opacity={0.35} />
-              <path d={`M ${sd * 60} -352 Q ${sd * 74} -350 ${sd * 82} -362`} stroke="#ff3b30" strokeWidth={4} fill="none" opacity={0.9} />
+              <path d={`M ${sd * 60} -352 Q ${sd * 74} -350 ${sd * 82} -362`} stroke={C.eye} strokeWidth={4} fill="none" opacity={0.9} />
             </g>
           ))}
           <path d="M -98 -392 L -124 -404 M 98 -392 L 124 -404" stroke="#f2c14e" strokeWidth={6} strokeLinecap="round" />
@@ -677,30 +688,30 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
       )}
       {/* grin / mouth */}
       {talk > 0.06 ? (
-        <path d={`M -34 -318 Q 0 ${-312 + talk * 34} 34 -318 Q 0 ${-308 + talk * 10} -34 -318 Z`} fill="#ff2b2b" stroke="#ff8a7a" strokeWidth={2} />
+        <path d={`M -34 -318 Q 0 ${-312 + talk * 34} 34 -318 Q 0 ${-308 + talk * 10} -34 -318 Z`} fill={C.rim} stroke={C.mouthHi} strokeWidth={2} />
       ) : smile > 0.02 ? (
         <g opacity={Math.min(1, smile * 1.5)}>
-          <path d={`M ${-46 * smile} ${-322} Q 0 ${-322 + 30 * smile} ${46 * smile} ${-322} Q 0 ${-322 + 14 * smile} ${-46 * smile} -322 Z`} fill="#ff2b2b" />
-          <path d={`M ${-46 * smile} ${-322} Q 0 ${-322 + 30 * smile} ${46 * smile} ${-322} Q 0 ${-322 + 14 * smile} ${-46 * smile} -322 Z`} fill="#ff2b2b" filter={`url(#${filt})`} opacity={0.6} />
+          <path d={`M ${-46 * smile} ${-322} Q 0 ${-322 + 30 * smile} ${46 * smile} ${-322} Q 0 ${-322 + 14 * smile} ${-46 * smile} -322 Z`} fill={C.rim} />
+          <path d={`M ${-46 * smile} ${-322} Q 0 ${-322 + 30 * smile} ${46 * smile} ${-322} Q 0 ${-322 + 14 * smile} ${-46 * smile} -322 Z`} fill={C.rim} filter={`url(#${filt})`} opacity={0.6} />
           {smile > 0.6 && [-24, -8, 8, 24].map((tx) => <path key={tx} d={`M ${tx - 4} ${-318 + 4} L ${tx} ${-318 + 14} L ${tx + 4} ${-318 + 4}`} fill="#1a0a0e" />)}
         </g>
       ) : null}
       {/* torn scarf collar */}
-      <path d={`M -112 -300 Q 0 -276 112 -302 L 118 -248 Q 0 -228 -116 -250 Z`} fill="#140b10" stroke="#ff2b2b" strokeWidth={3} strokeLinejoin="round" />
+      <path d={`M -112 -300 Q 0 -276 112 -302 L 118 -248 Q 0 -228 -116 -250 Z`} fill="#140b10" stroke={C.rim} strokeWidth={3} strokeLinejoin="round" />
       <path
         d={`M -100 -290 Q -160 ${-300 + Math.sin(frame / 8) * 14} -220 ${-330 + Math.sin(frame / 6) * 18} L -200 ${-300 + Math.sin(frame / 7) * 12} L -240 ${-290 + Math.sin(frame / 5) * 16} L -190 -270 L -230 ${-250 + Math.sin(frame / 9) * 14} L -150 -256 Z`}
         fill="#140b10"
-        stroke="#ff2b2b"
+        stroke={C.rim}
         strokeWidth={3}
         strokeLinejoin="round"
       />
       {p.headset && (
         <g>
           <path d="M -128 -372 Q -132 -530 0 -532 Q 132 -530 128 -372" stroke="#2a2a33" strokeWidth={12} fill="none" />
-          <rect x={-146} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke="#ff2b2b" strokeWidth={3} />
-          <rect x={116} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke="#ff2b2b" strokeWidth={3} />
+          <rect x={-146} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke={C.rim} strokeWidth={3} />
+          <rect x={116} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke={C.rim} strokeWidth={3} />
           <path d="M -132 -350 Q -110 -300 -50 -306" stroke="#2a2a33" strokeWidth={7} fill="none" />
-          <circle cx={-46} cy={-306} r={10} fill="#3a3a44" stroke="#ff2b2b" strokeWidth={2} />
+          <circle cx={-46} cy={-306} r={10} fill="#3a3a44" stroke={C.rim} strokeWidth={2} />
         </g>
       )}
       {(p.referee ?? 0) > 0 && (
@@ -713,17 +724,74 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
             </g>
           ) : (
             <g>
-              <path d="M -52 -262 Q -30 -190 0 -178 Q 30 -190 52 -262" stroke="#ff2b2b" strokeWidth={4} fill="none" />
+              <path d="M -52 -262 Q -30 -190 0 -178 Q 30 -190 52 -262" stroke={C.rim} strokeWidth={4} fill="none" />
               <rect x={-24} y={-186} width={40} height={16} rx={7} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
               <circle cx={18} cy={-170} r={12} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
             </g>
           )}
         </g>
       )}
+      {(p.stickers ?? 0) > 0 && (
+        <g opacity={p.stickers}>
+          <circle cx={0} cy={-200} r={70} fill="#ffcf4a" filter={`url(#${filt})`} opacity={0.6 + 0.2 * Math.sin(frame / 6)} />
+          {[
+            [-70, -270, '50%', '#ffcf4a', -12],
+            [60, -150, 'SALE', '#ff4fb0', 10],
+            [-50, -110, '-30%', '#4ee8a0', 6],
+            [75, -250, '2 LEFT', '#ff8a3a', -8],
+            [-10, -60, 'DEAL', '#7fc8ff', 4],
+          ].map(([sx, sy, t, c, r], i) => (
+            <g key={i} transform={`translate(${sx} ${sy}) rotate(${r})`}>
+              <circle r={30} fill={c as string} stroke="#1a0a12" strokeWidth={3} />
+              <text y={8} textAnchor="middle" transform={`scale(${facing} 1)`} fontFamily="Bebas Neue, Impact, sans-serif" fontSize={(t as string).length > 4 ? 18 : 24} fill="#1a0a12">{t}</text>
+            </g>
+          ))}
+          {[-140, -118, 118, 140].map((rx, i) => (
+            <g key={rx} transform={`translate(${rx} -170) rotate(${Math.sin(frame / 9 + i) * 6})`}>
+              <rect x={-12} y={0} width={24} height={110 + i * 14} fill="#f6f2ea" stroke="#1a0a12" strokeWidth={2} />
+              {[18, 34, 50, 66, 82].map((ly) => <path key={ly} d={`M -7 ${ly} L 7 ${ly}`} stroke="#8a8494" strokeWidth={2} />)}
+            </g>
+          ))}
+          {[-150, 150].map((bx, i) => (
+            <g key={bx} transform={`translate(${bx} -40)`}>
+              <rect x={-38} y={-60} width={76} height={70} rx={6} fill={i ? '#ff4fb0' : '#ffcf4a'} stroke="#1a0a12" strokeWidth={3} />
+              <path d="M -18 -60 Q 0 -96 18 -60" stroke="#1a0a12" strokeWidth={4} fill="none" />
+            </g>
+          ))}
+        </g>
+      )}
+      {(p.bag ?? 0) > 0 && (
+        <g opacity={p.bag} transform={`translate(150 -150) rotate(${Math.sin(frame / 10) * 8})`}>
+          <path d="M -14 -30 Q 0 -56 14 -30" stroke="#f0e0ff" strokeWidth={5} fill="none" />
+          <rect x={-30} y={-32} width={60} height={56} rx={6} fill="#ff4fb0" stroke="#f0e0ff" strokeWidth={4} />
+          <text y={6} textAnchor="middle" transform={`scale(${facing} 1)`} fontFamily="Bebas Neue, Impact, sans-serif" fontSize={22} fill="#fff">BUY</text>
+        </g>
+      )}
+      {(p.rush ?? 0) > 0 && (
+        <g opacity={p.rush}>
+          {Array.from({length: 9}).map((_, i) => {
+            const t = ((frame / 40 + i * 0.137) % 1);
+            const sx = Math.sin(i * 2.4) * 170 + Math.sin(frame / 17 + i) * 12;
+            const sy = -120 - t * 420;
+            const r = 10 * Math.sin(Math.PI * t);
+            return <path key={i} d={`M ${sx} ${sy - r * 2} L ${sx + r * 0.5} ${sy - r * 0.5} L ${sx + r * 2} ${sy} L ${sx + r * 0.5} ${sy + r * 0.5} L ${sx} ${sy + r * 2} L ${sx - r * 0.5} ${sy + r * 0.5} L ${sx - r * 2} ${sy} L ${sx - r * 0.5} ${sy - r * 0.5} Z`} fill="#ffd6f0" />;
+          })}
+          {(() => {
+            const beatK = Math.pow(Math.max(0, Math.sin(frame / 4.5)), 8);
+            return (
+              <g transform={`translate(0 -200) scale(${1 + 0.12 * beatK})`}>
+                <rect x={-62} y={-30} width={124} height={60} rx={30} fill="#ff4fb0" filter={`url(#${filt})`} opacity={0.9} />
+                <rect x={-58} y={-28} width={116} height={56} rx={28} fill="#ff4fb0" stroke="#ffd6f0" strokeWidth={4} />
+                <text x={0} y={14} textAnchor="middle" transform={`scale(${facing} 1)`} fontFamily="Bebas Neue, Impact, sans-serif" fontSize={40} fill="#fff" letterSpacing={3}>BUY</text>
+              </g>
+            );
+          })()}
+        </g>
+      )}
       {(p.guru ?? 0) > 0 && (
         <g opacity={p.guru}>
           {/* slick quiff */}
-          <path d={`M -96 -488 Q -120 -560 -40 -586 Q 40 -612 120 -566 Q ${150 + Math.sin(frame / 20) * 4} -540 108 -500 Q 60 -540 -10 -528 Q -60 -520 -96 -488 Z`} fill="#0e080b" stroke="#ff2b2b" strokeWidth={3} strokeLinejoin="round" />
+          <path d={`M -96 -488 Q -120 -560 -40 -586 Q 40 -612 120 -566 Q ${150 + Math.sin(frame / 20) * 4} -540 108 -500 Q 60 -540 -10 -528 Q -60 -520 -96 -488 Z`} fill="#0e080b" stroke={C.rim} strokeWidth={3} strokeLinejoin="round" />
           <path d="M -50 -566 Q 30 -598 104 -560" stroke="#f2c14e" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.9} />
           {/* face mic */}
           <path d="M -124 -396 Q -128 -340 -96 -322 L -46 -318" stroke="#e8d2b0" strokeWidth={5} fill="none" strokeLinecap="round" />
@@ -739,8 +807,8 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
       {p.badge && (
         <g>
           <path d="M -60 -262 L -6 -170 M 60 -262 L 6 -170" stroke="#c9a33a" strokeWidth={7} strokeLinecap="round" />
-          <rect x={-46} y={-176} width={92} height={112} rx={8} fill="#f1ece0" stroke="#ff2b2b" strokeWidth={4} />
-          <rect x={-46} y={-176} width={92} height={26} rx={6} fill="#d1001c" />
+          <rect x={-46} y={-176} width={92} height={112} rx={8} fill="#f1ece0" stroke={C.rim} strokeWidth={4} />
+          <rect x={-46} y={-176} width={92} height={26} rx={6} fill={C.aura} />
           <circle cx={0} cy={-124} r={20} fill="#0e080b" />
           <text x={0} y={-80} textAnchor="middle" fontFamily="Bebas Neue, Impact, sans-serif" fontSize={Math.min(30, 190 / p.badge.length)} fill="#16111a">{p.badge}</text>
         </g>

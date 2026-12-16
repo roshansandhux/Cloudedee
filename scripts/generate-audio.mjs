@@ -1470,6 +1470,40 @@ music.bakery = () => {
   return sequence({bpm: 84, bars: 8}, ev, {reverb: 0.3});
 };
 
+// ---------- FINN STICKS #10 "DOPAMINE." (the rush, the boxes, the craving) ----------
+/** "Order confirmed!" – a glossy rising sparkle chime (the hit). */
+sfx.orderDing = () => {
+  const x = buf(1.6);
+  [76, 80, 83, 88, 92].forEach((n, i) => mix(x, env(mix(osc(1.2, midi(n)), osc(1.2, midi(n) * 2.01), 0, 0.3), expDecay(4)), i * 0.06, 0.32));
+  for (let i = 0; i < 16; i++) mix(x, env(osc(0.1, 3000 + rnd() * 3000), expDecay(40)), 0.2 + rnd() * 0.8, 0.08);
+  return reverb(x, 0.35, 1.1);
+};
+/** Two-tone doorbell. */
+sfx.doorbell = () => {
+  const x = buf(1.6);
+  [[76, 0], [72, 0.45]].forEach(([n, t0]) => mix(x, env(mix(osc(1.1, midi(n)), osc(1.1, midi(n) * 2.76), 0, 0.2), expDecay(3)), t0, 0.5));
+  return reverb(x, 0.3, 0.9);
+};
+/** Packing tape ripped off a box. */
+sfx.tapeRip = () => {
+  const len = 0.7;
+  const x = buf(len);
+  for (let i = 0; i < 70; i++) mix(x, env(bandpass(noiseBuf(0.02), 1500 + rnd() * 2500, 2), expDecay(90)), (i / 70) * 0.55 + rnd() * 0.01, 0.35);
+  return x;
+};
+/** Craving: a low throbbing pulse under thin glassy tones that never resolve. */
+music.craving = () => {
+  const ev = [];
+  const prog = [[40, 59, 66], [40, 60, 67], [38, 57, 64], [41, 60, 65]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    [0, 0.45, 2, 2.45].forEach((b, i) => ev.push([bar * 4 + b, () => env(lowpass(osc(0.5, midi(ch[0] - 12), 'sine'), 200), expDecay(9)), i % 2 ? 0.25 : 0.4]));
+    ev.push([bar * 4, () => env(mix(osc(4, midi(ch[1] + 12) * 1.003), osc(4, midi(ch[2] + 12) * 0.997), 0, 0.7), adsr(1.2, 0.5, 0.6, 1)), 0.05]);
+    if (bar % 2) ev.push([bar * 4 + 3, () => glock(ch[2] + 12), 0.04]);
+  }
+  return sequence({bpm: 72, bars: 8}, ev, {reverb: 0.6});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {
