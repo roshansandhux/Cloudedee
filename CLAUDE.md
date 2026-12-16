@@ -350,18 +350,22 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   front door/landing, street with SNAPCART van, brain control room, app world, kitchen stove, park.
 - New audio: sfx orderDing doorbell tapeRip; music craving. New cast: Gus (no voice).
 
-### fs11 – "DAY 1." – $25 Before Anything Else (SILENT-FILM STYLE)
-- Only Shadow speaks (b01–b07, usual voice) + red words; white boxed lines; counters PAYDAY n / TODAY · 3:10 PM / 4:41 PM / NEXT PAYDAY → DAY 1.
-- Shadow = TOO SMALL: holds a giant **magnifying glass** (`magnifier`, `magTilt` props) that makes every treat look bigger than $25.
-- Hook (new style: VOICEMAIL): 7:42 AM, −12°, frosted windshield, car won't crank, voicemail from DALE'S GARAGE "$612 by five o'clock",
-  red eyes in the frost "you still can't." → "A year ago, I couldn't."
-- Story: paycheck waterfall "Savings: $0. Again."; break-room note PAY YOURSELF FIRST; envelope "DAY 1" $25 first; Shadow: "that's a sandwich",
-  "rounding error", "you'll be a hundred…"; paydays 2–8 (skips 7, puts in two at 8); friend **Marco** (teal notebook, orange scarf)
-  gets tour tickets $175, Finn has $350 and says no; loan ad "15 MINUTES!" ($612 → $703.80, $15 per $100); drawer = $25 × 26 = $650;
-  Dale's Garage pays $612, $38 left ("Most folks put this on a card." – "I used to."); Shadow shrinks to nothing. Next payday $50.
+### fs11 – "DAY 1." – $25 Before Anything Else (≈ 3:20, SILENT-FILM STYLE, REMADE on owner's request – "use the old BET style")
+- Only Shadow speaks (b01–b09, usual voice) + red words; white boxed lines; counters MONTH n · $0.00 / PAYDAY n / DAY 1 / TONIGHT / NEXT MORNING.
+- Shadow = TOO SMALL: giant **magnifying glass** (`magnifier`, `magTilt` props) that makes every treat look bigger than $25.
+- Hook (new style: SNOW BREAKDOWN): 9:47 PM, −12°, Highway 9, dead car, hazards, Finn kicks the tyre, 4% battery, $12.40,
+  Dale's tow truck, estimate $612, a claw writes "you can't pay this." in the fogged window → "18 MONTHS EARLIER".
+- Arc like BET (fall + restart): paycheck waterfall to $0 three months running ("you'll save next month."); coworker **Marco**
+  (teal notebook, orange scarf) puts $25 in a "PAYDAY" envelope, shows $2,300; Finn starts "DAY 1" ("that's a pizza.",
+  "it's a rounding error."); paydays 2–8 → $200. THE FALL: payday 9 group chat, concert $175 ("you deserve this."), envelope
+  ripped, concert, morning $0 ("see? people like you don't save."), Finn throws it in the drawer. Marco's envelopes with
+  crossed-out "DAY 1" labels – card "Marco's envelope was empty four times. / Everyone misses a payday. / Quitting is what
+  makes it zero." Finn writes DAY 1 again; 26 paydays (rain, night shift, loan ad "or just borrow it." swiped), drawer full.
+  Same snowy night: "you still can't." → envelope stack, $25 × 26 = $650; Dale's Garage $612, $38 left ("Most folks put this
+  on a card." – "I used to."); sunrise through Shadow's own lens burns him away ("it was too small…"). Next payday $50.
   End: "SMALL ISN'T NOTHING. IT'S HOW YOU START." + "What's YOUR Day 1 amount?"
-- Locations used: frosted car dashboard, phone voicemail, warehouse, break room, night kitchen + drawer, kiosk, garage, sunset road.
-
+- Locations used: snowy highway (night/dawn), fogged window, break room, warehouse (day/dusk), night/sunset kitchen + drawer,
+  concert, bus stop in rain, Dale's Garage.
 ### NEXT VIDEOS QUEUE (owner's list, Dec 2026 – use the EXACT thumbnail words; DOPAMINE made as fs10, DAY 1 as fs11)
 | Thumbnail text | YouTube title | Story |
 |---|---|---|
