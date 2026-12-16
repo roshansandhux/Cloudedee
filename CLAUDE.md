@@ -228,6 +228,12 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   picture); everyone else stays caption-free. (3) Narration voice trial: Microsoft Edge neural voices via `edge-tts`
   (wrapper server `travisvn/openai-edge-tts` cloned in `.tools/openai-edge-tts`; needs host speech.platform.bing.com,
   pass `--proxy "$HTTPS_PROXY"` in the cloud). Samples in `out/voice-samples/` – owner picks one before COSIGN.
+- **SILENT-FILM STYLE (owner's request for COSIGN, fs07 – modelled on a reference video the owner sent):** NO voices at all
+  (owner picked Edge voice "6 Roger" for later, but said "no voices now, just animation"). Story = pictures + short
+  white lines (`Caption`, Comic Neue) + red lowercase Shadow words that break apart (`Whisper`) + MONTH/DAY counter
+  (`Counter`) + black line cards (`LinesCard`) + title with red wavy underline (`TitleCard`) – all in `src/episodes/fs07/kit.tsx`.
+  Much more expression: Finn rig moods `crying laugh gritted hopeful hurt blank pleading` + `tears` `blush` `sweat`,
+  `legs="sit"`, `skin`/`cap` recolours (Leo). Expression sheet: `npm run stills -- FinnFaces`.
 - Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
