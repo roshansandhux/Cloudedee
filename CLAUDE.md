@@ -224,7 +224,8 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   the next. (The "narrator speaks rarely" rule applies to the story AFTER the hook.)
 - Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
-  SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY.
+  SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
+  AUTO-RENEW OVERDRAFT COSIGN RAISE HOUSE COLLECTIONS LOOT BOX DELIVERY TIMESHARE DOWNLINE SCORE PAWN TUITION.
 - Locations used: studio apartment (night/morning), night bus, office, night kitchen, rocket sky, rocket graveyard (rain/dawn),
   curtain window, street (day 7), hill (sunrise/storm/day).
 - New audio: music hype grind dayOne; sfx rocketLaunch crowdCheer crack fall pings bus.
