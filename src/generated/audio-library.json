@@ -392,6 +392,30 @@
       "file": "sfx/textBreak.wav",
       "duration": 2.92
     },
+    "arenaRoar": {
+      "file": "sfx/arenaRoar.wav",
+      "duration": 5.08
+    },
+    "crowdGroan": {
+      "file": "sfx/crowdGroan.wav",
+      "duration": 4.88
+    },
+    "whistle": {
+      "file": "sfx/whistle.wav",
+      "duration": 2.34
+    },
+    "rewind": {
+      "file": "sfx/rewind.wav",
+      "duration": 1.8
+    },
+    "rimClank": {
+      "file": "sfx/rimClank.wav",
+      "duration": 2.8
+    },
+    "chips": {
+      "file": "sfx/chips.wav",
+      "duration": 2.64
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -649,6 +673,14 @@
     "unease": {
       "file": "music/unease.wav",
       "duration": 16
+    },
+    "streak": {
+      "file": "music/streak.wav",
+      "duration": 18.462
+    },
+    "house": {
+      "file": "music/house.wav",
+      "duration": 27.429
     }
   }
 }

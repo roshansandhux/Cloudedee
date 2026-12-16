@@ -1,0 +1,74 @@
+[
+  {
+    "id": "b01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow whisper] it's going in.",
+    "chars": 29,
+    "hasAudio": false
+  },
+  {
+    "id": "b02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, slow] you're good at this.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "b03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[smooth, proud] you've figured it out.",
+    "chars": 38,
+    "hasAudio": false
+  },
+  {
+    "id": "b04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft whisper] win it back.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "b05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, tempting] one big one fixes everything.",
+    "chars": 46,
+    "hasAudio": false
+  },
+  {
+    "id": "b06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, smiling] next one's yours.",
+    "chars": 33,
+    "hasAudio": false
+  },
+  {
+    "id": "b07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[sweet, hollow] we miss you, finn.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "b08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, huge] one more.",
+    "chars": 22,
+    "hasAudio": false
+  }
+]

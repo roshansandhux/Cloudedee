@@ -1324,6 +1324,95 @@ music.unease = () => {
   return sequence({bpm: 60, bars: 4}, ev, {reverb: 0.55});
 };
 
+// ---------- FINN STICKS #8 "BET." (the frozen shot, the streak, the house) ----------
+/** Arena roar: a big crowd on its feet (toned voices + low stadium rumble, no hiss). */
+sfx.arenaRoar = () => {
+  const len = 3.4;
+  const x = buf(len);
+  for (let i = 0; i < 40; i++) {
+    const l = 0.9 + rnd() * 1.6;
+    const p = 150 + rnd() * 260;
+    mix(x, env(voice(l, (t) => p * (1 + 0.25 * (t / l)), 550 + rnd() * 500, 1200 + rnd() * 700, {breath: 0.1}), (t, L) => Math.sin((Math.PI * t) / L)), rnd() * (len - l), 0.13);
+  }
+  mix(x, env(lowpass(noiseBuf(len), 160), adsr(0.4, 0.5, 0.8, 0.8)), 0, 0.5);
+  return reverb(lowpass(x, 2800), 0.35, 1.4);
+};
+/** The crowd's long "ohhhh" when the ball rolls out (falling voices). */
+sfx.crowdGroan = () => {
+  const len = 3.2;
+  const x = buf(len);
+  for (let i = 0; i < 30; i++) {
+    const l = 1.6 + rnd() * 1.4;
+    const p = 120 + rnd() * 140;
+    mix(x, env(voice(l, (t) => p * (1.15 - 0.4 * (t / l)), 500 + rnd() * 200, 900 + rnd() * 200, {breath: 0.08}), adsr(0.2, 0.4, 0.8, 0.6)), rnd() * 0.5, 0.14);
+  }
+  return reverb(lowpass(x, 2200), 0.4, 1.4);
+};
+/** Referee whistle: a bright trilled blast. */
+sfx.whistle = () => {
+  const len = 0.9;
+  const tr = (t) => 1 + 0.035 * Math.sin(TAU * 38 * t);
+  const x = env(osc(len, (t) => 2950 * tr(t), 'sine'), adsr(0.02, 0.1, 0.85, 0.12));
+  mix(x, env(osc(len, (t) => 5900 * tr(t), 'sine'), adsr(0.02, 0.1, 0.8, 0.12)), 0, 0.15);
+  mix(x, env(bandpass(noiseBuf(len), 3000, 3), adsr(0.02, 0.1, 0.6, 0.1)), 0, 0.12);
+  return reverb(x, 0.25, 1.2);
+};
+/** VHS rewind: warbling tape squeals racing backwards. */
+sfx.rewind = () => {
+  const len = 1.8;
+  const x = buf(len);
+  for (let i = 0; i < 14; i++) mix(x, env(osc(0.16, (t) => 900 + i * 90 + 1500 * t * 6, 'tri'), (t, l) => Math.sin((Math.PI * t) / l)), i * 0.12, 0.18);
+  mix(x, env(osc(len, (t) => 60 + 40 * Math.sin(TAU * 7 * t), 'saw'), adsr(0.05, 0.2, 0.6, 0.3)), 0, 0.15);
+  mix(x, env(lowpass(noiseBuf(len), 1800), adsr(0.05, 0.2, 0.5, 0.3)), 0, 0.08);
+  return lowpass(x, 5000);
+};
+/** Ball on the rim: metallic clank + wobble. */
+sfx.rimClank = () => {
+  const x = buf(1.6);
+  [0, 0.32, 0.55].forEach((t0, i) => {
+    mix(x, env(mix(osc(0.8, 523, 'sine'), osc(0.8, 1397, 'sine'), 0, 0.5), expDecay(7 + i * 2)), t0, 0.5 - i * 0.12);
+    mix(x, env(lowpass(noiseBuf(0.05), 3000), expDecay(80)), t0, 0.3);
+  });
+  return reverb(x, 0.3, 1);
+};
+/** Betting chips clattering down. */
+sfx.chips = () => {
+  const x = buf(1.8);
+  for (let i = 0; i < 22; i++) {
+    const t0 = rnd() * 1.3;
+    mix(x, env(mix(osc(0.06, 1800 + rnd() * 1600, 'sine'), highpass(noiseBuf(0.03), 2500), 0, 0.6), expDecay(60)), t0, 0.25 + rnd() * 0.15);
+  }
+  return reverb(x, 0.2, 0.7);
+};
+/** The winning streak: bright, cocky trap-pop loop. */
+music.streak = () => {
+  const k = drumKit();
+  const ev = [];
+  const prog = [[55, 59, 62, 66], [52, 55, 59, 62], [48, 52, 55, 59], [50, 54, 57, 60]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    [0, 1.75, 2.5].forEach((b) => ev.push([bar * 4 + b, k.kick, 0.6]));
+    [1, 3].forEach((b) => ev.push([bar * 4 + b, k.snare, 0.25]));
+    for (let s = 0; s < 16; s++) ev.push([bar * 4 + s * 0.25, k.hat, s % 4 === 3 ? 0.05 : 0.1]);
+    ev.push([bar * 4, () => env(lowpass(osc(1.8, midi(ch[0] - 24), 'sine'), 300), adsr(0.01, 0.3, 0.6, 0.4)), 0.5]);
+    [0, 0.75, 1.5, 2.25, 3].forEach((b, i) => ev.push([bar * 4 + b, () => env(osc(0.3, midi(ch[(i % 3) + 1] + 12), 'tri'), expDecay(10)), 0.07]));
+    ev.push([bar * 4 + 3.5, () => env(osc(0.4, midi(ch[3] + 24), 'sine'), expDecay(6)), 0.05]);
+  }
+  return sequence({bpm: 104, bars: 8}, ev, {reverb: 0.25});
+};
+/** The house: slow, cold casino lounge – a detuned vibraphone over a ticking roulette. */
+music.house = () => {
+  const ev = [];
+  const prog = [[45, 52, 55, 60], [44, 51, 55, 59], [41, 48, 52, 57], [40, 47, 52, 56]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, (b) => cello(ch[0] - 12, b * 4.2, 3), 0.18]);
+    [0, 1.5, 3].forEach((b, i) => ev.push([bar * 4 + b, () => env(mix(osc(2, midi(ch[i + 1] + 12) * 1.004), osc(2, midi(ch[i + 1] + 24) * 0.997), 0, 0.3), expDecay(2.5)), 0.08]));
+    for (let s = 0; s < 8; s++) ev.push([bar * 4 + s * 0.5, () => env(osc(0.03, 2400 + (s % 2) * 300, 'square'), expDecay(200)), 0.03 * (1 - (bar % 4) * 0.15)]);
+  }
+  return sequence({bpm: 70, bars: 8}, ev, {reverb: 0.6});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

@@ -307,6 +307,8 @@ export type FinnProps = {
   walking?: boolean;
   walkPhase?: number;
   legs?: 'stand' | 'sit' | 'kneel';
+  /** sports headband colour (fs08 Jay) */
+  band?: string;
   /** 1 = bright red scarf, 0 = drained grey */
   scarf?: number;
   /** 0..1 scarf turns into a chain */
@@ -431,6 +433,13 @@ export const Finn: React.FC<FinnProps> = (p) => {
           )}
         </g>
         <BookBody uid={uid} front={cover} back={mixHex(sk?.back ?? '#d8c59c', '#7e776c', dr)} pages={mixHex(sk?.pages ?? '#fff8e8', '#c8c3ba', dr)} pageLine={mixHex(sk?.pageLine ?? '#cbb88e', '#8c867c', dr)} old={old} />
+        {p.band && (
+          <g>
+            <path d={`M ${BX0 - 4} -462 L ${BX1 + DEPTH.x + 2} -474 L ${BX1 + DEPTH.x + 2} -446 L ${BX0 - 4} -434 Z`} fill={p.band} stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+            <path d={`M ${BX0 - 2} -450 Q -140 -440 -150 -404 Q -126 -420 -108 -424 Q -124 -396 -118 -372 Q -100 -414 ${BX0 - 2} -440 Z`} fill={p.band} stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
+            <path d={`M ${BX0 + 10} -452 L ${BX1} -466`} stroke="#fff" strokeWidth={4} opacity={0.35} />
+          </g>
+        )}
         {p.cap && (
           <g>
             <path d="M -100 -468 Q -96 -540 0 -544 Q 96 -540 100 -468 Z" fill={p.cap} stroke={OUT} strokeWidth={SW} strokeLinejoin="round" />
@@ -521,6 +530,10 @@ export type ShadowProps = {
   badge?: string;
   /** call-centre headset (fs05 "bank security officer") */
   headset?: boolean;
+  /** LUCK look (fs08): referee stripes on the body + whistle on a cord, 0..1 */
+  referee?: number;
+  /** whistle at the mouth (blowing), 0..1 */
+  blow?: number;
 };
 
 export const Shadow: React.FC<ShadowProps> = (p) => {
@@ -606,6 +619,15 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
       />
       {/* legs peeking out: jagged dark shins */}
       <BookBody uid={uid} front={['#231820', '#09060a']} back="#120b10" pages="#2a1219" pageLine="#7a1424" stroke="#ff2b2b" />
+      {/* LUCK: referee stripes (below the face) */}
+      {(p.referee ?? 0) > 0 && (
+        <g opacity={p.referee}>
+          {[-72, -36, 0, 36, 72].map((sx) => (
+            <rect key={sx} x={sx - 9} y={-300} width={18} height={168} fill="#d9d4cc" opacity={0.85} />
+          ))}
+          <rect x={BX0} y={-300} width={BX1 - BX0} height={10} fill="#ff2b2b" opacity={0.8} />
+        </g>
+      )}
       {/* red rim on page edges */}
       <path d={`M ${BX1 + DEPTH.x} ${BY0 + DEPTH.y + 10} L ${BX1 + DEPTH.x} ${BY1 + DEPTH.y - 10}`} stroke="#ff2b2b" strokeWidth={3} opacity={0.8} />
       {/* eyes */}
@@ -656,6 +678,23 @@ export const Shadow: React.FC<ShadowProps> = (p) => {
           <rect x={116} y={-410} width={30} height={64} rx={12} fill="#2a2a33" stroke="#ff2b2b" strokeWidth={3} />
           <path d="M -132 -350 Q -110 -300 -50 -306" stroke="#2a2a33" strokeWidth={7} fill="none" />
           <circle cx={-46} cy={-306} r={10} fill="#3a3a44" stroke="#ff2b2b" strokeWidth={2} />
+        </g>
+      )}
+      {(p.referee ?? 0) > 0 && (
+        <g opacity={p.referee}>
+          {(p.blow ?? 0) > 0.05 ? (
+            <g>
+              <rect x={-10} y={-330} width={58} height={22} rx={10} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
+              <circle cx={48} cy={-319} r={16} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
+              <circle cx={48} cy={-319} r={5} fill="#2a2a33" />
+            </g>
+          ) : (
+            <g>
+              <path d="M -52 -262 Q -30 -190 0 -178 Q 30 -190 52 -262" stroke="#ff2b2b" strokeWidth={4} fill="none" />
+              <rect x={-24} y={-186} width={40} height={16} rx={7} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
+              <circle cx={18} cy={-170} r={12} fill="#c9ccd4" stroke="#2a2a33" strokeWidth={3} />
+            </g>
+          )}
         </g>
       )}
       {p.badge && (
