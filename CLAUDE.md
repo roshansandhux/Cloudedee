@@ -234,7 +234,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   (`Counter`) + black line cards (`LinesCard`) + title with red wavy underline (`TitleCard`) – all in `src/episodes/fs07/kit.tsx`.
   Much more expression: Finn rig moods `crying laugh gritted hopeful hurt blank pleading` + `tears` `blush` `sweat`,
   `legs="sit"`, `skin`/`cap` recolours (Leo). Expression sheet: `npm run stills -- FinnFaces`.
-- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET GURU DOPAMINE): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
+- Topics already offered (don't repeat; made: DEBT PANIC CRYPTO FREEDOM SCAM GIFTS COSIGN BET GURU DOPAMINE DAY 1): LATER ONE MORE MORE STATUS GREED BROKE RENT 65 TIME FREEDOM · PAY LATER SCROLL SALE
   BOSS ALONE CRYPTO CASINO LOTTERY FRIENDS CAR TAXES INFLATION MINIMUM LOAN RICH IMPULSE BUDGET SIDE HUSTLE INSURANCE ENOUGH ·
   SCAM PAYDAY GIFTS WORTH FAMILY WEDDING GURU FEES LEVERAGE QUIT SECRET SOMEDAY ·
   AUTO-RENEW OVERDRAFT COSIGN RAISE HOUSE COLLECTIONS LOOT BOX DELIVERY TIMESHARE DOWNLINE SCORE PAWN TUITION ·
@@ -350,7 +350,19 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   front door/landing, street with SNAPCART van, brain control room, app world, kitchen stove, park.
 - New audio: sfx orderDing doorbell tapeRip; music craving. New cast: Gus (no voice).
 
-### NEXT VIDEOS QUEUE (owner's list, Dec 2026 – use the EXACT thumbnail words; DOPAMINE made as fs10)
+### fs11 – "DAY 1." – $25 Before Anything Else (SILENT-FILM STYLE)
+- Only Shadow speaks (b01–b07, usual voice) + red words; white boxed lines; counters PAYDAY n / TODAY · 3:10 PM / 4:41 PM / NEXT PAYDAY → DAY 1.
+- Shadow = TOO SMALL: holds a giant **magnifying glass** (`magnifier`, `magTilt` props) that makes every treat look bigger than $25.
+- Hook (new style: VOICEMAIL): 7:42 AM, −12°, frosted windshield, car won't crank, voicemail from DALE'S GARAGE "$612 by five o'clock",
+  red eyes in the frost "you still can't." → "A year ago, I couldn't."
+- Story: paycheck waterfall "Savings: $0. Again."; break-room note PAY YOURSELF FIRST; envelope "DAY 1" $25 first; Shadow: "that's a sandwich",
+  "rounding error", "you'll be a hundred…"; paydays 2–8 (skips 7, puts in two at 8); friend **Marco** (teal notebook, orange scarf)
+  gets tour tickets $175, Finn has $350 and says no; loan ad "15 MINUTES!" ($612 → $703.80, $15 per $100); drawer = $25 × 26 = $650;
+  Dale's Garage pays $612, $38 left ("Most folks put this on a card." – "I used to."); Shadow shrinks to nothing. Next payday $50.
+  End: "SMALL ISN'T NOTHING. IT'S HOW YOU START." + "What's YOUR Day 1 amount?"
+- Locations used: frosted car dashboard, phone voicemail, warehouse, break room, night kitchen + drawer, kiosk, garage, sunset road.
+
+### NEXT VIDEOS QUEUE (owner's list, Dec 2026 – use the EXACT thumbnail words; DOPAMINE made as fs10, DAY 1 as fs11)
 | Thumbnail text | YouTube title | Story |
 |---|---|---|
 | DOPAMINE. | DOPAMINE \| An Animated Short Film About Impulse Buying | After a bad day Finn buys something online; the rush wears off before the package arrives; tower of unopened boxes, still scrolling. Open on Finn among unopened boxes: "I thought I liked getting packages. Turns out I liked pressing Buy." |
