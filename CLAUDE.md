@@ -243,7 +243,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Locations used: cage office, HR glass room, laundromat (night), dream forge, small flat, street + office tower, kind office, dusk desk, hill.
 - New audio: music cage forge finale; sfx anvil keyTurn laundry. New cast: boss hr nora manager (Kokoro).
 
-### fs05 – "SCAM." – The Call That Took Everything (≈ 2:40)
+### fs05 – "SCAM." – The Call That Took Everything (≈ 3:04, owner-revised script)
 - Shadow = TRUST: a calm "bank security" caller named **Daniel** (`headset` + `badge` "SECURITY", later "RECOVERY"); calls are
   split screens Finn | Shadow in a dark call room. Hook: "TRANSFER COMPLETE −$14,800", $200 left, grey frozen park – "Would YOU have hung up?"
 - Nine minutes on a visible clock (2:38 → 2:47): grocery checkout call → fake fraud alerts → he reads out the 6-digit code
@@ -253,6 +253,8 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   ("for a small fee") – Finn hangs up: "We're not finished." Sticky note rules (HANG UP / CALL BACK on the card number / never share codes);
   calls **Mum** (bf_isabella) to warn her. End: "HANG UP. CALL BACK." + "Has a scammer ever called YOU?"
 - Locations used: grey park, grocery checkout, call room, bank fraud desk, night balcony, Mum's room.
+- Owner rewrote the script: **Finn narrates his own story** in first person (cast key `finnVO` = Finn's voice, no lip-sync; no narrator lines).
+  Twist line: "You know what's worse than getting scammed? Someone trying to sell you your own money back."
 - New audio: sfx storeHum freeze lineDead notInService; music scamPulse fightBack homeLight. New cast: agent mum (Kokoro).
 
 ## 7. Environment notes
