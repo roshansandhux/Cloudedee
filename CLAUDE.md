@@ -270,6 +270,26 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   Twist line: "You know what's worse than getting scammed? Someone trying to sell you your own money back."
 - New audio: sfx storeHum freeze lineDead notInService; music scamPulse fightBack homeLight. New cast: agent mum (Kokoro).
 
+### fs07 – "COSIGN." – I Signed For My Best Friend's Car (≈ 3:25, SILENT-FILM STYLE)
+- No narrator, no Finn/Leo voices; **only Shadow speaks** (usual voice: Kokoro am_puck + shadowDemon2) and every Shadow line
+  is also shown as red lowercase words with a black outline that break apart (`SL` in fs07/scenes.tsx). White story lines
+  sit in a small **black box** (owner's request after the sample). Counter MONTH 1–9, then DAY 1 / 14 / 30 / 180 / 300.
+- Shadow = LOYALTY. Hook (new style: SOUND FIRST): pen click in the dark → macro of the CO-SIGNER line, claws, "sign it." →
+  "One signature. Two names. One debt." Best friend **Leo** (recoloured Finn rig: sky-blue notebook, mustard scarf, navy
+  backwards cap, `src/episodes/fs07/cast.tsx`) since age nine (lemonade-stand polaroid). Bus leaves without him, bank DENIED,
+  night chat "you're my brother." → Finn signs at SUNNY AUTOS → "good." in the showroom glass → MONTH 3 PAST DUE letter.
+  No answer, Finn pays $313 "just this once"; jar "MY CAR FUND" drains; skips the crew's beach trip; credit score 742 → 655
+  (late payment reported, co-signer); his own rental application DENIED (callback). Twist: Leo's red car outside MEL'S DINER,
+  Leo laughing with friends, NEW KICKS – "He just knew I'd pay." Card "I signed for his car. / Not for his whole life."
+  Decision: letters on the table, Finn takes the keys: "We sell the car. Today." DAY 1: car SOLD, loan paid off, Leo bikes to
+  work and pays Finn back $100 × 22, score back to 702. Final fight DAY 300: coworker Sam (orange book) asks him to co-sign
+  a lease – Shadow at full size "real friends sign." – "No. But I'll help you find another way." – Shadow shatters.
+  End: rooftop again, "Help with your hands. Not with your name." Title card: "COSIGN." + "Would YOU sign?"
+- Illustrative money: $16,000 loan, 60 months, 6.5% APR → $313/month; ≈ $13,900 left after 9 months.
+- Locations used: contract macro, sunset rooftop, polaroid, rainy bus stop, Cityline Bank, night bedroom, Sunny Autos
+  showroom, mailbox wall, kitchen, couch room, Parkview Rentals, Mel's Diner (night street + day booth), day street, break room.
+- New audio: sfx penScratch stamp keysJingle msgPop textBreak; music friends unease. New cast: Leo, Sam (no voices).
+
 ### fs06 – "GIFTS." – The Christmas I Couldn't Afford (≈ 2:44)
 - Standalone (no references to earlier episodes – owner's request). Finn narrates in first person (`finnVO`).
 - Shadow = GUILT: smiling gift-wrapper behind a "FREE GIFT WRAP" counter at the mall (badge "GUILT"); every upgrade ties a red

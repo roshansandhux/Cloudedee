@@ -18,7 +18,7 @@ export const Caption: React.FC<{text: string; t: number; dur: number; bottom?: n
   const y = interpolate(t, [0, 15], [8, 0], clamp);
   return (
     <AbsoluteFill style={{justifyContent: top === undefined ? 'flex-end' : 'flex-start', alignItems: 'center', paddingBottom: bottom, paddingTop: top ?? 0, pointerEvents: 'none'}}>
-      <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: WHITE, opacity: o, transform: `translateY(${y}px)`, textShadow: '0 2px 10px rgba(0,0,0,0.9), 0 0 2px #000', textAlign: 'center', maxWidth: 1500, lineHeight: 1.2}}>{text}</div>
+      <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: WHITE, opacity: o, transform: `translateY(${y}px)`, textAlign: 'center', maxWidth: 1500, lineHeight: 1.2, background: 'rgba(0,0,0,0.88)', padding: '2px 16px 6px', borderRadius: 6}}>{text}</div>
     </AbsoluteFill>
   );
 };
@@ -32,7 +32,7 @@ export const Whisper: React.FC<{text: string; t: number; dur: number; x: number;
   const chars = text.split('');
   const tx = align === 'center' ? '-50%' : align === 'right' ? '-100%' : '0%';
   return (
-    <div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}, -50%)`, whiteSpace: 'pre', fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: RED, textShadow: '0 0 14px rgba(255,40,20,0.75), 0 0 34px rgba(255,0,0,0.35), 0 2px 4px #000', opacity: tin, pointerEvents: 'none'}}>
+    <div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}, -50%)`, whiteSpace: 'pre', fontFamily: HAND_FONT, fontWeight: 700, fontSize: size, color: RED, WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 0 14px rgba(255,40,20,0.75), 0 0 34px rgba(255,0,0,0.35)', opacity: tin, pointerEvents: 'none'}}>
       {chars.map((c, i) => {
         const r = Math.sin(i * 12.9898 + text.length) * 43758.5453;
         const rnd = r - Math.floor(r);
@@ -78,7 +78,7 @@ export const LinesCard: React.FC<{t: number; lines: {text: string; at: number; r
 };
 
 /** Title: one word, red wavy underline drawing left → right, small subtitle. */
-export const TitleCard: React.FC<{t: number; word: string; sub?: string; dur: number}> = ({t, word, sub, dur}) => {
+export const TitleCard: React.FC<{t: number; word: string; sub?: string; dur: number; cta?: string}> = ({t, word, sub, dur, cta}) => {
   const o = interpolate(t, [0, 12], [0, 1], clamp) * interpolate(t, [dur - 12, dur], [1, 0], clamp);
   const draw = interpolate(t, [10, 40], [0, 1], clamp);
   const wave = Array.from({length: 41}, (_, i) => `${i === 0 ? 'M' : 'L'} ${i * 20} ${20 + Math.sin(i * 0.9) * 9}`).join(' ');
@@ -90,6 +90,7 @@ export const TitleCard: React.FC<{t: number; word: string; sub?: string; dur: nu
         <svg width={800} height={44} viewBox="0 0 800 44" style={{marginTop: 4}}>
           <path d={wave} stroke={RED} strokeWidth={9} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - draw} style={{filter: 'drop-shadow(0 0 8px rgba(255,40,20,0.7))'}} />
         </svg>
+        {cta && <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: 64, color: RED, marginTop: 30, opacity: interpolate(t, [34, 50], [0, 1], clamp), textShadow: '0 0 18px rgba(255,40,20,0.6)'}}>{cta}</div>}
         {sub && <div style={{fontFamily: SUB_FONT, fontWeight: 500, fontSize: 30, color: '#b9b4ad', letterSpacing: 8, marginTop: 26, opacity: interpolate(t, [30, 46], [0, 1], clamp)}}>{sub}</div>}
       </div>
     </AbsoluteFill>
@@ -317,9 +318,9 @@ export const BusStop: React.FC<{frame: number; busX: number}> = ({frame, busX}) 
 );
 
 /** Bank loan office. denied 0..1 stamps the screen. */
-export const LoanOffice: React.FC<{frame: number; denied: number}> = ({denied}) => (
+export const LoanOffice: React.FC<{frame: number; denied: number; brand?: string; form?: string; who?: string; extra?: string; wall?: string}> = ({denied, brand = 'CITYLINE BANK', form = 'AUTO LOAN APPLICATION', who = 'Applicant: Leo Marsh', extra, wall = '#3c4a52'}) => (
   <g>
-    <rect x={-400} y={-300} width={2720} height={1300} fill="#3c4a52" />
+    <rect x={-400} y={-300} width={2720} height={1300} fill={wall} />
     <rect x={-400} y={-300} width={2720} height={620} fill="#46555e" />
     {[300, 900, 1500].map((wx) => (
       <g key={wx}>
@@ -327,7 +328,7 @@ export const LoanOffice: React.FC<{frame: number; denied: number}> = ({denied}) 
         <path d={`M ${wx} 120 L ${wx} 420 M ${wx - 130} 270 L ${wx + 130} 270`} stroke={OUT} strokeWidth={5} />
       </g>
     ))}
-    <text x={1500} y={80} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={40} fill="#c8d4da" letterSpacing={6}>CITYLINE BANK</text>
+    <text x={1500} y={80} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={40} fill="#c8d4da" letterSpacing={6}>{brand}</text>
     <rect x={-400} y={880} width={2720} height={300} fill="#2a3238" />
     {/* desk */}
     <rect x={820} y={640} width={760} height={40} fill="#6a4a36" stroke={OUT} strokeWidth={6} />
@@ -336,9 +337,9 @@ export const LoanOffice: React.FC<{frame: number; denied: number}> = ({denied}) 
     <g transform="translate(1180 450)">
       <rect x={-180} y={-130} width={360} height={240} rx={12} fill="#14161c" stroke={OUT} strokeWidth={6} />
       <rect x={-164} y={-114} width={328} height={208} fill="#e8eef2" />
-      <text x={0} y={-72} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={24} fill="#2a2433">AUTO LOAN APPLICATION</text>
-      <text x={0} y={-40} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={600} fontSize={20} fill="#6a6258">Applicant: Leo Marsh</text>
-      <rect x={-120} y={-20} width={240} height={10} rx={5} fill="#c4c8cc" />
+      <text x={0} y={-72} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={24} fill="#2a2433">{form}</text>
+      <text x={0} y={-40} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={600} fontSize={20} fill="#6a6258">{who}</text>
+      {extra ? <text x={0} y={-6} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={20} fill="#b3121f">{extra}</text> : <rect x={-120} y={-20} width={240} height={10} rx={5} fill="#c4c8cc" />}
       <rect x={-120} y={0} width={200} height={10} rx={5} fill="#c4c8cc" />
       <g opacity={denied} transform={`translate(0 52) rotate(-8) scale(${1 + (1 - denied) * 0.8})`}>
         <rect x={-130} y={-38} width={260} height={76} rx={8} fill="none" stroke="#d01e2a" strokeWidth={8} />
@@ -479,5 +480,248 @@ export const Mailbox: React.FC<{x: number; y: number; open: number; frame: numbe
         </g>
       );
     })}
+  </g>
+);
+
+// ───────────────────────── act 2 / act 3 pieces ─────────────────────────
+/** Phone: outgoing call screen. */
+export const CallScreen: React.FC<{name: string; state: 'calling' | 'noanswer'; frame: number}> = ({name, state, frame}) => (
+  <g>
+    <rect x={-246} y={-476} width={492} height={952} rx={44} fill="#141a28" />
+    <circle cx={0} cy={-200} r={110} fill="#6f9fd2" stroke="#2c3e66" strokeWidth={8} />
+    <path d="M -110 -228 Q -104 -300 0 -304 Q 104 -300 110 -228 Z" fill="#2c3e66" />
+    <text x={0} y={-30} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={52} fill="#f2f4fa">{name}</text>
+    <text x={0} y={30} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={600} fontSize={32} fill={state === 'noanswer' ? '#ff6a5a' : '#9aa4c0'}>
+      {state === 'calling' ? `calling${'.'.repeat(1 + (Math.floor(frame / 10) % 3))}` : 'No answer'}
+    </text>
+    <circle cx={0} cy={330} r={62} fill="#e03a3a" />
+    <path d="M -30 330 Q 0 310 30 330" stroke="#fff" strokeWidth={10} fill="none" strokeLinecap="round" />
+  </g>
+);
+
+/** Phone: banking app – pay the co-signed loan. */
+export const PayScreen: React.FC<{paid: number; amount: string}> = ({paid, amount}) => (
+  <g>
+    <rect x={-246} y={-476} width={492} height={952} rx={44} fill="#f2f4f7" />
+    <rect x={-246} y={-476} width={492} height={140} rx={44} fill="#1f4e8c" />
+    <rect x={-246} y={-400} width={492} height={64} fill="#1f4e8c" />
+    <text x={0} y={-386} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={34} fill="#fff">CITYLINE BANK</text>
+    <text x={-200} y={-250} fontFamily={SUB_FONT} fontWeight={700} fontSize={28} fill="#2a2433">Auto loan · Leo Marsh</text>
+    <text x={-200} y={-212} fontFamily={SUB_FONT} fontWeight={600} fontSize={22} fill="#b3121f">You are the co-signer</text>
+    <text x={-200} y={-120} fontFamily={SUB_FONT} fontWeight={600} fontSize={24} fill="#6a6470">Payment due</text>
+    <text x={-200} y={-50} fontFamily={SUB_FONT} fontWeight={800} fontSize={80} fill="#1c1820">{amount}</text>
+    <rect x={-200} y={80} width={400} height={100} rx={50} fill={paid > 0.5 ? '#2a9d55' : '#1f4e8c'} />
+    <text x={0} y={145} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={38} fill="#fff">{paid > 0.5 ? 'PAID ✓' : 'PAY NOW'}</text>
+  </g>
+);
+
+/** Phone: credit score gauge. score number, late = warning row. */
+export const ScoreScreen: React.FC<{score: number; late: number; good?: boolean}> = ({score, late, good}) => {
+  const t = Math.max(0, Math.min(1, (score - 300) / 550));
+  const a = Math.PI * (1 - t);
+  return (
+    <g>
+      <rect x={-246} y={-476} width={492} height={952} rx={44} fill="#f6f4ef" />
+      <text x={0} y={-370} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={36} fill="#2a2433">Credit score</text>
+      <g transform="translate(0 -60)">
+        {[0, 1, 2, 3, 4].map((i) => {
+          const a0 = Math.PI * (1 - i / 5);
+          const a1 = Math.PI * (1 - (i + 1) / 5);
+          return <path key={i} d={`M ${Math.cos(a0) * 190} ${-Math.sin(a0) * 190} A 190 190 0 0 1 ${Math.cos(a1) * 190} ${-Math.sin(a1) * 190}`} stroke={['#d0342c', '#e8772e', '#e8c22e', '#8cc84b', '#2a9d55'][i]} strokeWidth={40} fill="none" />;
+        })}
+        <path d={`M 0 0 L ${Math.cos(a) * 160} ${-Math.sin(a) * 160}`} stroke="#2a2433" strokeWidth={10} strokeLinecap="round" />
+        <circle r={18} fill="#2a2433" />
+        <text x={0} y={110} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={110} fill={good ? '#2a9d55' : score < 680 ? '#d0342c' : '#2a2433'}>{Math.round(score)}</text>
+      </g>
+      <g opacity={late}>
+        <rect x={-220} y={160} width={440} height={150} rx={20} fill="#fde3e0" stroke="#d0342c" strokeWidth={4} />
+        <text x={0} y={215} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={28} fill="#b3121f">LATE PAYMENT REPORTED</text>
+        <text x={0} y={262} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={600} fontSize={22} fill="#55505c">Auto loan · you: co-signer</text>
+      </g>
+    </g>
+  );
+};
+
+/** Glass savings jar (world). level 0..1. */
+export const Jar: React.FC<{x: number; y: number; s?: number; level: number; label: string; amount: string}> = ({x, y, s = 1, level, label, amount}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-90} y={-260} width={180} height={260} rx={30} fill="#cfe6f0" opacity={0.35} stroke={OUT} strokeWidth={6} />
+    <rect x={-84} y={-254 + 240 * (1 - level)} width={168} height={250 * level} rx={24} fill="#6fbf73" opacity={0.95} />
+    {level > 0.05 && Array.from({length: Math.round(level * 6)}).map((_, i) => <rect key={i} x={-70 + (i % 3) * 46} y={-40 - Math.floor(i / 3) * 60} width={40} height={20} rx={4} fill="#4e9a52" stroke="#2f6a33" strokeWidth={2} />)}
+    <rect x={-100} y={-290} width={200} height={40} rx={10} fill="#8a6a4a" stroke={OUT} strokeWidth={6} />
+    <rect x={-80} y={-200} width={160} height={70} rx={8} fill="#fffaf0" stroke={OUT} strokeWidth={4} />
+    <text x={0} y={-172} textAnchor="middle" fontFamily={HAND_FONT} fontWeight={700} fontSize={22} fill="#2a2433">{label}</text>
+    <text x={0} y={-142} textAnchor="middle" fontFamily={SUB_FONT} fontWeight={800} fontSize={24} fill="#2a2433">{amount}</text>
+    <path d="M -70 -240 L -70 -40" stroke="#fff" strokeWidth={8} opacity={0.4} strokeLinecap="round" />
+  </g>
+);
+
+/** Simple kitchen at night (jar scene). */
+export const Kitchen: React.FC<{frame: number}> = () => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1300} fill="#24222e" />
+    <rect x={-400} y={880} width={2720} height={300} fill="#18161e" />
+    <rect x={1300} y={180} width={360} height={300} fill="#1a2340" stroke={OUT} strokeWidth={8} />
+    <path d="M 1480 180 L 1480 480 M 1300 330 L 1660 330" stroke={OUT} strokeWidth={7} />
+    <rect x={200} y={620} width={1500} height={40} fill="#6a6470" stroke={OUT} strokeWidth={6} />
+    <rect x={220} y={660} width={1460} height={245} fill="#3e3a48" stroke={OUT} strokeWidth={6} />
+    {[0, 1, 2, 3].map((i) => <rect key={i} x={250 + i * 360} y={690} width={320} height={190} rx={8} fill="#46424f" stroke={OUT} strokeWidth={4} />)}
+    <rect x={300} y={150} width={500} height={220} fill="#3a3644" stroke={OUT} strokeWidth={6} />
+    <path d="M 550 150 L 550 370" stroke={OUT} strokeWidth={5} />
+    <Glow x={900} y={560} r={500} color="#ffcf8a" o={0.25} id="kt-l" />
+  </g>
+);
+
+/** Couch at night with TV glow (left). */
+export const CouchRoom: React.FC<{frame: number}> = ({frame}) => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1300} fill="#1a1824" />
+    <rect x={-400} y={880} width={2720} height={300} fill="#121018" />
+    <g transform="translate(980 905)">
+      <rect x={-420} y={-300} width={840} height={180} rx={50} fill="#5a3f5e" stroke={OUT} strokeWidth={7} />
+      <rect x={-460} y={-220} width={110} height={220} rx={40} fill="#4e3552" stroke={OUT} strokeWidth={7} />
+      <rect x={350} y={-220} width={110} height={220} rx={40} fill="#4e3552" stroke={OUT} strokeWidth={7} />
+      <rect x={-360} y={-140} width={720} height={100} rx={26} fill="#674a6c" stroke={OUT} strokeWidth={6} />
+      <rect x={-380} y={-40} width={760} height={40} fill="#3e2a42" stroke={OUT} strokeWidth={6} />
+    </g>
+    <Glow x={120} y={600} r={700} color="#7fa8ff" o={0.22 + 0.06 * Math.sin(frame / 7)} id="cr-tv" />
+  </g>
+);
+
+/** Rainy street with a diner window (twist). inside = what's behind the glass (world coords). */
+export const DinerStreet: React.FC<{frame: number; inside?: React.ReactNode}> = ({frame, inside}) => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1300} fill="#141826" />
+    <rect x={500} y={60} width={1500} height={845} fill="#2a2030" stroke={OUT} strokeWidth={8} />
+    <g>
+      <clipPath id="dn-win">
+        <rect x={620} y={260} width={1240} height={500} />
+      </clipPath>
+      <rect x={620} y={260} width={1240} height={500} fill="#f3c47a" />
+      <g clipPath="url(#dn-win)">
+        <rect x={620} y={600} width={1240} height={160} fill="#a8463a" />
+        {inside}
+      </g>
+      <rect x={620} y={260} width={1240} height={500} fill="#ffe0a0" opacity={0.12} stroke={OUT} strokeWidth={10} />
+      <path d="M 1240 260 L 1240 760" stroke={OUT} strokeWidth={10} />
+      <path d="M 680 300 L 800 260 M 1300 360 L 1420 280" stroke="#fff" strokeWidth={10} opacity={0.25} />
+    </g>
+    <text x={1250} y={190} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={110} fill="#ff4f8a" opacity={0.85 + 0.15 * Math.sin(frame / 4)} style={{filter: 'drop-shadow(0 0 14px #ff2f6a)'}} letterSpacing={10}>MEL'S DINER</text>
+    <Glow x={1240} y={500} r={900} color="#ffb060" o={0.3} id="dn-gl" />
+    <rect x={-400} y={890} width={2720} height={30} fill="#5a5e6a" stroke={OUT} strokeWidth={5} />
+    <rect x={-400} y={918} width={2720} height={300} fill="#22252e" />
+    {[200, 900, 1700].map((px, i) => <ellipse key={i} cx={px} cy={970} rx={160} ry={14} fill="#ffb060" opacity={0.2 + 0.08 * Math.sin(frame / 8 + i)} />)}
+    <Rain x={-400} y={-300} w={2720} h={1300} frame={frame} n={140} />
+  </g>
+);
+
+/** Diner booth interior (daylight) – table front at y≈760. */
+export const DinerBooth: React.FC<{frame: number}> = () => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1300} fill="#f0dcc0" />
+    <rect x={-400} y={-300} width={2720} height={260} fill="#d84a4a" />
+    {Array.from({length: 30}).map((_, i) => <rect key={i} x={-400 + i * 100} y={-40} width={50} height={30} fill="#fff" />)}
+    <rect x={200} y={120} width={1500} height={360} fill="#bfe0f0" stroke={OUT} strokeWidth={8} />
+    <path d="M 700 120 L 700 480 M 1200 120 L 1200 480" stroke={OUT} strokeWidth={8} />
+    <rect x={-400} y={880} width={2720} height={300} fill="#b8a690" />
+    {/* booth seat back behind Leo (right) */}
+    <rect x={1050} y={480} width={620} height={300} rx={30} fill="#c0392b" stroke={OUT} strokeWidth={7} />
+    {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${1110 + i * 150} 500 L ${1110 + i * 150} 760`} stroke="#9c2c22" strokeWidth={6} />)}
+  </g>
+);
+export const DinerTable: React.FC<{letters: number; keys: boolean}> = ({letters, keys}) => (
+  <g>
+    <rect x={700} y={740} width={760} height={34} rx={8} fill="#e8e2d6" stroke={OUT} strokeWidth={6} />
+    <rect x={1060} y={774} width={40} height={131} fill="#8a8a92" stroke={OUT} strokeWidth={5} />
+    <g transform="translate(1270 712)">
+      <rect x={-40} y={-30} width={80} height={60} rx={6} fill="#f6c84a" stroke={OUT} strokeWidth={4} />
+      {[-20, 0, 20].map((x) => <rect key={x} x={x - 4} y={-70} width={8} height={44} fill="#e8a83a" stroke={OUT} strokeWidth={2} />)}
+    </g>
+    {Array.from({length: Math.round(letters * 6)}).map((_, i) => (
+      <g key={i} transform={`translate(${920 + (i % 2) * 8} ${732 - i * 9}) rotate(${-6 + i * 3})`}>
+        <rect x={-90} y={-14} width={180} height={26} fill="#f4efe2" stroke={OUT} strokeWidth={3} />
+        <rect x={-90} y={-14} width={180} height={8} fill="#d01e2a" />
+      </g>
+    ))}
+    {keys && (
+      <g transform="translate(1120 728)">
+        <circle cx={0} cy={0} r={12} fill="none" stroke="#c9c9cf" strokeWidth={4} />
+        <rect x={6} y={-6} width={44} height={14} rx={4} fill="#2a2a33" stroke={OUT} strokeWidth={3} />
+      </g>
+    )}
+  </g>
+);
+
+/** Bicycle (side view), wheel centre height ≈ 70. */
+export const Bike: React.FC<{x: number; y: number; frame: number; moving?: boolean; s?: number}> = ({x, y, frame, moving, s = 1}) => {
+  const r = moving ? frame * 14 : 0;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {[-150, 150].map((wx) => (
+        <g key={wx} transform={`translate(${wx} -72) rotate(${r})`}>
+          <circle r={72} fill="none" stroke={OUT} strokeWidth={10} />
+          <circle r={72} fill="none" stroke="#3a3a44" strokeWidth={5} />
+          <path d="M -70 0 L 70 0 M 0 -70 L 0 70 M -50 -50 L 50 50 M -50 50 L 50 -50" stroke="#9a9aa4" strokeWidth={2.5} />
+        </g>
+      ))}
+      <path d="M -150 -72 L -40 -190 L 110 -190 L 150 -72 M -40 -190 L 0 -72 L 110 -190 M 0 -72 L -150 -72" stroke="#2e86c1" strokeWidth={12} fill="none" strokeLinejoin="round" />
+      <path d="M -60 -210 L -10 -210" stroke={OUT} strokeWidth={14} strokeLinecap="round" />
+      <path d="M 110 -190 L 120 -240 L 90 -250" stroke={OUT} strokeWidth={9} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** Office break room (final fight). */
+export const BreakRoom: React.FC<{frame: number; dark?: number}> = ({dark = 0}) => (
+  <g>
+    <rect x={-400} y={-300} width={2720} height={1300} fill="#dfe6e2" />
+    <rect x={-400} y={880} width={2720} height={300} fill="#a9b4ae" />
+    <rect x={200} y={140} width={520} height={340} fill="#a8d0e6" stroke={OUT} strokeWidth={8} />
+    <path d="M 460 140 L 460 480" stroke={OUT} strokeWidth={7} />
+    <rect x={1500} y={300} width={260} height={605} rx={14} fill="#eef0f2" stroke={OUT} strokeWidth={7} />
+    <path d="M 1500 560 L 1760 560" stroke={OUT} strokeWidth={5} />
+    <rect x={1100} y={560} width={260} height={345} fill="#8a6a4a" stroke={OUT} strokeWidth={6} />
+    <rect x={1150} y={470} width={140} height={90} rx={10} fill="#2a2a33" stroke={OUT} strokeWidth={5} />
+    <rect x={-400} y={-300} width={2720} height={1300} fill="#12060a" opacity={dark} />
+  </g>
+);
+
+/** Shadow shattering into red-edged shards. t = frames since impact. */
+export const Shatter: React.FC<{x: number; y: number; t: number; s?: number}> = ({x, y, t, s = 1}) => {
+  if (t < 0 || t > 70) return null;
+  const k = t / 70;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={1 - k}>
+      {Array.from({length: 26}).map((_, i) => {
+        const r = Math.sin(i * 91.7) * 43758.5;
+        const rnd = r - Math.floor(r);
+        const ang = (i / 26) * Math.PI * 2 + rnd;
+        const dist = (120 + rnd * 360) * Math.sqrt(k) * 1.6;
+        const px = Math.cos(ang) * dist;
+        const py = -300 + Math.sin(ang) * dist * 0.8 + k * k * 300;
+        const sz = 30 + rnd * 60;
+        return <path key={i} d={`M 0 ${-sz} L ${sz * 0.8} ${sz * 0.5} L ${-sz * 0.7} ${sz * 0.6} Z`} transform={`translate(${px} ${py}) rotate(${rnd * 360 + t * (8 + rnd * 10)})`} fill="#0b0609" stroke="#ff2b2b" strokeWidth={4} />;
+      })}
+    </g>
+  );
+};
+
+/** "DAY 1." – big white text with a bounce, then a white flash. t = frames since start. */
+export const DayCard: React.FC<{t: number; dur: number}> = ({t, dur}) => {
+  const sc = interpolate(t, [0, 8, 14, 20], [0.4, 1.15, 0.95, 1], clamp);
+  const flash = interpolate(t, [dur - 8, dur], [0, 1], clamp);
+  return (
+    <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>
+      <div style={{fontFamily: HAND_FONT, fontWeight: 700, fontSize: 220, color: WHITE, transform: `scale(${sc})`}}>DAY 1.</div>
+      <AbsoluteFill style={{background: '#fff', opacity: flash}} />
+    </AbsoluteFill>
+  );
+};
+
+/** "SOLD" sign for the car windshield. */
+export const SoldSign: React.FC<{x: number; y: number; o?: number}> = ({x, y, o = 1}) => (
+  <g transform={`translate(${x} ${y}) rotate(-6)`} opacity={o}>
+    <rect x={-110} y={-50} width={220} height={100} rx={8} fill="#fff" stroke="#d01e2a" strokeWidth={8} />
+    <text x={0} y={26} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={78} fill="#d01e2a" letterSpacing={6}>SOLD</text>
   </g>
 );

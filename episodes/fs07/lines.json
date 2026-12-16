@@ -1,0 +1,110 @@
+[
+  {
+    "id": "s01",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow whisper] sign it.",
+    "chars": 23,
+    "hasAudio": false
+  },
+  {
+    "id": "s02",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, slow] he'd do it for you.",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "s03",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, warm] he's your brother.",
+    "chars": 31,
+    "hasAudio": false
+  },
+  {
+    "id": "s04",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow] real friends sign.",
+    "chars": 25,
+    "hasAudio": false
+  },
+  {
+    "id": "s05",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[pleased, slow] good.",
+    "chars": 21,
+    "hasAudio": false
+  },
+  {
+    "id": "s06",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, reassuring] he's just busy.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "s07",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[calm] he'll pay you back.",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "s08",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[cold, quiet] don't make it weird.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "s09",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow] you signed it.",
+    "chars": 21,
+    "hasAudio": false
+  },
+  {
+    "id": "s10",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[slow, amused] he'd do it for you.",
+    "chars": 34,
+    "hasAudio": false
+  },
+  {
+    "id": "s11",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[soft, persuasive] let it go. he's family.",
+    "chars": 42,
+    "hasAudio": false
+  },
+  {
+    "id": "s12",
+    "who": "shadow",
+    "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
+    "voice_id": "",
+    "text": "[deep, slow, menacing] real friends sign.",
+    "chars": 41,
+    "hasAudio": false
+  }
+]

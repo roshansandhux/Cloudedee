@@ -2,6 +2,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, interpolate} from 'remotion';
 import {useScene} from '../../engine/SceneContext';
+import {displayText} from '../../engine/timeline';
 import {Stage} from '../../stage/Stage';
 import {camKeys, drift, shake, type Cam} from '../../stage/camera';
 import {Finn, OUT, Shadow, type FinnMood} from '../../finnsticks/characters';
@@ -12,6 +13,13 @@ import {Leo} from './cast';
 import {Mailbox, BusStop, Car, Caption, ChatScreen, ClawTips, Contract, Counter, GloveGrip, LemonadeStand, LinesCard, LoanOffice, NightRoom, Pen, PizzaBox, Polaroid, Rooftop, Showroom, TitleCard, Whisper, clamp, penTip} from './kit';
 
 const INS: Cam = {x: INSERT, y: 540, zoom: 1};
+
+/** A voiced Shadow line shown as red words (synced to the voice, then they break apart). */
+export const SL: React.FC<{id: string; x: number; y: number; size?: number; hold?: number; align?: 'left' | 'center' | 'right'}> = ({id, x, y, size, hold = 16, align}) => {
+  const s = useScene();
+  const l = s.line(id);
+  return <Whisper text={displayText(l.text)} t={s.frame - l.start + 4} dur={l.end - l.start + hold} x={x} y={y} size={size} align={align} />;
+};
 const ease = Easing.inOut(Easing.sin);
 const lerp = (f: number, a: number, b: number, v0: number, v1: number) => interpolate(f, [a, b], [v0, v1], {...clamp, easing: ease});
 
@@ -78,8 +86,8 @@ export const S1: React.FC = () => {
       overlay={
         <>
           <FilmLook frame={f} vignette={0.85} />
-          <Whisper text="sign it." t={f - (P + 26)} dur={56} x={560} y={250} size={60} />
-          <Whisper text="he'd do it for you." t={f - (C + 18)} dur={52} x={520} y={330} />
+          <SL id="s01" x={560} y={250} size={60} />
+          <SL id="s02" x={540} y={330} />
           <Black v={f < P ? 1 : interpolate(f, [P, P + 10], [1, 0], clamp)} />
           {s.after('cut') && !s.after('title') && (
             <LinesCard
@@ -100,7 +108,7 @@ export const S1: React.FC = () => {
 };
 
 // ════════════ 1. FRIENDS ════════════
-const Bench: React.FC<{x: number; w: number}> = ({x, w}) => (
+export const Bench: React.FC<{x: number; w: number}> = ({x, w}) => (
   <g>
     <rect x={x - w / 2} y={775} width={w} height={34} rx={6} fill="#7a5a44" stroke={OUT} strokeWidth={6} />
     <rect x={x - w / 2 + 20} y={805} width={26} height={100} fill="#5a4232" stroke={OUT} strokeWidth={5} />
@@ -241,7 +249,7 @@ const MSGS = [
   {text: "you're my brother."},
   {text: "ok. i'll sign.", me: true},
 ];
-const Thumbs: React.FC<{f: number; typing: boolean}> = ({f, typing}) => (
+export const Thumbs: React.FC<{f: number; typing: boolean}> = ({f, typing}) => (
   <g>
     {[-1, 1].map((sd) => {
       const tap = typing ? Math.max(0, Math.sin(f * 1.3 + (sd > 0 ? 1.6 : 0))) * 18 : 0;
@@ -269,8 +277,7 @@ export const S5: React.FC = () => {
   const pop = s.after('sent') ? f - SN : nIn > 0 && nIn <= 5 ? f - firstPop[nIn - 1] : 99;
   const SH = s.cue('shadow');
   const emerge = s.after('shadow') ? interpolate(f, [SH, SH + 50], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)}) : 0;
-  const sh2 = s.beat('sh2').start;
-  const persuaded = f > sh2 + 30;
+  const persuaded = f > s.at('s04') + 20;
   let cam: Cam;
   if (inPhone) cam = {x: INSERT, y: 600, zoom: 1.02 + (f % 400) * 0.0002};
   else if (s.after('shadow')) cam = camKeys(f, [{f: SH, cam: {x: 1130, y: 540, zoom: 1.9}}, {f: SH + 60, cam: {x: 1250, y: 520, zoom: 1.3}}, {f: R, cam: {x: 1200, y: 530, zoom: 1.45}}]);
@@ -297,7 +304,7 @@ export const S5: React.FC = () => {
       front={
         inPhone ? null : (
           <>
-            {emerge > 0 && <Shadow uid="n-sh" frame={f} x={1480} y={905} s={1.25} facing={-1} emerge={emerge} smile={0.7} aura={0.8 * emerge} look={{x: -0.8, y: 0.3}} arms={persuaded ? [{a: 22, len: 130, bend: 18}, {a: 72, len: 230, bend: 30}] : [{a: 22, len: 130, bend: 18}, {a: 30, len: 140, bend: 20}]} />}
+            {emerge > 0 && <Shadow uid="n-sh" frame={f} x={1480} y={905} s={1.25} facing={-1} emerge={emerge} smile={0.7} talk={s.mouth('shadow')} aura={0.8 * emerge} look={{x: -0.8, y: 0.3}} arms={persuaded ? [{a: 22, len: 130, bend: 18}, {a: 72, len: 230, bend: 30}] : [{a: 22, len: 130, bend: 18}, {a: 30, len: 140, bend: 20}]} />}
             <Finn uid="n-f" frame={f} x={1100} y={905} legs="sit" mood={finnMood} sweat={persuaded ? 0 : 1} blush={persuaded ? 0.4 : 0} look={persuaded ? {x: 0, y: 0.5} : s.after('shadow') ? {x: 0.6, y: 0.2} : {x: 0.1, y: 0.6}} arms={[{a: 14}, {a: -140, len: 66}]} hold={<Phone x={0} y={-10} s={0.8} back glow={1} />} blinkSeed={2} />
             <Glow x={1100} y={600} r={260} color="#8fb8ff" o={0.35} id="n-phg" />
             <Dark id="n-d" o={0.45} holes={[{x: 1100, y: 600, r: 380}, {x: 1480, y: 560, r: 420 * emerge}]} />
@@ -307,8 +314,8 @@ export const S5: React.FC = () => {
       overlay={
         <>
           <FilmLook frame={f} vignette={0.8} tint="rgba(40,50,110,0.18)" />
-          <Whisper text="he'd do it for you." t={f - (SH + 40)} dur={s.beat('sh1').end - SH - 40} x={1420} y={240} />
-          <Whisper text="real friends sign." t={f - (sh2 + 6)} dur={s.beat('sh2').end - sh2 - 6} x={1420} y={240} />
+          <SL id="s03" x={1420} y={240} hold={6} />
+          <SL id="s04" x={1420} y={240} />
           <Black v={interpolate(f, [0, 8], [1, 0], clamp)} />
         </>
       }
@@ -368,7 +375,7 @@ const MailboxEnd: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-const KeyRing: React.FC = () => (
+export const KeyRing: React.FC = () => (
   <g transform="translate(0 6)">
     <circle cx={0} cy={0} r={14} fill="none" stroke="#c9c9cf" strokeWidth={5} />
     <path d="M 6 10 L 26 56 L 18 60 L 22 70" stroke="#d9d9e0" strokeWidth={8} fill="none" strokeLinecap="round" />
@@ -409,7 +416,7 @@ export const S6: React.FC = () => {
             refl={
               glassK > 0 ? (
                 <g opacity={0.6 * glassK}>
-                  <Shadow uid="g-sh" frame={f} x={200} y={905} s={1.0} facing={1} smile={glassK} aura={0.6} look={{x: 0.8, y: 0}} />
+                  <Shadow uid="g-sh" frame={f} x={200} y={905} s={1.0} facing={1} smile={glassK} talk={s.mouth('shadow')} aura={0.6} look={{x: 0.8, y: 0}} />
                 </g>
               ) : null
             }
@@ -441,7 +448,7 @@ export const S6: React.FC = () => {
           <FilmLook frame={f} vignette={macro ? 0.6 : 0.45} tint={macro ? undefined : 'rgba(255,200,120,0.08)'} tintMode="screen" />
           <Caption text="He promised. Every month." t={f - H - 12} dur={D - H - 14} />
           <Caption text="It felt like loyalty." t={f - D - 14} dur={G - D - 16} />
-          <Whisper text="good." t={f - (G + 64)} dur={MO - G - 64} x={330} y={300} size={64} />
+          <SL id="s05" x={330} y={300} size={64} />
           {s.after('month') && <MailboxEnd f={f} />}
         </>
       }
