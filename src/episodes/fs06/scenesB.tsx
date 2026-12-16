@@ -134,7 +134,7 @@ export const S7: React.FC = () => {
     return (
       <Stage
         theme="horror"
-        cam={drift(camKeys(f, [{f: s.cue('street'), cam: {x: 960, y: 640, zoom: 1.5}}, {f: s.line('v05').end + 20, cam: {x: 760, y: 420, zoom: 0.62}}]), f, 0.3)}
+        cam={drift(camKeys(f, [{f: s.cue('street'), cam: {x: 960, y: 640, zoom: 1.5}}, {f: s.line('v05').end + 20, cam: {x: 820, y: 460, zoom: 0.82}}]), f, 0.3)}
         set={<SnowStreet frame={f} eyes={eyes} />}
         overlay={
           <>
@@ -314,7 +314,7 @@ export const S10: React.FC = () => {
             <CounterShadow f={f} talk={s.mouth('shadow')} smile={0.8 * (1 - limp)} emerge={1 - limp * 0.5} eyes={limp > 0.5 ? 'sad' : 'narrow'} arms={[{a: 72, len: 150, bend: 26}, {a: 120, len: 150, bend: 20}]} />
             <CounterTop />
             <Ribbon x={1150} y={560} len={360} limp={limp} frame={f} />
-            <Finn uid="n-f" frame={f} x={1720} y={905} facing={-1} mood="determined" talk={s.mouth('finn')} look={{x: 1, y: 0}} arms={[{a: 14}, {a: -130, len: 66}]} hold={<CashEnvelope x={0} y={-20} s={0.12} />} scarf={1} blinkSeed={2} />
+            <Finn uid="n-f" frame={f} x={1720} y={905} facing={-1} mood="determined" talk={s.mouth('finn')} look={{x: 1, y: 0}} arms={[{a: 14}, {a: 50, len: 72, bend: 20}]} hold={<CashEnvelope x={0} y={10} s={0.14} rot={-10} />} scarf={1} blinkSeed={2} />
             <Dark id="n-d" o={0.4} holes={[{x: 960, y: 560, r: 520}, {x: 1720, y: 640, r: 380}]} color="#050106" />
           </>
         }
@@ -336,7 +336,7 @@ export const S10: React.FC = () => {
       theme="horror"
       cam={drift(walk ? camKeys(f, [{f: s.cue('walk'), cam: {x: 1100, y: 540, zoom: 1.1}}, {f: s.cue('end'), cam: {x: 1500, y: 480, zoom: 0.95}}]) : {x: 960, y: 540, zoom: 1.0}, f, 0.3)}
       set={<Mall frame={f} />}
-      front={<Finn uid="e-f" frame={f} x={x} y={905} mood="happy" walking={walk || x < 760} walkPhase={wt * 0.4} look={{x: 0.6, y: 0}} arms={[{a: 14}, {a: walk ? 20 : -130, len: 66}]} hold={!walk ? <CashEnvelope x={0} y={-20} s={0.12} /> : undefined} scarf={1} blinkSeed={2} />}
+      front={<Finn uid="e-f" frame={f} x={x} y={905} mood="happy" walking={walk || x < 760} walkPhase={wt * 0.4} look={{x: 0.6, y: 0}} arms={[{a: 14}, {a: walk ? 20 : 50, len: 72, bend: 20}]} hold={!walk ? <CashEnvelope x={0} y={10} s={0.14} rot={-10} /> : undefined} scarf={1} blinkSeed={2} />}
       overlay={
         <>
           <Light kind="warm" strength={0.15} />

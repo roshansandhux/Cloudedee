@@ -17,14 +17,14 @@ const rnd = (i: number) => {
 
 /** Top-right date / countdown badge. */
 export const Badge: React.FC<{text: string; red?: boolean; o?: number}> = ({text, red, o = 1}) => (
-  <div style={{position: 'absolute', right: 80, top: 66, opacity: o, fontFamily: TITLE_FONT, fontSize: 64, letterSpacing: 5, color: red ? '#ff3b30' : '#ffffff', textShadow: red ? '0 0 20px rgba(255,40,40,0.6)' : '0 3px 16px rgba(0,0,0,0.7)'}}>{text}</div>
+  <div style={{position: 'absolute', right: 70, top: 56, opacity: o, padding: '4px 22px', borderRadius: 14, background: 'rgba(8,4,10,0.55)', fontFamily: TITLE_FONT, fontSize: 64, letterSpacing: 5, color: red ? '#ff3b30' : '#ffffff', textShadow: red ? '0 0 20px rgba(255,40,40,0.6)' : '0 3px 16px rgba(0,0,0,0.7)'}}>{text}</div>
 );
 
 /** Top-left spend meter: BUDGET vs SPENT (turns red once over budget). */
 export const SpendMeter: React.FC<{spent: number; budget?: number; o?: number}> = ({spent, budget = 400, o = 1}) => {
   const over = spent > budget;
   return (
-    <div style={{position: 'absolute', left: 90, top: 64, opacity: o, fontFamily: TITLE_FONT, letterSpacing: 4, textShadow: '0 3px 14px rgba(0,0,0,0.75)'}}>
+    <div style={{position: 'absolute', left: 70, top: 52, opacity: o, padding: '6px 24px', borderRadius: 16, background: 'rgba(8,4,10,0.6)', fontFamily: TITLE_FONT, letterSpacing: 4, textShadow: '0 3px 14px rgba(0,0,0,0.75)'}}>
       <div style={{fontSize: 44, color: '#ffe08a'}}>BUDGET $400</div>
       <div style={{fontSize: 78, color: over ? '#ff3b30' : '#ffffff', textShadow: over ? '0 0 24px rgba(255,40,40,0.6)' : undefined}}>
         SPENT ${spent.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2})}
@@ -71,12 +71,12 @@ export const GiftBox: React.FC<{x: number; y: number; w?: number; h?: number; co
       {[-1, 1].map((sd) => (
         <path key={sd} d={`M 0 0 Q ${sd * 56} -52 ${sd * 64} -8 Q ${sd * 50} 26 0 0 Z`} fill={ribbon} stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
       ))}
-      <circle r={eyes > 0 ? 22 : 14} fill={eyes > 0 ? '#0a0608' : ribbon} stroke={OUT} strokeWidth={5} />
+      <circle r={eyes > 0 ? 28 : 14} fill={eyes > 0 ? '#0a0608' : ribbon} stroke={OUT} strokeWidth={5} />
       {eyes > 0 && (
         <g opacity={eyes}>
-          <circle r={34} fill="#ff1a1a" opacity={0.25} />
+          <circle r={60} fill="#ff1a1a" opacity={0.3} />
           {[-1, 1].map((sd) => (
-            <path key={sd} d={`M ${sd * 12 - 7} -2 Q ${sd * 12} -9 ${sd * 12 + 7} -2 Q ${sd * 12} 4 ${sd * 12 - 7} -2 Z`} fill="#ff2a2a" />
+            <path key={sd} d={`M ${sd * 13 - 10} -2 Q ${sd * 13} -13 ${sd * 13 + 10} -2 Q ${sd * 13} 6 ${sd * 13 - 10} -2 Z`} fill="#ff3a3a" />
           ))}
         </g>
       )}
@@ -659,9 +659,9 @@ export const SnowStreet: React.FC<{frame: number; eyes?: number}> = ({frame, eye
             ))}
             {e > 0 && (
               <g opacity={e}>
-                <circle cx={hx + 200} cy={880 - h + 170} r={36} fill="#ff1a1a" opacity={0.25} />
+                <circle cx={hx + 200} cy={880 - h + 175} r={70} fill="#ff1a1a" opacity={0.35} />
                 {[-1, 1].map((sd) => (
-                  <path key={sd} d={`M ${hx + 200 + sd * 16 - 9} ${880 - h + 170} Q ${hx + 200 + sd * 16} ${880 - h + 160} ${hx + 200 + sd * 16 + 9} ${880 - h + 170} Q ${hx + 200 + sd * 16} ${880 - h + 176} ${hx + 200 + sd * 16 - 9} ${880 - h + 170} Z`} fill="#ff2a2a" />
+                  <path key={sd} d={`M ${hx + 200 + sd * 24 - 16} ${880 - h + 175} Q ${hx + 200 + sd * 24} ${880 - h + 158} ${hx + 200 + sd * 24 + 16} ${880 - h + 175} Q ${hx + 200 + sd * 24} ${880 - h + 186} ${hx + 200 + sd * 24 - 16} ${880 - h + 175} Z`} fill="#ff3a3a" />
                 ))}
               </g>
             )}

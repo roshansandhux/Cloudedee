@@ -77,7 +77,7 @@ const TitleGifts: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center', flexDirection: 'column'}}>
       <div style={{position: 'relative', opacity: o}}>
         <div style={{fontFamily: TITLE_FONT, fontSize: 340, color: '#ff3b30', letterSpacing: 26, transform: `scale(${1 + t * 0.0008})`, textShadow: '0 0 30px rgba(255,40,40,0.55), 0 0 90px rgba(255,0,0,0.25)'}}>GIFTS.</div>
-        <div style={{position: 'absolute', left: 0, top: 170, height: 26, width: `${rib * 100}%`, background: '#d4142a', boxShadow: '0 0 20px rgba(255,40,40,0.6)', border: '4px solid #16111a'}} />
+        <div style={{position: 'absolute', left: 0, top: 380, height: 22, width: `${rib * 100}%`, background: '#d4142a', boxShadow: '0 0 20px rgba(255,40,40,0.6)', border: '4px solid #16111a'}} />
       </div>
       <div style={{fontFamily: SUB_FONT, fontWeight: 600, fontSize: 40, color: '#e9dfe6', letterSpacing: 6, opacity: interpolate(t, [26, 46], [0, 1], clamp) * o}}>The Christmas I Couldn't Afford</div>
       <div style={{fontFamily: SUB_FONT, fontWeight: 500, fontSize: 28, color: '#9b919b', letterSpacing: 12, marginTop: 18, opacity: interpolate(t, [40, 60], [0, 1], clamp) * o}}>FINN STICKS · FINANCIAL NIGHTMARES</div>
