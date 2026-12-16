@@ -20,3 +20,42 @@ export const FinnSheet: React.FC = () => (
     </svg>
   </AbsoluteFill>
 );
+
+// Expression sheet (fs07 pack):  npm run stills -- FinnFaces
+import {Leo} from '../episodes/fs07/cast';
+const faces: {m: FinnMood; tears?: number; blush?: number; sweat?: number; label: string}[] = [
+  {m: 'neutral', label: 'neutral'},
+  {m: 'happy', label: 'happy'},
+  {m: 'laugh', label: 'laugh'},
+  {m: 'hopeful', label: 'hopeful', blush: 0.6},
+  {m: 'worried', label: 'worried', sweat: 1},
+  {m: 'pleading', label: 'pleading'},
+  {m: 'hurt', label: 'hurt', tears: 0.4},
+  {m: 'crying', label: 'crying', tears: 1},
+  {m: 'blank', label: 'blank'},
+  {m: 'gritted', label: 'gritted'},
+  {m: 'determined', label: 'determined'},
+  {m: 'sad', label: 'sad'},
+];
+export const FinnFaces: React.FC = () => (
+  <AbsoluteFill style={{background: 'linear-gradient(#2a2430, #0c090e)'}}>
+    <svg width={1920} height={1080} viewBox="0 0 1920 1080">
+      {faces.map((fc, i) => {
+        const col = i % 6;
+        const row = Math.floor(i / 6);
+        const x = 170 + col * 316;
+        const y = 560 + row * 470;
+        return (
+          <g key={fc.label}>
+            {row === 0 || i % 2 === 0 ? (
+              <Finn uid={`ff${i}`} frame={33 + i * 5} x={x} y={y} s={0.95} mood={fc.m} tears={fc.tears} blush={fc.blush} sweat={fc.sweat} />
+            ) : (
+              <Leo uid={`fl${i}`} frame={33 + i * 5} x={x} y={y} s={0.95} mood={fc.m} tears={fc.tears} blush={fc.blush} sweat={fc.sweat} />
+            )}
+            <text x={x} y={y - 470} textAnchor="middle" fill="#fff" fontSize={26} fontFamily="Inter">{fc.label}</text>
+          </g>
+        );
+      })}
+    </svg>
+  </AbsoluteFill>
+);

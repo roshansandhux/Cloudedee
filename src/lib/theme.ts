@@ -20,4 +20,5 @@ export const PALETTE = {
 
 // Finn Sticks (horror series)
 export const TITLE_FONT = '"Bebas Neue", Impact, sans-serif';
+export const HAND_FONT = '"Comic Neue", "Comic Sans MS", cursive';
 export const SUB_FONT = 'Inter, "Helvetica Neue", Arial, sans-serif';

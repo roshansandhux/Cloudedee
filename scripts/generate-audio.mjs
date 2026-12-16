@@ -1261,6 +1261,69 @@ music.musicBox = () => {
   return sequence({bpm: 74, bars: 8}, ev, {reverb: 0.5});
 };
 
+// ---------- FINN STICKS #7 "COSIGN." (loyalty) – silent-film style, no voices ----------
+/** Ballpoint signature: quick scratchy loops of filtered noise. */
+sfx.penScratch = () => {
+  const len = 1.3;
+  const x = buf(len);
+  for (let i = 0; i < 9; i++) {
+    const t0 = i * 0.13 + rnd() * 0.02;
+    const d = 0.09 + rnd() * 0.05;
+    mix(x, env(bandpass(noiseBuf(d), 3200 + rnd() * 1800, 4), (t, l) => Math.sin((Math.PI * t) / l)), t0, 0.5 + rnd() * 0.4);
+  }
+  return highpass(x, 1200);
+};
+/** Rubber stamp: dull thump + paper slap. */
+sfx.stamp = () => {
+  const x = env(osc(0.35, (t) => 110 * Math.exp(-t * 9) + 50, 'sine'), expDecay(14));
+  mix(x, lowpass(env(noiseBuf(0.08), expDecay(60)), 2200), 0, 0.7);
+  return x;
+};
+/** Car keys jingling. */
+sfx.keysJingle = () => {
+  const len = 0.9;
+  const x = buf(len);
+  for (let i = 0; i < 14; i++) mix(x, highpass(env(mix(osc(0.18, 2600 + rnd() * 2400), osc(0.18, 5200 + rnd() * 1500), 0, 0.5), expDecay(30)), 1800), rnd() * 0.6, 0.18 + rnd() * 0.12);
+  return x;
+};
+/** Soft chat-bubble pop (incoming message). */
+sfx.msgPop = () => {
+  const x = env(osc(0.16, (t) => 520 + 900 * Math.exp(-t * 40), 'sine'), expDecay(26));
+  mix(x, env(osc(0.12, 1240, 'sine'), expDecay(40)), 0.04, 0.35);
+  return x;
+};
+/** Shadow's red words breaking apart: a tiny dark shimmer that falls away. */
+sfx.textBreak = () => {
+  const len = 1.6;
+  const x = buf(len);
+  for (let i = 0; i < 16; i++) mix(x, env(osc(0.5, 1400 - i * 60 + rnd() * 80, 'sine'), expDecay(7)), i * 0.06 + rnd() * 0.02, 0.06 * (1 - i / 16));
+  mix(x, env(osc(1.2, (t) => 90 - t * 30, 'sine'), (t, l) => Math.sin((Math.PI * t) / l) * 0.6), 0.1, 0.25);
+  return reverb(x, 0.4, 1.1);
+};
+/** Warm, nostalgic felt piano (friendship). */
+music.friends = () => {
+  const ev = [];
+  const prog = [[48, 55, 60, 64], [43, 50, 55, 59], [45, 52, 57, 60], [41, 48, 53, 57]];
+  const mel = [[76, 0], [74, 1], [72, 1.5], [74, 2.5], [76, 3], [79, 4.5], [76, 5], [74, 6], [72, 8], [71, 9], [72, 10], [74, 10.5], [69, 12], [67, 13.5], [69, 14]];
+  for (let bar = 0; bar < 8; bar++) {
+    const ch = prog[bar % 4];
+    ev.push([bar * 4, () => piano(ch[0] - 12, 4, 0.55), 0.26]);
+    [0.5, 1, 2, 2.5, 3.5].forEach((b, i) => ev.push([bar * 4 + b, () => piano(ch[(i % 3) + 1], 2, 0.45), 0.08]));
+  }
+  for (let r = 0; r < 2; r++) mel.forEach(([n, b]) => ev.push([r * 16 + b, () => piano(n, 2.5, 0.8), 0.13]));
+  return sequence({bpm: 84, bars: 8}, ev, {reverb: 0.5});
+};
+/** Uneasy hook bed: low cello drone, a lone high piano note, slow heartbeat. */
+music.unease = () => {
+  const ev = [];
+  for (let bar = 0; bar < 4; bar++) {
+    ev.push([bar * 4, (b) => cello(36 + (bar % 2), b * 4.2, 3.5), 0.22]);
+    ev.push([bar * 4 + 1, () => piano(bar % 2 ? 87 : 86, 3, 0.4), 0.07]);
+    [0, 0.35].forEach((o) => ev.push([bar * 4 + 2 + o, () => env(osc(0.25, (t) => 55 * Math.exp(-t * 6) + 35, 'sine'), expDecay(16)), 0.4]));
+  }
+  return sequence({bpm: 60, bars: 4}, ev, {reverb: 0.55});
+};
+
 // ---------- write everything ----------
 const lib = {sfx: {}, music: {}};
 for (const [group, table] of [['sfx', sfx], ['music', music]]) {

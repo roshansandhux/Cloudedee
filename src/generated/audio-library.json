@@ -372,6 +372,26 @@
       "file": "sfx/tillRing.wav",
       "duration": 1.2
     },
+    "penScratch": {
+      "file": "sfx/penScratch.wav",
+      "duration": 1.3
+    },
+    "stamp": {
+      "file": "sfx/stamp.wav",
+      "duration": 0.35
+    },
+    "keysJingle": {
+      "file": "sfx/keysJingle.wav",
+      "duration": 0.9
+    },
+    "msgPop": {
+      "file": "sfx/msgPop.wav",
+      "duration": 0.16
+    },
+    "textBreak": {
+      "file": "sfx/textBreak.wav",
+      "duration": 2.92
+    },
     "alarmClock": {
       "file": "sfx-free/alarmClock.wav",
       "duration": 2.314
@@ -621,6 +641,14 @@
     "musicBox": {
       "file": "music/musicBox.wav",
       "duration": 25.946
+    },
+    "friends": {
+      "file": "music/friends.wav",
+      "duration": 22.857
+    },
+    "unease": {
+      "file": "music/unease.wav",
+      "duration": 16
     }
   }
 }

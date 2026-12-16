@@ -7,7 +7,9 @@ import React from 'react';
 export const OUT = '#16111a';
 const SW = 7; // outline width
 
-export type FinnMood = 'neutral' | 'happy' | 'determined' | 'scared' | 'sad' | 'surprised' | 'confused' | 'worried' | 'tired' | 'smile';
+export type FinnMood = 'neutral' | 'happy' | 'determined' | 'scared' | 'sad' | 'surprised' | 'confused' | 'worried' | 'tired' | 'smile'
+  // fs07 expression pack
+  | 'crying' | 'laugh' | 'gritted' | 'hopeful' | 'hurt' | 'blank' | 'pleading';
 
 const mixHex = (a: string, b: string, t: number) => {
   const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -69,7 +71,33 @@ const Arm: React.FC<{side: -1 | 1; spec: ArmSpec; color: string; glove: string; 
   );
 };
 
-const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}; blink: boolean; ink?: string}> = ({mood, talk, look, blink, ink = OUT}) => {
+/** Tears: welling under the eyes, streams down the cheeks, drops fall off the chin edge. t 0..1+ */
+const Tears: React.FC<{frame: number; t: number; ey: number}> = ({frame, t, ey}) => {
+  const a = Math.min(1, t);
+  const len = Math.min(1, t) * 70;
+  return (
+    <g opacity={a}>
+      {[-1, 1].map((sd) => {
+        const x0 = sd * 40 + sd * 10;
+        const y0 = ey + 24;
+        return (
+          <g key={sd}>
+            <path d={`M ${x0} ${y0} Q ${x0 + sd * 8} ${y0 + len * 0.5} ${x0 + sd * 4} ${y0 + len}`} stroke="#8fd0ff" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.85} />
+            <path d={`M ${x0 - sd * 2} ${y0 + 4} Q ${x0 + sd * 5} ${y0 + len * 0.5} ${x0 + sd * 2} ${y0 + len - 6}`} stroke="#ffffff" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.7} />
+            {t > 0.6 &&
+              [0, 1].map((k) => {
+                const ph = ((frame + k * 17 + (sd > 0 ? 9 : 0)) % 34) / 34;
+                return <ellipse key={k} cx={x0 + sd * 4} cy={y0 + len + ph * 90} rx={5} ry={7} fill="#8fd0ff" opacity={(1 - ph) * 0.9} />;
+              })}
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+type FaceFx = {frame?: number; tears?: number; blush?: number; sweat?: number; cheek?: string};
+const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}; blink: boolean; ink?: string} & FaceFx> = ({mood, talk, look, blink, ink = OUT, frame = 0, tears = 0, blush = 0, sweat = 0, cheek = '#ef8a8a'}) => {
   const ey = -378;
   const lx = look.x * 7;
   const ly = look.y * 6;
@@ -85,11 +113,30 @@ const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}
     surprised: [-452, -448, -6, 6],
     confused: [-428, -444, 0, 2],
     tired: [-424, -424, 0, 0],
+    crying: [-450, -424, 0, -4],
+    laugh: [-442, -436, -6, 6],
+    gritted: [-408, -442, 0, 0],
+    hopeful: [-446, -436, -4, 4],
+    hurt: [-446, -426, 0, -2],
+    blank: [-424, -424, 6, 0],
+    pleading: [-452, -428, -2, -4],
   };
   const [bi, bo, lift, curve] = brows[mood];
-  const eyeR = mood === 'surprised' || mood === 'scared' ? 1.18 : 1;
-  const squint = mood === 'happy' ? 0.62 : mood === 'tired' ? 0.5 : mood === 'determined' ? 0.82 : 1;
+  const eyeR = mood === 'surprised' || mood === 'scared' ? 1.18 : mood === 'pleading' || mood === 'hurt' || mood === 'hopeful' ? 1.1 : 1;
+  const squint = mood === 'happy' ? 0.62 : mood === 'tired' ? 0.5 : mood === 'determined' ? 0.82 : mood === 'gritted' ? 0.68 : mood === 'crying' ? 0.8 : 1;
+  const wet = mood === 'crying' || mood === 'hurt' || mood === 'pleading' || tears > 0.2;
   const eye = (cx: number) => {
+    if (mood === 'laugh' && !blink) return <path d={`M ${cx - 20} ${ey + 8} Q ${cx} ${ey - 20} ${cx + 20} ${ey + 8}`} stroke={ink} strokeWidth={7} fill="none" strokeLinecap="round" />;
+    if (mood === 'blank' && !blink) {
+      // heavy lids: empty half-closed stare
+      return (
+        <g>
+          <ellipse cx={cx + lx} cy={ey + 6 + ly} rx={16} ry={15} fill={ink} />
+          <path d={`M ${cx - 22} ${ey - 2} L ${cx + 22} ${ey - 2}`} stroke={ink} strokeWidth={6} strokeLinecap="round" />
+          <circle cx={cx + lx + 4} cy={ey + 4 + ly} r={3} fill="#fff" opacity={0.6} />
+        </g>
+      );
+    }
     if (blink) return <path d={`M ${cx - 18} ${ey + 4} Q ${cx} ${ey + 12} ${cx + 18} ${ey + 4}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
     const rx = 17 * eyeR;
     const ry = 25 * eyeR * squint;
@@ -97,7 +144,9 @@ const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}
       <g>
         <ellipse cx={cx + lx} cy={ey + ly} rx={rx} ry={ry} fill={ink} />
         <ellipse cx={cx + lx + 5} cy={ey + ly - ry * 0.42} rx={6} ry={7 * Math.max(0.6, squint)} fill="#fff" />
-        <circle cx={cx + lx - 6} cy={ey + ly + ry * 0.35} r={2.6} fill="#fff" opacity={0.8} />
+        <circle cx={cx + lx - 6} cy={ey + ly + ry * 0.35} r={wet ? 5 : 2.6} fill="#fff" opacity={0.8} />
+        {wet && <ellipse cx={cx + lx - 2} cy={ey + ly + ry * 0.62} rx={rx * 0.85} ry={4} fill="#bfe3ff" opacity={0.75} />}
+        {wet && <circle cx={cx + lx + 9} cy={ey + ly - ry * 0.1} r={3.4} fill="#fff" opacity={0.9} />}
         {mood === 'happy' && <rect x={cx - 24} y={ey + ry * 0.35} width={48} height={20} fill="#efe3c6" />}
       </g>
     );
@@ -114,6 +163,30 @@ const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}
         <ellipse cx={0} cy={my + h * 0.7} rx={w * 0.45} ry={h * 0.28} fill="#d9545c" />
       </g>
     );
+  } else if (mood === 'laugh') {
+    const o = 0.85 + Math.sin(frame / 2.2) * 0.15;
+    mouth = (
+      <g>
+        <path d={`M -34 ${my - 10} Q 0 ${my - 4} 34 ${my - 10} Q 26 ${my + 30 * o} 0 ${my + 32 * o} Q -26 ${my + 30 * o} -34 ${my - 10} Z`} fill="#3a1418" stroke={ink} strokeWidth={5.5} strokeLinejoin="round" />
+        <ellipse cx={0} cy={my + 20 * o} rx={16} ry={7 * o} fill="#d9545c" />
+      </g>
+    );
+  } else if (mood === 'crying') {
+    const w = Math.sin(frame / 1.6) * 3;
+    mouth = <path d={`M -26 ${my + 12} Q -14 ${my - 6 + w} 0 ${my - 4} Q 14 ${my - 6 - w} 26 ${my + 12} Q 0 ${my + 4} -26 ${my + 12} Z`} fill="#3a1418" stroke={ink} strokeWidth={5.5} strokeLinejoin="round" />;
+  } else if (mood === 'gritted') {
+    mouth = (
+      <g>
+        <rect x={-30} y={my - 8} width={60} height={22} rx={6} fill="#fffaf0" stroke={ink} strokeWidth={5.5} />
+        <path d={`M -30 ${my + 3} L 30 ${my + 3} M -14 ${my - 8} L -14 ${my + 14} M 0 ${my - 8} L 0 ${my + 14} M 14 ${my - 8} L 14 ${my + 14}`} stroke={ink} strokeWidth={3} />
+      </g>
+    );
+  } else if (mood === 'hopeful') mouth = <path d={`M -18 ${my} Q 0 ${my + 12} 18 ${my}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  else if (mood === 'hurt') mouth = <path d={`M -16 ${my + 6} Q 0 ${my - 2} 16 ${my + 6}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  else if (mood === 'blank') mouth = <path d={`M -10 ${my + 4} L 10 ${my + 4}`} stroke={ink} strokeWidth={5} strokeLinecap="round" />;
+  else if (mood === 'pleading') {
+    const w = Math.sin(frame / 1.8) * 2;
+    mouth = <path d={`M -16 ${my + 6} Q -8 ${my - 2 + w} 0 ${my + 2} Q 8 ${my - 2 - w} 16 ${my + 6}`} stroke={ink} strokeWidth={5.5} fill="none" strokeLinecap="round" />;
   } else if (mood === 'happy' || mood === 'smile') mouth = <path d={`M -30 ${my - 6} Q 0 ${my + 22} 30 ${my - 6}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
   else if (mood === 'determined') mouth = <path d={`M -26 ${my} Q 2 ${my + 12} 30 ${my - 8}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
   else if (mood === 'sad' || mood === 'tired') mouth = <path d={`M -22 ${my + 8} Q 0 ${my - 8} 22 ${my + 8}`} stroke={ink} strokeWidth={6} fill="none" strokeLinecap="round" />;
@@ -135,6 +208,14 @@ const Face: React.FC<{mood: FinnMood; talk: number; look: {x: number; y: number}
       {brow(-1)}
       {brow(1)}
       {mouth}
+      {blush > 0 && [-1, 1].map((sd) => <ellipse key={`b${sd}`} cx={sd * 62} cy={-336} rx={20} ry={10} fill={cheek} opacity={0.55 * blush} />)}
+      {tears > 0 && <Tears frame={frame} t={tears} ey={ey} />}
+      {sweat > 0 && (
+        <g opacity={sweat} transform={`translate(78 ${-440 + ((frame * 0.8) % 30)})`}>
+          <path d="M 0 -16 Q 11 0 0 10 Q -11 0 0 -16 Z" fill="#bfe6ff" stroke={ink} strokeWidth={3.5} />
+          <ellipse cx={-3} cy={0} rx={2.5} ry={4} fill="#fff" />
+        </g>
+      )}
     </g>
   );
 };
@@ -159,7 +240,7 @@ const Legs: React.FC<{walkPhase?: number; walking?: boolean; pose?: 'stand' | 's
         const lift = walking ? Math.max(0, -Math.cos(walkPhase + (s > 0 ? Math.PI : 0))) * 16 : 0;
         const fx = s * 44 + sw * 26;
         const fy = -lift;
-        const top = pose === 'sit' ? -150 : -150;
+        const top = pose === 'sit' ? -112 : -150;
         return (
           <g key={s}>
             <path d={`M ${s * 40} ${top} L ${fx} ${fy - 60}`} stroke={OUT} strokeWidth={26} strokeLinecap="round" />
@@ -245,9 +326,19 @@ export type FinnProps = {
   uid?: string;
   /** hide backpack + scarf tail (lying down) */
   noPack?: boolean;
+  /** fs07 expression extras: tears 0..1+, blush 0..1, sweat 0..1 */
+  tears?: number;
+  blush?: number;
+  sweat?: number;
+  /** recolour the rig for side characters (Leo etc.) */
+  skin?: Skin;
+  /** headwear: backwards cap (Leo) */
+  cap?: string;
   /** GIFTS (fs06): red gift ribbons wrapped around the body, 0..4 (fractions fade the next band in); 4+ adds a bow */
   ribbons?: number;
 };
+
+export type Skin = {cover: [string, string]; back: string; pages: string; pageLine: string; scarf: [string, string, string]; glove?: string; boot?: [string, string]; pack?: boolean};
 
 /** Gift ribbons around Finn's body (drawn in body space). */
 const RibbonWrap: React.FC<{n: number}> = ({n}) => {
@@ -291,15 +382,17 @@ export const Finn: React.FC<FinnProps> = (p) => {
   const walkPhase = p.walkPhase ?? frame * 0.32;
   const breathe = Math.sin(frame / 22) * 0.012;
   const bob = walking ? -Math.abs(Math.sin(walkPhase)) * 8 : 0;
-  const kneel = legs === 'kneel' ? 110 : 0;
+  const kneel = legs === 'kneel' ? 110 : legs === 'sit' ? 14 : 0;
   const dr = Math.max(drain, old * 0.6);
-  const cover: [string, string] = [mixHex('#fbf3df', '#b9b2a6', dr), mixHex('#e6d6b2', '#8f877b', dr)];
-  const red = mixHex(mixHex('#d8262b', '#7a7476', 1 - scarf), '#6a6466', dr * 0.6);
-  const redDark = mixHex(mixHex('#9c1218', '#4e494b', 1 - scarf), '#4e494b', dr * 0.6);
-  const redHi = mixHex(mixHex('#f2574a', '#9a9597', 1 - scarf), '#8a8587', dr * 0.6);
-  const brown = mixHex('#b06d2e', '#6e6258', dr);
-  const brownDark = mixHex('#7a4519', '#4a4038', dr);
-  const glove = mixHex('#fbf8f0', '#c9c6c0', dr);
+  const sk = p.skin;
+  const cover: [string, string] = [mixHex(sk?.cover[0] ?? '#fbf3df', '#b9b2a6', dr), mixHex(sk?.cover[1] ?? '#e6d6b2', '#8f877b', dr)];
+  const red = mixHex(mixHex(sk?.scarf[0] ?? '#d8262b', '#7a7476', 1 - scarf), '#6a6466', dr * 0.6);
+  const redDark = mixHex(mixHex(sk?.scarf[1] ?? '#9c1218', '#4e494b', 1 - scarf), '#4e494b', dr * 0.6);
+  const redHi = mixHex(mixHex(sk?.scarf[2] ?? '#f2574a', '#9a9597', 1 - scarf), '#8a8587', dr * 0.6);
+  const brown = mixHex(sk?.boot?.[0] ?? '#b06d2e', '#6e6258', dr);
+  const brownDark = mixHex(sk?.boot?.[1] ?? '#7a4519', '#4a4038', dr);
+  const glove = mixHex(sk?.glove ?? '#fbf8f0', '#c9c6c0', dr);
+  const noPack = p.noPack || sk?.pack === false;
   const blink = p.eyesClosed || blinkAt(frame, p.blinkSeed ?? 0);
   const tailWave = (k: number) => Math.sin(frame / 9 + k) * 10 + (walking ? 14 : 0);
   return (
@@ -316,10 +409,10 @@ export const Finn: React.FC<FinnProps> = (p) => {
           stroke={OUT}
           strokeWidth={SW}
           strokeLinejoin="round"
-          opacity={p.noPack ? 0 : 1 - chain}
+          opacity={noPack ? 0 : 1 - chain}
         />
         {/* backpack + bedroll behind body (right) */}
-        <g opacity={p.noPack ? 0 : 1}>
+        <g opacity={noPack ? 0 : 1}>
           {stones ? (
             <g>
               <rect x={56} y={-360} width={118} height={210} rx={28} fill={brownDark} stroke={OUT} strokeWidth={SW} />
@@ -337,16 +430,24 @@ export const Finn: React.FC<FinnProps> = (p) => {
             </g>
           )}
         </g>
-        <BookBody uid={uid} front={cover} back={mixHex('#d8c59c', '#7e776c', dr)} pages={mixHex('#fff8e8', '#c8c3ba', dr)} pageLine={mixHex('#cbb88e', '#8c867c', dr)} old={old} />
+        <BookBody uid={uid} front={cover} back={mixHex(sk?.back ?? '#d8c59c', '#7e776c', dr)} pages={mixHex(sk?.pages ?? '#fff8e8', '#c8c3ba', dr)} pageLine={mixHex(sk?.pageLine ?? '#cbb88e', '#8c867c', dr)} old={old} />
+        {p.cap && (
+          <g>
+            <path d="M -100 -468 Q -96 -540 0 -544 Q 96 -540 100 -468 Z" fill={p.cap} stroke={OUT} strokeWidth={SW} strokeLinejoin="round" />
+            <path d="M -100 -474 Q -150 -480 -176 -462 Q -150 -448 -98 -458 Z" fill={p.cap} stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+            <path d="M -60 -530 Q 0 -548 60 -530" stroke="#fff" strokeWidth={5} fill="none" opacity={0.3} />
+            <circle cx={0} cy={-544} r={9} fill={p.cap} stroke={OUT} strokeWidth={4} />
+          </g>
+        )}
         {/* backpack straps */}
-        {[-62, 62].map((sx) => (
+        {!noPack && [-62, 62].map((sx) => (
           <g key={sx}>
             <rect x={sx - 10} y={-262} width={20} height={130} fill={brown} stroke={OUT} strokeWidth={5} />
             <rect x={sx - 15} y={-208} width={30} height={26} rx={4} fill="#d9a441" stroke={OUT} strokeWidth={5} />
             <rect x={sx - 6} y={-201} width={12} height={12} fill={brownDark} />
           </g>
         ))}
-        <Face mood={mood} talk={talk} look={look} blink={blink} />
+        <Face mood={mood} talk={talk} look={look} blink={blink} frame={frame} tears={p.tears} blush={p.blush} sweat={p.sweat} />
         {(p.ribbons ?? 0) > 0 && <RibbonWrap n={p.ribbons ?? 0} />}
         {old > 0 && (
           <g opacity={old} stroke={OUT} strokeWidth={5} fill="none">
@@ -375,6 +476,13 @@ export const Finn: React.FC<FinnProps> = (p) => {
             ))}
           </g>
         )}
+        {legs === 'sit' &&
+          [-1, 1].map((sd) => (
+            <g key={`k${sd}`}>
+              <ellipse cx={sd * 46} cy={-118} rx={38} ry={26} fill={mixHex('#2a2430', '#3a3a3e', dr)} stroke={OUT} strokeWidth={SW} />
+              <ellipse cx={sd * 46 - 8} cy={-126} rx={14} ry={7} fill="#fff" opacity={0.12} />
+            </g>
+          ))}
         <Arm side={-1} spec={arms[0]} color={glove} glove={glove}>
           {p.holdL}
         </Arm>
