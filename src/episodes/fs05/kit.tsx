@@ -389,3 +389,38 @@ export const StickyRules: React.FC<{x: number; y: number; s?: number; write: num
     </g>
   );
 };
+
+/** Code-drawn piggy bank labelled SAVINGS; `crack` 0→1 splits it. */
+export const PiggyBank: React.FC<{x: number; y: number; s?: number; crack?: number}> = ({x, y, s = 1, crack = 0}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cx={0} cy={150} rx={210} ry={22} fill="#000" opacity={0.35} />
+    {[-120, -50, 60, 130].map((lx) => (
+      <rect key={lx} x={lx - 24} y={70} width={48} height={74} rx={14} fill="#e98aa4" stroke="#2b2333" strokeWidth={7} />
+    ))}
+    <path d="M -150 -150 L -110 -230 L -70 -160 Z" fill="#e98aa4" stroke="#2b2333" strokeWidth={7} strokeLinejoin="round" />
+    <ellipse cx={0} cy={-10} rx={230} ry={150} fill="#f4a3b8" stroke="#2b2333" strokeWidth={8} />
+    <ellipse cx={-40} cy={-70} rx={120} ry={40} fill="#ffffff" opacity={0.25} />
+    <rect x={-240} y={-50} width={70} height={84} rx={30} fill="#e98aa4" stroke="#2b2333" strokeWidth={7} />
+    <circle cx={-218} cy={-14} r={7} fill="#2b2333" />
+    <circle cx={-194} cy={-14} r={7} fill="#2b2333" />
+    <circle cx={-140} cy={-60} r={12} fill="#2b2333" />
+    <path d="M 228 -20 q 40 -10 30 -40 q -10 -24 -30 -4" fill="none" stroke="#2b2333" strokeWidth={7} />
+    <rect x={-50} y={-158} width={100} height={14} rx={7} fill="#2b2333" />
+    <text x={20} y={40} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={64} fill="#7a2a44" letterSpacing={4}>SAVINGS</text>
+    {crack > 0 && (
+      <g opacity={crack}>
+        <path d="M -10 -158 L 20 -90 L -20 -40 L 30 20 L -10 70 L 20 135" fill="none" stroke="#2b2333" strokeWidth={10 * crack} strokeLinejoin="round" />
+        <path d="M 20 -90 L 90 -70 L 120 -100" fill="none" stroke="#2b2333" strokeWidth={6 * crack} strokeLinejoin="round" />
+        <path d="M -20 -40 L -100 -20" fill="none" stroke="#2b2333" strokeWidth={6 * crack} />
+      </g>
+    )}
+  </g>
+);
+
+/** Screen-space savings counter (top left). */
+export const SavingsCounter: React.FC<{amount: number; o?: number}> = ({amount, o = 1}) => (
+  <div style={{position: 'absolute', left: 90, top: 70, opacity: o, display: 'flex', alignItems: 'baseline', gap: 22}}>
+    <div style={{fontFamily: TITLE_FONT, fontSize: 58, color: '#f4a3b8', letterSpacing: 6, textShadow: '0 3px 14px rgba(0,0,0,0.7)'}}>SAVINGS</div>
+    <div style={{fontFamily: TITLE_FONT, fontSize: 72, color: '#ffffff', letterSpacing: 4, textShadow: '0 3px 14px rgba(0,0,0,0.7)'}}>${Math.round(amount).toLocaleString('en-US')}</div>
+  </div>
+);

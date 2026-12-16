@@ -1,8 +1,8 @@
 // FINN STICKS – Financial Nightmares #5: "SCAM." – The Call That Took Everything.
 // Shadow Finn = TRUST: a calm "bank fraud officer" (headset, SECURITY badge). The scam plays out in NINE MINUTES of real time
-// (clock on screen 2:38 → 2:47 PM). Stakes: the $15,000 freedom fund from fs04 (costs $1,500/month = 10 months).
+// (clock on screen 2:38 → 2:47 PM). Stakes: his $15,000 savings.
 // Illustrative numbers: sends $14,800 → balance $200. Real bank stops $9,000 at the receiving account; $5,800 lost.
-// $200 + $9,000 = $9,200 ≈ 6 months. Facts: caller ID can be faked; banks never ask for one-time codes or a move to a
+// $200 + $9,000 = $9,200 left. Facts: caller ID can be faked; banks never ask for one-time codes or a move to a
 // "safe account"; "recovery" scammers target victims again; fast reporting can sometimes stop part of a transfer (never guaranteed).
 import {beat, cue, music, say, sfx, wait} from '../../engine/timeline';
 
@@ -151,8 +151,8 @@ export const s7 = [
   cue('gauge'),
   sfx('shrink', {vol: 0.5}),
   beat('gauge', 0.8),
-  say('v08', 'finnVO', '[quiet, tired] My ten months of freedom became six.'),
-  say('f06', 'finn', '[quiet, determined] At least… I still had six.', {mood: 'determined'}),
+  say('v08', 'finnVO', '[quiet, tired] Months of saving. Gone in one phone call.'),
+  say('f06', 'finn', '[quiet, determined] But I didn\'t lose it all.', {mood: 'determined'}),
   wait(0.4),
 ];
 

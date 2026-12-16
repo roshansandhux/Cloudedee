@@ -8,9 +8,8 @@ import {Finn, Shadow, OUT} from '../../finnsticks/characters';
 import {Light} from '../../fx/lighting';
 import {Black, Dark, FilmLook, Phone, PhoneInsert} from '../../finnsticks/kit';
 import {SUB_FONT, TITLE_FONT} from '../../lib/theme';
-import {FreedomKey} from '../fs04/kit';
 import {INSERT, InsertBg, TimeCard, clamp} from '../fs04/scenesA';
-import {AlertsScreen, BookPerson, CallRoom, ClockBadge, CodeTextScreen, GreyPark, GroceryStore, IncomingCall, OnCallScreen, SafeTransferScreen, SplitView, TransferDoneScreen} from './kit';
+import {AlertsScreen, BookPerson, PiggyBank, CallRoom, ClockBadge, CodeTextScreen, GreyPark, GroceryStore, IncomingCall, OnCallScreen, SafeTransferScreen, SplitView, TransferDoneScreen} from './kit';
 
 export {clamp, INSERT};
 export const INS: Cam = {x: INSERT, y: 540, zoom: 1};
@@ -359,11 +358,7 @@ export const S5: React.FC = () => {
         cam={shake({x: INSERT, y: 540, zoom: 1.0}, f, s.cue('crack'), 10, 8)}
         front={
           <InsertBg color="#0a0a0e">
-            <path d={`M ${INSERT - 600} 140 Q ${INSERT - 300} 200 ${INSERT - 180} 440`} stroke="#8a8a96" strokeWidth={14} fill="none" />
-            <circle cx={INSERT - 180} cy={480} r={46} fill="none" stroke="#b8b8c4" strokeWidth={14} />
-            <FreedomKey x={INSERT + 60} y={560} s={1.5} rot={-12} glow={0.5 * (1 - c)} />
-            <path d={`M ${INSERT - 220} 470 L ${INSERT - 150} 530 L ${INSERT - 190} 560 L ${INSERT - 120} 620`} stroke="#120a06" strokeWidth={10 * c} fill="none" strokeLinejoin="round" opacity={c} />
-            <path d={`M ${INSERT + 40} 540 L ${INSERT + 110} 590 L ${INSERT + 90} 610`} stroke="#120a06" strokeWidth={8 * c} fill="none" opacity={c} />
+            <PiggyBank x={INSERT} y={600} s={1.4} crack={c} />
           </InsertBg>
         }
         overlay={

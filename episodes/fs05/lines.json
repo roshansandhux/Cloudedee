@@ -24,7 +24,7 @@
     "voice_id": "",
     "text": "[slow, whisper] But what if he knew your name? Your bank? Even the last four digits of your card?",
     "chars": 97,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s01",
@@ -42,7 +42,7 @@
     "voice_id": "",
     "text": "[quiet, calm] It was an ordinary afternoon. Then my bank called.",
     "chars": 64,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "v02",
@@ -51,7 +51,7 @@
     "voice_id": "",
     "text": "[quiet] Or at least… I thought they did.",
     "chars": 40,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "s02",
@@ -132,7 +132,7 @@
     "voice_id": "",
     "text": "[slow, quiet] The answer was literally written in front of me. But I was too scared to read it.",
     "chars": 95,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "f05",
@@ -159,7 +159,7 @@
     "voice_id": "",
     "text": "[quiet, heavy] That money took me months to save. All those early mornings. All those extra shifts. All those things I told myself I couldn't afford.",
     "chars": 149,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "v05",
@@ -168,7 +168,7 @@
     "voice_id": "",
     "text": "[slow, broken] And in nine minutes… I gave it away.",
     "chars": 51,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "v06",
@@ -177,7 +177,7 @@
     "voice_id": "",
     "text": "[slow, quiet] That's when I realized something. The man I trusted to stop the scam… was the scammer.",
     "chars": 100,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "a01",
@@ -204,24 +204,24 @@
     "voice_id": "",
     "text": "[quiet] The bank managed to stop nine thousand dollars. But fifty-eight hundred was gone.",
     "chars": 89,
-    "hasAudio": false
+    "hasAudio": true
   },
   {
     "id": "v08",
     "who": "finnVO",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[quiet, tired] My ten months of freedom became six.",
-    "chars": 51,
-    "hasAudio": false
+    "text": "[quiet, tired] Months of saving. Gone in one phone call.",
+    "chars": 56,
+    "hasAudio": true
   },
   {
     "id": "f06",
     "who": "finn",
     "voice": "Kokoro am_puck (free, local)",
     "voice_id": "",
-    "text": "[quiet, determined] At least… I still had six.",
-    "chars": 46,
+    "text": "[quiet, determined] But I didn't lose it all.",
+    "chars": 45,
     "hasAudio": true
   },
   {
@@ -285,6 +285,6 @@
     "voice_id": "",
     "text": "[slow, quiet] You think you'd recognize a scammer. I thought I would, too. But they don't always sound dangerous. Sometimes… they sound like someone who wants to help.",
     "chars": 167,
-    "hasAudio": false
+    "hasAudio": true
   }
 ]

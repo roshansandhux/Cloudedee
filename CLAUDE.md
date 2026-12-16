@@ -249,7 +249,7 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
 - Nine minutes on a visible clock (2:38 → 2:47): grocery checkout call → fake fraud alerts → he reads out the 6-digit code
   despite "Never share this code" → "move it to a safe account" → transfer. Line dead, number "not in service".
 - Fight back: flips his card, calls the REAL number (Real Bank Agent, af_heart): account frozen, fraud report, passwords;
-  bank stopped $9,000, lost $5,800 – freedom gauge 10 → 6 months. Twist: Daniel calls again as a "funds recovery" agent
+  bank stopped $9,000, lost $5,800 – savings counter $15,000 → $9,200 (no references to earlier episodes – owner's request). Twist: Daniel calls again as a "funds recovery" agent
   ("for a small fee") – Finn hangs up: "We're not finished." Sticky note rules (HANG UP / CALL BACK on the card number / never share codes);
   calls **Mum** (bf_isabella) to warn her. End: "HANG UP. CALL BACK." + "Has a scammer ever called YOU?"
 - Locations used: grey park, grocery checkout, call room, bank fraud desk, night balcony, Mum's room.

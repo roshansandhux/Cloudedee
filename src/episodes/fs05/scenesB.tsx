@@ -8,9 +8,8 @@ import {Finn, Shadow} from '../../finnsticks/characters';
 import {Light} from '../../fx/lighting';
 import {Dark, FilmLook, Phone} from '../../finnsticks/kit';
 import {SUB_FONT, TITLE_FONT} from '../../lib/theme';
-import {MonthsGauge} from '../fs04/kit';
 import {InsertBg} from '../fs04/scenesA';
-import {Balcony, BankDesk, BankResultScreen, BookPerson, CallRoom, CardBack, ClockBadge, DialScreen, GreyPark, IncomingCall, MumRoom, SplitView, StickyRules} from './kit';
+import {Balcony, BankDesk, BankResultScreen, BookPerson, CallRoom, CardBack, ClockBadge, SavingsCounter, DialScreen, GreyPark, IncomingCall, MumRoom, SplitView, StickyRules} from './kit';
 import {CallSplit, FinnPhone, INS, INSERT, PhoneShot, clamp} from './scenesA';
 
 // ════════════ 5. 2:48 – THE SILENCE ════════════
@@ -131,7 +130,7 @@ export const S7: React.FC = () => {
       />
     );
   }
-  const months = interpolate(f, [s.cue('gauge') + 10, s.cue('gauge') + 60], [10, 6], clamp);
+  const savings = interpolate(f, [s.cue('gauge') + 10, s.cue('gauge') + 60], [15000, 9200], clamp);
   const close = f >= s.at('f06') - 4;
   return (
     <Stage
@@ -143,7 +142,7 @@ export const S7: React.FC = () => {
         <>
           <Light kind="sunrise" strength={0.15} />
           <FilmLook frame={f} vignette={0.45} />
-          <MonthsGauge months={months} o={1} />
+          <SavingsCounter amount={savings} />
         </>
       }
     />
