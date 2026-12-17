@@ -441,6 +441,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Facts: C+R Research 2022 guess $86 vs actual $219/mo, 74% say recurring charges easy to forget; FTC click-to-cancel rule Oct 2024, vacated by 8th Circuit Jul 2025, some states (California) have own rules; app-store subs cancel in phone settings. Maths: $218.89/mo = $2,626.68/yr = $26,266.80 in 10 yrs; cancel 6 = $155.94/mo ($1,871.28/yr), keep 5 = $62.95; one forgotten $15.99 × 3 yrs = $575.64; $150/mo at 7%: 10 yrs $25,963, 20 yrs $78,139, 30 yrs $182,996.
 - New music film_bubble (tools/make_music_film9.py, D-minor synth-pop 98 bpm), new SFX tools/make_sfx_subs.py (notify, bubble, squelch, unsub, pageturn, renew). Thumbnails: dark magenta neon giant Otto "11 ARMS. $219/MO", marker-on-paper statement "FORGOT THESE?" + sticky note, pastel phone dark-pattern dialog "FIND CANCEL.".
 
+### doc01 – "How Money Travels Around the World" (≈ 21:18, FINNOMICS documentary format: Christopher narrator, Finn in a suit as silent host)
+- New documentary format (owner brief 2026-12-16): narrator en-US-ChristopherNeural via edge-tts (licence caveat – Azure for safe monetisation), no captions, sources on screen, illustrative numbers labelled. 60-s sample approved → full episode = sample as cold open + 9 chapters (The Message, The Record Keepers, Crossing the Ocean, The Messenger, The Exchange, The Cost of Going Home, When the Pipes Break, The New Roads, The Answer).
+- Owner feedback on the sample: Finn looked black (suit lightened to slate navy + rim light in `src/doc/FinnSuit.tsx`) and "remove the shhh sound" → **documentary audio has NO noise-based sounds** (no whooshes/risers/room tone/hiss/noise drums) – `tools/make_doc01_full_audio.py`.
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc01-money/full (ch1–ch9 + Full.tsx), shared kit src/doc/ (kit, Globe, Person, FinnSuit, icons). Audio/script/docs in documentaries/doc01-money-travels/full. Render with `PUBLIC_DIR=<empty dir> bash tools/render_long.sh Doc01Full … 240`.
+- Recurring-ready people: **Ana** (Houston nurse, teal scrubs, sends $200/month to her mother in Manila) and her mother (grey bun, glasses). Script method from the MIT `youtube-agent-skill` (.claude/skills/yt-*).
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
