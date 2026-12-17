@@ -22,3 +22,35 @@ Topic: **How Money Travels Around the World** (60-second opening sample). Checke
 ## Things we deliberately did NOT claim
 - No exact settlement time (it varies by network, bank and country).
 - No ranking of FX centres (London, New York, Singapore, Hong Kong and Tokyo are shown as major trading hubs only).
+
+---
+
+# Full episode (≈ 21 min) – additional verified facts (checked 2026-12-17)
+
+| Chapter | Claim | Value | Source |
+|---|---|---|---|
+| 1 | BankAmericard "Fresno drop" | 18 Sept 1958, ≈ 60,000 unsolicited cards, ≈ 300 merchants; renamed **Visa** 1976 | Visa corporate history; Smithsonian / Fresno Bee archives |
+| 2 | Fedwire Funds 2024 | **209,916,835** transfers, **$1,133,419,684 million** (≈ $1.13 quadrillion), avg **$5.40M**, ≈ **$4.5T per business day** | Federal Reserve Financial Services, Fedwire Funds Service annual statistics |
+| 2 | Fedwire origins | Morse-code wire network linking the 12 Reserve Banks, Board and Treasury by 1918; teletype in the 1930s | Federal Reserve History; Richmond Fed (1975) |
+| 2 | ACH network 2025 | **35.2 billion** payments, **$93 trillion** | Nacha, 2025 ACH network volume |
+| 4 | Swift founded / live | 3 May 1973, Brussels, **239 banks / 15 countries**; live 1977 with **518 institutions / 22 countries** | Swift history (swift.com) |
+| 4 | Swift today | **11,500+** institutions, **200+** countries & territories; **59.8M** FIN messages/day (2025 average) | Swift, "5 highlights of 2025" |
+| 4 | Swift speed | ≈ **90%** reach the destination bank within 1 hour; ≈ **43%** credited to the end customer within 1 hour | Swift payments-speed data (Sept 2025) |
+| 5 | FX turnover | **$9.6 trillion/day**, April 2025 | BIS Triennial Survey (Sept 2025) |
+| 5 | Herstatt | Bankhaus Herstatt, Cologne, licence withdrawn 26 June 1974 in the afternoon (≈ 15:30 local = 10:30 New York); counterparties had paid DM, USD legs unpaid | BIS (Allsopp report 1996); Bank of England |
+| 5 | CLS | Launched **September 2002**, payment-versus-payment; settles 18 currencies (USD, EUR, JPY, GBP, CHF, CAD, AUD, SGD, HKD, SEK, NOK, DKK, NZD, MXN, ZAR, KRW, ILS, HUF) | CLS Group |
+| 6 | Remittances | **$685 billion** to LMICs in 2024 (recorded) | World Bank / KNOMAD Migration & Development Brief |
+| 6 | Cost of sending $200 | Global average **6.49%** (Q1 2025) ≈ $13; sub-Saharan Africa **8.78%**; SDG 10.c target < 3% by 2030 | World Bank, Remittance Prices Worldwide, Q1 2025 |
+| 6 | Western Union | Money transfer by telegraph introduced **1871** | Western Union corporate history |
+| 7 | Bangladesh Bank heist | Feb 2016: **35** fraudulent Swift orders ≈ **$951M** to the NY Fed; **5** paid = **$101M**; $20M to Sri Lanka stopped after "Shalika **Fandation**" misspelling; **$81M** to Philippine accounts, much laundered via casinos | Reuters; NY Fed; Philippine Senate inquiry |
+| 7 | De-risking | Correspondent banking relationships down ≈ **30%** 2011–2022 | BIS data, via Reserve Bank of Australia Bulletin (2023) |
+| 7 | Russia / Swift | EU Regulation 2022/345 (2 March 2022): disconnect **7** banks (VTB, Otkritie, Novikombank, Promsvyazbank, Rossiya, Sovcombank, VEB) effective 12 March 2022; Swift is Belgian | Council of the EU |
+| 8 | M-Pesa | Launched March 2007 (Safaricom); **35.82M** active customers, **298,890** agents (FY to March 2025) | Safaricom annual report FY2025 |
+| 8 | UPI | Launched 2016; **21.63 billion** transactions in Dec 2025; **228+ billion** in 2025 | NPCI product statistics |
+| 8 | Pix / FedNow | Pix launched Nov 2020, ≈ **80 billion** transactions in 2025, most used payment method in Brazil; FedNow launched July 2023 | Banco Central do Brasil; Federal Reserve |
+| 8 | Stablecoins | ≈ **$277–282 billion** in circulation, Dec 2026 (shown as ≈ $280B) | DefiLlama stablecoin dashboard |
+| 8 | G20 targets | 2027: 75% of cross-border payments within 1 hour, retail cost ≤ 1%; remittances ≤ 3% by 2030; FSB (Oct 2025): targets unlikely to be met by 2027 | FSB G20 Roadmap progress report, Oct 2025 |
+| 3 | Houston → Manila | ≈ 8,531 miles great-circle distance | Our calculation (haversine) |
+
+## Illustrative (labelled on screen)
+- The $5 fee split (ch1), the nostro/vostro balances and exchange rate (ch3), the $200 hop chain fees ($8, $6, $9 margin, $5 → $172) (ch3), the telex messages (ch4), MT103-style example fields with invented names/accounts (ch4), FX ticker rates (ch5), the hawala notebook (ch6), the M-Pesa/UPI example payments (ch8), the de-risking curve shape (only the ≈ −30% end point is data).

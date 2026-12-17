@@ -17,3 +17,14 @@
 
 ## Not used (limitation)
 - **Real photographs, stock or archival footage, satellite imagery:** this cloud environment can't reach stock sites (Pexels, Wikimedia Commons, NASA, etc.), and nothing could be downloaded or licensed. Every visual in this sample is drawn in code instead. For the full episodes we can add licensed real footage. Either you allow those sites in the environment's network settings, or you upload the clips you've licensed.
+
+---
+
+# Full episode additions
+| Asset | Licence | Notes |
+|---|---|---|
+| Score + SFX for the full episode (`tools/make_doc01_full_audio.py`) | Original – synthesised in code | **No noise-based sounds** (owner feedback: removed the "shh" whooshes, risers, café room tone, hiss and noise drums). Only tonal pads, piano, plucks, bells, sine kicks/subs, tonal ticks/pops/chimes. The cold open was re-scored with the same melody minus the noise. |
+| People in the documentary (Ana, her mother, telex clerk, Herstatt banker, brokers, vendors, etc.) | Original – drawn in code (`src/doc/Person.tsx`) | Fictional, generic people. No real person is depicted; the Bangladesh heist hackers are shown only as an abstract icon. |
+| Finn | Owner's character, redrawn in code | Suit lightened (slate navy + rim light) so he no longer reads as a black silhouette. |
+| `youtube-agent-skill` (github.com/Jakeschincariol/youtube-agent-skill) | MIT | Installed as Claude skills (`.claude/skills/yt-*`) and used **only as a scriptwriting method** (hook scoring, retention beats). No code or text from it is in the video. Licence copied as `YT-AGENT-SKILL-LICENSE`. |
+| Narration | edge-tts, en-US-ChristopherNeural | Same caveat as above: for safe monetisation, regenerate through Azure AI Speech (same voice, official licence). |

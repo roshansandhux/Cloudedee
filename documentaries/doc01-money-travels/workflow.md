@@ -28,3 +28,14 @@ StickStory-Pack/00-setup/engine/src/videos/doc01-money/Sample.tsx   the scenes, 
 7. **QA** – check stills / contact sheet for overlaps, cut-offs, readability at phone size, wrong numbers; fix; render.
 8. **Render** – `bash ../tools/render_long.sh Doc01Sample <out.mp4> <mix.wav> 60` (renders in chunks and muxes the mix).
 9. **Packaging** – title, thumbnail ideas, description with chapters and the full source list, pinned comment.
+
+---
+
+# Full episode workflow (doc01 full, ≈ 21:18)
+1. Script: `full/script/lines.py` (193 lines, 9 chapters + the approved cold open). Readable copy: `full/script/narration-full.md`.
+2. Voice: `full/audio/gen1.sh` (edge-tts Christopher, −2% rate, −2 Hz) → `lines/` → trimmed → `assemble.py` (1 s lead, chapter gaps 3.4 s, +0.15 s pauses) → `narration.wav` + `timing.json`.
+3. Visuals: `StickStory-Pack/00-setup/engine/src/videos/doc01-money/full/` (`ch1.tsx` … `ch9.tsx`, `Full.tsx`) using the shared doc kit (`src/doc/kit.tsx`, `Globe.tsx`, `Person.tsx`, `FinnSuit.tsx`). Scene windows come from `timing.json`.
+4. QA: stills of every scene (`node stills_tmp.mjs Doc01Full <dir> "<frames>"`), contact sheets, overlap fixes.
+5. Score + SFX: `python3 tools/make_doc01_full_audio.py timing.json .` → `music.wav`, `sfx.wav` (noise-free).
+6. Mix: `python3 full/audio/mix.py` → `full_mix.wav` (music −24 dB under speech / −14 dB in gaps, SFX ×0.42, loudnorm −16 LUFS).
+7. Render: `bash ../tools/render_long.sh Doc01Full <out.mp4> public/doc01/full_mix.wav 60` (chunked, resumable).
