@@ -1,0 +1,68 @@
+{
+"duration": 59.09,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.262,
+"text": "Is the giant size really cheaper? One honey stall says no."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 3.502,
+"t2": 12.889,
+"text": "The honey seller has two jars. The small one holds twelve spoons for three coins. The giant one says family size, best value. Thirty spoons for nine coins."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 13.129,
+"t2": 16.004,
+"text": "Biggest jar equals best deal. Everybody knows that!"
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 16.244,
+"t2": 23.647,
+"text": "The second villager doesn't trust any jar. He buys tiny tasting spoons, one coin each. Very fancy. Very expensive."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 23.887,
+"t2": 31.984,
+"text": "I just divide. Small jar, a quarter coin per spoon. Giant jar, almost a third of a coin per spoon. The little one wins."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 32.224,
+"t2": 37.985,
+"text": "So with the same nine coins, Ruth buys three small jars. Thirty six spoons. Tyler gets thirty."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 38.225,
+"t2": 41.558,
+"text": "Here's the twist. The label said best value. The maths never did."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 41.798,
+"t2": 50.604,
+"text": "In real life, look for the unit price on the shelf tag. The price per ounce, or per item. Bigger is often cheaper, but not always, so compare the same unit."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 51.344,
+"t2": 56.054,
+"text": "Comment UNIT if you'll check it next time. And check out my channel, the link's in my bio!"
+}
+]
+}

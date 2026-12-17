@@ -1,0 +1,75 @@
+{
+"duration": 63.42,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 5.244,
+"text": "Why do some people pay three times more for the exact same thing? One village cart explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.484,
+"t2": 11.047,
+"text": "Three villagers need a cart. The cart maker sells one for thirty coins. Nobody has thirty coins."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.287,
+"t2": 15.636,
+"text": "So the cart maker hangs a new sign. Take it home today. Only one coin a week!"
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 15.876,
+"t2": 18.161,
+"text": "One coin? That's nothing! I'll take it right now."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 18.401,
+"t2": 24.903,
+"text": "Ten weeks. Fifty weeks. Ninety weeks. Tyler finally owns his cart. He paid ninety coins for a thirty coin cart."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 25.143,
+"t2": 30.413,
+"text": "The second villager hates deals so much, he carries every sack on his back. His back is not happy."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 30.653,
+"t2": 37.512,
+"text": "I pay one coin a week too. Into my own jar. Thirty weeks later, I buy the cart. Then the coins stay with me."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 37.752,
+"t2": 42.644,
+"text": "Here's the twist. Tyler and Ruth both paid one coin a week. Ruth just paid herself first."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 42.884,
+"t2": 54.928,
+"text": "In real life, rent to own deals for TVs, phones and furniture can cost way more than the store price. Before you sign, multiply the weekly payment by the number of weeks. Then save first, or buy used."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 55.668,
+"t2": 60.383,
+"text": "Comment WEEKS if that maths surprised you. And check out my channel, the link's in my bio!"
+}
+]
+}

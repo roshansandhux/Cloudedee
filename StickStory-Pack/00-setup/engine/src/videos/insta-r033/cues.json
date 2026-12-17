@@ -1,0 +1,82 @@
+{
+"duration": 59.09,
+"cues": [
+{
+"t": 0.0,
+"name": "roomtone",
+"gain": -38,
+"loop": true
+},
+{
+"t": 0.05,
+"name": "boom",
+"gain": -14
+},
+{
+"t": 0.15,
+"name": "whoosh",
+"gain": -17
+},
+{
+"t": 5.622,
+"name": "pop",
+"gain": -16
+},
+{
+"t": 8.71,
+"name": "boing",
+"gain": -16
+},
+{
+"t": 14.82,
+"name": "blip",
+"gain": -17
+},
+{
+"t": 19.556,
+"name": "click",
+"gain": -16
+},
+{
+"t": 22.998,
+"name": "womp",
+"gain": -16
+},
+{
+"t": 24.363,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 31.644,
+"name": "sparkle",
+"gain": -15
+},
+{
+"t": 35.717,
+"name": "powerup",
+"gain": -15
+},
+{
+"t": 38.789,
+"name": "riser",
+"gain": -18
+},
+{
+"t": 43.322,
+"name": "marker",
+"gain": -15
+},
+{
+"t": 51.044000000000004,
+"name": "whip",
+"gain": -15
+},
+{
+"t": 52.286,
+"name": "sparkle",
+"gain": -18
+}
+],
+"ticks": []
+}
