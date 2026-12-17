@@ -1,0 +1,1769 @@
+{
+ "total": 1273.37,
+ "frames": 38201,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Where Giant Squid Live",
+   "f0": 1860,
+   "f1": 1962
+  },
+  {
+   "n": 2,
+   "title": "How Enormous They Are",
+   "f0": 6087,
+   "f1": 6189
+  },
+  {
+   "n": 3,
+   "title": "The Biggest Eyes on Earth",
+   "f0": 9243,
+   "f1": 9345
+  },
+  {
+   "n": 4,
+   "title": "The Hunter",
+   "f0": 13036,
+   "f1": 13138
+  },
+  {
+   "n": 5,
+   "title": "Arms, Tentacles and a Beak",
+   "f0": 16972,
+   "f1": 17074
+  },
+  {
+   "n": 6,
+   "title": "Giant Squid vs. Sperm Whale",
+   "f0": 20591,
+   "f1": 20693
+  },
+  {
+   "n": 7,
+   "title": "Why We Rarely See Them",
+   "f0": 24853,
+   "f1": 24955
+  },
+  {
+   "n": 8,
+   "title": "What If You Met One?",
+   "f0": 27991,
+   "f1": 28093
+  },
+  {
+   "n": 9,
+   "title": "Giant vs. Colossal",
+   "f0": 32404,
+   "f1": 32506
+  },
+  {
+   "n": 10,
+   "title": "The Mysteries",
+   "f0": 35412,
+   "f1": 35514
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cold1",
+   "text": "Imagine you're sinking into the ocean.",
+   "start": 1.2,
+   "end": 3.655,
+   "f0": 36,
+   "f1": 110
+  },
+  {
+   "id": "k02",
+   "scene": "cold1",
+   "text": "At fifty meters, the water turns blue. At two hundred, the sunlight is almost gone.",
+   "start": 4.375,
+   "end": 10.605,
+   "f0": 131,
+   "f1": 318
+  },
+  {
+   "id": "k03",
+   "scene": "cold1",
+   "text": "At five hundred meters, it's darker than the darkest night you have ever seen.",
+   "start": 11.275,
+   "end": 15.865,
+   "f0": 338,
+   "f1": 476
+  },
+  {
+   "id": "k04",
+   "scene": "cold1",
+   "text": "The water is just a few degrees above freezing. The pressure would crush a submarine built for the surface.",
+   "start": 16.585,
+   "end": 22.68,
+   "f0": 498,
+   "f1": 680
+  },
+  {
+   "id": "k05",
+   "scene": "cold2",
+   "text": "And then, in the black, something moves.",
+   "start": 23.5,
+   "end": 26.879,
+   "f0": 705,
+   "f1": 806
+  },
+  {
+   "id": "k06",
+   "scene": "cold2",
+   "text": "An eye. Wider than a dinner plate. The largest eyes of any animal on Earth.",
+   "start": 27.799,
+   "end": 33.668,
+   "f0": 834,
+   "f1": 1010
+  },
+  {
+   "id": "k07",
+   "scene": "cold2",
+   "text": "It has been watching you for a long time.",
+   "start": 34.388,
+   "end": 36.722,
+   "f0": 1032,
+   "f1": 1102
+  },
+  {
+   "id": "k08",
+   "scene": "cold3",
+   "text": "This is the giant squid. For centuries, sailors called it the kraken.",
+   "start": 37.742,
+   "end": 42.766,
+   "f0": 1132,
+   "f1": 1283
+  },
+  {
+   "id": "k09",
+   "scene": "cold3",
+   "text": "It can grow longer than a school bus. It fights sperm whales in total darkness.",
+   "start": 43.436,
+   "end": 48.405,
+   "f0": 1303,
+   "f1": 1452
+  },
+  {
+   "id": "k10",
+   "scene": "cold3",
+   "text": "And until two thousand four, no human had ever photographed one alive in its home.",
+   "start": 49.075,
+   "end": 53.955,
+   "f0": 1472,
+   "f1": 1619
+  },
+  {
+   "id": "k11",
+   "scene": "cold3",
+   "text": "So what is it really like? How does it hunt? And what would actually happen if you met one?",
+   "start": 54.775,
+   "end": 60.564,
+   "f0": 1643,
+   "f1": 1817
+  },
+  {
+   "id": "a01",
+   "scene": "zones",
+   "text": "To find a giant squid, you have to understand the ocean as a tall building, with floors you can't see.",
+   "start": 65.384,
+   "end": 71.784,
+   "f0": 1962,
+   "f1": 2154
+  },
+  {
+   "id": "a02",
+   "scene": "zones",
+   "text": "The top floor is the sunlight zone. It reaches down about two hundred meters. This is where almost all the life you know is found. Fish, dolphins, coral, seaweed.",
+   "start": 72.454,
+   "end": 83.526,
+   "f0": 2174,
+   "f1": 2506
+  },
+  {
+   "id": "a03",
+   "scene": "zones",
+   "text": "Below that is the twilight zone, from two hundred to about one thousand meters. A faint blue glow still filters down, but it isn't enough for plants to grow.",
+   "start": 84.196,
+   "end": 94.009,
+   "f0": 2526,
+   "f1": 2820
+  },
+  {
+   "id": "a04",
+   "scene": "zones",
+   "text": "And below one thousand meters is the midnight zone. No sunlight reaches it at all. Ever.",
+   "start": 94.679,
+   "end": 100.933,
+   "f0": 2840,
+   "f1": 3028
+  },
+  {
+   "id": "a05",
+   "scene": "home",
+   "text": "The giant squid lives mostly in the deep twilight zone, roughly three hundred to one thousand meters down.",
+   "start": 101.753,
+   "end": 107.84,
+   "f0": 3053,
+   "f1": 3235
+  },
+  {
+   "id": "a06",
+   "scene": "home",
+   "text": "Every time one has been filmed or photographed alive in the deep, it was between about six hundred and nine hundred meters.",
+   "start": 108.46,
+   "end": 114.982,
+   "f0": 3254,
+   "f1": 3449
+  },
+  {
+   "id": "a07",
+   "scene": "home",
+   "text": "Down there, the water is cold, often just four to six degrees Celsius.",
+   "start": 115.652,
+   "end": 120.521,
+   "f0": 3470,
+   "f1": 3616
+  },
+  {
+   "id": "a08",
+   "scene": "home",
+   "text": "And the pressure is brutal. Every ten meters of water adds the weight of another atmosphere. At eight hundred meters, that's about eighty times the pressure you feel right now.",
+   "start": 121.141,
+   "end": 132.005,
+   "f0": 3634,
+   "f1": 3960
+  },
+  {
+   "id": "a09",
+   "scene": "world",
+   "text": "Giant squid have been found in every major ocean. Off Japan, New Zealand, Spain, Norway, Newfoundland, South Africa and the Gulf of Mexico.",
+   "start": 132.825,
+   "end": 143.102,
+   "f0": 3985,
+   "f1": 4293
+  },
+  {
+   "id": "a10",
+   "scene": "world",
+   "text": "For a long time, scientists thought there might be up to twenty different species.",
+   "start": 143.772,
+   "end": 148.463,
+   "f0": 4313,
+   "f1": 4454
+  },
+  {
+   "id": "a11",
+   "scene": "world",
+   "text": "Then, in two thousand thirteen, researchers compared the DNA of forty-three giant squid from around the world.",
+   "start": 149.083,
+   "end": 155.793,
+   "f0": 4472,
+   "f1": 4674
+  },
+  {
+   "id": "a12",
+   "scene": "world",
+   "text": "They were almost identical. A squid from Japan and a squid from Florida were practically family.",
+   "start": 156.413,
+   "end": 162.584,
+   "f0": 4692,
+   "f1": 4878
+  },
+  {
+   "id": "a13",
+   "scene": "world",
+   "text": "There is probably just one species of giant squid, spread across the entire planet. Its name is Architeuthis dux.",
+   "start": 163.254,
+   "end": 171.308,
+   "f0": 4898,
+   "f1": 5139
+  },
+  {
+   "id": "a14",
+   "scene": "snow",
+   "text": "Its world is quiet, dark and slow. Tiny flakes of dead plankton drift down like snow. Scientists actually call it marine snow.",
+   "start": 172.128,
+   "end": 181.834,
+   "f0": 5164,
+   "f1": 5455
+  },
+  {
+   "id": "a15",
+   "scene": "snow",
+   "text": "But it isn't completely dark. Around three out of four animals in the deep ocean can make their own light.",
+   "start": 182.504,
+   "end": 188.712,
+   "f0": 5475,
+   "f1": 5661
+  },
+  {
+   "id": "a16",
+   "scene": "snow",
+   "text": "Flashes, glows and sparks, used to hunt, to hide, and to call for help.",
+   "start": 189.382,
+   "end": 194.994,
+   "f0": 5681,
+   "f1": 5850
+  },
+  {
+   "id": "a17",
+   "scene": "snow",
+   "text": "And in a world lit only by living things, the animal with the best eyes has a huge advantage.",
+   "start": 195.664,
+   "end": 201.665,
+   "f0": 5870,
+   "f1": 6050
+  },
+  {
+   "id": "b01",
+   "scene": "size1",
+   "text": "So how big is a giant squid, really?",
+   "start": 206.285,
+   "end": 209.305,
+   "f0": 6189,
+   "f1": 6279
+  },
+  {
+   "id": "b02",
+   "scene": "size1",
+   "text": "The largest reliably measured giant squid were around twelve to thirteen meters long, from the tip of the body to the end of the tentacles.",
+   "start": 210.025,
+   "end": 217.876,
+   "f0": 6301,
+   "f1": 6536
+  },
+  {
+   "id": "b03",
+   "scene": "size1",
+   "text": "That's about the length of a school bus.",
+   "start": 218.546,
+   "end": 220.667,
+   "f0": 6556,
+   "f1": 6620
+  },
+  {
+   "id": "b04",
+   "scene": "size1",
+   "text": "Lay seven adult humans head to toe, and you're still a little short.",
+   "start": 221.337,
+   "end": 225.185,
+   "f0": 6640,
+   "f1": 6756
+  },
+  {
+   "id": "b05",
+   "scene": "size2",
+   "text": "But here's the surprising part. Most of that length isn't body.",
+   "start": 226.005,
+   "end": 230.116,
+   "f0": 6780,
+   "f1": 6903
+  },
+  {
+   "id": "b06",
+   "scene": "size2",
+   "text": "The main body, called the mantle, is at most about two meters long.",
+   "start": 230.786,
+   "end": 234.952,
+   "f0": 6924,
+   "f1": 7049
+  },
+  {
+   "id": "b07",
+   "scene": "size2",
+   "text": "Add the head and the eight arms, and you have an animal about the size of a large car.",
+   "start": 235.572,
+   "end": 240.332,
+   "f0": 7067,
+   "f1": 7210
+  },
+  {
+   "id": "b08",
+   "scene": "size2",
+   "text": "Then come the two feeding tentacles. They are much longer than everything else, and they make up most of the squid's total length.",
+   "start": 240.952,
+   "end": 247.945,
+   "f0": 7229,
+   "f1": 7438
+  },
+  {
+   "id": "b09",
+   "scene": "size3",
+   "text": "Females grow much bigger than males. The heaviest females weigh around two hundred and seventy-five kilograms.",
+   "start": 248.765,
+   "end": 255.426,
+   "f0": 7463,
+   "f1": 7663
+  },
+  {
+   "id": "b10",
+   "scene": "size3",
+   "text": "That's about as much as three or four grown men. Males are smaller, at roughly one hundred and fifty kilograms.",
+   "start": 256.046,
+   "end": 262.815,
+   "f0": 7681,
+   "f1": 7884
+  },
+  {
+   "id": "b11",
+   "scene": "size3",
+   "text": "It is one of the largest animals without a backbone on the entire planet.",
+   "start": 263.485,
+   "end": 268.06,
+   "f0": 7905,
+   "f1": 8042
+  },
+  {
+   "id": "b12",
+   "scene": "myth",
+   "text": "You may have heard bigger numbers. Twenty meters. Thirty. Even fifty.",
+   "start": 268.88,
+   "end": 274.01,
+   "f0": 8066,
+   "f1": 8220
+  },
+  {
+   "id": "b13",
+   "scene": "myth",
+   "text": "Most of those stories come from dead squid washed up on beaches.",
+   "start": 274.68,
+   "end": 278.553,
+   "f0": 8240,
+   "f1": 8357
+  },
+  {
+   "id": "b14",
+   "scene": "myth",
+   "text": "The tentacles of a dead squid are like rubber bands. Pull them, and they stretch, sometimes a lot.",
+   "start": 279.173,
+   "end": 285.639,
+   "f0": 8375,
+   "f1": 8569
+  },
+  {
+   "id": "b15",
+   "scene": "myth",
+   "text": "And measurements made by excited sailors a century ago were rarely checked.",
+   "start": 286.309,
+   "end": 290.842,
+   "f0": 8589,
+   "f1": 8725
+  },
+  {
+   "id": "b16",
+   "scene": "myth",
+   "text": "One statistical study in twenty sixteen suggested a few rare giants might approach twenty meters. But nobody has ever measured one that long.",
+   "start": 291.512,
+   "end": 300.581,
+   "f0": 8745,
+   "f1": 9017
+  },
+  {
+   "id": "b17",
+   "scene": "myth",
+   "text": "Still, twelve meters of animal, moving silently in the dark, is more than enough.",
+   "start": 301.301,
+   "end": 306.89,
+   "f0": 9039,
+   "f1": 9207
+  },
+  {
+   "id": "c01",
+   "scene": "eye1",
+   "text": "Now let's talk about the eye.",
+   "start": 311.51,
+   "end": 313.122,
+   "f0": 9345,
+   "f1": 9394
+  },
+  {
+   "id": "c02",
+   "scene": "eye1",
+   "text": "A giant squid's eye can be about twenty-seven centimeters across, wider than a basketball.",
+   "start": 313.842,
+   "end": 319.184,
+   "f0": 9415,
+   "f1": 9576
+  },
+  {
+   "id": "c03",
+   "scene": "eye1",
+   "text": "Its pupil alone can be around nine centimeters. That's wider than your entire eye socket.",
+   "start": 319.804,
+   "end": 325.571,
+   "f0": 9594,
+   "f1": 9767
+  },
+  {
+   "id": "c04",
+   "scene": "eye1",
+   "text": "Your own eyeball is about two and a half centimeters across. The squid's is more than ten times wider.",
+   "start": 326.241,
+   "end": 332.365,
+   "f0": 9787,
+   "f1": 9971
+  },
+  {
+   "id": "c05",
+   "scene": "eye2",
+   "text": "Only one animal has eyes as big: the giant squid's heavier cousin, the colossal squid.",
+   "start": 333.185,
+   "end": 339.233,
+   "f0": 9996,
+   "f1": 10177
+  },
+  {
+   "id": "c06",
+   "scene": "eye2",
+   "text": "Not even the blue whale comes close. The largest animal that has ever lived has eyes only about the size of a grapefruit.",
+   "start": 339.903,
+   "end": 347.386,
+   "f0": 10197,
+   "f1": 10422
+  },
+  {
+   "id": "c07",
+   "scene": "eye2",
+   "text": "So why would a squid need eyes this huge?",
+   "start": 348.106,
+   "end": 351.362,
+   "f0": 10443,
+   "f1": 10541
+  },
+  {
+   "id": "c08",
+   "scene": "eye3",
+   "text": "For a long time, scientists couldn't explain it. Bigger eyes do let in more light. But past a certain size, they barely help you see small things better.",
+   "start": 352.182,
+   "end": 361.388,
+   "f0": 10565,
+   "f1": 10842
+  },
+  {
+   "id": "c09",
+   "scene": "eye3",
+   "text": "A fish-sized eye is already very good at spotting fish.",
+   "start": 362.058,
+   "end": 365.55,
+   "f0": 10862,
+   "f1": 10967
+  },
+  {
+   "id": "c10",
+   "scene": "eye3",
+   "text": "In twenty twelve, a team of vision scientists did the maths. And they came up with a fascinating idea.",
+   "start": 366.22,
+   "end": 372.169,
+   "f0": 10987,
+   "f1": 11165
+  },
+  {
+   "id": "c11",
+   "scene": "eye4",
+   "text": "Giant eyes are not for finding food. They might be for seeing something enormous coming.",
+   "start": 372.989,
+   "end": 378.62,
+   "f0": 11190,
+   "f1": 11359
+  },
+  {
+   "id": "c12",
+   "scene": "eye4",
+   "text": "Remember, the deep ocean is full of tiny glowing animals. When something huge pushes through them, they light up, like a burglar alarm.",
+   "start": 379.29,
+   "end": 387.84,
+   "f0": 11379,
+   "f1": 11635
+  },
+  {
+   "id": "c13",
+   "scene": "eye4",
+   "text": "A diving sperm whale, the giant squid's main enemy, would leave a faint glowing shape around its body.",
+   "start": 388.51,
+   "end": 394.311,
+   "f0": 11655,
+   "f1": 11829
+  },
+  {
+   "id": "c14",
+   "scene": "eye4",
+   "text": "The researchers calculated that an eye this big could spot that glow from more than one hundred twenty meters away.",
+   "start": 394.981,
+   "end": 401.285,
+   "f0": 11849,
+   "f1": 12039
+  },
+  {
+   "id": "c15",
+   "scene": "eye4",
+   "text": "A smaller eye would see it much later. Maybe too late.",
+   "start": 401.955,
+   "end": 405.77,
+   "f0": 12059,
+   "f1": 12173
+  },
+  {
+   "id": "c16",
+   "scene": "eye5",
+   "text": "That early warning matters. A sperm whale scans the water with sound, and it can probably detect a squid from a similar distance.",
+   "start": 406.49,
+   "end": 414.409,
+   "f0": 12195,
+   "f1": 12432
+  },
+  {
+   "id": "c17",
+   "scene": "eye5",
+   "text": "So in the dark, two giants may be locating each other at the same time. One with sound. One with light.",
+   "start": 415.079,
+   "end": 422.66,
+   "f0": 12452,
+   "f1": 12680
+  },
+  {
+   "id": "c18",
+   "scene": "eye5",
+   "text": "It's still a hypothesis. Nobody has watched it happen. But it would explain why, in the deep ocean, the biggest eyes belong to the animals that whales hunt.",
+   "start": 423.33,
+   "end": 433.298,
+   "f0": 12700,
+   "f1": 12999
+  },
+  {
+   "id": "d01",
+   "scene": "hunt1",
+   "text": "For most of history, scientists pictured the giant squid as a lazy giant.",
+   "start": 437.918,
+   "end": 442.522,
+   "f0": 13138,
+   "f1": 13276
+  },
+  {
+   "id": "d02",
+   "scene": "hunt1",
+   "text": "A drifting monster, hanging in the water and grabbing whatever swam too close.",
+   "start": 443.142,
+   "end": 448.04,
+   "f0": 13294,
+   "f1": 13441
+  },
+  {
+   "id": "d03",
+   "scene": "hunt1",
+   "text": "Then in September two thousand four, off the Ogasawara Islands of Japan, two Japanese scientists lowered a camera and a baited line to about nine hundred meters.",
+   "start": 448.71,
+   "end": 458.501,
+   "f0": 13461,
+   "f1": 13755
+  },
+  {
+   "id": "d04",
+   "scene": "hunt1",
+   "text": "And for the first time in history, a giant squid was photographed alive in its home.",
+   "start": 459.171,
+   "end": 464.687,
+   "f0": 13775,
+   "f1": 13941
+  },
+  {
+   "id": "d05",
+   "scene": "hunt2",
+   "text": "The photos showed something nobody expected.",
+   "start": 465.507,
+   "end": 468.445,
+   "f0": 13965,
+   "f1": 14053
+  },
+  {
+   "id": "d06",
+   "scene": "hunt2",
+   "text": "The squid attacked the bait sideways, and wrapped its arms around it in a tight ball, the way a python wraps its prey.",
+   "start": 469.065,
+   "end": 475.752,
+   "f0": 14072,
+   "f1": 14273
+  },
+  {
+   "id": "d07",
+   "scene": "hunt2",
+   "text": "Then one of its long tentacles got caught on the hook.",
+   "start": 476.422,
+   "end": 479.721,
+   "f0": 14293,
+   "f1": 14392
+  },
+  {
+   "id": "d08",
+   "scene": "hunt2",
+   "text": "The squid fought for more than four hours. In the end, it broke free, and left behind a piece of tentacle five and a half meters long.",
+   "start": 480.341,
+   "end": 488.743,
+   "f0": 14410,
+   "f1": 14662
+  },
+  {
+   "id": "d09",
+   "scene": "hunt2",
+   "text": "The scientists concluded that the giant squid was a far more active and aggressive predator than anyone had thought.",
+   "start": 489.413,
+   "end": 495.699,
+   "f0": 14682,
+   "f1": 14871
+  },
+  {
+   "id": "d10",
+   "scene": "hunt3",
+   "text": "So how does it hunt?",
+   "start": 496.519,
+   "end": 498.269,
+   "f0": 14896,
+   "f1": 14948
+  },
+  {
+   "id": "d11",
+   "scene": "hunt3",
+   "text": "Scientists believe it uses its huge eyes to spot prey moving or glowing in the dark.",
+   "start": 498.889,
+   "end": 504.246,
+   "f0": 14967,
+   "f1": 15127
+  },
+  {
+   "id": "d12",
+   "scene": "hunt3",
+   "text": "Then the two long tentacles shoot out, and the toothed suckers on their tips lock on.",
+   "start": 504.866,
+   "end": 510.101,
+   "f0": 15146,
+   "f1": 15303
+  },
+  {
+   "id": "d13",
+   "scene": "hunt3",
+   "text": "The tentacles pull the prey back toward the eight arms, which hold it tight, close to the mouth.",
+   "start": 510.771,
+   "end": 515.991,
+   "f0": 15323,
+   "f1": 15480
+  },
+  {
+   "id": "d14",
+   "scene": "hunt4",
+   "text": "What does it eat? Squid caught off New Zealand had deep-sea fish in their stomachs, and the remains of other squid.",
+   "start": 516.811,
+   "end": 523.604,
+   "f0": 15504,
+   "f1": 15708
+  },
+  {
+   "id": "d15",
+   "scene": "hunt4",
+   "text": "A few even contained pieces of other giant squid. Some scientists think that was cannibalism. Others think it may have happened in fishing nets.",
+   "start": 524.274,
+   "end": 533.361,
+   "f0": 15728,
+   "f1": 16001
+  },
+  {
+   "id": "d16",
+   "scene": "hunt5",
+   "text": "In twenty nineteen, a team led by deep-sea scientist Edith Widder tried a new trick in the Gulf of Mexico.",
+   "start": 534.181,
+   "end": 540.432,
+   "f0": 16025,
+   "f1": 16213
+  },
+  {
+   "id": "d17",
+   "scene": "hunt5",
+   "text": "They built a camera that films with red light, which most deep-sea animals can't see.",
+   "start": 541.102,
+   "end": 545.633,
+   "f0": 16233,
+   "f1": 16369
+  },
+  {
+   "id": "d18",
+   "scene": "hunt5",
+   "text": "And next to it, they placed a fake jellyfish, a ring of blue lights that mimics a real jellyfish's glowing alarm.",
+   "start": 546.253,
+   "end": 553.096,
+   "f0": 16388,
+   "f1": 16593
+  },
+  {
+   "id": "d19",
+   "scene": "hunt5",
+   "text": "At about seven hundred and sixty meters down, a giant squid came out of the dark, and grabbed at the fake jellyfish.",
+   "start": 553.766,
+   "end": 560.553,
+   "f0": 16613,
+   "f1": 16817
+  },
+  {
+   "id": "d20",
+   "scene": "hunt5",
+   "text": "It seems the squid was hunting whatever had set off the alarm.",
+   "start": 561.223,
+   "end": 564.529,
+   "f0": 16837,
+   "f1": 16936
+  },
+  {
+   "id": "e01",
+   "scene": "body1",
+   "text": "Let's take a closer look at the weapons.",
+   "start": 569.149,
+   "end": 571.272,
+   "f0": 17074,
+   "f1": 17138
+  },
+  {
+   "id": "e02",
+   "scene": "body1",
+   "text": "A giant squid has eight arms, lined with two rows of suckers each.",
+   "start": 571.942,
+   "end": 576.418,
+   "f0": 17158,
+   "f1": 17293
+  },
+  {
+   "id": "e03",
+   "scene": "body1",
+   "text": "It also has two feeding tentacles, much longer and thinner, with a wide pad at the end called a club.",
+   "start": 577.038,
+   "end": 583.425,
+   "f0": 17311,
+   "f1": 17503
+  },
+  {
+   "id": "e04",
+   "scene": "body1",
+   "text": "The club is where the strongest grip is. It's covered in suckers, the biggest ones about five centimeters wide.",
+   "start": 584.095,
+   "end": 590.753,
+   "f0": 17523,
+   "f1": 17723
+  },
+  {
+   "id": "e05",
+   "scene": "body2",
+   "text": "And these are not soft little suction cups.",
+   "start": 591.573,
+   "end": 594.084,
+   "f0": 17747,
+   "f1": 17823
+  },
+  {
+   "id": "e06",
+   "scene": "body2",
+   "text": "Each sucker is ringed with a hard, sharp-toothed rim, made from chitin, the same tough material found in insect shells.",
+   "start": 594.703,
+   "end": 601.932,
+   "f0": 17841,
+   "f1": 18058
+  },
+  {
+   "id": "e07",
+   "scene": "body2",
+   "text": "When a sucker grabs, those tiny teeth dig in, so slippery prey can't escape.",
+   "start": 602.602,
+   "end": 607.818,
+   "f0": 18078,
+   "f1": 18235
+  },
+  {
+   "id": "e08",
+   "scene": "body2",
+   "text": "Sperm whales caught by whalers sometimes had round scars on their skin, the size of the squid's suckers. Rings of tooth marks.",
+   "start": 608.488,
+   "end": 616.546,
+   "f0": 18255,
+   "f1": 18496
+  },
+  {
+   "id": "e09",
+   "scene": "body3",
+   "text": "At the center of all those arms is the mouth. And inside the mouth is a beak.",
+   "start": 617.366,
+   "end": 622.692,
+   "f0": 18521,
+   "f1": 18681
+  },
+  {
+   "id": "e10",
+   "scene": "body3",
+   "text": "It looks a lot like a parrot's beak. It's hard, sharp, and made of chitin and protein.",
+   "start": 623.362,
+   "end": 629.191,
+   "f0": 18701,
+   "f1": 18876
+  },
+  {
+   "id": "e11",
+   "scene": "body3",
+   "text": "The beak slices food into small pieces. Then a tongue covered in tiny teeth, called a radula, pulls them in.",
+   "start": 629.811,
+   "end": 636.984,
+   "f0": 18894,
+   "f1": 19110
+  },
+  {
+   "id": "e12",
+   "scene": "body4",
+   "text": "And there's a strange reason the pieces must be small.",
+   "start": 637.804,
+   "end": 640.819,
+   "f0": 19134,
+   "f1": 19225
+  },
+  {
+   "id": "e13",
+   "scene": "body4",
+   "text": "A squid's brain is shaped like a doughnut, and its throat runs right through the middle.",
+   "start": 641.439,
+   "end": 646.014,
+   "f0": 19243,
+   "f1": 19380
+  },
+  {
+   "id": "e14",
+   "scene": "body4",
+   "text": "If it swallowed something too big, it could injure its own brain.",
+   "start": 646.684,
+   "end": 650.296,
+   "f0": 19401,
+   "f1": 19509
+  },
+  {
+   "id": "e15",
+   "scene": "body5",
+   "text": "The rest of the body is just as alien.",
+   "start": 651.116,
+   "end": 653.514,
+   "f0": 19533,
+   "f1": 19605
+  },
+  {
+   "id": "e16",
+   "scene": "body5",
+   "text": "A giant squid has three hearts. Two pump blood through the gills, and one pumps it through the body.",
+   "start": 654.134,
+   "end": 660.141,
+   "f0": 19624,
+   "f1": 19804
+  },
+  {
+   "id": "e17",
+   "scene": "body5",
+   "text": "Its blood is blue, because it carries oxygen with copper instead of iron.",
+   "start": 660.811,
+   "end": 665.244,
+   "f0": 19824,
+   "f1": 19957
+  },
+  {
+   "id": "e18",
+   "scene": "body5",
+   "text": "And its body is filled with a salty liquid rich in ammonium, which is lighter than seawater.",
+   "start": 665.914,
+   "end": 670.941,
+   "f0": 19977,
+   "f1": 20128
+  },
+  {
+   "id": "e19",
+   "scene": "body5",
+   "text": "That helps it float in the water without effort, like a living balloon. It also means the giant squid tastes bitter. Not exactly a seafood dinner.",
+   "start": 671.561,
+   "end": 680.595,
+   "f0": 20147,
+   "f1": 20418
+  },
+  {
+   "id": "e20",
+   "scene": "body5",
+   "text": "For a whale, though, it's a meal worth diving a kilometer for.",
+   "start": 681.265,
+   "end": 685.157,
+   "f0": 20438,
+   "f1": 20555
+  },
+  {
+   "id": "f01",
+   "scene": "whale1",
+   "text": "Meet the sperm whale. The largest predator with teeth on Earth.",
+   "start": 689.777,
+   "end": 694.358,
+   "f0": 20693,
+   "f1": 20831
+  },
+  {
+   "id": "f02",
+   "scene": "whale1",
+   "text": "A big male can be about sixteen meters long, and weigh more than forty tons.",
+   "start": 695.028,
+   "end": 699.807,
+   "f0": 20851,
+   "f1": 20994
+  },
+  {
+   "id": "f03",
+   "scene": "whale1",
+   "text": "It has the largest brain of any animal that has ever lived.",
+   "start": 700.427,
+   "end": 704.013,
+   "f0": 21013,
+   "f1": 21120
+  },
+  {
+   "id": "f04",
+   "scene": "whale1",
+   "text": "And it's one of the deepest divers among mammals. Most of its dives reach a few hundred meters to about a kilometer, but some go deeper than two thousand meters.",
+   "start": 704.683,
+   "end": 714.389,
+   "f0": 21140,
+   "f1": 21432
+  },
+  {
+   "id": "f05",
+   "scene": "whale1",
+   "text": "It can hold its breath for about an hour, sometimes longer.",
+   "start": 715.059,
+   "end": 718.32,
+   "f0": 21452,
+   "f1": 21550
+  },
+  {
+   "id": "f06",
+   "scene": "whale2",
+   "text": "Down in the dark, the sperm whale doesn't need light. It hunts with sound.",
+   "start": 719.14,
+   "end": 723.96,
+   "f0": 21574,
+   "f1": 21719
+  },
+  {
+   "id": "f07",
+   "scene": "whale2",
+   "text": "It fires powerful clicks from its huge head, and listens for the echoes. Its clicks are among the loudest sounds made by any animal.",
+   "start": 724.63,
+   "end": 732.848,
+   "f0": 21739,
+   "f1": 21985
+  },
+  {
+   "id": "f08",
+   "scene": "whale2",
+   "text": "Every echo paints a picture of what's ahead. A rock. A fish. A squid.",
+   "start": 733.518,
+   "end": 738.977,
+   "f0": 22006,
+   "f1": 22169
+  },
+  {
+   "id": "f09",
+   "scene": "whale3",
+   "text": "And sperm whales eat a lot of squid.",
+   "start": 739.797,
+   "end": 742.842,
+   "f0": 22194,
+   "f1": 22285
+  },
+  {
+   "id": "f10",
+   "scene": "whale3",
+   "text": "Scientists know this because squid beaks are too hard to digest. They pile up inside the whale's stomach.",
+   "start": 743.462,
+   "end": 749.608,
+   "f0": 22304,
+   "f1": 22488
+  },
+  {
+   "id": "f11",
+   "scene": "whale3",
+   "text": "Whalers in the past found thousands of beaks inside a single whale.",
+   "start": 750.278,
+   "end": 754.188,
+   "f0": 22508,
+   "f1": 22626
+  },
+  {
+   "id": "f12",
+   "scene": "whale3",
+   "text": "Most of them came from smaller squid. But some of them came from giants.",
+   "start": 754.858,
+   "end": 759.61,
+   "f0": 22646,
+   "f1": 22788
+  },
+  {
+   "id": "f13",
+   "scene": "whale3",
+   "text": "Those beaks are one of the main reasons we know how many giant squid exist, and how big they get. Sperm whales have caught far more of them than scientists ever have.",
+   "start": 760.28,
+   "end": 769.869,
+   "f0": 22808,
+   "f1": 23096
+  },
+  {
+   "id": "f14",
+   "scene": "whale4",
+   "text": "So what does a battle look like?",
+   "start": 770.689,
+   "end": 772.732,
+   "f0": 23121,
+   "f1": 23182
+  },
+  {
+   "id": "f15",
+   "scene": "whale4",
+   "text": "The honest answer is that nobody knows. No one has ever filmed a sperm whale hunting a giant squid.",
+   "start": 773.402,
+   "end": 779.661,
+   "f0": 23202,
+   "f1": 23390
+  },
+  {
+   "id": "f16",
+   "scene": "whale4",
+   "text": "What we have are clues. The sucker scars on whale skin. The beaks in whale stomachs. And sometimes, the remains of a squid that didn't escape.",
+   "start": 780.331,
+   "end": 789.691,
+   "f0": 23410,
+   "f1": 23691
+  },
+  {
+   "id": "f17",
+   "scene": "whale5",
+   "text": "We can imagine it, carefully.",
+   "start": 790.511,
+   "end": 792.829,
+   "f0": 23715,
+   "f1": 23785
+  },
+  {
+   "id": "f18",
+   "scene": "whale5",
+   "text": "A whale clicks through the dark. Far ahead, the plankton around its body begins to glow.",
+   "start": 793.449,
+   "end": 799.219,
+   "f0": 23803,
+   "f1": 23977
+  },
+  {
+   "id": "f19",
+   "scene": "whale5",
+   "text": "The squid sees it. It turns, fills its body with water, and blasts away with jet propulsion.",
+   "start": 799.889,
+   "end": 806.128,
+   "f0": 23997,
+   "f1": 24184
+  },
+  {
+   "id": "f20",
+   "scene": "whale5",
+   "text": "If the whale gets close, the squid fights back with its arms and suckers, leaving those rings on the whale's skin.",
+   "start": 806.798,
+   "end": 813.036,
+   "f0": 24204,
+   "f1": 24391
+  },
+  {
+   "id": "f21",
+   "scene": "whale5",
+   "text": "It's not really a fair fight. The whale is more than a hundred times heavier. In most encounters, the whale probably wins.",
+   "start": 813.706,
+   "end": 821.372,
+   "f0": 24411,
+   "f1": 24641
+  },
+  {
+   "id": "f22",
+   "scene": "whale5",
+   "text": "The squid's best weapon isn't its arms. It's seeing the whale first, and getting away.",
+   "start": 822.042,
+   "end": 827.202,
+   "f0": 24661,
+   "f1": 24816
+  },
+  {
+   "id": "g01",
+   "scene": "rare1",
+   "text": "For thousands of years, people only knew giant squid from bodies.",
+   "start": 831.822,
+   "end": 835.818,
+   "f0": 24955,
+   "f1": 25075
+  },
+  {
+   "id": "g02",
+   "scene": "rare1",
+   "text": "Dead or dying squid floated to the surface. Some washed onto beaches. Others were tangled in fishing nets.",
+   "start": 836.488,
+   "end": 843.436,
+   "f0": 25095,
+   "f1": 25303
+  },
+  {
+   "id": "g03",
+   "scene": "rare1",
+   "text": "In the seventeen fifties, a Norwegian bishop wrote about a sea monster called the kraken, so big it could be mistaken for an island.",
+   "start": 844.106,
+   "end": 851.813,
+   "f0": 25323,
+   "f1": 25554
+  },
+  {
+   "id": "g04",
+   "scene": "rare1",
+   "text": "Scientists only gave the giant squid its scientific name in eighteen fifty-seven. And it was based on a beak that had washed up on a Danish beach.",
+   "start": 852.483,
+   "end": 860.557,
+   "f0": 25574,
+   "f1": 25817
+  },
+  {
+   "id": "g05",
+   "scene": "rare2",
+   "text": "So why is a twelve-meter animal so hard to find?",
+   "start": 861.377,
+   "end": 864.802,
+   "f0": 25841,
+   "f1": 25944
+  },
+  {
+   "id": "g06",
+   "scene": "rare2",
+   "text": "First, its home is huge. Most of the ocean's volume lies deeper than two hundred meters. It is the largest living space on the planet, and we've explored only a tiny part of it.",
+   "start": 865.472,
+   "end": 877.509,
+   "f0": 25964,
+   "f1": 26325
+  },
+  {
+   "id": "g07",
+   "scene": "rare2",
+   "text": "Second, it is dark. A camera light reaches only a few meters into that blackness.",
+   "start": 878.179,
+   "end": 883.846,
+   "f0": 26345,
+   "f1": 26515
+  },
+  {
+   "id": "g08",
+   "scene": "rare2",
+   "text": "And third, our machines are loud and bright. Submarines hum and glow. To an animal with the biggest eyes on Earth, a submarine must look like a flashing alarm.",
+   "start": 884.516,
+   "end": 895.244,
+   "f0": 26535,
+   "f1": 26857
+  },
+  {
+   "id": "g09",
+   "scene": "rare3",
+   "text": "That's why the breakthroughs came only recently.",
+   "start": 896.064,
+   "end": 898.535,
+   "f0": 26882,
+   "f1": 26956
+  },
+  {
+   "id": "g10",
+   "scene": "rare3",
+   "text": "In two thousand four, the first photographs of a giant squid alive in its home.",
+   "start": 899.155,
+   "end": 903.786,
+   "f0": 26975,
+   "f1": 27114
+  },
+  {
+   "id": "g11",
+   "scene": "rare3",
+   "text": "In two thousand six, the same Japanese team filmed a live one near the surface, after it was caught on a line.",
+   "start": 904.406,
+   "end": 910.522,
+   "f0": 27132,
+   "f1": 27316
+  },
+  {
+   "id": "g12",
+   "scene": "rare3",
+   "text": "In twenty twelve, the first video of a giant squid in its natural habitat, filmed from a submarine at more than six hundred meters, off Japan.",
+   "start": 911.142,
+   "end": 919.561,
+   "f0": 27334,
+   "f1": 27587
+  },
+  {
+   "id": "g13",
+   "scene": "rare3",
+   "text": "And in twenty nineteen, the first video in American waters, in the Gulf of Mexico.",
+   "start": 920.231,
+   "end": 925.128,
+   "f0": 27607,
+   "f1": 27754
+  },
+  {
+   "id": "g14",
+   "scene": "rare3",
+   "text": "The trick that worked was simple. Be quiet. Be dark. And let the squid come to you.",
+   "start": 925.798,
+   "end": 931.822,
+   "f0": 27774,
+   "f1": 27955
+  },
+  {
+   "id": "h01",
+   "scene": "meet1",
+   "text": "So, let's answer the big question. What would really happen if you met a giant squid?",
+   "start": 936.442,
+   "end": 942.252,
+   "f0": 28093,
+   "f1": 28268
+  },
+  {
+   "id": "h02",
+   "scene": "meet1",
+   "text": "First, the good news. You almost certainly won't.",
+   "start": 942.972,
+   "end": 946.551,
+   "f0": 28289,
+   "f1": 28397
+  },
+  {
+   "id": "h03",
+   "scene": "meet1",
+   "text": "Most recreational scuba divers stay above forty meters.",
+   "start": 947.221,
+   "end": 950.661,
+   "f0": 28417,
+   "f1": 28520
+  },
+  {
+   "id": "h04",
+   "scene": "meet1",
+   "text": "The deepest scuba dive ever recorded reached about three hundred and thirty meters, and it took the diver hours to come back up safely.",
+   "start": 951.281,
+   "end": 958.587,
+   "f0": 28538,
+   "f1": 28758
+  },
+  {
+   "id": "h05",
+   "scene": "meet1",
+   "text": "The giant squid usually lives deeper than that. The deep ocean would be deadly for you long before any squid became a problem.",
+   "start": 959.257,
+   "end": 966.564,
+   "f0": 28778,
+   "f1": 28997
+  },
+  {
+   "id": "h06",
+   "scene": "meet2",
+   "text": "But sometimes, the squid comes up.",
+   "start": 967.384,
+   "end": 969.9,
+   "f0": 29022,
+   "f1": 29097
+  },
+  {
+   "id": "h07",
+   "scene": "meet2",
+   "text": "On Christmas Eve, twenty fifteen, a giant squid almost four meters long swam into a harbor in Toyama Bay, Japan.",
+   "start": 970.57,
+   "end": 977.912,
+   "f0": 29117,
+   "f1": 29337
+  },
+  {
+   "id": "h08",
+   "scene": "meet2",
+   "text": "It was probably sick or weak, far from its normal depth.",
+   "start": 978.582,
+   "end": 982.126,
+   "f0": 29357,
+   "f1": 29464
+  },
+  {
+   "id": "h09",
+   "scene": "meet2",
+   "text": "A local diver jumped in, swam right next to it, and filmed it up close.",
+   "start": 982.746,
+   "end": 987.228,
+   "f0": 29482,
+   "f1": 29617
+  },
+  {
+   "id": "h10",
+   "scene": "meet2",
+   "text": "It looked lively. It squirted ink, and the diver said it even tried to wrap its arms around him.",
+   "start": 987.848,
+   "end": 993.329,
+   "f0": 29635,
+   "f1": 29800
+  },
+  {
+   "id": "h11",
+   "scene": "meet2",
+   "text": "Nobody was hurt. After a few hours, he guided it out of the harbor, and it swam back toward the deep.",
+   "start": 993.999,
+   "end": 999.821,
+   "f0": 29820,
+   "f1": 29995
+  },
+  {
+   "id": "h12",
+   "scene": "meet3",
+   "text": "There are older stories too. In eighteen seventy-three, fishermen off Newfoundland said a giant squid grabbed their small boat.",
+   "start": 1000.641,
+   "end": 1008.281,
+   "f0": 30019,
+   "f1": 30248
+  },
+  {
+   "id": "h13",
+   "scene": "meet3",
+   "text": "According to their story, a twelve-year-old boy on board hacked off a tentacle, and the squid let go. That tentacle, almost six meters long, ended up with a local naturalist, and helped convince scientists the giant squid was real.",
+   "start": 1008.951,
+   "end": 1022.773,
+   "f0": 30269,
+   "f1": 30683
+  },
+  {
+   "id": "h14",
+   "scene": "meet3",
+   "text": "Stories like that are hard to check. But across all of history, there's no confirmed case of a giant squid killing a person.",
+   "start": 1023.443,
+   "end": 1030.79,
+   "f0": 30703,
+   "f1": 30924
+  },
+  {
+   "id": "h15",
+   "scene": "meet4",
+   "text": "So what would realistically happen?",
+   "start": 1031.61,
+   "end": 1034.214,
+   "f0": 30948,
+   "f1": 31026
+  },
+  {
+   "id": "h16",
+   "scene": "meet4",
+   "text": "The most likely answer is that the squid would see you long before you saw it, and leave.",
+   "start": 1034.834,
+   "end": 1040.271,
+   "f0": 31045,
+   "f1": 31208
+  },
+  {
+   "id": "h17",
+   "scene": "meet4",
+   "text": "Remember, its giant eyes and its whole life are built around one fear: a huge animal coming out of the dark. You would look exactly like that.",
+   "start": 1040.941,
+   "end": 1050.626,
+   "f0": 31228,
+   "f1": 31519
+  },
+  {
+   "id": "h18",
+   "scene": "meet4",
+   "text": "If it did grab you, those toothed suckers could leave painful scratches, and that beak could cut. A smaller relative, the Humboldt squid, has been known to bite divers who got too close.",
+   "start": 1051.296,
+   "end": 1062.507,
+   "f0": 31539,
+   "f1": 31875
+  },
+  {
+   "id": "h19",
+   "scene": "meet4",
+   "text": "But a giant squid has no reason to hunt something as big as a human.",
+   "start": 1063.177,
+   "end": 1067.003,
+   "f0": 31895,
+   "f1": 32010
+  },
+  {
+   "id": "h20",
+   "scene": "meet4",
+   "text": "The real danger runs the other way. Squid die in nets, get struck by ships, and struggle in warming seas. We are a far bigger threat to them than they will ever be to us.",
+   "start": 1067.673,
+   "end": 1078.923,
+   "f0": 32030,
+   "f1": 32368
+  },
+  {
+   "id": "i01",
+   "scene": "col1",
+   "text": "But the giant squid isn't the only titan in the deep. It has a rival.",
+   "start": 1083.543,
+   "end": 1088.141,
+   "f0": 32506,
+   "f1": 32644
+  },
+  {
+   "id": "i02",
+   "scene": "col1",
+   "text": "The colossal squid lives in the freezing Southern Ocean, around Antarctica.",
+   "start": 1088.811,
+   "end": 1093.177,
+   "f0": 32664,
+   "f1": 32795
+  },
+  {
+   "id": "i03",
+   "scene": "col1",
+   "text": "In two thousand seven, fishermen near Antarctica pulled one up while it was attacking a fish on their line. It weighed four hundred and ninety-five kilograms.",
+   "start": 1093.847,
+   "end": 1102.91,
+   "f0": 32815,
+   "f1": 33087
+  },
+  {
+   "id": "i04",
+   "scene": "col1",
+   "text": "It's now on display in a museum in New Zealand. And it is the heaviest invertebrate ever recorded.",
+   "start": 1103.58,
+   "end": 1109.545,
+   "f0": 33107,
+   "f1": 33286
+  },
+  {
+   "id": "i05",
+   "scene": "col2",
+   "text": "So which one is bigger? It depends on what you measure.",
+   "start": 1110.365,
+   "end": 1113.844,
+   "f0": 33311,
+   "f1": 33415
+  },
+  {
+   "id": "i06",
+   "scene": "col2",
+   "text": "The giant squid is longer, thanks to its very long tentacles.",
+   "start": 1114.514,
+   "end": 1118.281,
+   "f0": 33435,
+   "f1": 33548
+  },
+  {
+   "id": "i07",
+   "scene": "col2",
+   "text": "The colossal squid is heavier, with a thicker, wider body. Pound for pound, it's the heavyweight champion.",
+   "start": 1118.901,
+   "end": 1125.354,
+   "f0": 33567,
+   "f1": 33761
+  },
+  {
+   "id": "i08",
+   "scene": "col2",
+   "text": "And its eyes are just as huge, possibly the largest ever measured, at up to about thirty centimeters.",
+   "start": 1126.024,
+   "end": 1132.443,
+   "f0": 33781,
+   "f1": 33973
+  },
+  {
+   "id": "i09",
+   "scene": "col3",
+   "text": "The colossal squid also carries a weapon the giant squid doesn't have. Hooks.",
+   "start": 1133.263,
+   "end": 1138.362,
+   "f0": 33998,
+   "f1": 34151
+  },
+  {
+   "id": "i10",
+   "scene": "col3",
+   "text": "Some of the hooks on its arms can even swivel. Once they sink in, prey has almost no chance of slipping away.",
+   "start": 1139.032,
+   "end": 1145.987,
+   "f0": 34171,
+   "f1": 34380
+  },
+  {
+   "id": "i11",
+   "scene": "col3",
+   "text": "And while the giant squid lives all around the world, the colossal squid is found only in the cold waters around Antarctica.",
+   "start": 1146.657,
+   "end": 1153.59,
+   "f0": 34400,
+   "f1": 34608
+  },
+  {
+   "id": "i12",
+   "scene": "col4",
+   "text": "For a long time, no one had ever seen a colossal squid alive in the deep.",
+   "start": 1154.41,
+   "end": 1158.774,
+   "f0": 34632,
+   "f1": 34763
+  },
+  {
+   "id": "i13",
+   "scene": "col4",
+   "text": "Then, in March twenty twenty-five, a research vessel near the South Sandwich Islands filmed one for the first time, at about six hundred meters.",
+   "start": 1159.394,
+   "end": 1167.877,
+   "f0": 34782,
+   "f1": 35036
+  },
+  {
+   "id": "i14",
+   "scene": "col4",
+   "text": "It was a baby, only about thirty centimeters long. Almost see-through, like a glass sculpture.",
+   "start": 1168.547,
+   "end": 1174.508,
+   "f0": 35056,
+   "f1": 35235
+  },
+  {
+   "id": "i15",
+   "scene": "col4",
+   "text": "An adult colossal squid has still never been filmed alive in its home.",
+   "start": 1175.178,
+   "end": 1179.18,
+   "f0": 35255,
+   "f1": 35375
+  },
+  {
+   "id": "j01",
+   "scene": "myst1",
+   "text": "After all this, you might think we understand the giant squid. We don't.",
+   "start": 1183.8,
+   "end": 1188.7,
+   "f0": 35514,
+   "f1": 35661
+  },
+  {
+   "id": "j02",
+   "scene": "myst1",
+   "text": "We don't know how long they live. Studies of tiny stones in their heads suggest they grow very fast, and may live only a few years. But nobody is certain.",
+   "start": 1189.37,
+   "end": 1198.999,
+   "f0": 35681,
+   "f1": 35970
+  },
+  {
+   "id": "j03",
+   "scene": "myst1",
+   "text": "We don't know how many there are. There's no count, not even a rough one.",
+   "start": 1199.669,
+   "end": 1203.853,
+   "f0": 35990,
+   "f1": 36116
+  },
+  {
+   "id": "j04",
+   "scene": "myst1",
+   "text": "We've almost never seen how they mate, or where their babies grow up. Young giant squid are almost never found.",
+   "start": 1204.523,
+   "end": 1211.188,
+   "f0": 36136,
+   "f1": 36336
+  },
+  {
+   "id": "j05",
+   "scene": "myst1",
+   "text": "We don't know exactly how big they can really get.",
+   "start": 1211.858,
+   "end": 1214.826,
+   "f0": 36356,
+   "f1": 36445
+  },
+  {
+   "id": "j06",
+   "scene": "myst1",
+   "text": "And we've never seen the battle with a sperm whale. Not once.",
+   "start": 1215.496,
+   "end": 1219.374,
+   "f0": 36465,
+   "f1": 36581
+  },
+  {
+   "id": "j07",
+   "scene": "myst2",
+   "text": "Think about that.",
+   "start": 1220.194,
+   "end": 1221.089,
+   "f0": 36606,
+   "f1": 36633
+  },
+  {
+   "id": "j08",
+   "scene": "myst2",
+   "text": "An animal longer than a bus, with the largest eyes on Earth, living in every ocean on the planet.",
+   "start": 1221.809,
+   "end": 1228.315,
+   "f0": 36654,
+   "f1": 36849
+  },
+  {
+   "id": "j09",
+   "scene": "myst2",
+   "text": "And we have only a handful of videos of it alive.",
+   "start": 1228.985,
+   "end": 1231.926,
+   "f0": 36870,
+   "f1": 36958
+  },
+  {
+   "id": "j10",
+   "scene": "myst3",
+   "text": "So let's go back to where we started. You, sinking into the dark. The cold. The pressure. That huge eye.",
+   "start": 1232.746,
+   "end": 1241.843,
+   "f0": 36982,
+   "f1": 37255
+  },
+  {
+   "id": "j11",
+   "scene": "myst3",
+   "text": "Now you know what's really looking at you.",
+   "start": 1242.563,
+   "end": 1245.02,
+   "f0": 37277,
+   "f1": 37351
+  },
+  {
+   "id": "j12",
+   "scene": "myst3",
+   "text": "Not a monster. An animal that has spent millions of years learning to fear one thing: a giant shape coming out of the dark.",
+   "start": 1245.69,
+   "end": 1253.787,
+   "f0": 37371,
+   "f1": 37614
+  },
+  {
+   "id": "j13",
+   "scene": "myst3",
+   "text": "It saw you long before you saw it.",
+   "start": 1254.507,
+   "end": 1257.094,
+   "f0": 37635,
+   "f1": 37713
+  },
+  {
+   "id": "j14",
+   "scene": "myst3",
+   "text": "And it was probably more afraid of you than you were of it.",
+   "start": 1257.914,
+   "end": 1260.995,
+   "f0": 37737,
+   "f1": 37830
+  },
+  {
+   "id": "j15",
+   "scene": "outro",
+   "text": "If the deep ocean still gives you chills, subscribe. There is so much more down there we haven't found yet.",
+   "start": 1262.415,
+   "end": 1268.65,
+   "f0": 37872,
+   "f1": 38060
+  }
+ ]
+}

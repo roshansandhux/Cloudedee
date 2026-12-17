@@ -59,7 +59,8 @@ import { Fin27VideoB, B_DUR as F27B_DUR } from "./videos/fin27-free/VideoB";
 import { DocTest } from "./videos/doc01-money/Test";
 import { Doc01Sample, DOC01_DUR } from "./videos/doc01-money/Sample";
 import { Doc01Full, DOC01_FULL_DUR } from "./videos/doc01-money/full/Full";
-import { Doc02KitTest, Doc02EyeTest } from "./videos/doc02-squid/KitTest";
+import { Doc02Full, DOC02_FULL_DUR } from "./videos/doc02-squid/Full";
+import { Doc02Thumb1, Doc02Thumb2, Doc02Thumb3 } from "./videos/doc02-squid/Thumbs";
 import { Doc01Short1, DOC01_SHORT1_DUR } from "./videos/doc01-money/short1/Short1";
 import { Doc01Short2, DOC01_SHORT2_DUR } from "./videos/doc01-money/short1/Short2";
 import { Doc01Short3, DOC01_SHORT3_DUR } from "./videos/doc01-money/short1/Short3";
@@ -190,8 +191,10 @@ export const Root: React.FC = () => <>
       <Composition id="Doc01Short3" component={Doc01Short3} durationInFrames={DOC01_SHORT3_DUR} fps={30} width={1080} height={1920} />
       <Composition id="Doc01Short2" component={Doc01Short2} durationInFrames={DOC01_SHORT2_DUR} fps={30} width={1080} height={1920} />
       <Composition id="Doc01Short1" component={Doc01Short1} durationInFrames={DOC01_SHORT1_DUR} fps={30} width={1080} height={1920} />
-      <Composition id="Doc02KitTest" component={Doc02KitTest} durationInFrames={300} fps={30} width={1920} height={1080} />
-      <Composition id="Doc02EyeTest" component={Doc02EyeTest} durationInFrames={300} fps={30} width={1920} height={1080} />
+      <Composition id="Doc02Thumb1" component={Doc02Thumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc02Thumb2" component={Doc02Thumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc02Thumb3" component={Doc02Thumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc02Full" component={Doc02Full} durationInFrames={DOC02_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
       <Composition id="Doc01Full" component={Doc01Full} durationInFrames={DOC01_FULL_DUR} fps={30} width={1920} height={1080} />
       <Composition id="DocTest" component={DocTest} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="PosterCompare" component={PosterCompare} durationInFrames={1} fps={30} width={1920} height={1080} />
