@@ -1,0 +1,1799 @@
+{
+ "total": 1304.012,
+ "frames": 39120,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Message",
+   "f0": 1938,
+   "f1": 2040
+  },
+  {
+   "n": 2,
+   "title": "The Record Keepers",
+   "f0": 5690,
+   "f1": 5792
+  },
+  {
+   "n": 3,
+   "title": "Crossing the Ocean",
+   "f0": 10960,
+   "f1": 11062
+  },
+  {
+   "n": 4,
+   "title": "The Messenger",
+   "f0": 14799,
+   "f1": 14901
+  },
+  {
+   "n": 5,
+   "title": "The Exchange",
+   "f0": 19010,
+   "f1": 19112
+  },
+  {
+   "n": 6,
+   "title": "The Cost of Going Home",
+   "f0": 22934,
+   "f1": 23036
+  },
+  {
+   "n": 7,
+   "title": "When the Pipes Break",
+   "f0": 27197,
+   "f1": 27299
+  },
+  {
+   "n": 8,
+   "title": "The New Roads",
+   "f0": 31827,
+   "f1": 31929
+  },
+  {
+   "n": 9,
+   "title": "The Answer",
+   "f0": 36714,
+   "f1": 36816
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "cold",
+   "text": "You tap your card for a five-dollar coffee.",
+   "start": 1.0,
+   "end": 3.297,
+   "f0": 30,
+   "f1": 99
+  },
+  {
+   "id": "l02",
+   "scene": "cold",
+   "text": "Two seconds later. Approved.",
+   "start": 3.884,
+   "end": 6.514,
+   "f0": 117,
+   "f1": 195
+  },
+  {
+   "id": "l03",
+   "scene": "cold",
+   "text": "In those two seconds, a message raced from the caf\u00e9 to a card network, to your bank, and back.",
+   "start": 7.292,
+   "end": 13.172,
+   "f0": 219,
+   "f1": 395
+  },
+  {
+   "id": "l04",
+   "scene": "cold",
+   "text": "But here's the strange part. Your five dollars didn't move.",
+   "start": 13.573,
+   "end": 17.959,
+   "f0": 407,
+   "f1": 539
+  },
+  {
+   "id": "l05",
+   "scene": "cold",
+   "text": "What travelled was a question: can this person pay? Your bank said yes. That's authorization.",
+   "start": 18.46,
+   "end": 25.332,
+   "f0": 554,
+   "f1": 760
+  },
+  {
+   "id": "l06",
+   "scene": "cold",
+   "text": "The money moves later, when banks add up thousands of payments and settle the difference.",
+   "start": 26.188,
+   "end": 31.068,
+   "f0": 786,
+   "f1": 932
+  },
+  {
+   "id": "l07",
+   "scene": "cold",
+   "text": "Now multiply that coffee. In one year, Visa alone processed two hundred fifty-seven billion transactions.",
+   "start": 31.481,
+   "end": 39.137,
+   "f0": 944,
+   "f1": 1174
+  },
+  {
+   "id": "l08",
+   "scene": "cold",
+   "text": "Every day, over nine trillion dollars changes hands in currency markets.",
+   "start": 39.423,
+   "end": 44.252,
+   "f0": 1183,
+   "f1": 1328
+  },
+  {
+   "id": "l09",
+   "scene": "cold",
+   "text": "And almost none of it is cash. In America, notes and coins are about one dollar in nine.",
+   "start": 44.548,
+   "end": 50.253,
+   "f0": 1336,
+   "f1": 1508
+  },
+  {
+   "id": "l10",
+   "scene": "cold",
+   "text": "The rest is numbers in databases.",
+   "start": 51.433,
+   "end": 53.474,
+   "f0": 1543,
+   "f1": 1604
+  },
+  {
+   "id": "l11",
+   "scene": "cold",
+   "text": "So if money is just a record... who keeps the records? And what happens when it crosses an ocean?",
+   "start": 54.321,
+   "end": 60.523,
+   "f0": 1630,
+   "f1": 1816
+  },
+  {
+   "id": "a01",
+   "scene": "players",
+   "text": "To understand how money travels, we have to start with the simplest trip of all. The one your coffee just took.",
+   "start": 68.0,
+   "end": 74.51,
+   "f0": 2040,
+   "f1": 2235
+  },
+  {
+   "id": "a02",
+   "scene": "players",
+   "text": "Four players were involved, and you only saw one of them.",
+   "start": 75.16,
+   "end": 78.395,
+   "f0": 2255,
+   "f1": 2352
+  },
+  {
+   "id": "a03",
+   "scene": "players",
+   "text": "There's you, the cardholder. There's the caf\u00e9, the merchant.",
+   "start": 78.995,
+   "end": 82.967,
+   "f0": 2370,
+   "f1": 2489
+  },
+  {
+   "id": "a04",
+   "scene": "players",
+   "text": "There's your bank, which gave you the card. And there's the caf\u00e9's bank, which handles card payments for the caf\u00e9.",
+   "start": 83.517,
+   "end": 89.895,
+   "f0": 2506,
+   "f1": 2697
+  },
+  {
+   "id": "a05",
+   "scene": "players",
+   "text": "And sitting in the middle is the card network. Visa, Mastercard, and a few others.",
+   "start": 90.495,
+   "end": 95.343,
+   "f0": 2715,
+   "f1": 2860
+  },
+  {
+   "id": "a06",
+   "scene": "players",
+   "text": "The network doesn't lend you money, and it doesn't hold your savings. It's a switchboard.",
+   "start": 95.943,
+   "end": 101.121,
+   "f0": 2878,
+   "f1": 3034
+  },
+  {
+   "id": "a07",
+   "scene": "players",
+   "text": "Its job is to carry the question from the caf\u00e9's bank to your bank, and carry the answer back.",
+   "start": 101.671,
+   "end": 107.428,
+   "f0": 3050,
+   "f1": 3223
+  },
+  {
+   "id": "a08",
+   "scene": "fresno",
+   "text": "That switchboard was born out of a very risky experiment.",
+   "start": 108.378,
+   "end": 111.788,
+   "f0": 3251,
+   "f1": 3354
+  },
+  {
+   "id": "a09",
+   "scene": "fresno",
+   "text": "In September 1958, Bank of America mailed sixty thousand credit cards to people in Fresno, California.",
+   "start": 112.388,
+   "end": 120.73,
+   "f0": 3372,
+   "f1": 3622
+  },
+  {
+   "id": "a10",
+   "scene": "fresno",
+   "text": "Nobody had asked for them. There were no applications.",
+   "start": 121.28,
+   "end": 125.173,
+   "f0": 3638,
+   "f1": 3755
+  },
+  {
+   "id": "a11",
+   "scene": "fresno",
+   "text": "About three hundred local shops had agreed to accept the new card, called BankAmericard.",
+   "start": 125.723,
+   "end": 131.477,
+   "f0": 3772,
+   "f1": 3944
+  },
+  {
+   "id": "a12",
+   "scene": "fresno",
+   "text": "The Fresno Drop, as it became known, was a mess. Fraud and unpaid bills cost the bank millions.",
+   "start": 132.077,
+   "end": 137.858,
+   "f0": 3962,
+   "f1": 4136
+  },
+  {
+   "id": "a13",
+   "scene": "fresno",
+   "text": "But the idea survived. And in 1976, BankAmericard got a new name that worked in every language. Visa.",
+   "start": 138.458,
+   "end": 147.62,
+   "f0": 4154,
+   "f1": 4429
+  },
+  {
+   "id": "a14",
+   "scene": "fees",
+   "text": "Today, that switchboard handles your coffee in about two seconds. But it isn't free.",
+   "start": 148.57,
+   "end": 153.781,
+   "f0": 4457,
+   "f1": 4613
+  },
+  {
+   "id": "a15",
+   "scene": "fees",
+   "text": "The caf\u00e9 pays a fee on every card payment, usually a few percent.",
+   "start": 154.331,
+   "end": 158.894,
+   "f0": 4630,
+   "f1": 4767
+  },
+  {
+   "id": "a16",
+   "scene": "fees",
+   "text": "Most of it goes to your bank. A slice goes to the network. Some goes to the caf\u00e9's bank.",
+   "start": 159.444,
+   "end": 164.758,
+   "f0": 4783,
+   "f1": 4943
+  },
+  {
+   "id": "a16b",
+   "scene": "fees",
+   "text": "The exact split depends on the card, the country and the shop. But every tap pays a toll for the road it travels on.",
+   "start": 165.308,
+   "end": 172.284,
+   "f0": 4959,
+   "f1": 5169
+  },
+  {
+   "id": "a17",
+   "scene": "fees",
+   "text": "That's one reason your coffee costs what it costs.",
+   "start": 172.834,
+   "end": 175.412,
+   "f0": 5185,
+   "f1": 5262
+  },
+  {
+   "id": "a18",
+   "scene": "fees",
+   "text": "And remember, at this point, nothing has actually moved. The caf\u00e9 has a promise. Your bank has a note.",
+   "start": 176.062,
+   "end": 183.157,
+   "f0": 5282,
+   "f1": 5495
+  },
+  {
+   "id": "a19",
+   "scene": "fees",
+   "text": "To see where the money really goes, we need to find the people who keep the score.",
+   "start": 183.757,
+   "end": 188.509,
+   "f0": 5513,
+   "f1": 5655
+  },
+  {
+   "id": "b01",
+   "scene": "ledger",
+   "text": "Here's something most people never think about. The money in your bank account isn't really sitting there.",
+   "start": 193.059,
+   "end": 198.727,
+   "f0": 5792,
+   "f1": 5962
+  },
+  {
+   "id": "b02",
+   "scene": "ledger",
+   "text": "Your balance is a record. It's your bank's promise to pay you, written in its database.",
+   "start": 199.327,
+   "end": 204.91,
+   "f0": 5980,
+   "f1": 6147
+  },
+  {
+   "id": "b03",
+   "scene": "ledger",
+   "text": "When you pay someone at another bank, your bank lowers your number, and their bank raises theirs.",
+   "start": 205.51,
+   "end": 210.896,
+   "f0": 6165,
+   "f1": 6327
+  },
+  {
+   "id": "b04",
+   "scene": "ledger",
+   "text": "But that creates a problem. Your bank now owes the other bank five dollars.",
+   "start": 211.496,
+   "end": 216.442,
+   "f0": 6345,
+   "f1": 6493
+  },
+  {
+   "id": "b05",
+   "scene": "ledger",
+   "text": "And banks don't trust each other's promises any more than you would trust a stranger's IOU.",
+   "start": 216.992,
+   "end": 222.701,
+   "f0": 6510,
+   "f1": 6681
+  },
+  {
+   "id": "b06",
+   "scene": "central",
+   "text": "So banks need a referee. Someone whose money everyone accepts.",
+   "start": 223.651,
+   "end": 228.171,
+   "f0": 6710,
+   "f1": 6845
+  },
+  {
+   "id": "b07",
+   "scene": "central",
+   "text": "That referee is the central bank. In the United States, it's the Federal Reserve.",
+   "start": 228.721,
+   "end": 233.417,
+   "f0": 6862,
+   "f1": 7003
+  },
+  {
+   "id": "b08",
+   "scene": "central",
+   "text": "Banks keep their own accounts at the Fed. Think of it as a bank for banks.",
+   "start": 233.967,
+   "end": 237.866,
+   "f0": 7019,
+   "f1": 7136
+  },
+  {
+   "id": "b09",
+   "scene": "central",
+   "text": "When one bank pays another, the Fed simply moves money from one account to the other, on its own books.",
+   "start": 238.416,
+   "end": 244.63,
+   "f0": 7152,
+   "f1": 7339
+  },
+  {
+   "id": "b10",
+   "scene": "central",
+   "text": "That final step, where the debt between banks is actually paid, is called settlement.",
+   "start": 245.23,
+   "end": 250.133,
+   "f0": 7357,
+   "f1": 7504
+  },
+  {
+   "id": "b10b",
+   "scene": "central",
+   "text": "It's the moment a payment becomes final. No more promises. One account goes down, and another goes up.",
+   "start": 250.733,
+   "end": 257.256,
+   "f0": 7522,
+   "f1": 7718
+  },
+  {
+   "id": "b11",
+   "scene": "fedwire",
+   "text": "The Fed has been doing this for more than a century.",
+   "start": 258.206,
+   "end": 260.989,
+   "f0": 7746,
+   "f1": 7830
+  },
+  {
+   "id": "b12",
+   "scene": "fedwire",
+   "text": "By June 1918, the Federal Reserve was running its own telegraph network. Operators tapped out payments in Morse code.",
+   "start": 261.539,
+   "end": 270.402,
+   "f0": 7846,
+   "f1": 8112
+  },
+  {
+   "id": "b13",
+   "scene": "fedwire",
+   "text": "Dots and dashes, linking the twelve Reserve Banks, the Board in Washington, and the Treasury.",
+   "start": 270.952,
+   "end": 276.277,
+   "f0": 8129,
+   "f1": 8288
+  },
+  {
+   "id": "b14",
+   "scene": "fedwire",
+   "text": "Teletype machines replaced the Morse keys in the 1930s. Then came computers.",
+   "start": 276.877,
+   "end": 283.278,
+   "f0": 8306,
+   "f1": 8498
+  },
+  {
+   "id": "b15",
+   "scene": "fedwire",
+   "text": "Today, that network is called Fedwire.",
+   "start": 283.828,
+   "end": 285.868,
+   "f0": 8515,
+   "f1": 8576
+  },
+  {
+   "id": "b16",
+   "scene": "fedwirenum",
+   "text": "In 2024, Fedwire handled about two hundred ten million transfers.",
+   "start": 286.618,
+   "end": 292.327,
+   "f0": 8599,
+   "f1": 8770
+  },
+  {
+   "id": "b17",
+   "scene": "fedwirenum",
+   "text": "Their total value was one point one three quadrillion dollars.",
+   "start": 292.877,
+   "end": 296.727,
+   "f0": 8786,
+   "f1": 8902
+  },
+  {
+   "id": "b18",
+   "scene": "fedwirenum",
+   "text": "That's about four and a half trillion dollars, on an average business day.",
+   "start": 297.377,
+   "end": 301.55,
+   "f0": 8921,
+   "f1": 9047
+  },
+  {
+   "id": "b19",
+   "scene": "fedwirenum",
+   "text": "The average transfer was more than five million dollars. This is not where your coffee goes.",
+   "start": 302.1,
+   "end": 307.37,
+   "f0": 9063,
+   "f1": 9221
+  },
+  {
+   "id": "b20",
+   "scene": "netting",
+   "text": "Your coffee, your paycheck, your rent. They mostly travel on slower, cheaper roads.",
+   "start": 308.32,
+   "end": 312.883,
+   "f0": 9250,
+   "f1": 9386
+  },
+  {
+   "id": "b21",
+   "scene": "netting",
+   "text": "In America, one of the biggest is the ACH network. In 2025, it carried thirty-five billion payments, worth ninety-three trillion dollars.",
+   "start": 313.433,
+   "end": 325.115,
+   "f0": 9403,
+   "f1": 9753
+  },
+  {
+   "id": "b22",
+   "scene": "netting",
+   "text": "Those payments are bundled up, added together, and settled in batches.",
+   "start": 325.715,
+   "end": 329.781,
+   "f0": 9771,
+   "f1": 9893
+  },
+  {
+   "id": "b23",
+   "scene": "netting",
+   "text": "Remember the caf\u00e9's bank and your bank? Over a day, they might owe each other millions, in both directions.",
+   "start": 330.381,
+   "end": 336.73,
+   "f0": 9911,
+   "f1": 10102
+  },
+  {
+   "id": "b24",
+   "scene": "netting",
+   "text": "Instead of moving every dollar back and forth, they cancel it out, and settle only the difference.",
+   "start": 337.28,
+   "end": 343.458,
+   "f0": 10118,
+   "f1": 10304
+  },
+  {
+   "id": "b25",
+   "scene": "netting",
+   "text": "That's called netting. It's one of the oldest tricks in finance, and it's why your five dollars never needed to move.",
+   "start": 344.058,
+   "end": 351.909,
+   "f0": 10322,
+   "f1": 10557
+  },
+  {
+   "id": "b26",
+   "scene": "netting",
+   "text": "So inside one country, the system works. Everyone uses the same currency, and everyone trusts the same referee.",
+   "start": 352.659,
+   "end": 359.946,
+   "f0": 10580,
+   "f1": 10798
+  },
+  {
+   "id": "b27",
+   "scene": "netting",
+   "text": "Now let's make it harder. Let's cross an ocean.",
+   "start": 360.596,
+   "end": 364.197,
+   "f0": 10818,
+   "f1": 10926
+  },
+  {
+   "id": "c01",
+   "scene": "ana",
+   "text": "Meet Ana. She's a nurse in Houston, and every month she sends two hundred dollars home to her mother in Manila.",
+   "start": 368.747,
+   "end": 376.976,
+   "f0": 11062,
+   "f1": 11309
+  },
+  {
+   "id": "c02",
+   "scene": "ana",
+   "text": "Houston to Manila is about eight and a half thousand miles. Her money has to cross the Pacific, and turn into Philippine pesos.",
+   "start": 377.576,
+   "end": 385.971,
+   "f0": 11327,
+   "f1": 11579
+  },
+  {
+   "id": "c02b",
+   "scene": "ana",
+   "text": "And for a nurse's paycheck, every dollar of that trip matters.",
+   "start": 386.621,
+   "end": 390.269,
+   "f0": 11599,
+   "f1": 11708
+  },
+  {
+   "id": "c03",
+   "scene": "ana",
+   "text": "And here's the problem. There is no central bank for the whole world.",
+   "start": 390.869,
+   "end": 395.379,
+   "f0": 11726,
+   "f1": 11861
+  },
+  {
+   "id": "c04",
+   "scene": "ana",
+   "text": "The Federal Reserve can settle between American banks. It can't settle with a bank in Manila.",
+   "start": 395.979,
+   "end": 401.319,
+   "f0": 11879,
+   "f1": 12040
+  },
+  {
+   "id": "c05",
+   "scene": "ana",
+   "text": "There's no world referee. So banks did what people have always done. They opened accounts with each other.",
+   "start": 401.919,
+   "end": 408.698,
+   "f0": 12058,
+   "f1": 12261
+  },
+  {
+   "id": "c06",
+   "scene": "nostro",
+   "text": "It's called correspondent banking.",
+   "start": 409.648,
+   "end": 411.823,
+   "f0": 12289,
+   "f1": 12355
+  },
+  {
+   "id": "c07",
+   "scene": "nostro",
+   "text": "A bank in Manila opens a dollar account at a big bank in New York. The New York bank might keep a peso account in Manila.",
+   "start": 412.373,
+   "end": 420.207,
+   "f0": 12371,
+   "f1": 12606
+  },
+  {
+   "id": "c08",
+   "scene": "nostro",
+   "text": "Bankers even have names for it. Nostro, Latin for ours. Our money, held at your bank.",
+   "start": 420.807,
+   "end": 426.512,
+   "f0": 12624,
+   "f1": 12795
+  },
+  {
+   "id": "c09",
+   "scene": "nostro",
+   "text": "And vostro. Yours. Your money, held at ours.",
+   "start": 427.062,
+   "end": 431.577,
+   "f0": 12812,
+   "f1": 12947
+  },
+  {
+   "id": "c10",
+   "scene": "nostro",
+   "text": "Now, when Ana's two hundred dollars needs to reach Manila, nothing flies across the ocean.",
+   "start": 432.227,
+   "end": 438.57,
+   "f0": 12967,
+   "f1": 13157
+  },
+  {
+   "id": "c11",
+   "scene": "nostro",
+   "text": "Her bank pays the New York bank. The New York bank lowers one balance, and raises another.",
+   "start": 439.12,
+   "end": 444.401,
+   "f0": 13174,
+   "f1": 13332
+  },
+  {
+   "id": "c12",
+   "scene": "nostro",
+   "text": "And in Manila, her mother's bank credits her account, in pesos.",
+   "start": 444.951,
+   "end": 448.689,
+   "f0": 13349,
+   "f1": 13461
+  },
+  {
+   "id": "c13",
+   "scene": "nostro",
+   "text": "The money never crossed the Pacific. Only the records changed.",
+   "start": 449.289,
+   "end": 453.477,
+   "f0": 13479,
+   "f1": 13604
+  },
+  {
+   "id": "c14",
+   "scene": "chain",
+   "text": "But Ana's local bank may not have a relationship with any bank in Manila at all.",
+   "start": 454.427,
+   "end": 459.586,
+   "f0": 13633,
+   "f1": 13788
+  },
+  {
+   "id": "c15",
+   "scene": "chain",
+   "text": "So her payment hops. From her bank, to a correspondent, to another correspondent, and finally to the bank in Manila.",
+   "start": 460.136,
+   "end": 467.571,
+   "f0": 13804,
+   "f1": 14027
+  },
+  {
+   "id": "c16",
+   "scene": "chain",
+   "text": "Every hop takes time. Every hop checks the payment for fraud and sanctions. And some hops take a fee.",
+   "start": 468.171,
+   "end": 475.011,
+   "f0": 14045,
+   "f1": 14250
+  },
+  {
+   "id": "c17",
+   "scene": "chain",
+   "text": "Somewhere along the way, someone converts the dollars into pesos, and adds a margin to the exchange rate.",
+   "start": 475.611,
+   "end": 482.218,
+   "f0": 14268,
+   "f1": 14467
+  },
+  {
+   "id": "c18",
+   "scene": "chain",
+   "text": "By the time it arrives, two hundred dollars can become quite a bit less.",
+   "start": 482.818,
+   "end": 486.946,
+   "f0": 14485,
+   "f1": 14608
+  },
+  {
+   "id": "c19",
+   "scene": "chain",
+   "text": "So how does every bank in this chain know what to do? They need to talk.",
+   "start": 487.596,
+   "end": 492.166,
+   "f0": 14628,
+   "f1": 14765
+  },
+  {
+   "id": "d01",
+   "scene": "telex",
+   "text": "In the early 1970s, banks sent international payment instructions by telex. A typed message, sent down a telegraph line.",
+   "start": 496.716,
+   "end": 505.876,
+   "f0": 14901,
+   "f1": 15176
+  },
+  {
+   "id": "d02",
+   "scene": "telex",
+   "text": "Each one was written in free text, and every bank had its own style.",
+   "start": 506.476,
+   "end": 510.527,
+   "f0": 15194,
+   "f1": 15316
+  },
+  {
+   "id": "d03",
+   "scene": "telex",
+   "text": "Messages had to be read by people, retyped, and checked with secret test keys. Mistakes were common.",
+   "start": 511.077,
+   "end": 517.937,
+   "f0": 15332,
+   "f1": 15538
+  },
+  {
+   "id": "d04",
+   "scene": "swift",
+   "text": "So in May 1973, two hundred thirty-nine banks from fifteen countries came together in Brussels, and created a shared messaging network.",
+   "start": 518.887,
+   "end": 528.922,
+   "f0": 15567,
+   "f1": 15868
+  },
+  {
+   "id": "d05",
+   "scene": "swift",
+   "text": "They called it the Society for Worldwide Interbank Financial Telecommunication. Swift.",
+   "start": 529.522,
+   "end": 535.54,
+   "f0": 15886,
+   "f1": 16066
+  },
+  {
+   "id": "d06",
+   "scene": "swift",
+   "text": "In 1977, it went live, connecting five hundred eighteen institutions in twenty-two countries.",
+   "start": 536.14,
+   "end": 544.056,
+   "f0": 16084,
+   "f1": 16322
+  },
+  {
+   "id": "d07",
+   "scene": "swift",
+   "text": "Its big idea was the standard message. Every field in a fixed place. Every bank speaking the same language.",
+   "start": 544.656,
+   "end": 550.976,
+   "f0": 16340,
+   "f1": 16529
+  },
+  {
+   "id": "d07b",
+   "scene": "swift",
+   "text": "A payment order became a neat stack of coded fields. Who is paying. Who is being paid. How much. And in which currency.",
+   "start": 551.576,
+   "end": 561.012,
+   "f0": 16547,
+   "f1": 16830
+  },
+  {
+   "id": "d08",
+   "scene": "swifttoday",
+   "text": "Today, Swift connects more than eleven thousand five hundred institutions, in over two hundred countries and territories.",
+   "start": 561.962,
+   "end": 569.539,
+   "f0": 16859,
+   "f1": 17086
+  },
+  {
+   "id": "d09",
+   "scene": "swifttoday",
+   "text": "In 2025, its main messaging service carried an average of almost sixty million messages a day.",
+   "start": 570.139,
+   "end": 577.77,
+   "f0": 17104,
+   "f1": 17333
+  },
+  {
+   "id": "d10",
+   "scene": "swifttoday",
+   "text": "But here's the part that surprises people.",
+   "start": 578.42,
+   "end": 580.639,
+   "f0": 17353,
+   "f1": 17419
+  },
+  {
+   "id": "d11",
+   "scene": "swifttoday",
+   "text": "Swift does not move money. It never holds a single dollar of Ana's payment.",
+   "start": 581.289,
+   "end": 586.161,
+   "f0": 17439,
+   "f1": 17585
+  },
+  {
+   "id": "d12",
+   "scene": "swifttoday",
+   "text": "Swift is the messenger. It carries the instruction. Pay this amount, to this account, at this bank.",
+   "start": 586.761,
+   "end": 593.379,
+   "f0": 17603,
+   "f1": 17801
+  },
+  {
+   "id": "d13",
+   "scene": "swifttoday",
+   "text": "The money moves when banks update the accounts they hold with each other. And the final referee is still a central bank, at home.",
+   "start": 593.979,
+   "end": 601.506,
+   "f0": 17819,
+   "f1": 18045
+  },
+  {
+   "id": "d14",
+   "scene": "speed",
+   "text": "So how fast is it today?",
+   "start": 602.456,
+   "end": 604.07,
+   "f0": 18074,
+   "f1": 18122
+  },
+  {
+   "id": "d15",
+   "scene": "speed",
+   "text": "According to Swift, about ninety percent of cross-border payments on its network reach the destination bank within an hour.",
+   "start": 604.62,
+   "end": 612.08,
+   "f0": 18139,
+   "f1": 18362
+  },
+  {
+   "id": "d16",
+   "scene": "speed",
+   "text": "But only about forty-three percent are credited to the customer's account within an hour.",
+   "start": 612.68,
+   "end": 618.375,
+   "f0": 18380,
+   "f1": 18551
+  },
+  {
+   "id": "d17",
+   "scene": "speed",
+   "text": "The slowest part is often the last few steps, inside the receiving country.",
+   "start": 618.975,
+   "end": 623.887,
+   "f0": 18569,
+   "f1": 18717
+  },
+  {
+   "id": "d18",
+   "scene": "speed",
+   "text": "And remember, the message is just the instruction. Before Ana's mother sees a single peso, someone has to swap currencies.",
+   "start": 624.487,
+   "end": 632.503,
+   "f0": 18735,
+   "f1": 18975
+  },
+  {
+   "id": "e01",
+   "scene": "fx",
+   "text": "Every international payment needs a currency exchange somewhere. Dollars for pesos. Euros for yen. Pounds for rupees.",
+   "start": 637.053,
+   "end": 645.782,
+   "f0": 19112,
+   "f1": 19373
+  },
+  {
+   "id": "e02",
+   "scene": "fx",
+   "text": "That's the foreign exchange market. And it's the biggest market on Earth.",
+   "start": 646.382,
+   "end": 651.089,
+   "f0": 19391,
+   "f1": 19533
+  },
+  {
+   "id": "e03",
+   "scene": "fx",
+   "text": "In April 2025, it traded an average of nine point six trillion dollars, every single day.",
+   "start": 651.639,
+   "end": 659.847,
+   "f0": 19549,
+   "f1": 19795
+  },
+  {
+   "id": "e04",
+   "scene": "fx",
+   "text": "That's according to the Bank for International Settlements, which surveys the market every three years.",
+   "start": 660.447,
+   "end": 666.156,
+   "f0": 19813,
+   "f1": 19985
+  },
+  {
+   "id": "e05",
+   "scene": "fx",
+   "text": "There's no single building where this happens. It's a network of banks and trading desks.",
+   "start": 666.756,
+   "end": 671.582,
+   "f0": 20003,
+   "f1": 20147
+  },
+  {
+   "id": "e06",
+   "scene": "fx",
+   "text": "The biggest centres are London, New York, Singapore, Hong Kong and Tokyo.",
+   "start": 672.132,
+   "end": 676.9,
+   "f0": 20164,
+   "f1": 20307
+  },
+  {
+   "id": "e07",
+   "scene": "fx",
+   "text": "Ana's two hundred dollars is a raindrop in this ocean. But even raindrops can get caught in a storm.",
+   "start": 677.5,
+   "end": 683.679,
+   "f0": 20325,
+   "f1": 20510
+  },
+  {
+   "id": "e08",
+   "scene": "herstatt",
+   "text": "June 26th, 1974. Cologne, West Germany.",
+   "start": 684.729,
+   "end": 690.975,
+   "f0": 20542,
+   "f1": 20729
+  },
+  {
+   "id": "e09",
+   "scene": "herstatt",
+   "text": "A private bank called Bankhaus Herstatt had been betting heavily on currencies. And losing.",
+   "start": 691.625,
+   "end": 697.687,
+   "f0": 20749,
+   "f1": 20931
+  },
+  {
+   "id": "e10",
+   "scene": "herstatt",
+   "text": "That afternoon, German regulators shut it down.",
+   "start": 698.287,
+   "end": 701.118,
+   "f0": 20949,
+   "f1": 21034
+  },
+  {
+   "id": "e11",
+   "scene": "herstatt",
+   "text": "But the timing was terrible. Other banks had already paid Herstatt their Deutsche marks during the European day.",
+   "start": 701.718,
+   "end": 708.91,
+   "f0": 21052,
+   "f1": 21267
+  },
+  {
+   "id": "e12",
+   "scene": "herstatt",
+   "text": "They were waiting for the dollars Herstatt owed them in return, which would be paid later, in New York.",
+   "start": 709.46,
+   "end": 715.574,
+   "f0": 21284,
+   "f1": 21467
+  },
+  {
+   "id": "e13",
+   "scene": "herstatt",
+   "text": "Those dollars never came. Half of each trade was paid. The other half vanished.",
+   "start": 716.174,
+   "end": 721.788,
+   "f0": 21485,
+   "f1": 21654
+  },
+  {
+   "id": "e14",
+   "scene": "herstatt",
+   "text": "The danger still carries the bank's name. Herstatt risk. The risk that you pay, and the other side doesn't.",
+   "start": 722.438,
+   "end": 729.14,
+   "f0": 21673,
+   "f1": 21874
+  },
+  {
+   "id": "e15",
+   "scene": "cls",
+   "text": "It took decades to fix. In 2002, the world's biggest banks launched a system called CLS.",
+   "start": 730.09,
+   "end": 737.381,
+   "f0": 21903,
+   "f1": 22121
+  },
+  {
+   "id": "e16",
+   "scene": "cls",
+   "text": "Its trick is simple. Both sides of a currency trade settle at the same moment, or neither does.",
+   "start": 737.981,
+   "end": 744.333,
+   "f0": 22139,
+   "f1": 22330
+  },
+  {
+   "id": "e17",
+   "scene": "cls",
+   "text": "It's called payment versus payment. Like swapping cash and goods across a counter, at the same time.",
+   "start": 744.933,
+   "end": 751.634,
+   "f0": 22348,
+   "f1": 22549
+  },
+  {
+   "id": "e18",
+   "scene": "cls",
+   "text": "It covers many of the world's major currencies. But not all of them, and not every trade.",
+   "start": 752.234,
+   "end": 757.73,
+   "f0": 22567,
+   "f1": 22732
+  },
+  {
+   "id": "e19",
+   "scene": "cls",
+   "text": "And the further you travel from the big currencies, the more expensive the journey becomes.",
+   "start": 758.33,
+   "end": 763.319,
+   "f0": 22750,
+   "f1": 22900
+  },
+  {
+   "id": "f01",
+   "scene": "remit",
+   "text": "Ana isn't alone.",
+   "start": 767.869,
+   "end": 769.189,
+   "f0": 23036,
+   "f1": 23076
+  },
+  {
+   "id": "f02",
+   "scene": "remit",
+   "text": "Millions of people work far from home, and send money back to their families. Economists call it remittances.",
+   "start": 769.739,
+   "end": 776.975,
+   "f0": 23092,
+   "f1": 23309
+  },
+  {
+   "id": "f03",
+   "scene": "remit",
+   "text": "In 2024, recorded remittances to low and middle income countries reached six hundred eighty-five billion dollars.",
+   "start": 777.575,
+   "end": 787.806,
+   "f0": 23327,
+   "f1": 23634
+  },
+  {
+   "id": "f04",
+   "scene": "remit",
+   "text": "That's according to the World Bank. And the real number is higher, because a lot of money travels informally.",
+   "start": 788.406,
+   "end": 795.126,
+   "f0": 23652,
+   "f1": 23854
+  },
+  {
+   "id": "f05",
+   "scene": "remit",
+   "text": "For many families, this money pays for food, school fees, medicine, and rent.",
+   "start": 795.726,
+   "end": 800.722,
+   "f0": 23872,
+   "f1": 24022
+  },
+  {
+   "id": "f06",
+   "scene": "cost",
+   "text": "But sending it is expensive.",
+   "start": 801.672,
+   "end": 803.674,
+   "f0": 24050,
+   "f1": 24110
+  },
+  {
+   "id": "f07",
+   "scene": "cost",
+   "text": "In early 2025, the global average cost of sending two hundred dollars was about six and a half percent.",
+   "start": 804.224,
+   "end": 812.503,
+   "f0": 24127,
+   "f1": 24375
+  },
+  {
+   "id": "f08",
+   "scene": "cost",
+   "text": "That's about thirteen dollars, gone, on every two hundred.",
+   "start": 813.103,
+   "end": 816.556,
+   "f0": 24393,
+   "f1": 24497
+  },
+  {
+   "id": "f09",
+   "scene": "cost",
+   "text": "Sending money to sub-Saharan Africa cost closer to nine percent.",
+   "start": 817.156,
+   "end": 821.414,
+   "f0": 24515,
+   "f1": 24642
+  },
+  {
+   "id": "f10",
+   "scene": "cost",
+   "text": "The United Nations wants that cost below three percent by 2030. The world isn't there yet.",
+   "start": 822.014,
+   "end": 829.177,
+   "f0": 24660,
+   "f1": 24875
+  },
+  {
+   "id": "f11",
+   "scene": "telegraph",
+   "text": "Sending money home isn't new. In 1871, Western Union started letting customers send money by telegraph.",
+   "start": 830.127,
+   "end": 839.596,
+   "f0": 24904,
+   "f1": 25188
+  },
+  {
+   "id": "f12",
+   "scene": "telegraph",
+   "text": "You paid cash at one office. A telegraph message told another office, hundreds of miles away, to pay out cash.",
+   "start": 840.196,
+   "end": 847.598,
+   "f0": 25206,
+   "f1": 25428
+  },
+  {
+   "id": "f13",
+   "scene": "telegraph",
+   "text": "Notice the pattern? The cash didn't travel. The message did. The books were settled later.",
+   "start": 848.198,
+   "end": 855.15,
+   "f0": 25446,
+   "f1": 25654
+  },
+  {
+   "id": "f14",
+   "scene": "hawala",
+   "text": "Long before that, traders across the Middle East, South Asia and Africa used a system called hawala.",
+   "start": 856.1,
+   "end": 862.801,
+   "f0": 25683,
+   "f1": 25884
+  },
+  {
+   "id": "f15",
+   "scene": "hawala",
+   "text": "A worker hands money to a broker in one city. A broker in another city pays his family.",
+   "start": 863.401,
+   "end": 868.872,
+   "f0": 25902,
+   "f1": 26066
+  },
+  {
+   "id": "f16",
+   "scene": "hawala",
+   "text": "The two brokers keep a running balance, and settle up later. Sometimes through trade, sometimes months afterwards.",
+   "start": 869.472,
+   "end": 876.157,
+   "f0": 26084,
+   "f1": 26285
+  },
+  {
+   "id": "f17",
+   "scene": "hawala",
+   "text": "It runs on trust and reputation. It's fast and cheap. But it's hard for governments to see, and that makes regulators nervous.",
+   "start": 876.757,
+   "end": 885.395,
+   "f0": 26303,
+   "f1": 26562
+  },
+  {
+   "id": "f18",
+   "scene": "pattern",
+   "text": "Hawala. The telegraph. Correspondent banks. Card networks. They're all the same idea.",
+   "start": 886.345,
+   "end": 894.026,
+   "f0": 26590,
+   "f1": 26821
+  },
+  {
+   "id": "f19",
+   "scene": "pattern",
+   "text": "Move the message now. Settle the debt later. And trust the people in between.",
+   "start": 894.676,
+   "end": 899.729,
+   "f0": 26840,
+   "f1": 26992
+  },
+  {
+   "id": "f20",
+   "scene": "pattern",
+   "text": "Which raises an uncomfortable question. What happens when that trust breaks?",
+   "start": 900.479,
+   "end": 905.416,
+   "f0": 27014,
+   "f1": 27162
+  },
+  {
+   "id": "g01",
+   "scene": "heist",
+   "text": "February 2016. Dhaka, Bangladesh. A Thursday night.",
+   "start": 909.966,
+   "end": 916.032,
+   "f0": 27299,
+   "f1": 27481
+  },
+  {
+   "id": "g02",
+   "scene": "heist",
+   "text": "Bangladesh's central bank kept part of its foreign reserves in an account at the Federal Reserve Bank of New York.",
+   "start": 916.682,
+   "end": 923.857,
+   "f0": 27500,
+   "f1": 27716
+  },
+  {
+   "id": "g03",
+   "scene": "heist",
+   "text": "Hackers had broken into the central bank's computers. Now they used its own Swift connection to send payment orders.",
+   "start": 924.457,
+   "end": 931.904,
+   "f0": 27734,
+   "f1": 27957
+  },
+  {
+   "id": "g04",
+   "scene": "heist",
+   "text": "Thirty-five of them. Worth nearly a billion dollars.",
+   "start": 932.504,
+   "end": 936.591,
+   "f0": 27975,
+   "f1": 28098
+  },
+  {
+   "id": "g05",
+   "scene": "heist",
+   "text": "They timed it carefully. Friday is part of the weekend in Bangladesh. Saturday and Sunday were the weekend in New York.",
+   "start": 937.191,
+   "end": 945.025,
+   "f0": 28116,
+   "f1": 28351
+  },
+  {
+   "id": "g06",
+   "scene": "heist",
+   "text": "They even tampered with the printer that would have printed the confirmations.",
+   "start": 945.625,
+   "end": 949.761,
+   "f0": 28369,
+   "f1": 28493
+  },
+  {
+   "id": "g07",
+   "scene": "typo",
+   "text": "Most of the orders were stopped. But five went through, worth one hundred and one million dollars.",
+   "start": 950.711,
+   "end": 956.712,
+   "f0": 28521,
+   "f1": 28701
+  },
+  {
+   "id": "g08",
+   "scene": "typo",
+   "text": "Twenty million was headed to Sri Lanka, to a so-called foundation. But the hackers spelled foundation wrong.",
+   "start": 957.312,
+   "end": 964.207,
+   "f0": 28719,
+   "f1": 28926
+  },
+  {
+   "id": "g09",
+   "scene": "typo",
+   "text": "Fandation. A routing bank noticed, asked questions, and that money was stopped.",
+   "start": 964.857,
+   "end": 970.456,
+   "f0": 28946,
+   "f1": 29114
+  },
+  {
+   "id": "g10",
+   "scene": "typo",
+   "text": "The other eighty-one million reached accounts in the Philippines. Much of it disappeared through casinos.",
+   "start": 971.056,
+   "end": 977.008,
+   "f0": 29132,
+   "f1": 29310
+  },
+  {
+   "id": "g11",
+   "scene": "typo",
+   "text": "The Swift network itself wasn't broken. The thieves used a real bank's real credentials.",
+   "start": 977.608,
+   "end": 983.242,
+   "f0": 29328,
+   "f1": 29497
+  },
+  {
+   "id": "g12",
+   "scene": "typo",
+   "text": "That's the scary part. The system trusts the messages. So the weak point is whoever sends them.",
+   "start": 983.842,
+   "end": 990.664,
+   "f0": 29515,
+   "f1": 29720
+  },
+  {
+   "id": "g13",
+   "scene": "derisk",
+   "text": "After heists, fines and money laundering scandals, many big banks decided that some relationships just weren't worth the risk.",
+   "start": 991.614,
+   "end": 1000.208,
+   "f0": 29748,
+   "f1": 30006
+  },
+  {
+   "id": "g14",
+   "scene": "derisk",
+   "text": "According to data from the Bank for International Settlements, the number of correspondent banking relationships fell by about thirty percent between 2011 and 2022.",
+   "start": 1000.808,
+   "end": 1012.825,
+   "f0": 30024,
+   "f1": 30385
+  },
+  {
+   "id": "g15",
+   "scene": "derisk",
+   "text": "It's called de-risking. And it hits small countries hardest.",
+   "start": 1013.425,
+   "end": 1017.349,
+   "f0": 30403,
+   "f1": 30520
+  },
+  {
+   "id": "g15b",
+   "scene": "derisk",
+   "text": "For a big bank, a small country can mean small profits, and big compliance costs.",
+   "start": 1017.949,
+   "end": 1023.05,
+   "f0": 30538,
+   "f1": 30692
+  },
+  {
+   "id": "g16",
+   "scene": "derisk",
+   "text": "When the big banks leave, sending money there gets slower and more expensive. Sometimes, it simply stops.",
+   "start": 1023.65,
+   "end": 1030.403,
+   "f0": 30710,
+   "f1": 30912
+  },
+  {
+   "id": "g17",
+   "scene": "russia",
+   "text": "And the pipes can also be shut on purpose.",
+   "start": 1031.353,
+   "end": 1033.708,
+   "f0": 30941,
+   "f1": 31011
+  },
+  {
+   "id": "g18",
+   "scene": "russia",
+   "text": "In March 2022, after Russia invaded Ukraine, the European Union ordered Swift to disconnect seven Russian banks.",
+   "start": 1034.308,
+   "end": 1043.639,
+   "f0": 31029,
+   "f1": 31309
+  },
+  {
+   "id": "g19",
+   "scene": "russia",
+   "text": "Swift is based in Belgium, so it has to follow European law.",
+   "start": 1044.239,
+   "end": 1048.222,
+   "f0": 31327,
+   "f1": 31447
+  },
+  {
+   "id": "g20",
+   "scene": "russia",
+   "text": "Almost overnight, a messaging network became a tool of foreign policy.",
+   "start": 1048.822,
+   "end": 1053.774,
+   "f0": 31465,
+   "f1": 31613
+  },
+  {
+   "id": "g21",
+   "scene": "russia",
+   "text": "That pushed some countries to build payment roads of their own. And they weren't the only ones building.",
+   "start": 1054.374,
+   "end": 1059.76,
+   "f0": 31631,
+   "f1": 31793
+  },
+  {
+   "id": "h01",
+   "scene": "mpesa",
+   "text": "In March 2007, a Kenyan phone company, Safaricom, launched a service called M-Pesa.",
+   "start": 1064.31,
+   "end": 1071.261,
+   "f0": 31929,
+   "f1": 32138
+  },
+  {
+   "id": "h02",
+   "scene": "mpesa",
+   "text": "You didn't need a bank account. You needed a basic phone, and a local agent to swap your cash for digital money.",
+   "start": 1071.861,
+   "end": 1078.875,
+   "f0": 32156,
+   "f1": 32366
+  },
+  {
+   "id": "h03",
+   "scene": "mpesa",
+   "text": "Sending money became as easy as sending a text message.",
+   "start": 1079.475,
+   "end": 1082.915,
+   "f0": 32384,
+   "f1": 32487
+  },
+  {
+   "id": "h04",
+   "scene": "mpesa",
+   "text": "By March 2025, M-Pesa had almost thirty-six million active customers in Kenya, and nearly three hundred thousand agents.",
+   "start": 1083.515,
+   "end": 1093.633,
+   "f0": 32505,
+   "f1": 32809
+  },
+  {
+   "id": "h05",
+   "scene": "upi",
+   "text": "In 2016, India launched the Unified Payments Interface. UPI.",
+   "start": 1094.583,
+   "end": 1100.23,
+   "f0": 32837,
+   "f1": 33007
+  },
+  {
+   "id": "h06",
+   "scene": "upi",
+   "text": "Scan a QR code, and money moves between bank accounts in seconds, any time of day.",
+   "start": 1100.78,
+   "end": 1106.024,
+   "f0": 33023,
+   "f1": 33181
+  },
+  {
+   "id": "h07",
+   "scene": "upi",
+   "text": "In December 2025 alone, UPI handled more than twenty-one billion transactions.",
+   "start": 1106.624,
+   "end": 1114.343,
+   "f0": 33199,
+   "f1": 33430
+  },
+  {
+   "id": "h08",
+   "scene": "upi",
+   "text": "Over the whole year, more than two hundred twenty-eight billion. From street stalls to shopping malls.",
+   "start": 1114.893,
+   "end": 1120.778,
+   "f0": 33447,
+   "f1": 33623
+  },
+  {
+   "id": "h09",
+   "scene": "pix",
+   "text": "In November 2020, Brazil's central bank launched Pix.",
+   "start": 1121.728,
+   "end": 1126.36,
+   "f0": 33652,
+   "f1": 33791
+  },
+  {
+   "id": "h10",
+   "scene": "pix",
+   "text": "Within a few years, it became the most used way to pay in Brazil. Almost eighty billion transactions in 2025.",
+   "start": 1126.91,
+   "end": 1135.953,
+   "f0": 33807,
+   "f1": 34079
+  },
+  {
+   "id": "h11",
+   "scene": "pix",
+   "text": "And in 2023, the United States launched an instant payment service of its own. FedNow.",
+   "start": 1136.553,
+   "end": 1143.977,
+   "f0": 34097,
+   "f1": 34319
+  },
+  {
+   "id": "h11b",
+   "scene": "pix",
+   "text": "These systems are fast. But almost all of them were built for one country, and one currency.",
+   "start": 1144.577,
+   "end": 1150.869,
+   "f0": 34337,
+   "f1": 34526
+  },
+  {
+   "id": "h11c",
+   "scene": "pix",
+   "text": "Crossing a border is still the hard part.",
+   "start": 1151.469,
+   "end": 1153.643,
+   "f0": 34544,
+   "f1": 34609
+  },
+  {
+   "id": "h12",
+   "scene": "stable",
+   "text": "Then there are stablecoins. Digital tokens designed to stay worth one dollar, that can move around the world on a blockchain, at any hour.",
+   "start": 1154.593,
+   "end": 1163.821,
+   "f0": 34638,
+   "f1": 34915
+  },
+  {
+   "id": "h13",
+   "scene": "stable",
+   "text": "In December 2026, stablecoins in circulation were worth roughly two hundred eighty billion dollars.",
+   "start": 1164.421,
+   "end": 1172.652,
+   "f0": 34933,
+   "f1": 35180
+  },
+  {
+   "id": "h14",
+   "scene": "stable",
+   "text": "Supporters say they could make sending money as easy as sending an email.",
+   "start": 1173.252,
+   "end": 1177.473,
+   "f0": 35198,
+   "f1": 35324
+  },
+  {
+   "id": "h15",
+   "scene": "stable",
+   "text": "Critics point to the risks. And at the end, someone still has to turn the tokens back into pesos, or rupees.",
+   "start": 1178.023,
+   "end": 1185.478,
+   "f0": 35341,
+   "f1": 35564
+  },
+  {
+   "id": "h16",
+   "scene": "stable",
+   "text": "Look closely, and it's the same old pattern. Move the message now. Trust someone to settle later.",
+   "start": 1186.078,
+   "end": 1192.788,
+   "f0": 35582,
+   "f1": 35784
+  },
+  {
+   "id": "h17",
+   "scene": "targets",
+   "text": "The world's biggest economies have set goals. By 2027, most cross-border payments should arrive within an hour, and cost far less.",
+   "start": 1193.738,
+   "end": 1203.291,
+   "f0": 35812,
+   "f1": 36099
+  },
+  {
+   "id": "h18",
+   "scene": "targets",
+   "text": "But in October 2025, the Financial Stability Board said those goals are unlikely to be met in time.",
+   "start": 1203.891,
+   "end": 1212.575,
+   "f0": 36117,
+   "f1": 36377
+  },
+  {
+   "id": "h18b",
+   "scene": "targets",
+   "text": "In the meantime, Ana still pays a fee every month. And her mother still waits.",
+   "start": 1213.175,
+   "end": 1217.908,
+   "f0": 36395,
+   "f1": 36537
+  },
+  {
+   "id": "h19",
+   "scene": "targets",
+   "text": "The pipes are getting faster. Just not fast enough, for everyone.",
+   "start": 1218.508,
+   "end": 1222.639,
+   "f0": 36555,
+   "f1": 36679
+  },
+  {
+   "id": "z01",
+   "scene": "finale",
+   "text": "So, let's go back to that coffee.",
+   "start": 1227.189,
+   "end": 1228.851,
+   "f0": 36816,
+   "f1": 36866
+  },
+  {
+   "id": "z02",
+   "scene": "finale",
+   "text": "When you tapped your card, a message raced to your bank and back, in about two seconds.",
+   "start": 1229.451,
+   "end": 1234.609,
+   "f0": 36884,
+   "f1": 37038
+  },
+  {
+   "id": "z03",
+   "scene": "finale",
+   "text": "Later, banks added up what they owed each other, cancelled most of it out, and settled the difference at the central bank.",
+   "start": 1235.159,
+   "end": 1242.196,
+   "f0": 37055,
+   "f1": 37266
+  },
+  {
+   "id": "z04",
+   "scene": "finale",
+   "text": "If you'd bought that coffee in Manila with your American card, the network would have swapped currencies, and banks on two continents would have settled their side.",
+   "start": 1242.796,
+   "end": 1251.811,
+   "f0": 37284,
+   "f1": 37554
+  },
+  {
+   "id": "z05",
+   "scene": "finale2",
+   "text": "Money almost never travels the way we imagine. No trucks. No planes full of cash.",
+   "start": 1252.561,
+   "end": 1259.16,
+   "f0": 37577,
+   "f1": 37775
+  },
+  {
+   "id": "z06",
+   "scene": "finale2",
+   "text": "What travels is information. A promise, written into a ledger, and accepted by someone else.",
+   "start": 1259.76,
+   "end": 1266.298,
+   "f0": 37793,
+   "f1": 37989
+  },
+  {
+   "id": "z07",
+   "scene": "finale2",
+   "text": "Every system we've seen, from hawala to Swift to UPI, is really an answer to one question.",
+   "start": 1266.948,
+   "end": 1273.749,
+   "f0": 38008,
+   "f1": 38212
+  },
+  {
+   "id": "z08",
+   "scene": "finale2",
+   "text": "Who do you trust to keep the score?",
+   "start": 1274.399,
+   "end": 1276.269,
+   "f0": 38232,
+   "f1": 38288
+  },
+  {
+   "id": "z09",
+   "scene": "finale3",
+   "text": "So the next time you tap your card, remember. You're not sending money. You're sending a message.",
+   "start": 1277.319,
+   "end": 1283.651,
+   "f0": 38320,
+   "f1": 38510
+  },
+  {
+   "id": "z10",
+   "scene": "finale3",
+   "text": "And somewhere, a chain of people and machines you'll never meet has decided to believe it.",
+   "start": 1284.301,
+   "end": 1289.972,
+   "f0": 38529,
+   "f1": 38699
+  },
+  {
+   "id": "z11",
+   "scene": "finale3",
+   "text": "Money doesn't travel. Trust does.",
+   "start": 1290.922,
+   "end": 1294.01,
+   "f0": 38728,
+   "f1": 38820
+  },
+  {
+   "id": "z12",
+   "scene": "outro",
+   "text": "If you want to see where the world's money goes next, subscribe to Finnomics.",
+   "start": 1295.56,
+   "end": 1300.012,
+   "f0": 38867,
+   "f1": 39000
+  }
+ ]
+}
