@@ -15,7 +15,7 @@ type Wd = {word: string; start: number; end: number};
 const WD = WORDS as Wd[];
 
 // ---------------------------------------------------------------- shared pieces
-const VBg: React.FC<{tint?: string; seed?: string; y?: number}> = ({tint = '20,60,120', seed = 'v', y = 42}) => {
+export const VBg: React.FC<{tint?: string; seed?: string; y?: number}> = ({tint = '20,60,120', seed = 'v', y = 42}) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: `radial-gradient(ellipse 90% 55% at 50% ${y}%, rgba(${tint},0.6), rgba(5,8,15,1) 75%)`}}>
@@ -30,42 +30,42 @@ const VBg: React.FC<{tint?: string; seed?: string; y?: number}> = ({tint = '20,6
     </AbsoluteFill>
   );
 };
-const Push: React.FC<{d: number; z?: [number, number]; children: React.ReactNode; shake?: [number, number]}> = ({d, z = [1, 1.07], children, shake}) => {
+export const Push: React.FC<{d: number; z?: [number, number]; children: React.ReactNode; shake?: [number, number]}> = ({d, z = [1, 1.07], children, shake}) => {
   const f = useCurrentFrame(); const p = clamp01(f / d); const zz = z[0] + (z[1] - z[0]) * p * p * (3 - 2 * p);
   const k = shake && f >= shake[0] && f < shake[0] + 12 ? (1 - (f - shake[0]) / 12) * shake[1] : 0;
   return <AbsoluteFill style={{transform: `translate(${Math.sin(f * 2.3) * k}px,${Math.cos(f * 2.9) * k}px) scale(${zz})`}}>{children}</AbsoluteFill>;
 };
 /** whole-scene fade in/out */
-const Fade: React.FC<{d: number; children: React.ReactNode; inF?: number; outF?: number}> = ({d, children, inF = 6, outF = 6}) => {
+export const Fade: React.FC<{d: number; children: React.ReactNode; inF?: number; outF?: number}> = ({d, children, inF = 6, outF = 6}) => {
   const f = useCurrentFrame(); const o = Math.min(ramp(f, 0, inF), 1 - ramp(f, d - outF, d));
   return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
 };
-const Pop: React.FC<{at: number; out?: number; x: number; y: number; children: React.ReactNode; rise?: number; from?: number}> = ({at, out, x, y, children, rise = 30, from = 0.5}) => {
+export const Pop: React.FC<{at: number; out?: number; x: number; y: number; children: React.ReactNode; rise?: number; from?: number}> = ({at, out, x, y, children, rise = 30, from = 0.5}) => {
   const f = useCurrentFrame(); const t = ramp(f, at, at + 12, easeOutBack); const o = clamp01((f - at) / 6) * (out !== undefined ? 1 - ramp(f, out, out + 8) : 1);
   if (f < at || o <= 0) return null;
   return <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) translateY(${(1 - t) * rise}px) scale(${from + (1 - from) * t})`, opacity: o}}>{children}</div>;
 };
-const Big: React.FC<{children: React.ReactNode; size?: number; color?: string; glow?: string; w?: number; font?: string}> = ({children, size = 110, color = T.text, glow, w = 980, font = F.head}) => (
+export const Big: React.FC<{children: React.ReactNode; size?: number; color?: string; glow?: string; w?: number; font?: string}> = ({children, size = 110, color = T.text, glow, w = 980, font = F.head}) => (
   <div style={{width: w, textAlign: 'center', fontFamily: font, fontWeight: 900, fontSize: size, lineHeight: 1.02, color, letterSpacing: -1,
     textShadow: `0 6px 0 rgba(0,0,0,0.55)${glow ? `, 0 0 60px ${glow}` : ''}`, WebkitTextStroke: '2px rgba(0,0,0,0.35)'}}>{children}</div>
 );
-const Kick: React.FC<{children: React.ReactNode; color?: string}> = ({children, color = T.gold}) => (
+export const Kick: React.FC<{children: React.ReactNode; color?: string}> = ({children, color = T.gold}) => (
   <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 34, letterSpacing: 9, color, textTransform: 'uppercase', whiteSpace: 'nowrap', textAlign: 'center'}}>{children}</div>
 );
-const StampV: React.FC<{at: number; text: string; color?: string; rot?: number; size?: number; x: number; y: number}> = ({at, text, color = T.red, rot = -10, size = 86, x, y}) => {
+export const StampV: React.FC<{at: number; text: string; color?: string; rot?: number; size?: number; x: number; y: number}> = ({at, text, color = T.red, rot = -10, size = 86, x, y}) => {
   const f = useCurrentFrame(); if (f < at) return null; const t = ramp(f, at, at + 7, easeOut);
   return <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${2.2 - 1.2 * t})`, opacity: t, border: `8px solid ${color}`, borderRadius: 14,
     padding: '6px 30px', fontFamily: F.head, fontWeight: 900, fontSize: size, letterSpacing: 6, color, background: 'rgba(0,0,0,0.25)', boxShadow: `0 0 40px ${color}55`, whiteSpace: 'nowrap'}}>{text}</div>;
 };
-const Glass: React.FC<{w: number; h?: number; children: React.ReactNode; accent?: string; style?: React.CSSProperties}> = ({w, h, children, accent = T.cyan, style}) => (
+export const Glass: React.FC<{w: number; h?: number; children: React.ReactNode; accent?: string; style?: React.CSSProperties}> = ({w, h, children, accent = T.cyan, style}) => (
   <div style={{width: w, height: h, borderRadius: 26, background: 'linear-gradient(160deg, rgba(20,36,62,0.92), rgba(8,14,26,0.92))', border: `2px solid ${accent}66`,
     boxShadow: `0 24px 60px rgba(0,0,0,0.55), 0 0 40px ${accent}22, inset 0 1px 0 rgba(255,255,255,0.08)`, ...style}}>{children}</div>
 );
-const Slip: React.FC<{c?: string; w?: number}> = ({c = T.cyan, w = 120}) => (
+export const Slip: React.FC<{c?: string; w?: number}> = ({c = T.cyan, w = 120}) => (
   <svg width={w} height={w * 0.7} viewBox="0 0 120 84"><rect x={2} y={2} width={116} height={80} rx={8} fill="#0f1c30" stroke={c} strokeWidth={3} />
     <rect x={12} y={14} width={50} height={8} rx={3} fill={c} opacity={0.9} /><rect x={12} y={32} width={96} height={6} rx={3} fill="#6b7a92" /><rect x={12} y={46} width={80} height={6} rx={3} fill="#6b7a92" /><rect x={12} y={62} width={40} height={8} rx={3} fill={T.gold} /></svg>
 );
-const Packet: React.FC<{p: number; x0: number; y0: number; x1: number; y1: number; bend?: number; color?: string; label?: string}> = ({p, x0, y0, x1, y1, bend = 160, color = T.cyan, label}) => {
+export const Packet: React.FC<{p: number; x0: number; y0: number; x1: number; y1: number; bend?: number; color?: string; label?: string}> = ({p, x0, y0, x1, y1, bend = 160, color = T.cyan, label}) => {
   if (p <= 0 || p >= 1) return null; const mx = (x0 + x1) / 2 + bend, my = (y0 + y1) / 2;
   const x = (1 - p) ** 2 * x0 + 2 * (1 - p) * p * mx + p * p * x1, y = (1 - p) ** 2 * y0 + 2 * (1 - p) * p * my + p * p * y1;
   return <div style={{position: 'absolute', left: x, top: y, transform: 'translate(-50%,-50%)', padding: label ? '10px 18px' : 0, width: label ? undefined : 26, height: label ? undefined : 26, borderRadius: 14, background: color,

@@ -22,6 +22,8 @@ Claude is writer, director, animator, editor and sound designer.
 
 ## 1b. FINNOMICS (channel name; show segment badge may say MONEY 101) – the owner's approved format (fin02 = the reference. Make every finance video like this)
 
+- **CHANNEL RENAMED (owner rule, 2026-12-17): the channel is now called "FINN EXPLAINS" from the next video on.** Use "Finn Explains" (wordmark/badge "FINN EXPLAINS") wherever older rules say Finnomics/FINNOMICS (badge, wordmark, CTA, description footer). Already-published videos stay as they are. The handle/links (@finnomics_yt, email) stay until the owner gives new ones – ask before changing them.
+
 - Channel: **Finnomics** (@finnomics_yt – youtube.com/@finnomics_yt, instagram.com/finnomics_yt, business email finnomics.yt@gmail.com). Brand kit:
   `src/brand/Brand.tsx` (Stills brand-logo/banner/watermark/wordmark → deliverables/brand/), texts in `brand/finnomics.md`.
   Use the FINNOMICS badge on thumbnails and the standard description footer from brand/finnomics.md on every upload.

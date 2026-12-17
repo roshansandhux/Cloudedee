@@ -1,3 +1,5 @@
+> **2026-12-17: channel renamed to "Finn Explains" (owner). Use that name on all new videos; update handle/links here when the owner shares them.**
+
 # FINNOMICS – channel kit
 
 Business / promotion email: **finnomics.yt@gmail.com**
