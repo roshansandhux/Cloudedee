@@ -1,11 +1,20 @@
 [
   {
+    "id": "n01",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[slow, calm] Six hundred and twelve dollars. Two minutes left. Could you pay it?",
+    "chars": 80,
+    "hasAudio": false
+  },
+  {
     "id": "b01",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
     "voice_id": "",
-    "text": "[slow, cold] you can't pay this.",
-    "chars": 32,
+    "text": "[slow, cold] you're short.",
+    "chars": 26,
     "hasAudio": true
   },
   {
@@ -16,6 +25,15 @@
     "text": "[soft, kind] you'll save next month.",
     "chars": 36,
     "hasAudio": true
+  },
+  {
+    "id": "n02",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[calm] Twenty-five dollars at a time.",
+    "chars": 37,
+    "hasAudio": false
   },
   {
     "id": "b03",
@@ -45,6 +63,15 @@
     "hasAudio": true
   },
   {
+    "id": "n03",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[slow, quiet] Eight paydays. Gone in one night.",
+    "chars": 47,
+    "hasAudio": false
+  },
+  {
     "id": "b06",
     "who": "shadow",
     "voice": "Finn's voice (am_puck) pitched down 4 semitones + echo",
@@ -52,6 +79,24 @@
     "text": "[slow, cruel] see? people like you don't save.",
     "chars": 46,
     "hasAudio": true
+  },
+  {
+    "id": "n04",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[calm] Marco's envelope had been empty four times.",
+    "chars": 50,
+    "hasAudio": false
+  },
+  {
+    "id": "n05",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[slow] Missing one doesn't make it zero. Quitting does.",
+    "chars": 55,
+    "hasAudio": false
   },
   {
     "id": "b07",
@@ -69,6 +114,15 @@
     "voice_id": "",
     "text": "[slow, cold] you still can't.",
     "chars": 29,
+    "hasAudio": true
+  },
+  {
+    "id": "n06",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[calm, warm] Most people put it on a card. Finn used to.",
+    "chars": 56,
     "hasAudio": false
   },
   {
@@ -78,6 +132,51 @@
     "voice_id": "",
     "text": "[small, unsure] it was too small…",
     "chars": 33,
+    "hasAudio": true
+  },
+  {
+    "id": "n07",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[calm] It was small. That's why it worked.",
+    "chars": 42,
+    "hasAudio": false
+  },
+  {
+    "id": "n08",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[warm] Next payday… fifty.",
+    "chars": 26,
+    "hasAudio": false
+  },
+  {
+    "id": "n09",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[slow] Small isn't nothing.",
+    "chars": 27,
+    "hasAudio": false
+  },
+  {
+    "id": "n10",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[slow, warm] It's how you start.",
+    "chars": 32,
+    "hasAudio": false
+  },
+  {
+    "id": "n11",
+    "who": "fsNarrator2",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "text": "[warm] What's your Day One amount?",
+    "chars": 34,
     "hasAudio": false
   }
 ]

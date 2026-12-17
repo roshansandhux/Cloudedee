@@ -12,14 +12,14 @@ export const fs11: EpisodeDef = {
   title: 'DAY 1.',
   voices: voices as VoiceManifest,
   scenes: [
-    {id: 'hook', title: 'Highway 9', steps: s1, View: S1, tail: 0},
+    {id: 'hook', title: 'The count', steps: s1, View: S1, tail: 0},
     {id: 'zero', title: 'The zero', steps: s2, View: S2, tail: 0},
     {id: 'marco', title: "Marco's envelope", steps: s3, View: S3, tail: 0},
     {id: 'fight', title: 'The fight', steps: s4, View: S4, tail: 0},
     {id: 'fall', title: 'The fall', steps: s5, View: S5, tail: 0},
     {id: 'misses', title: 'Everyone misses one', steps: s6, View: S6, tail: 0},
     {id: 'paydays', title: '26 paydays', steps: s7, View: S7, tail: 0},
-    {id: 'snow', title: 'Back to the snow', steps: s8, View: S8, tail: 0},
+    {id: 'snow', title: 'The snow', steps: s8, View: S8, tail: 0},
     {id: 'again', title: 'Day 1 again', steps: s9, View: S9, tail: 0.3},
   ],
 };

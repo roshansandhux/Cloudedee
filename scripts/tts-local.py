@@ -40,6 +40,16 @@ for l in lines:
     text = re.sub(r'\[[^\]]*\]\s*', '', l['text']).strip()
     # numbers read better spelled the way a person says them
     text = re.sub(r'\$([\d,]+(?:\.\d+)?)', r'\1 dollars', text).replace('...', '…')
+    if tts.get('engine') == 'edge':
+        # Microsoft Edge neural voice (free, online: needs speech.platform.bing.com)
+        import asyncio, subprocess, edge_tts
+        mp3 = out[:-4] + '.mp3'
+        asyncio.run(edge_tts.Communicate(text, tts['voice'], rate=tts.get('rate', '+0%'), proxy=os.environ.get('HTTPS_PROXY')).save(mp3))
+        ff = 'node_modules/ffmpeg-static/ffmpeg'
+        subprocess.run([ff if os.path.exists(ff) else 'ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-ar', '44100', out], check=True)
+        os.remove(mp3)
+        print(f"  {l['id']}: edge {tts['voice']}  {text[:60]}")
+        continue
     samples, sr = k.create(text, voice=tts['voice'], speed=speed_for(tags, tts.get('speed', 1.0)), lang='en-us')
     sf.write(out, samples, sr)
     print(f"  {l['id']}: {len(samples)/sr:.2f}s  {text[:60]}")

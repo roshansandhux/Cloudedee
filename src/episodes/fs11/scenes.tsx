@@ -5,12 +5,16 @@ import {useScene} from '../../engine/SceneContext';
 import {Stage} from '../../stage/Stage';
 import {camKeys, drift, shake, type Cam} from '../../stage/camera';
 import {Finn, Shadow} from '../../finnsticks/characters';
-import {Dark, FilmLook, Phone} from '../../finnsticks/kit';
+import {Dark, FilmLook, Glow, Phone} from '../../finnsticks/kit';
 import {INSERT} from '../fs04/scenesA';
 import {SL} from '../fs07/scenes';
 import {Caption, Counter, LinesCard, TitleCard, clamp} from '../fs07/kit';
 import {PhoneShot} from '../fs09/scenes';
-import {BankScreen, Bill, BreakRoom, Estimate, FogWindow, Kitchen, LensView, Marco, PayScreen, SaveEnvelope, SavingsScreen, SnowRoad, TowTruck, TreatArt, Warehouse, Waterfall, type Treat} from './kit';
+import {Bill, BreakRoom, Garage, Kitchen, LensView, Marco, PayScreen, SaveEnvelope, SavingsScreen, TreatArt, WallClock, Warehouse, Waterfall, rnd, type Treat} from './kit';
+import {OUT} from '../../finnsticks/characters';
+import {BookPerson} from '../fs04/kit';
+import {displayText} from '../../engine/timeline';
+import {TITLE_FONT} from '../../lib/theme';
 
 const ease = Easing.inOut(Easing.sin);
 export const lerp = (f: number, a: number, b: number, v0: number, v1: number) => interpolate(f, [a, b], [v0, v1], {...clamp, easing: ease});
@@ -26,93 +30,130 @@ export const ENV_HOLD = (fat = 0.1, marks = 1, extra?: {torn?: boolean; crossed?
 );
 const SH_ARMS: [{a: number; len?: number; bend?: number}, {a: number; len?: number; bend?: number}] = [{a: 30, len: 160, bend: 10}, {a: 70, len: 200, bend: 20}];
 
-// ════════════ 0. HOOK – SNOW BREAKDOWN ════════════
+// ════════════ narrator caption (third person, Christopher) ════════════
+/** White boxed caption that follows a narrator line's timing. */
+export const NL: React.FC<{id: string; size?: number; top?: number}> = ({id, size, top}) => {
+  const s = useScene();
+  const l = s.line(id);
+  return <Caption text={displayText(l.text)} t={s.frame - l.start + 2} dur={l.end - l.start + 10} size={size} top={top} />;
+};
+
+// ════════════ THE COUNT (macro of Dale's counter) – used by the hook and its payoff ════════════
+/** amount = dollars on the counter; place 0..1 = hand slapping the next bill; hover = hand frozen above; claws 0..1; eyes 0..1 in the till glass. */
+export const CountMacro: React.FC<{frame: number; amount: number; place?: number; hover?: number; claws?: number; eyes?: number; paid?: number}> = ({frame, amount, place = 0, hover = 0, claws = 0, eyes = 0, paid = 0}) => {
+  const n = Math.max(0, Math.round(amount / 20));
+  const shakeX = hover > 0 ? Math.sin(frame * 2.3) * 5 * hover : 0;
+  const hx = hover > 0 ? 1230 + shakeX : interpolate(place, [0, 0.5, 1], [1500, 1000, 1500]);
+  const hy = hover > 0 ? 620 + Math.cos(frame * 1.9) * 4 * hover : interpolate(place, [0, 0.5, 1], [1180, 780, 1180]);
+  return (
+    <g>
+      <rect x={-400} y={-300} width={2720} height={1400} fill="#6a6e78" />
+      {Array.from({length: 8}).map((_, i) => <rect key={i} x={-300 + i * 300} y={-200} width={14} height={720} fill="#5a5e68" />)}
+      <rect x={-400} y={180} width={2720} height={60} fill="#e8c24e" opacity={0.6} />
+      {/* till */}
+      <g transform="translate(1560 330) scale(0.9)">
+        <rect x={-230} y={0} width={460} height={330} rx={20} fill="#2a2a33" stroke={OUT} strokeWidth={10} />
+        <rect x={-190} y={36} width={380} height={200} rx={10} fill={paid ? '#0e2a1a' : '#1a0a0e'} />
+        <text x={0} y={170} textAnchor="middle" fontFamily={TITLE_FONT} fontSize={130} fill={paid ? '#7fe8a8' : '#ff4a3a'}>{paid ? 'PAID' : '$612'}</text>
+        {eyes > 0 && [-1, 1].map((sd) => <path key={sd} d={`M ${sd * 70 - 40} 90 Q ${sd * 70} 70 ${sd * 70 + 40} 90 Q ${sd * 70} 104 ${sd * 70 - 40} 90 Z`} fill="#ff3b30" opacity={eyes * 0.85} />)}
+        <path d="M -170 50 L -60 50 L -150 140 Z" fill="#fff" opacity={0.08} />
+      </g>
+      {/* counter top */}
+      <rect x={-400} y={520} width={2720} height={800} fill="#7a5a44" />
+      {Array.from({length: 7}).map((_, i) => <path key={i} d={`M -400 ${560 + i * 90} L 2320 ${570 + i * 90}`} stroke="#6a4a36" strokeWidth={5} />)}
+      <rect x={-400} y={512} width={2720} height={16} fill="#5a3a2a" />
+      {/* the stack */}
+      {Array.from({length: n}).map((_, i) => <Bill key={i} x={880 + (rnd(i) - 0.5) * 160} y={800 - i * 3 + (rnd(i + 9) - 0.5) * 60} s={1.5} rot={(rnd(i + 4) - 0.5) * 50} v={i === 32 ? '10' : '20'} />)}
+      {/* Finn's glove with the next bill */}
+      <g transform={`translate(${hx} ${hy})`}>
+        <Bill x={-60} y={-30} s={1.5} rot={-12} v="20" />
+        <circle r={78} fill="#fafafa" stroke={OUT} strokeWidth={8} />
+        <path d="M -40 -30 L -30 30 M -10 -40 L -4 30 M 20 -36 L 22 30" stroke="#c8c8d0" strokeWidth={6} strokeLinecap="round" />
+        <rect x={-60} y={60} width={120} height={300} fill="#e8dcc4" stroke={OUT} strokeWidth={8} />
+      </g>
+      {/* claws */}
+      {claws > 0 && (
+        <g transform={`translate(${-500 + claws * 900} ${-40 + claws * 320}) rotate(28)`}>
+          <Glow x={200} y={200} r={360} color="#ff2a2a" o={0.35 * claws} id="cm-cl" />
+          <rect x={-600} y={120} width={640} height={190} rx={60} fill="#0a0610" />
+          {[0, 1, 2, 3].map((i) => (
+            <path key={i} d={`M 0 ${130 + i * 48} Q 200 ${110 + i * 60} 380 ${180 + i * 70}`} stroke="#0a0610" strokeWidth={30} fill="none" strokeLinecap="round" />
+          ))}
+          {[0, 1, 2, 3].map((i) => <path key={`r${i}`} d={`M 330 ${170 + i * 70} L 400 ${186 + i * 70}`} stroke="#ff2b2b" strokeWidth={12} strokeLinecap="round" />)}
+        </g>
+      )}
+    </g>
+  );
+};
+
+// ════════════ 0. HOOK – THE COUNT ════════════
 export const S1: React.FC = () => {
   const s = useScene();
   const f = s.frame;
-  const KI = s.cue('kick');
-  const PN = s.cue('phone');
-  const TO = s.cue('tow');
-  const ES = s.cue('est');
+  const DK = s.cue('dark');
+  const CO = s.cue('count');
+  const SP = s.cue('stop');
   const CL = s.cue('claw');
   const T = s.cue('title');
   const E = s.cue('earlier');
-  const phase = s.after('earlier') ? 'earlier' : s.after('title') ? 'title' : s.after('claw') ? 'claw' : s.after('est') ? 'est' : s.after('tow') ? 'tow' : s.after('phone') ? 'phone' : s.after('kick') ? 'kick' : 'road';
+  const t = f - CO;
+  // cut-ins during the count: clock, till, Finn's face, Dale
+  const cut = s.after('stop') ? 'macro' : s.after('count') ? (t >= 30 && t < 46 ? 'clock' : t >= 66 && t < 80 ? 'till' : t >= 92 && t < 106 ? 'face' : t >= 110 && t < 122 ? 'dale' : 'macro') : 'dark';
+  const amount = s.after('stop') ? 600 : s.after('count') ? Math.min(600, 20 * Math.floor(30 * Math.pow(Math.min(1, t / 126), 1.6))) : 0;
+  const place = s.after('count') && !s.after('stop') ? ((t % 8) / 8) : 0;
+  const claws = s.after('claw') ? lerp(f, CL, CL + 22, 0, 1) : 0;
+  const frozen = s.after('title');
   let cam: Cam;
-  switch (phase) {
-    case 'road':
-      cam = camKeys(f, [{f: 0, cam: {x: 960, y: 520, zoom: 1.0}}, {f: KI, cam: {x: 1250, y: 600, zoom: 1.35}}]);
-      break;
-    case 'kick':
-      cam = shake(camKeys(f, [{f: KI, cam: {x: 1330, y: 640, zoom: 1.7}}, {f: PN, cam: {x: 1350, y: 600, zoom: 1.8}}]), f, KI + 6, 24, 14);
-      break;
-    case 'phone':
-      cam = PH;
-      break;
-    case 'tow':
-      cam = camKeys(f, [{f: TO, cam: {x: 1100, y: 560, zoom: 0.95}}, {f: ES, cam: {x: 1300, y: 560, zoom: 1.05}}]);
-      break;
-    case 'est':
-      cam = camKeys(f, [{f: ES, cam: {x: 960, y: 560, zoom: 1.0}}, {f: CL, cam: {x: 960, y: 600, zoom: 1.3}}]);
-      break;
-    case 'claw':
-      cam = camKeys(f, [{f: CL, cam: {x: 960, y: 520, zoom: 1.0}}, {f: T, cam: {x: 960, y: 520, zoom: 1.12}}]);
-      break;
-    default:
-      cam = {x: 960, y: 540, zoom: 1};
-  }
-  const towX = phase === 'tow' ? lerp(f, TO, TO + 50, 2700, 1980) : 1980;
+  if (cut === 'clock' || cut === 'till' || cut === 'face' || cut === 'dale') cam = {x: 960, y: 540, zoom: 1};
+  else if (s.after('claw')) cam = camKeys(f, [{f: CL, cam: {x: 1000, y: 620, zoom: 1.25}}, {f: T, cam: {x: 1080, y: 560, zoom: 1.45}}]);
+  else if (s.after('stop')) cam = camKeys(f, [{f: SP, cam: {x: 1100, y: 640, zoom: 1.35}}, {f: CL, cam: {x: 1060, y: 620, zoom: 1.25}}]);
+  else cam = camKeys(f, [{f: CO, cam: {x: 960, y: 720, zoom: 1.6}}, {f: SP, cam: {x: 1060, y: 640, zoom: 1.25}}]);
+  if (s.after('count') && !s.after('stop') && cut === 'macro' && place < 0.15) cam = shake(cam, f, f - 1, 3, 4);
+  const ff = frozen ? T : f;
   return (
     <Stage
       theme="horror"
-      cam={drift(cam, f, 0.25)}
+      cam={drift(cam, f, 0.2)}
       set={
-        phase === 'phone' ? (
-          <PhoneShot f={f} bg={<SnowRoad frame={f} smoke={1} />} glow="#ff6a5a" dim={0.85}>
-            <BankScreen t={f - PN - 4} amount="$12.40" battery={4} note="Card payment due Friday" />
-          </PhoneShot>
-        ) : phase === 'est' ? (
-          <>
-            <rect x={-400} y={-300} width={2720} height={1400} fill="#0e1424" />
-            {Array.from({length: 60}).map((_, i) => <circle key={i} cx={(i * 137 + f * 4) % 2400 - 240} cy={((i * 211) % 1100 + f * 6) % 1100} r={3 + (i % 4)} fill="#fff" opacity={0.7} />)}
-            <rect x={-400} y={880} width={2720} height={500} fill="#2a2a33" />
-            <path d="M 200 900 L 1720 900" stroke="#1a1a22" strokeWidth={30} strokeLinecap="round" />
-            <Estimate x={960} y={560} s={1.25} rot={-4} flap={Math.sin(f / 4) * 2.5} />
-          </>
-        ) : phase === 'claw' ? (
-          <FogWindow frame={f} p={lerp(f, CL + 6, CL + 60, 0, 1)} text="you can't pay this." />
-        ) : phase === 'title' || phase === 'earlier' ? (
+        cut === 'dark' ? (
           <rect x={-400} y={-300} width={2720} height={1400} fill="#000" />
-        ) : (
+        ) : cut === 'clock' ? (
           <>
-            <SnowRoad frame={f} smoke={1} />
-            {phase === 'tow' && <TowTruck x={towX} y={905} frame={f} s={0.95} />}
-            <Finn
-              uid="hk-f"
-              frame={f}
-              x={phase === 'tow' ? 1400 : 1420}
-              y={phase === 'kick' ? 905 - Math.max(0, Math.sin(((f - KI) / 10) * Math.PI)) * (f < KI + 10 ? 30 : 0) : 905}
-              facing={phase === 'tow' ? 1 : -1}
-              mood={phase === 'kick' ? 'gritted' : phase === 'tow' ? 'blank' : 'worried'}
-              sweat={phase === 'road' ? 0.5 : 0}
-              look={phase === 'tow' ? {x: 1, y: 0} : phase === 'kick' ? {x: -0.6, y: 0.6} : {x: -0.8, y: 0.2}}
-              arms={phase === 'kick' ? [{a: 120, len: 120, bend: 30}, {a: 130, len: 120, bend: 30}] : phase === 'tow' ? [{a: 14}, {a: 14}] : [{a: 60, len: 100, bend: 50}, {a: 150, len: 100, bend: 60}]}
-              scarf={0.7}
-              blinkSeed={4}
-            />
+            <rect x={-400} y={-300} width={2720} height={1400} fill="#8a8e96" />
+            <WallClock x={960} y={540} h={4} m={58} s={3.4} />
           </>
+        ) : cut === 'till' ? (
+          <g transform="translate(-1500 -50) scale(1.6)">
+            <CountMacro frame={f} amount={amount} />
+          </g>
+        ) : cut === 'face' ? (
+          <>
+            <Garage frame={f} />
+            <g transform="translate(-2640 -1500) scale(3.2)">
+              <Finn uid="ct-face" frame={f} x={1200} y={905} mood="scared" sweat={1} look={{x: 0.3, y: 0.6}} blinkSeed={4} />
+            </g>
+          </>
+        ) : cut === 'dale' ? (
+          <>
+            <Garage frame={f} />
+            <g transform="translate(-3000 -1300) scale(2.4)">
+              <BookPerson x={1820} y={905} s={1.0} color="#6a7a8a" frame={f} facing={-1} mood="neutral" arm={20} />
+            </g>
+          </>
+        ) : (
+          <CountMacro frame={ff} amount={amount} place={place} hover={s.after('stop') ? 1 : 0} claws={claws} eyes={claws} />
         )
       }
       overlay={
         <>
-          <FilmLook frame={f} vignette={0.7} tint="#3a5a9a" tintMode="soft-light" />
-          {phase === 'road' && <Caption text="9:47 PM. Minus twelve. Highway 9." t={f - 14} dur={KI - 14} top={90} />}
-          {phase === 'phone' && <Caption text="I had $12.40." t={f - PN - 20} dur={TO - PN - 20} />}
-          {phase === 'tow' && <Caption text="The tow was free. The repair wasn't." t={f - TO - 10} dur={ES - TO - 10} />}
-          {phase === 'est' && <Caption text="Could YOU pay this tonight?" t={f - ES - 14} dur={CL - ES - 14} />}
-          {phase === 'claw' && <SL id="b01" x={960} y={990} size={60} />}
+          <FilmLook frame={f} vignette={0.6} grain={0.08} tint="#7a5a3a" tintMode="soft-light" />
+          {s.after('count') && !s.after('title') && cut === 'macro' && <Counter label={`$${amount}`} pop={place < 0.2 ? 0 : 99} />}
+          {s.after('stop') && !s.after('claw') && <NL id="n01" />}
+          {s.after('claw') && !s.after('title') && <SL id="b01" x={760} y={200} size={78} />}
+          {frozen && f < T + 3 && <rect x={0} y={0} width={1920} height={1080} fill="#fff" opacity={0.4} />}
           {s.after('title') && !s.after('earlier') && <TitleCard t={f - T} dur={E - T} word="DAY 1." sub="AN ANIMATED SHORT FILM" />}
           {s.after('earlier') && <LinesCard t={f - E} dur={s.beat('earlier').end - E} size={90} lines={[{text: '18 MONTHS EARLIER', at: 4}]} />}
+          {f < DK + 6 && <rect x={0} y={0} width={1920} height={1080} fill="#000" />}
         </>
       }
     />
@@ -191,12 +232,6 @@ export const S2: React.FC = () => {
           {phase === 'm2' && <Counter label="MONTH 2 · $0.00" pop={f - M2} />}
           {phase === 'm3' && <Counter label="MONTH 3 · $0.00" pop={f - M3} />}
           {phase === 'sh' && <SL id="b02" x={1100} y={200} size={58} />}
-          {phase === 'lines' && (
-            <>
-              <Caption text="I always said I'd save what was left." t={f - LI - 4} dur={66} />
-              <Caption text="There was never anything left." t={f - LI - 74} dur={s.duration - LI - 74} />
-            </>
-          )}
         </>
       }
     />
@@ -288,11 +323,8 @@ export const S3: React.FC = () => {
       overlay={
         <>
           <FilmLook frame={f} vignette={0.5} grain={0.07} tint={phase === 'night' || phase === 'lens' ? '#3a4a7a' : undefined} tintMode="soft-light" />
-          {phase === 'lunch' && <Caption text="Every payday, Marco did something weird." t={f - LU - 6} dur={LA - LU - 6} />}
-          {phase === 'laugh' && <Caption text={'"$25? What\'s that going to do?"'} t={f - LA - 6} dur={PO - LA - 6} />}
-          {phase === 'stop' && <Caption text="$2,300. Twenty-five at a time." t={f - ST - 4} dur={NI - ST - 4} />}
+          {phase === 'stop' && <NL id="n02" />}
           {phase === 'night' && <Counter label="PAYDAY 1" pop={f - NI - 30} />}
-          {phase === 'night' && <Caption text="$25. First. Before anything else." t={f - NI - 34} dur={LE - NI - 34} />}
           {phase === 'lens' && <SL id="b03" x={1060} y={150} size={58} />}
         </>
       }
@@ -363,10 +395,8 @@ export const S4: React.FC = () => {
       overlay={
         <>
           <FilmLook frame={f} vignette={0.5} grain={0.07} />
-          <Counter label={phase === 'p8' ? 'PAYDAY 8' : `PAYDAY ${phase === 'p5' ? marks : phase.slice(1)}`} pop={phase === 'p5' ? (f - P5) % 24 : f - st} />
+          <Counter label={phase === 'p8' ? 'PAYDAY 8 · $200' : `PAYDAY ${phase === 'p5' ? marks : phase.slice(1)}`} pop={phase === 'p5' ? (f - P5) % 24 : f - st} />
           {phase === 'p4' && <SL id="b04" x={1000} y={180} size={58} />}
-          {phase === 'p3' && <Caption text="It was never the money. It was the wanting." t={f - P3 - 8} dur={P4 - P3 - 8} />}
-          {phase === 'p8' && <Caption text="$200. The most I had ever saved." t={f - P8 - 14} dur={s.duration - P8 - 14} />}
         </>
       }
     />

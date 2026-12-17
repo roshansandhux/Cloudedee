@@ -274,5 +274,16 @@
     },
     "bubble": "mom",
     "note": "Finn Sticks fs06 – Finn's mom, teal notebook, bun."
+  },
+  "fsNarrator2": {
+    "name": "Narrator (third person)",
+    "voice": "Microsoft Edge en-US-ChristopherNeural (free) – deep, calm",
+    "voice_id": "",
+    "tts": {
+      "engine": "edge",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-8%"
+    },
+    "note": "Owner-picked third-person narrator (sample 2 Christopher) from fs11 DAY 1 remake on. Used with very little narration; captions drawn in the episode."
   }
 }
