@@ -1,0 +1,882 @@
+[
+ {
+  "word": "Hackers",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "word": "tried",
+  "start": 0.48,
+  "end": 0.69
+ },
+ {
+  "word": "to",
+  "start": 0.69,
+  "end": 0.77
+ },
+ {
+  "word": "steal",
+  "start": 0.77,
+  "end": 1.11
+ },
+ {
+  "word": "almost",
+  "start": 1.11,
+  "end": 1.46
+ },
+ {
+  "word": "one",
+  "start": 1.46,
+  "end": 1.87
+ },
+ {
+  "word": "billion",
+  "start": 1.87,
+  "end": 2.43
+ },
+ {
+  "word": "dollars",
+  "start": 2.43,
+  "end": 2.89
+ },
+ {
+  "word": "from",
+  "start": 2.89,
+  "end": 3.04
+ },
+ {
+  "word": "a",
+  "start": 3.04,
+  "end": 3.08
+ },
+ {
+  "word": "country's",
+  "start": 3.08,
+  "end": 3.49
+ },
+ {
+  "word": "central",
+  "start": 3.49,
+  "end": 3.87
+ },
+ {
+  "word": "bank",
+  "start": 3.87,
+  "end": 4.26
+ },
+ {
+  "word": "And",
+  "start": 4.71,
+  "end": 4.83
+ },
+ {
+  "word": "a",
+  "start": 4.83,
+  "end": 4.89
+ },
+ {
+  "word": "typo",
+  "start": 4.89,
+  "end": 5.47
+ },
+ {
+  "word": "helped",
+  "start": 5.47,
+  "end": 5.83
+ },
+ {
+  "word": "stop",
+  "start": 5.83,
+  "end": 6.22
+ },
+ {
+  "word": "them",
+  "start": 6.22,
+  "end": 6.56
+ },
+ {
+  "word": "Not",
+  "start": 6.99,
+  "end": 7.17
+ },
+ {
+  "word": "a",
+  "start": 7.17,
+  "end": 7.21
+ },
+ {
+  "word": "firewall",
+  "start": 7.21,
+  "end": 8.01
+ },
+ {
+  "word": "Not",
+  "start": 8.25,
+  "end": 8.46
+ },
+ {
+  "word": "the",
+  "start": 8.46,
+  "end": 8.55
+ },
+ {
+  "word": "police",
+  "start": 8.55,
+  "end": 9.15
+ },
+ {
+  "word": "A",
+  "start": 9.53,
+  "end": 9.59
+ },
+ {
+  "word": "spelling",
+  "start": 9.59,
+  "end": 10.11
+ },
+ {
+  "word": "mistake",
+  "start": 10.11,
+  "end": 10.71
+ },
+ {
+  "word": "February",
+  "start": 11.21,
+  "end": 11.83
+ },
+ {
+  "word": "2016",
+  "start": 11.83,
+  "end": 12.8
+ },
+ {
+  "word": "Hackers",
+  "start": 13.22,
+  "end": 13.6
+ },
+ {
+  "word": "broke",
+  "start": 13.6,
+  "end": 13.85
+ },
+ {
+  "word": "into",
+  "start": 13.85,
+  "end": 14.04
+ },
+ {
+  "word": "Bangladesh's",
+  "start": 14.04,
+  "end": 14.59
+ },
+ {
+  "word": "central",
+  "start": 14.59,
+  "end": 15.08
+ },
+ {
+  "word": "bank",
+  "start": 15.08,
+  "end": 15.44
+ },
+ {
+  "word": "and",
+  "start": 15.44,
+  "end": 15.69
+ },
+ {
+  "word": "used",
+  "start": 15.69,
+  "end": 15.92
+ },
+ {
+  "word": "its",
+  "start": 15.92,
+  "end": 16.09
+ },
+ {
+  "word": "own",
+  "start": 16.09,
+  "end": 16.39
+ },
+ {
+  "word": "Swift",
+  "start": 16.39,
+  "end": 16.76
+ },
+ {
+  "word": "connection",
+  "start": 16.76,
+  "end": 17.21
+ },
+ {
+  "word": "to",
+  "start": 17.21,
+  "end": 17.31
+ },
+ {
+  "word": "send",
+  "start": 17.31,
+  "end": 17.56
+ },
+ {
+  "word": "payment",
+  "start": 17.56,
+  "end": 17.94
+ },
+ {
+  "word": "orders",
+  "start": 17.94,
+  "end": 18.3
+ },
+ {
+  "word": "to",
+  "start": 18.3,
+  "end": 18.42
+ },
+ {
+  "word": "its",
+  "start": 18.42,
+  "end": 18.55
+ },
+ {
+  "word": "account",
+  "start": 18.55,
+  "end": 18.9
+ },
+ {
+  "word": "in",
+  "start": 18.9,
+  "end": 18.98
+ },
+ {
+  "word": "New",
+  "start": 18.98,
+  "end": 19.16
+ },
+ {
+  "word": "York",
+  "start": 19.16,
+  "end": 19.58
+ },
+ {
+  "word": "Thirty-five",
+  "start": 19.98,
+  "end": 20.65
+ },
+ {
+  "word": "orders",
+  "start": 20.65,
+  "end": 21.25
+ },
+ {
+  "word": "Nearly",
+  "start": 21.51,
+  "end": 21.84
+ },
+ {
+  "word": "one",
+  "start": 21.84,
+  "end": 22.28
+ },
+ {
+  "word": "billion",
+  "start": 22.28,
+  "end": 22.79
+ },
+ {
+  "word": "dollars",
+  "start": 22.79,
+  "end": 23.42
+ },
+ {
+  "word": "They",
+  "start": 23.85,
+  "end": 23.96
+ },
+ {
+  "word": "timed",
+  "start": 23.96,
+  "end": 24.25
+ },
+ {
+  "word": "it",
+  "start": 24.25,
+  "end": 24.33
+ },
+ {
+  "word": "for",
+  "start": 24.33,
+  "end": 24.46
+ },
+ {
+  "word": "the",
+  "start": 24.46,
+  "end": 24.54
+ },
+ {
+  "word": "weekend",
+  "start": 24.54,
+  "end": 25.12
+ },
+ {
+  "word": "and",
+  "start": 25.12,
+  "end": 25.31
+ },
+ {
+  "word": "even",
+  "start": 25.31,
+  "end": 25.62
+ },
+ {
+  "word": "tampered",
+  "start": 25.62,
+  "end": 26.02
+ },
+ {
+  "word": "with",
+  "start": 26.02,
+  "end": 26.15
+ },
+ {
+  "word": "the",
+  "start": 26.15,
+  "end": 26.22
+ },
+ {
+  "word": "printer",
+  "start": 26.22,
+  "end": 26.77
+ },
+ {
+  "word": "so",
+  "start": 26.77,
+  "end": 26.93
+ },
+ {
+  "word": "nobody",
+  "start": 26.93,
+  "end": 27.44
+ },
+ {
+  "word": "would",
+  "start": 27.44,
+  "end": 27.6
+ },
+ {
+  "word": "see",
+  "start": 27.6,
+  "end": 27.78
+ },
+ {
+  "word": "the",
+  "start": 27.78,
+  "end": 27.85
+ },
+ {
+  "word": "confirmations",
+  "start": 27.85,
+  "end": 28.81
+ },
+ {
+  "word": "So",
+  "start": 29.2,
+  "end": 29.5
+ },
+ {
+  "word": "how",
+  "start": 29.5,
+  "end": 29.76
+ },
+ {
+  "word": "do",
+  "start": 29.76,
+  "end": 29.87
+ },
+ {
+  "word": "you",
+  "start": 29.87,
+  "end": 29.93
+ },
+ {
+  "word": "stop",
+  "start": 29.93,
+  "end": 30.26
+ },
+ {
+  "word": "thieves",
+  "start": 30.26,
+  "end": 30.74
+ },
+ {
+  "word": "who",
+  "start": 30.74,
+  "end": 30.81
+ },
+ {
+  "word": "are",
+  "start": 30.81,
+  "end": 30.9
+ },
+ {
+  "word": "using",
+  "start": 30.9,
+  "end": 31.25
+ },
+ {
+  "word": "the",
+  "start": 31.25,
+  "end": 31.32
+ },
+ {
+  "word": "bank's",
+  "start": 31.32,
+  "end": 31.79
+ },
+ {
+  "word": "own",
+  "start": 31.79,
+  "end": 32.1
+ },
+ {
+  "word": "keys",
+  "start": 32.1,
+  "end": 32.69
+ },
+ {
+  "word": "Most",
+  "start": 33.09,
+  "end": 33.33
+ },
+ {
+  "word": "of",
+  "start": 33.33,
+  "end": 33.4
+ },
+ {
+  "word": "the",
+  "start": 33.4,
+  "end": 33.53
+ },
+ {
+  "word": "orders",
+  "start": 33.53,
+  "end": 33.87
+ },
+ {
+  "word": "were",
+  "start": 33.87,
+  "end": 33.97
+ },
+ {
+  "word": "held",
+  "start": 33.97,
+  "end": 34.38
+ },
+ {
+  "word": "But",
+  "start": 34.66,
+  "end": 34.81
+ },
+ {
+  "word": "five",
+  "start": 34.81,
+  "end": 35.33
+ },
+ {
+  "word": "slipped",
+  "start": 35.33,
+  "end": 35.71
+ },
+ {
+  "word": "through",
+  "start": 35.71,
+  "end": 36.11
+ },
+ {
+  "word": "One",
+  "start": 36.39,
+  "end": 36.54
+ },
+ {
+  "word": "hundred",
+  "start": 36.54,
+  "end": 37.02
+ },
+ {
+  "word": "and",
+  "start": 37.02,
+  "end": 37.19
+ },
+ {
+  "word": "one",
+  "start": 37.19,
+  "end": 37.58
+ },
+ {
+  "word": "million",
+  "start": 37.58,
+  "end": 38.04
+ },
+ {
+  "word": "dollars",
+  "start": 38.04,
+  "end": 38.64
+ },
+ {
+  "word": "Twenty",
+  "start": 39.02,
+  "end": 39.36
+ },
+ {
+  "word": "million",
+  "start": 39.36,
+  "end": 39.7
+ },
+ {
+  "word": "of",
+  "start": 39.7,
+  "end": 39.82
+ },
+ {
+  "word": "it",
+  "start": 39.82,
+  "end": 39.93
+ },
+ {
+  "word": "was",
+  "start": 39.93,
+  "end": 40.1
+ },
+ {
+  "word": "racing",
+  "start": 40.1,
+  "end": 40.52
+ },
+ {
+  "word": "to",
+  "start": 40.52,
+  "end": 40.61
+ },
+ {
+  "word": "Sri",
+  "start": 40.61,
+  "end": 40.84
+ },
+ {
+  "word": "Lanka",
+  "start": 40.84,
+  "end": 41.31
+ },
+ {
+  "word": "to",
+  "start": 41.45,
+  "end": 41.59
+ },
+ {
+  "word": "a",
+  "start": 41.59,
+  "end": 41.63
+ },
+ {
+  "word": "so-called",
+  "start": 41.63,
+  "end": 42.31
+ },
+ {
+  "word": "foundation",
+  "start": 42.31,
+  "end": 43.17
+ },
+ {
+  "word": "But",
+  "start": 43.63,
+  "end": 43.89
+ },
+ {
+  "word": "the",
+  "start": 43.89,
+  "end": 44.0
+ },
+ {
+  "word": "hackers",
+  "start": 44.0,
+  "end": 44.5
+ },
+ {
+  "word": "spelled",
+  "start": 44.5,
+  "end": 44.78
+ },
+ {
+  "word": "foundation",
+  "start": 44.78,
+  "end": 45.54
+ },
+ {
+  "word": "F",
+  "start": 45.84,
+  "end": 46.12
+ },
+ {
+  "word": "A",
+  "start": 46.12,
+  "end": 46.15
+ },
+ {
+  "word": "N",
+  "start": 46.15,
+  "end": 46.89
+ },
+ {
+  "word": "dation",
+  "start": 47.16,
+  "end": 47.69
+ },
+ {
+  "word": "A",
+  "start": 48.04,
+  "end": 48.13
+ },
+ {
+  "word": "bank",
+  "start": 48.13,
+  "end": 48.37
+ },
+ {
+  "word": "in",
+  "start": 48.37,
+  "end": 48.46
+ },
+ {
+  "word": "the",
+  "start": 48.46,
+  "end": 48.53
+ },
+ {
+  "word": "middle",
+  "start": 48.53,
+  "end": 48.79
+ },
+ {
+  "word": "noticed",
+  "start": 48.79,
+  "end": 49.49
+ },
+ {
+  "word": "asked",
+  "start": 49.49,
+  "end": 49.78
+ },
+ {
+  "word": "questions",
+  "start": 49.78,
+  "end": 50.51
+ },
+ {
+  "word": "and",
+  "start": 50.51,
+  "end": 50.67
+ },
+ {
+  "word": "the",
+  "start": 50.67,
+  "end": 50.73
+ },
+ {
+  "word": "payment",
+  "start": 50.73,
+  "end": 51.14
+ },
+ {
+  "word": "was",
+  "start": 51.14,
+  "end": 51.27
+ },
+ {
+  "word": "stopped",
+  "start": 51.27,
+  "end": 51.85
+ },
+ {
+  "word": "The",
+  "start": 52.13,
+  "end": 52.3
+ },
+ {
+  "word": "crazy",
+  "start": 52.3,
+  "end": 52.78
+ },
+ {
+  "word": "part",
+  "start": 52.78,
+  "end": 53.18
+ },
+ {
+  "word": "Swift",
+  "start": 53.42,
+  "end": 53.91
+ },
+ {
+  "word": "was",
+  "start": 53.91,
+  "end": 54.06
+ },
+ {
+  "word": "never",
+  "start": 54.06,
+  "end": 54.43
+ },
+ {
+  "word": "hacked",
+  "start": 54.43,
+  "end": 54.92
+ },
+ {
+  "word": "Money",
+  "start": 55.27,
+  "end": 55.56
+ },
+ {
+  "word": "doesn't",
+  "start": 55.56,
+  "end": 55.8
+ },
+ {
+  "word": "really",
+  "start": 55.8,
+  "end": 56.05
+ },
+ {
+  "word": "move",
+  "start": 56.05,
+  "end": 56.52
+ },
+ {
+  "word": "Messages",
+  "start": 56.81,
+  "end": 57.4
+ },
+ {
+  "word": "do",
+  "start": 57.4,
+  "end": 57.7
+ },
+ {
+  "word": "Want",
+  "start": 58.19,
+  "end": 58.33
+ },
+ {
+  "word": "to",
+  "start": 58.33,
+  "end": 58.39
+ },
+ {
+  "word": "see",
+  "start": 58.39,
+  "end": 58.57
+ },
+ {
+  "word": "how",
+  "start": 58.57,
+  "end": 58.73
+ },
+ {
+  "word": "a",
+  "start": 58.73,
+  "end": 58.81
+ },
+ {
+  "word": "message",
+  "start": 58.81,
+  "end": 59.24
+ },
+ {
+  "word": "turns",
+  "start": 59.24,
+  "end": 59.49
+ },
+ {
+  "word": "into",
+  "start": 59.49,
+  "end": 59.72
+ },
+ {
+  "word": "money",
+  "start": 59.72,
+  "end": 60.09
+ },
+ {
+  "word": "The",
+  "start": 60.42,
+  "end": 60.5
+ },
+ {
+  "word": "full",
+  "start": 60.5,
+  "end": 60.8
+ },
+ {
+  "word": "documentary",
+  "start": 60.8,
+  "end": 61.49
+ },
+ {
+  "word": "is",
+  "start": 61.49,
+  "end": 61.6
+ },
+ {
+  "word": "on",
+  "start": 61.6,
+  "end": 61.73
+ },
+ {
+  "word": "our",
+  "start": 61.73,
+  "end": 61.81
+ },
+ {
+  "word": "YouTube",
+  "start": 61.81,
+  "end": 62.22
+ },
+ {
+  "word": "channel",
+  "start": 62.22,
+  "end": 62.63
+ },
+ {
+  "word": "Tap",
+  "start": 62.9,
+  "end": 63.11
+ },
+ {
+  "word": "the",
+  "start": 63.11,
+  "end": 63.21
+ },
+ {
+  "word": "link",
+  "start": 63.21,
+  "end": 63.46
+ },
+ {
+  "word": "below",
+  "start": 63.46,
+  "end": 63.73
+ },
+ {
+  "word": "the",
+  "start": 63.73,
+  "end": 63.83
+ },
+ {
+  "word": "title",
+  "start": 63.83,
+  "end": 64.26
+ }
+]
