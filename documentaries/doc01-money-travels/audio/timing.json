@@ -1,0 +1,94 @@
+{
+ "total": 63.008,
+ "frames": 1890,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "You tap your card for a five-dollar coffee.",
+   "start": 1.0,
+   "end": 3.384,
+   "f0": 30,
+   "f1": 102
+  },
+  {
+   "id": "l02",
+   "text": "Two seconds later. Approved.",
+   "start": 3.884,
+   "end": 6.692,
+   "f0": 117,
+   "f1": 201
+  },
+  {
+   "id": "l03",
+   "text": "In those two seconds, a message raced from the caf\u00e9 to a card network, to your bank, and back.",
+   "start": 7.292,
+   "end": 13.123,
+   "f0": 219,
+   "f1": 394
+  },
+  {
+   "id": "l04",
+   "text": "But here's the strange part. Your five dollars didn't move.",
+   "start": 13.573,
+   "end": 17.76,
+   "f0": 407,
+   "f1": 533
+  },
+  {
+   "id": "l05",
+   "text": "What travelled was a question: can this person pay? Your bank said yes. That's authorization.",
+   "start": 18.46,
+   "end": 25.738,
+   "f0": 554,
+   "f1": 772
+  },
+  {
+   "id": "l06",
+   "text": "The money moves later, when banks add up thousands of payments and settle the difference.",
+   "start": 26.188,
+   "end": 30.781,
+   "f0": 786,
+   "f1": 923
+  },
+  {
+   "id": "l07",
+   "text": "Now multiply that coffee. In one year, Visa alone processed two hundred fifty-seven billion transactions.",
+   "start": 31.481,
+   "end": 39.023,
+   "f0": 944,
+   "f1": 1171
+  },
+  {
+   "id": "l08",
+   "text": "Every day, over nine trillion dollars changes hands in currency markets.",
+   "start": 39.423,
+   "end": 43.948,
+   "f0": 1183,
+   "f1": 1318
+  },
+  {
+   "id": "l09",
+   "text": "And almost none of it is cash. In America, notes and coins are about one dollar in nine.",
+   "start": 44.548,
+   "end": 51.033,
+   "f0": 1336,
+   "f1": 1531
+  },
+  {
+   "id": "l10",
+   "text": "The rest is numbers in databases.",
+   "start": 51.433,
+   "end": 53.521,
+   "f0": 1543,
+   "f1": 1606
+  },
+  {
+   "id": "l11",
+   "text": "So if money is just a record... who keeps the records? And what happens when it crosses an ocean?",
+   "start": 54.321,
+   "end": 60.408,
+   "f0": 1630,
+   "f1": 1812
+  }
+ ]
+}
