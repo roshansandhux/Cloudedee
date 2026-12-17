@@ -39,3 +39,6 @@ StickStory-Pack/00-setup/engine/src/videos/doc01-money/Sample.tsx   the scenes, 
 5. Score + SFX: `python3 tools/make_doc01_full_audio.py timing.json .` → `music.wav`, `sfx.wav` (noise-free).
 6. Mix: `python3 full/audio/mix.py` → `full_mix.wav` (music −24 dB under speech / −14 dB in gaps, SFX ×0.42, loudnorm −16 LUFS).
 7. Render: `bash ../tools/render_long.sh Doc01Full <out.mp4> public/doc01/full_mix.wav 60` (chunked, resumable).
+
+### Voice update (2026-12-17, owner pick = sample 10)
+`python3 StickStory-Pack/00-setup/tools/voice/doc_voice.py full/script full/audio/trim am_fenrir` (base speed 0.90, per-sentence acting, heavy warm chain, no breaths/noise) → `assemble.py` (cold-open lines anchored to the sample timing in `timing_christopher.json`) → `make_doc01_full_audio.py` → `mix.py`. Result 21:44, 153 wpm. Use the same command for every next documentary.

@@ -15,14 +15,14 @@ The surprising answer: money almost never travels. Messages do – and trust set
 Chapters:
 0:00 Intro
 1:04 The Message
-3:12 The Record Keepers
-6:06 Crossing the Ocean
-8:15 The Messenger
-10:32 The Exchange
-12:41 The Cost of Going Home
-15:00 When the Pipes Break
-17:29 The New Roads
-20:00 The Answer
+3:09 The Record Keepers
+6:05 Crossing the Ocean
+8:13 The Messenger
+10:33 The Exchange
+12:44 The Cost of Going Home
+15:06 When the Pipes Break
+17:40 The New Roads
+20:23 The Answer
 
 Sources: Federal Reserve, Nacha, Swift, BIS, World Bank, CLS, Safaricom, NPCI, Banco Central do Brasil, FSB, Council of the EU, Reuters (full list in the pinned comment / sources.md).
 Not financial advice. All visuals are original animations; some numbers are illustrative and labelled on screen.

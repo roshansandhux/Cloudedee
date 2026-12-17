@@ -28,3 +28,7 @@
 | Finn | Owner's character, redrawn in code | Suit lightened (slate navy + rim light) so he no longer reads as a black silhouette. |
 | `youtube-agent-skill` (github.com/Jakeschincariol/youtube-agent-skill) | MIT | Installed as Claude skills (`.claude/skills/yt-*`) and used **only as a scriptwriting method** (hook scoring, retention beats). No code or text from it is in the video. Licence copied as `YT-AGENT-SKILL-LICENSE`. |
 | Narration | edge-tts, en-US-ChristopherNeural | Same caveat as above: for safe monetisation, regenerate through Azure AI Speech (same voice, official licence). |
+
+## Update 2026-12-17 – full episode narrator changed to Kokoro
+| Narration (full episode) | Kokoro-82M, voice **am_fenrir** (offline, `StickStory-Pack/00-setup/tools/voice/doc_voice.py`) | ✅ Apache-2.0 – commercial / monetised use allowed | Free |
+The Christopher/edge-tts note above now applies only to the 60-second sample. The full episode uses no edge-tts audio.
