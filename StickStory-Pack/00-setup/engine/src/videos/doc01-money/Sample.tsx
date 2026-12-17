@@ -12,7 +12,7 @@ import {TerminalIcon, BankIcon, HubIcon, CafeIcon, Banknote, CardIcon, CoffeeCup
 export const DOC01_DUR = 1890;
 
 // ---------------------------------------------------------------- S1a: café (wide)
-const Cafe: React.FC<{f: number}> = ({f}) => {
+export const Cafe: React.FC<{f: number}> = ({f}) => {
   const z = keys(f, [[0, 1.0], [118, 1.09]]); const px = keys(f, [[0, 0], [118, -40]]);
   const tap = ramp(f, 62, 96, easeOut);
   return (
