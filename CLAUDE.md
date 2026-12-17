@@ -350,7 +350,15 @@ Same engine, its own library in `src/finnsticks/` and episodes `fsXX` in `src/ep
   front door/landing, street with SNAPCART van, brain control room, app world, kitchen stove, park.
 - New audio: sfx orderDing doorbell tapeRip; music craving. New cast: Gus (no voice).
 
-### fs11 – "DAY 1." – $25 Before Anything Else (≈ 3:20, SILENT-FILM STYLE, REMADE on owner's request – "use the old BET style")
+### fs11 – "DAY 1." – $25 Before Anything Else (THIRD-PERSON version, final – owner's 3rd remake)
+- **Third-person style (owner's request, modelled on a "DISCIPLINE | An Animated Short Film" reference):** narrator
+  `fsNarrator2` = Edge **en-US-ChristopherNeural** at −8 % (owner picked sample "2 Christopher"; `tts.engine:"edge"` in
+  cast.json, handled by `scripts/tts-local.py`). VERY LITTLE narration (11 short lines n01–n11) – animation tells the story;
+  every narrator line shows as a white boxed caption (`NL` in fs11/scenes.tsx); Shadow keeps his usual voice + red words.
+- Hook = **THE COUNT** (owner: "don't start with the snow"): macro of $20 bills slapped on Dale's counter, 4:58 PM clock,
+  till "$612", count stops at $600, claws: "you're short." → title → "18 MONTHS EARLIER". The snow breakdown moved to act 8;
+  the count reprise there reaches $650 ($25 × 26) and the claws retract.
+- Earlier versions (voicemail hook; BET-style silent snow hook) were replaced. Story below is unchanged otherwise.
 - Only Shadow speaks (b01–b09, usual voice) + red words; white boxed lines; counters MONTH n · $0.00 / PAYDAY n / DAY 1 / TONIGHT / NEXT MORNING.
 - Shadow = TOO SMALL: giant **magnifying glass** (`magnifier`, `magTilt` props) that makes every treat look bigger than $25.
 - Hook (new style: SNOW BREAKDOWN): 9:47 PM, −12°, Highway 9, dead car, hazards, Finn kicks the tyre, 4% battery, $12.40,
