@@ -18,7 +18,7 @@ from kokoro_onnx import Kokoro
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL = os.path.normpath(os.path.join(HERE, '../../../01-assets/tts'))
 SR = 48000
-BASE_SPEED = 0.95
+BASE_SPEED = 0.90
 HEAVY_PITCH = 0.965          # ≈ −0.6 semitone, formants kept
 TENSE = {'heist', 'typo', 'russia', 'herstatt', 'derisk', 'cost'}
 WARM = {'finale', 'finale2', 'finale3', 'outro', 'ana', 'remit'}
