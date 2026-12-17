@@ -146,8 +146,8 @@ export const BigStat: React.FC<{x: number; y: number; at: number; kicker?: strin
 };
 
 /** stamp that slams in */
-export const Stamp: React.FC<{x: number; y: number; at: number; text: string; color?: string; rot?: number; size?: number}> = ({x, y, at, text, color = T.red, rot = -8, size = 64}) => {
-  const f = useCurrentFrame(); const t = ramp(f, at, at + 8, easeOut); if (f < at) return null;
+export const Stamp: React.FC<{x: number; y: number; at: number; text: string; color?: string; rot?: number; size?: number; out?: number}> = ({x, y, at, text, color = T.red, rot = -8, size = 64, out}) => {
+  const f = useCurrentFrame(); const t = ramp(f, at, at + 8, easeOut) * (out !== undefined ? 1 - ramp(f, out, out + 10) : 1); if (f < at || t <= 0) return null;
   const sc = 2.2 - 1.2 * t;
   return (
     <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${sc})`, opacity: t, border: `6px solid ${color}`, borderRadius: 10, padding: '6px 26px',

@@ -58,6 +58,7 @@ import { Thumb1 as F28T1, Thumb2 as F28T2, Thumb3 as F28T3 } from "./videos/fin2
 import { Fin27VideoB, B_DUR as F27B_DUR } from "./videos/fin27-free/VideoB";
 import { DocTest } from "./videos/doc01-money/Test";
 import { Doc01Sample, DOC01_DUR } from "./videos/doc01-money/Sample";
+import { Doc01Full, DOC01_FULL_DUR } from "./videos/doc01-money/full/Full";
 import { Thumb1 as F27T1, Thumb2 as F27T2, Thumb3 as F27T3 } from "./videos/fin27-free/Thumbs";
 import { Fin26VideoB, B_DUR as F26B_DUR } from "./videos/fin26-minimum/VideoB";
 import { Thumb1 as F26T1, Thumb2 as F26T2, Thumb3 as F26T3 } from "./videos/fin26-minimum/Thumbs";
@@ -178,6 +179,7 @@ export const Root: React.FC = () => <>
       <Composition id="Fin31Thumb3" component={F31T3} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="Fin31SubsB" component={Fin31VideoB} durationInFrames={Math.ceil(F31B_DUR * 30)} fps={30} width={1920} height={1080} />
       <Composition id="Doc01Sample" component={Doc01Sample} durationInFrames={DOC01_DUR} fps={30} width={1920} height={1080} />
+      <Composition id="Doc01Full" component={Doc01Full} durationInFrames={DOC01_FULL_DUR} fps={30} width={1920} height={1080} />
       <Composition id="DocTest" component={DocTest} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="PosterCompare" component={PosterCompare} durationInFrames={1} fps={30} width={1920} height={1080} />
       <Composition id="PosterOneDay" component={PosterOneDay} durationInFrames={1} fps={30} width={1920} height={1080} />

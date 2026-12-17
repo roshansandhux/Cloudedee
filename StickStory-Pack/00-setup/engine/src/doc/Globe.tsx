@@ -149,8 +149,8 @@ export const Globe: React.FC<{
 /** flat Equal Earth world map (dark), with arcs and labelled hubs */
 export const FlatMap: React.FC<{
   scale?: number; tx?: number; ty?: number; arcs?: Arc[]; hubs?: {name: string; o: number; dx?: number; dy?: number; color?: string; label?: string; size?: number}[]; o?: number; lights?: number;
-  focus?: LonLat; at?: [number, number]; landColor?: [string, string]; children?: (proj: (p: LonLat) => [number, number]) => React.ReactNode;
-}> = ({scale = 330, tx: tx0 = 960, ty: ty0 = 560, arcs = [], hubs = [], o = 1, lights = 0.6, focus, at = [960, 540], landColor = ['#172a45', '#0f1d31'], children}) => {
+  focus?: LonLat; at?: [number, number]; landColor?: [string, string]; ocean?: string; edge?: string; children?: (proj: (p: LonLat) => [number, number]) => React.ReactNode;
+}> = ({scale = 330, tx: tx0 = 960, ty: ty0 = 560, arcs = [], hubs = [], o = 1, lights = 0.6, focus, at = [960, 540], landColor = ['#172a45', '#0f1d31'], ocean = '#060d18', edge = 'rgba(140,190,255,0.3)', children}) => {
   const f = useCurrentFrame();
   let tx = tx0, ty = ty0;
   if (focus) { const p0 = geoEqualEarth().scale(scale).translate([0, 0])(focus)!; tx = at[0] - p0[0]; ty = at[1] - p0[1]; }
@@ -164,9 +164,9 @@ export const FlatMap: React.FC<{
         <filter id="mGlowBig" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" /></filter>
         <linearGradient id="mLand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={landColor[0]} /><stop offset="1" stopColor={landColor[1]} /></linearGradient>
       </defs>
-      <path d={outline} fill="#060d18" stroke="rgba(120,170,230,0.18)" strokeWidth={1.2} />
+      <path d={outline} fill={ocean} stroke="rgba(120,170,230,0.18)" strokeWidth={1.2} />
       <path d={gratD} fill="none" stroke="rgba(120,170,230,0.06)" strokeWidth={1} />
-      <path d={landD} fill="url(#mLand)" stroke="rgba(140,190,255,0.3)" strokeWidth={0.8} />
+      <path d={landD} fill="url(#mLand)" stroke={edge} strokeWidth={0.8} />
       {lights > 0 && LIGHTS.map((L, i) => {
         const xy = proj(L.p); if (!xy) return null; const tw = 0.75 + 0.25 * Math.sin(f / 9 + L.s * 40);
         return <circle key={i} cx={xy[0]} cy={xy[1]} r={0.7 + L.w * 1.3} fill={`rgba(255,${200 + L.w * 40},${130 + L.w * 60},${L.w * tw * lights})`} />;
