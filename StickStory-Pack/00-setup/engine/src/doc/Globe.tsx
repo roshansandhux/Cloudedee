@@ -26,6 +26,10 @@ export const CITIES: Record<string, LonLat> = {
   'Jakarta': [106.85, -6.21], 'Bangkok': [100.5, 13.76], 'Manila': [120.98, 14.6], 'Nairobi': [36.82, -1.29], 'Lima': [-77.04, -12.05],
   'Bogotá': [-74.07, 4.71], 'Miami': [-80.19, 25.76], 'Dallas': [-96.8, 32.78], 'Atlanta': [-84.39, 33.75], 'Vancouver': [-123.12, 49.28],
   'Melbourne': [144.96, -37.81], 'Riyadh': [46.68, 24.71], 'Karachi': [67.0, 24.86], 'Dhaka': [90.41, 23.81], 'Osaka': [135.5, 34.69],
+  'Houston': [-95.37, 29.76], 'Brussels': [4.35, 50.85], 'Cologne': [6.96, 50.94], 'Fresno': [-119.79, 36.74], 'Colombo': [79.86, 6.93],
+  'Washington': [-77.04, 38.9], 'Boston': [-71.06, 42.36], 'Philadelphia': [-75.17, 39.95], 'Cleveland': [-81.69, 41.5], 'Richmond': [-77.44, 37.54],
+  'St. Louis': [-90.2, 38.63], 'Minneapolis': [-93.27, 44.98], 'Kansas City': [-94.58, 39.1], 'Rio de Janeiro': [-43.17, -22.91], 'Brasília': [-47.88, -15.79],
+  'Kampala': [32.58, 0.35], 'Mombasa': [39.67, -4.04], 'Kolkata': [88.36, 22.57], 'Bengaluru': [77.59, 12.97], 'Doha': [51.53, 25.29], 'Kyiv': [30.52, 50.45],
 };
 
 /** light points: Gaussian clusters around the cities + sparse points on land (pre-computed once) */
@@ -144,9 +148,12 @@ export const Globe: React.FC<{
 
 /** flat Equal Earth world map (dark), with arcs and labelled hubs */
 export const FlatMap: React.FC<{
-  scale?: number; tx?: number; ty?: number; arcs?: Arc[]; hubs?: {name: string; o: number; dx?: number; dy?: number}[]; o?: number; lights?: number;
-}> = ({scale = 330, tx = 960, ty = 560, arcs = [], hubs = [], o = 1, lights = 0.6}) => {
+  scale?: number; tx?: number; ty?: number; arcs?: Arc[]; hubs?: {name: string; o: number; dx?: number; dy?: number; color?: string; label?: string; size?: number}[]; o?: number; lights?: number;
+  focus?: LonLat; at?: [number, number]; landColor?: [string, string]; children?: (proj: (p: LonLat) => [number, number]) => React.ReactNode;
+}> = ({scale = 330, tx: tx0 = 960, ty: ty0 = 560, arcs = [], hubs = [], o = 1, lights = 0.6, focus, at = [960, 540], landColor = ['#172a45', '#0f1d31'], children}) => {
   const f = useCurrentFrame();
+  let tx = tx0, ty = ty0;
+  if (focus) { const p0 = geoEqualEarth().scale(scale).translate([0, 0])(focus)!; tx = at[0] - p0[0]; ty = at[1] - p0[1]; }
   const proj = useMemo(() => geoEqualEarth().scale(scale).translate([tx, ty]), [scale, tx, ty]);
   const path = geoPath(proj); const landD = useMemo(() => path(LAND50) || '', [scale, tx, ty]); const gratD = useMemo(() => path(GRAT) || '', [scale, tx, ty]);
   const outline = useMemo(() => path({type: 'Sphere'} as any) || '', [scale, tx, ty]);
@@ -155,7 +162,7 @@ export const FlatMap: React.FC<{
       <defs>
         <filter id="mGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" /></filter>
         <filter id="mGlowBig" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" /></filter>
-        <linearGradient id="mLand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#172a45" /><stop offset="1" stopColor="#0f1d31" /></linearGradient>
+        <linearGradient id="mLand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={landColor[0]} /><stop offset="1" stopColor={landColor[1]} /></linearGradient>
       </defs>
       <path d={outline} fill="#060d18" stroke="rgba(120,170,230,0.18)" strokeWidth={1.2} />
       <path d={gratD} fill="none" stroke="rgba(120,170,230,0.06)" strokeWidth={1} />
@@ -184,13 +191,14 @@ export const FlatMap: React.FC<{
         const p = CITIES[h.name]; if (!p || h.o <= 0) return null; const xy = proj(p)!; const pulse = (f % 50) / 50;
         return (
           <g key={i} opacity={h.o}>
-            <circle cx={xy[0]} cy={xy[1]} r={7 + pulse * 26} fill="none" stroke={T.gold} strokeWidth={2} opacity={1 - pulse} />
-            <circle cx={xy[0]} cy={xy[1]} r={11} fill={T.gold} filter="url(#mGlowBig)" />
-            <circle cx={xy[0]} cy={xy[1]} r={5.5} fill="#fff" />
-            <text x={xy[0] + (h.dx ?? 16)} y={xy[1] + (h.dy ?? -18)} fill={T.text} fontFamily={F.head} fontWeight={800} fontSize={21} letterSpacing={2.5}>{h.name.toUpperCase()}</text>
+            <circle cx={xy[0]} cy={xy[1]} r={(7 + pulse * 26) * (h.size ?? 1)} fill="none" stroke={h.color ?? T.gold} strokeWidth={2} opacity={1 - pulse} />
+            <circle cx={xy[0]} cy={xy[1]} r={11 * (h.size ?? 1)} fill={h.color ?? T.gold} filter="url(#mGlowBig)" />
+            <circle cx={xy[0]} cy={xy[1]} r={5.5 * (h.size ?? 1)} fill="#fff" />
+            {h.label !== '' && <text x={xy[0] + (h.dx ?? 16)} y={xy[1] + (h.dy ?? -18)} fill={T.text} fontFamily={F.head} fontWeight={800} fontSize={21} letterSpacing={2.5} style={{paintOrder: 'stroke'}} stroke="rgba(3,8,16,0.85)" strokeWidth={5}>{(h.label ?? h.name).toUpperCase()}</text>}
           </g>
         );
       })}
+      {children && children((p) => proj(p) as [number, number])}
     </svg>
   );
 };

@@ -1,10 +1,10 @@
 // Finn (documentary look, from the owner's character image): big round head, dark side-swept hair,
-// T-shaped brow+eye marks, rosy nose and ears, black suit, white shirt, black tie, belt, black shoes.
+// T-shaped brow+eye marks, rosy nose and ears, dark slate suit (lit with a soft rim so he never reads as a black shape), white shirt, black tie, belt, black shoes.
 // Drawn in code so he can blink, breathe and change pose. Feet at (0,0), ~1000 units tall.
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
 
-const INK = '#141414', SKIN = '#f8c398', SKIN_SH = '#ec9b74', BLUSH = '#ee8466', HAIR = '#2b2320', SUIT = '#1d1d21', SUIT_HI = '#2a2a30', SHIRT = '#f4f4f4';
+const INK = '#141414', SKIN = '#f8c398', SKIN_SH = '#ec9b74', BLUSH = '#ee8466', HAIR = '#2b2320', SUIT = '#333c50', SUIT_HI = '#4a5571', SHIRT = '#f4f4f4';
 export type FinnPose = 'cross' | 'tap' | 'cup' | 'down';
 
 export const FinnSuit: React.FC<{
@@ -26,13 +26,13 @@ export const FinnSuit: React.FC<{
   return (
     <svg viewBox="-330 -1060 660 1080" width={660 * s} height={1080 * s}
       style={{position: 'absolute', left: x - 330 * s, top: y - 1060 * s, overflow: 'visible', transform: flip ? 'scaleX(-1)' : undefined,
-        filter: silhouette ? 'brightness(0.08) drop-shadow(0 0 10px rgba(242,184,75,0.9))' : 'drop-shadow(0 18px 24px rgba(0,0,0,0.45))', ...style}}>
+        filter: 'drop-shadow(0 0 1.6px rgba(190,220,255,0.95)) drop-shadow(0 0 16px rgba(111,214,255,0.30)) drop-shadow(0 18px 24px rgba(0,0,0,0.45))', ...style}}>
       {/* ground shadow */}
       <ellipse cx={5} cy={6} rx={230} ry={26} fill="rgba(0,0,0,0.35)" />
       <g transform={`scale(1,${1 + breath}) translate(0,0)`}>
         {/* shoes */}
-        <path d="M -200 -8 Q -205 -92 -120 -96 L -40 -96 Q -26 -60 -34 -4 Q -110 6 -200 -8 Z" fill="#161616" stroke={INK} strokeWidth={sw} strokeLinejoin="round" />
-        <path d="M 200 -8 Q 205 -92 120 -96 L 40 -96 Q 26 -60 34 -4 Q 110 6 200 -8 Z" fill="#161616" stroke={INK} strokeWidth={sw} strokeLinejoin="round" />
+        <path d="M -200 -8 Q -205 -92 -120 -96 L -40 -96 Q -26 -60 -34 -4 Q -110 6 -200 -8 Z" fill="#262a33" stroke={INK} strokeWidth={sw} strokeLinejoin="round" />
+        <path d="M 200 -8 Q 205 -92 120 -96 L 40 -96 Q 26 -60 34 -4 Q 110 6 200 -8 Z" fill="#262a33" stroke={INK} strokeWidth={sw} strokeLinejoin="round" />
         {/* trousers */}
         <path d="M -128 -370 L -150 -78 L -42 -78 L 6 -330 L 52 -78 L 158 -78 L 142 -370 Z" fill={SUIT} stroke={INK} strokeWidth={sw} strokeLinejoin="round" />
         <path d="M -100 -330 L -118 -95" stroke={SUIT_HI} strokeWidth={8} opacity={0.6} />
@@ -40,12 +40,12 @@ export const FinnSuit: React.FC<{
         <path d="M -150 -600 Q -170 -598 -168 -560 L -152 -336 Q 10 -318 160 -336 L 176 -560 Q 176 -600 150 -606 Q 10 -640 -150 -600 Z" fill={SUIT} stroke={INK} strokeWidth={sw} strokeLinejoin="round" />
         {/* shirt + tie */}
         <path d="M -42 -622 L 58 -622 L 40 -392 L -24 -392 Z" fill={SHIRT} stroke={INK} strokeWidth={sw * 0.7} strokeLinejoin="round" />
-        <path d="M -10 -620 L 30 -620 L 22 -592 L 34 -440 L 10 -412 L -12 -440 L -2 -592 Z" fill="#0c0c0e" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M -10 -620 L 30 -620 L 22 -592 L 34 -440 L 10 -412 L -12 -440 L -2 -592 Z" fill="#1b2130" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
         {/* lapels */}
         <path d="M -44 -624 L -96 -590 L -40 -470 L -24 -392 Z" fill={SUIT_HI} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
         <path d="M 60 -624 L 112 -590 L 56 -470 L 40 -392 Z" fill={SUIT_HI} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
         {/* belt */}
-        <rect x={-130} y={-394} width={272} height={30} fill="#111" stroke={INK} strokeWidth={6} />
+        <rect x={-130} y={-394} width={272} height={30} fill="#1f232b" stroke={INK} strokeWidth={6} />
         <rect x={0} y={-391} width={46} height={24} rx={4} fill="none" stroke="#9aa0a8" strokeWidth={6} />
         {/* arms */}
         {pose === 'cross' && <>
