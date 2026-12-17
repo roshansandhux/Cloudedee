@@ -61,6 +61,7 @@ import { Doc01Sample, DOC01_DUR } from "./videos/doc01-money/Sample";
 import { Doc01Full, DOC01_FULL_DUR } from "./videos/doc01-money/full/Full";
 import { Doc01Short1, DOC01_SHORT1_DUR } from "./videos/doc01-money/short1/Short1";
 import { Doc01Short2, DOC01_SHORT2_DUR } from "./videos/doc01-money/short1/Short2";
+import { Doc01Short3, DOC01_SHORT3_DUR } from "./videos/doc01-money/short1/Short3";
 import { Thumb1 as D01T1, Thumb2 as D01T2, Thumb3 as D01T3 } from "./videos/doc01-money/Thumbs";
 import { Thumb1 as F27T1, Thumb2 as F27T2, Thumb3 as F27T3 } from "./videos/fin27-free/Thumbs";
 import { Fin26VideoB, B_DUR as F26B_DUR } from "./videos/fin26-minimum/VideoB";
@@ -185,6 +186,7 @@ export const Root: React.FC = () => <>
       <Composition id="Doc01Thumb1" component={D01T1} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc01Thumb2" component={D01T2} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc01Thumb3" component={D01T3} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc01Short3" component={Doc01Short3} durationInFrames={DOC01_SHORT3_DUR} fps={30} width={1080} height={1920} />
       <Composition id="Doc01Short2" component={Doc01Short2} durationInFrames={DOC01_SHORT2_DUR} fps={30} width={1080} height={1920} />
       <Composition id="Doc01Short1" component={Doc01Short1} durationInFrames={DOC01_SHORT1_DUR} fps={30} width={1080} height={1920} />
       <Composition id="Doc01Full" component={Doc01Full} durationInFrames={DOC01_FULL_DUR} fps={30} width={1920} height={1080} />
