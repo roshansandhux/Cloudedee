@@ -1,0 +1,75 @@
+{
+"duration": 58.88,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.91,
+"text": "Free shipping can cost you more than shipping. One river ferry explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.15,
+"t2": 10.394,
+"text": "The ferry across the river costs one coin. But the ferryman has a sign. Carry five sacks, and you ride for free!"
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 10.634,
+"t2": 14.159,
+"text": "Three villagers come to the dock. Each one has three sacks to bring home."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 14.399,
+"t2": 17.318,
+"text": "Free ride? I'll just buy two more sacks at the market. Done!"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 17.558,
+"t2": 22.85,
+"text": "Those two extra sacks cost Tyler four coins. To save one coin. And he didn't even need them."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 23.09,
+"t2": 30.378,
+"text": "The second villager refuses to pay the ferryman at all. He swims across, holding his sacks over his head. Soggy bread for a week."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 30.618,
+"t2": 35.146,
+"text": "I pay my one coin and ride with my three sacks. I didn't come for more sacks."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 35.386,
+"t2": 40.986,
+"text": "Here's the twist. Tyler rode for free, and still paid the most. He saved one coin by spending four."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 41.226,
+"t2": 49.913,
+"text": "In real life, when a site says add a little more for free shipping, check the maths. Only add things you were going to buy anyway. Otherwise, just pay the shipping."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 50.653,
+"t2": 55.835,
+"text": "Comment FREE if a free shipping deal ever got you. And check out my channel, the link's in my bio!"
+}
+]
+}

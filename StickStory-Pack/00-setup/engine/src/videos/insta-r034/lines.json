@@ -1,0 +1,75 @@
+{
+"duration": 60.63,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.268,
+"text": "Why do some people stay broke, even with a good job? One lantern explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.508,
+"t2": 8.478,
+"text": "Three villagers each buy the same lantern for twelve coins. It works great."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 8.718,
+"t2": 13.359,
+"text": "Next season, the lantern maker shows a new model. Same light. Five percent shinier."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 13.599,
+"t2": 16.268,
+"text": "My old lantern looks so old now! I need the new one."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 16.508,
+"t2": 22.37,
+"text": "Every season, a new model. Every season, Tyler buys it. Four lanterns. Forty eight coins. Same light."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 22.61,
+"t2": 28.743,
+"text": "The second villager hates spending so much, he never buys a lantern at all. He reads in the dark. He trips a lot."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 28.983,
+"t2": 35.388,
+"text": "I keep my lantern until it actually breaks. Every season, I put the new lantern money in my jar instead."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 35.628,
+"t2": 41.686,
+"text": "Here's the twist. After four seasons, both lanterns shine the same. But Ruth has thirty six extra coins."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 41.926,
+"t2": 51.745,
+"text": "In real life, a phone that still works doesn't need replacing every year. Keep it longer, and put the upgrade money aside. That's how a good job turns into real savings."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 52.485,
+"t2": 57.594,
+"text": "Comment KEEP if your phone is still going strong. And check out my channel, the link's in my bio!"
+}
+]
+}
