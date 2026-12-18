@@ -462,6 +462,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - 11 chapters: waking, sleeping, breakfast, hunting/gathering, work hours (Lee/Sahlins + critics, Agta), tools/needle/clothes, families, music/art/Lion-man, after sunset (Wiessner firelight talk), predators + Hadza 18-minute sentinel sleep, happier than us?
 - Thumbnails: campfire portrait + mammoth, torch-lit cave wall with hand stencils, split alarm clock vs Ice Age morning – all "BEFORE CIVILIZATION".
 
+### doc04 – "How Insurance Companies Turn Fear Into Money" (26:52, finance/psychology documentary, Hope narrator, FIRST video under the FINN EXPLAINS name)
+- Balanced framing (owner rule for this doc): insurance = real protection AND a business; never claim every insurer exploits fear ("most insurers don't invent fear – their real skill is pricing risk"). Illustrative numbers labelled on screen, sources bottom-right.
+- Finn in a suit (`FinnSuit`) as silent host in Promise, Balance, Thin, Who, End, Outro (FINN EXPLAINS subscribe button). FINN EXPLAINS wordmark top-left (`WordmarkFE` in src/doc/ins.tsx) + chapter chip.
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc04-insurance (s0–s5, Full.tsx, Thumbs.tsx); new insurance kit src/doc/ins.tsx (House, Car, Ship, Umbrella, Shield, Policy, Hurricane, Brain, RiskTower, Coin/CoinPile, LineChart, Donut…). doc/kit `Statement` now takes `x` and highlight words ignore punctuation. Audio/script/sources in documentaries/doc04-insurance-fear; score tools/make_doc04_audio.py (tonal only, clock/register/stamp/coins), music −25 dB.
+- 11 chapters: selling protection → invention (river boats, Hammurabi, Genoa 1347, Great Fire 1666, Lloyd's, Halley, Franklin) → fear (loss aversion, availability, flight-insurance experiment, flood take-up fading, warranties, Bernoulli) → risk (law of large numbers, actuaries, telematics, cat models) → premiums (combined ratio 96.6%, fraud $308.6B, ads mascot = original turtle) → float (Berkshire $171B, $8.98T assets) → claim denials (KFF ≈ 1 in 5, < 1% appealed, 44% won) → disasters (Andrew, Katrina, $141B/$107B, LA fires, State Farm CA) → reinsurance/cat bonds → cycles + AIG → world without insurance (protection gap $400B+).
+- Thumbnails: dark storm red umbrella "FEAR SELLS.", marker-on-paper policy "Flood NOT covered*", neon brain → coin pyramid.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.

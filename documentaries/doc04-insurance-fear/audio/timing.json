@@ -1,0 +1,1802 @@
+{
+ "total": 1612.161,
+ "frames": 48365,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Business of Selling Protection",
+   "f0": 1440,
+   "f1": 1542
+  },
+  {
+   "n": 2,
+   "title": "How Humans Invented Insurance",
+   "f0": 3199,
+   "f1": 3301
+  },
+  {
+   "n": 3,
+   "title": "Why Fear Influences Money Decisions",
+   "f0": 8417,
+   "f1": 8519
+  },
+  {
+   "n": 4,
+   "title": "How Insurers Calculate Risk",
+   "f0": 13884,
+   "f1": 13986
+  },
+  {
+   "n": 5,
+   "title": "Where Your Premiums Actually Go",
+   "f0": 18808,
+   "f1": 18910
+  },
+  {
+   "n": 6,
+   "title": "How Insurers Invest Your Money",
+   "f0": 22812,
+   "f1": 22914
+  },
+  {
+   "n": 7,
+   "title": "Why Some Claims Are Denied",
+   "f0": 27353,
+   "f1": 27455
+  },
+  {
+   "n": 8,
+   "title": "When Disaster Strikes",
+   "f0": 31727,
+   "f1": 31829
+  },
+  {
+   "n": 9,
+   "title": "Who Insures Insurance Companies?",
+   "f0": 36268,
+   "f1": 36370
+  },
+  {
+   "n": 10,
+   "title": "How Insurers Make or Lose Billions",
+   "f0": 39545,
+   "f1": 39647
+  },
+  {
+   "n": 11,
+   "title": "Could Civilization Survive Without Insurance?",
+   "f0": 44215,
+   "f1": 44317
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cold1",
+   "text": "Imagine starting a business where customers pay you every month, for something they hope they never need.",
+   "start": 1.2,
+   "end": 7.107,
+   "f0": 36,
+   "f1": 213
+  },
+  {
+   "id": "k02",
+   "scene": "cold1",
+   "text": "You don't sell them a phone. Or a car. Or a house.",
+   "start": 7.927,
+   "end": 11.481,
+   "f0": 238,
+   "f1": 344
+  },
+  {
+   "id": "k03",
+   "scene": "cold2",
+   "text": "You sell them a promise.",
+   "start": 12.151,
+   "end": 13.929,
+   "f0": 365,
+   "f1": 418
+  },
+  {
+   "id": "k04",
+   "scene": "cold2",
+   "text": "A promise that if their house burns down, their car crashes, or something happens to their family, you'll be there to help.",
+   "start": 14.949,
+   "end": 21.785,
+   "f0": 448,
+   "f1": 654
+  },
+  {
+   "id": "k05",
+   "scene": "cold3",
+   "text": "Now imagine millions of people paying you for that same promise.",
+   "start": 22.505,
+   "end": 26.531,
+   "f0": 675,
+   "f1": 796
+  },
+  {
+   "id": "k06",
+   "scene": "cold3",
+   "text": "Most of them won't make a major claim this year. And meanwhile, you can invest part of their money, and potentially earn even more.",
+   "start": 27.201,
+   "end": 34.187,
+   "f0": 816,
+   "f1": 1026
+  },
+  {
+   "id": "k07",
+   "scene": "cold4",
+   "text": "This is the business of insurance.",
+   "start": 35.007,
+   "end": 37.288,
+   "f0": 1050,
+   "f1": 1119
+  },
+  {
+   "id": "k08",
+   "scene": "cold4",
+   "text": "But how do companies put a price on something that hasn't happened yet?",
+   "start": 38.208,
+   "end": 41.492,
+   "f0": 1146,
+   "f1": 1245
+  },
+  {
+   "id": "k09",
+   "scene": "cold4",
+   "text": "And how did humanity turn uncertainty into a trillion-dollar industry?",
+   "start": 42.162,
+   "end": 46.586,
+   "f0": 1265,
+   "f1": 1398
+  },
+  {
+   "id": "a01",
+   "scene": "world",
+   "text": "Every year, people and companies around the world pay more than seven trillion dollars in insurance premiums.",
+   "start": 51.406,
+   "end": 58.053,
+   "f0": 1542,
+   "f1": 1742
+  },
+  {
+   "id": "a02",
+   "scene": "world",
+   "text": "That's more than the entire economy of almost every country on Earth.",
+   "start": 58.723,
+   "end": 63.116,
+   "f0": 1762,
+   "f1": 1893
+  },
+  {
+   "id": "a03",
+   "scene": "world",
+   "text": "Car insurance. Health insurance. Life insurance. Home insurance. Travel insurance. Even insurance for satellites, concerts, and a famous singer's voice.",
+   "start": 63.786,
+   "end": 74.75,
+   "f0": 1914,
+   "f1": 2242
+  },
+  {
+   "id": "a04",
+   "scene": "promise",
+   "text": "And the strange thing is, the product is invisible. You can't hold it. You can't use it. Most years, you never even think about it.",
+   "start": 75.47,
+   "end": 83.63,
+   "f0": 2264,
+   "f1": 2509
+  },
+  {
+   "id": "a05",
+   "scene": "promise",
+   "text": "Until the one day you need it. And on that day, it can be the difference between a bad week, and a ruined life.",
+   "start": 84.3,
+   "end": 91.833,
+   "f0": 2529,
+   "f1": 2755
+  },
+  {
+   "id": "a06",
+   "scene": "promise",
+   "text": "So is insurance a lifesaver, or a business that profits from our fears?",
+   "start": 92.553,
+   "end": 97.412,
+   "f0": 2777,
+   "f1": 2922
+  },
+  {
+   "id": "a07",
+   "scene": "promise",
+   "text": "As we'll see, the honest answer is: it's both. And understanding how it really works can save you a lot of money.",
+   "start": 98.032,
+   "end": 105.421,
+   "f0": 2941,
+   "f1": 3163
+  },
+  {
+   "id": "b01",
+   "scene": "river",
+   "text": "The idea of insurance is older than coins.",
+   "start": 110.041,
+   "end": 113.163,
+   "f0": 3301,
+   "f1": 3395
+  },
+  {
+   "id": "b02",
+   "scene": "river",
+   "text": "According to historians, merchants in ancient China, thousands of years ago, faced a terrifying problem. Rivers full of rapids could sink a boat, and everything on it.",
+   "start": 113.833,
+   "end": 124.879,
+   "f0": 3415,
+   "f1": 3746
+  },
+  {
+   "id": "b03",
+   "scene": "river",
+   "text": "So they came up with a clever trick. Instead of loading all of one merchant's goods on one boat, they spread everyone's cargo across many boats.",
+   "start": 125.549,
+   "end": 134.183,
+   "f0": 3766,
+   "f1": 4025
+  },
+  {
+   "id": "b04",
+   "scene": "river",
+   "text": "If one boat sank, nobody lost everything. Everybody lost a little.",
+   "start": 134.853,
+   "end": 139.354,
+   "f0": 4046,
+   "f1": 4181
+  },
+  {
+   "id": "b05",
+   "scene": "babylon",
+   "text": "In ancient Babylon, almost four thousand years ago, the famous Code of Hammurabi included a rule for traders.",
+   "start": 140.174,
+   "end": 147.154,
+   "f0": 4205,
+   "f1": 4415
+  },
+  {
+   "id": "b06",
+   "scene": "babylon",
+   "text": "A merchant could borrow money for a journey. And if his goods were stolen by robbers on the way, the loan could be forgiven. The lender carried part of the risk, and charged extra for it.",
+   "start": 147.774,
+   "end": 157.786,
+   "f0": 4433,
+   "f1": 4734
+  },
+  {
+   "id": "b07",
+   "scene": "babylon",
+   "text": "Ancient Greek and Roman sailors shared losses too. If a crew threw cargo overboard to save a ship in a storm, everyone whose goods were saved paid a share.",
+   "start": 158.456,
+   "end": 167.611,
+   "f0": 4754,
+   "f1": 5028
+  },
+  {
+   "id": "b08",
+   "scene": "genoa",
+   "text": "The oldest known stand-alone insurance contract comes from the port of Genoa, in thirteen forty-seven. Merchants were now paying someone else, just to carry their risk.",
+   "start": 168.431,
+   "end": 178.428,
+   "f0": 5053,
+   "f1": 5353
+  },
+  {
+   "id": "b09",
+   "scene": "fire",
+   "text": "Then, in sixteen sixty-six, London burned.",
+   "start": 179.248,
+   "end": 183.128,
+   "f0": 5377,
+   "f1": 5494
+  },
+  {
+   "id": "b10",
+   "scene": "fire",
+   "text": "The Great Fire destroyed about thirteen thousand homes. Families who had worked their whole lives lost everything in four days.",
+   "start": 183.848,
+   "end": 192.113,
+   "f0": 5515,
+   "f1": 5763
+  },
+  {
+   "id": "b11",
+   "scene": "fire",
+   "text": "A few years later, a builder named Nicholas Barbon opened one of the first fire insurance offices. Pay a small fee every year, and if your house burns, we'll pay to rebuild it.",
+   "start": 192.783,
+   "end": 202.857,
+   "f0": 5783,
+   "f1": 6086
+  },
+  {
+   "id": "b12",
+   "scene": "fire",
+   "text": "Insurance companies even had their own firefighters. And a metal sign on your wall showed which company had insured your house.",
+   "start": 203.527,
+   "end": 210.359,
+   "f0": 6106,
+   "f1": 6311
+  },
+  {
+   "id": "b13",
+   "scene": "coffee",
+   "text": "Around the same time, a man named Edward Lloyd ran a coffee house near the River Thames.",
+   "start": 211.179,
+   "end": 215.924,
+   "f0": 6335,
+   "f1": 6478
+  },
+  {
+   "id": "b14",
+   "scene": "coffee",
+   "text": "Ship owners, sailors, and wealthy merchants met there to share news about ships, storms, and pirates.",
+   "start": 216.544,
+   "end": 223.043,
+   "f0": 6496,
+   "f1": 6691
+  },
+  {
+   "id": "b15",
+   "scene": "coffee",
+   "text": "If a ship owner wanted protection, he wrote down the voyage, and rich men who were willing to carry a part of the risk wrote their names underneath. That's where the word underwriter comes from.",
+   "start": 223.663,
+   "end": 234.068,
+   "f0": 6710,
+   "f1": 7022
+  },
+  {
+   "id": "b16",
+   "scene": "coffee",
+   "text": "That coffee house grew into Lloyd's of London, one of the most famous insurance markets in the world. It still exists today.",
+   "start": 234.738,
+   "end": 241.734,
+   "f0": 7042,
+   "f1": 7252
+  },
+  {
+   "id": "b17",
+   "scene": "halley",
+   "text": "The last piece was mathematics.",
+   "start": 242.554,
+   "end": 244.664,
+   "f0": 7277,
+   "f1": 7340
+  },
+  {
+   "id": "b18",
+   "scene": "halley",
+   "text": "In sixteen ninety-three, the astronomer Edmond Halley, yes, the comet guy, studied birth and death records from the city of Breslau, and built one of the first tables showing how likely people were to die at each age.",
+   "start": 245.284,
+   "end": 257.8,
+   "f0": 7359,
+   "f1": 7734
+  },
+  {
+   "id": "b19",
+   "scene": "halley",
+   "text": "For the first time, a price could be based on numbers instead of gut feeling.",
+   "start": 258.47,
+   "end": 263.061,
+   "f0": 7754,
+   "f1": 7892
+  },
+  {
+   "id": "b20",
+   "scene": "halley",
+   "text": "In seventeen fifty-two, Benjamin Franklin helped start a fire insurance company in Philadelphia. It's still operating today.",
+   "start": 263.731,
+   "end": 270.608,
+   "f0": 7912,
+   "f1": 8118
+  },
+  {
+   "id": "b21",
+   "scene": "halley",
+   "text": "Thousands of years, one simple idea. Many people each pay a little, so that the unlucky few don't lose everything.",
+   "start": 271.278,
+   "end": 279.336,
+   "f0": 8138,
+   "f1": 8380
+  },
+  {
+   "id": "c01",
+   "scene": "brain",
+   "text": "To understand why insurance sells so well, we need to look inside the human brain.",
+   "start": 283.956,
+   "end": 289.094,
+   "f0": 8519,
+   "f1": 8673
+  },
+  {
+   "id": "c02",
+   "scene": "brain",
+   "text": "Our brains were not built for spreadsheets. They were built to survive.",
+   "start": 289.764,
+   "end": 294.05,
+   "f0": 8693,
+   "f1": 8822
+  },
+  {
+   "id": "c03",
+   "scene": "brain",
+   "text": "For our ancestors, missing a meal was bad. But being caught by a predator was the end. So we evolved to pay extra attention to danger.",
+   "start": 294.67,
+   "end": 303.871,
+   "f0": 8840,
+   "f1": 9116
+  },
+  {
+   "id": "c04",
+   "scene": "coin",
+   "text": "In nineteen seventy-nine, two psychologists, Daniel Kahneman and Amos Tversky, published one of the most famous ideas in economics.",
+   "start": 304.691,
+   "end": 312.692,
+   "f0": 9141,
+   "f1": 9381
+  },
+  {
+   "id": "c05",
+   "scene": "coin",
+   "text": "They found that losing something hurts much more than gaining the same thing feels good. Later studies put it at roughly twice as much.",
+   "start": 313.312,
+   "end": 321.37,
+   "f0": 9399,
+   "f1": 9641
+  },
+  {
+   "id": "c06",
+   "scene": "coin",
+   "text": "Imagine a coin flip. Heads, you win a hundred dollars. Tails, you lose a hundred. Most people refuse. The fear of losing a hundred is stronger than the joy of winning a hundred.",
+   "start": 322.04,
+   "end": 333.805,
+   "f0": 9661,
+   "f1": 10014
+  },
+  {
+   "id": "c07",
+   "scene": "coin",
+   "text": "They called it loss aversion. And insurance is, in a way, loss aversion turned into a product.",
+   "start": 334.475,
+   "end": 340.747,
+   "f0": 10034,
+   "f1": 10222
+  },
+  {
+   "id": "c08",
+   "scene": "news",
+   "text": "There's a second trick our brain plays. We judge how likely something is by how easily we can picture it.",
+   "start": 341.567,
+   "end": 347.373,
+   "f0": 10247,
+   "f1": 10421
+  },
+  {
+   "id": "c09",
+   "scene": "news",
+   "text": "A plane crash on the news feels more likely than it really is. A slow, boring risk, like not saving for retirement, feels less dangerous than it really is.",
+   "start": 347.993,
+   "end": 357.969,
+   "f0": 10440,
+   "f1": 10739
+  },
+  {
+   "id": "c10",
+   "scene": "flight",
+   "text": "In one famous experiment, researchers asked people how much they'd pay for flight insurance.",
+   "start": 358.639,
+   "end": 363.648,
+   "f0": 10759,
+   "f1": 10909
+  },
+  {
+   "id": "c11",
+   "scene": "flight",
+   "text": "One group was offered insurance that paid out if they died in a crash for any reason. Another group was offered insurance that only paid out if they died because of terrorism.",
+   "start": 364.268,
+   "end": 373.728,
+   "f0": 10928,
+   "f1": 11212
+  },
+  {
+   "id": "c12",
+   "scene": "flight",
+   "text": "The second policy covered less. It was strictly worse. But people were willing to pay more for it. Because terrorism is easier to picture, and much scarier.",
+   "start": 374.398,
+   "end": 384.865,
+   "f0": 11232,
+   "f1": 11546
+  },
+  {
+   "id": "c13",
+   "scene": "flood",
+   "text": "Fear also fades.",
+   "start": 385.685,
+   "end": 387.368,
+   "f0": 11571,
+   "f1": 11621
+  },
+  {
+   "id": "c14",
+   "scene": "flood",
+   "text": "An economist studied flood insurance across the United States. In the year after a flood, the number of people buying flood insurance jumped. Even in nearby towns that didn't flood, but saw it on TV.",
+   "start": 387.988,
+   "end": 399.577,
+   "f0": 11640,
+   "f1": 11987
+  },
+  {
+   "id": "c15",
+   "scene": "flood",
+   "text": "And then, year after year, as the memory faded, people cancelled their policies. Back to where they started. Even though the river was just as dangerous as before.",
+   "start": 400.247,
+   "end": 410.456,
+   "f0": 12007,
+   "f1": 12314
+  },
+  {
+   "id": "c16",
+   "scene": "warranty",
+   "text": "Sellers know about these feelings.",
+   "start": 411.276,
+   "end": 413.214,
+   "f0": 12338,
+   "f1": 12396
+  },
+  {
+   "id": "c17",
+   "scene": "warranty",
+   "text": "That's why the cashier asks if you want to protect your brand new headphones, at the exact moment you're most excited about them. Extended warranties on cheap gadgets are often among the most profitable products a store sells.",
+   "start": 413.834,
+   "end": 425.783,
+   "f0": 12415,
+   "f1": 12773
+  },
+  {
+   "id": "c18",
+   "scene": "balance",
+   "text": "But here's the important part. Fear isn't always irrational.",
+   "start": 426.453,
+   "end": 430.3,
+   "f0": 12794,
+   "f1": 12909
+  },
+  {
+   "id": "c19",
+   "scene": "balance",
+   "text": "Back in seventeen thirty-eight, the mathematician Daniel Bernoulli explained why. Losing a hundred dollars barely matters to a millionaire. But losing your house could destroy a family forever.",
+   "start": 430.97,
+   "end": 442.595,
+   "f0": 12929,
+   "f1": 13278
+  },
+  {
+   "id": "c20",
+   "scene": "balance",
+   "text": "When a loss is so big you could never recover from it, paying a small, certain amount to avoid it can be a very smart decision. Even if, on average, you pay more than you get back.",
+   "start": 443.265,
+   "end": 454.203,
+   "f0": 13298,
+   "f1": 13626
+  },
+  {
+   "id": "c21",
+   "scene": "balance",
+   "text": "Most insurers don't need to invent fear. The risks are real. Their real skill is putting a price on them.",
+   "start": 454.873,
+   "end": 461.586,
+   "f0": 13646,
+   "f1": 13848
+  },
+  {
+   "id": "d01",
+   "scene": "village",
+   "text": "So how do you put a price on something that hasn't happened yet?",
+   "start": 466.206,
+   "end": 469.595,
+   "f0": 13986,
+   "f1": 14088
+  },
+  {
+   "id": "d02",
+   "scene": "village",
+   "text": "Let's build a simple example. Imagine a town with one thousand houses. Each house is worth three hundred thousand dollars.",
+   "start": 470.265,
+   "end": 477.876,
+   "f0": 14108,
+   "f1": 14336
+  },
+  {
+   "id": "d03",
+   "scene": "village",
+   "text": "Looking at many years of records, the insurer finds that, on average, about one house in a thousand burns down each year.",
+   "start": 478.496,
+   "end": 485.808,
+   "f0": 14355,
+   "f1": 14574
+  },
+  {
+   "id": "d04",
+   "scene": "village",
+   "text": "Nobody knows which house it will be. That's the whole point.",
+   "start": 486.478,
+   "end": 489.956,
+   "f0": 14594,
+   "f1": 14699
+  },
+  {
+   "id": "d05",
+   "scene": "village",
+   "text": "But one burned house a year costs three hundred thousand dollars. Split across one thousand homes, that's three hundred dollars each.",
+   "start": 490.576,
+   "end": 498.19,
+   "f0": 14717,
+   "f1": 14946
+  },
+  {
+   "id": "d06",
+   "scene": "village",
+   "text": "That three hundred dollars is the pure cost of the risk. On top of it, the insurer adds money for staff, agents, taxes, and a profit. So each family might pay around four hundred and fifty dollars a year.",
+   "start": 498.86,
+   "end": 511.357,
+   "f0": 14966,
+   "f1": 15341
+  },
+  {
+   "id": "d07",
+   "scene": "large",
+   "text": "Now here's where the magic happens. It's called the law of large numbers.",
+   "start": 512.177,
+   "end": 516.953,
+   "f0": 15365,
+   "f1": 15509
+  },
+  {
+   "id": "d08",
+   "scene": "large",
+   "text": "If you insure only ten houses, your results are pure luck. One fire, and you're bankrupt. No fires, and you look like a genius.",
+   "start": 517.623,
+   "end": 525.94,
+   "f0": 15529,
+   "f1": 15778
+  },
+  {
+   "id": "d09",
+   "scene": "large",
+   "text": "But insure a million houses, and the luck evens out. The number of fires each year becomes surprisingly predictable. Just like flipping a coin a million times gives you almost exactly half heads.",
+   "start": 526.56,
+   "end": 538.068,
+   "f0": 15797,
+   "f1": 16142
+  },
+  {
+   "id": "d10",
+   "scene": "large",
+   "text": "An insurer can't predict your future. But it can predict the future of a crowd.",
+   "start": 538.738,
+   "end": 543.422,
+   "f0": 16162,
+   "f1": 16303
+  },
+  {
+   "id": "d11",
+   "scene": "actuary",
+   "text": "The people who do this math are called actuaries. They're some of the most important people in the industry that most people have never heard of.",
+   "start": 544.242,
+   "end": 552.253,
+   "f0": 16327,
+   "f1": 16568
+  },
+  {
+   "id": "d12",
+   "scene": "actuary",
+   "text": "And they don't treat everyone the same. They sort people into groups with similar risks.",
+   "start": 552.923,
+   "end": 558.167,
+   "f0": 16588,
+   "f1": 16745
+  },
+  {
+   "id": "d13",
+   "scene": "actuary",
+   "text": "For car insurance, that can mean your age, how many miles you drive, the car you own, your driving record, and where you park at night.",
+   "start": 558.787,
+   "end": 566.734,
+   "f0": 16764,
+   "f1": 17002
+  },
+  {
+   "id": "d14",
+   "scene": "actuary",
+   "text": "That's why a teenager with a brand new sports car pays far more than a careful driver with a twenty-year record and an old family car.",
+   "start": 567.354,
+   "end": 574.991,
+   "f0": 17021,
+   "f1": 17250
+  },
+  {
+   "id": "d15",
+   "scene": "actuary",
+   "text": "For life insurance, it's your age, your health, and whether you smoke. For a house, it's the roof, the materials, and how close it is to a fire station, a forest, or the sea.",
+   "start": 575.661,
+   "end": 586.63,
+   "f0": 17270,
+   "f1": 17599
+  },
+  {
+   "id": "d16",
+   "scene": "data",
+   "text": "Today, the data goes even further.",
+   "start": 587.45,
+   "end": 590.095,
+   "f0": 17623,
+   "f1": 17703
+  },
+  {
+   "id": "d17",
+   "scene": "data",
+   "text": "Some car insurers offer small devices or apps that measure how hard you brake, how fast you accelerate, and what time of night you drive. Drive carefully, and you can get a discount.",
+   "start": 590.715,
+   "end": 601.199,
+   "f0": 17721,
+   "f1": 18036
+  },
+  {
+   "id": "d18",
+   "scene": "data",
+   "text": "Home insurers use satellite images and computer models that simulate thousands of possible hurricanes and wildfires.",
+   "start": 601.869,
+   "end": 608.688,
+   "f0": 18056,
+   "f1": 18261
+  },
+  {
+   "id": "d19",
+   "scene": "data",
+   "text": "Fans of this say it's fairer: you pay for your own risk. Critics worry about privacy, and about people in risky places being priced out completely.",
+   "start": 609.358,
+   "end": 619.338,
+   "f0": 18281,
+   "f1": 18580
+  },
+  {
+   "id": "d20",
+   "scene": "data",
+   "text": "Either way, the goal is the same. Charge enough to pay the claims, and still have something left over.",
+   "start": 620.008,
+   "end": 625.717,
+   "f0": 18600,
+   "f1": 18772
+  },
+  {
+   "id": "e01",
+   "scene": "dollar",
+   "text": "So let's follow your money. You pay your premium. Where does it actually go?",
+   "start": 630.337,
+   "end": 635.254,
+   "f0": 18910,
+   "f1": 19058
+  },
+  {
+   "id": "e02",
+   "scene": "dollar",
+   "text": "Insurance types are very different, so let's look at one big group: property and casualty insurance in the United States. That's cars, homes, and businesses.",
+   "start": 635.924,
+   "end": 645.846,
+   "f0": 19078,
+   "f1": 19375
+  },
+  {
+   "id": "e03",
+   "scene": "dollar",
+   "text": "Insurers measure their business with a number called the combined ratio. It compares what they pay out in claims and expenses, with what they collect in premiums.",
+   "start": 646.516,
+   "end": 655.307,
+   "f0": 19395,
+   "f1": 19659
+  },
+  {
+   "id": "e04",
+   "scene": "dollar",
+   "text": "In twenty twenty-four, that number was about ninety-six and a half percent.",
+   "start": 655.977,
+   "end": 660.224,
+   "f0": 19679,
+   "f1": 19807
+  },
+  {
+   "id": "e05",
+   "scene": "split",
+   "text": "In simple terms, out of every hundred dollars of premiums, roughly seventy went back out to pay claims, and the cost of handling them.",
+   "start": 660.894,
+   "end": 668.492,
+   "f0": 19827,
+   "f1": 20055
+  },
+  {
+   "id": "e06",
+   "scene": "split",
+   "text": "Roughly a quarter went to running the business. Agents' commissions, advertising, offices, staff, computer systems, and taxes.",
+   "start": 669.112,
+   "end": 677.581,
+   "f0": 20073,
+   "f1": 20327
+  },
+  {
+   "id": "e07",
+   "scene": "split",
+   "text": "And only about three to four dollars was left as profit from the insurance itself.",
+   "start": 678.201,
+   "end": 682.604,
+   "f0": 20346,
+   "f1": 20478
+  },
+  {
+   "id": "e08",
+   "scene": "handle",
+   "text": "Handling a claim can be expensive.",
+   "start": 683.424,
+   "end": 685.999,
+   "f0": 20503,
+   "f1": 20580
+  },
+  {
+   "id": "e09",
+   "scene": "handle",
+   "text": "Adjusters drive out to inspect a damaged roof. Experts estimate repairs. Lawyers handle disputes. And someone has to check for fraud.",
+   "start": 686.619,
+   "end": 695.266,
+   "f0": 20599,
+   "f1": 20858
+  },
+  {
+   "id": "e10",
+   "scene": "handle",
+   "text": "Fraud is a real problem. One industry estimate puts the cost of insurance fraud in the United States at over three hundred billion dollars a year. Honest customers pay for it through higher premiums.",
+   "start": 695.936,
+   "end": 708.06,
+   "f0": 20878,
+   "f1": 21242
+  },
+  {
+   "id": "e11",
+   "scene": "ads",
+   "text": "Then there's the cost of finding you.",
+   "start": 708.88,
+   "end": 711.016,
+   "f0": 21266,
+   "f1": 21330
+  },
+  {
+   "id": "e12",
+   "scene": "ads",
+   "text": "Insurance is one of the biggest advertisers in the world. Funny mascots, talking animals, catchy jingles. Every one of those commercials is paid for by premiums.",
+   "start": 711.636,
+   "end": 721.755,
+   "f0": 21349,
+   "f1": 21653
+  },
+  {
+   "id": "e13",
+   "scene": "ads",
+   "text": "And notice something: the ads usually sell you a feeling. Safety. Peace of mind. Being protected. Not the policy details.",
+   "start": 722.425,
+   "end": 731.763,
+   "f0": 21673,
+   "f1": 21953
+  },
+  {
+   "id": "e14",
+   "scene": "thin",
+   "text": "So if only about three or four dollars out of a hundred is profit from insurance, that doesn't sound like a money machine.",
+   "start": 732.583,
+   "end": 739.596,
+   "f0": 21977,
+   "f1": 22188
+  },
+  {
+   "id": "e15",
+   "scene": "thin",
+   "text": "In some years, it's even negative. In twenty twenty-three, the same industry paid out more in claims and costs than it collected in premiums.",
+   "start": 740.266,
+   "end": 748.661,
+   "f0": 22208,
+   "f1": 22460
+  },
+  {
+   "id": "e16",
+   "scene": "thin",
+   "text": "Which raises a question. If the insurance itself barely makes money, how do insurers get rich?",
+   "start": 749.331,
+   "end": 755.334,
+   "f0": 22480,
+   "f1": 22660
+  },
+  {
+   "id": "e17",
+   "scene": "thin",
+   "text": "The answer is what happens to your money while it waits.",
+   "start": 756.054,
+   "end": 759.189,
+   "f0": 22682,
+   "f1": 22776
+  },
+  {
+   "id": "f01",
+   "scene": "timing",
+   "text": "Here's the secret at the heart of the insurance business. You pay first. They pay later.",
+   "start": 763.809,
+   "end": 769.237,
+   "f0": 22914,
+   "f1": 23077
+  },
+  {
+   "id": "f02",
+   "scene": "timing",
+   "text": "You pay your premium today. But a claim might come months later. For things like injury lawsuits, it can take years before the final check is written. And some policies never pay out at all.",
+   "start": 769.907,
+   "end": 781.191,
+   "f0": 23097,
+   "f1": 23436
+  },
+  {
+   "id": "f03",
+   "scene": "timing",
+   "text": "In the meantime, that money sits with the insurer. And it doesn't sit still.",
+   "start": 781.861,
+   "end": 786.972,
+   "f0": 23456,
+   "f1": 23609
+  },
+  {
+   "id": "f04",
+   "scene": "float",
+   "text": "This pile of money that belongs to future claims has a name. Float.",
+   "start": 787.792,
+   "end": 792.211,
+   "f0": 23634,
+   "f1": 23766
+  },
+  {
+   "id": "f05",
+   "scene": "float",
+   "text": "Warren Buffett, the legendary investor, built his company, Berkshire Hathaway, on this idea.",
+   "start": 792.881,
+   "end": 798.301,
+   "f0": 23786,
+   "f1": 23949
+  },
+  {
+   "id": "f06",
+   "scene": "float",
+   "text": "By the end of twenty twenty-four, Berkshire's insurance float was about one hundred and seventy-one billion dollars. Money it holds, invests, and only gives back when claims are paid.",
+   "start": 798.921,
+   "end": 809.842,
+   "f0": 23968,
+   "f1": 24295
+  },
+  {
+   "id": "f07",
+   "scene": "float",
+   "text": "That same year, its insurance businesses earned about thirteen point seven billion dollars just from investment income. On top of the profit from the insurance itself.",
+   "start": 810.512,
+   "end": 819.975,
+   "f0": 24315,
+   "f1": 24599
+  },
+  {
+   "id": "f08",
+   "scene": "float",
+   "text": "Buffett loved to say that float is like someone giving you money to invest, and sometimes even paying you to take it.",
+   "start": 820.645,
+   "end": 827.293,
+   "f0": 24619,
+   "f1": 24819
+  },
+  {
+   "id": "f09",
+   "scene": "portfolio",
+   "text": "Across the United States, insurance companies held almost nine trillion dollars in cash and investments at the end of twenty twenty-four.",
+   "start": 828.113,
+   "end": 835.546,
+   "f0": 24843,
+   "f1": 25066
+  },
+  {
+   "id": "f10",
+   "scene": "portfolio",
+   "text": "So where does it go? Mostly, into safe, boring things.",
+   "start": 836.216,
+   "end": 841.097,
+   "f0": 25086,
+   "f1": 25233
+  },
+  {
+   "id": "f11",
+   "scene": "portfolio",
+   "text": "About sixty percent is in bonds. Loans to governments and companies that pay steady interest.",
+   "start": 841.717,
+   "end": 847.324,
+   "f0": 25252,
+   "f1": 25420
+  },
+  {
+   "id": "f12",
+   "scene": "portfolio",
+   "text": "The rest is in stocks, mortgages, real estate, cash, and other investments.",
+   "start": 847.944,
+   "end": 853.253,
+   "f0": 25438,
+   "f1": 25598
+  },
+  {
+   "id": "f13",
+   "scene": "portfolio",
+   "text": "Your car insurance premium might be helping to build a highway, finance a hospital, or fund a company that makes your phone.",
+   "start": 853.923,
+   "end": 860.702,
+   "f0": 25618,
+   "f1": 25821
+  },
+  {
+   "id": "f14",
+   "scene": "rates",
+   "text": "That's why interest rates matter so much to insurers.",
+   "start": 861.522,
+   "end": 864.854,
+   "f0": 25846,
+   "f1": 25946
+  },
+  {
+   "id": "f15",
+   "scene": "rates",
+   "text": "When rates were near zero, insurers earned very little on their bonds, so they had to charge more for the insurance itself. When rates rose, their investment income jumped.",
+   "start": 865.474,
+   "end": 875.648,
+   "f0": 25964,
+   "f1": 26269
+  },
+  {
+   "id": "f16",
+   "scene": "rates",
+   "text": "Life insurers depend on this the most. Someone might pay premiums for forty years before their family receives a payout. Over forty years, investment returns can be worth more than the premiums themselves.",
+   "start": 876.318,
+   "end": 888.485,
+   "f0": 26290,
+   "f1": 26655
+  },
+  {
+   "id": "f17",
+   "scene": "risk",
+   "text": "But investing other people's money comes with a rule. It has to be there when the claims arrive.",
+   "start": 889.305,
+   "end": 894.538,
+   "f0": 26679,
+   "f1": 26836
+  },
+  {
+   "id": "f18",
+   "scene": "risk",
+   "text": "That's why insurers are heavily regulated. They must keep a cushion of capital, and they can't gamble customers' money on risky bets.",
+   "start": 895.208,
+   "end": 902.8,
+   "f0": 26856,
+   "f1": 27084
+  },
+  {
+   "id": "f19",
+   "scene": "risk",
+   "text": "When an insurer forgets that rule, things can go very wrong. And we'll see exactly how wrong, a little later.",
+   "start": 903.47,
+   "end": 910.539,
+   "f0": 27104,
+   "f1": 27316
+  },
+  {
+   "id": "g01",
+   "scene": "deny",
+   "text": "Now we come to the moment that makes people angry. You pay for years. Something goes wrong. And your claim is denied.",
+   "start": 915.159,
+   "end": 923.398,
+   "f0": 27455,
+   "f1": 27702
+  },
+  {
+   "id": "g02",
+   "scene": "deny",
+   "text": "How often does that happen?",
+   "start": 924.068,
+   "end": 925.691,
+   "f0": 27722,
+   "f1": 27771
+  },
+  {
+   "id": "g03",
+   "scene": "kff",
+   "text": "One of the clearest windows we have comes from American health insurance.",
+   "start": 926.311,
+   "end": 930.124,
+   "f0": 27789,
+   "f1": 27904
+  },
+  {
+   "id": "g04",
+   "scene": "kff",
+   "text": "In twenty twenty-three, insurers selling plans on the government's HealthCare dot gov marketplace denied about one in five claims for in-network care. That's seventy-three million claims.",
+   "start": 930.744,
+   "end": 942.146,
+   "f0": 27922,
+   "f1": 28264
+  },
+  {
+   "id": "g05",
+   "scene": "kff",
+   "text": "Some insurers denied as few as one percent. Others denied more than half.",
+   "start": 942.816,
+   "end": 947.753,
+   "f0": 28284,
+   "f1": 28433
+  },
+  {
+   "id": "g06",
+   "scene": "kff",
+   "text": "And here's the shocking part. Only about one in a hundred denied claims was appealed. But when people did appeal, almost half of those denials were overturned.",
+   "start": 948.423,
+   "end": 958.066,
+   "f0": 28453,
+   "f1": 28742
+  },
+  {
+   "id": "g07",
+   "scene": "reasons",
+   "text": "Why are claims denied? Often, for boring reasons. A form was filled out wrong. A code was missing. The same bill was sent twice.",
+   "start": 958.886,
+   "end": 967.506,
+   "f0": 28767,
+   "f1": 29025
+  },
+  {
+   "id": "g08",
+   "scene": "reasons",
+   "text": "Sometimes the treatment needed permission first, and nobody asked. Sometimes the service simply isn't covered by the plan.",
+   "start": 968.126,
+   "end": 975.273,
+   "f0": 29044,
+   "f1": 29258
+  },
+  {
+   "id": "g09",
+   "scene": "reasons",
+   "text": "And in many cases, the public data doesn't say why at all. Researchers say more transparency is needed.",
+   "start": 975.893,
+   "end": 982.65,
+   "f0": 29277,
+   "f1": 29480
+  },
+  {
+   "id": "g10",
+   "scene": "small",
+   "text": "For homes and cars, the most common surprise is the fine print.",
+   "start": 983.47,
+   "end": 987.718,
+   "f0": 29504,
+   "f1": 29632
+  },
+  {
+   "id": "g11",
+   "scene": "small",
+   "text": "Many people in the United States don't realize that a standard homeowners policy does not cover floods. Flood insurance is a separate policy. They find out after the water comes in.",
+   "start": 988.338,
+   "end": 999.385,
+   "f0": 29650,
+   "f1": 29982
+  },
+  {
+   "id": "g12",
+   "scene": "small",
+   "text": "Then there's the deductible. The amount you pay yourself before the insurer pays anything. Choose a high deductible, and your premium is lower, but small accidents come out of your pocket.",
+   "start": 1000.055,
+   "end": 1010.764,
+   "f0": 30002,
+   "f1": 30323
+  },
+  {
+   "id": "g13",
+   "scene": "small",
+   "text": "And policies have exclusions and limits. Wear and tear. Earthquakes. Mold. Jewelry above a certain value.",
+   "start": 1011.434,
+   "end": 1018.949,
+   "f0": 30343,
+   "f1": 30568
+  },
+  {
+   "id": "g14",
+   "scene": "fair",
+   "text": "To be fair, an insurer that paid every claim without checking would be robbed by fraud, and everyone's premiums would explode.",
+   "start": 1019.769,
+   "end": 1027.154,
+   "f0": 30593,
+   "f1": 30815
+  },
+  {
+   "id": "g15",
+   "scene": "fair",
+   "text": "But it's also true that every dollar not paid out is a dollar of profit. That's a tension built into the business. And it's why regulators, courts, and appeals exist.",
+   "start": 1027.824,
+   "end": 1037.997,
+   "f0": 30835,
+   "f1": 31140
+  },
+  {
+   "id": "g16",
+   "scene": "tips",
+   "text": "So, a few simple lessons. Read what your policy doesn't cover, before you need it. Keep photos and receipts. And if a claim is denied, ask why in writing, and appeal.",
+   "start": 1038.717,
+   "end": 1050.968,
+   "f0": 31162,
+   "f1": 31529
+  },
+  {
+   "id": "g17",
+   "scene": "tips",
+   "text": "As the numbers show, a lot of no's turn into yes's when someone pushes back.",
+   "start": 1051.638,
+   "end": 1056.36,
+   "f0": 31549,
+   "f1": 31691
+  },
+  {
+   "id": "h01",
+   "scene": "andrew",
+   "text": "Insurance works beautifully when bad luck is spread out. A fire here, a crash there.",
+   "start": 1060.98,
+   "end": 1067.006,
+   "f0": 31829,
+   "f1": 32010
+  },
+  {
+   "id": "h02",
+   "scene": "andrew",
+   "text": "But what happens when thousands of houses are destroyed on the same night?",
+   "start": 1067.676,
+   "end": 1071.69,
+   "f0": 32030,
+   "f1": 32151
+  },
+  {
+   "id": "h03",
+   "scene": "andrew",
+   "text": "On August twenty-fourth, nineteen ninety-two, Hurricane Andrew slammed into South Florida.",
+   "start": 1072.51,
+   "end": 1077.839,
+   "f0": 32175,
+   "f1": 32335
+  },
+  {
+   "id": "h04",
+   "scene": "andrew",
+   "text": "It caused about fifteen and a half billion dollars in insured losses. At the time, the most expensive disaster in American history.",
+   "start": 1078.509,
+   "end": 1086.823,
+   "f0": 32355,
+   "f1": 32605
+  },
+  {
+   "id": "h05",
+   "scene": "andrew",
+   "text": "Insurers had badly underestimated the risk. At least sixteen insurance companies went bankrupt because of that one storm.",
+   "start": 1087.493,
+   "end": 1094.726,
+   "f0": 32625,
+   "f1": 32842
+  },
+  {
+   "id": "h06",
+   "scene": "andrew",
+   "text": "Their customers' claims were paid by a state safety fund, made of contributions from other insurers. Florida had to rebuild how it insured homes. Computer models of hurricanes became standard across the industry.",
+   "start": 1095.396,
+   "end": 1107.727,
+   "f0": 32862,
+   "f1": 33232
+  },
+  {
+   "id": "h07",
+   "scene": "katrina",
+   "text": "Thirteen years later, Hurricane Katrina hit New Orleans. Insured losses were about forty-one billion dollars, at the time.",
+   "start": 1108.547,
+   "end": 1116.004,
+   "f0": 33256,
+   "f1": 33480
+  },
+  {
+   "id": "h08",
+   "scene": "katrina",
+   "text": "And many families discovered that their homeowners policy covered wind, but not the floodwater that destroyed their homes.",
+   "start": 1116.674,
+   "end": 1123.075,
+   "f0": 33500,
+   "f1": 33692
+  },
+  {
+   "id": "h09",
+   "scene": "cat",
+   "text": "Today, disasters are bigger and more expensive than ever.",
+   "start": 1123.895,
+   "end": 1127.828,
+   "f0": 33717,
+   "f1": 33835
+  },
+  {
+   "id": "h10",
+   "scene": "cat",
+   "text": "In twenty twenty-five, natural catastrophes caused about two hundred and twenty billion dollars in economic losses around the world. Insurance covered about one hundred and seven billion. The sixth year in a row above one hundred billion.",
+   "start": 1128.448,
+   "end": 1142.714,
+   "f0": 33853,
+   "f1": 34281
+  },
+  {
+   "id": "h11",
+   "scene": "cat",
+   "text": "The wildfires in Los Angeles in January alone caused about forty billion dollars in insured losses. The most expensive wildfire in history.",
+   "start": 1143.384,
+   "end": 1152.401,
+   "f0": 34302,
+   "f1": 34572
+  },
+  {
+   "id": "h12",
+   "scene": "cat",
+   "text": "And it's not just because nature is changing. There are simply more people, with more expensive homes, living in places like coasts and forests.",
+   "start": 1153.071,
+   "end": 1161.185,
+   "f0": 34592,
+   "f1": 34836
+  },
+  {
+   "id": "h13",
+   "scene": "retreat",
+   "text": "So insurers are reacting.",
+   "start": 1162.005,
+   "end": 1164.255,
+   "f0": 34860,
+   "f1": 34928
+  },
+  {
+   "id": "h14",
+   "scene": "retreat",
+   "text": "Premiums in risky areas have climbed sharply. And some insurers have stopped selling new policies altogether. In twenty twenty-three, State Farm, the largest home insurer in California, stopped accepting new homeowners applications there.",
+   "start": 1164.875,
+   "end": 1178.883,
+   "f0": 34946,
+   "f1": 35366
+  },
+  {
+   "id": "h15",
+   "scene": "retreat",
+   "text": "When private insurers step back, families often turn to state-run plans of last resort. Coverage that's usually more limited, and often more expensive.",
+   "start": 1179.553,
+   "end": 1188.71,
+   "f0": 35387,
+   "f1": 35661
+  },
+  {
+   "id": "h16",
+   "scene": "retreat",
+   "text": "This is where insurance stops being only a business question. Because if a home can't be insured, it often can't get a mortgage. And if it can't get a mortgage, its value can collapse.",
+   "start": 1189.38,
+   "end": 1200.282,
+   "f0": 35681,
+   "f1": 36008
+  },
+  {
+   "id": "h17",
+   "scene": "retreat",
+   "text": "Which leads to a fascinating question. When a giant disaster hits, who protects the insurance companies?",
+   "start": 1201.102,
+   "end": 1207.723,
+   "f0": 36033,
+   "f1": 36232
+  },
+  {
+   "id": "i01",
+   "scene": "reins",
+   "text": "The answer is: other insurance companies. It's called reinsurance.",
+   "start": 1212.343,
+   "end": 1217.057,
+   "f0": 36370,
+   "f1": 36512
+  },
+  {
+   "id": "i02",
+   "scene": "reins",
+   "text": "Your insurer collects premiums from you. Then it pays part of that money to a reinsurer, who agrees to cover part of the losses if a huge disaster strikes.",
+   "start": 1217.727,
+   "end": 1227.204,
+   "f0": 36532,
+   "f1": 36816
+  },
+  {
+   "id": "i03",
+   "scene": "reins",
+   "text": "Some of the biggest reinsurers are companies most people have never heard of, with names like Munich Re and Swiss Re. Their business is catastrophe.",
+   "start": 1227.874,
+   "end": 1236.839,
+   "f0": 36836,
+   "f1": 37105
+  },
+  {
+   "id": "i04",
+   "scene": "reins",
+   "text": "And reinsurers buy insurance too. It's called retrocession. Risk is passed along, layer after layer, until it's spread across the entire world.",
+   "start": 1237.509,
+   "end": 1247.281,
+   "f0": 37125,
+   "f1": 37418
+  },
+  {
+   "id": "i05",
+   "scene": "tower",
+   "text": "Picture a tower. Your insurer pays the first part of any disaster itself. Above that, reinsurers take layer after layer. The higher the layer, the rarer the disaster it covers.",
+   "start": 1248.101,
+   "end": 1259.873,
+   "f0": 37443,
+   "f1": 37796
+  },
+  {
+   "id": "i06",
+   "scene": "tower",
+   "text": "A hurricane in Florida might end up being paid partly by investors in Switzerland, Germany, Bermuda, and Japan.",
+   "start": 1260.543,
+   "end": 1267.253,
+   "f0": 37816,
+   "f1": 38018
+  },
+  {
+   "id": "i07",
+   "scene": "tower",
+   "text": "In twenty twenty-five, the global reinsurance industry held a record of about seven hundred and eighty-five billion dollars in capital. Money set aside to pay for the world's worst days.",
+   "start": 1267.923,
+   "end": 1279.121,
+   "f0": 38038,
+   "f1": 38374
+  },
+  {
+   "id": "i08",
+   "scene": "bonds",
+   "text": "There's an even stranger invention. The catastrophe bond.",
+   "start": 1279.941,
+   "end": 1283.585,
+   "f0": 38398,
+   "f1": 38508
+  },
+  {
+   "id": "i09",
+   "scene": "bonds",
+   "text": "Investors lend money to an insurer, and earn high interest. But there's a catch. If a specific disaster happens, like a giant hurricane or earthquake, they can lose some or all of their money. And it goes to paying claims.",
+   "start": 1284.255,
+   "end": 1298.681,
+   "f0": 38528,
+   "f1": 38960
+  },
+  {
+   "id": "i10",
+   "scene": "bonds",
+   "text": "Pension funds and investment funds now hold more than fifty billion dollars of these bonds. In other words, ordinary people's retirement savings help pay for disasters on the other side of the world.",
+   "start": 1299.351,
+   "end": 1310.706,
+   "f0": 38981,
+   "f1": 39321
+  },
+  {
+   "id": "i11",
+   "scene": "bonds",
+   "text": "Your house, connected through a long chain of contracts, to a pension fund you've never heard of.",
+   "start": 1311.376,
+   "end": 1316.951,
+   "f0": 39341,
+   "f1": 39509
+  },
+  {
+   "id": "j01",
+   "scene": "twin",
+   "text": "So let's put it all together. Insurers have two engines for making money.",
+   "start": 1321.571,
+   "end": 1326.097,
+   "f0": 39647,
+   "f1": 39783
+  },
+  {
+   "id": "j02",
+   "scene": "twin",
+   "text": "Engine one is underwriting. Collecting more in premiums than you pay out in claims and costs.",
+   "start": 1326.767,
+   "end": 1332.505,
+   "f0": 39803,
+   "f1": 39975
+  },
+  {
+   "id": "j03",
+   "scene": "twin",
+   "text": "Engine two is investing. Earning money on the float while it waits.",
+   "start": 1333.125,
+   "end": 1337.469,
+   "f0": 39994,
+   "f1": 40124
+  },
+  {
+   "id": "j04",
+   "scene": "twin",
+   "text": "In a great year, both engines run. In twenty twenty-four, American property and casualty insurers made their first underwriting profit in four years. About twenty-three billion dollars.",
+   "start": 1338.139,
+   "end": 1349.692,
+   "f0": 40144,
+   "f1": 40491
+  },
+  {
+   "id": "j05",
+   "scene": "twin",
+   "text": "Add the investment side, and the industry reported about one hundred and sixty-nine billion dollars in net income. Although a big part of that came from one company selling stocks.",
+   "start": 1350.362,
+   "end": 1360.522,
+   "f0": 40511,
+   "f1": 40816
+  },
+  {
+   "id": "j06",
+   "scene": "cycle",
+   "text": "But the business moves in cycles.",
+   "start": 1361.342,
+   "end": 1363.62,
+   "f0": 40840,
+   "f1": 40909
+  },
+  {
+   "id": "j07",
+   "scene": "cycle",
+   "text": "When insurers are making good profits, new money rushes in. Competition gets fierce. Prices fall. Insurers start accepting risks they shouldn't.",
+   "start": 1364.24,
+   "end": 1373.496,
+   "f0": 40927,
+   "f1": 41205
+  },
+  {
+   "id": "j08",
+   "scene": "cycle",
+   "text": "Then a big disaster, or a few bad years, hit. Losses pile up. Some companies fail. The survivors raise prices. And the cycle starts again. The industry calls these soft markets and hard markets.",
+   "start": 1374.116,
+   "end": 1388.535,
+   "f0": 41223,
+   "f1": 41656
+  },
+  {
+   "id": "j09",
+   "scene": "aig",
+   "text": "And then there's the most famous insurance disaster of all. One that had nothing to do with storms.",
+   "start": 1389.355,
+   "end": 1395.524,
+   "f0": 41681,
+   "f1": 41866
+  },
+  {
+   "id": "j10",
+   "scene": "aig",
+   "text": "In two thousand eight, AIG was one of the biggest insurance companies in the world.",
+   "start": 1396.194,
+   "end": 1401.159,
+   "f0": 41886,
+   "f1": 42035
+  },
+  {
+   "id": "j11",
+   "scene": "aig",
+   "text": "But one of its units had sold a kind of insurance on complicated mortgage investments. When the housing market crashed, AIG suddenly owed far more than it could pay.",
+   "start": 1401.779,
+   "end": 1411.563,
+   "f0": 42053,
+   "f1": 42347
+  },
+  {
+   "id": "j12",
+   "scene": "aig",
+   "text": "Its collapse could have brought down banks around the world. So the United States government stepped in with a rescue of up to about one hundred and eighty-two billion dollars.",
+   "start": 1412.233,
+   "end": 1422.14,
+   "f0": 42367,
+   "f1": 42664
+  },
+  {
+   "id": "j13",
+   "scene": "aig",
+   "text": "AIG eventually paid it all back, and the government even made a profit. But the lesson was clear. An insurer that forgets its promises can shake the entire financial system.",
+   "start": 1422.81,
+   "end": 1433.597,
+   "f0": 42684,
+   "f1": 43008
+  },
+  {
+   "id": "j14",
+   "scene": "who",
+   "text": "So who wins? Over many years, insurance companies as a group are profitable. They're businesses, and they're designed to be.",
+   "start": 1434.417,
+   "end": 1442.322,
+   "f0": 43032,
+   "f1": 43270
+  },
+  {
+   "id": "j15",
+   "scene": "who",
+   "text": "On average, customers pay more in premiums than they get back. That's the price of the promise.",
+   "start": 1442.992,
+   "end": 1448.365,
+   "f0": 43290,
+   "f1": 43451
+  },
+  {
+   "id": "j16",
+   "scene": "who",
+   "text": "But averages hide the most important part. The family whose house burns down gets back many times what they paid. Insurance isn't meant to be a good deal for everyone. It's meant to be a life raft for the unlucky few.",
+   "start": 1448.985,
+   "end": 1461.967,
+   "f0": 43470,
+   "f1": 43859
+  },
+  {
+   "id": "j17",
+   "scene": "who",
+   "text": "And that's why the smartest way to use it is simple. Insure the big losses you could never afford. And think twice before paying to insure the small ones you could handle yourself.",
+   "start": 1462.637,
+   "end": 1472.613,
+   "f0": 43879,
+   "f1": 44178
+  },
+  {
+   "id": "m01",
+   "scene": "without",
+   "text": "So, imagine a world without insurance. Just for a moment.",
+   "start": 1477.233,
+   "end": 1481.646,
+   "f0": 44317,
+   "f1": 44449
+  },
+  {
+   "id": "m02",
+   "scene": "without",
+   "text": "Banks would be terrified to lend you money for a house. If it burned down, their loan would burn with it. In the United States, mortgage lenders require homeowners insurance for exactly this reason.",
+   "start": 1482.366,
+   "end": 1493.682,
+   "f0": 44471,
+   "f1": 44810
+  },
+  {
+   "id": "m03",
+   "scene": "without",
+   "text": "Nearly every US state requires car insurance. Without it, a single accident could leave a victim with nothing, and a driver in debt for life.",
+   "start": 1494.352,
+   "end": 1503.193,
+   "f0": 44831,
+   "f1": 45096
+  },
+  {
+   "id": "m04",
+   "scene": "without",
+   "text": "Airlines wouldn't fly. Ships wouldn't sail. Builders wouldn't build skyscrapers. Doctors couldn't practice without fear that one mistake would ruin them.",
+   "start": 1503.863,
+   "end": 1513.016,
+   "f0": 45116,
+   "f1": 45390
+  },
+  {
+   "id": "m05",
+   "scene": "without",
+   "text": "New businesses would be much riskier to start. And a single bad day could wipe out a family's savings forever.",
+   "start": 1513.686,
+   "end": 1519.97,
+   "f0": 45411,
+   "f1": 45599
+  },
+  {
+   "id": "m06",
+   "scene": "gap",
+   "text": "In fact, we already know what that world looks like. Because in much of the world, it's real.",
+   "start": 1520.79,
+   "end": 1526.239,
+   "f0": 45624,
+   "f1": 45787
+  },
+  {
+   "id": "m07",
+   "scene": "gap",
+   "text": "In many developing countries, eighty to ninety percent of disaster losses are not insured. When a flood or an earthquake hits, families and small businesses often have to rebuild from zero. Or never rebuild at all.",
+   "start": 1526.909,
+   "end": 1539.894,
+   "f0": 45807,
+   "f1": 46197
+  },
+  {
+   "id": "m08",
+   "scene": "gap",
+   "text": "Researchers call this the protection gap. And globally, it's measured in hundreds of billions of dollars every year.",
+   "start": 1540.564,
+   "end": 1547.39,
+   "f0": 46217,
+   "f1": 46422
+  },
+  {
+   "id": "m09",
+   "scene": "mirror",
+   "text": "So, does insurance turn fear into money?",
+   "start": 1548.21,
+   "end": 1551.601,
+   "f0": 46446,
+   "f1": 46548
+  },
+  {
+   "id": "m10",
+   "scene": "mirror",
+   "text": "In a way, yes. It turns our fear of losing everything into a monthly bill. And companies turn that bill into profits and investments.",
+   "start": 1552.271,
+   "end": 1561.415,
+   "f0": 46568,
+   "f1": 46842
+  },
+  {
+   "id": "m11",
+   "scene": "mirror",
+   "text": "But it also turns individual disasters into shared costs. It lets millions of strangers carry each other's bad luck.",
+   "start": 1562.085,
+   "end": 1569.285,
+   "f0": 46863,
+   "f1": 47079
+  },
+  {
+   "id": "m12",
+   "scene": "mirror",
+   "text": "The same idea those river merchants had, thousands of years ago. Don't put all your cargo on one boat.",
+   "start": 1569.955,
+   "end": 1576.102,
+   "f0": 47099,
+   "f1": 47283
+  },
+  {
+   "id": "m13",
+   "scene": "end",
+   "text": "Fear sells. That's true. But the best protection isn't buying every policy someone offers you.",
+   "start": 1576.922,
+   "end": 1583.005,
+   "f0": 47308,
+   "f1": 47490
+  },
+  {
+   "id": "m14",
+   "scene": "end",
+   "text": "It's understanding which risks could really ruin you, insuring those, reading the fine print, and keeping your own savings for the rest.",
+   "start": 1583.675,
+   "end": 1591.364,
+   "f0": 47510,
+   "f1": 47741
+  },
+  {
+   "id": "m15",
+   "scene": "end",
+   "text": "Because the most valuable promise isn't the one an insurance company makes to you. It's the one you make to yourself.",
+   "start": 1592.034,
+   "end": 1598.46,
+   "f0": 47761,
+   "f1": 47954
+  },
+  {
+   "id": "m16",
+   "scene": "outro",
+   "text": "If this changed the way you look at your insurance bill, subscribe to Finn Explains. There are so many more money stories hiding in plain sight.",
+   "start": 1599.88,
+   "end": 1607.441,
+   "f0": 47996,
+   "f1": 48223
+  }
+ ]
+}

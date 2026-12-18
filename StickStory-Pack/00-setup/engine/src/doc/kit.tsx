@@ -199,11 +199,11 @@ export const ChapterChip: React.FC<{n: number; title: string; o?: number}> = ({n
 );
 
 /** big centred statement text with word rise */
-export const Statement: React.FC<{text: string; at: number; out?: number; y?: number; size?: number; color?: string; hi?: string[]; hiColor?: string; w?: number}> = ({text, at, out, y = 440, size = 72, color = T.text, hi = [], hiColor = T.gold, w = 1500}) => {
+export const Statement: React.FC<{text: string; at: number; out?: number; y?: number; size?: number; color?: string; hi?: string[]; hiColor?: string; w?: number; x?: number}> = ({text, at, out, x = 960, y = 440, size = 72, color = T.text, hi = [], hiColor = T.gold, w = 1500}) => {
   const f = useCurrentFrame(); const words = text.split(' '); const oo = out !== undefined ? 1 - ramp(f, out, out + 12) : 1; if (oo <= 0 || f < at) return null;
   return (
-    <div style={{position: 'absolute', left: 960 - w / 2, width: w, top: y, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: size, color, lineHeight: 1.12, opacity: oo, letterSpacing: -0.5}}>
-      {words.map((wd, i) => { const t = ramp(f, at + i * 3, at + i * 3 + 14, easeOut); const isHi = hi.some((h) => wd.replace(/[.,?!]/g, '').toLowerCase() === h.toLowerCase());
+    <div style={{position: 'absolute', left: x - w / 2, width: w, top: y, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: size, color, lineHeight: 1.12, opacity: oo, letterSpacing: -0.5}}>
+      {words.map((wd, i) => { const t = ramp(f, at + i * 3, at + i * 3 + 14, easeOut); const isHi = hi.some((h) => wd.replace(/[.,?!…:;]/g, '').toLowerCase() === h.replace(/[.,?!…:;]/g, '').toLowerCase());
         return <span key={i} style={{display: 'inline-block', marginRight: '0.25em', opacity: t, transform: `translateY(${(1 - t) * 24}px)`, filter: `blur(${(1 - t) * 6}px)`, color: isHi ? hiColor : undefined}}>{wd}</span>; })}
     </div>
   );
