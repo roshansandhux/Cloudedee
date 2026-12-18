@@ -1,0 +1,832 @@
+[
+ {
+  "word": "Imagine",
+  "start": 0.07,
+  "end": 0.69
+ },
+ {
+  "word": "you're",
+  "start": 0.69,
+  "end": 0.82
+ },
+ {
+  "word": "sinking",
+  "start": 0.82,
+  "end": 1.52
+ },
+ {
+  "word": "into",
+  "start": 1.52,
+  "end": 1.73
+ },
+ {
+  "word": "the",
+  "start": 1.73,
+  "end": 1.94
+ },
+ {
+  "word": "ocean",
+  "start": 1.94,
+  "end": 2.44
+ },
+ {
+  "word": "Fifty",
+  "start": 3.06,
+  "end": 3.44
+ },
+ {
+  "word": "meters",
+  "start": 3.44,
+  "end": 4.04
+ },
+ {
+  "word": "The",
+  "start": 4.48,
+  "end": 4.57
+ },
+ {
+  "word": "water",
+  "start": 4.57,
+  "end": 4.92
+ },
+ {
+  "word": "turns",
+  "start": 4.92,
+  "end": 5.27
+ },
+ {
+  "word": "blue",
+  "start": 5.27,
+  "end": 5.73
+ },
+ {
+  "word": "Two",
+  "start": 6.24,
+  "end": 6.51
+ },
+ {
+  "word": "hundred",
+  "start": 6.51,
+  "end": 6.86
+ },
+ {
+  "word": "meters",
+  "start": 6.86,
+  "end": 7.41
+ },
+ {
+  "word": "The",
+  "start": 7.86,
+  "end": 7.94
+ },
+ {
+  "word": "sunlight",
+  "start": 7.94,
+  "end": 8.51
+ },
+ {
+  "word": "starts",
+  "start": 8.51,
+  "end": 8.91
+ },
+ {
+  "word": "to",
+  "start": 8.91,
+  "end": 9.02
+ },
+ {
+  "word": "die",
+  "start": 9.02,
+  "end": 9.48
+ },
+ {
+  "word": "Six",
+  "start": 9.96,
+  "end": 10.35
+ },
+ {
+  "word": "hundred",
+  "start": 10.35,
+  "end": 10.64
+ },
+ {
+  "word": "meters",
+  "start": 10.64,
+  "end": 11.28
+ },
+ {
+  "word": "It's",
+  "start": 11.67,
+  "end": 11.85
+ },
+ {
+  "word": "almost",
+  "start": 11.85,
+  "end": 12.34
+ },
+ {
+  "word": "completely",
+  "start": 12.34,
+  "end": 13.02
+ },
+ {
+  "word": "dark",
+  "start": 13.02,
+  "end": 13.55
+ },
+ {
+  "word": "And",
+  "start": 13.95,
+  "end": 14.14
+ },
+ {
+  "word": "somewhere",
+  "start": 14.14,
+  "end": 14.63
+ },
+ {
+  "word": "down",
+  "start": 14.63,
+  "end": 14.9
+ },
+ {
+  "word": "here",
+  "start": 14.9,
+  "end": 15.48
+ },
+ {
+  "word": "where",
+  "start": 15.66,
+  "end": 15.75
+ },
+ {
+  "word": "sunlight",
+  "start": 15.75,
+  "end": 16.27
+ },
+ {
+  "word": "never",
+  "start": 16.27,
+  "end": 16.67
+ },
+ {
+  "word": "reaches",
+  "start": 16.67,
+  "end": 17.32
+ },
+ {
+  "word": "an",
+  "start": 17.69,
+  "end": 17.79
+ },
+ {
+  "word": "animal",
+  "start": 17.79,
+  "end": 18.26
+ },
+ {
+  "word": "is",
+  "start": 18.26,
+  "end": 18.36
+ },
+ {
+  "word": "staring",
+  "start": 18.36,
+  "end": 18.91
+ },
+ {
+  "word": "into",
+  "start": 18.91,
+  "end": 19.1
+ },
+ {
+  "word": "the",
+  "start": 19.1,
+  "end": 19.2
+ },
+ {
+  "word": "dark",
+  "start": 19.2,
+  "end": 19.7
+ },
+ {
+  "word": "with",
+  "start": 19.91,
+  "end": 20.1
+ },
+ {
+  "word": "an",
+  "start": 20.1,
+  "end": 20.25
+ },
+ {
+  "word": "eye",
+  "start": 20.25,
+  "end": 20.51
+ },
+ {
+  "word": "as",
+  "start": 20.51,
+  "end": 20.83
+ },
+ {
+  "word": "big",
+  "start": 20.83,
+  "end": 21.27
+ },
+ {
+  "word": "as",
+  "start": 21.27,
+  "end": 21.42
+ },
+ {
+  "word": "a",
+  "start": 21.42,
+  "end": 21.45
+ },
+ {
+  "word": "soccer",
+  "start": 21.45,
+  "end": 21.93
+ },
+ {
+  "word": "ball",
+  "start": 21.93,
+  "end": 22.27
+ },
+ {
+  "word": "It",
+  "start": 22.89,
+  "end": 22.95
+ },
+ {
+  "word": "isn't",
+  "start": 22.95,
+  "end": 23.21
+ },
+ {
+  "word": "looking",
+  "start": 23.21,
+  "end": 23.48
+ },
+ {
+  "word": "for",
+  "start": 23.48,
+  "end": 23.62
+ },
+ {
+  "word": "food",
+  "start": 23.62,
+  "end": 24.12
+ },
+ {
+  "word": "Scientists",
+  "start": 24.54,
+  "end": 25.14
+ },
+ {
+  "word": "think",
+  "start": 25.14,
+  "end": 25.5
+ },
+ {
+  "word": "it's",
+  "start": 25.5,
+  "end": 25.73
+ },
+ {
+  "word": "watching",
+  "start": 25.73,
+  "end": 26.14
+ },
+ {
+  "word": "for",
+  "start": 26.14,
+  "end": 26.29
+ },
+ {
+  "word": "the",
+  "start": 26.29,
+  "end": 26.39
+ },
+ {
+  "word": "one",
+  "start": 26.39,
+  "end": 26.77
+ },
+ {
+  "word": "creature",
+  "start": 26.77,
+  "end": 27.26
+ },
+ {
+  "word": "that",
+  "start": 27.26,
+  "end": 27.43
+ },
+ {
+  "word": "hunts",
+  "start": 27.43,
+  "end": 27.82
+ },
+ {
+  "word": "it",
+  "start": 27.82,
+  "end": 28.12
+ },
+ {
+  "word": "The",
+  "start": 28.5,
+  "end": 28.62
+ },
+ {
+  "word": "giant",
+  "start": 28.62,
+  "end": 29.17
+ },
+ {
+  "word": "squid",
+  "start": 29.17,
+  "end": 29.76
+ },
+ {
+  "word": "As",
+  "start": 30.17,
+  "end": 30.31
+ },
+ {
+  "word": "long",
+  "start": 30.31,
+  "end": 30.73
+ },
+ {
+  "word": "as",
+  "start": 30.73,
+  "end": 30.86
+ },
+ {
+  "word": "a",
+  "start": 30.86,
+  "end": 30.89
+ },
+ {
+  "word": "school",
+  "start": 30.89,
+  "end": 31.32
+ },
+ {
+  "word": "bus",
+  "start": 31.32,
+  "end": 31.77
+ },
+ {
+  "word": "Ten",
+  "start": 32.02,
+  "end": 32.35
+ },
+ {
+  "word": "arms",
+  "start": 32.35,
+  "end": 32.97
+ },
+ {
+  "word": "Suckers",
+  "start": 33.21,
+  "end": 33.78
+ },
+ {
+  "word": "ringed",
+  "start": 33.78,
+  "end": 34.21
+ },
+ {
+  "word": "with",
+  "start": 34.21,
+  "end": 34.36
+ },
+ {
+  "word": "tiny",
+  "start": 34.36,
+  "end": 34.85
+ },
+ {
+  "word": "teeth",
+  "start": 34.85,
+  "end": 35.2
+ },
+ {
+  "word": "And",
+  "start": 35.76,
+  "end": 35.93
+ },
+ {
+  "word": "yet",
+  "start": 35.93,
+  "end": 36.33
+ },
+ {
+  "word": "it's",
+  "start": 36.63,
+  "end": 36.85
+ },
+ {
+  "word": "afraid",
+  "start": 36.85,
+  "end": 37.44
+ },
+ {
+  "word": "Because",
+  "start": 37.79,
+  "end": 38.06
+ },
+ {
+  "word": "somewhere",
+  "start": 38.06,
+  "end": 38.56
+ },
+ {
+  "word": "above",
+  "start": 38.56,
+  "end": 38.85
+ },
+ {
+  "word": "it",
+  "start": 38.85,
+  "end": 39.04
+ },
+ {
+  "word": "a",
+  "start": 39.29,
+  "end": 39.34
+ },
+ {
+  "word": "sperm",
+  "start": 39.34,
+  "end": 39.86
+ },
+ {
+  "word": "whale",
+  "start": 39.86,
+  "end": 40.08
+ },
+ {
+  "word": "is",
+  "start": 40.08,
+  "end": 40.23
+ },
+ {
+  "word": "diving",
+  "start": 40.23,
+  "end": 40.78
+ },
+ {
+  "word": "Sixteen",
+  "start": 41.1,
+  "end": 41.77
+ },
+ {
+  "word": "meters",
+  "start": 41.77,
+  "end": 42.14
+ },
+ {
+  "word": "long",
+  "start": 42.14,
+  "end": 42.55
+ },
+ {
+  "word": "Over",
+  "start": 42.8,
+  "end": 43.02
+ },
+ {
+  "word": "forty",
+  "start": 43.02,
+  "end": 43.56
+ },
+ {
+  "word": "tons",
+  "start": 43.56,
+  "end": 44.23
+ },
+ {
+  "word": "Clicking",
+  "start": 44.6,
+  "end": 45.01
+ },
+ {
+  "word": "through",
+  "start": 45.01,
+  "end": 45.18
+ },
+ {
+  "word": "the",
+  "start": 45.18,
+  "end": 45.27
+ },
+ {
+  "word": "blackness",
+  "start": 45.27,
+  "end": 45.88
+ },
+ {
+  "word": "like",
+  "start": 45.88,
+  "end": 46.07
+ },
+ {
+  "word": "sonar",
+  "start": 46.07,
+  "end": 46.77
+ },
+ {
+  "word": "The",
+  "start": 47.12,
+  "end": 47.21
+ },
+ {
+  "word": "whale",
+  "start": 47.21,
+  "end": 47.53
+ },
+ {
+  "word": "can't",
+  "start": 47.53,
+  "end": 47.86
+ },
+ {
+  "word": "see",
+  "start": 47.86,
+  "end": 48.09
+ },
+ {
+  "word": "in",
+  "start": 48.09,
+  "end": 48.18
+ },
+ {
+  "word": "the",
+  "start": 48.18,
+  "end": 48.25
+ },
+ {
+  "word": "dark",
+  "start": 48.25,
+  "end": 48.76
+ },
+ {
+  "word": "But",
+  "start": 49.03,
+  "end": 49.17
+ },
+ {
+  "word": "that",
+  "start": 49.17,
+  "end": 49.37
+ },
+ {
+  "word": "giant",
+  "start": 49.37,
+  "end": 49.86
+ },
+ {
+  "word": "eye",
+  "start": 49.86,
+  "end": 50.13
+ },
+ {
+  "word": "can",
+  "start": 50.13,
+  "end": 50.31
+ },
+ {
+  "word": "spot",
+  "start": 50.31,
+  "end": 50.68
+ },
+ {
+  "word": "the",
+  "start": 50.68,
+  "end": 50.77
+ },
+ {
+  "word": "glow",
+  "start": 50.77,
+  "end": 51.02
+ },
+ {
+  "word": "of",
+  "start": 51.02,
+  "end": 51.13
+ },
+ {
+  "word": "plankton",
+  "start": 51.13,
+  "end": 51.62
+ },
+ {
+  "word": "the",
+  "start": 51.62,
+  "end": 51.69
+ },
+ {
+  "word": "whale",
+  "start": 51.69,
+  "end": 51.98
+ },
+ {
+  "word": "lights",
+  "start": 51.98,
+  "end": 52.29
+ },
+ {
+  "word": "up",
+  "start": 52.29,
+  "end": 52.73
+ },
+ {
+  "word": "from",
+  "start": 52.73,
+  "end": 52.89
+ },
+ {
+  "word": "more",
+  "start": 52.89,
+  "end": 53.1
+ },
+ {
+  "word": "than",
+  "start": 53.1,
+  "end": 53.25
+ },
+ {
+  "word": "a",
+  "start": 53.25,
+  "end": 53.28
+ },
+ {
+  "word": "hundred",
+  "start": 53.28,
+  "end": 53.79
+ },
+ {
+  "word": "meters",
+  "start": 53.79,
+  "end": 54.15
+ },
+ {
+  "word": "away",
+  "start": 54.15,
+  "end": 54.58
+ },
+ {
+  "word": "Then",
+  "start": 54.95,
+  "end": 55.41
+ },
+ {
+  "word": "the",
+  "start": 55.41,
+  "end": 55.61
+ },
+ {
+  "word": "squid",
+  "start": 55.61,
+  "end": 56.04
+ },
+ {
+  "word": "has",
+  "start": 56.04,
+  "end": 56.31
+ },
+ {
+  "word": "one",
+  "start": 56.31,
+  "end": 56.68
+ },
+ {
+  "word": "chance",
+  "start": 56.68,
+  "end": 57.26
+ },
+ {
+  "word": "Disappear",
+  "start": 57.68,
+  "end": 58.4
+ },
+ {
+  "word": "Down",
+  "start": 59.31,
+  "end": 59.57
+ },
+ {
+  "word": "here",
+  "start": 59.57,
+  "end": 60.03
+ },
+ {
+  "word": "the",
+  "start": 60.36,
+  "end": 60.45
+ },
+ {
+  "word": "monster",
+  "start": 60.45,
+  "end": 61.01
+ },
+ {
+  "word": "isn't",
+  "start": 61.01,
+  "end": 61.4
+ },
+ {
+  "word": "the",
+  "start": 61.4,
+  "end": 61.46
+ },
+ {
+  "word": "hunter",
+  "start": 61.46,
+  "end": 62.07
+ },
+ {
+  "word": "It's",
+  "start": 62.49,
+  "end": 62.65
+ },
+ {
+  "word": "the",
+  "start": 62.65,
+  "end": 62.71
+ },
+ {
+  "word": "hunted",
+  "start": 62.71,
+  "end": 63.32
+ },
+ {
+  "word": "The",
+  "start": 63.92,
+  "end": 64.0
+ },
+ {
+  "word": "full",
+  "start": 64.0,
+  "end": 64.28
+ },
+ {
+  "word": "story",
+  "start": 64.28,
+  "end": 64.76
+ },
+ {
+  "word": "is",
+  "start": 64.76,
+  "end": 64.89
+ },
+ {
+  "word": "on",
+  "start": 64.89,
+  "end": 65.06
+ },
+ {
+  "word": "our",
+  "start": 65.06,
+  "end": 65.16
+ },
+ {
+  "word": "channel",
+  "start": 65.16,
+  "end": 65.64
+ },
+ {
+  "word": "Tap",
+  "start": 65.91,
+  "end": 66.17
+ },
+ {
+  "word": "the",
+  "start": 66.17,
+  "end": 66.27
+ },
+ {
+  "word": "link",
+  "start": 66.27,
+  "end": 66.5
+ },
+ {
+  "word": "below",
+  "start": 66.5,
+  "end": 66.79
+ },
+ {
+  "word": "the",
+  "start": 66.79,
+  "end": 66.88
+ },
+ {
+  "word": "title",
+  "start": 66.88,
+  "end": 67.44
+ }
+]
