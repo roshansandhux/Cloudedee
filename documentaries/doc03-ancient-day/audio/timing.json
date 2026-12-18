@@ -1,0 +1,2108 @@
+{
+ "total": 1640.932,
+ "frames": 49228,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Waking Up 30,000 Years Ago",
+   "f0": 1884,
+   "f1": 1986
+  },
+  {
+   "n": 2,
+   "title": "Where Ancient Humans Slept",
+   "f0": 5820,
+   "f1": 5922
+  },
+  {
+   "n": 3,
+   "title": "Breakfast Without Supermarkets",
+   "f0": 9810,
+   "f1": 9912
+  },
+  {
+   "n": 4,
+   "title": "Hunting, Gathering and Tracking",
+   "f0": 13754,
+   "f1": 13856
+  },
+  {
+   "n": 5,
+   "title": "How Much Did They Work?",
+   "f0": 18685,
+   "f1": 18787
+  },
+  {
+   "n": 6,
+   "title": "Tools, Clothing and Shelters",
+   "f0": 23238,
+   "f1": 23340
+  },
+  {
+   "n": 7,
+   "title": "Families and Raising Children",
+   "f0": 27794,
+   "f1": 27896
+  },
+  {
+   "n": 8,
+   "title": "Music, Art and Stories",
+   "f0": 32794,
+   "f1": 32896
+  },
+  {
+   "n": 9,
+   "title": "After Sunset",
+   "f0": 37420,
+   "f1": 37522
+  },
+  {
+   "n": 10,
+   "title": "Sleeping Among Predators",
+   "f0": 41504,
+   "f1": 41606
+  },
+  {
+   "n": 11,
+   "title": "Were They Happier Than Us?",
+   "f0": 45158,
+   "f1": 45260
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cold1",
+   "text": "Imagine waking up tomorrow, thirty thousand years in the past.",
+   "start": 1.2,
+   "end": 5.46,
+   "f0": 36,
+   "f1": 164
+  },
+  {
+   "id": "k02",
+   "scene": "cold1",
+   "text": "There's no alarm clock. No phone. No electricity. No job waiting for you.",
+   "start": 6.28,
+   "end": 11.723,
+   "f0": 188,
+   "f1": 352
+  },
+  {
+   "id": "k03",
+   "scene": "cold2",
+   "text": "If you're hungry, there's no refrigerator to open. If you're cold, there's no thermostat to turn up.",
+   "start": 12.443,
+   "end": 18.352,
+   "f0": 373,
+   "f1": 551
+  },
+  {
+   "id": "k04",
+   "scene": "cold2",
+   "text": "And when the sun disappears, darkness takes over.",
+   "start": 18.972,
+   "end": 22.111,
+   "f0": 569,
+   "f1": 663
+  },
+  {
+   "id": "k05",
+   "scene": "cold3",
+   "text": "But here's where things get interesting.",
+   "start": 23.131,
+   "end": 25.107,
+   "f0": 694,
+   "f1": 753
+  },
+  {
+   "id": "k06",
+   "scene": "cold3",
+   "text": "Ancient humans weren't necessarily spending every waking hour fighting to survive. Some hunter-gatherer communities may have had more free time than you'd expect.",
+   "start": 25.727,
+   "end": 34.864,
+   "f0": 772,
+   "f1": 1046
+  },
+  {
+   "id": "k07",
+   "scene": "cold3",
+   "text": "They laughed, played, created art, fell in love, and told stories around the fire.",
+   "start": 35.534,
+   "end": 41.587,
+   "f0": 1066,
+   "f1": 1248
+  },
+  {
+   "id": "k08",
+   "scene": "cold4",
+   "text": "But what did an ordinary day actually look like, in a world without civilization as we know it?",
+   "start": 42.407,
+   "end": 47.77,
+   "f0": 1272,
+   "f1": 1433
+  },
+  {
+   "id": "k09",
+   "scene": "cold4",
+   "text": "From the moment they opened their eyes, to the moment they fell asleep, we're going to live through an entire day in the life of a prehistoric human.",
+   "start": 48.44,
+   "end": 56.401,
+   "f0": 1453,
+   "f1": 1692
+  },
+  {
+   "id": "k10",
+   "scene": "cold4",
+   "text": "And by the end, you might start questioning how we spend our own lives today.",
+   "start": 57.071,
+   "end": 61.389,
+   "f0": 1712,
+   "f1": 1842
+  },
+  {
+   "id": "a01",
+   "scene": "world",
+   "text": "First, let's set the clock. Thirty thousand years ago, the Earth was in the grip of an ice age.",
+   "start": 66.209,
+   "end": 72.477,
+   "f0": 1986,
+   "f1": 2174
+  },
+  {
+   "id": "a02",
+   "scene": "world",
+   "text": "Huge ice sheets covered the north. Sea levels were much lower. And across Europe and Asia stretched a cold, open grassland, full of giant animals.",
+   "start": 73.147,
+   "end": 83.744,
+   "f0": 2194,
+   "f1": 2512
+  },
+  {
+   "id": "a03",
+   "scene": "world",
+   "text": "Woolly mammoths. Woolly rhinos. Herds of reindeer, wild horses and bison. And hunting them, cave lions, cave hyenas and wolves.",
+   "start": 84.414,
+   "end": 94.648,
+   "f0": 2532,
+   "f1": 2839
+  },
+  {
+   "id": "a04",
+   "scene": "us",
+   "text": "The people living here were not cavemen with clubs. They were Homo sapiens. Our species.",
+   "start": 95.368,
+   "end": 101.239,
+   "f0": 2861,
+   "f1": 3037
+  },
+  {
+   "id": "a05",
+   "scene": "us",
+   "text": "Same body. Same brain. If you gave one of their babies to a family today, that child could grow up to be a doctor, a gamer, or a YouTuber.",
+   "start": 101.909,
+   "end": 110.717,
+   "f0": 3057,
+   "f1": 3321
+  },
+  {
+   "id": "a06",
+   "scene": "us",
+   "text": "There were probably only a few million people on the entire planet. No cities. No farms. No writing. Everyone on Earth lived by hunting, fishing and gathering.",
+   "start": 111.437,
+   "end": 122.121,
+   "f0": 3343,
+   "f1": 3664
+  },
+  {
+   "id": "a07",
+   "scene": "clues",
+   "text": "So how do we know anything about their days? Nobody wrote a diary.",
+   "start": 122.941,
+   "end": 127.309,
+   "f0": 3688,
+   "f1": 3819
+  },
+  {
+   "id": "a08",
+   "scene": "clues",
+   "text": "Scientists use three kinds of clues.",
+   "start": 127.979,
+   "end": 130.433,
+   "f0": 3839,
+   "f1": 3913
+  },
+  {
+   "id": "a09",
+   "scene": "clues",
+   "text": "The first is what people left behind. Hearths, tools, bones, beads, and art.",
+   "start": 131.003,
+   "end": 137.039,
+   "f0": 3930,
+   "f1": 4111
+  },
+  {
+   "id": "a10",
+   "scene": "clues",
+   "text": "The second is their bodies. Skeletons and teeth record what people ate, how hard they worked, and how they were hurt.",
+   "start": 137.659,
+   "end": 144.821,
+   "f0": 4130,
+   "f1": 4345
+  },
+  {
+   "id": "a11",
+   "scene": "clues",
+   "text": "And the third is people alive today. Groups like the Hadza of Tanzania, the Ju'hoansi of the Kalahari and the Agta of the Philippines, who still get much of their food from hunting and gathering.",
+   "start": 145.441,
+   "end": 156.915,
+   "f0": 4363,
+   "f1": 4707
+  },
+  {
+   "id": "a12",
+   "scene": "clues",
+   "text": "To be clear, they are not living fossils. They are modern people, with their own history. But their lives show us what is possible without farms, money, or clocks.",
+   "start": 157.585,
+   "end": 168.482,
+   "f0": 4728,
+   "f1": 5054
+  },
+  {
+   "id": "a13",
+   "scene": "family",
+   "text": "So let's build a day from the evidence. We'll follow one small, imaginary family.",
+   "start": 169.302,
+   "end": 174.512,
+   "f0": 5079,
+   "f1": 5235
+  },
+  {
+   "id": "a14",
+   "scene": "family",
+   "text": "Neka, a mother in her twenties. Oru, her partner. Their daughter Tali, who is eight. A baby named Bo. And Grandmother Sena, who has seen more winters than anyone in the group.",
+   "start": 175.132,
+   "end": 186.956,
+   "f0": 5254,
+   "f1": 5609
+  },
+  {
+   "id": "a15",
+   "scene": "family",
+   "text": "Their names are made up. But almost everything they do in this story is based on something real.",
+   "start": 187.626,
+   "end": 192.776,
+   "f0": 5629,
+   "f1": 5783
+  },
+  {
+   "id": "b01",
+   "scene": "camp",
+   "text": "Our family is not sleeping in a deep, dark cave.",
+   "start": 197.396,
+   "end": 200.699,
+   "f0": 5922,
+   "f1": 6021
+  },
+  {
+   "id": "b02",
+   "scene": "camp",
+   "text": "That's one of the biggest myths about prehistoric life. Most people did not live deep inside caves. Caves are cold, wet and completely dark. And they were often already taken, by cave bears and hyenas.",
+   "start": 201.319,
+   "end": 215.293,
+   "f0": 6040,
+   "f1": 6459
+  },
+  {
+   "id": "b03",
+   "scene": "camp",
+   "text": "When people did use caves, they mostly stayed near the entrance, where there was light and fresh air. Under rock overhangs. Or out in the open, in camps.",
+   "start": 215.963,
+   "end": 225.319,
+   "f0": 6479,
+   "f1": 6760
+  },
+  {
+   "id": "b04",
+   "scene": "hut",
+   "text": "Neka's family sleeps in a shelter. A frame of wooden poles, maybe weighed down with bones, and covered in animal hides.",
+   "start": 226.039,
+   "end": 233.249,
+   "f0": 6781,
+   "f1": 6997
+  },
+  {
+   "id": "b05",
+   "scene": "hut",
+   "text": "On the treeless plains of Eastern Europe, people later built huts using mammoth bones as the frame. The remains of some of them are still in the ground today.",
+   "start": 233.919,
+   "end": 242.472,
+   "f0": 7018,
+   "f1": 7274
+  },
+  {
+   "id": "b06",
+   "scene": "hut",
+   "text": "Inside, the floor is the most important furniture.",
+   "start": 243.142,
+   "end": 246.45,
+   "f0": 7294,
+   "f1": 7394
+  },
+  {
+   "id": "b07",
+   "scene": "bed",
+   "text": "In South Africa, at a site called Border Cave, archaeologists found beds made of grass, about two hundred thousand years old.",
+   "start": 247.07,
+   "end": 254.816,
+   "f0": 7412,
+   "f1": 7644
+  },
+  {
+   "id": "b08",
+   "scene": "bed",
+   "text": "And people had laid the grass on top of ash. Ash keeps crawling insects away.",
+   "start": 255.486,
+   "end": 260.21,
+   "f0": 7665,
+   "f1": 7806
+  },
+  {
+   "id": "b09",
+   "scene": "bed",
+   "text": "At another site, Sibudu, the bedding included leaves from a tree that naturally repels mosquitoes.",
+   "start": 260.83,
+   "end": 266.708,
+   "f0": 7825,
+   "f1": 8001
+  },
+  {
+   "id": "b10",
+   "scene": "bed",
+   "text": "So the first beds came with built-in bug spray.",
+   "start": 267.378,
+   "end": 270.332,
+   "f0": 8021,
+   "f1": 8110
+  },
+  {
+   "id": "b11",
+   "scene": "sleep",
+   "text": "Nobody slept alone. Parents, children, grandparents and friends slept close together, around the warmth of the fire.",
+   "start": 271.152,
+   "end": 279.274,
+   "f0": 8135,
+   "f1": 8378
+  },
+  {
+   "id": "b12",
+   "scene": "sleep",
+   "text": "Baby Bo sleeps pressed against his mother. In most of human history, that's simply where babies slept.",
+   "start": 279.944,
+   "end": 286.07,
+   "f0": 8398,
+   "f1": 8582
+  },
+  {
+   "id": "b13",
+   "scene": "wake",
+   "text": "So, what time do they wake up?",
+   "start": 286.79,
+   "end": 288.938,
+   "f0": 8604,
+   "f1": 8668
+  },
+  {
+   "id": "b14",
+   "scene": "wake",
+   "text": "Not the moment the sun rises, as you might think.",
+   "start": 289.558,
+   "end": 292.206,
+   "f0": 8687,
+   "f1": 8766
+  },
+  {
+   "id": "b15",
+   "scene": "wake",
+   "text": "In two thousand fifteen, scientists strapped sleep trackers on hunter-gatherers and farmers in Tanzania, Namibia and Bolivia.",
+   "start": 292.826,
+   "end": 300.122,
+   "f0": 8785,
+   "f1": 9004
+  },
+  {
+   "id": "b16",
+   "scene": "wake",
+   "text": "They usually woke up before sunrise, in the coldest part of the night, as the temperature began to rise.",
+   "start": 300.742,
+   "end": 306.524,
+   "f0": 9022,
+   "f1": 9196
+  },
+  {
+   "id": "b17",
+   "scene": "wake",
+   "text": "And they didn't sleep more than us. On average, about six and a half hours a night. A little more in winter.",
+   "start": 307.144,
+   "end": 313.092,
+   "f0": 9214,
+   "f1": 9393
+  },
+  {
+   "id": "b18",
+   "scene": "wake",
+   "text": "But two of the groups had something we don't. They had no word for insomnia. They didn't need one.",
+   "start": 313.762,
+   "end": 319.732,
+   "f0": 9413,
+   "f1": 9592
+  },
+  {
+   "id": "b19",
+   "scene": "wake",
+   "text": "So in Neka's camp, the day starts slowly. In the dark. With the fire.",
+   "start": 320.552,
+   "end": 325.785,
+   "f0": 9617,
+   "f1": 9774
+  },
+  {
+   "id": "c01",
+   "scene": "embers",
+   "text": "The first job of the morning is the fire.",
+   "start": 330.405,
+   "end": 332.87,
+   "f0": 9912,
+   "f1": 9986
+  },
+  {
+   "id": "c02",
+   "scene": "embers",
+   "text": "Oru blows on last night's embers and feeds them with dry grass and sticks. Keeping a fire alive overnight is much easier than starting a new one.",
+   "start": 333.49,
+   "end": 342.125,
+   "f0": 10005,
+   "f1": 10264
+  },
+  {
+   "id": "c03",
+   "scene": "embers",
+   "text": "Fire was their heater, their stove, their light, and their security system. Humans had been using it for hundreds of thousands of years.",
+   "start": 342.795,
+   "end": 351.437,
+   "f0": 10284,
+   "f1": 10543
+  },
+  {
+   "id": "c04",
+   "scene": "leftover",
+   "text": "Breakfast is whatever is left from yesterday.",
+   "start": 352.157,
+   "end": 354.71,
+   "f0": 10565,
+   "f1": 10641
+  },
+  {
+   "id": "c05",
+   "scene": "leftover",
+   "text": "Maybe a piece of roasted meat, kept cold by the frosty night. A handful of dried berries. Or bone marrow, cracked from a leg bone.",
+   "start": 355.33,
+   "end": 363.756,
+   "f0": 10660,
+   "f1": 10913
+  },
+  {
+   "id": "c06",
+   "scene": "leftover",
+   "text": "Marrow was like Ice Age butter. Fatty, rich and full of energy. Archaeologists find thousands of bones split open in exactly the spot where the marrow sits.",
+   "start": 364.426,
+   "end": 374.905,
+   "f0": 10933,
+   "f1": 11247
+  },
+  {
+   "id": "c07",
+   "scene": "fridge",
+   "text": "There's no supermarket. But there is a refrigerator. It's called winter.",
+   "start": 375.625,
+   "end": 380.441,
+   "f0": 11269,
+   "f1": 11413
+  },
+  {
+   "id": "c08",
+   "scene": "fridge",
+   "text": "In the cold north, meat could be frozen in pits in the ground, or dried and smoked over the fire.",
+   "start": 381.111,
+   "end": 386.671,
+   "f0": 11433,
+   "f1": 11600
+  },
+  {
+   "id": "c09",
+   "scene": "fridge",
+   "text": "In warmer places, people simply shared the food fast. If you kill a big animal, the best place to store the meat is in your neighbors' stomachs. Because tomorrow, when they catch something, they'll share it with you.",
+   "start": 387.341,
+   "end": 398.883,
+   "f0": 11620,
+   "f1": 11966
+  },
+  {
+   "id": "c10",
+   "scene": "menu",
+   "text": "And the menu was much wider than steak.",
+   "start": 399.653,
+   "end": 402.302,
+   "f0": 11990,
+   "f1": 12069
+  },
+  {
+   "id": "c11",
+   "scene": "menu",
+   "text": "Plants, roots, nuts, seeds, mushrooms, birds' eggs, fish, shellfish, insects, and honey.",
+   "start": 402.922,
+   "end": 411.288,
+   "f0": 12088,
+   "f1": 12339
+  },
+  {
+   "id": "c12",
+   "scene": "menu",
+   "text": "When researchers asked the Hadza what their favorite food is, the answer was clear. Honey.",
+   "start": 411.958,
+   "end": 417.548,
+   "f0": 12359,
+   "f1": 12526
+  },
+  {
+   "id": "c13",
+   "scene": "menu",
+   "text": "Some Hadza even work with a small bird, the honeyguide, which leads people to bees' nests. The people get the honey. The bird gets the wax.",
+   "start": 418.218,
+   "end": 426.885,
+   "f0": 12547,
+   "f1": 12807
+  },
+  {
+   "id": "c14",
+   "scene": "menu",
+   "text": "A partnership between humans and a wild animal, that may be older than any farm.",
+   "start": 427.555,
+   "end": 433.033,
+   "f0": 12827,
+   "f1": 12991
+  },
+  {
+   "id": "c15",
+   "scene": "plan",
+   "text": "After breakfast, the group talks.",
+   "start": 433.853,
+   "end": 435.961,
+   "f0": 13016,
+   "f1": 13079
+  },
+  {
+   "id": "c16",
+   "scene": "plan",
+   "text": "Where did someone see reindeer yesterday? Are the berries by the river ripe? Will it snow?",
+   "start": 436.581,
+   "end": 442.066,
+   "f0": 13097,
+   "f1": 13262
+  },
+  {
+   "id": "c17",
+   "scene": "plan",
+   "text": "There are no bosses here. Decisions are made by talking, and people who act too bossy get teased, or ignored.",
+   "start": 442.736,
+   "end": 449.94,
+   "f0": 13282,
+   "f1": 13498
+  },
+  {
+   "id": "c18",
+   "scene": "plan",
+   "text": "Then the camp splits up. Some people go hunting. Some go gathering. And some don't go anywhere at all.",
+   "start": 450.61,
+   "end": 457.239,
+   "f0": 13518,
+   "f1": 13717
+  },
+  {
+   "id": "d01",
+   "scene": "track",
+   "text": "Oru and two friends head out onto the plain. They carry spears, with sharp stone points tied on with sinew and glue made from tree resin.",
+   "start": 461.859,
+   "end": 470.361,
+   "f0": 13856,
+   "f1": 14111
+  },
+  {
+   "id": "d02",
+   "scene": "track",
+   "text": "They might have spear throwers too. A simple wooden stick that works like a longer arm, and launches a spear much faster and farther.",
+   "start": 471.031,
+   "end": 478.65,
+   "f0": 14131,
+   "f1": 14360
+  },
+  {
+   "id": "d03",
+   "scene": "track",
+   "text": "But the hunt doesn't start with a spear. It starts with the ground.",
+   "start": 479.37,
+   "end": 483.335,
+   "f0": 14381,
+   "f1": 14500
+  },
+  {
+   "id": "d04",
+   "scene": "track",
+   "text": "A hunter reads tracks like you read messages. How old is this footprint? Is the animal tired? Is it limping? Which way is the wind blowing?",
+   "start": 483.955,
+   "end": 492.56,
+   "f0": 14519,
+   "f1": 14777
+  },
+  {
+   "id": "d05",
+   "scene": "track",
+   "text": "Among the Ju'hoansi, skilled trackers can tell an animal's species, age, sex and condition from its tracks alone.",
+   "start": 493.23,
+   "end": 500.647,
+   "f0": 14797,
+   "f1": 15019
+  },
+  {
+   "id": "d06",
+   "scene": "hunt",
+   "text": "And here's the surprising part. Most hunts fail.",
+   "start": 501.367,
+   "end": 504.88,
+   "f0": 15041,
+   "f1": 15146
+  },
+  {
+   "id": "d07",
+   "scene": "hunt",
+   "text": "Studies of living hunters show that big-game hunters come home empty-handed on most days. Sometimes for days in a row.",
+   "start": 505.55,
+   "end": 512.798,
+   "f0": 15166,
+   "f1": 15384
+  },
+  {
+   "id": "d08",
+   "scene": "hunt",
+   "text": "Hunting a reindeer or a horse means hours of walking, waiting and sneaking. One snapped twig, one change of wind, and the herd is gone.",
+   "start": 513.468,
+   "end": 522.895,
+   "f0": 15404,
+   "f1": 15687
+  },
+  {
+   "id": "d09",
+   "scene": "hunt",
+   "text": "And hunting a mammoth? That was rare, dangerous, and probably a group effort planned for days.",
+   "start": 523.565,
+   "end": 529.583,
+   "f0": 15707,
+   "f1": 15888
+  },
+  {
+   "id": "d10",
+   "scene": "gather",
+   "text": "Meanwhile, Neka, Grandmother Sena and Tali go gathering.",
+   "start": 530.403,
+   "end": 534.372,
+   "f0": 15912,
+   "f1": 16031
+  },
+  {
+   "id": "d11",
+   "scene": "gather",
+   "text": "This is the part of prehistory that most documentaries forget.",
+   "start": 534.992,
+   "end": 538.422,
+   "f0": 16050,
+   "f1": 16153
+  },
+  {
+   "id": "d12",
+   "scene": "gather",
+   "text": "In many hunter-gatherer groups, gathered foods like roots, nuts, fruit and small animals provide a large share of the calories. And unlike a big hunt, gathering almost never fails.",
+   "start": 539.042,
+   "end": 550.752,
+   "f0": 16171,
+   "f1": 16523
+  },
+  {
+   "id": "d13",
+   "scene": "gather",
+   "text": "Neka digs roots with a pointed stick. Tali collects berries, and eats about half of them on the spot.",
+   "start": 551.422,
+   "end": 557.098,
+   "f0": 16543,
+   "f1": 16713
+  },
+  {
+   "id": "d14",
+   "scene": "gather",
+   "text": "Sena knows which plants heal, which ones fill you up, and which ones will kill you. That knowledge is worth more than any spear.",
+   "start": 557.718,
+   "end": 566.01,
+   "f0": 16732,
+   "f1": 16980
+  },
+  {
+   "id": "d15",
+   "scene": "grandma",
+   "text": "And grandmothers were not resting. In one famous study of the Hadza, older women spent as much time foraging as younger mothers, sometimes more.",
+   "start": 566.73,
+   "end": 575.851,
+   "f0": 17002,
+   "f1": 17276
+  },
+  {
+   "id": "d16",
+   "scene": "grandma",
+   "text": "Their food helped feed their grandchildren. Some scientists think this is one reason humans live so long after having children. It's called the grandmother hypothesis.",
+   "start": 576.521,
+   "end": 586.045,
+   "f0": 17296,
+   "f1": 17581
+  },
+  {
+   "id": "d17",
+   "scene": "walk",
+   "text": "All this means a lot of walking.",
+   "start": 586.865,
+   "end": 589.186,
+   "f0": 17606,
+   "f1": 17676
+  },
+  {
+   "id": "d18",
+   "scene": "walk",
+   "text": "Hadza men walk about eleven kilometers a day. Women, about six. Plus digging, climbing, carrying firewood and children.",
+   "start": 589.756,
+   "end": 598.477,
+   "f0": 17693,
+   "f1": 17954
+  },
+  {
+   "id": "d19",
+   "scene": "walk",
+   "text": "They're moderately active for over two hours every day. More than many of us manage in a whole week.",
+   "start": 599.147,
+   "end": 605.227,
+   "f0": 17974,
+   "f1": 18157
+  },
+  {
+   "id": "d20",
+   "scene": "walk",
+   "text": "And yet, here's the twist. When scientists measured how many calories the Hadza burn each day, it was about the same as an office worker in Europe or America.",
+   "start": 605.947,
+   "end": 615.749,
+   "f0": 18178,
+   "f1": 18472
+  },
+  {
+   "id": "d21",
+   "scene": "walk",
+   "text": "Their bodies were busy, but not exhausted. Which raises the big question.",
+   "start": 616.419,
+   "end": 621.623,
+   "f0": 18493,
+   "f1": 18649
+  },
+  {
+   "id": "e01",
+   "scene": "q",
+   "text": "How much did ancient humans actually work?",
+   "start": 626.243,
+   "end": 629.278,
+   "f0": 18787,
+   "f1": 18878
+  },
+  {
+   "id": "e02",
+   "scene": "q",
+   "text": "For a long time, everyone assumed the answer was: constantly. Life was a desperate, nonstop struggle to find the next meal.",
+   "start": 629.998,
+   "end": 638.118,
+   "f0": 18900,
+   "f1": 19144
+  },
+  {
+   "id": "e03",
+   "scene": "q",
+   "text": "Then, in the nineteen sixties, researchers started actually counting the hours.",
+   "start": 638.788,
+   "end": 643.756,
+   "f0": 19164,
+   "f1": 19313
+  },
+  {
+   "id": "e04",
+   "scene": "lee",
+   "text": "Anthropologist Richard Lee lived with the Ju'hoansi in the Kalahari Desert and recorded how much time they spent getting food.",
+   "start": 644.476,
+   "end": 651.257,
+   "f0": 19334,
+   "f1": 19538
+  },
+  {
+   "id": "e05",
+   "scene": "lee",
+   "text": "The answer shocked people. On average, adults spent only about two to two and a half days a week finding food.",
+   "start": 651.877,
+   "end": 659.092,
+   "f0": 19556,
+   "f1": 19773
+  },
+  {
+   "id": "e06",
+   "scene": "lee",
+   "text": "In nineteen sixty-six, another anthropologist, Marshall Sahlins, gave it a famous name. The original affluent society.",
+   "start": 659.762,
+   "end": 667.61,
+   "f0": 19793,
+   "f1": 20028
+  },
+  {
+   "id": "e07",
+   "scene": "lee",
+   "text": "His idea was that hunter-gatherers weren't rich because they had a lot. They were rich because they wanted little, and could get it in a few hours a day.",
+   "start": 668.23,
+   "end": 676.358,
+   "f0": 20047,
+   "f1": 20291
+  },
+  {
+   "id": "e08",
+   "scene": "critic",
+   "text": "But hold on. That isn't the whole story.",
+   "start": 677.178,
+   "end": 679.967,
+   "f0": 20315,
+   "f1": 20399
+  },
+  {
+   "id": "e09",
+   "scene": "critic",
+   "text": "Later researchers pointed out that getting the food is only the beginning. You still have to carry it home, crack the nuts, cut the meat, make tools, fix the shelter, collect firewood and fetch water.",
+   "start": 680.587,
+   "end": 692.594,
+   "f0": 20418,
+   "f1": 20778
+  },
+  {
+   "id": "e10",
+   "scene": "critic",
+   "text": "When Lee added all of that, the total for adults came closer to forty hours a week.",
+   "start": 693.264,
+   "end": 698.113,
+   "f0": 20798,
+   "f1": 20943
+  },
+  {
+   "id": "e11",
+   "scene": "critic",
+   "text": "That's about the same as a full-time job. So the dream of a two-day work week isn't quite real.",
+   "start": 698.783,
+   "end": 705.204,
+   "f0": 20963,
+   "f1": 21156
+  },
+  {
+   "id": "e12",
+   "scene": "agta",
+   "text": "But there's a difference in how those hours felt.",
+   "start": 705.924,
+   "end": 708.769,
+   "f0": 21178,
+   "f1": 21263
+  },
+  {
+   "id": "e13",
+   "scene": "agta",
+   "text": "In twenty nineteen, researchers tracked the daily lives of the Agta in the Philippines. Some still mostly forage. Others have started farming.",
+   "start": 709.389,
+   "end": 717.6,
+   "f0": 21282,
+   "f1": 21528
+  },
+  {
+   "id": "e14",
+   "scene": "agta",
+   "text": "The foragers spent about twenty hours a week working outside the camp. Those who farmed more, about thirty.",
+   "start": 718.22,
+   "end": 724.243,
+   "f0": 21547,
+   "f1": 21727
+  },
+  {
+   "id": "e15",
+   "scene": "agta",
+   "text": "And the biggest change was for women. In the most farming camps, women had about half as much free time.",
+   "start": 724.913,
+   "end": 731.234,
+   "f0": 21747,
+   "f1": 21937
+  },
+  {
+   "id": "e16",
+   "scene": "agta",
+   "text": "The researchers themselves warn that we can't simply copy these numbers onto the Ice Age. But the pattern is striking.",
+   "start": 731.904,
+   "end": 738.61,
+   "f0": 21957,
+   "f1": 22158
+  },
+  {
+   "id": "e17",
+   "scene": "agta",
+   "text": "When people started farming, many of them ended up working harder, not less.",
+   "start": 739.28,
+   "end": 743.849,
+   "f0": 22178,
+   "f1": 22315
+  },
+  {
+   "id": "e18",
+   "scene": "mix",
+   "text": "And for hunter-gatherers, there was often no line between work and life.",
+   "start": 744.669,
+   "end": 748.82,
+   "f0": 22340,
+   "f1": 22465
+  },
+  {
+   "id": "e19",
+   "scene": "mix",
+   "text": "Gathering was also a walk with friends. Making tools was also chatting by the fire. Watching the kids was everyone's job, all the time.",
+   "start": 749.44,
+   "end": 757.987,
+   "f0": 22483,
+   "f1": 22740
+  },
+  {
+   "id": "e20",
+   "scene": "mix",
+   "text": "Nobody had a commute. Nobody had a boss. And nobody got an email at nine p.m.",
+   "start": 758.657,
+   "end": 763.704,
+   "f0": 22760,
+   "f1": 22911
+  },
+  {
+   "id": "e21",
+   "scene": "mix",
+   "text": "But work also never fully stopped. If the hunt failed for a week, everyone felt it. Their safety net wasn't a bank account. It was each other.",
+   "start": 764.374,
+   "end": 773.393,
+   "f0": 22931,
+   "f1": 23202
+  },
+  {
+   "id": "f01",
+   "scene": "knap",
+   "text": "Back at camp, it's afternoon. And the camp sounds like a workshop.",
+   "start": 778.013,
+   "end": 782.189,
+   "f0": 23340,
+   "f1": 23466
+  },
+  {
+   "id": "f02",
+   "scene": "knap",
+   "text": "Click. Click. Click.",
+   "start": 782.809,
+   "end": 785.391,
+   "f0": 23484,
+   "f1": 23562
+  },
+  {
+   "id": "f03",
+   "scene": "knap",
+   "text": "Oru is knapping flint. Hitting one stone with another, so that thin, razor-sharp flakes break off.",
+   "start": 786.011,
+   "end": 792.339,
+   "f0": 23580,
+   "f1": 23770
+  },
+  {
+   "id": "f04",
+   "scene": "knap",
+   "text": "It looks simple. It isn't. One wrong angle, and an hour of work shatters. Modern experts take years to learn it well.",
+   "start": 793.009,
+   "end": 801.201,
+   "f0": 23790,
+   "f1": 24036
+  },
+  {
+   "id": "f05",
+   "scene": "knap",
+   "text": "A single stone can become knives, scrapers, drills and spear points. A flake of flint can be sharper than a steel razor blade.",
+   "start": 801.871,
+   "end": 810.159,
+   "f0": 24056,
+   "f1": 24305
+  },
+  {
+   "id": "f06",
+   "scene": "bone",
+   "text": "They also worked bone, antler and mammoth ivory, which you can carve, grind and polish into harpoons, awls and spear points.",
+   "start": 810.879,
+   "end": 819.035,
+   "f0": 24326,
+   "f1": 24571
+  },
+  {
+   "id": "f07",
+   "scene": "needle",
+   "text": "And then there's the invention that may have changed the Ice Age most of all.",
+   "start": 819.705,
+   "end": 823.622,
+   "f0": 24591,
+   "f1": 24709
+  },
+  {
+   "id": "f08",
+   "scene": "needle",
+   "text": "The needle.",
+   "start": 824.242,
+   "end": 825.013,
+   "f0": 24727,
+   "f1": 24750
+  },
+  {
+   "id": "f09",
+   "scene": "needle",
+   "text": "Tiny bone needles with eyes for thread. Thread made of sinew, or plant fiber.",
+   "start": 825.733,
+   "end": 830.893,
+   "f0": 24772,
+   "f1": 24927
+  },
+  {
+   "id": "f10",
+   "scene": "needle",
+   "text": "With a needle, you can sew fitted clothing. Shirts, trousers, hoods, boots. Clothes that trap warm air, instead of a loose hide flapping in the wind.",
+   "start": 831.513,
+   "end": 841.403,
+   "f0": 24945,
+   "f1": 25242
+  },
+  {
+   "id": "f11",
+   "scene": "needle",
+   "text": "In the freezing north, tailored clothing could be the difference between life and death.",
+   "start": 842.073,
+   "end": 846.916,
+   "f0": 25262,
+   "f1": 25407
+  },
+  {
+   "id": "f12",
+   "scene": "hide",
+   "text": "Neka is working on a reindeer hide.",
+   "start": 847.736,
+   "end": 849.941,
+   "f0": 25432,
+   "f1": 25498
+  },
+  {
+   "id": "f13",
+   "scene": "hide",
+   "text": "First, she scrapes off the fat and flesh with a stone tool. Then she stretches it, dries it, and softens it, for hours. Some people tanned hides with smoke, or with the animal's own brain.",
+   "start": 850.561,
+   "end": 863.651,
+   "f0": 25517,
+   "f1": 25910
+  },
+  {
+   "id": "f14",
+   "scene": "hide",
+   "text": "One good winter outfit could take many days of work. Clothes were not fast fashion. They were survival gear, repaired again and again.",
+   "start": 864.321,
+   "end": 873.4,
+   "f0": 25930,
+   "f1": 26202
+  },
+  {
+   "id": "f15",
+   "scene": "craft",
+   "text": "And not every object was useful.",
+   "start": 874.12,
+   "end": 876.594,
+   "f0": 26224,
+   "f1": 26298
+  },
+  {
+   "id": "f16",
+   "scene": "craft",
+   "text": "Around this time, people made beads from shells, teeth and ivory. They carved animals and human figures.",
+   "start": 877.214,
+   "end": 884.1,
+   "f0": 26316,
+   "f1": 26523
+  },
+  {
+   "id": "f17",
+   "scene": "craft",
+   "text": "At Dolni Vestonice, in today's Czech Republic, people shaped figures out of clay and fired them in a hearth, around thirty thousand years ago. The oldest known ceramics in the world, made long before anyone made a clay pot.",
+   "start": 884.77,
+   "end": 898.597,
+   "f0": 26543,
+   "f1": 26958
+  },
+  {
+   "id": "f18",
+   "scene": "craft",
+   "text": "They didn't need these things to survive. They made them anyway.",
+   "start": 899.267,
+   "end": 902.664,
+   "f0": 26978,
+   "f1": 27080
+  },
+  {
+   "id": "f19",
+   "scene": "trade",
+   "text": "And some of their materials came from far away.",
+   "start": 903.484,
+   "end": 906.173,
+   "f0": 27105,
+   "f1": 27185
+  },
+  {
+   "id": "f20",
+   "scene": "trade",
+   "text": "Seashells turn up at sites hundreds of kilometers from the sea. Good stone was carried over long distances.",
+   "start": 906.793,
+   "end": 913.476,
+   "f0": 27204,
+   "f1": 27404
+  },
+  {
+   "id": "f21",
+   "scene": "trade",
+   "text": "That means people knew other groups. They met, exchanged, visited, and maybe married into other bands. The Ice Age had a social network. It just ran on feet.",
+   "start": 914.146,
+   "end": 925.252,
+   "f0": 27424,
+   "f1": 27758
+  },
+  {
+   "id": "g01",
+   "scene": "kids",
+   "text": "So where is Tali, our eight-year-old? Probably playing.",
+   "start": 929.872,
+   "end": 933.679,
+   "f0": 27896,
+   "f1": 28010
+  },
+  {
+   "id": "g02",
+   "scene": "kids",
+   "text": "In hunter-gatherer camps, children of all ages play together in mixed groups. Older kids look after the younger ones.",
+   "start": 934.349,
+   "end": 941.304,
+   "f0": 28030,
+   "f1": 28239
+  },
+  {
+   "id": "g03",
+   "scene": "kids",
+   "text": "And their games look a lot like adult life. Tiny bows. Toy digging sticks. Pretend hunts. Building mini shelters.",
+   "start": 941.924,
+   "end": 950.043,
+   "f0": 28258,
+   "f1": 28501
+  },
+  {
+   "id": "g04",
+   "scene": "kids",
+   "text": "Play is school. Nobody sits them down for lessons. They learn by watching, copying, and joining in.",
+   "start": 950.713,
+   "end": 957.697,
+   "f0": 28521,
+   "f1": 28731
+  },
+  {
+   "id": "g05",
+   "scene": "kids",
+   "text": "Hadza children even find some of their own food, picking berries and digging roots near camp, from a young age.",
+   "start": 958.367,
+   "end": 964.585,
+   "f0": 28751,
+   "f1": 28938
+  },
+  {
+   "id": "g06",
+   "scene": "feet",
+   "text": "And we have a real trace of an Ice Age child.",
+   "start": 965.305,
+   "end": 968.532,
+   "f0": 28959,
+   "f1": 29056
+  },
+  {
+   "id": "g07",
+   "scene": "feet",
+   "text": "Deep inside Chauvet Cave in France, archaeologists found the footprints of a child, around eight to ten years old, walking through the cave.",
+   "start": 969.152,
+   "end": 977.207,
+   "f0": 29075,
+   "f1": 29316
+  },
+  {
+   "id": "g08",
+   "scene": "feet",
+   "text": "Along the way, the child wiped a burning torch against the wall, leaving black marks.",
+   "start": 977.877,
+   "end": 982.758,
+   "f0": 29336,
+   "f1": 29483
+  },
+  {
+   "id": "g09",
+   "scene": "feet",
+   "text": "Thousands of years ago, a kid walked in the dark, holding a light, exploring. Just like a kid would today.",
+   "start": 983.428,
+   "end": 990.578,
+   "f0": 29503,
+   "f1": 29717
+  },
+  {
+   "id": "g10",
+   "scene": "baby",
+   "text": "Baby Bo is never alone. Not for a minute.",
+   "start": 991.398,
+   "end": 994.708,
+   "f0": 29742,
+   "f1": 29841
+  },
+  {
+   "id": "g11",
+   "scene": "baby",
+   "text": "In many hunter-gatherer societies, babies are carried, held, rocked and passed from person to person all day long. Mothers, fathers, grandmothers, aunts, older children.",
+   "start": 995.328,
+   "end": 1006.989,
+   "f0": 29860,
+   "f1": 30210
+  },
+  {
+   "id": "g12",
+   "scene": "baby",
+   "text": "Scientists call these helpers alloparents. And some think this shared childcare is part of what made humans so successful.",
+   "start": 1007.659,
+   "end": 1014.88,
+   "f0": 30230,
+   "f1": 30446
+  },
+  {
+   "id": "g13",
+   "scene": "baby",
+   "text": "Raising a human child takes an enormous amount of food and care, for many years. It really did take a village. Or at least, a camp.",
+   "start": 1015.55,
+   "end": 1024.921,
+   "f0": 30467,
+   "f1": 30748
+  },
+  {
+   "id": "g14",
+   "scene": "love",
+   "text": "And yes, people fell in love.",
+   "start": 1025.741,
+   "end": 1028.319,
+   "f0": 30772,
+   "f1": 30850
+  },
+  {
+   "id": "g15",
+   "scene": "love",
+   "text": "We can't see feelings in bones. But we can see care.",
+   "start": 1028.989,
+   "end": 1032.948,
+   "f0": 30870,
+   "f1": 30988
+  },
+  {
+   "id": "g16",
+   "scene": "love",
+   "text": "Archaeologists have found Ice Age people who survived serious injuries and illnesses, which means someone looked after them for months or years.",
+   "start": 1033.568,
+   "end": 1041.752,
+   "f0": 31007,
+   "f1": 31253
+  },
+  {
+   "id": "g17",
+   "scene": "love",
+   "text": "And at Sungir in Russia, about thirty-four thousand years ago, a man and two children were buried wearing clothing covered in thousands of ivory beads.",
+   "start": 1042.422,
+   "end": 1051.42,
+   "f0": 31273,
+   "f1": 31543
+  },
+  {
+   "id": "g18",
+   "scene": "love",
+   "text": "Each bead had to be cut, drilled and polished by hand. Together, they represent thousands of hours of work. For the dead.",
+   "start": 1052.09,
+   "end": 1060.243,
+   "f0": 31563,
+   "f1": 31807
+  },
+  {
+   "id": "g19",
+   "scene": "love",
+   "text": "You don't do that for people you don't care about.",
+   "start": 1060.913,
+   "end": 1063.14,
+   "f0": 31827,
+   "f1": 31894
+  },
+  {
+   "id": "g20",
+   "scene": "hard",
+   "text": "But childhood was also dangerous.",
+   "start": 1063.96,
+   "end": 1066.338,
+   "f0": 31919,
+   "f1": 31990
+  },
+  {
+   "id": "g21",
+   "scene": "hard",
+   "text": "Among living hunter-gatherers, about four in ten children don't reach the age of fifteen. Infections, accidents and injuries took many young lives.",
+   "start": 1066.958,
+   "end": 1076.441,
+   "f0": 32009,
+   "f1": 32293
+  },
+  {
+   "id": "g22",
+   "scene": "hard",
+   "text": "That's why prehistoric life expectancy looks so low on paper. It wasn't that everyone died at thirty.",
+   "start": 1077.111,
+   "end": 1083.12,
+   "f0": 32313,
+   "f1": 32494
+  },
+  {
+   "id": "g23",
+   "scene": "hard",
+   "text": "People who made it through childhood often lived into their sixties and seventies. Grandparents like Sena were common. And very important.",
+   "start": 1083.79,
+   "end": 1091.928,
+   "f0": 32514,
+   "f1": 32758
+  },
+  {
+   "id": "h01",
+   "scene": "talk",
+   "text": "With no phones and no TV, how did people fill their free time?",
+   "start": 1096.548,
+   "end": 1100.733,
+   "f0": 32896,
+   "f1": 33022
+  },
+  {
+   "id": "h02",
+   "scene": "talk",
+   "text": "Mostly, with each other.",
+   "start": 1101.353,
+   "end": 1102.941,
+   "f0": 33041,
+   "f1": 33088
+  },
+  {
+   "id": "h03",
+   "scene": "talk",
+   "text": "They talked. A lot. About who found what, who shared what, and who didn't.",
+   "start": 1103.611,
+   "end": 1109.689,
+   "f0": 33108,
+   "f1": 33291
+  },
+  {
+   "id": "h04",
+   "scene": "talk",
+   "text": "When anthropologist Polly Wiessner recorded conversations among the Ju'hoansi, about a third of daytime talk was complaints, criticism and gossip. Mostly about food and fairness.",
+   "start": 1110.309,
+   "end": 1121.522,
+   "f0": 33309,
+   "f1": 33646
+  },
+  {
+   "id": "h05",
+   "scene": "talk",
+   "text": "Gossip sounds petty. But in a small group, it's how people keep each other honest. If you don't share, everyone knows by tonight.",
+   "start": 1122.192,
+   "end": 1130.346,
+   "f0": 33666,
+   "f1": 33910
+  },
+  {
+   "id": "h06",
+   "scene": "games",
+   "text": "They played games. Wrestling, racing, throwing contests, guessing games, string figures.",
+   "start": 1131.066,
+   "end": 1137.173,
+   "f0": 33932,
+   "f1": 34115
+  },
+  {
+   "id": "h07",
+   "scene": "games",
+   "text": "They made jokes. They teased. Laughter is found in every human culture on Earth, and other apes laugh too. It's older than our species.",
+   "start": 1137.793,
+   "end": 1147.001,
+   "f0": 34134,
+   "f1": 34410
+  },
+  {
+   "id": "h08",
+   "scene": "music",
+   "text": "And they made music.",
+   "start": 1147.721,
+   "end": 1149.376,
+   "f0": 34432,
+   "f1": 34481
+  },
+  {
+   "id": "h09",
+   "scene": "music",
+   "text": "In a cave called Hohle Fels in Germany, archaeologists found a flute made from the wing bone of a vulture, with five finger holes. It's between thirty-five and forty thousand years old.",
+   "start": 1149.996,
+   "end": 1161.144,
+   "f0": 34500,
+   "f1": 34834
+  },
+  {
+   "id": "h10",
+   "scene": "music",
+   "text": "Somebody carved it, tested it, and played it. Long before writing, before farming, before cities, people were making melodies.",
+   "start": 1161.814,
+   "end": 1170.962,
+   "f0": 34854,
+   "f1": 35129
+  },
+  {
+   "id": "h11",
+   "scene": "music",
+   "text": "And flutes were probably the expensive instruments. Voices, clapping, drums made of hide, and rattles leave almost no trace at all.",
+   "start": 1171.632,
+   "end": 1180.387,
+   "f0": 35149,
+   "f1": 35412
+  },
+  {
+   "id": "h12",
+   "scene": "art",
+   "text": "Then there's the art.",
+   "start": 1181.207,
+   "end": 1182.925,
+   "f0": 35436,
+   "f1": 35488
+  },
+  {
+   "id": "h13",
+   "scene": "art",
+   "text": "In Chauvet Cave, more than thirty thousand years ago, artists painted lions, horses, rhinos and mammoths, by the flickering light of torches and lamps.",
+   "start": 1183.545,
+   "end": 1193.589,
+   "f0": 35506,
+   "f1": 35808
+  },
+  {
+   "id": "h14",
+   "scene": "art",
+   "text": "They used the bumps of the rock to give the animals shape. Some horses are drawn with several heads, as if they're moving. Like an Ice Age animation.",
+   "start": 1194.259,
+   "end": 1202.529,
+   "f0": 35828,
+   "f1": 36076
+  },
+  {
+   "id": "h15",
+   "scene": "art",
+   "text": "And across Europe, people pressed their hands against cave walls and blew paint around them, leaving hand stencils.",
+   "start": 1203.199,
+   "end": 1209.472,
+   "f0": 36096,
+   "f1": 36284
+  },
+  {
+   "id": "h16",
+   "scene": "art",
+   "text": "When one researcher measured the finger lengths, he concluded that about three in four of these hands probably belonged to women.",
+   "start": 1210.092,
+   "end": 1216.722,
+   "f0": 36303,
+   "f1": 36502
+  },
+  {
+   "id": "h17",
+   "scene": "art",
+   "text": "So the old picture of the lone male cave artist? Probably wrong.",
+   "start": 1217.392,
+   "end": 1221.693,
+   "f0": 36522,
+   "f1": 36651
+  },
+  {
+   "id": "h18",
+   "scene": "lion",
+   "text": "And some art went far beyond animals.",
+   "start": 1222.513,
+   "end": 1225.103,
+   "f0": 36675,
+   "f1": 36753
+  },
+  {
+   "id": "h19",
+   "scene": "lion",
+   "text": "In Germany, a figure about forty thousand years old was carved from mammoth ivory. It has the body of a human, and the head of a lion.",
+   "start": 1225.723,
+   "end": 1234.13,
+   "f0": 36772,
+   "f1": 37024
+  },
+  {
+   "id": "h20",
+   "scene": "lion",
+   "text": "Nothing like it exists in nature. Someone imagined it.",
+   "start": 1234.8,
+   "end": 1238.702,
+   "f0": 37044,
+   "f1": 37161
+  },
+  {
+   "id": "h21",
+   "scene": "lion",
+   "text": "That might be one of the oldest signs of something only humans do. Telling stories about things that aren't real.",
+   "start": 1239.372,
+   "end": 1246.117,
+   "f0": 37181,
+   "f1": 37384
+  },
+  {
+   "id": "i01",
+   "scene": "dusk",
+   "text": "The sun is going down. Oru and his friends come back to camp.",
+   "start": 1250.737,
+   "end": 1254.571,
+   "f0": 37522,
+   "f1": 37637
+  },
+  {
+   "id": "i02",
+   "scene": "dusk",
+   "text": "Today, the hunt worked. They're carrying the meat of a reindeer.",
+   "start": 1255.191,
+   "end": 1259.477,
+   "f0": 37656,
+   "f1": 37784
+  },
+  {
+   "id": "i03",
+   "scene": "dusk",
+   "text": "The meat is shared. Not just with Oru's family, but with everyone. The hunters don't even keep the best pieces. Boasting about a kill is seen as rude.",
+   "start": 1260.147,
+   "end": 1269.296,
+   "f0": 37804,
+   "f1": 38079
+  },
+  {
+   "id": "i04",
+   "scene": "dusk",
+   "text": "In many hunter-gatherer groups, a successful hunter is supposed to act modest. Bragging gets you mocked. It keeps big egos small.",
+   "start": 1269.966,
+   "end": 1278.248,
+   "f0": 38099,
+   "f1": 38347
+  },
+  {
+   "id": "i05",
+   "scene": "cook",
+   "text": "Dinner is cooked on the fire. Meat roasted on the embers. Roots baked in the ashes.",
+   "start": 1279.068,
+   "end": 1284.908,
+   "f0": 38372,
+   "f1": 38547
+  },
+  {
+   "id": "i06",
+   "scene": "cook",
+   "text": "Cooking was a superpower. It makes food softer, safer and easier to digest, so your body gets more energy from every bite.",
+   "start": 1285.578,
+   "end": 1294.187,
+   "f0": 38567,
+   "f1": 38826
+  },
+  {
+   "id": "i07",
+   "scene": "cook",
+   "text": "Some scientists believe cooking helped our ancestors evolve bigger brains, and smaller teeth and guts.",
+   "start": 1294.857,
+   "end": 1300.652,
+   "f0": 38846,
+   "f1": 39020
+  },
+  {
+   "id": "i08",
+   "scene": "fire",
+   "text": "And then, the most important part of the day begins.",
+   "start": 1301.472,
+   "end": 1304.802,
+   "f0": 39044,
+   "f1": 39144
+  },
+  {
+   "id": "i09",
+   "scene": "fire",
+   "text": "Night.",
+   "start": 1305.422,
+   "end": 1306.071,
+   "f0": 39163,
+   "f1": 39182
+  },
+  {
+   "id": "i10",
+   "scene": "fire",
+   "text": "Remember, the hunter-gatherers in the sleep study didn't go to bed at sunset. On average, they stayed up more than three hours after dark.",
+   "start": 1306.891,
+   "end": 1314.776,
+   "f0": 39207,
+   "f1": 39443
+  },
+  {
+   "id": "i11",
+   "scene": "fire",
+   "text": "So what did they do? They sat around the fire.",
+   "start": 1315.446,
+   "end": 1318.579,
+   "f0": 39463,
+   "f1": 39557
+  },
+  {
+   "id": "i12",
+   "scene": "story",
+   "text": "Polly Wiessner noticed something remarkable. The daytime talk was full of complaints and practical problems. But at night, by the fire, the talk changed completely.",
+   "start": 1319.249,
+   "end": 1330.259,
+   "f0": 39577,
+   "f1": 39908
+  },
+  {
+   "id": "i13",
+   "scene": "story",
+   "text": "Around the fire, people told stories.",
+   "start": 1330.929,
+   "end": 1333.55,
+   "f0": 39928,
+   "f1": 40006
+  },
+  {
+   "id": "i14",
+   "scene": "story",
+   "text": "Stories about hunts. About ancestors. About love, jealousy, fights, spirits, and people in faraway camps.",
+   "start": 1334.17,
+   "end": 1342.768,
+   "f0": 40025,
+   "f1": 40283
+  },
+  {
+   "id": "i15",
+   "scene": "story",
+   "text": "They sang. They danced. Sometimes all night long, in healing dances.",
+   "start": 1343.438,
+   "end": 1348.504,
+   "f0": 40303,
+   "f1": 40455
+  },
+  {
+   "id": "i16",
+   "scene": "story",
+   "text": "The firelight calmed the tensions of the day. It brought people together, and passed on everything they knew to the next generation.",
+   "start": 1349.174,
+   "end": 1356.499,
+   "f0": 40475,
+   "f1": 40695
+  },
+  {
+   "id": "i17",
+   "scene": "story",
+   "text": "Without any written word, the campfire was their library, their cinema, and their school.",
+   "start": 1357.169,
+   "end": 1362.68,
+   "f0": 40715,
+   "f1": 40880
+  },
+  {
+   "id": "i18",
+   "scene": "sky",
+   "text": "And above them, the sky.",
+   "start": 1363.5,
+   "end": 1365.445,
+   "f0": 40905,
+   "f1": 40963
+  },
+  {
+   "id": "i19",
+   "scene": "sky",
+   "text": "No light pollution. Just thousands upon thousands of stars, and the river of the Milky Way.",
+   "start": 1366.065,
+   "end": 1371.817,
+   "f0": 40982,
+   "f1": 41155
+  },
+  {
+   "id": "i20",
+   "scene": "sky",
+   "text": "Many hunter-gatherer cultures have rich stories about the stars, and use them to tell the seasons. For Neka's people, the night sky was the biggest screen in the world.",
+   "start": 1372.487,
+   "end": 1382.248,
+   "f0": 41175,
+   "f1": 41467
+  },
+  {
+   "id": "j01",
+   "scene": "dark",
+   "text": "The fire burns low. Bo is asleep. Tali is fighting to stay awake to hear the end of Grandmother Sena's story.",
+   "start": 1386.868,
+   "end": 1394.102,
+   "f0": 41606,
+   "f1": 41823
+  },
+  {
+   "id": "j02",
+   "scene": "dark",
+   "text": "And out in the dark, things are moving.",
+   "start": 1394.772,
+   "end": 1397.298,
+   "f0": 41843,
+   "f1": 41919
+  },
+  {
+   "id": "j03",
+   "scene": "pred",
+   "text": "Thirty thousand years ago, the nights belonged to predators.",
+   "start": 1398.118,
+   "end": 1401.865,
+   "f0": 41944,
+   "f1": 42056
+  },
+  {
+   "id": "j04",
+   "scene": "pred",
+   "text": "Cave lions, bigger than the lions of today. Packs of wolves. And cave hyenas, which hunted, scavenged, and even dragged bones into their dens.",
+   "start": 1402.485,
+   "end": 1412.396,
+   "f0": 42075,
+   "f1": 42372
+  },
+  {
+   "id": "j05",
+   "scene": "pred",
+   "text": "So how could anyone sleep?",
+   "start": 1413.066,
+   "end": 1415.101,
+   "f0": 42392,
+   "f1": 42453
+  },
+  {
+   "id": "j06",
+   "scene": "defense",
+   "text": "First, the fire. Most animals keep their distance from flames and smoke, and the fire was kept alive all night.",
+   "start": 1415.821,
+   "end": 1423.126,
+   "f0": 42475,
+   "f1": 42694
+  },
+  {
+   "id": "j07",
+   "scene": "defense",
+   "text": "Second, the group. A camp full of people, voices and smells is not an easy target.",
+   "start": 1423.796,
+   "end": 1429.96,
+   "f0": 42714,
+   "f1": 42899
+  },
+  {
+   "id": "j08",
+   "scene": "defense",
+   "text": "And third, something surprising, that scientists discovered by studying how the Hadza sleep.",
+   "start": 1430.63,
+   "end": 1436.101,
+   "f0": 42919,
+   "f1": 43083
+  },
+  {
+   "id": "j09",
+   "scene": "sentinel",
+   "text": "In twenty seventeen, researchers tracked the sleep of a group of Hadza for twenty nights.",
+   "start": 1436.821,
+   "end": 1441.489,
+   "f0": 43105,
+   "f1": 43245
+  },
+  {
+   "id": "j10",
+   "scene": "sentinel",
+   "text": "Young people tended to stay up late. Older people went to bed early, and woke up early. Everyone woke up now and then during the night.",
+   "start": 1442.109,
+   "end": 1449.612,
+   "f0": 43263,
+   "f1": 43488
+  },
+  {
+   "id": "j11",
+   "scene": "sentinel",
+   "text": "Put all that together, and something amazing happened.",
+   "start": 1450.282,
+   "end": 1453.677,
+   "f0": 43508,
+   "f1": 43610
+  },
+  {
+   "id": "j12",
+   "scene": "sentinel",
+   "text": "In twenty nights, there were only eighteen minutes when everyone in the group was asleep at the same time.",
+   "start": 1454.297,
+   "end": 1460.003,
+   "f0": 43629,
+   "f1": 43800
+  },
+  {
+   "id": "j13",
+   "scene": "sentinel",
+   "text": "Eighteen minutes.",
+   "start": 1460.823,
+   "end": 1462.377,
+   "f0": 43825,
+   "f1": 43871
+  },
+  {
+   "id": "j14",
+   "scene": "sentinel",
+   "text": "Almost all night, every night, someone was awake. Nobody planned it. The group's mix of night owls and early birds made a natural night watch.",
+   "start": 1463.097,
+   "end": 1472.565,
+   "f0": 43893,
+   "f1": 44177
+  },
+  {
+   "id": "j15",
+   "scene": "sentinel",
+   "text": "So the next time your teenager stays up too late, or your grandparents wake up at five a.m., remember. Thousands of years ago, that might have kept everyone alive.",
+   "start": 1473.235,
+   "end": 1482.786,
+   "f0": 44197,
+   "f1": 44484
+  },
+  {
+   "id": "j16",
+   "scene": "night",
+   "text": "In the middle of the night, Sena wakes up. She hears something out in the grass.",
+   "start": 1483.606,
+   "end": 1488.239,
+   "f0": 44508,
+   "f1": 44647
+  },
+  {
+   "id": "j17",
+   "scene": "night",
+   "text": "She adds a log to the fire. The flames jump up. Whatever was out there moves on.",
+   "start": 1488.909,
+   "end": 1494.58,
+   "f0": 44667,
+   "f1": 44837
+  },
+  {
+   "id": "j18",
+   "scene": "night",
+   "text": "She listens to the breathing of her family. The crackling of the wood. The wind.",
+   "start": 1495.3,
+   "end": 1500.414,
+   "f0": 44859,
+   "f1": 45012
+  },
+  {
+   "id": "j19",
+   "scene": "night",
+   "text": "And she goes back to sleep. Her day is done.",
+   "start": 1501.084,
+   "end": 1504.05,
+   "f0": 45033,
+   "f1": 45122
+  },
+  {
+   "id": "m01",
+   "scene": "happy",
+   "text": "So were ancient humans happier than us?",
+   "start": 1508.67,
+   "end": 1511.719,
+   "f0": 45260,
+   "f1": 45352
+  },
+  {
+   "id": "m02",
+   "scene": "happy",
+   "text": "The honest answer is: we don't know. You can't measure happiness from a bone or a stone tool.",
+   "start": 1512.439,
+   "end": 1518.482,
+   "f0": 45373,
+   "f1": 45554
+  },
+  {
+   "id": "m03",
+   "scene": "happy",
+   "text": "And we shouldn't romanticize their lives. There was no medicine for infections. No help for a broken leg. Many children died. Hunger came with bad seasons. Violence existed too.",
+   "start": 1519.152,
+   "end": 1531.05,
+   "f0": 45575,
+   "f1": 45932
+  },
+  {
+   "id": "m04",
+   "scene": "happy",
+   "text": "Most of us would not trade our antibiotics, or our heating, for an Ice Age winter.",
+   "start": 1531.77,
+   "end": 1536.582,
+   "f0": 45953,
+   "f1": 46097
+  },
+  {
+   "id": "m05",
+   "scene": "gifts",
+   "text": "But they had some things many of us are short on.",
+   "start": 1537.402,
+   "end": 1540.121,
+   "f0": 46122,
+   "f1": 46204
+  },
+  {
+   "id": "m06",
+   "scene": "gifts",
+   "text": "They spent their days outdoors, moving their bodies. They were almost never alone.",
+   "start": 1540.791,
+   "end": 1545.925,
+   "f0": 46224,
+   "f1": 46378
+  },
+  {
+   "id": "m07",
+   "scene": "gifts",
+   "text": "Their work was varied and had obvious meaning. You hunted, you ate. You sewed, you stayed warm.",
+   "start": 1546.545,
+   "end": 1552.888,
+   "f0": 46396,
+   "f1": 46587
+  },
+  {
+   "id": "m08",
+   "scene": "gifts",
+   "text": "Their free time was spent with real people, not screens. Talking, playing, singing and telling stories.",
+   "start": 1553.558,
+   "end": 1560.36,
+   "f0": 46607,
+   "f1": 46811
+  },
+  {
+   "id": "m09",
+   "scene": "gifts",
+   "text": "And they slept close to the people they loved, under the stars.",
+   "start": 1561.03,
+   "end": 1564.554,
+   "f0": 46831,
+   "f1": 46937
+  },
+  {
+   "id": "m10",
+   "scene": "mirror",
+   "text": "Our bodies and brains are still basically the same as Neka's.",
+   "start": 1565.374,
+   "end": 1568.661,
+   "f0": 46961,
+   "f1": 47060
+  },
+  {
+   "id": "m11",
+   "scene": "mirror",
+   "text": "We still love fire, and screens might just be our new campfire. We still crave stories, gossip, music and laughter. We still feel safest in a group.",
+   "start": 1569.281,
+   "end": 1579.494,
+   "f0": 47078,
+   "f1": 47385
+  },
+  {
+   "id": "m12",
+   "scene": "mirror",
+   "text": "Maybe that's why a walk outside, a meal with friends, or a long talk late at night can make us feel so good. It's the oldest routine our species knows.",
+   "start": 1580.164,
+   "end": 1589.648,
+   "f0": 47405,
+   "f1": 47689
+  },
+  {
+   "id": "m13",
+   "scene": "end",
+   "text": "So let's go back to where we started. You, waking up thirty thousand years ago.",
+   "start": 1590.468,
+   "end": 1595.897,
+   "f0": 47714,
+   "f1": 47877
+  },
+  {
+   "id": "m14",
+   "scene": "end",
+   "text": "No alarm. No phone. No job.",
+   "start": 1596.567,
+   "end": 1599.923,
+   "f0": 47897,
+   "f1": 47998
+  },
+  {
+   "id": "m15",
+   "scene": "end",
+   "text": "Just a fire to keep alive, food to find with your family, children to watch, tools to make, stories to tell, and a sky full of stars.",
+   "start": 1600.593,
+   "end": 1610.618,
+   "f0": 48018,
+   "f1": 48319
+  },
+  {
+   "id": "m16",
+   "scene": "end",
+   "text": "It was hard. It was dangerous. But it was also, in many ways, deeply human.",
+   "start": 1611.338,
+   "end": 1617.644,
+   "f0": 48340,
+   "f1": 48529
+  },
+  {
+   "id": "m17",
+   "scene": "end",
+   "text": "The question isn't whether we should go back. We can't. The question is, what can we learn from the way we lived for most of our history?",
+   "start": 1618.364,
+   "end": 1626.602,
+   "f0": 48551,
+   "f1": 48798
+  },
+  {
+   "id": "m18",
+   "scene": "outro",
+   "text": "If you enjoyed this journey into the deep past, subscribe. There are so many more stories from before civilization still waiting to be told.",
+   "start": 1628.022,
+   "end": 1636.212,
+   "f0": 48841,
+   "f1": 49086
+  }
+ ]
+}
