@@ -463,6 +463,8 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - 11 chapters: waking, sleeping, breakfast, hunting/gathering, work hours (Lee/Sahlins + critics, Agta), tools/needle/clothes, families, music/art/Lion-man, after sunset (Wiessner firelight talk), predators + Hadza 18-minute sentinel sleep, happier than us?
 - Thumbnails: campfire portrait + mammoth, torch-lit cave wall with hand stencils, split alarm clock vs Ice Age morning – all "BEFORE CIVILIZATION".
 
+- doc03 Shorts (owner picks, 2026-12-18): **Short 1 "Ice Age Breakfast"** (1:04, hook #4 cereal vs meat/marrow, grinding-stone flour twist) and **Short 2 "Imagine waking up 30,000 years ago"** (1:10, owner's hook, day tour → fire stories → night watch). Code src/videos/doc03-ancient/shorts (ivkit.tsx = vertical Ice Age helpers: Root, Bowl, Grinder, Spread, IceCta), score tools/make_doc03_shorts_audio.py, audio/script/upload text in documentaries/doc03-ancient-day/short1–2. Vertical World tip: keep cy ≤ 1080 − 540/zoom or the bottom of the frame is empty.
+
 ### doc04 – "How Insurance Companies Turn Fear Into Money" (26:52, finance/psychology documentary, Hope narrator, FIRST video under the FINN EXPLAINS name)
 - Balanced framing (owner rule for this doc): insurance = real protection AND a business; never claim every insurer exploits fear ("most insurers don't invent fear – their real skill is pricing risk"). Illustrative numbers labelled on screen, sources bottom-right.
 - Finn in a suit (`FinnSuit`) as silent host in Promise, Balance, Thin, Who, End, Outro (FINN EXPLAINS subscribe button). FINN EXPLAINS wordmark top-left (`WordmarkFE` in src/doc/ins.tsx) + chapter chip.

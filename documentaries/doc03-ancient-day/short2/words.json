@@ -1,0 +1,872 @@
+[
+ {
+  "word": "Imagine",
+  "start": 0.19,
+  "end": 0.78
+ },
+ {
+  "word": "waking",
+  "start": 0.78,
+  "end": 1.15
+ },
+ {
+  "word": "up",
+  "start": 1.15,
+  "end": 1.28
+ },
+ {
+  "word": "thirty",
+  "start": 1.28,
+  "end": 1.88
+ },
+ {
+  "word": "thousand",
+  "start": 1.88,
+  "end": 2.55
+ },
+ {
+  "word": "years",
+  "start": 2.55,
+  "end": 2.9
+ },
+ {
+  "word": "ago",
+  "start": 2.9,
+  "end": 3.28
+ },
+ {
+  "word": "No",
+  "start": 3.72,
+  "end": 3.86
+ },
+ {
+  "word": "phone",
+  "start": 3.86,
+  "end": 4.54
+ },
+ {
+  "word": "No",
+  "start": 4.71,
+  "end": 4.84
+ },
+ {
+  "word": "money",
+  "start": 4.84,
+  "end": 5.48
+ },
+ {
+  "word": "No",
+  "start": 5.67,
+  "end": 5.84
+ },
+ {
+  "word": "job",
+  "start": 5.84,
+  "end": 6.32
+ },
+ {
+  "word": "What",
+  "start": 6.86,
+  "end": 6.97
+ },
+ {
+  "word": "would",
+  "start": 6.97,
+  "end": 7.13
+ },
+ {
+  "word": "you",
+  "start": 7.13,
+  "end": 7.28
+ },
+ {
+  "word": "actually",
+  "start": 7.28,
+  "end": 7.83
+ },
+ {
+  "word": "do",
+  "start": 7.83,
+  "end": 8.09
+ },
+ {
+  "word": "all",
+  "start": 8.09,
+  "end": 8.27
+ },
+ {
+  "word": "day",
+  "start": 8.27,
+  "end": 8.6
+ },
+ {
+  "word": "You",
+  "start": 9.25,
+  "end": 9.4
+ },
+ {
+  "word": "wake",
+  "start": 9.4,
+  "end": 9.63
+ },
+ {
+  "word": "up",
+  "start": 9.63,
+  "end": 9.82
+ },
+ {
+  "word": "at",
+  "start": 9.82,
+  "end": 9.97
+ },
+ {
+  "word": "first",
+  "start": 9.97,
+  "end": 10.39
+ },
+ {
+  "word": "light",
+  "start": 10.39,
+  "end": 10.79
+ },
+ {
+  "word": "under",
+  "start": 10.99,
+  "end": 11.27
+ },
+ {
+  "word": "a",
+  "start": 11.27,
+  "end": 11.3
+ },
+ {
+  "word": "fur",
+  "start": 11.3,
+  "end": 11.79
+ },
+ {
+  "word": "next",
+  "start": 11.96,
+  "end": 12.25
+ },
+ {
+  "word": "to",
+  "start": 12.25,
+  "end": 12.35
+ },
+ {
+  "word": "the",
+  "start": 12.35,
+  "end": 12.44
+ },
+ {
+  "word": "fire",
+  "start": 12.44,
+  "end": 12.94
+ },
+ {
+  "word": "Someone",
+  "start": 13.33,
+  "end": 13.71
+ },
+ {
+  "word": "kept",
+  "start": 13.71,
+  "end": 13.93
+ },
+ {
+  "word": "it",
+  "start": 13.93,
+  "end": 14.0
+ },
+ {
+  "word": "alive",
+  "start": 14.0,
+  "end": 14.36
+ },
+ {
+  "word": "all",
+  "start": 14.36,
+  "end": 14.69
+ },
+ {
+  "word": "night",
+  "start": 14.69,
+  "end": 15.1
+ },
+ {
+  "word": "First",
+  "start": 15.61,
+  "end": 16.14
+ },
+ {
+  "word": "you",
+  "start": 16.14,
+  "end": 16.37
+ },
+ {
+  "word": "eat",
+  "start": 16.37,
+  "end": 16.75
+ },
+ {
+  "word": "Leftover",
+  "start": 17.12,
+  "end": 17.58
+ },
+ {
+  "word": "meat",
+  "start": 17.58,
+  "end": 18.24
+ },
+ {
+  "word": "marrow",
+  "start": 18.24,
+  "end": 18.89
+ },
+ {
+  "word": "roots",
+  "start": 19.02,
+  "end": 19.54
+ },
+ {
+  "word": "Then",
+  "start": 20.02,
+  "end": 20.41
+ },
+ {
+  "word": "the",
+  "start": 20.41,
+  "end": 20.54
+ },
+ {
+  "word": "work",
+  "start": 20.54,
+  "end": 20.81
+ },
+ {
+  "word": "starts",
+  "start": 20.81,
+  "end": 21.35
+ },
+ {
+  "word": "Some",
+  "start": 21.72,
+  "end": 22.03
+ },
+ {
+  "word": "go",
+  "start": 22.03,
+  "end": 22.17
+ },
+ {
+  "word": "out",
+  "start": 22.17,
+  "end": 22.33
+ },
+ {
+  "word": "to",
+  "start": 22.33,
+  "end": 22.42
+ },
+ {
+  "word": "hunt",
+  "start": 22.42,
+  "end": 22.66
+ },
+ {
+  "word": "reindeer",
+  "start": 22.66,
+  "end": 23.14
+ },
+ {
+  "word": "and",
+  "start": 23.14,
+  "end": 23.23
+ },
+ {
+  "word": "horses",
+  "start": 23.23,
+  "end": 23.9
+ },
+ {
+  "word": "Others",
+  "start": 24.17,
+  "end": 24.56
+ },
+ {
+  "word": "gather",
+  "start": 24.56,
+  "end": 24.84
+ },
+ {
+  "word": "plants",
+  "start": 24.84,
+  "end": 25.41
+ },
+ {
+  "word": "firewood",
+  "start": 25.41,
+  "end": 26.04
+ },
+ {
+  "word": "and",
+  "start": 26.04,
+  "end": 26.22
+ },
+ {
+  "word": "stone",
+  "start": 26.22,
+  "end": 26.73
+ },
+ {
+  "word": "But",
+  "start": 27.05,
+  "end": 27.26
+ },
+ {
+  "word": "here's",
+  "start": 27.26,
+  "end": 27.48
+ },
+ {
+  "word": "the",
+  "start": 27.48,
+  "end": 27.57
+ },
+ {
+  "word": "twist",
+  "start": 27.57,
+  "end": 28.15
+ },
+ {
+  "word": "Studies",
+  "start": 28.42,
+  "end": 28.88
+ },
+ {
+  "word": "of",
+  "start": 28.88,
+  "end": 28.97
+ },
+ {
+  "word": "hunter-gatherers",
+  "start": 28.97,
+  "end": 29.82
+ },
+ {
+  "word": "living",
+  "start": 29.82,
+  "end": 30.08
+ },
+ {
+  "word": "today",
+  "start": 30.08,
+  "end": 30.65
+ },
+ {
+  "word": "suggest",
+  "start": 30.65,
+  "end": 31.1
+ },
+ {
+  "word": "they",
+  "start": 31.1,
+  "end": 31.23
+ },
+ {
+  "word": "often",
+  "start": 31.23,
+  "end": 31.59
+ },
+ {
+  "word": "needed",
+  "start": 31.59,
+  "end": 31.9
+ },
+ {
+  "word": "only",
+  "start": 31.9,
+  "end": 32.23
+ },
+ {
+  "word": "a",
+  "start": 32.23,
+  "end": 32.27
+ },
+ {
+  "word": "few",
+  "start": 32.27,
+  "end": 32.67
+ },
+ {
+  "word": "hours",
+  "start": 32.67,
+  "end": 33.01
+ },
+ {
+  "word": "a",
+  "start": 33.01,
+  "end": 33.06
+ },
+ {
+  "word": "day",
+  "start": 33.06,
+  "end": 33.34
+ },
+ {
+  "word": "to",
+  "start": 33.34,
+  "end": 33.46
+ },
+ {
+  "word": "find",
+  "start": 33.46,
+  "end": 33.73
+ },
+ {
+  "word": "food",
+  "start": 33.73,
+  "end": 34.12
+ },
+ {
+  "word": "Not",
+  "start": 34.59,
+  "end": 34.82
+ },
+ {
+  "word": "everyone",
+  "start": 34.82,
+  "end": 35.19
+ },
+ {
+  "word": "agrees",
+  "start": 35.19,
+  "end": 35.73
+ },
+ {
+  "word": "But",
+  "start": 36.03,
+  "end": 36.19
+ },
+ {
+  "word": "nobody",
+  "start": 36.19,
+  "end": 36.81
+ },
+ {
+  "word": "worked",
+  "start": 36.81,
+  "end": 37.11
+ },
+ {
+  "word": "nine",
+  "start": 37.11,
+  "end": 37.33
+ },
+ {
+  "word": "to",
+  "start": 37.33,
+  "end": 37.42
+ },
+ {
+  "word": "five",
+  "start": 37.42,
+  "end": 37.89
+ },
+ {
+  "word": "So",
+  "start": 38.25,
+  "end": 38.73
+ },
+ {
+  "word": "what",
+  "start": 38.73,
+  "end": 38.96
+ },
+ {
+  "word": "about",
+  "start": 38.96,
+  "end": 39.17
+ },
+ {
+  "word": "the",
+  "start": 39.17,
+  "end": 39.27
+ },
+ {
+  "word": "rest",
+  "start": 39.27,
+  "end": 39.54
+ },
+ {
+  "word": "of",
+  "start": 39.54,
+  "end": 39.62
+ },
+ {
+  "word": "the",
+  "start": 39.62,
+  "end": 39.71
+ },
+ {
+  "word": "day",
+  "start": 39.71,
+  "end": 40.03
+ },
+ {
+  "word": "Making",
+  "start": 40.61,
+  "end": 40.94
+ },
+ {
+  "word": "tools",
+  "start": 40.94,
+  "end": 41.53
+ },
+ {
+  "word": "Sewing",
+  "start": 41.77,
+  "end": 42.14
+ },
+ {
+  "word": "clothes",
+  "start": 42.14,
+  "end": 42.59
+ },
+ {
+  "word": "with",
+  "start": 42.59,
+  "end": 42.73
+ },
+ {
+  "word": "bone",
+  "start": 42.73,
+  "end": 43.06
+ },
+ {
+  "word": "needles",
+  "start": 43.06,
+  "end": 43.62
+ },
+ {
+  "word": "Teaching",
+  "start": 43.9,
+  "end": 44.27
+ },
+ {
+  "word": "kids",
+  "start": 44.27,
+  "end": 44.76
+ },
+ {
+  "word": "Fixing",
+  "start": 45.01,
+  "end": 45.39
+ },
+ {
+  "word": "shelters",
+  "start": 45.39,
+  "end": 46.08
+ },
+ {
+  "word": "Playing",
+  "start": 46.34,
+  "end": 46.64
+ },
+ {
+  "word": "music",
+  "start": 46.64,
+  "end": 47.03
+ },
+ {
+  "word": "on",
+  "start": 47.03,
+  "end": 47.2
+ },
+ {
+  "word": "flutes",
+  "start": 47.2,
+  "end": 47.68
+ },
+ {
+  "word": "made",
+  "start": 47.68,
+  "end": 47.87
+ },
+ {
+  "word": "from",
+  "start": 47.87,
+  "end": 48.13
+ },
+ {
+  "word": "bird",
+  "start": 48.13,
+  "end": 48.41
+ },
+ {
+  "word": "bones",
+  "start": 48.41,
+  "end": 48.94
+ },
+ {
+  "word": "And",
+  "start": 49.29,
+  "end": 49.39
+ },
+ {
+  "word": "when",
+  "start": 49.39,
+  "end": 49.51
+ },
+ {
+  "word": "the",
+  "start": 49.51,
+  "end": 49.58
+ },
+ {
+  "word": "sun",
+  "start": 49.58,
+  "end": 49.87
+ },
+ {
+  "word": "goes",
+  "start": 49.87,
+  "end": 50.1
+ },
+ {
+  "word": "down",
+  "start": 50.1,
+  "end": 50.48
+ },
+ {
+  "word": "the",
+  "start": 50.63,
+  "end": 50.72
+ },
+ {
+  "word": "best",
+  "start": 50.72,
+  "end": 51.13
+ },
+ {
+  "word": "part",
+  "start": 51.13,
+  "end": 51.38
+ },
+ {
+  "word": "starts",
+  "start": 51.38,
+  "end": 51.93
+ },
+ {
+  "word": "Everyone",
+  "start": 52.36,
+  "end": 52.77
+ },
+ {
+  "word": "gathers",
+  "start": 52.77,
+  "end": 53.17
+ },
+ {
+  "word": "around",
+  "start": 53.17,
+  "end": 53.39
+ },
+ {
+  "word": "the",
+  "start": 53.39,
+  "end": 53.45
+ },
+ {
+  "word": "fire",
+  "start": 53.45,
+  "end": 53.99
+ },
+ {
+  "word": "and",
+  "start": 53.99,
+  "end": 54.17
+ },
+ {
+  "word": "they",
+  "start": 54.17,
+  "end": 54.28
+ },
+ {
+  "word": "tell",
+  "start": 54.28,
+  "end": 54.54
+ },
+ {
+  "word": "stories",
+  "start": 54.54,
+  "end": 55.3
+ },
+ {
+  "word": "No",
+  "start": 55.66,
+  "end": 55.85
+ },
+ {
+  "word": "screens",
+  "start": 55.85,
+  "end": 56.49
+ },
+ {
+  "word": "Just",
+  "start": 56.74,
+  "end": 57.04
+ },
+ {
+  "word": "faces",
+  "start": 57.04,
+  "end": 57.51
+ },
+ {
+  "word": "in",
+  "start": 57.51,
+  "end": 57.59
+ },
+ {
+  "word": "the",
+  "start": 57.59,
+  "end": 57.66
+ },
+ {
+  "word": "firelight",
+  "start": 57.66,
+  "end": 58.32
+ },
+ {
+  "word": "And",
+  "start": 58.76,
+  "end": 58.87
+ },
+ {
+  "word": "while",
+  "start": 58.87,
+  "end": 59.02
+ },
+ {
+  "word": "the",
+  "start": 59.02,
+  "end": 59.09
+ },
+ {
+  "word": "camp",
+  "start": 59.09,
+  "end": 59.38
+ },
+ {
+  "word": "sleeps",
+  "start": 59.38,
+  "end": 59.94
+ },
+ {
+  "word": "someone",
+  "start": 60.1,
+  "end": 60.6
+ },
+ {
+  "word": "is",
+  "start": 60.6,
+  "end": 60.81
+ },
+ {
+  "word": "almost",
+  "start": 60.81,
+  "end": 61.27
+ },
+ {
+  "word": "always",
+  "start": 61.27,
+  "end": 61.76
+ },
+ {
+  "word": "awake",
+  "start": 61.76,
+  "end": 62.18
+ },
+ {
+  "word": "watching",
+  "start": 62.5,
+  "end": 62.9
+ },
+ {
+  "word": "the",
+  "start": 62.9,
+  "end": 62.98
+ },
+ {
+  "word": "dark",
+  "start": 62.98,
+  "end": 63.41
+ },
+ {
+  "word": "The",
+  "start": 63.95,
+  "end": 64.03
+ },
+ {
+  "word": "full",
+  "start": 64.03,
+  "end": 64.27
+ },
+ {
+  "word": "story",
+  "start": 64.27,
+  "end": 64.74
+ },
+ {
+  "word": "is",
+  "start": 64.74,
+  "end": 64.86
+ },
+ {
+  "word": "on",
+  "start": 64.86,
+  "end": 65.0
+ },
+ {
+  "word": "our",
+  "start": 65.0,
+  "end": 65.1
+ },
+ {
+  "word": "channel",
+  "start": 65.1,
+  "end": 65.56
+ },
+ {
+  "word": "Tap",
+  "start": 65.86,
+  "end": 66.08
+ },
+ {
+  "word": "the",
+  "start": 66.08,
+  "end": 66.18
+ },
+ {
+  "word": "link",
+  "start": 66.18,
+  "end": 66.41
+ },
+ {
+  "word": "below",
+  "start": 66.41,
+  "end": 66.68
+ },
+ {
+  "word": "the",
+  "start": 66.68,
+  "end": 66.77
+ },
+ {
+  "word": "title",
+  "start": 66.77,
+  "end": 67.23
+ }
+]
