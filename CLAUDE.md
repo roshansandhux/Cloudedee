@@ -456,6 +456,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Verified science only (no invented attacks on people); whale vs squid fight labelled as a reconstruction. 10 chapters: Into the dark → The Mysteries.
 - Render tip: 4-core cloud box ≈ 1–1.4 fps for heavy sea scenes; render in 1-minute pieces (scratchpad render_rest.sh pattern) so container restarts lose little.
 
+### doc03 – "What Did Ancient Humans Actually Do All Day?" (27:21, prehistory documentary, Hope narrator, no channel badge)
+- Pure narrator doc, one Ice Age family as an "Evidence-based reconstruction" (tag top-right): **Neka** (mother), **Oru** (father, hunter), **Tali** (≈ 8, daughter), baby **Bo**, **Grandmother Sena**. All in hides with fur trim (`LOOK` presets in src/doc/ice.tsx).
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc03-ancient (s0–s5 scenes, Full.tsx, Thumbs.tsx), new Ice Age kit src/doc/ice.tsx (Steppe with day/dusk/night palettes, Fire/FireGlow/NightGrade, Hut, Beast: mammoth/reindeer/horse/lion/hyena/wolf/bison/rhino incl. cave-paint mode, CaveWall, HandStencil, Flute, LionMan, needles, beads…). Person.tsx got `fur` and `sleep`. Audio/script/sources in documentaries/doc03-ancient-day; score tools/make_doc03_audio.py (flute, hand drum, tonal crackle, no noise).
+- 11 chapters: waking, sleeping, breakfast, hunting/gathering, work hours (Lee/Sahlins + critics, Agta), tools/needle/clothes, families, music/art/Lion-man, after sunset (Wiessner firelight talk), predators + Hadza 18-minute sentinel sleep, happier than us?
+- Thumbnails: campfire portrait + mammoth, torch-lit cave wall with hand stencils, split alarm clock vs Ice Age morning – all "BEFORE CIVILIZATION".
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
