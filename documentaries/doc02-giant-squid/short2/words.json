@@ -1,0 +1,822 @@
+[
+ {
+  "word": "October",
+  "start": 0.08,
+  "end": 0.71
+ },
+ {
+  "word": "1873",
+  "start": 0.71,
+  "end": 2.09
+ },
+ {
+  "word": "Newfoundland",
+  "start": 2.46,
+  "end": 3.05
+ },
+ {
+  "word": "Canada",
+  "start": 3.05,
+  "end": 3.66
+ },
+ {
+  "word": "Two",
+  "start": 4.25,
+  "end": 4.45
+ },
+ {
+  "word": "fishermen",
+  "start": 4.45,
+  "end": 5.03
+ },
+ {
+  "word": "and",
+  "start": 5.03,
+  "end": 5.19
+ },
+ {
+  "word": "a",
+  "start": 5.19,
+  "end": 5.25
+ },
+ {
+  "word": "twelve-year-old",
+  "start": 5.25,
+  "end": 5.9
+ },
+ {
+  "word": "boy",
+  "start": 5.9,
+  "end": 6.19
+ },
+ {
+  "word": "named",
+  "start": 6.19,
+  "end": 6.45
+ },
+ {
+  "word": "Tom",
+  "start": 6.45,
+  "end": 6.76
+ },
+ {
+  "word": "Piccot",
+  "start": 6.76,
+  "end": 6.99
+ },
+ {
+  "word": "row",
+  "start": 6.99,
+  "end": 7.43
+ },
+ {
+  "word": "out",
+  "start": 7.43,
+  "end": 7.81
+ },
+ {
+  "word": "into",
+  "start": 7.81,
+  "end": 8.05
+ },
+ {
+  "word": "Conception",
+  "start": 8.05,
+  "end": 8.63
+ },
+ {
+  "word": "Bay",
+  "start": 8.63,
+  "end": 8.97
+ },
+ {
+  "word": "They",
+  "start": 9.5,
+  "end": 9.58
+ },
+ {
+  "word": "see",
+  "start": 9.58,
+  "end": 9.87
+ },
+ {
+  "word": "something",
+  "start": 9.87,
+  "end": 10.21
+ },
+ {
+  "word": "floating",
+  "start": 10.21,
+  "end": 10.66
+ },
+ {
+  "word": "in",
+  "start": 10.66,
+  "end": 10.73
+ },
+ {
+  "word": "the",
+  "start": 10.73,
+  "end": 10.81
+ },
+ {
+  "word": "water",
+  "start": 10.81,
+  "end": 11.31
+ },
+ {
+  "word": "Wreckage",
+  "start": 11.7,
+  "end": 12.22
+ },
+ {
+  "word": "they",
+  "start": 12.22,
+  "end": 12.38
+ },
+ {
+  "word": "think",
+  "start": 12.38,
+  "end": 12.73
+ },
+ {
+  "word": "One",
+  "start": 13.26,
+  "end": 13.42
+ },
+ {
+  "word": "of",
+  "start": 13.42,
+  "end": 13.51
+ },
+ {
+  "word": "the",
+  "start": 13.51,
+  "end": 13.59
+ },
+ {
+  "word": "men",
+  "start": 13.59,
+  "end": 13.88
+ },
+ {
+  "word": "pokes",
+  "start": 13.88,
+  "end": 14.25
+ },
+ {
+  "word": "it",
+  "start": 14.25,
+  "end": 14.36
+ },
+ {
+  "word": "with",
+  "start": 14.36,
+  "end": 14.51
+ },
+ {
+  "word": "a",
+  "start": 14.51,
+  "end": 14.54
+ },
+ {
+  "word": "hook",
+  "start": 14.54,
+  "end": 15.0
+ },
+ {
+  "word": "And",
+  "start": 15.5,
+  "end": 15.69
+ },
+ {
+  "word": "it",
+  "start": 15.69,
+  "end": 15.78
+ },
+ {
+  "word": "moves",
+  "start": 15.78,
+  "end": 16.55
+ },
+ {
+  "word": "A",
+  "start": 16.89,
+  "end": 16.96
+ },
+ {
+  "word": "huge",
+  "start": 16.96,
+  "end": 17.5
+ },
+ {
+  "word": "shape",
+  "start": 17.5,
+  "end": 17.89
+ },
+ {
+  "word": "rises",
+  "start": 17.89,
+  "end": 18.38
+ },
+ {
+  "word": "next",
+  "start": 18.38,
+  "end": 18.61
+ },
+ {
+  "word": "to",
+  "start": 18.61,
+  "end": 18.72
+ },
+ {
+  "word": "the",
+  "start": 18.72,
+  "end": 18.81
+ },
+ {
+  "word": "boat",
+  "start": 18.81,
+  "end": 19.16
+ },
+ {
+  "word": "A",
+  "start": 19.46,
+  "end": 19.54
+ },
+ {
+  "word": "giant",
+  "start": 19.54,
+  "end": 20.06
+ },
+ {
+  "word": "eye",
+  "start": 20.06,
+  "end": 20.33
+ },
+ {
+  "word": "A",
+  "start": 20.33,
+  "end": 20.51
+ },
+ {
+  "word": "sharp",
+  "start": 20.75,
+  "end": 21.26
+ },
+ {
+  "word": "beak",
+  "start": 21.26,
+  "end": 21.94
+ },
+ {
+  "word": "Two",
+  "start": 21.94,
+  "end": 22.36
+ },
+ {
+  "word": "long",
+  "start": 22.36,
+  "end": 22.63
+ },
+ {
+  "word": "arms",
+  "start": 22.63,
+  "end": 23.04
+ },
+ {
+  "word": "wrap",
+  "start": 23.04,
+  "end": 23.35
+ },
+ {
+  "word": "around",
+  "start": 23.35,
+  "end": 23.59
+ },
+ {
+  "word": "the",
+  "start": 23.59,
+  "end": 23.69
+ },
+ {
+  "word": "boat",
+  "start": 23.69,
+  "end": 23.95
+ },
+ {
+  "word": "and",
+  "start": 23.95,
+  "end": 24.07
+ },
+ {
+  "word": "start",
+  "start": 24.07,
+  "end": 24.44
+ },
+ {
+  "word": "pulling",
+  "start": 24.44,
+  "end": 24.84
+ },
+ {
+  "word": "it",
+  "start": 24.84,
+  "end": 24.92
+ },
+ {
+  "word": "down",
+  "start": 24.92,
+  "end": 25.38
+ },
+ {
+  "word": "The",
+  "start": 25.86,
+  "end": 25.94
+ },
+ {
+  "word": "men",
+  "start": 25.94,
+  "end": 26.26
+ },
+ {
+  "word": "freeze",
+  "start": 26.26,
+  "end": 27.01
+ },
+ {
+  "word": "But",
+  "start": 27.41,
+  "end": 27.57
+ },
+ {
+  "word": "Tom",
+  "start": 27.57,
+  "end": 28.0
+ },
+ {
+  "word": "grabs",
+  "start": 28.0,
+  "end": 28.36
+ },
+ {
+  "word": "a",
+  "start": 28.36,
+  "end": 28.41
+ },
+ {
+  "word": "hatchet",
+  "start": 28.41,
+  "end": 29.21
+ },
+ {
+  "word": "He",
+  "start": 29.21,
+  "end": 29.32
+ },
+ {
+  "word": "swings",
+  "start": 29.32,
+  "end": 29.98
+ },
+ {
+  "word": "And",
+  "start": 29.98,
+  "end": 30.31
+ },
+ {
+  "word": "cuts",
+  "start": 30.31,
+  "end": 30.84
+ },
+ {
+  "word": "One",
+  "start": 31.21,
+  "end": 31.44
+ },
+ {
+  "word": "arm",
+  "start": 31.44,
+  "end": 31.67
+ },
+ {
+  "word": "drops",
+  "start": 31.67,
+  "end": 32.03
+ },
+ {
+  "word": "into",
+  "start": 32.03,
+  "end": 32.22
+ },
+ {
+  "word": "the",
+  "start": 32.22,
+  "end": 32.31
+ },
+ {
+  "word": "boat",
+  "start": 32.31,
+  "end": 32.64
+ },
+ {
+  "word": "Then",
+  "start": 32.89,
+  "end": 33.12
+ },
+ {
+  "word": "another",
+  "start": 33.12,
+  "end": 33.6
+ },
+ {
+  "word": "The",
+  "start": 34.05,
+  "end": 34.13
+ },
+ {
+  "word": "monster",
+  "start": 34.13,
+  "end": 34.6
+ },
+ {
+  "word": "sprays",
+  "start": 34.6,
+  "end": 35.14
+ },
+ {
+  "word": "ink",
+  "start": 35.14,
+  "end": 35.46
+ },
+ {
+  "word": "and",
+  "start": 35.46,
+  "end": 35.64
+ },
+ {
+  "word": "sinks",
+  "start": 35.64,
+  "end": 36.04
+ },
+ {
+  "word": "back",
+  "start": 36.04,
+  "end": 36.32
+ },
+ {
+  "word": "into",
+  "start": 36.32,
+  "end": 36.52
+ },
+ {
+  "word": "the",
+  "start": 36.52,
+  "end": 36.61
+ },
+ {
+  "word": "dark",
+  "start": 36.61,
+  "end": 37.04
+ },
+ {
+  "word": "They",
+  "start": 37.46,
+  "end": 37.62
+ },
+ {
+  "word": "row",
+  "start": 37.62,
+  "end": 37.83
+ },
+ {
+  "word": "home",
+  "start": 37.83,
+  "end": 38.14
+ },
+ {
+  "word": "as",
+  "start": 38.14,
+  "end": 38.32
+ },
+ {
+  "word": "fast",
+  "start": 38.32,
+  "end": 38.75
+ },
+ {
+  "word": "as",
+  "start": 38.75,
+  "end": 38.85
+ },
+ {
+  "word": "they",
+  "start": 38.85,
+  "end": 38.98
+ },
+ {
+  "word": "can",
+  "start": 38.98,
+  "end": 39.5
+ },
+ {
+  "word": "with",
+  "start": 39.5,
+  "end": 39.62
+ },
+ {
+  "word": "a",
+  "start": 39.62,
+  "end": 39.66
+ },
+ {
+  "word": "piece",
+  "start": 39.66,
+  "end": 40.01
+ },
+ {
+  "word": "of",
+  "start": 40.01,
+  "end": 40.1
+ },
+ {
+  "word": "it",
+  "start": 40.1,
+  "end": 40.22
+ },
+ {
+  "word": "in",
+  "start": 40.22,
+  "end": 40.33
+ },
+ {
+  "word": "the",
+  "start": 40.33,
+  "end": 40.4
+ },
+ {
+  "word": "boat",
+  "start": 40.4,
+  "end": 40.82
+ },
+ {
+  "word": "The",
+  "start": 41.22,
+  "end": 41.4
+ },
+ {
+  "word": "arm",
+  "start": 41.4,
+  "end": 41.74
+ },
+ {
+  "word": "Tom",
+  "start": 41.74,
+  "end": 42.06
+ },
+ {
+  "word": "cut",
+  "start": 42.06,
+  "end": 42.26
+ },
+ {
+  "word": "off",
+  "start": 42.26,
+  "end": 42.5
+ },
+ {
+  "word": "was",
+  "start": 42.5,
+  "end": 42.65
+ },
+ {
+  "word": "nearly",
+  "start": 42.65,
+  "end": 43.0
+ },
+ {
+  "word": "six",
+  "start": 43.0,
+  "end": 43.52
+ },
+ {
+  "word": "meters",
+  "start": 43.52,
+  "end": 43.9
+ },
+ {
+  "word": "long",
+  "start": 43.9,
+  "end": 44.39
+ },
+ {
+  "word": "For",
+  "start": 44.8,
+  "end": 44.94
+ },
+ {
+  "word": "centuries",
+  "start": 44.94,
+  "end": 45.75
+ },
+ {
+  "word": "sailors",
+  "start": 45.75,
+  "end": 46.25
+ },
+ {
+  "word": "had",
+  "start": 46.25,
+  "end": 46.39
+ },
+ {
+  "word": "told",
+  "start": 46.39,
+  "end": 46.61
+ },
+ {
+  "word": "stories",
+  "start": 46.61,
+  "end": 47.12
+ },
+ {
+  "word": "about",
+  "start": 47.12,
+  "end": 47.33
+ },
+ {
+  "word": "the",
+  "start": 47.33,
+  "end": 47.41
+ },
+ {
+  "word": "kraken",
+  "start": 47.41,
+  "end": 47.92
+ },
+ {
+  "word": "Now",
+  "start": 48.27,
+  "end": 48.78
+ },
+ {
+  "word": "there",
+  "start": 48.78,
+  "end": 48.91
+ },
+ {
+  "word": "was",
+  "start": 48.91,
+  "end": 49.1
+ },
+ {
+  "word": "proof",
+  "start": 49.1,
+  "end": 49.68
+ },
+ {
+  "word": "A",
+  "start": 50.09,
+  "end": 50.16
+ },
+ {
+  "word": "boy",
+  "start": 50.16,
+  "end": 50.45
+ },
+ {
+  "word": "with",
+  "start": 50.45,
+  "end": 50.62
+ },
+ {
+  "word": "a",
+  "start": 50.62,
+  "end": 50.66
+ },
+ {
+  "word": "hatchet",
+  "start": 50.66,
+  "end": 51.14
+ },
+ {
+  "word": "helped",
+  "start": 51.14,
+  "end": 51.52
+ },
+ {
+  "word": "prove",
+  "start": 51.52,
+  "end": 51.86
+ },
+ {
+  "word": "the",
+  "start": 51.86,
+  "end": 51.96
+ },
+ {
+  "word": "giant",
+  "start": 51.96,
+  "end": 52.41
+ },
+ {
+  "word": "squid",
+  "start": 52.41,
+  "end": 52.83
+ },
+ {
+  "word": "was",
+  "start": 52.83,
+  "end": 53.01
+ },
+ {
+  "word": "real",
+  "start": 53.01,
+  "end": 53.51
+ },
+ {
+  "word": "The",
+  "start": 53.87,
+  "end": 53.96
+ },
+ {
+  "word": "full",
+  "start": 53.96,
+  "end": 54.25
+ },
+ {
+  "word": "story",
+  "start": 54.25,
+  "end": 54.64
+ },
+ {
+  "word": "of",
+  "start": 54.64,
+  "end": 54.72
+ },
+ {
+  "word": "the",
+  "start": 54.72,
+  "end": 54.8
+ },
+ {
+  "word": "giant",
+  "start": 54.8,
+  "end": 55.16
+ },
+ {
+  "word": "squid",
+  "start": 55.16,
+  "end": 55.48
+ },
+ {
+  "word": "is",
+  "start": 55.48,
+  "end": 55.65
+ },
+ {
+  "word": "on",
+  "start": 55.65,
+  "end": 55.81
+ },
+ {
+  "word": "our",
+  "start": 55.81,
+  "end": 55.92
+ },
+ {
+  "word": "channel",
+  "start": 55.92,
+  "end": 56.37
+ },
+ {
+  "word": "Tap",
+  "start": 56.66,
+  "end": 56.89
+ },
+ {
+  "word": "the",
+  "start": 56.89,
+  "end": 57.0
+ },
+ {
+  "word": "link",
+  "start": 57.0,
+  "end": 57.23
+ },
+ {
+  "word": "below",
+  "start": 57.23,
+  "end": 57.5
+ },
+ {
+  "word": "the",
+  "start": 57.5,
+  "end": 57.59
+ },
+ {
+  "word": "title",
+  "start": 57.59,
+  "end": 58.05
+ }
+]

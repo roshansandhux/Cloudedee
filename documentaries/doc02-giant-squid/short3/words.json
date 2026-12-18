@@ -1,0 +1,777 @@
+[
+ {
+  "word": "September",
+  "start": 0.13,
+  "end": 0.74
+ },
+ {
+  "word": "2004",
+  "start": 0.74,
+  "end": 1.98
+ },
+ {
+  "word": "Six",
+  "start": 2.28,
+  "end": 2.59
+ },
+ {
+  "word": "hundred",
+  "start": 2.59,
+  "end": 2.89
+ },
+ {
+  "word": "miles",
+  "start": 2.89,
+  "end": 3.25
+ },
+ {
+  "word": "south",
+  "start": 3.25,
+  "end": 3.63
+ },
+ {
+  "word": "of",
+  "start": 3.63,
+  "end": 3.7
+ },
+ {
+  "word": "Tokyo",
+  "start": 3.7,
+  "end": 4.26
+ },
+ {
+  "word": "Two",
+  "start": 5.22,
+  "end": 5.46
+ },
+ {
+  "word": "Japanese",
+  "start": 5.46,
+  "end": 5.91
+ },
+ {
+  "word": "scientists",
+  "start": 5.91,
+  "end": 6.58
+ },
+ {
+  "word": "lower",
+  "start": 6.58,
+  "end": 6.95
+ },
+ {
+  "word": "a",
+  "start": 6.95,
+  "end": 6.98
+ },
+ {
+  "word": "camera",
+  "start": 6.98,
+  "end": 7.41
+ },
+ {
+  "word": "nine",
+  "start": 7.41,
+  "end": 7.82
+ },
+ {
+  "word": "hundred",
+  "start": 7.82,
+  "end": 8.15
+ },
+ {
+  "word": "meters",
+  "start": 8.15,
+  "end": 8.58
+ },
+ {
+  "word": "into",
+  "start": 8.58,
+  "end": 8.8
+ },
+ {
+  "word": "the",
+  "start": 8.8,
+  "end": 8.9
+ },
+ {
+  "word": "Pacific",
+  "start": 8.9,
+  "end": 9.64
+ },
+ {
+  "word": "No",
+  "start": 10.03,
+  "end": 10.27
+ },
+ {
+  "word": "one",
+  "start": 10.27,
+  "end": 10.45
+ },
+ {
+  "word": "had",
+  "start": 10.45,
+  "end": 10.62
+ },
+ {
+  "word": "ever",
+  "start": 10.84,
+  "end": 11.06
+ },
+ {
+  "word": "photographed",
+  "start": 11.06,
+  "end": 11.66
+ },
+ {
+  "word": "a",
+  "start": 11.66,
+  "end": 11.74
+ },
+ {
+  "word": "living",
+  "start": 11.74,
+  "end": 12.16
+ },
+ {
+  "word": "giant",
+  "start": 12.16,
+  "end": 12.5
+ },
+ {
+  "word": "squid",
+  "start": 12.5,
+  "end": 12.85
+ },
+ {
+  "word": "in",
+  "start": 12.85,
+  "end": 12.95
+ },
+ {
+  "word": "the",
+  "start": 12.95,
+  "end": 13.02
+ },
+ {
+  "word": "deep",
+  "start": 13.02,
+  "end": 13.42
+ },
+ {
+  "word": "They",
+  "start": 13.97,
+  "end": 14.1
+ },
+ {
+  "word": "bait",
+  "start": 14.1,
+  "end": 14.35
+ },
+ {
+  "word": "the",
+  "start": 14.35,
+  "end": 14.45
+ },
+ {
+  "word": "line",
+  "start": 14.45,
+  "end": 14.95
+ },
+ {
+  "word": "and",
+  "start": 15.27,
+  "end": 15.42
+ },
+ {
+  "word": "wait",
+  "start": 15.42,
+  "end": 15.92
+ },
+ {
+  "word": "Then",
+  "start": 16.5,
+  "end": 16.91
+ },
+ {
+  "word": "something",
+  "start": 17.15,
+  "end": 17.7
+ },
+ {
+  "word": "grabs",
+  "start": 17.7,
+  "end": 18.15
+ },
+ {
+  "word": "it",
+  "start": 18.15,
+  "end": 18.44
+ },
+ {
+  "word": "The",
+  "start": 18.93,
+  "end": 19.0
+ },
+ {
+  "word": "camera",
+  "start": 19.0,
+  "end": 19.38
+ },
+ {
+  "word": "fires",
+  "start": 19.38,
+  "end": 19.78
+ },
+ {
+  "word": "every",
+  "start": 19.89,
+  "end": 20.21
+ },
+ {
+  "word": "thirty",
+  "start": 20.21,
+  "end": 20.5
+ },
+ {
+  "word": "seconds",
+  "start": 20.5,
+  "end": 21.09
+ },
+ {
+  "word": "In",
+  "start": 21.49,
+  "end": 21.6
+ },
+ {
+  "word": "the",
+  "start": 21.6,
+  "end": 21.68
+ },
+ {
+  "word": "dark",
+  "start": 21.68,
+  "end": 22.13
+ },
+ {
+  "word": "a",
+  "start": 22.32,
+  "end": 22.4
+ },
+ {
+  "word": "giant",
+  "start": 22.4,
+  "end": 22.97
+ },
+ {
+  "word": "red",
+  "start": 22.97,
+  "end": 23.21
+ },
+ {
+  "word": "shape",
+  "start": 23.21,
+  "end": 23.52
+ },
+ {
+  "word": "appears",
+  "start": 23.52,
+  "end": 24.12
+ },
+ {
+  "word": "It",
+  "start": 24.53,
+  "end": 24.65
+ },
+ {
+  "word": "wraps",
+  "start": 24.65,
+  "end": 25.04
+ },
+ {
+  "word": "its",
+  "start": 25.04,
+  "end": 25.22
+ },
+ {
+  "word": "long",
+  "start": 25.22,
+  "end": 25.6
+ },
+ {
+  "word": "tentacles",
+  "start": 25.6,
+  "end": 26.16
+ },
+ {
+  "word": "around",
+  "start": 26.16,
+  "end": 26.4
+ },
+ {
+  "word": "the",
+  "start": 26.4,
+  "end": 26.48
+ },
+ {
+  "word": "bait",
+  "start": 26.48,
+  "end": 26.92
+ },
+ {
+  "word": "And",
+  "start": 27.26,
+  "end": 27.42
+ },
+ {
+  "word": "it",
+  "start": 27.42,
+  "end": 27.58
+ },
+ {
+  "word": "doesn't",
+  "start": 27.58,
+  "end": 28.01
+ },
+ {
+  "word": "let",
+  "start": 28.01,
+  "end": 28.23
+ },
+ {
+  "word": "go",
+  "start": 28.23,
+  "end": 28.67
+ },
+ {
+  "word": "For",
+  "start": 29.08,
+  "end": 29.21
+ },
+ {
+  "word": "more",
+  "start": 29.21,
+  "end": 29.47
+ },
+ {
+  "word": "than",
+  "start": 29.47,
+  "end": 29.63
+ },
+ {
+  "word": "four",
+  "start": 29.63,
+  "end": 30.09
+ },
+ {
+  "word": "hours",
+  "start": 30.21,
+  "end": 30.67
+ },
+ {
+  "word": "the",
+  "start": 30.67,
+  "end": 30.75
+ },
+ {
+  "word": "squid",
+  "start": 30.75,
+  "end": 31.21
+ },
+ {
+  "word": "fights",
+  "start": 31.21,
+  "end": 31.63
+ },
+ {
+  "word": "the",
+  "start": 31.63,
+  "end": 31.74
+ },
+ {
+  "word": "line",
+  "start": 31.74,
+  "end": 32.17
+ },
+ {
+  "word": "Pulling",
+  "start": 32.47,
+  "end": 33.04
+ },
+ {
+  "word": "Twisting",
+  "start": 33.17,
+  "end": 33.98
+ },
+ {
+  "word": "Trying",
+  "start": 33.98,
+  "end": 34.42
+ },
+ {
+  "word": "to",
+  "start": 34.42,
+  "end": 34.53
+ },
+ {
+  "word": "tear",
+  "start": 34.53,
+  "end": 34.81
+ },
+ {
+  "word": "free",
+  "start": 34.81,
+  "end": 35.3
+ },
+ {
+  "word": "Finally",
+  "start": 35.76,
+  "end": 36.42
+ },
+ {
+  "word": "it",
+  "start": 36.78,
+  "end": 36.92
+ },
+ {
+  "word": "does",
+  "start": 36.92,
+  "end": 37.46
+ },
+ {
+  "word": "But",
+  "start": 37.91,
+  "end": 38.04
+ },
+ {
+  "word": "it",
+  "start": 38.04,
+  "end": 38.17
+ },
+ {
+  "word": "leaves",
+  "start": 38.17,
+  "end": 38.48
+ },
+ {
+  "word": "something",
+  "start": 38.48,
+  "end": 38.89
+ },
+ {
+  "word": "behind",
+  "start": 38.89,
+  "end": 39.54
+ },
+ {
+  "word": "A",
+  "start": 40.0,
+  "end": 40.06
+ },
+ {
+  "word": "tentacle",
+  "start": 40.06,
+  "end": 40.9
+ },
+ {
+  "word": "five",
+  "start": 40.9,
+  "end": 41.29
+ },
+ {
+  "word": "and",
+  "start": 41.29,
+  "end": 41.4
+ },
+ {
+  "word": "a",
+  "start": 41.4,
+  "end": 41.43
+ },
+ {
+  "word": "half",
+  "start": 41.43,
+  "end": 41.8
+ },
+ {
+  "word": "meters",
+  "start": 41.8,
+  "end": 42.18
+ },
+ {
+  "word": "long",
+  "start": 42.18,
+  "end": 42.58
+ },
+ {
+  "word": "Its",
+  "start": 42.96,
+  "end": 43.15
+ },
+ {
+  "word": "suckers",
+  "start": 43.15,
+  "end": 43.78
+ },
+ {
+  "word": "still",
+  "start": 43.78,
+  "end": 44.22
+ },
+ {
+  "word": "gripping",
+  "start": 44.22,
+  "end": 44.7
+ },
+ {
+  "word": "Those",
+  "start": 45.22,
+  "end": 45.57
+ },
+ {
+  "word": "photos",
+  "start": 45.57,
+  "end": 46.08
+ },
+ {
+  "word": "changed",
+  "start": 46.08,
+  "end": 46.61
+ },
+ {
+  "word": "what",
+  "start": 46.61,
+  "end": 46.75
+ },
+ {
+  "word": "we",
+  "start": 46.75,
+  "end": 46.9
+ },
+ {
+  "word": "knew",
+  "start": 46.9,
+  "end": 47.3
+ },
+ {
+  "word": "The",
+  "start": 47.67,
+  "end": 47.75
+ },
+ {
+  "word": "giant",
+  "start": 47.75,
+  "end": 48.14
+ },
+ {
+  "word": "squid",
+  "start": 48.14,
+  "end": 48.48
+ },
+ {
+  "word": "wasn't",
+  "start": 48.48,
+  "end": 48.89
+ },
+ {
+  "word": "a",
+  "start": 48.89,
+  "end": 48.92
+ },
+ {
+  "word": "slow",
+  "start": 48.92,
+  "end": 49.3
+ },
+ {
+  "word": "drifter",
+  "start": 49.3,
+  "end": 49.87
+ },
+ {
+  "word": "It",
+  "start": 50.16,
+  "end": 50.23
+ },
+ {
+  "word": "was",
+  "start": 50.23,
+  "end": 50.38
+ },
+ {
+  "word": "a",
+  "start": 50.38,
+  "end": 50.44
+ },
+ {
+  "word": "powerful",
+  "start": 50.44,
+  "end": 51.25
+ },
+ {
+  "word": "active",
+  "start": 51.35,
+  "end": 51.74
+ },
+ {
+  "word": "hunter",
+  "start": 51.74,
+  "end": 52.26
+ },
+ {
+  "word": "Scientists",
+  "start": 52.73,
+  "end": 53.35
+ },
+ {
+  "word": "had",
+  "start": 53.35,
+  "end": 53.52
+ },
+ {
+  "word": "studied",
+  "start": 53.52,
+  "end": 53.9
+ },
+ {
+  "word": "it",
+  "start": 53.9,
+  "end": 54.04
+ },
+ {
+  "word": "for",
+  "start": 54.04,
+  "end": 54.29
+ },
+ {
+  "word": "over",
+  "start": 54.29,
+  "end": 54.61
+ },
+ {
+  "word": "a",
+  "start": 54.61,
+  "end": 54.64
+ },
+ {
+  "word": "century",
+  "start": 54.64,
+  "end": 55.32
+ },
+ {
+  "word": "This",
+  "start": 55.67,
+  "end": 55.86
+ },
+ {
+  "word": "was",
+  "start": 55.86,
+  "end": 56.01
+ },
+ {
+  "word": "the",
+  "start": 56.01,
+  "end": 56.09
+ },
+ {
+  "word": "first",
+  "start": 56.09,
+  "end": 56.52
+ },
+ {
+  "word": "time",
+  "start": 56.52,
+  "end": 56.76
+ },
+ {
+  "word": "anyone",
+  "start": 57.02,
+  "end": 57.39
+ },
+ {
+  "word": "saw",
+  "start": 57.39,
+  "end": 57.62
+ },
+ {
+  "word": "it",
+  "start": 57.62,
+  "end": 57.72
+ },
+ {
+  "word": "at",
+  "start": 57.72,
+  "end": 57.82
+ },
+ {
+  "word": "home",
+  "start": 57.82,
+  "end": 58.27
+ },
+ {
+  "word": "The",
+  "start": 58.73,
+  "end": 58.82
+ },
+ {
+  "word": "full",
+  "start": 58.82,
+  "end": 59.05
+ },
+ {
+  "word": "story",
+  "start": 59.05,
+  "end": 59.53
+ },
+ {
+  "word": "is",
+  "start": 59.53,
+  "end": 59.64
+ },
+ {
+  "word": "on",
+  "start": 59.64,
+  "end": 59.78
+ },
+ {
+  "word": "our",
+  "start": 59.78,
+  "end": 59.88
+ },
+ {
+  "word": "channel",
+  "start": 59.88,
+  "end": 60.33
+ },
+ {
+  "word": "Tap",
+  "start": 60.56,
+  "end": 60.81
+ },
+ {
+  "word": "the",
+  "start": 60.81,
+  "end": 60.9
+ },
+ {
+  "word": "link",
+  "start": 60.9,
+  "end": 61.14
+ },
+ {
+  "word": "below",
+  "start": 61.14,
+  "end": 61.39
+ },
+ {
+  "word": "the",
+  "start": 61.39,
+  "end": 61.47
+ },
+ {
+  "word": "title",
+  "start": 61.47,
+  "end": 62.0
+ }
+]

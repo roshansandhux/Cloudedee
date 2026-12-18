@@ -1,0 +1,817 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "animal",
+  "start": 0.34,
+  "end": 0.85
+ },
+ {
+  "word": "has",
+  "start": 0.85,
+  "end": 1.14
+ },
+ {
+  "word": "three",
+  "start": 1.14,
+  "end": 1.62
+ },
+ {
+  "word": "hearts",
+  "start": 1.62,
+  "end": 2.34
+ },
+ {
+  "word": "Blue",
+  "start": 2.68,
+  "end": 3.07
+ },
+ {
+  "word": "blood",
+  "start": 3.07,
+  "end": 3.46
+ },
+ {
+  "word": "And",
+  "start": 3.78,
+  "end": 3.93
+ },
+ {
+  "word": "a",
+  "start": 3.93,
+  "end": 3.96
+ },
+ {
+  "word": "brain",
+  "start": 3.96,
+  "end": 4.39
+ },
+ {
+  "word": "shaped",
+  "start": 4.39,
+  "end": 4.69
+ },
+ {
+  "word": "like",
+  "start": 4.69,
+  "end": 4.85
+ },
+ {
+  "word": "a",
+  "start": 4.85,
+  "end": 4.91
+ },
+ {
+  "word": "donut",
+  "start": 4.91,
+  "end": 5.57
+ },
+ {
+  "word": "Meet",
+  "start": 6.16,
+  "end": 6.68
+ },
+ {
+  "word": "the",
+  "start": 6.68,
+  "end": 6.8
+ },
+ {
+  "word": "giant",
+  "start": 6.8,
+  "end": 7.35
+ },
+ {
+  "word": "squid",
+  "start": 7.35,
+  "end": 7.92
+ },
+ {
+  "word": "Heart",
+  "start": 8.54,
+  "end": 8.76
+ },
+ {
+  "word": "number",
+  "start": 8.76,
+  "end": 9.06
+ },
+ {
+  "word": "one",
+  "start": 9.06,
+  "end": 9.41
+ },
+ {
+  "word": "pumps",
+  "start": 9.41,
+  "end": 9.79
+ },
+ {
+  "word": "blood",
+  "start": 9.79,
+  "end": 10.08
+ },
+ {
+  "word": "through",
+  "start": 10.08,
+  "end": 10.25
+ },
+ {
+  "word": "its",
+  "start": 10.25,
+  "end": 10.41
+ },
+ {
+  "word": "body",
+  "start": 10.41,
+  "end": 10.78
+ },
+ {
+  "word": "Hearts",
+  "start": 11.27,
+  "end": 11.59
+ },
+ {
+  "word": "two",
+  "start": 11.59,
+  "end": 11.8
+ },
+ {
+  "word": "and",
+  "start": 11.8,
+  "end": 11.93
+ },
+ {
+  "word": "three",
+  "start": 11.93,
+  "end": 12.36
+ },
+ {
+  "word": "push",
+  "start": 12.36,
+  "end": 12.71
+ },
+ {
+  "word": "blood",
+  "start": 12.71,
+  "end": 13.02
+ },
+ {
+  "word": "through",
+  "start": 13.02,
+  "end": 13.2
+ },
+ {
+  "word": "its",
+  "start": 13.2,
+  "end": 13.37
+ },
+ {
+  "word": "gills",
+  "start": 13.37,
+  "end": 13.96
+ },
+ {
+  "word": "Its",
+  "start": 14.43,
+  "end": 14.61
+ },
+ {
+  "word": "blood",
+  "start": 14.61,
+  "end": 14.91
+ },
+ {
+  "word": "isn't",
+  "start": 14.91,
+  "end": 15.22
+ },
+ {
+  "word": "red",
+  "start": 15.22,
+  "end": 15.68
+ },
+ {
+  "word": "It's",
+  "start": 15.94,
+  "end": 16.1
+ },
+ {
+  "word": "blue",
+  "start": 16.1,
+  "end": 16.77
+ },
+ {
+  "word": "because",
+  "start": 16.77,
+  "end": 17.03
+ },
+ {
+  "word": "it",
+  "start": 17.03,
+  "end": 17.14
+ },
+ {
+  "word": "carries",
+  "start": 17.14,
+  "end": 17.51
+ },
+ {
+  "word": "oxygen",
+  "start": 17.51,
+  "end": 17.99
+ },
+ {
+  "word": "with",
+  "start": 17.99,
+  "end": 18.14
+ },
+ {
+  "word": "copper",
+  "start": 18.14,
+  "end": 18.7
+ },
+ {
+  "word": "instead",
+  "start": 18.7,
+  "end": 19.03
+ },
+ {
+  "word": "of",
+  "start": 19.03,
+  "end": 19.14
+ },
+ {
+  "word": "iron",
+  "start": 19.14,
+  "end": 19.62
+ },
+ {
+  "word": "Its",
+  "start": 20.1,
+  "end": 20.24
+ },
+ {
+  "word": "brain",
+  "start": 20.24,
+  "end": 20.65
+ },
+ {
+  "word": "wraps",
+  "start": 20.65,
+  "end": 21.11
+ },
+ {
+  "word": "around",
+  "start": 21.11,
+  "end": 21.37
+ },
+ {
+  "word": "its",
+  "start": 21.37,
+  "end": 21.55
+ },
+ {
+  "word": "throat",
+  "start": 21.55,
+  "end": 21.94
+ },
+ {
+  "word": "like",
+  "start": 21.94,
+  "end": 22.1
+ },
+ {
+  "word": "a",
+  "start": 22.1,
+  "end": 22.15
+ },
+ {
+  "word": "ring",
+  "start": 22.15,
+  "end": 22.65
+ },
+ {
+  "word": "So",
+  "start": 22.97,
+  "end": 23.18
+ },
+ {
+  "word": "everything",
+  "start": 23.18,
+  "end": 23.64
+ },
+ {
+  "word": "it",
+  "start": 23.64,
+  "end": 23.78
+ },
+ {
+  "word": "eats",
+  "start": 23.78,
+  "end": 24.04
+ },
+ {
+  "word": "has",
+  "start": 24.04,
+  "end": 24.26
+ },
+ {
+  "word": "to",
+  "start": 24.26,
+  "end": 24.36
+ },
+ {
+  "word": "pass",
+  "start": 24.36,
+  "end": 24.75
+ },
+ {
+  "word": "straight",
+  "start": 24.75,
+  "end": 25.18
+ },
+ {
+  "word": "through",
+  "start": 25.18,
+  "end": 25.34
+ },
+ {
+  "word": "the",
+  "start": 25.34,
+  "end": 25.41
+ },
+ {
+  "word": "middle",
+  "start": 25.41,
+  "end": 25.84
+ },
+ {
+  "word": "of",
+  "start": 25.84,
+  "end": 25.93
+ },
+ {
+  "word": "its",
+  "start": 25.93,
+  "end": 26.08
+ },
+ {
+  "word": "brain",
+  "start": 26.08,
+  "end": 26.54
+ },
+ {
+  "word": "That's",
+  "start": 26.91,
+  "end": 27.19
+ },
+ {
+  "word": "why",
+  "start": 27.19,
+  "end": 27.36
+ },
+ {
+  "word": "it",
+  "start": 27.36,
+  "end": 27.44
+ },
+ {
+  "word": "has",
+  "start": 27.44,
+  "end": 27.64
+ },
+ {
+  "word": "a",
+  "start": 27.64,
+  "end": 27.67
+ },
+ {
+  "word": "sharp",
+  "start": 27.67,
+  "end": 28.03
+ },
+ {
+  "word": "beak",
+  "start": 28.03,
+  "end": 28.63
+ },
+ {
+  "word": "to",
+  "start": 28.63,
+  "end": 28.74
+ },
+ {
+  "word": "cut",
+  "start": 28.74,
+  "end": 28.98
+ },
+ {
+  "word": "food",
+  "start": 28.98,
+  "end": 29.27
+ },
+ {
+  "word": "into",
+  "start": 29.27,
+  "end": 29.5
+ },
+ {
+  "word": "tiny",
+  "start": 29.5,
+  "end": 29.93
+ },
+ {
+  "word": "pieces",
+  "start": 29.93,
+  "end": 30.36
+ },
+ {
+  "word": "first",
+  "start": 30.36,
+  "end": 30.86
+ },
+ {
+  "word": "Its",
+  "start": 31.22,
+  "end": 31.45
+ },
+ {
+  "word": "suckers",
+  "start": 31.45,
+  "end": 31.93
+ },
+ {
+  "word": "are",
+  "start": 31.93,
+  "end": 32.03
+ },
+ {
+  "word": "lined",
+  "start": 32.03,
+  "end": 32.43
+ },
+ {
+  "word": "with",
+  "start": 32.43,
+  "end": 32.59
+ },
+ {
+  "word": "rings",
+  "start": 32.59,
+  "end": 32.93
+ },
+ {
+  "word": "of",
+  "start": 32.93,
+  "end": 33.05
+ },
+ {
+  "word": "tiny",
+  "start": 33.05,
+  "end": 33.54
+ },
+ {
+  "word": "teeth",
+  "start": 33.54,
+  "end": 34.02
+ },
+ {
+  "word": "Its",
+  "start": 34.42,
+  "end": 34.59
+ },
+ {
+  "word": "eye",
+  "start": 34.7,
+  "end": 35.08
+ },
+ {
+  "word": "is",
+  "start": 35.08,
+  "end": 35.25
+ },
+ {
+  "word": "the",
+  "start": 35.25,
+  "end": 35.33
+ },
+ {
+  "word": "size",
+  "start": 35.33,
+  "end": 35.76
+ },
+ {
+  "word": "of",
+  "start": 35.76,
+  "end": 35.86
+ },
+ {
+  "word": "a",
+  "start": 35.86,
+  "end": 35.9
+ },
+ {
+  "word": "soccer",
+  "start": 35.9,
+  "end": 36.46
+ },
+ {
+  "word": "ball",
+  "start": 36.46,
+  "end": 36.85
+ },
+ {
+  "word": "And",
+  "start": 37.23,
+  "end": 37.35
+ },
+ {
+  "word": "its",
+  "start": 37.35,
+  "end": 37.5
+ },
+ {
+  "word": "body",
+  "start": 37.5,
+  "end": 37.92
+ },
+ {
+  "word": "is",
+  "start": 37.92,
+  "end": 38.09
+ },
+ {
+  "word": "filled",
+  "start": 38.09,
+  "end": 38.48
+ },
+ {
+  "word": "with",
+  "start": 38.48,
+  "end": 38.6
+ },
+ {
+  "word": "a",
+  "start": 38.6,
+  "end": 38.63
+ },
+ {
+  "word": "salty",
+  "start": 38.63,
+  "end": 39.3
+ },
+ {
+  "word": "ammonia-rich",
+  "start": 39.3,
+  "end": 40.04
+ },
+ {
+  "word": "fluid",
+  "start": 40.04,
+  "end": 40.47
+ },
+ {
+  "word": "that's",
+  "start": 40.47,
+  "end": 40.69
+ },
+ {
+  "word": "lighter",
+  "start": 40.69,
+  "end": 41.09
+ },
+ {
+  "word": "than",
+  "start": 41.09,
+  "end": 41.24
+ },
+ {
+  "word": "seawater",
+  "start": 41.24,
+  "end": 41.89
+ },
+ {
+  "word": "It",
+  "start": 42.2,
+  "end": 42.3
+ },
+ {
+  "word": "helps",
+  "start": 42.3,
+  "end": 42.52
+ },
+ {
+  "word": "it",
+  "start": 42.52,
+  "end": 42.63
+ },
+ {
+  "word": "float",
+  "start": 42.63,
+  "end": 42.99
+ },
+ {
+  "word": "It",
+  "start": 43.38,
+  "end": 43.51
+ },
+ {
+  "word": "also",
+  "start": 43.51,
+  "end": 43.84
+ },
+ {
+  "word": "makes",
+  "start": 43.84,
+  "end": 44.08
+ },
+ {
+  "word": "the",
+  "start": 44.08,
+  "end": 44.2
+ },
+ {
+  "word": "giant",
+  "start": 44.2,
+  "end": 44.6
+ },
+ {
+  "word": "squid",
+  "start": 44.6,
+  "end": 44.99
+ },
+ {
+  "word": "taste",
+  "start": 44.99,
+  "end": 45.42
+ },
+ {
+  "word": "terrible",
+  "start": 45.42,
+  "end": 46.32
+ },
+ {
+  "word": "Three",
+  "start": 46.78,
+  "end": 47.12
+ },
+ {
+  "word": "hearts",
+  "start": 47.12,
+  "end": 47.73
+ },
+ {
+  "word": "Blue",
+  "start": 47.93,
+  "end": 48.29
+ },
+ {
+  "word": "blood",
+  "start": 48.29,
+  "end": 48.75
+ },
+ {
+  "word": "A",
+  "start": 49.06,
+  "end": 49.12
+ },
+ {
+  "word": "brain",
+  "start": 49.12,
+  "end": 49.53
+ },
+ {
+  "word": "with",
+  "start": 49.53,
+  "end": 49.66
+ },
+ {
+  "word": "a",
+  "start": 49.66,
+  "end": 49.7
+ },
+ {
+  "word": "hole",
+  "start": 49.7,
+  "end": 50.11
+ },
+ {
+  "word": "in",
+  "start": 50.11,
+  "end": 50.21
+ },
+ {
+  "word": "the",
+  "start": 50.21,
+  "end": 50.28
+ },
+ {
+  "word": "middle",
+  "start": 50.28,
+  "end": 50.63
+ },
+ {
+  "word": "And",
+  "start": 50.96,
+  "end": 51.1
+ },
+ {
+  "word": "we've",
+  "start": 51.1,
+  "end": 51.3
+ },
+ {
+  "word": "barely",
+  "start": 51.3,
+  "end": 51.8
+ },
+ {
+  "word": "ever",
+  "start": 51.97,
+  "end": 52.2
+ },
+ {
+  "word": "seen",
+  "start": 52.2,
+  "end": 52.47
+ },
+ {
+  "word": "one",
+  "start": 52.47,
+  "end": 52.65
+ },
+ {
+  "word": "alive",
+  "start": 52.65,
+  "end": 53.16
+ },
+ {
+  "word": "The",
+  "start": 53.79,
+  "end": 53.87
+ },
+ {
+  "word": "full",
+  "start": 53.87,
+  "end": 54.12
+ },
+ {
+  "word": "story",
+  "start": 54.12,
+  "end": 54.59
+ },
+ {
+  "word": "is",
+  "start": 54.59,
+  "end": 54.71
+ },
+ {
+  "word": "on",
+  "start": 54.71,
+  "end": 54.89
+ },
+ {
+  "word": "our",
+  "start": 54.89,
+  "end": 54.99
+ },
+ {
+  "word": "channel",
+  "start": 54.99,
+  "end": 55.42
+ },
+ {
+  "word": "Tap",
+  "start": 55.71,
+  "end": 55.92
+ },
+ {
+  "word": "the",
+  "start": 55.92,
+  "end": 56.02
+ },
+ {
+  "word": "link",
+  "start": 56.02,
+  "end": 56.27
+ },
+ {
+  "word": "below",
+  "start": 56.27,
+  "end": 56.52
+ },
+ {
+  "word": "the",
+  "start": 56.52,
+  "end": 56.62
+ },
+ {
+  "word": "title",
+  "start": 56.62,
+  "end": 57.12
+ }
+]
