@@ -451,6 +451,11 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - (superseded) Narrator voice (owner rule 2026-12-17): Kokoro `am_fenrir` (sample 10) through `StickStory-Pack/00-setup/tools/voice/doc_voice.py`** (per-sentence acting: speed/pitch per punch line, question, number, drama; scene moods; human gaps; heavy chain = formant-kept pitch −0.6 st, warm EQ, compression, tiny room – no noise/breaths). Use the SAME tool + settings for every next documentary (free, Apache-2.0, monetisation-safe). Christopher/edge-tts dropped (no commercial licence via Edge).
 - Recurring-ready people: **Ana** (Houston nurse, teal scrubs, sends $200/month to her mother in Manila) and her mother (grey bun, glasses). Script method from the MIT `youtube-agent-skill` (.claude/skills/yt-*).
 
+### doc02 – "Why You'd Never Want to Meet a Giant Squid in the Deep Ocean" (21:13, nature documentary, Hope narrator, no channel badge – owner OK'd)
+- Pure narrator doc (no Finn on screen), dark cinematic underwater look. Built in StickStory-Pack/00-setup/engine/src/videos/doc02-squid (s0–s4 scenes, Full.tsx, Thumbs.tsx), sea kit src/doc/sea.tsx (Ocean, MarineSnow, Bio, Squid, BigEye, Whale, Diver, Sub…). Audio/script/sources in documentaries/doc02-giant-squid; score tools/make_doc02_audio.py (tonal only, no noise sounds).
+- Verified science only (no invented attacks on people); whale vs squid fight labelled as a reconstruction. 10 chapters: Into the dark → The Mysteries.
+- Render tip: 4-core cloud box ≈ 1–1.4 fps for heavy sea scenes; render in 1-minute pieces (scratchpad render_rest.sh pattern) so container restarts lose little.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
