@@ -202,7 +202,7 @@ export const Happy: React.FC<SP> = ({d, L}) => {
         <Statement text="And we shouldn't romanticize their lives." at={A(L, 'm03', 0)} y={110} size={52} />
         <div style={{position: 'absolute', left: 160, top: 260}}>{items.map((t, i) => <div key={t} style={{opacity: ramp(f, P(L, 'm03', 0.2 + i * 0.14), P(L, 'm03', 0.26 + i * 0.14)), fontFamily: F.head, fontWeight: 800, fontSize: 36, color: '#e8dcc0', marginBottom: 18}}><span style={{color: T.red}}>✕</span> {t}</div>)}</div>
         <Svg>
-          <g transform={`translate(1380,640)`}>
+          <g transform="translate(1320,520) scale(0.9)">
             <path d="M -60 260 L 60 260 L 20 0 L -20 0 Z" fill="#5a4a3a" />
             <g transform={`rotate(${-12 * tilt})`}><rect x={-320} y={-12} width={640} height={24} rx={12} fill="#8a7a66" stroke="#1b1410" strokeWidth={5} />
               <g transform="translate(-280,0)"><path d="M -110 140 L 110 140 L 80 60 L -80 60 Z" fill="#3a4a5a" stroke="#1b1410" strokeWidth={5} /><line x1={-80} y1={60} x2={0} y2={0} stroke="#c6d0de" strokeWidth={3} /><line x1={80} y1={60} x2={0} y2={0} stroke="#c6d0de" strokeWidth={3} />
@@ -212,7 +212,7 @@ export const Happy: React.FC<SP> = ({d, L}) => {
             </g>
           </g>
         </Svg>
-        <Appear at={A(L, 'm04', 10)}><Chip x={1380} y={460} center text="most of us would not trade" color={T.gold} size={30} /></Appear>
+        <Appear at={A(L, 'm04', 10)}><Chip x={1320} y={330} center text="most of us would not trade" color={T.gold} size={30} /></Appear>
       </AbsoluteFill>}
     </AbsoluteFill>
   );
