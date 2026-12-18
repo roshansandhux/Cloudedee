@@ -8,7 +8,7 @@ export type PersonPose = 'down' | 'phone' | 'wave' | 'give' | 'type' | 'point' |
 export type PersonLook = {
   skin?: string; hair?: 'short' | 'long' | 'bun' | 'curly' | 'bald' | 'cap' | 'scarf' | 'side'; hairColor?: string;
   outfit?: 'shirt' | 'scrubs' | 'suit' | 'dress' | 'vest' | 'robe'; top?: string; bottom?: string; shoes?: string; accent?: string;
-  glasses?: boolean; mustache?: boolean; beard?: boolean; old?: boolean;
+  glasses?: boolean; mustache?: boolean; beard?: boolean; old?: boolean; fur?: string;
 };
 const shade = (hex: string, k: number) => {
   const n = parseInt(hex.slice(1), 16); const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => Math.max(0, Math.min(255, Math.round(v * k))));
@@ -17,12 +17,12 @@ const shade = (hex: string, k: number) => {
 
 export const Person: React.FC<{
   x: number; y: number; s?: number; look?: PersonLook; pose?: PersonPose; mouth?: 'smile' | 'flat' | 'o' | 'frown' | 'grin'; brow?: 'flat' | 'raise' | 'worry';
-  flip?: boolean; gaze?: number; seed?: number; o?: number; prop?: React.ReactNode; talk?: boolean; style?: React.CSSProperties;
-}> = ({x, y, s = 0.4, look = {}, pose = 'down', mouth = 'smile', brow = 'flat', flip = false, gaze = 0, seed = 0, o = 1, prop, talk = false, style}) => {
+  flip?: boolean; gaze?: number; seed?: number; o?: number; prop?: React.ReactNode; talk?: boolean; style?: React.CSSProperties; sleep?: boolean;
+}> = ({x, y, s = 0.4, look = {}, pose = 'down', mouth = 'smile', brow = 'flat', flip = false, gaze = 0, seed = 0, o = 1, prop, talk = false, style, sleep = false}) => {
   const f = useCurrentFrame() + seed * 37;
   const L = {skin: '#f3c09a', hair: 'short', hairColor: '#2b2320', outfit: 'shirt', top: '#3c78c8', bottom: '#2c3446', shoes: '#2a2d35', accent: '#f2b84b', ...look} as Required<PersonLook>;
   const skinSh = shade(L.skin, 0.86); const blush = '#ee8466';
-  const breath = Math.sin(f / 21) * 0.009; const bl = ((f + 31) % 117) < 5 ? 0.15 : 1; const sw = 12;
+  const breath = Math.sin(f / 21) * 0.009; const bl = sleep ? 0.14 : ((f + 31) % 117) < 5 ? 0.15 : 1; const sw = 12;
   const wave = Math.sin(f / 5) * 12;
   const topSh = shade(L.top, 0.78);
   const arm = (pts: number[][], k: string) => (
@@ -71,6 +71,11 @@ export const Person: React.FC<{
         {L.outfit === 'scrubs' && <rect x={50} y={-540} width={64} height={52} rx={6} fill={shade(L.top, 0.85)} stroke={INK} strokeWidth={6} />}
         {L.outfit === 'shirt' && <path d="M -40 -622 L 8 -580 L 56 -622" fill="none" stroke={INK} strokeWidth={8} />}
         {L.outfit === 'vest' && <path d="M -46 -624 L 8 -520 L 62 -624 L 62 -380 L -46 -380 Z" fill={L.accent} stroke={INK} strokeWidth={8} strokeLinejoin="round" opacity={0.95} />}
+        {L.fur && <g fill={L.fur} stroke={INK} strokeWidth={6}>
+          {Array.from({length: 9}).map((_, i) => <circle key={'fc' + i} cx={-110 + i * 30} cy={-612 + Math.abs(i - 4) * -3} r={24} />)}
+          {(L.outfit === 'dress' || L.outfit === 'robe') ? Array.from({length: 13}).map((_, i) => <circle key={'fh' + i} cx={-196 + i * 32.5} cy={-128} r={22} />)
+            : Array.from({length: 11}).map((_, i) => <circle key={'fh' + i} cx={-140 + i * 29} cy={-366} r={20} />)}
+        </g>}
         {/* arms */}
         {pose === 'down' && <>{arm([[-150, -590], [-176, -470], [-174, -400]], 'a')}{hand(-174, -372)}{arm([[158, -590], [184, -470], [182, -400]], 'b')}{hand(182, -372)}</>}
         {pose === 'hips' && <>{arm([[-150, -590], [-230, -500], [-150, -420]], 'a')}{hand(-146, -420)}{arm([[158, -590], [238, -500], [158, -420]], 'b')}{hand(154, -420)}</>}
