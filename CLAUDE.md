@@ -480,6 +480,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Built in StickStory-Pack/00-setup/engine/src/videos/doc05-funeral (s0–s5, common, Full.tsx, Thumbs.tsx); new kits src/doc/fun.tsx + src/doc/cine.tsx. Audio/script/sources in documentaries/doc05-funeral-industry; score tools/make_doc05_audio.py (piano motif + bowed strings, bell toll, silences before reveals), music −22 dB.
 - Thumbnails: dark "DEATH PAYS." casket of money (recommended), foggy cemetery "DYING ISN'T FREE." $ gravestone, yellow poster "THE FINAL BILL." casket + $16,180 tag.
 
+### doc06 – "How Divorce Became a Billion-Dollar Business" (29:33, finance documentary, Hope narrator, FINN EXPLAINS wordmark)
+- Balanced (owner rule): professionals do real, necessary work; costs grow with conflict and not knowing options; spouse-to-spouse transfers are kept separate from industry revenue; premise verified (US family-law/divorce lawyers ≈ $13.1B, IBISWorld 2025), "$50B industry" claims NOT used. No gender blamed.
+- Illustrative family **the Reyes** (labelled on screen): **Daniel** (hardware-store manager, blue `DAN`), **Claire** (dental hygienist, coral `CLA`), **Mia** (12, future vet), **Sam** (9, future dinosaur). 15 years married, $550k net worth → −$40k costs → $255k each; Claire keeps the house, Daniel cash + retirement + every other weekend; two households +50%/month ($5,550 → $8,320); retirement gap ≈ $462k; settled in two mediation sessions after $20,000 of lawyer bills.
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc06-divorce (s0–s5, common, Full.tsx, Thumbs.tsx); new kit src/doc/div.tsx (Ring, SplitHouse, BillClock, Sheet, BankStmt, Net, Gavel, Doc, Folder, Iceberg, Scale, TileUS, Calendar, Hourglass, Bill with tear, Braid…). Audio/script/sources in documentaries/doc06-divorce-economy; score tools/make_doc06_audio.py (piano duet for family, dark strings for negotiations, clock ticks during billing, silences before reveals), music −22 dB.
+- Thumbnails: dark red/gold "LOVE = DEBT." broken ring in money (recommended), split coral/blue "LOVE HAS A PRICE." torn bill, wooden desk "THE FINAL BILL." $40,000 invoice.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
