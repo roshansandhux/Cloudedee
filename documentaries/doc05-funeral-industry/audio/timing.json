@@ -1218,7 +1218,7 @@
   },
   {
    "id": "g05",
-   "scene": "why",
+   "scene": "gwhy",
    "text": "Why the change? Part of it is price.",
    "start": 940.653,
    "end": 943.676,
@@ -1227,7 +1227,7 @@
   },
   {
    "id": "g06",
-   "scene": "why",
+   "scene": "gwhy",
    "text": "A funeral with a viewing and cremation had a median cost of about six thousand three hundred dollars. That's about two thousand less than a traditional burial, before the cemetery costs that cremation can avoid entirely.",
    "start": 944.346,
    "end": 956.481,
@@ -1236,7 +1236,7 @@
   },
   {
    "id": "g07",
-   "scene": "why",
+   "scene": "gwhy",
    "text": "And a direct cremation, with no embalming, no viewing and no ceremony at the funeral home, can cost a fraction of that.",
    "start": 957.151,
    "end": 964.129,
@@ -1245,7 +1245,7 @@
   },
   {
    "id": "g08",
-   "scene": "why",
+   "scene": "gwhy",
    "text": "But it's not just about money. Families move away from their hometowns. Fewer people belong to religious groups that require burial. And more people want something simpler, or more personal.",
    "start": 964.799,
    "end": 975.957,
@@ -1254,7 +1254,7 @@
   },
   {
    "id": "g09",
-   "scene": "industry",
+   "scene": "gind",
    "text": "For the funeral industry, this shift is a serious challenge.",
    "start": 976.777,
    "end": 980.695,
@@ -1263,7 +1263,7 @@
   },
   {
    "id": "g10",
-   "scene": "industry",
+   "scene": "gind",
    "text": "Fewer caskets. Fewer vaults. Fewer plots. Fewer of the products that earn the biggest margins.",
    "start": 981.365,
    "end": 988.297,
@@ -1272,7 +1272,7 @@
   },
   {
    "id": "g11",
-   "scene": "industry",
+   "scene": "gind",
    "text": "So the industry has adapted. Cremation has its own menu now. Urns. Keepsake jewelry. Memorial glass. Niches in columbarium walls. Scattering ceremonies. Even a viewing before the cremation, with a rental casket.",
    "start": 988.967,
    "end": 1004.27,
@@ -1281,7 +1281,7 @@
   },
   {
    "id": "g12",
-   "scene": "industry",
+   "scene": "gind",
    "text": "The question is no longer whether you'll be cremated. It's how much will be sold around the cremation.",
    "start": 1004.94,
    "end": 1010.608,
