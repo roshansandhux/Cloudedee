@@ -1,0 +1,957 @@
+[
+ {
+  "word": "You",
+  "start": 0.12,
+  "end": 0.23
+ },
+ {
+  "word": "tap",
+  "start": 0.23,
+  "end": 0.49
+ },
+ {
+  "word": "your",
+  "start": 0.49,
+  "end": 0.59
+ },
+ {
+  "word": "card",
+  "start": 0.59,
+  "end": 1.06
+ },
+ {
+  "word": "Beep",
+  "start": 1.52,
+  "end": 1.89
+ },
+ {
+  "word": "The",
+  "start": 2.41,
+  "end": 2.51
+ },
+ {
+  "word": "coffee",
+  "start": 2.51,
+  "end": 2.85
+ },
+ {
+  "word": "is",
+  "start": 2.85,
+  "end": 2.96
+ },
+ {
+  "word": "yours",
+  "start": 2.96,
+  "end": 3.49
+ },
+ {
+  "word": "It",
+  "start": 3.99,
+  "end": 4.08
+ },
+ {
+  "word": "feels",
+  "start": 4.08,
+  "end": 4.56
+ },
+ {
+  "word": "instant",
+  "start": 4.71,
+  "end": 5.4
+ },
+ {
+  "word": "But",
+  "start": 5.73,
+  "end": 5.88
+ },
+ {
+  "word": "in",
+  "start": 5.88,
+  "end": 6.0
+ },
+ {
+  "word": "those",
+  "start": 6.0,
+  "end": 6.25
+ },
+ {
+  "word": "two",
+  "start": 6.25,
+  "end": 6.41
+ },
+ {
+  "word": "seconds",
+  "start": 6.41,
+  "end": 7.0
+ },
+ {
+  "word": "your",
+  "start": 7.0,
+  "end": 7.31
+ },
+ {
+  "word": "coffee",
+  "start": 7.31,
+  "end": 7.66
+ },
+ {
+  "word": "needs",
+  "start": 7.66,
+  "end": 7.85
+ },
+ {
+  "word": "permission",
+  "start": 7.85,
+  "end": 8.33
+ },
+ {
+  "word": "from",
+  "start": 8.33,
+  "end": 8.51
+ },
+ {
+  "word": "at",
+  "start": 8.51,
+  "end": 8.62
+ },
+ {
+  "word": "least",
+  "start": 8.62,
+  "end": 8.95
+ },
+ {
+  "word": "three",
+  "start": 8.95,
+  "end": 9.28
+ },
+ {
+  "word": "different",
+  "start": 9.28,
+  "end": 9.62
+ },
+ {
+  "word": "companies",
+  "start": 9.62,
+  "end": 10.25
+ },
+ {
+  "word": "And",
+  "start": 10.58,
+  "end": 10.75
+ },
+ {
+  "word": "any",
+  "start": 10.9,
+  "end": 11.13
+ },
+ {
+  "word": "one",
+  "start": 11.13,
+  "end": 11.39
+ },
+ {
+  "word": "of",
+  "start": 11.39,
+  "end": 11.48
+ },
+ {
+  "word": "them",
+  "start": 11.48,
+  "end": 11.83
+ },
+ {
+  "word": "can",
+  "start": 11.83,
+  "end": 12.1
+ },
+ {
+  "word": "say",
+  "start": 12.1,
+  "end": 12.33
+ },
+ {
+  "word": "no",
+  "start": 12.33,
+  "end": 12.78
+ },
+ {
+  "word": "So",
+  "start": 14.16,
+  "end": 14.37
+ },
+ {
+  "word": "let's",
+  "start": 14.37,
+  "end": 14.65
+ },
+ {
+  "word": "slow",
+  "start": 14.65,
+  "end": 15.04
+ },
+ {
+  "word": "those",
+  "start": 15.04,
+  "end": 15.29
+ },
+ {
+  "word": "two",
+  "start": 15.29,
+  "end": 15.47
+ },
+ {
+  "word": "seconds",
+  "start": 15.47,
+  "end": 15.92
+ },
+ {
+  "word": "down",
+  "start": 15.92,
+  "end": 16.35
+ },
+ {
+  "word": "Way",
+  "start": 16.83,
+  "end": 17.43
+ },
+ {
+  "word": "down",
+  "start": 17.43,
+  "end": 17.97
+ },
+ {
+  "word": "Inside",
+  "start": 18.55,
+  "end": 18.96
+ },
+ {
+  "word": "your",
+  "start": 18.96,
+  "end": 19.07
+ },
+ {
+  "word": "card",
+  "start": 19.07,
+  "end": 19.64
+ },
+ {
+  "word": "a",
+  "start": 19.64,
+  "end": 19.7
+ },
+ {
+  "word": "thin",
+  "start": 19.7,
+  "end": 20.11
+ },
+ {
+  "word": "coil",
+  "start": 20.11,
+  "end": 20.44
+ },
+ {
+  "word": "of",
+  "start": 20.44,
+  "end": 20.55
+ },
+ {
+  "word": "wire",
+  "start": 20.55,
+  "end": 20.91
+ },
+ {
+  "word": "runs",
+  "start": 20.91,
+  "end": 21.22
+ },
+ {
+  "word": "around",
+  "start": 21.22,
+  "end": 21.43
+ },
+ {
+  "word": "the",
+  "start": 21.43,
+  "end": 21.57
+ },
+ {
+  "word": "edge",
+  "start": 21.57,
+  "end": 21.99
+ },
+ {
+  "word": "connected",
+  "start": 22.08,
+  "end": 22.58
+ },
+ {
+  "word": "to",
+  "start": 22.58,
+  "end": 22.74
+ },
+ {
+  "word": "a",
+  "start": 22.74,
+  "end": 22.79
+ },
+ {
+  "word": "tiny",
+  "start": 22.79,
+  "end": 23.26
+ },
+ {
+  "word": "chip",
+  "start": 23.26,
+  "end": 23.65
+ },
+ {
+  "word": "The",
+  "start": 24.05,
+  "end": 24.13
+ },
+ {
+  "word": "card",
+  "start": 24.13,
+  "end": 24.43
+ },
+ {
+  "word": "has",
+  "start": 24.43,
+  "end": 24.68
+ },
+ {
+  "word": "no",
+  "start": 24.68,
+  "end": 24.95
+ },
+ {
+  "word": "battery",
+  "start": 24.95,
+  "end": 25.46
+ },
+ {
+  "word": "When",
+  "start": 25.79,
+  "end": 25.91
+ },
+ {
+  "word": "you",
+  "start": 25.91,
+  "end": 26.0
+ },
+ {
+  "word": "bring",
+  "start": 26.0,
+  "end": 26.15
+ },
+ {
+  "word": "it",
+  "start": 26.15,
+  "end": 26.27
+ },
+ {
+  "word": "close",
+  "start": 26.27,
+  "end": 26.79
+ },
+ {
+  "word": "the",
+  "start": 27.0,
+  "end": 27.1
+ },
+ {
+  "word": "reader's",
+  "start": 27.1,
+  "end": 27.51
+ },
+ {
+  "word": "radio",
+  "start": 27.51,
+  "end": 27.88
+ },
+ {
+  "word": "field",
+  "start": 27.88,
+  "end": 28.2
+ },
+ {
+  "word": "wakes",
+  "start": 28.2,
+  "end": 28.54
+ },
+ {
+  "word": "the",
+  "start": 28.54,
+  "end": 28.64
+ },
+ {
+  "word": "chip",
+  "start": 28.64,
+  "end": 28.89
+ },
+ {
+  "word": "up",
+  "start": 28.89,
+  "end": 29.17
+ },
+ {
+  "word": "In",
+  "start": 29.59,
+  "end": 29.68
+ },
+ {
+  "word": "a",
+  "start": 29.68,
+  "end": 29.73
+ },
+ {
+  "word": "split",
+  "start": 29.73,
+  "end": 30.19
+ },
+ {
+  "word": "second",
+  "start": 30.19,
+  "end": 30.72
+ },
+ {
+  "word": "the",
+  "start": 30.72,
+  "end": 30.9
+ },
+ {
+  "word": "chip",
+  "start": 30.9,
+  "end": 31.16
+ },
+ {
+  "word": "creates",
+  "start": 31.16,
+  "end": 31.57
+ },
+ {
+  "word": "a",
+  "start": 31.57,
+  "end": 31.66
+ },
+ {
+  "word": "one-time",
+  "start": 31.66,
+  "end": 32.33
+ },
+ {
+  "word": "code",
+  "start": 32.33,
+  "end": 32.74
+ },
+ {
+  "word": "So",
+  "start": 33.04,
+  "end": 33.2
+ },
+ {
+  "word": "even",
+  "start": 33.2,
+  "end": 33.51
+ },
+ {
+  "word": "if",
+  "start": 33.51,
+  "end": 33.59
+ },
+ {
+  "word": "someone",
+  "start": 33.59,
+  "end": 33.91
+ },
+ {
+  "word": "copies",
+  "start": 33.91,
+  "end": 34.33
+ },
+ {
+  "word": "your",
+  "start": 34.33,
+  "end": 34.42
+ },
+ {
+  "word": "card",
+  "start": 34.42,
+  "end": 34.7
+ },
+ {
+  "word": "number",
+  "start": 34.7,
+  "end": 35.08
+ },
+ {
+  "word": "that",
+  "start": 35.27,
+  "end": 35.47
+ },
+ {
+  "word": "code",
+  "start": 35.47,
+  "end": 35.8
+ },
+ {
+  "word": "won't",
+  "start": 35.8,
+  "end": 36.11
+ },
+ {
+  "word": "work",
+  "start": 36.11,
+  "end": 36.31
+ },
+ {
+  "word": "twice",
+  "start": 36.31,
+  "end": 36.89
+ },
+ {
+  "word": "Now",
+  "start": 37.29,
+  "end": 37.54
+ },
+ {
+  "word": "your",
+  "start": 37.54,
+  "end": 37.69
+ },
+ {
+  "word": "request",
+  "start": 37.69,
+  "end": 38.18
+ },
+ {
+  "word": "leaves",
+  "start": 38.18,
+  "end": 38.48
+ },
+ {
+  "word": "the",
+  "start": 38.48,
+  "end": 38.56
+ },
+ {
+  "word": "store",
+  "start": 38.56,
+  "end": 39.01
+ },
+ {
+  "word": "It",
+  "start": 39.36,
+  "end": 39.45
+ },
+ {
+  "word": "goes",
+  "start": 39.45,
+  "end": 39.7
+ },
+ {
+  "word": "to",
+  "start": 39.7,
+  "end": 39.8
+ },
+ {
+  "word": "the",
+  "start": 39.8,
+  "end": 39.88
+ },
+ {
+  "word": "store's",
+  "start": 39.88,
+  "end": 40.25
+ },
+ {
+  "word": "bank",
+  "start": 40.25,
+  "end": 40.72
+ },
+ {
+  "word": "onto",
+  "start": 41.04,
+  "end": 41.3
+ },
+ {
+  "word": "the",
+  "start": 41.3,
+  "end": 41.38
+ },
+ {
+  "word": "card",
+  "start": 41.38,
+  "end": 41.69
+ },
+ {
+  "word": "network",
+  "start": 41.69,
+  "end": 42.32
+ },
+ {
+  "word": "and",
+  "start": 42.58,
+  "end": 42.69
+ },
+ {
+  "word": "finally",
+  "start": 42.69,
+  "end": 43.43
+ },
+ {
+  "word": "to",
+  "start": 43.43,
+  "end": 43.57
+ },
+ {
+  "word": "your",
+  "start": 43.57,
+  "end": 43.86
+ },
+ {
+  "word": "bank",
+  "start": 43.86,
+  "end": 44.26
+ },
+ {
+  "word": "Your",
+  "start": 44.62,
+  "end": 44.78
+ },
+ {
+  "word": "bank",
+  "start": 44.78,
+  "end": 45.05
+ },
+ {
+  "word": "asks",
+  "start": 45.05,
+  "end": 45.46
+ },
+ {
+  "word": "three",
+  "start": 45.46,
+  "end": 45.8
+ },
+ {
+  "word": "quick",
+  "start": 45.8,
+  "end": 46.05
+ },
+ {
+  "word": "questions",
+  "start": 46.05,
+  "end": 46.76
+ },
+ {
+  "word": "Is",
+  "start": 47.09,
+  "end": 47.22
+ },
+ {
+  "word": "this",
+  "start": 47.22,
+  "end": 47.4
+ },
+ {
+  "word": "card",
+  "start": 47.4,
+  "end": 47.65
+ },
+ {
+  "word": "real",
+  "start": 47.65,
+  "end": 48.04
+ },
+ {
+  "word": "Is",
+  "start": 48.44,
+  "end": 48.56
+ },
+ {
+  "word": "there",
+  "start": 48.56,
+  "end": 48.74
+ },
+ {
+  "word": "enough",
+  "start": 48.74,
+  "end": 48.97
+ },
+ {
+  "word": "money",
+  "start": 48.97,
+  "end": 49.3
+ },
+ {
+  "word": "And",
+  "start": 49.71,
+  "end": 50.19
+ },
+ {
+  "word": "does",
+  "start": 50.4,
+  "end": 50.58
+ },
+ {
+  "word": "this",
+  "start": 50.58,
+  "end": 50.81
+ },
+ {
+  "word": "look",
+  "start": 50.81,
+  "end": 51.01
+ },
+ {
+  "word": "like",
+  "start": 51.01,
+  "end": 51.21
+ },
+ {
+  "word": "you",
+  "start": 51.21,
+  "end": 51.51
+ },
+ {
+  "word": "Yes",
+  "start": 51.92,
+  "end": 52.46
+ },
+ {
+  "word": "The",
+  "start": 52.71,
+  "end": 52.86
+ },
+ {
+  "word": "answer",
+  "start": 52.86,
+  "end": 53.29
+ },
+ {
+  "word": "races",
+  "start": 53.29,
+  "end": 53.69
+ },
+ {
+  "word": "all",
+  "start": 53.8,
+  "end": 54.04
+ },
+ {
+  "word": "the",
+  "start": 54.04,
+  "end": 54.11
+ },
+ {
+  "word": "way",
+  "start": 54.11,
+  "end": 54.3
+ },
+ {
+  "word": "back",
+  "start": 54.3,
+  "end": 54.74
+ },
+ {
+  "word": "Beep",
+  "start": 54.98,
+  "end": 55.32
+ },
+ {
+  "word": "Now",
+  "start": 55.97,
+  "end": 56.23
+ },
+ {
+  "word": "imagine",
+  "start": 56.23,
+  "end": 56.65
+ },
+ {
+  "word": "that",
+  "start": 56.65,
+  "end": 56.94
+ },
+ {
+  "word": "about",
+  "start": 57.13,
+  "end": 57.44
+ },
+ {
+  "word": "ten",
+  "start": 57.44,
+  "end": 57.85
+ },
+ {
+  "word": "thousand",
+  "start": 57.85,
+  "end": 58.24
+ },
+ {
+  "word": "times",
+  "start": 58.24,
+  "end": 58.6
+ },
+ {
+  "word": "every",
+  "start": 58.79,
+  "end": 59.07
+ },
+ {
+  "word": "second",
+  "start": 59.07,
+  "end": 59.72
+ },
+ {
+  "word": "for",
+  "start": 59.72,
+  "end": 59.88
+ },
+ {
+  "word": "Visa",
+  "start": 59.88,
+  "end": 60.24
+ },
+ {
+  "word": "cards",
+  "start": 60.24,
+  "end": 60.61
+ },
+ {
+  "word": "alone",
+  "start": 60.61,
+  "end": 61.2
+ },
+ {
+  "word": "But",
+  "start": 61.66,
+  "end": 61.86
+ },
+ {
+  "word": "here's",
+  "start": 61.86,
+  "end": 62.09
+ },
+ {
+  "word": "the",
+  "start": 62.09,
+  "end": 62.18
+ },
+ {
+  "word": "strange",
+  "start": 62.18,
+  "end": 62.7
+ },
+ {
+  "word": "part",
+  "start": 62.7,
+  "end": 63.03
+ },
+ {
+  "word": "When",
+  "start": 63.39,
+  "end": 63.58
+ },
+ {
+  "word": "you",
+  "start": 63.58,
+  "end": 63.7
+ },
+ {
+  "word": "hear",
+  "start": 63.7,
+  "end": 63.91
+ },
+ {
+  "word": "that",
+  "start": 63.91,
+  "end": 64.14
+ },
+ {
+  "word": "beep",
+  "start": 64.14,
+  "end": 64.52
+ },
+ {
+  "word": "the",
+  "start": 64.81,
+  "end": 64.89
+ },
+ {
+  "word": "coffee",
+  "start": 64.89,
+  "end": 65.24
+ },
+ {
+  "word": "shop",
+  "start": 65.24,
+  "end": 65.54
+ },
+ {
+  "word": "hasn't",
+  "start": 65.54,
+  "end": 65.94
+ },
+ {
+  "word": "been",
+  "start": 65.94,
+  "end": 66.1
+ },
+ {
+  "word": "paid",
+  "start": 66.1,
+  "end": 66.53
+ },
+ {
+  "word": "Not",
+  "start": 66.88,
+  "end": 67.12
+ },
+ {
+  "word": "one",
+  "start": 67.12,
+  "end": 67.54
+ },
+ {
+  "word": "cent",
+  "start": 67.54,
+  "end": 68.08
+ },
+ {
+  "word": "So",
+  "start": 68.48,
+  "end": 68.99
+ },
+ {
+  "word": "where",
+  "start": 68.99,
+  "end": 69.37
+ },
+ {
+  "word": "is",
+  "start": 69.37,
+  "end": 69.53
+ },
+ {
+  "word": "your",
+  "start": 69.53,
+  "end": 69.63
+ },
+ {
+  "word": "money",
+  "start": 69.63,
+  "end": 70.18
+ },
+ {
+  "word": "right",
+  "start": 70.4,
+  "end": 70.62
+ },
+ {
+  "word": "now",
+  "start": 70.62,
+  "end": 71.08
+ }
+]
