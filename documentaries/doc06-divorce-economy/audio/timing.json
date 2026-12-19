@@ -1,0 +1,2138 @@
+{
+ "total": 1772.881,
+ "frames": 53186,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "When Love Becomes a Financial Transaction",
+   "f0": 1660,
+   "f1": 1762
+  },
+  {
+   "n": 2,
+   "title": "How Marriage Became an Economic Partnership",
+   "f0": 3992,
+   "f1": 4094
+  },
+  {
+   "n": 3,
+   "title": "The Evolution of the Divorce Industry",
+   "f0": 7150,
+   "f1": 7252
+  },
+  {
+   "n": 4,
+   "title": "What Happens When You File for Divorce",
+   "f0": 12315,
+   "f1": 12417
+  },
+  {
+   "n": 5,
+   "title": "How Divorce Lawyers Make Money",
+   "f0": 16122,
+   "f1": 16224
+  },
+  {
+   "n": 6,
+   "title": "Who Gets the House, Savings and Investments?",
+   "f0": 21702,
+   "f1": 21804
+  },
+  {
+   "n": 7,
+   "title": "The Hidden Costs Nobody Prepares For",
+   "f0": 26838,
+   "f1": 26940
+  },
+  {
+   "n": 8,
+   "title": "The Economics of Child and Spousal Support",
+   "f0": 30486,
+   "f1": 30588
+  },
+  {
+   "n": 9,
+   "title": "The Businesses Beyond the Courtroom",
+   "f0": 34536,
+   "f1": 34638
+  },
+  {
+   "n": 10,
+   "title": "How Wealthy People Protect Their Assets",
+   "f0": 38638,
+   "f1": 38740
+  },
+  {
+   "n": 11,
+   "title": "Why Two Households Cost More Than One",
+   "f0": 41771,
+   "f1": 41873
+  },
+  {
+   "n": 12,
+   "title": "How Mediation Changes the Economics of Divorce",
+   "f0": 45885,
+   "f1": 45987
+  },
+  {
+   "n": 13,
+   "title": "The Real Financial Price of Separation",
+   "f0": 49423,
+   "f1": 49525
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cold1",
+   "text": "Imagine spending fifteen years building a life with someone.",
+   "start": 1.2,
+   "end": 4.998,
+   "f0": 36,
+   "f1": 150
+  },
+  {
+   "id": "k02",
+   "scene": "cold1",
+   "text": "You buy a house. You save money. You build a retirement fund. You raise children together.",
+   "start": 5.918,
+   "end": 12.169,
+   "f0": 178,
+   "f1": 365
+  },
+  {
+   "id": "k03",
+   "scene": "cold2",
+   "text": "Then, one day, everything changes.",
+   "start": 12.989,
+   "end": 16.022,
+   "f0": 390,
+   "f1": 481
+  },
+  {
+   "id": "k04",
+   "scene": "cold3",
+   "text": "Suddenly, the house becomes a financial negotiation. Your retirement savings become part of a legal discussion.",
+   "start": 17.242,
+   "end": 23.729,
+   "f0": 517,
+   "f1": 712
+  },
+  {
+   "id": "k05",
+   "scene": "cold3",
+   "text": "And every disagreement could mean another bill from your lawyer.",
+   "start": 24.399,
+   "end": 27.893,
+   "f0": 732,
+   "f1": 837
+  },
+  {
+   "id": "k06",
+   "scene": "cold4",
+   "text": "But while your marriage is falling apart, an entire network of businesses is getting to work.",
+   "start": 28.913,
+   "end": 33.942,
+   "f0": 867,
+   "f1": 1018
+  },
+  {
+   "id": "k07",
+   "scene": "cold4",
+   "text": "Lawyers. Accountants. Property appraisers. Financial advisers. Real estate agents.",
+   "start": 34.662,
+   "end": 40.362,
+   "f0": 1040,
+   "f1": 1211
+  },
+  {
+   "id": "k08",
+   "scene": "cold5",
+   "text": "For you, it's the end of a relationship.",
+   "start": 41.282,
+   "end": 43.848,
+   "f0": 1238,
+   "f1": 1315
+  },
+  {
+   "id": "k09",
+   "scene": "cold5",
+   "text": "For an entire industry, it's the beginning of a financial transaction.",
+   "start": 44.668,
+   "end": 48.799,
+   "f0": 1340,
+   "f1": 1464
+  },
+  {
+   "id": "k10",
+   "scene": "cold5",
+   "text": "So how did falling out of love become such an expensive business?",
+   "start": 49.819,
+   "end": 53.913,
+   "f0": 1495,
+   "f1": 1617
+  },
+  {
+   "id": "a01",
+   "scene": "count",
+   "text": "In 2024, American states that report divorces to the CDC recorded about six hundred and sixty-three thousand of them.",
+   "start": 58.733,
+   "end": 66.79,
+   "f0": 1762,
+   "f1": 2004
+  },
+  {
+   "id": "a02",
+   "scene": "count",
+   "text": "And that's not even the full number, because a few states don't report at all.",
+   "start": 67.46,
+   "end": 71.364,
+   "f0": 2024,
+   "f1": 2141
+  },
+  {
+   "id": "a03",
+   "scene": "count",
+   "text": "That's more than eighteen hundred marriages ending every single day.",
+   "start": 72.034,
+   "end": 76.035,
+   "f0": 2161,
+   "f1": 2281
+  },
+  {
+   "id": "a04",
+   "scene": "meet",
+   "text": "But to understand where the money goes, we need to follow one couple.",
+   "start": 76.855,
+   "end": 80.705,
+   "f0": 2306,
+   "f1": 2421
+  },
+  {
+   "id": "a05",
+   "scene": "meet",
+   "text": "This is Daniel and Claire Reyes. They've been married for fifteen years. Daniel manages a hardware store. Claire is a dental hygienist.",
+   "start": 81.375,
+   "end": 89.616,
+   "f0": 2441,
+   "f1": 2688
+  },
+  {
+   "id": "a06",
+   "scene": "meet",
+   "text": "They have two kids. Mia is twelve, and wants to be a vet. Sam is nine, and wants to be a dinosaur.",
+   "start": 90.286,
+   "end": 97.02,
+   "f0": 2709,
+   "f1": 2911
+  },
+  {
+   "id": "a07",
+   "scene": "meet",
+   "text": "They're not real people. Their numbers are illustrative. But their story follows a path that hundreds of thousands of real families take every year.",
+   "start": 97.74,
+   "end": 107.005,
+   "f0": 2932,
+   "f1": 3210
+  },
+  {
+   "id": "a08",
+   "scene": "sheet",
+   "text": "On paper, the Reyes family is doing fine. Together, they're worth about five hundred and fifty thousand dollars.",
+   "start": 107.825,
+   "end": 114.443,
+   "f0": 3235,
+   "f1": 3433
+  },
+  {
+   "id": "a09",
+   "scene": "sheet",
+   "text": "Three hundred thousand in home equity. One hundred and eighty thousand in retirement accounts. Forty thousand in investments. Twenty thousand in cash. And ten thousand in their two cars.",
+   "start": 115.113,
+   "end": 125.799,
+   "f0": 3453,
+   "f1": 3774
+  },
+  {
+   "id": "a10",
+   "scene": "sheet",
+   "text": "It took them fifteen years to build that number.",
+   "start": 126.519,
+   "end": 129.189,
+   "f0": 3796,
+   "f1": 3876
+  },
+  {
+   "id": "a11",
+   "scene": "sheet",
+   "text": "Dividing it will take about one.",
+   "start": 129.909,
+   "end": 131.84,
+   "f0": 3897,
+   "f1": 3955
+  },
+  {
+   "id": "b01",
+   "scene": "contract",
+   "text": "To understand why divorce is so complicated, you have to understand what marriage actually is, in the eyes of the law.",
+   "start": 136.46,
+   "end": 143.58,
+   "f0": 4094,
+   "f1": 4307
+  },
+  {
+   "id": "b02",
+   "scene": "contract",
+   "text": "It's a love story. But legally, it's also a financial partnership.",
+   "start": 144.25,
+   "end": 149.047,
+   "f0": 4327,
+   "f1": 4471
+  },
+  {
+   "id": "b03",
+   "scene": "timeline",
+   "text": "Think about the Reyes family's first year. A tiny apartment. Two salaries. One shared bank account. A couch from a neighbor.",
+   "start": 149.867,
+   "end": 157.689,
+   "f0": 4496,
+   "f1": 4731
+  },
+  {
+   "id": "b04",
+   "scene": "timeline",
+   "text": "Year three, they buy a house. Year five, Mia is born, and Claire cuts back her hours for a while. Year eight, Sam arrives.",
+   "start": 158.359,
+   "end": 167.017,
+   "f0": 4751,
+   "f1": 5011
+  },
+  {
+   "id": "b05",
+   "scene": "timeline",
+   "text": "Every decision they make is a joint financial decision. Who works more. Who stays home when a kid is sick. Whose career gets to grow.",
+   "start": 167.687,
+   "end": 175.621,
+   "f0": 5031,
+   "f1": 5269
+  },
+  {
+   "id": "b06",
+   "scene": "timeline",
+   "text": "And year by year, their money gets braided together, until it's almost impossible to tell whose dollar is whose.",
+   "start": 176.291,
+   "end": 182.74,
+   "f0": 5289,
+   "f1": 5482
+  },
+  {
+   "id": "b07",
+   "scene": "scale",
+   "text": "That braiding is also a big reason married couples tend to build wealth faster.",
+   "start": 183.56,
+   "end": 188.097,
+   "f0": 5507,
+   "f1": 5643
+  },
+  {
+   "id": "b08",
+   "scene": "scale",
+   "text": "They share one rent or one mortgage. One kitchen. One internet bill. One set of furniture. Economists call that economies of scale.",
+   "start": 188.767,
+   "end": 198.421,
+   "f0": 5663,
+   "f1": 5953
+  },
+  {
+   "id": "b09",
+   "scene": "scale",
+   "text": "Two people can live together for much less than twice the cost of one.",
+   "start": 199.091,
+   "end": 203.051,
+   "f0": 5973,
+   "f1": 6092
+  },
+  {
+   "id": "b10",
+   "scene": "study",
+   "text": "One well-known study from Ohio State University followed thousands of Americans for years. It found that married people built up nearly twice as much wealth per person as people who stayed single.",
+   "start": 203.871,
+   "end": 214.967,
+   "f0": 6116,
+   "f1": 6449
+  },
+  {
+   "id": "b11",
+   "scene": "study",
+   "text": "But the same study found something else. People who divorced ended up with about seventy-seven percent less wealth than single people.",
+   "start": 215.637,
+   "end": 223.409,
+   "f0": 6469,
+   "f1": 6702
+  },
+  {
+   "id": "b12",
+   "scene": "study",
+   "text": "The study couldn't prove exactly why. But one thing is clear. Taking a partnership apart is far more expensive than putting it together.",
+   "start": 224.129,
+   "end": 232.535,
+   "f0": 6724,
+   "f1": 6976
+  },
+  {
+   "id": "b13",
+   "scene": "study",
+   "text": "And for most of history, taking it apart wasn't even an option.",
+   "start": 233.355,
+   "end": 237.109,
+   "f0": 7001,
+   "f1": 7113
+  },
+  {
+   "id": "c01",
+   "scene": "rome",
+   "text": "In ancient Rome, ending a marriage could be surprisingly simple. Either spouse could walk away, and the big question was often about money. Specifically, the dowry.",
+   "start": 241.729,
+   "end": 252.536,
+   "f0": 7252,
+   "f1": 7576
+  },
+  {
+   "id": "c02",
+   "scene": "rome",
+   "text": "Even two thousand years ago, divorce was partly a financial negotiation.",
+   "start": 253.206,
+   "end": 257.66,
+   "f0": 7596,
+   "f1": 7730
+  },
+  {
+   "id": "c03",
+   "scene": "henry",
+   "text": "But in medieval Europe, the church made marriage almost impossible to undo.",
+   "start": 258.48,
+   "end": 262.907,
+   "f0": 7754,
+   "f1": 7887
+  },
+  {
+   "id": "c04",
+   "scene": "henry",
+   "text": "Famously, when King Henry the Eighth of England wanted out of his first marriage, the Pope refused. So in the 1530s, Henry broke with the Church in Rome, and changed the history of a nation.",
+   "start": 263.577,
+   "end": 275.535,
+   "f0": 7907,
+   "f1": 8266
+  },
+  {
+   "id": "c05",
+   "scene": "parliament",
+   "text": "For ordinary people in England, a full divorce stayed out of reach for centuries. Between 1700 and 1857, it usually required a private Act of Parliament.",
+   "start": 276.355,
+   "end": 286.871,
+   "f0": 8291,
+   "f1": 8606
+  },
+  {
+   "id": "c06",
+   "scene": "parliament",
+   "text": "Parliament granted just three hundred and fourteen of them. In a hundred and fifty years. Almost all to wealthy men.",
+   "start": 287.541,
+   "end": 294.886,
+   "f0": 8626,
+   "f1": 8847
+  },
+  {
+   "id": "c07",
+   "scene": "parliament",
+   "text": "Divorce, in other words, was a luxury product. Only people with money and power could buy it.",
+   "start": 295.606,
+   "end": 301.332,
+   "f0": 8868,
+   "f1": 9040
+  },
+  {
+   "id": "c08",
+   "scene": "courts",
+   "text": "In 1857, England moved divorce from Parliament into a new court. And in America, each state wrote its own rules.",
+   "start": 302.152,
+   "end": 309.623,
+   "f0": 9065,
+   "f1": 9289
+  },
+  {
+   "id": "c09",
+   "scene": "courts",
+   "text": "But for a long time, almost everywhere, you had to prove that your spouse had done something wrong. Adultery. Cruelty. Abandonment.",
+   "start": 310.293,
+   "end": 318.731,
+   "f0": 9309,
+   "f1": 9562
+  },
+  {
+   "id": "c10",
+   "scene": "courts",
+   "text": "So couples who simply wanted out sometimes staged evidence, or traveled to states with easier laws. Lawyers, investigators, and even photographers made money from proving fault.",
+   "start": 319.401,
+   "end": 330.844,
+   "f0": 9582,
+   "f1": 9925
+  },
+  {
+   "id": "c10b",
+   "scene": "courts",
+   "text": "In New York, where for most of the twentieth century adultery was essentially the only ground for divorce, newspapers exposed a strange little industry. Staged hotel-room scenes, arranged for a fee, so a photographer could provide the evidence.",
+   "start": 331.664,
+   "end": 346.842,
+   "f0": 9950,
+   "f1": 10405
+  },
+  {
+   "id": "c11",
+   "scene": "nofault",
+   "text": "Then, in 1969, California changed everything. Governor Ronald Reagan signed the Family Law Act, the first true no-fault divorce law in America. It took effect in 1970.",
+   "start": 347.662,
+   "end": 360.237,
+   "f0": 10430,
+   "f1": 10807
+  },
+  {
+   "id": "c12",
+   "scene": "nofault",
+   "text": "Now, a couple could divorce simply because the marriage had broken down. No villain required.",
+   "start": 360.907,
+   "end": 366.175,
+   "f0": 10827,
+   "f1": 10985
+  },
+  {
+   "id": "c13",
+   "scene": "nofault",
+   "text": "Other states followed quickly. New York was the last to fully adopt no-fault divorce, in 2010.",
+   "start": 366.845,
+   "end": 372.55,
+   "f0": 11005,
+   "f1": 11176
+  },
+  {
+   "id": "c14",
+   "scene": "rate",
+   "text": "The American divorce rate rose sharply in the nineteen seventies, and peaked around 1980, at about five divorces per thousand people.",
+   "start": 373.27,
+   "end": 380.859,
+   "f0": 11198,
+   "f1": 11426
+  },
+  {
+   "id": "c15",
+   "scene": "rate",
+   "text": "Since then, it has fallen by more than half. Today, it's around two point three.",
+   "start": 381.529,
+   "end": 386.54,
+   "f0": 11446,
+   "f1": 11596
+  },
+  {
+   "id": "c16",
+   "scene": "rate",
+   "text": "But here's the twist. The fight over who was wrong got smaller. The fight over who gets what got bigger. Because couples now own more complicated things. Houses with mortgages. Retirement accounts. Pensions. Businesses. Stock options.",
+   "start": 387.21,
+   "end": 403.516,
+   "f0": 11616,
+   "f1": 12105
+  },
+  {
+   "id": "c17",
+   "scene": "rate",
+   "text": "And every one of those things needs an expert to value it, and a professional to divide it.",
+   "start": 404.336,
+   "end": 409.271,
+   "f0": 12130,
+   "f1": 12278
+  },
+  {
+   "id": "d01",
+   "scene": "kitchen",
+   "text": "It's a Sunday night in March. The kids are asleep. And at the kitchen table, Daniel and Claire agree on something for the first time in months.",
+   "start": 413.891,
+   "end": 422.676,
+   "f0": 12417,
+   "f1": 12680
+  },
+  {
+   "id": "d02",
+   "scene": "kitchen",
+   "text": "It's over.",
+   "start": 423.346,
+   "end": 424.373,
+   "f0": 12700,
+   "f1": 12731
+  },
+  {
+   "id": "d03",
+   "scene": "kitchen",
+   "text": "There was no single villain. Just years of distance, stress, and conversations that went nowhere.",
+   "start": 425.793,
+   "end": 432.38,
+   "f0": 12774,
+   "f1": 12971
+  },
+  {
+   "id": "d04",
+   "scene": "file",
+   "text": "A few weeks later, one of them files a petition for divorce. And the money clock starts.",
+   "start": 433.2,
+   "end": 438.487,
+   "f0": 12996,
+   "f1": 13155
+  },
+  {
+   "id": "d05",
+   "scene": "file",
+   "text": "First, there's a court filing fee. Depending on the state, usually a few hundred dollars.",
+   "start": 439.157,
+   "end": 444.1,
+   "f0": 13175,
+   "f1": 13323
+  },
+  {
+   "id": "d06",
+   "scene": "file",
+   "text": "Then, in many states, the court issues automatic orders. Neither spouse can suddenly empty the bank account, cancel the insurance, or sell the car.",
+   "start": 444.77,
+   "end": 453.324,
+   "f0": 13343,
+   "f1": 13600
+  },
+  {
+   "id": "d07",
+   "scene": "file",
+   "text": "From this moment on, their finances are frozen in place, like a photograph.",
+   "start": 453.994,
+   "end": 458.963,
+   "f0": 13620,
+   "f1": 13769
+  },
+  {
+   "id": "d08",
+   "scene": "disclose",
+   "text": "Next comes financial disclosure. Each spouse has to list everything. Every account. Every debt. Every paycheck. Every asset.",
+   "start": 459.783,
+   "end": 468.862,
+   "f0": 13793,
+   "f1": 14066
+  },
+  {
+   "id": "d09",
+   "scene": "disclose",
+   "text": "Bank statements. Tax returns. Retirement statements. Mortgage papers. Credit card bills. Often going back years.",
+   "start": 469.532,
+   "end": 477.186,
+   "f0": 14086,
+   "f1": 14316
+  },
+  {
+   "id": "d10",
+   "scene": "disclose",
+   "text": "For the Reyes family, it fills three folders. And some of those numbers need an expert to understand.",
+   "start": 477.856,
+   "end": 484.422,
+   "f0": 14336,
+   "f1": 14533
+  },
+  {
+   "id": "d11",
+   "scene": "experts",
+   "text": "What is the house worth today? That needs an appraiser.",
+   "start": 485.242,
+   "end": 488.77,
+   "f0": 14557,
+   "f1": 14663
+  },
+  {
+   "id": "d12",
+   "scene": "experts",
+   "text": "How much of Claire's retirement account was earned during the marriage? That needs the account statements, and sometimes a specialist.",
+   "start": 489.39,
+   "end": 496.641,
+   "f0": 14682,
+   "f1": 14899
+  },
+  {
+   "id": "d13",
+   "scene": "experts",
+   "text": "How will taxes change after the divorce? That needs an accountant.",
+   "start": 497.261,
+   "end": 501.434,
+   "f0": 14918,
+   "f1": 15043
+  },
+  {
+   "id": "d14",
+   "scene": "experts",
+   "text": "Each question has an answer. And each answer has an invoice.",
+   "start": 502.154,
+   "end": 506.265,
+   "f0": 15065,
+   "f1": 15188
+  },
+  {
+   "id": "d15",
+   "scene": "paths",
+   "text": "And from here, a divorce can go one of two ways.",
+   "start": 507.085,
+   "end": 510.428,
+   "f0": 15213,
+   "f1": 15313
+  },
+  {
+   "id": "d16",
+   "scene": "paths",
+   "text": "If the couple agrees on everything, it's called uncontested. Paperwork, a judge's signature, and it's done.",
+   "start": 511.098,
+   "end": 517.448,
+   "f0": 15333,
+   "f1": 15523
+  },
+  {
+   "id": "d17",
+   "scene": "paths",
+   "text": "If they disagree, on the house, the kids, the money, it's contested. And a contested divorce can turn into months, or years, of negotiation.",
+   "start": 518.118,
+   "end": 527.705,
+   "f0": 15544,
+   "f1": 15831
+  },
+  {
+   "id": "d18",
+   "scene": "paths",
+   "text": "Daniel and Claire agree on most things. But not on the house. And that one disagreement is about to get expensive.",
+   "start": 528.525,
+   "end": 536.165,
+   "f0": 15856,
+   "f1": 16085
+  },
+  {
+   "id": "e01",
+   "scene": "office",
+   "text": "Claire's lawyer has a quiet office downtown. Daniel's has one across the river.",
+   "start": 540.785,
+   "end": 545.665,
+   "f0": 16224,
+   "f1": 16370
+  },
+  {
+   "id": "e02",
+   "scene": "office",
+   "text": "And both of them work the way most American lawyers do. By the hour.",
+   "start": 546.335,
+   "end": 550.34,
+   "f0": 16390,
+   "f1": 16510
+  },
+  {
+   "id": "e03",
+   "scene": "retainer",
+   "text": "It usually starts with a retainer. An upfront payment, often several thousand dollars, that the lawyer bills against.",
+   "start": 551.16,
+   "end": 557.911,
+   "f0": 16535,
+   "f1": 16737
+  },
+  {
+   "id": "e04",
+   "scene": "retainer",
+   "text": "When the retainer runs out, the client tops it up.",
+   "start": 558.581,
+   "end": 561.321,
+   "f0": 16757,
+   "f1": 16840
+  },
+  {
+   "id": "e05",
+   "scene": "clock",
+   "text": "And then the clock starts.",
+   "start": 562.141,
+   "end": 563.984,
+   "f0": 16864,
+   "f1": 16920
+  },
+  {
+   "id": "e06",
+   "scene": "clock",
+   "text": "In one large survey by the legal publishers Martindale and Nolo, the average divorce lawyer charged about two hundred and seventy dollars an hour. More recent industry data puts family lawyers above three hundred.",
+   "start": 564.804,
+   "end": 576.855,
+   "f0": 16944,
+   "f1": 17306
+  },
+  {
+   "id": "e07",
+   "scene": "clock",
+   "text": "Many lawyers bill in six-minute blocks. A tenth of an hour.",
+   "start": 577.525,
+   "end": 581.26,
+   "f0": 17326,
+   "f1": 17438
+  },
+  {
+   "id": "e08",
+   "scene": "clock",
+   "text": "So a short email can cost thirty dollars. A phone call, maybe sixty. Reading the other side's documents, a few hundred.",
+   "start": 581.93,
+   "end": 589.584,
+   "f0": 17458,
+   "f1": 17688
+  },
+  {
+   "id": "e08b",
+   "scene": "clock",
+   "text": "Then there are the bigger tasks. Drafting a settlement agreement. Preparing for a hearing. Sitting in a courtroom, waiting for the case to be called. All of it is billable time.",
+   "start": 590.254,
+   "end": 600.628,
+   "f0": 17708,
+   "f1": 18019
+  },
+  {
+   "id": "e09",
+   "scene": "clock",
+   "text": "And every time the two sides disagree, both lawyers are billing at the same time.",
+   "start": 601.298,
+   "end": 606.438,
+   "f0": 18039,
+   "f1": 18193
+  },
+  {
+   "id": "e10",
+   "scene": "fees",
+   "text": "In that same survey, people who hired a lawyer for their whole divorce paid an average of about eleven thousand three hundred dollars in attorney fees.",
+   "start": 607.258,
+   "end": 615.17,
+   "f0": 18218,
+   "f1": 18455
+  },
+  {
+   "id": "e11",
+   "scene": "fees",
+   "text": "But the median was seven thousand. Which means a smaller number of very expensive divorces pull the average up.",
+   "start": 615.84,
+   "end": 622.701,
+   "f0": 18475,
+   "f1": 18681
+  },
+  {
+   "id": "e12",
+   "scene": "fees",
+   "text": "People whose cases went to trial on at least one issue paid an average of more than twenty thousand dollars.",
+   "start": 623.371,
+   "end": 629.173,
+   "f0": 18701,
+   "f1": 18875
+  },
+  {
+   "id": "e13",
+   "scene": "fees",
+   "text": "And people who agreed on everything and didn't hire a lawyer at all? A median of about three hundred dollars, mostly court fees.",
+   "start": 629.843,
+   "end": 637.344,
+   "f0": 18895,
+   "f1": 19120
+  },
+  {
+   "id": "e14",
+   "scene": "fair",
+   "text": "Now, to be fair, a good divorce lawyer does real, difficult work.",
+   "start": 638.164,
+   "end": 642.577,
+   "f0": 19145,
+   "f1": 19277
+  },
+  {
+   "id": "e15",
+   "scene": "fair",
+   "text": "They protect people from unfair deals. They understand tax rules, property law, and custody standards. They protect people from a spouse who's hiding money, or who's dangerous.",
+   "start": 643.247,
+   "end": 653.843,
+   "f0": 19297,
+   "f1": 19615
+  },
+  {
+   "id": "e16",
+   "scene": "fair",
+   "text": "For many people, a lawyer is worth every dollar.",
+   "start": 654.513,
+   "end": 657.689,
+   "f0": 19635,
+   "f1": 19731
+  },
+  {
+   "id": "e17",
+   "scene": "incentive",
+   "text": "But the hourly model creates an uncomfortable incentive.",
+   "start": 658.509,
+   "end": 661.963,
+   "f0": 19755,
+   "f1": 19859
+  },
+  {
+   "id": "e18",
+   "scene": "incentive",
+   "text": "The longer a conflict lasts, the more it costs. And the people who decide how long it lasts are often two angry clients.",
+   "start": 662.633,
+   "end": 670.84,
+   "f0": 19879,
+   "f1": 20125
+  },
+  {
+   "id": "e19",
+   "scene": "incentive",
+   "text": "A fight over a couch can cost more than the couch.",
+   "start": 671.51,
+   "end": 674.817,
+   "f0": 20145,
+   "f1": 20245
+  },
+  {
+   "id": "e20",
+   "scene": "market",
+   "text": "So, is divorce really a billion-dollar business? Let's check.",
+   "start": 675.637,
+   "end": 680.073,
+   "f0": 20269,
+   "f1": 20402
+  },
+  {
+   "id": "e21",
+   "scene": "market",
+   "text": "The research firm IBISWorld estimates that family law and divorce firms in the United States earn about thirteen billion dollars a year.",
+   "start": 680.743,
+   "end": 688.393,
+   "f0": 20422,
+   "f1": 20652
+  },
+  {
+   "id": "e22",
+   "scene": "market",
+   "text": "Not all of that is divorce. Family lawyers also handle adoptions, custody cases, and other work. But divorce is their biggest source of revenue.",
+   "start": 689.063,
+   "end": 697.844,
+   "f0": 20672,
+   "f1": 20935
+  },
+  {
+   "id": "e23",
+   "scene": "market",
+   "text": "So yes. Even counting lawyers alone, divorce supports an industry worth billions of dollars a year.",
+   "start": 698.514,
+   "end": 704.868,
+   "f0": 20955,
+   "f1": 21146
+  },
+  {
+   "id": "e24",
+   "scene": "market",
+   "text": "But there's an important distinction. When a couple divides their house and savings, most of that money isn't going to an industry at all. It's moving from one spouse to the other.",
+   "start": 705.688,
+   "end": 715.284,
+   "f0": 21171,
+   "f1": 21459
+  },
+  {
+   "id": "e25",
+   "scene": "market",
+   "text": "The industry's revenue is the fees. And for the Reyes family, those fees are about to add up.",
+   "start": 715.954,
+   "end": 722.176,
+   "f0": 21479,
+   "f1": 21665
+  },
+  {
+   "id": "f01",
+   "scene": "map",
+   "text": "So who gets what? In America, the answer depends on where you live.",
+   "start": 726.796,
+   "end": 731.882,
+   "f0": 21804,
+   "f1": 21956
+  },
+  {
+   "id": "f02",
+   "scene": "map",
+   "text": "Nine states, including California, Texas, and Arizona, use what's called community property. Most of what a couple earns during the marriage belongs to both of them, often split close to fifty-fifty.",
+   "start": 732.552,
+   "end": 743.968,
+   "f0": 21977,
+   "f1": 22319
+  },
+  {
+   "id": "f03",
+   "scene": "map",
+   "text": "Most other states use equitable distribution. Property is divided in a way the court considers fair, which isn't always equal.",
+   "start": 744.638,
+   "end": 752.206,
+   "f0": 22339,
+   "f1": 22566
+  },
+  {
+   "id": "f04",
+   "scene": "map",
+   "text": "A judge might look at how long the marriage lasted, each person's income, their age, their health, and who cared for the children.",
+   "start": 752.876,
+   "end": 760.002,
+   "f0": 22586,
+   "f1": 22800
+  },
+  {
+   "id": "f05",
+   "scene": "separate",
+   "text": "And not everything gets divided. Property someone owned before the marriage, or inherited, is often treated as separate.",
+   "start": 760.822,
+   "end": 767.882,
+   "f0": 22825,
+   "f1": 23036
+  },
+  {
+   "id": "f06",
+   "scene": "separate",
+   "text": "But only if it stayed separate. If an inheritance was poured into a joint account, or used to renovate the family home, it can become very hard to untangle.",
+   "start": 768.552,
+   "end": 777.679,
+   "f0": 23057,
+   "f1": 23330
+  },
+  {
+   "id": "f07",
+   "scene": "divide",
+   "text": "Let's divide the Reyes family's assets. For this example, we'll assume an equal split, and leave taxes and support payments aside for now.",
+   "start": 778.499,
+   "end": 785.894,
+   "f0": 23355,
+   "f1": 23577
+  },
+  {
+   "id": "f08",
+   "scene": "divide",
+   "text": "First, the divorce itself costs them about forty thousand dollars, between both lawyers, an appraisal, a retirement specialist, a tax adviser, counseling, and moving costs. They pay it from their cash and investments.",
+   "start": 786.564,
+   "end": 800.574,
+   "f0": 23597,
+   "f1": 24017
+  },
+  {
+   "id": "f09",
+   "scene": "divide",
+   "text": "That leaves five hundred and ten thousand. Two hundred and fifty-five thousand each.",
+   "start": 801.244,
+   "end": 806.062,
+   "f0": 24037,
+   "f1": 24182
+  },
+  {
+   "id": "f10",
+   "scene": "house",
+   "text": "Claire wants to keep the house. The kids have lived there their whole lives.",
+   "start": 806.882,
+   "end": 810.78,
+   "f0": 24206,
+   "f1": 24323
+  },
+  {
+   "id": "f11",
+   "scene": "house",
+   "text": "But the house holds three hundred thousand dollars of equity. More than her entire share.",
+   "start": 811.45,
+   "end": 816.444,
+   "f0": 24344,
+   "f1": 24493
+  },
+  {
+   "id": "f12",
+   "scene": "house",
+   "text": "So Daniel takes all the retirement money, what's left of the investments, and one car. And Claire refinances the mortgage to pay Daniel fifty thousand dollars in cash.",
+   "start": 817.114,
+   "end": 827.062,
+   "f0": 24513,
+   "f1": 24812
+  },
+  {
+   "id": "f13",
+   "scene": "house",
+   "text": "On paper, it's perfectly equal. Two hundred and fifty-five thousand dollars each.",
+   "start": 827.732,
+   "end": 832.674,
+   "f0": 24832,
+   "f1": 24980
+  },
+  {
+   "id": "f14",
+   "scene": "unequal",
+   "text": "But equal on paper isn't always equal in real life.",
+   "start": 833.494,
+   "end": 837.012,
+   "f0": 25005,
+   "f1": 25110
+  },
+  {
+   "id": "f15",
+   "scene": "unequal",
+   "text": "Claire has a house. But she can't spend a house. She has a bigger mortgage, at a higher interest rate, and almost no cash.",
+   "start": 837.682,
+   "end": 845.735,
+   "f0": 25130,
+   "f1": 25372
+  },
+  {
+   "id": "f16",
+   "scene": "unequal",
+   "text": "Daniel has cash, but no home. And most of his share is in retirement accounts. If he withdraws that money early, he'll usually owe income tax, and often a penalty.",
+   "start": 846.405,
+   "end": 856.275,
+   "f0": 25392,
+   "f1": 25688
+  },
+  {
+   "id": "f17",
+   "scene": "unequal",
+   "text": "A dollar in a house, a dollar in a retirement account, and a dollar in a bank account are not the same dollar.",
+   "start": 856.945,
+   "end": 863.137,
+   "f0": 25708,
+   "f1": 25894
+  },
+  {
+   "id": "f18",
+   "scene": "qdro",
+   "text": "And moving retirement money is its own process.",
+   "start": 863.957,
+   "end": 866.746,
+   "f0": 25919,
+   "f1": 26002
+  },
+  {
+   "id": "f19",
+   "scene": "qdro",
+   "text": "Part of Daniel's share sits inside Claire's workplace retirement account. To move it, a court approves a special order called a QDRO. A qualified domestic relations order.",
+   "start": 867.416,
+   "end": 878.067,
+   "f0": 26022,
+   "f1": 26342
+  },
+  {
+   "id": "f20",
+   "scene": "qdro",
+   "text": "Done correctly, it lets the money move between spouses without the usual early withdrawal penalty. Done wrong, it can create a tax bill, or get rejected by the plan.",
+   "start": 878.737,
+   "end": 888.555,
+   "f0": 26362,
+   "f1": 26657
+  },
+  {
+   "id": "f21",
+   "scene": "qdro",
+   "text": "So there's a whole niche of professionals who do nothing but draft these orders.",
+   "start": 889.225,
+   "end": 893.38,
+   "f0": 26677,
+   "f1": 26801
+  },
+  {
+   "id": "g01",
+   "scene": "iceberg",
+   "text": "Lawyer fees are the costs everyone talks about. But they're only the tip of the iceberg.",
+   "start": 898.0,
+   "end": 903.326,
+   "f0": 26940,
+   "f1": 27100
+  },
+  {
+   "id": "g02",
+   "scene": "iceberg",
+   "text": "Below the surface, there's a long list of expenses nobody puts in the budget.",
+   "start": 903.996,
+   "end": 908.302,
+   "f0": 27120,
+   "f1": 27249
+  },
+  {
+   "id": "g03",
+   "scene": "move",
+   "text": "Daniel needs a new apartment. That means a security deposit, the first month's rent, and moving costs.",
+   "start": 909.122,
+   "end": 915.313,
+   "f0": 27274,
+   "f1": 27459
+  },
+  {
+   "id": "g04",
+   "scene": "move",
+   "text": "He needs a bed. Two beds for the kids. A table. Plates. Towels. A shower curtain. A second set of everything they already own.",
+   "start": 915.983,
+   "end": 925.034,
+   "f0": 27479,
+   "f1": 27751
+  },
+  {
+   "id": "g05",
+   "scene": "move",
+   "text": "The kids need a second toothbrush, a second winter coat, a second phone charger. And somehow, the homework is always at the other house.",
+   "start": 925.704,
+   "end": 933.575,
+   "f0": 27771,
+   "f1": 28007
+  },
+  {
+   "id": "g06",
+   "scene": "work",
+   "text": "Then there are costs that never show up on a receipt.",
+   "start": 934.395,
+   "end": 937.412,
+   "f0": 28032,
+   "f1": 28122
+  },
+  {
+   "id": "g07",
+   "scene": "work",
+   "text": "Hours of work missed for meetings, hearings, and paperwork. Stress that makes it harder to focus. A promotion that gets postponed.",
+   "start": 938.082,
+   "end": 946.668,
+   "f0": 28142,
+   "f1": 28400
+  },
+  {
+   "id": "g08",
+   "scene": "work",
+   "text": "Research using U.S. Census data found that, on average, divorce reduced people's own work income, by around seventeen percent for men and nine percent for women.",
+   "start": 947.338,
+   "end": 956.732,
+   "f0": 28420,
+   "f1": 28702
+  },
+  {
+   "id": "g09",
+   "scene": "insure",
+   "text": "And there are things couples lose without noticing.",
+   "start": 957.452,
+   "end": 960.403,
+   "f0": 28724,
+   "f1": 28812
+  },
+  {
+   "id": "g10",
+   "scene": "insure",
+   "text": "Claire was on Daniel's employer health insurance. After the divorce, she'll need her own plan, and it may cost more.",
+   "start": 961.073,
+   "end": 968.038,
+   "f0": 28832,
+   "f1": 29041
+  },
+  {
+   "id": "g11",
+   "scene": "insure",
+   "text": "Car insurance, phone plans, streaming services. Every family discount disappears, and every bill now comes twice.",
+   "start": 968.708,
+   "end": 977.092,
+   "f0": 29061,
+   "f1": 29313
+  },
+  {
+   "id": "g12",
+   "scene": "insure",
+   "text": "Even their taxes change. Filing jointly and filing separately can lead to very different tax bills.",
+   "start": 977.762,
+   "end": 983.771,
+   "f0": 29333,
+   "f1": 29513
+  },
+  {
+   "id": "g12b",
+   "scene": "insure",
+   "text": "And the house itself keeps costing money. Repairs, property taxes, insurance. Bills Daniel and Claire used to split, that Claire now pays alone.",
+   "start": 984.591,
+   "end": 994.127,
+   "f0": 29538,
+   "f1": 29824
+  },
+  {
+   "id": "g13",
+   "scene": "emotion",
+   "text": "And then there's the emotional cost, which turns into a financial cost.",
+   "start": 994.947,
+   "end": 999.302,
+   "f0": 29848,
+   "f1": 29979
+  },
+  {
+   "id": "g14",
+   "scene": "emotion",
+   "text": "When people are hurt, they make worse money decisions. They fight over principle instead of value. They sell investments in a panic. They spend to feel better.",
+   "start": 999.972,
+   "end": 1009.96,
+   "f0": 29999,
+   "f1": 30299
+  },
+  {
+   "id": "g15",
+   "scene": "emotion",
+   "text": "In a divorce, anger can be the most expensive feeling in the room.",
+   "start": 1010.63,
+   "end": 1014.988,
+   "f0": 30319,
+   "f1": 30450
+  },
+  {
+   "id": "h01",
+   "scene": "kids",
+   "text": "Now, the most important part of any divorce with children. The children.",
+   "start": 1019.608,
+   "end": 1024.752,
+   "f0": 30588,
+   "f1": 30743
+  },
+  {
+   "id": "h02",
+   "scene": "kids",
+   "text": "Daniel and Claire agree on a shared schedule. Mia and Sam will spend most weeknights at the house, and alternate weekends and some weeknights at Daniel's apartment.",
+   "start": 1025.422,
+   "end": 1034.253,
+   "f0": 30763,
+   "f1": 31028
+  },
+  {
+   "id": "h03",
+   "scene": "kids",
+   "text": "And because Daniel earns more, he'll pay child support.",
+   "start": 1034.923,
+   "end": 1037.79,
+   "f0": 31048,
+   "f1": 31134
+  },
+  {
+   "id": "h04",
+   "scene": "formula",
+   "text": "Child support isn't a punishment. It's meant to make sure the children's needs are paid for in both homes.",
+   "start": 1038.61,
+   "end": 1044.424,
+   "f0": 31158,
+   "f1": 31333
+  },
+  {
+   "id": "h05",
+   "scene": "formula",
+   "text": "Every state has its own formula. Most look at both parents' incomes, the number of children, and how much time the kids spend in each home.",
+   "start": 1045.094,
+   "end": 1053.009,
+   "f0": 31353,
+   "f1": 31590
+  },
+  {
+   "id": "h06",
+   "scene": "formula",
+   "text": "Health insurance, childcare, and school costs can be added on top.",
+   "start": 1053.679,
+   "end": 1057.59,
+   "f0": 31610,
+   "f1": 31728
+  },
+  {
+   "id": "h07",
+   "scene": "reality",
+   "text": "But support on paper and support in real life are not always the same.",
+   "start": 1058.41,
+   "end": 1062.782,
+   "f0": 31752,
+   "f1": 31883
+  },
+  {
+   "id": "h08",
+   "scene": "reality",
+   "text": "According to the U.S. Census Bureau, about thirty billion dollars in child support was supposed to be paid to American custodial parents in 2017.",
+   "start": 1063.452,
+   "end": 1072.131,
+   "f0": 31904,
+   "f1": 32164
+  },
+  {
+   "id": "h09",
+   "scene": "reality",
+   "text": "Only about sixty-two percent of it was actually received.",
+   "start": 1072.801,
+   "end": 1076.322,
+   "f0": 32184,
+   "f1": 32290
+  },
+  {
+   "id": "h10",
+   "scene": "reality",
+   "text": "And fewer than half of parents who were owed support received the full amount.",
+   "start": 1076.992,
+   "end": 1081.209,
+   "f0": 32310,
+   "f1": 32436
+  },
+  {
+   "id": "h11",
+   "scene": "alimony",
+   "text": "Then there's spousal support, often called alimony.",
+   "start": 1082.029,
+   "end": 1085.373,
+   "f0": 32461,
+   "f1": 32561
+  },
+  {
+   "id": "h12",
+   "scene": "alimony",
+   "text": "It's meant for situations where one spouse earned much less, often because they stepped back from their career to support the family.",
+   "start": 1086.043,
+   "end": 1092.745,
+   "f0": 32581,
+   "f1": 32782
+  },
+  {
+   "id": "h13",
+   "scene": "alimony",
+   "text": "In some states, it lasts a few years, to help someone retrain. In others, it can last much longer, especially after a long marriage.",
+   "start": 1093.415,
+   "end": 1101.833,
+   "f0": 32802,
+   "f1": 33055
+  },
+  {
+   "id": "h14",
+   "scene": "alimony",
+   "text": "And the tax rules changed. For divorces finalized after 2018, the person paying alimony can no longer deduct it from their federal taxes, and the person receiving it no longer pays tax on it.",
+   "start": 1102.503,
+   "end": 1113.979,
+   "f0": 33075,
+   "f1": 33419
+  },
+  {
+   "id": "h15",
+   "scene": "alimony",
+   "text": "That one change made many negotiations harder, because there's simply less money to go around after taxes.",
+   "start": 1114.649,
+   "end": 1120.904,
+   "f0": 33439,
+   "f1": 33627
+  },
+  {
+   "id": "h16",
+   "scene": "gender",
+   "text": "So who's hit harder financially, men or women? The honest answer is, it depends on how you measure it.",
+   "start": 1121.724,
+   "end": 1128.481,
+   "f0": 33652,
+   "f1": 33854
+  },
+  {
+   "id": "h17",
+   "scene": "gender",
+   "text": "Men often lose more of their own work income. But women's household income often drops more, especially when they have the children most of the time. One University of Michigan study found women's family income fell by around half, nearly double the drop for men.",
+   "start": 1129.151,
+   "end": 1144.051,
+   "f0": 33875,
+   "f1": 34322
+  },
+  {
+   "id": "h18",
+   "scene": "gender",
+   "text": "In other words, divorce makes almost everyone poorer. It just does it in different ways.",
+   "start": 1144.721,
+   "end": 1149.995,
+   "f0": 34342,
+   "f1": 34500
+  },
+  {
+   "id": "i01",
+   "scene": "ripple",
+   "text": "Now let's zoom out. Because the courtroom is only the center of a much bigger circle.",
+   "start": 1154.615,
+   "end": 1160.187,
+   "f0": 34638,
+   "f1": 34806
+  },
+  {
+   "id": "i02",
+   "scene": "ripple",
+   "text": "One divorce can create work for a surprising number of businesses.",
+   "start": 1160.857,
+   "end": 1164.646,
+   "f0": 34826,
+   "f1": 34939
+  },
+  {
+   "id": "i03",
+   "scene": "ripple",
+   "text": "Appraisers who value the house. Accountants who calculate taxes. Financial planners who build two new budgets. Actuaries who value pensions.",
+   "start": 1165.466,
+   "end": 1174.561,
+   "f0": 34964,
+   "f1": 35237
+  },
+  {
+   "id": "i04",
+   "scene": "ripple",
+   "text": "Therapists and counselors for the couple, and for the kids. Mediators. Parenting coordinators.",
+   "start": 1175.181,
+   "end": 1181.286,
+   "f0": 35255,
+   "f1": 35439
+  },
+  {
+   "id": "i05",
+   "scene": "ripple",
+   "text": "Real estate agents and mortgage lenders, when a house is sold or refinanced. Moving companies. Storage units. Furniture stores.",
+   "start": 1181.907,
+   "end": 1189.704,
+   "f0": 35457,
+   "f1": 35691
+  },
+  {
+   "id": "i06",
+   "scene": "ripple",
+   "text": "And on the internet, online divorce services that prepare the paperwork for a flat fee, and co-parenting apps that track schedules and shared expenses.",
+   "start": 1190.324,
+   "end": 1198.998,
+   "f0": 35710,
+   "f1": 35970
+  },
+  {
+   "id": "i06b",
+   "scene": "ripple",
+   "text": "Some online reports put the whole divorce economy at tens of billions of dollars a year. Those totals are hard to verify, so in this film, we'll stick to the numbers that can actually be measured.",
+   "start": 1199.818,
+   "end": 1211.116,
+   "f0": 35995,
+   "f1": 36333
+  },
+  {
+   "id": "i07",
+   "scene": "ripple",
+   "text": "Not every divorce needs all of these. Many need very few. But together, they turn every divorce into a small economic event.",
+   "start": 1211.836,
+   "end": 1220.15,
+   "f0": 36355,
+   "f1": 36604
+  },
+  {
+   "id": "i08",
+   "scene": "forensic",
+   "text": "And in some divorces, there's an even more specialized profession. The forensic accountant.",
+   "start": 1220.97,
+   "end": 1226.722,
+   "f0": 36629,
+   "f1": 36802
+  },
+  {
+   "id": "i09",
+   "scene": "forensic",
+   "text": "Their job is to follow the money, and to find money that someone doesn't want found.",
+   "start": 1227.392,
+   "end": 1232.274,
+   "f0": 36822,
+   "f1": 36968
+  },
+  {
+   "id": "i10",
+   "scene": "forensic",
+   "text": "They compare a person's lifestyle with their reported income. They trace transfers between accounts. They look for business expenses that are really personal ones, payments to friends, or income that was delayed until after the divorce.",
+   "start": 1232.944,
+   "end": 1245.855,
+   "f0": 36988,
+   "f1": 37376
+  },
+  {
+   "id": "i11",
+   "scene": "forensic",
+   "text": "Hiding assets in a divorce is illegal. And when it's discovered, courts can punish it.",
+   "start": 1246.525,
+   "end": 1251.654,
+   "f0": 37396,
+   "f1": 37550
+  },
+  {
+   "id": "i12",
+   "scene": "forensic",
+   "text": "But forensic accountants are expensive. So their work usually makes sense only when there's a lot of money, or a lot of suspicion.",
+   "start": 1252.324,
+   "end": 1260.333,
+   "f0": 37570,
+   "f1": 37810
+  },
+  {
+   "id": "i13",
+   "scene": "flow",
+   "text": "For the Reyes family, let's follow their forty thousand dollars.",
+   "start": 1261.154,
+   "end": 1264.744,
+   "f0": 37835,
+   "f1": 37942
+  },
+  {
+   "id": "i14",
+   "scene": "flow",
+   "text": "About thirty thousand goes to their two lawyers. A few thousand goes to the appraiser, the retirement order, and a tax adviser. Some goes to a counselor for the kids. And the rest to the movers, and a second set of furniture.",
+   "start": 1265.414,
+   "end": 1278.313,
+   "f0": 37962,
+   "f1": 38349
+  },
+  {
+   "id": "i15",
+   "scene": "flow",
+   "text": "Forty thousand dollars. Spread across a dozen businesses. And none of it buys anything the family didn't already have.",
+   "start": 1278.983,
+   "end": 1286.701,
+   "f0": 38369,
+   "f1": 38601
+  },
+  {
+   "id": "j01",
+   "scene": "prenup",
+   "text": "Now, before some wealthy people say I do, they negotiate what happens if they don't.",
+   "start": 1291.321,
+   "end": 1296.735,
+   "f0": 38740,
+   "f1": 38902
+  },
+  {
+   "id": "j02",
+   "scene": "prenup",
+   "text": "It's called a prenuptial agreement. A contract signed before the wedding that says how money and property will be divided if the marriage ends.",
+   "start": 1297.405,
+   "end": 1305.352,
+   "f0": 38922,
+   "f1": 39161
+  },
+  {
+   "id": "j03",
+   "scene": "prenup",
+   "text": "For a long time, prenups were seen as unromantic, and mostly for the rich and famous.",
+   "start": 1306.022,
+   "end": 1311.348,
+   "f0": 39181,
+   "f1": 39340
+  },
+  {
+   "id": "j04",
+   "scene": "prenup",
+   "text": "But in a 2022 Harris Poll, about fifteen percent of married or engaged Americans said they'd signed one. In a similar survey in 2010, it was about three percent.",
+   "start": 1312.018,
+   "end": 1322.13,
+   "f0": 39361,
+   "f1": 39664
+  },
+  {
+   "id": "j05",
+   "scene": "prenup",
+   "text": "And younger couples are much more likely to sign one than their parents.",
+   "start": 1322.8,
+   "end": 1326.44,
+   "f0": 39684,
+   "f1": 39793
+  },
+  {
+   "id": "j06",
+   "scene": "shields",
+   "text": "Wealthy families use other tools too.",
+   "start": 1327.26,
+   "end": 1329.495,
+   "f0": 39818,
+   "f1": 39885
+  },
+  {
+   "id": "j07",
+   "scene": "shields",
+   "text": "Trusts that hold family money, so it was never owned by the married couple in the first place.",
+   "start": 1330.165,
+   "end": 1335.128,
+   "f0": 39905,
+   "f1": 40054
+  },
+  {
+   "id": "j08",
+   "scene": "shields",
+   "text": "Careful records that keep an inheritance completely separate from joint money.",
+   "start": 1335.798,
+   "end": 1340.004,
+   "f0": 40074,
+   "f1": 40200
+  },
+  {
+   "id": "j09",
+   "scene": "shields",
+   "text": "And business agreements that say what happens to a company's shares if an owner divorces.",
+   "start": 1340.674,
+   "end": 1345.725,
+   "f0": 40220,
+   "f1": 40372
+  },
+  {
+   "id": "j10",
+   "scene": "business",
+   "text": "Because when a business owner divorces, the business itself can become the biggest asset on the table.",
+   "start": 1346.545,
+   "end": 1352.043,
+   "f0": 40396,
+   "f1": 40561
+  },
+  {
+   "id": "j11",
+   "scene": "business",
+   "text": "Experts then argue about what it's worth. One side's valuation might be twice the other side's. And each expert's report can cost thousands of dollars.",
+   "start": 1352.713,
+   "end": 1361.774,
+   "f0": 40581,
+   "f1": 40853
+  },
+  {
+   "id": "j12",
+   "scene": "fair2",
+   "text": "Is that unfair? Not necessarily. A prenup can protect a family business, children from an earlier marriage, or a spouse who's taking on the other's debts.",
+   "start": 1362.594,
+   "end": 1372.183,
+   "f0": 40878,
+   "f1": 41166
+  },
+  {
+   "id": "j13",
+   "scene": "fair2",
+   "text": "And it forces couples to do something most never do. Talk honestly about money before they get married.",
+   "start": 1372.853,
+   "end": 1379.207,
+   "f0": 41186,
+   "f1": 41376
+  },
+  {
+   "id": "j14",
+   "scene": "fair2",
+   "text": "But it also shows something important. The people with the most money often plan for divorce before they even need it. Everyone else meets those costs for the first time in the middle of a crisis.",
+   "start": 1379.877,
+   "end": 1391.15,
+   "f0": 41396,
+   "f1": 41735
+  },
+  {
+   "id": "l01",
+   "scene": "split",
+   "text": "So here's the part of divorce that's easy to underestimate.",
+   "start": 1395.77,
+   "end": 1399.169,
+   "f0": 41873,
+   "f1": 41975
+  },
+  {
+   "id": "l02",
+   "scene": "split",
+   "text": "The legal bills end. But the cost of living apart never does.",
+   "start": 1399.839,
+   "end": 1404.483,
+   "f0": 41995,
+   "f1": 42134
+  },
+  {
+   "id": "l03",
+   "scene": "budget",
+   "text": "Before the divorce, the Reyes family spent about five thousand five hundred dollars a month on their home, utilities, groceries, cars, and childcare.",
+   "start": 1405.303,
+   "end": 1413.959,
+   "f0": 42159,
+   "f1": 42419
+  },
+  {
+   "id": "l04",
+   "scene": "budget",
+   "text": "After the divorce, Claire's household costs about five thousand three hundred a month. Her mortgage went up when she refinanced, but some of her other bills went down.",
+   "start": 1414.629,
+   "end": 1423.513,
+   "f0": 42439,
+   "f1": 42705
+  },
+  {
+   "id": "l05",
+   "scene": "budget",
+   "text": "Daniel's apartment, with a bedroom for the kids, plus his own bills, costs another three thousand.",
+   "start": 1424.183,
+   "end": 1429.426,
+   "f0": 42725,
+   "f1": 42883
+  },
+  {
+   "id": "l06",
+   "scene": "budget",
+   "text": "Together, that's more than eight thousand three hundred a month. About fifty percent more. For the same family. With the same income.",
+   "start": 1430.096,
+   "end": 1438.697,
+   "f0": 42903,
+   "f1": 43161
+  },
+  {
+   "id": "l07",
+   "scene": "budget",
+   "text": "This is the opposite of economies of scale. Two kitchens. Two internet bills. Two sets of furniture. Two homes that both need a bedroom for the kids.",
+   "start": 1439.517,
+   "end": 1448.957,
+   "f0": 43186,
+   "f1": 43469
+  },
+  {
+   "id": "l07b",
+   "scene": "budget",
+   "text": "One common international measure of living costs assumes that a second adult in a household adds only about half the cost of the first. Split that household in two, and suddenly both adults pay for a full home again.",
+   "start": 1449.777,
+   "end": 1462.174,
+   "f0": 43493,
+   "f1": 43865
+  },
+  {
+   "id": "l08",
+   "scene": "retire",
+   "text": "And that extra cost has to come from somewhere. For most families, it comes from savings.",
+   "start": 1462.994,
+   "end": 1468.27,
+   "f0": 43890,
+   "f1": 44048
+  },
+  {
+   "id": "l09",
+   "scene": "retire",
+   "text": "Before the divorce, Daniel and Claire were putting about fifteen hundred dollars a month into retirement. After it, they can each afford about two hundred and fifty.",
+   "start": 1468.94,
+   "end": 1478.553,
+   "f0": 44068,
+   "f1": 44357
+  },
+  {
+   "id": "l10",
+   "scene": "retire",
+   "text": "Let's run that forward twenty years, at a six percent average return.",
+   "start": 1479.223,
+   "end": 1483.055,
+   "f0": 44377,
+   "f1": 44492
+  },
+  {
+   "id": "l11",
+   "scene": "retire",
+   "text": "If they'd stayed together, their combined retirement savings could have grown to about one point three million dollars.",
+   "start": 1483.725,
+   "end": 1490.017,
+   "f0": 44512,
+   "f1": 44701
+  },
+  {
+   "id": "l12",
+   "scene": "retire",
+   "text": "Apart, their combined savings reach about eight hundred and twenty-five thousand.",
+   "start": 1490.687,
+   "end": 1495.211,
+   "f0": 44721,
+   "f1": 44856
+  },
+  {
+   "id": "l13",
+   "scene": "retire",
+   "text": "That's a gap of nearly half a million dollars. Not paid to any lawyer. It simply never gets built.",
+   "start": 1495.881,
+   "end": 1502.421,
+   "f0": 44876,
+   "f1": 45073
+  },
+  {
+   "id": "l14",
+   "scene": "gray",
+   "text": "And this matters more and more, because divorce is happening later in life.",
+   "start": 1503.241,
+   "end": 1507.33,
+   "f0": 45097,
+   "f1": 45220
+  },
+  {
+   "id": "l15",
+   "scene": "gray",
+   "text": "According to Pew Research, the divorce rate for Americans over fifty roughly doubled between 1990 and 2015. For those over sixty-five, it roughly tripled.",
+   "start": 1508.0,
+   "end": 1518.446,
+   "f0": 45240,
+   "f1": 45553
+  },
+  {
+   "id": "l16",
+   "scene": "gray",
+   "text": "Older couples have less time to rebuild. And when a retirement fund that was meant for two has to become two separate retirements, it often isn't enough for either.",
+   "start": 1519.116,
+   "end": 1528.267,
+   "f0": 45573,
+   "f1": 45848
+  },
+  {
+   "id": "m01",
+   "scene": "table",
+   "text": "But it doesn't always have to be this expensive.",
+   "start": 1532.887,
+   "end": 1535.739,
+   "f0": 45987,
+   "f1": 46072
+  },
+  {
+   "id": "m02",
+   "scene": "table",
+   "text": "Back to Daniel and Claire. Three months in, their lawyers' bills have already reached twenty thousand dollars. And they still haven't agreed on the house.",
+   "start": 1536.409,
+   "end": 1545.339,
+   "f0": 46092,
+   "f1": 46360
+  },
+  {
+   "id": "m03",
+   "scene": "table",
+   "text": "So they try something different. Mediation.",
+   "start": 1546.009,
+   "end": 1549.122,
+   "f0": 46380,
+   "f1": 46474
+  },
+  {
+   "id": "m04",
+   "scene": "mediator",
+   "text": "A mediator is a neutral professional. Not a judge, and not anyone's lawyer.",
+   "start": 1549.942,
+   "end": 1554.671,
+   "f0": 46498,
+   "f1": 46640
+  },
+  {
+   "id": "m05",
+   "scene": "mediator",
+   "text": "Both spouses sit at the same table. The mediator helps them understand their options, and find an agreement they can both live with.",
+   "start": 1555.341,
+   "end": 1562.457,
+   "f0": 46660,
+   "f1": 46874
+  },
+  {
+   "id": "m06",
+   "scene": "mediator",
+   "text": "Many people still have a lawyer review the final agreement. But the arguing happens in one room, instead of through two law firms.",
+   "start": 1563.127,
+   "end": 1570.368,
+   "f0": 46894,
+   "f1": 47111
+  },
+  {
+   "id": "m07",
+   "scene": "versus",
+   "text": "And the economics are very different.",
+   "start": 1571.188,
+   "end": 1573.62,
+   "f0": 47136,
+   "f1": 47209
+  },
+  {
+   "id": "m08",
+   "scene": "versus",
+   "text": "Mediation for a whole divorce often costs somewhere between three and eight thousand dollars in total.",
+   "start": 1574.29,
+   "end": 1579.957,
+   "f0": 47229,
+   "f1": 47399
+  },
+  {
+   "id": "m09",
+   "scene": "versus",
+   "text": "A fully litigated divorce, with a trial, can cost fifteen to thirty thousand dollars per person. And high-conflict cases can cost far more than a hundred thousand.",
+   "start": 1580.627,
+   "end": 1591.036,
+   "f0": 47419,
+   "f1": 47731
+  },
+  {
+   "id": "m10",
+   "scene": "versus",
+   "text": "One process shares a bill. The other pays for two sides to fight.",
+   "start": 1591.856,
+   "end": 1596.353,
+   "f0": 47756,
+   "f1": 47891
+  },
+  {
+   "id": "m11",
+   "scene": "notfor",
+   "text": "But mediation isn't for everyone.",
+   "start": 1597.173,
+   "end": 1599.445,
+   "f0": 47915,
+   "f1": 47983
+  },
+  {
+   "id": "m12",
+   "scene": "notfor",
+   "text": "It works when both people are honest, and both feel safe. It doesn't work well when there's abuse, a large power imbalance, or someone hiding money. In those cases, a strong lawyer, and a court, are exactly what's needed.",
+   "start": 1600.115,
+   "end": 1613.634,
+   "f0": 48003,
+   "f1": 48409
+  },
+  {
+   "id": "m13",
+   "scene": "online",
+   "text": "Technology is changing the market too. Online divorce services prepare paperwork for a flat fee, often a few hundred dollars. Some courts now let simple cases be filed entirely online.",
+   "start": 1614.454,
+   "end": 1625.726,
+   "f0": 48434,
+   "f1": 48772
+  },
+  {
+   "id": "m14",
+   "scene": "online",
+   "text": "For uncontested divorces, that's a huge change. A process that once required an expensive lawyer can now look more like filing your taxes.",
+   "start": 1626.396,
+   "end": 1634.827,
+   "f0": 48792,
+   "f1": 49045
+  },
+  {
+   "id": "m15",
+   "scene": "online",
+   "text": "Daniel and Claire settle in two mediation sessions. Claire keeps the house. Daniel gets the cash, the retirement money, and every other weekend with a kid who still wants to be a dinosaur.",
+   "start": 1635.497,
+   "end": 1646.226,
+   "f0": 49065,
+   "f1": 49387
+  },
+  {
+   "id": "o01",
+   "scene": "after",
+   "text": "It's a Saturday morning, a year later. Daniel drops the kids off at the house. Claire waves from the porch.",
+   "start": 1650.846,
+   "end": 1657.481,
+   "f0": 49525,
+   "f1": 49724
+  },
+  {
+   "id": "o02",
+   "scene": "after",
+   "text": "It's not a happy ending. But it's a calm one. And calm, it turns out, is something you can't buy from any professional.",
+   "start": 1658.151,
+   "end": 1666.397,
+   "f0": 49745,
+   "f1": 49992
+  },
+  {
+   "id": "o03",
+   "scene": "receipt",
+   "text": "In the end, their divorce cost about forty thousand dollars in fees and setup costs.",
+   "start": 1667.217,
+   "end": 1672.218,
+   "f0": 50017,
+   "f1": 50167
+  },
+  {
+   "id": "o04",
+   "scene": "receipt",
+   "text": "But that's not the real price. The real price is the fifty percent higher cost of two homes, every single month, and a retirement that grows much more slowly than the one they planned together.",
+   "start": 1672.888,
+   "end": 1684.374,
+   "f0": 50187,
+   "f1": 50531
+  },
+  {
+   "id": "o05",
+   "scene": "receipt",
+   "text": "The fees went to an industry. The rest just quietly disappeared.",
+   "start": 1685.044,
+   "end": 1689.374,
+   "f0": 50551,
+   "f1": 50681
+  },
+  {
+   "id": "o06",
+   "scene": "balance",
+   "text": "So, has divorce become a billion-dollar business?",
+   "start": 1690.194,
+   "end": 1693.494,
+   "f0": 50706,
+   "f1": 50805
+  },
+  {
+   "id": "o07",
+   "scene": "balance",
+   "text": "Yes. Lawyers alone earn billions of dollars a year from family law. And around them, a whole network of appraisers, accountants, therapists, and movers earns more.",
+   "start": 1694.164,
+   "end": 1705.211,
+   "f0": 50825,
+   "f1": 51156
+  },
+  {
+   "id": "o08",
+   "scene": "balance",
+   "text": "Most of these professionals do real, necessary work. They help people through one of the hardest moments of their lives.",
+   "start": 1705.881,
+   "end": 1712.356,
+   "f0": 51176,
+   "f1": 51371
+  },
+  {
+   "id": "o09",
+   "scene": "balance",
+   "text": "But the costs grow fastest when there's conflict, and when people don't know their options.",
+   "start": 1713.026,
+   "end": 1718.015,
+   "f0": 51391,
+   "f1": 51540
+  },
+  {
+   "id": "o10",
+   "scene": "tips",
+   "text": "So if you're ever in this situation, here's what can help. Get organized. Know every account and every debt. Consider mediation if it's safe. Pick your battles by value, not by principle. And think about the cost of two households, not just the cost of the lawyer.",
+   "start": 1718.835,
+   "end": 1735.476,
+   "f0": 51565,
+   "f1": 52064
+  },
+  {
+   "id": "o11",
+   "scene": "tips",
+   "text": "And if you're about to get married, maybe the most romantic thing you can do is talk honestly about money.",
+   "start": 1736.196,
+   "end": 1742.032,
+   "f0": 52086,
+   "f1": 52261
+  },
+  {
+   "id": "o12",
+   "scene": "end",
+   "text": "Marriage is built on the idea of sharing a future.",
+   "start": 1743.052,
+   "end": 1746.054,
+   "f0": 52292,
+   "f1": 52382
+  },
+  {
+   "id": "o13",
+   "scene": "end",
+   "text": "Divorce is the process of dividing that future.",
+   "start": 1747.074,
+   "end": 1749.99,
+   "f0": 52412,
+   "f1": 52500
+  },
+  {
+   "id": "o14",
+   "scene": "end",
+   "text": "And sometimes, the most expensive part of falling out of love isn't what you lose emotionally. It's what you spent years building together.",
+   "start": 1751.01,
+   "end": 1758.916,
+   "f0": 52530,
+   "f1": 52767
+  },
+  {
+   "id": "o15",
+   "scene": "outro",
+   "text": "If this changed the way you think about the cost of love, subscribe to Finn Explains. There are so many money stories hiding in plain sight.",
+   "start": 1760.536,
+   "end": 1768.161,
+   "f0": 52816,
+   "f1": 53045
+  }
+ ]
+}
