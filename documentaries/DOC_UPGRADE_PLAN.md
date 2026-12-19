@@ -57,6 +57,7 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
 
 ## Production log (update after each doc)
 - New techniques built · engine improvements · problems found/fixed · render speed notes · future doc ideas.
+- **doc05 funeral industry (30:08, 2026-12-19):** first doc under this plan. New: funeral kit `src/doc/fun.tsx` (Casket with exploded view, Tag, Headstone, PlotMap filling over decades, Receipt that types itself, FuneralHome with corp badge, Hearse, Urn, Folder…), cinema helpers `src/doc/cine.tsx` (Depth parallax layers + camera keys, ZoomInto/ZoomFrom context transitions, IconGrid, Hush silence card, PulseRing, LightPool), one recurring illustrative family (Hale) across all 13 chapters, scale comparison for every big number, `hole()` silences before 7 reveals in `tools/make_doc05_audio.py`. Problems fixed in stills QA: text under the chapter chip (keep tops ≥ 140), lower-thirds unreadable on light skies (now a dark pill), cut-off characters at camera end keys, one wrong strike-through. Render ≈ 1 fps → 30 min of video ≈ 15 h in 1-minute chunks. Ideas next: reuse fun.tsx Receipt for any "bill" doc; payments doc from upgrade-sample.
 
 ## Ready to reuse
 - `documentaries/upgrade-sample/`: script, Hope narration (71 s, already paid) and word timings for

@@ -474,6 +474,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - 11 chapters: selling protection → invention (river boats, Hammurabi, Genoa 1347, Great Fire 1666, Lloyd's, Halley, Franklin) → fear (loss aversion, availability, flight-insurance experiment, flood take-up fading, warranties, Bernoulli) → risk (law of large numbers, actuaries, telematics, cat models) → premiums (combined ratio 96.6%, fraud $308.6B, ads mascot = original turtle) → float (Berkshire $171B, $8.98T assets) → claim denials (KFF ≈ 1 in 5, < 1% appealed, 44% won) → disasters (Andrew, Katrina, $141B/$107B, LA fires, State Farm CA) → reinsurance/cat bonds → cycles + AIG → world without insurance (protection gap $400B+).
 - Thumbnails: dark storm red umbrella "FEAR SELLS.", marker-on-paper policy "Flood NOT covered*", neon brain → coin pyramid.
 
+### doc05 – "How the Funeral Industry Makes Money From Death" (30:08, finance/hidden-industry documentary, Hope narrator, FINN EXPLAINS wordmark)
+- Owner's brief + hook used nearly verbatim; exact ending line "Throughout your life, you pay to live. And when your life finally ends, someone may still have one last bill to pay." Respectful + balanced (funeral directors do real work; problems = pricing pressure, missing information).
+- Illustrative recurring family **the Hales**: Walter (1947–2025, bus driver, wanted "next to my wife, by the river"), his late wife Elena (1953–2016), daughter Maria (nurse), grandson Leo (reads a poem, tomato basket). Walter's bill $16,180 (services $5,700, casket $2,600, plot/opening/vault/headstone $7,400, flowers/obituary $480); his $50/mo savings folder covered ≈ 41%. Fictional director at Hendricks & Sons (est. 1966, later bought by a chain).
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc05-funeral (s0–s5, common, Full.tsx, Thumbs.tsx); new kits src/doc/fun.tsx + src/doc/cine.tsx. Audio/script/sources in documentaries/doc05-funeral-industry; score tools/make_doc05_audio.py (piano motif + bowed strings, bell toll, silences before reveals), music −22 dB.
+- Thumbnails: dark "DEATH PAYS." casket of money (recommended), foggy cemetery "DYING ISN'T FREE." $ gravestone, yellow poster "THE FINAL BILL." casket + $16,180 tag.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
