@@ -1,0 +1,66 @@
+# Documentary upgrade plan (owner brief 2026-12-19) – apply to EVERY next documentary
+
+Keep the current flat 2D code-drawn documentary style (our identity). Don't redesign it; upgrade everything within it.
+Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. Music −22 dB for long docs, −19 dB for Shorts until the owner picks.
+
+## What the system already does well
+- Reusable doc kits (`src/doc/`: kit, lib, Person, FinnSuit, Globe, sea, ice, ins) + one kit per topic.
+- Narration-driven timing (split_chunk.py / align.py → every visual is cued to the exact word).
+- Tonal-only scores in Python (no hiss), auto-ducking, −16 LUFS master, resumable long renders.
+- Fact checking + on-screen sources, "illustrative" labels.
+
+## Limitations found in the code
+- Camera (`Cam`) is one flat CSS zoom/pan: no parallax layers, no depth of field, no tracking.
+- Many scenes are DarkBg + text card (`Statement`, `BigStat`, `Big`) → feels like slides in places.
+- Transitions are mostly fades/dips; few context transitions.
+- `Person` has 8 poses, no walk cycle, limited head turns/eye moves; crowds rare.
+- Big numbers often shown as text only (no physical scale comparison).
+- Music = one bed per chapter; few silences before reveals.
+- QA = still frames/contact sheets only; no automatic check of the moving video and audio.
+
+## New engine pieces to build (reusable, added to `src/doc/` – old videos keep working)
+1. `cine.tsx` – layered **Depth** scene (foreground/mid/background parallax, per-layer blur = depth of field, focus pulls),
+   keyframed **tracking camera**, light rays, fog/haze, reflections, code-made paper/grain textures, mood **grades**
+   (warm/cold/storm/night), sunrise→night time-of-day ramps.
+2. **Transitions**: match-cut zoom (coin → bank, chip → city map), follow-the-object across a map, through-window,
+   through water/cloud/darkness, shape-match morph, character walks out of one scene into the next.
+3. **Explainer machines**: exploded view (layers separate in pseudo-3D), cutaway/cross-section, before/after wipe,
+   time-lapse + slow-motion (speed-ramp helper), bird's-eye + isometric grids, flowcharts that build, routes on maps,
+   cause→effect chains, interactive-looking simulations (sliders/dials that move by themselves).
+4. **Scale engine**: every big number gets a physical comparison (stacks of bills vs buildings, stadiums of people,
+   "per second" counters with a real rate), seamless micro → macro zooms.
+5. **Characters**: walk/run cycles, head turns, eye darts, more hand gestures, reactions, cloth secondary motion,
+   procedural crowds with varied looks; never the same gesture twice in a row.
+6. **Category kits**: finance (bank networks, money flows, markets, factories, historical coins), ocean (depth/pressure gauges),
+   ancient history (settlements, migration maps), space (orbits, scale), science (anatomy, micro views).
+7. **Score**: chapter themes that evolve, warm piano for emotion, low bass under reveals, 0.5–1 s silence before big reveals,
+   musical bridges between chapters, SFX synced to on-screen events (still tonal, no noise/whoosh).
+8. **QA tool** (`tools/qa_video.py`): black/frozen-frame detection, loudness + true-peak + clipping, motion strips of
+   moving segments, readability at phone size, chapter timestamps vs final render, extra review of the first 60 s.
+
+## Story and script rules
+- First 5–10 s: unexpected situation / surprising verified fact / mystery + "you" (hook checklist in CLAUDE.md).
+- Immersive "you / imagine / we", one big question for the whole film, a new open loop every 30–60 s that pays off later.
+- Real history, human stories, comparisons; no filler or repeated explanations; chapters connected to one story; emotional ending that calls back to the opening.
+- Hope delivery: scene tags ([curious]/[serious]/[warm]), pauses before reveals, consistent pronunciation (spoken.json), smooth joins between chunks.
+- Research: primary sources first, cross-check, year + place on every statistic, mark facts vs estimates vs theories vs hypotheticals; never invent anything.
+
+## Pacing and composition
+- Meaningful visual change every 4–8 s; longer shots for emotional/suspense moments.
+- Alternate wide / medium / close / extreme close; one focal point per frame; reveals land on the key word.
+- No slideshow feel: text cards only as accents over a living scene.
+
+## Upload package (every documentary)
+- 3 distinct thumbnails (one focal point, 2–5 words, mobile-readable, don't repeat the title).
+- 5 titles + recommended title/thumbnail pair, SEO description, chapters from the final render, tags, pinned comment,
+  5 Short ideas with hooks + CTA to the full documentary.
+
+## Production log (update after each doc)
+- New techniques built · engine improvements · problems found/fixed · render speed notes · future doc ideas.
+
+## Ready to reuse
+- `documentaries/upgrade-sample/`: script, Hope narration (71 s, already paid) and word timings for
+  "What happens in the 2 seconds after you tap your card" – can become the cold open of a payments documentary.
+  Facts: Visa FY2025 annual report – 901 million Visa-branded transactions per day (≈ 10,400/s on average);
+  contactless cards have no battery, powered by the reader's 13.56 MHz field; chip makes a one-time cryptogram;
+  merchants are usually paid 1–3 business days later (Stripe, Shopify settlement guides).
