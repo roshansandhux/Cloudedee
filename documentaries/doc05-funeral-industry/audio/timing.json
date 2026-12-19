@@ -1,0 +1,2156 @@
+{
+ "total": 1808.053,
+ "frames": 54242,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Business That Never Runs Out of Customers",
+   "f0": 1540,
+   "f1": 1642
+  },
+  {
+   "n": 2,
+   "title": "What Financially Happens When You Die",
+   "f0": 4471,
+   "f1": 4573
+  },
+  {
+   "n": 3,
+   "title": "How Death Became a Commercial Industry",
+   "f0": 7803,
+   "f1": 7905
+  },
+  {
+   "n": 4,
+   "title": "The Anatomy of a Funeral Bill",
+   "f0": 12694,
+   "f1": 12796
+  },
+  {
+   "n": 5,
+   "title": "Why Caskets Can Cost Thousands",
+   "f0": 18375,
+   "f1": 18477
+  },
+  {
+   "n": 6,
+   "title": "The Economics of Cemeteries",
+   "f0": 22765,
+   "f1": 22867
+  },
+  {
+   "n": 7,
+   "title": "Burial vs. Cremation",
+   "f0": 27253,
+   "f1": 27355
+  },
+  {
+   "n": 8,
+   "title": "The Psychology of Grief and Spending",
+   "f0": 31122,
+   "f1": 31224
+  },
+  {
+   "n": 9,
+   "title": "The Corporations Behind Funeral Homes",
+   "f0": 35464,
+   "f1": 35566
+  },
+  {
+   "n": 10,
+   "title": "Life Insurance and Prepaid Funerals",
+   "f0": 39047,
+   "f1": 39149
+  },
+  {
+   "n": 11,
+   "title": "How Different Cultures Pay for Death",
+   "f0": 43685,
+   "f1": 43787
+  },
+  {
+   "n": 12,
+   "title": "The Future of the Death Industry",
+   "f0": 46920,
+   "f1": 47022
+  },
+  {
+   "n": 13,
+   "title": "The Final Price of Being Human",
+   "f0": 50279,
+   "f1": 50381
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cold1",
+   "text": "Imagine a business that will never run out of customers.",
+   "start": 1.2,
+   "end": 4.487,
+   "f0": 36,
+   "f1": 135
+  },
+  {
+   "id": "k02",
+   "scene": "cold1",
+   "text": "It doesn't matter if the economy crashes, unemployment rises, or the stock market collapses.",
+   "start": 5.407,
+   "end": 10.965,
+   "f0": 162,
+   "f1": 329
+  },
+  {
+   "id": "k03",
+   "scene": "cold2",
+   "text": "Eventually, everyone becomes a potential customer.",
+   "start": 11.635,
+   "end": 14.788,
+   "f0": 349,
+   "f1": 444
+  },
+  {
+   "id": "k04",
+   "scene": "cold3",
+   "text": "Now imagine that your customers are making some of their most expensive decisions, during one of the most emotionally difficult moments of their lives.",
+   "start": 15.908,
+   "end": 23.865,
+   "f0": 477,
+   "f1": 716
+  },
+  {
+   "id": "k05",
+   "scene": "cold4",
+   "text": "A wooden box can cost thousands of dollars.",
+   "start": 24.685,
+   "end": 27.44,
+   "f0": 741,
+   "f1": 823
+  },
+  {
+   "id": "k06",
+   "scene": "cold4",
+   "text": "A small piece of land can cost even more.",
+   "start": 28.06,
+   "end": 30.59,
+   "f0": 842,
+   "f1": 918
+  },
+  {
+   "id": "k07",
+   "scene": "cold4",
+   "text": "And a ceremony that lasts only a few hours can leave a family with years of debt.",
+   "start": 31.21,
+   "end": 36.359,
+   "f0": 936,
+   "f1": 1091
+  },
+  {
+   "id": "k08",
+   "scene": "cold5",
+   "text": "This is the economics of death.",
+   "start": 37.379,
+   "end": 39.822,
+   "f0": 1121,
+   "f1": 1195
+  },
+  {
+   "id": "k09",
+   "scene": "cold5",
+   "text": "But where does all that money actually go?",
+   "start": 40.842,
+   "end": 43.029,
+   "f0": 1225,
+   "f1": 1291
+  },
+  {
+   "id": "k10",
+   "scene": "cold5",
+   "text": "Who profits when someone dies?",
+   "start": 43.649,
+   "end": 45.626,
+   "f0": 1309,
+   "f1": 1369
+  },
+  {
+   "id": "k11",
+   "scene": "cold5",
+   "text": "And why has saying goodbye become such an expensive business?",
+   "start": 46.246,
+   "end": 49.92,
+   "f0": 1387,
+   "f1": 1498
+  },
+  {
+   "id": "a01",
+   "scene": "count",
+   "text": "In 2024, about three million seventy thousand people died in the United States.",
+   "start": 54.74,
+   "end": 60.504,
+   "f0": 1642,
+   "f1": 1815
+  },
+  {
+   "id": "a02",
+   "scene": "count",
+   "text": "That's roughly eight thousand four hundred people every single day. One about every ten seconds.",
+   "start": 61.174,
+   "end": 67.787,
+   "f0": 1835,
+   "f1": 2034
+  },
+  {
+   "id": "a03",
+   "scene": "count",
+   "text": "And almost every one of them needed the same things. Someone to carry them. Someone to care for their body. A place to rest. And a family to pay the bill.",
+   "start": 68.607,
+   "end": 78.68,
+   "f0": 2058,
+   "f1": 2360
+  },
+  {
+   "id": "a04",
+   "scene": "homes",
+   "text": "To meet that demand, America has more than fifteen thousand funeral homes. Most of them are still family or privately owned.",
+   "start": 79.5,
+   "end": 86.755,
+   "f0": 2385,
+   "f1": 2603
+  },
+  {
+   "id": "a05",
+   "scene": "homes",
+   "text": "From the outside, a funeral home looks quiet. Soft lights. Carpets. Flowers. It doesn't look like a business at all.",
+   "start": 87.425,
+   "end": 95.663,
+   "f0": 2623,
+   "f1": 2870
+  },
+  {
+   "id": "a06",
+   "scene": "homes",
+   "text": "But behind that calm front door is one of the most stable industries in the economy.",
+   "start": 96.333,
+   "end": 101.115,
+   "f0": 2890,
+   "f1": 3033
+  },
+  {
+   "id": "a07",
+   "scene": "stable",
+   "text": "When people lose their jobs, they stop buying new cars. They cancel vacations. They delay weddings.",
+   "start": 101.835,
+   "end": 107.861,
+   "f0": 3055,
+   "f1": 3236
+  },
+  {
+   "id": "a08",
+   "scene": "stable",
+   "text": "But nobody can delay a death.",
+   "start": 108.481,
+   "end": 110.608,
+   "f0": 3254,
+   "f1": 3318
+  },
+  {
+   "id": "a09",
+   "scene": "stable",
+   "text": "That is what investors call recession-proof demand. And it's why some of the largest funeral companies are traded on the stock market.",
+   "start": 111.628,
+   "end": 119.264,
+   "f0": 3349,
+   "f1": 3578
+  },
+  {
+   "id": "a10",
+   "scene": "family",
+   "text": "But to understand where the money really goes, we need to follow one family.",
+   "start": 119.984,
+   "end": 124.41,
+   "f0": 3600,
+   "f1": 3732
+  },
+  {
+   "id": "a11",
+   "scene": "family",
+   "text": "This is Walter Hale. He's seventy-eight. He drove a city bus for thirty-one years, he grows tomatoes he never finishes eating, and he still calls his daughter every Sunday.",
+   "start": 125.08,
+   "end": 135.473,
+   "f0": 3752,
+   "f1": 4064
+  },
+  {
+   "id": "a12",
+   "scene": "family",
+   "text": "This is his daughter, Maria. She's a nurse. And her son, Leo, is sixteen.",
+   "start": 136.193,
+   "end": 140.987,
+   "f0": 4086,
+   "f1": 4230
+  },
+  {
+   "id": "a13",
+   "scene": "family",
+   "text": "They're not real people. But what's about to happen to them happens to millions of real families every year.",
+   "start": 141.656,
+   "end": 147.829,
+   "f0": 4250,
+   "f1": 4435
+  },
+  {
+   "id": "b01",
+   "scene": "call",
+   "text": "It's a Tuesday night in February. The phone rings.",
+   "start": 152.449,
+   "end": 155.771,
+   "f0": 4573,
+   "f1": 4673
+  },
+  {
+   "id": "b02",
+   "scene": "call",
+   "text": "Walter has died in his sleep.",
+   "start": 156.891,
+   "end": 158.754,
+   "f0": 4707,
+   "f1": 4763
+  },
+  {
+   "id": "b03",
+   "scene": "call",
+   "text": "In the first hours after a death, a family is not thinking about money. They're thinking about the person they just lost.",
+   "start": 160.174,
+   "end": 166.972,
+   "f0": 4805,
+   "f1": 5009
+  },
+  {
+   "id": "b04",
+   "scene": "call",
+   "text": "But the clock has already started. And within a day or two, Maria will be asked to make dozens of decisions. Most of them come with a price.",
+   "start": 167.692,
+   "end": 176.21,
+   "f0": 5031,
+   "f1": 5286
+  },
+  {
+   "id": "b05",
+   "scene": "first",
+   "text": "The first call usually goes to a funeral home. Someone has to come and collect the body, at any hour, in any weather.",
+   "start": 177.03,
+   "end": 183.989,
+   "f0": 5311,
+   "f1": 5520
+  },
+  {
+   "id": "b06",
+   "scene": "first",
+   "text": "That's called the transfer of remains. On a typical American price list, it costs a few hundred dollars.",
+   "start": 184.659,
+   "end": 190.589,
+   "f0": 5540,
+   "f1": 5718
+  },
+  {
+   "id": "b07",
+   "scene": "first",
+   "text": "Then there's a death certificate, which the family needs to close bank accounts, claim insurance, and settle the estate. Many families order several copies, and each one has a fee.",
+   "start": 191.259,
+   "end": 201.398,
+   "f0": 5738,
+   "f1": 6042
+  },
+  {
+   "id": "b08",
+   "scene": "estate",
+   "text": "At the same time, Walter's financial life doesn't simply stop. His bank accounts are frozen until someone has legal authority to manage them.",
+   "start": 202.118,
+   "end": 210.404,
+   "f0": 6064,
+   "f1": 6312
+  },
+  {
+   "id": "b09",
+   "scene": "estate",
+   "text": "His bills keep arriving. His rent, his phone, his electricity. Some debts may be paid from what he left behind.",
+   "start": 211.074,
+   "end": 218.629,
+   "f0": 6332,
+   "f1": 6559
+  },
+  {
+   "id": "b10",
+   "scene": "estate",
+   "text": "And here is something many families get wrong. In general, adult children don't inherit their parents' debts. Debts are paid from the estate, if there's money in it. But many grieving relatives pay anyway, simply because they don't know.",
+   "start": 219.299,
+   "end": 233.059,
+   "f0": 6579,
+   "f1": 6992
+  },
+  {
+   "id": "b11",
+   "scene": "clock",
+   "text": "So in the same week Maria is grieving her father, she becomes a project manager, a negotiator, and a customer.",
+   "start": 233.879,
+   "end": 240.686,
+   "f0": 7016,
+   "f1": 7221
+  },
+  {
+   "id": "b12",
+   "scene": "clock",
+   "text": "She has never bought a funeral before. She's never compared prices. She doesn't know what's normal.",
+   "start": 241.406,
+   "end": 247.05,
+   "f0": 7242,
+   "f1": 7412
+  },
+  {
+   "id": "b13",
+   "scene": "clock",
+   "text": "And she's about to make one of the biggest purchases of her year, in a matter of hours.",
+   "start": 247.72,
+   "end": 252.517,
+   "f0": 7432,
+   "f1": 7575
+  },
+  {
+   "id": "b14",
+   "scene": "clock",
+   "text": "To understand how that purchase became so expensive, we have to go back. Way back.",
+   "start": 253.237,
+   "end": 258.871,
+   "f0": 7597,
+   "f1": 7766
+  },
+  {
+   "id": "c01",
+   "scene": "ancient",
+   "text": "For most of human history, death wasn't a business. It was a family duty.",
+   "start": 263.491,
+   "end": 268.869,
+   "f0": 7905,
+   "f1": 8066
+  },
+  {
+   "id": "c02",
+   "scene": "ancient",
+   "text": "Families washed the body themselves, at home. Neighbors built the coffin. The community dug the grave.",
+   "start": 269.539,
+   "end": 276.258,
+   "f0": 8086,
+   "f1": 8288
+  },
+  {
+   "id": "c03",
+   "scene": "egypt",
+   "text": "There were exceptions. In ancient Egypt, preparing the dead was a profession.",
+   "start": 276.928,
+   "end": 281.676,
+   "f0": 8308,
+   "f1": 8450
+  },
+  {
+   "id": "c04",
+   "scene": "egypt",
+   "text": "According to the Greek historian Herodotus, Egyptian embalmers even showed families different models, and offered three levels of service, from the most expensive to the cheapest.",
+   "start": 282.346,
+   "end": 292.64,
+   "f0": 8470,
+   "f1": 8779
+  },
+  {
+   "id": "c05",
+   "scene": "egypt",
+   "text": "So the idea of a price list for the dead is at least two and a half thousand years old.",
+   "start": 293.36,
+   "end": 298.537,
+   "f0": 8801,
+   "f1": 8956
+  },
+  {
+   "id": "c06",
+   "scene": "parlor",
+   "text": "But in most of the world, for most people, a funeral stayed simple, local, and cheap.",
+   "start": 299.357,
+   "end": 304.743,
+   "f0": 8981,
+   "f1": 9142
+  },
+  {
+   "id": "c07",
+   "scene": "parlor",
+   "text": "In nineteenth century America, when someone died, the body was often laid out in the front room of the house. That's where the term parlor comes from. Later, funeral parlor.",
+   "start": 305.413,
+   "end": 315.473,
+   "f0": 9162,
+   "f1": 9464
+  },
+  {
+   "id": "c08",
+   "scene": "war",
+   "text": "Then came a war that changed everything.",
+   "start": 316.293,
+   "end": 319.301,
+   "f0": 9489,
+   "f1": 9579
+  },
+  {
+   "id": "c09",
+   "scene": "war",
+   "text": "During the American Civil War, hundreds of thousands of soldiers died far from home. And their families wanted them back.",
+   "start": 320.121,
+   "end": 327.548,
+   "f0": 9604,
+   "f1": 9826
+  },
+  {
+   "id": "c10",
+   "scene": "war",
+   "text": "But a body cannot travel for days in the summer heat.",
+   "start": 328.218,
+   "end": 331.432,
+   "f0": 9847,
+   "f1": 9943
+  },
+  {
+   "id": "c11",
+   "scene": "war",
+   "text": "So a new kind of businessman appeared on the battlefields. Embalmers.",
+   "start": 332.102,
+   "end": 336.759,
+   "f0": 9963,
+   "f1": 10103
+  },
+  {
+   "id": "c12",
+   "scene": "war",
+   "text": "One of them, Thomas Holmes, later claimed he had embalmed around four thousand soldiers, for about one hundred dollars each.",
+   "start": 337.429,
+   "end": 344.758,
+   "f0": 10123,
+   "f1": 10343
+  },
+  {
+   "id": "c13",
+   "scene": "train",
+   "text": "In 1865, after President Abraham Lincoln was assassinated, his embalmed body traveled by train for nearly two weeks, from Washington to Springfield, Illinois.",
+   "start": 345.578,
+   "end": 355.75,
+   "f0": 10367,
+   "f1": 10673
+  },
+  {
+   "id": "c14",
+   "scene": "train",
+   "text": "Crowds lined the tracks. Hundreds of thousands of people filed past his open coffin. And for many Americans, it was the first time they saw what embalming could do.",
+   "start": 356.42,
+   "end": 367.036,
+   "f0": 10693,
+   "f1": 11011
+  },
+  {
+   "id": "c15",
+   "scene": "train",
+   "text": "Death was no longer something you handled at home. It was a service you bought.",
+   "start": 367.706,
+   "end": 372.153,
+   "f0": 11031,
+   "f1": 11165
+  },
+  {
+   "id": "c16",
+   "scene": "industry",
+   "text": "Over the following decades, the funeral director became a profession, with licenses, trade magazines, and showrooms full of caskets.",
+   "start": 372.973,
+   "end": 381.087,
+   "f0": 11189,
+   "f1": 11433
+  },
+  {
+   "id": "c17",
+   "scene": "industry",
+   "text": "By the twentieth century, the American funeral had a standard menu. Embalming. A viewing. A polished casket. A hearse. A cemetery plot.",
+   "start": 381.757,
+   "end": 391.399,
+   "f0": 11453,
+   "f1": 11742
+  },
+  {
+   "id": "c18",
+   "scene": "mitford",
+   "text": "And in 1963, a writer named Jessica Mitford published a book called The American Way of Death.",
+   "start": 392.119,
+   "end": 398.355,
+   "f0": 11764,
+   "f1": 11951
+  },
+  {
+   "id": "c19",
+   "scene": "mitford",
+   "text": "It accused the industry of using grief to sell expensive products families didn't need. It became a bestseller.",
+   "start": 399.025,
+   "end": 405.614,
+   "f0": 11971,
+   "f1": 12168
+  },
+  {
+   "id": "c20",
+   "scene": "mitford",
+   "text": "The government started investigating. And in 1984, the Federal Trade Commission's Funeral Rule came into effect, giving families new rights that many still don't know they have.",
+   "start": 406.284,
+   "end": 416.574,
+   "f0": 12189,
+   "f1": 12497
+  },
+  {
+   "id": "c21",
+   "scene": "mitford",
+   "text": "We'll come back to those rights. Because they could save Maria thousands of dollars.",
+   "start": 417.394,
+   "end": 421.923,
+   "f0": 12522,
+   "f1": 12658
+  },
+  {
+   "id": "d01",
+   "scene": "arrange",
+   "text": "Two days after Walter's death, Maria sits in a quiet arrangement room at the funeral home.",
+   "start": 426.543,
+   "end": 431.834,
+   "f0": 12796,
+   "f1": 12955
+  },
+  {
+   "id": "d02",
+   "scene": "arrange",
+   "text": "There's a box of tissues on the table. A bowl of mints. And a price list.",
+   "start": 432.504,
+   "end": 437.364,
+   "f0": 12975,
+   "f1": 13121
+  },
+  {
+   "id": "d03",
+   "scene": "receipt",
+   "text": "So let's read that bill, line by line. These are national median prices from the National Funeral Directors Association's 2023 survey.",
+   "start": 438.184,
+   "end": 446.879,
+   "f0": 13146,
+   "f1": 13406
+  },
+  {
+   "id": "d04",
+   "scene": "receipt",
+   "text": "First, the basic services fee. Around two and a half thousand dollars. Maria can't decline this one. It covers the funeral home's staff, planning, permits, paperwork, and overhead.",
+   "start": 447.599,
+   "end": 459.17,
+   "f0": 13428,
+   "f1": 13775
+  },
+  {
+   "id": "d05",
+   "scene": "receipt",
+   "text": "Transfer of the body to the funeral home. Three hundred and ninety-five dollars.",
+   "start": 459.84,
+   "end": 464.38,
+   "f0": 13795,
+   "f1": 13931
+  },
+  {
+   "id": "d06",
+   "scene": "receipt",
+   "text": "Embalming. Eight hundred and forty-five dollars.",
+   "start": 464.95,
+   "end": 468.032,
+   "f0": 13949,
+   "f1": 14041
+  },
+  {
+   "id": "d07",
+   "scene": "receipt",
+   "text": "Other preparation, like cosmetics and dressing. About three hundred.",
+   "start": 468.602,
+   "end": 472.527,
+   "f0": 14058,
+   "f1": 14176
+  },
+  {
+   "id": "d08",
+   "scene": "receipt",
+   "text": "Using the facilities and staff for a viewing. Four hundred and seventy-five dollars. For the funeral ceremony itself, five hundred and fifty.",
+   "start": 473.097,
+   "end": 481.511,
+   "f0": 14193,
+   "f1": 14445
+  },
+  {
+   "id": "d09",
+   "scene": "receipt",
+   "text": "A hearse. Three hundred and seventy-five dollars. A service car. One seventy-five. Printed memorial cards. About two hundred.",
+   "start": 482.081,
+   "end": 490.901,
+   "f0": 14462,
+   "f1": 14727
+  },
+  {
+   "id": "d10",
+   "scene": "receipt",
+   "text": "And then, the biggest single product on the list. A metal casket. About two and a half thousand dollars.",
+   "start": 491.521,
+   "end": 498.78,
+   "f0": 14746,
+   "f1": 14963
+  },
+  {
+   "id": "d11",
+   "scene": "total",
+   "text": "Add it all up, and the median funeral with a viewing and burial in America cost about eight thousand three hundred dollars.",
+   "start": 499.6,
+   "end": 506.278,
+   "f0": 14988,
+   "f1": 15188
+  },
+  {
+   "id": "d12",
+   "scene": "total",
+   "text": "Add an outer burial container, called a vault, which many cemeteries require, and it's close to ten thousand.",
+   "start": 506.948,
+   "end": 513.157,
+   "f0": 15208,
+   "f1": 15395
+  },
+  {
+   "id": "d13",
+   "scene": "total",
+   "text": "And that's still not everything. That number doesn't include the cemetery plot, opening the grave, the headstone, the flowers, or the obituary.",
+   "start": 513.877,
+   "end": 522.428,
+   "f0": 15416,
+   "f1": 15673
+  },
+  {
+   "id": "d14",
+   "scene": "flow",
+   "text": "So where does Maria's money actually go? Let's follow it.",
+   "start": 523.248,
+   "end": 526.963,
+   "f0": 15697,
+   "f1": 15809
+  },
+  {
+   "id": "d15",
+   "scene": "flow",
+   "text": "Part goes to the funeral home's staff, who are on call twenty-four hours a day. Part pays for the building, the vehicles, the refrigeration, insurance, and licenses.",
+   "start": 527.633,
+   "end": 537.367,
+   "f0": 15829,
+   "f1": 16121
+  },
+  {
+   "id": "d16",
+   "scene": "flow",
+   "text": "Part goes to the casket manufacturer. Part goes to the cemetery. Part goes to the florist, the newspaper, and the county office that issues death certificates.",
+   "start": 538.037,
+   "end": 547.332,
+   "f0": 16141,
+   "f1": 16420
+  },
+  {
+   "id": "d17",
+   "scene": "flow",
+   "text": "And what's left at the end is the funeral home's profit.",
+   "start": 548.002,
+   "end": 550.953,
+   "f0": 16440,
+   "f1": 16529
+  },
+  {
+   "id": "d18",
+   "scene": "costs",
+   "text": "Now, to be fair, running a funeral home is genuinely expensive.",
+   "start": 551.774,
+   "end": 556.109,
+   "f0": 16553,
+   "f1": 16683
+  },
+  {
+   "id": "d19",
+   "scene": "costs",
+   "text": "Imagine a business that must be ready at three in the morning, every day of the year. With licensed staff, a fleet of vehicles, and a building designed to hold hundreds of mourners.",
+   "start": 556.779,
+   "end": 567.297,
+   "f0": 16703,
+   "f1": 17019
+  },
+  {
+   "id": "d20",
+   "scene": "costs",
+   "text": "But most of the time, that building is empty.",
+   "start": 567.967,
+   "end": 570.596,
+   "f0": 17039,
+   "f1": 17118
+  },
+  {
+   "id": "d21",
+   "scene": "costs",
+   "text": "And demand is unpredictable. Deaths rise in winter, during flu season, and drop in summer. A funeral home can't schedule its customers.",
+   "start": 571.266,
+   "end": 580.225,
+   "f0": 17138,
+   "f1": 17407
+  },
+  {
+   "id": "d22",
+   "scene": "costs",
+   "text": "So a big part of the price isn't the product you see. It's the cost of being ready.",
+   "start": 580.895,
+   "end": 585.752,
+   "f0": 17427,
+   "f1": 17573
+  },
+  {
+   "id": "d23",
+   "scene": "package",
+   "text": "But there's another part of the price that's about strategy.",
+   "start": 586.572,
+   "end": 589.278,
+   "f0": 17597,
+   "f1": 17678
+  },
+  {
+   "id": "d24",
+   "scene": "package",
+   "text": "Many funeral homes sell packages. A bundle of services, often with a name like Traditional, Tribute, or Celebration.",
+   "start": 589.948,
+   "end": 597.245,
+   "f0": 17698,
+   "f1": 17917
+  },
+  {
+   "id": "d25",
+   "scene": "package",
+   "text": "Packages can be convenient. But they also make it harder to see what each item costs. And harder to remove the things you don't want.",
+   "start": 597.915,
+   "end": 605.798,
+   "f0": 17937,
+   "f1": 18174
+  },
+  {
+   "id": "d26",
+   "scene": "package",
+   "text": "And of everything on the list, one item has drawn more criticism than any other.",
+   "start": 606.468,
+   "end": 611.287,
+   "f0": 18194,
+   "f1": 18339
+  },
+  {
+   "id": "e01",
+   "scene": "showroom",
+   "text": "The casket showroom.",
+   "start": 615.907,
+   "end": 617.648,
+   "f0": 18477,
+   "f1": 18529
+  },
+  {
+   "id": "e02",
+   "scene": "showroom",
+   "text": "Soft lighting. Polished wood. Satin linings. Names like Heritage, Eternal Rest, or Going Home.",
+   "start": 618.468,
+   "end": 627.022,
+   "f0": 18554,
+   "f1": 18811
+  },
+  {
+   "id": "e03",
+   "scene": "showroom",
+   "text": "And price tags that go from under a thousand dollars, to more than ten thousand.",
+   "start": 627.692,
+   "end": 632.161,
+   "f0": 18831,
+   "f1": 18965
+  },
+  {
+   "id": "e04",
+   "scene": "factory",
+   "text": "So what is a casket, really?",
+   "start": 632.981,
+   "end": 635.689,
+   "f0": 18989,
+   "f1": 19071
+  },
+  {
+   "id": "e05",
+   "scene": "factory",
+   "text": "Most American caskets are made of steel or wood. The steel is cut, pressed, welded, sanded, primed, and painted. Then come the handles, the hinges, the gasket, the mattress, and the fabric.",
+   "start": 636.359,
+   "end": 649.387,
+   "f0": 19091,
+   "f1": 19482
+  },
+  {
+   "id": "e06",
+   "scene": "factory",
+   "text": "It's real manufacturing, with real materials and real labor.",
+   "start": 650.057,
+   "end": 653.88,
+   "f0": 19502,
+   "f1": 19616
+  },
+  {
+   "id": "e07",
+   "scene": "factory",
+   "text": "But consumer groups estimate that funeral homes often sell caskets for around three to five times what they paid for them wholesale.",
+   "start": 654.55,
+   "end": 661.407,
+   "f0": 19637,
+   "f1": 19842
+  },
+  {
+   "id": "e08",
+   "scene": "factory",
+   "text": "In one example from the consumer group Checkbook, a modest metal casket listed at three thousand four hundred dollars might cost the funeral home around eight hundred.",
+   "start": 662.077,
+   "end": 671.072,
+   "f0": 19862,
+   "f1": 20132
+  },
+  {
+   "id": "e09",
+   "scene": "compare",
+   "text": "Here's another comparison. In one Checkbook survey, the same oak casket cost an average of about three and a half thousand dollars at local funeral homes.",
+   "start": 671.892,
+   "end": 680.451,
+   "f0": 20157,
+   "f1": 20414
+  },
+  {
+   "id": "e10",
+   "scene": "compare",
+   "text": "Online, the same model was listed for around twelve hundred.",
+   "start": 681.121,
+   "end": 684.613,
+   "f0": 20434,
+   "f1": 20538
+  },
+  {
+   "id": "e11",
+   "scene": "compare",
+   "text": "Even Costco has sold caskets, delivered in a few days, for roughly one to two thousand dollars.",
+   "start": 685.283,
+   "end": 691.329,
+   "f0": 20559,
+   "f1": 20740
+  },
+  {
+   "id": "e12",
+   "scene": "rule",
+   "text": "And this is where the Funeral Rule matters.",
+   "start": 692.149,
+   "end": 694.982,
+   "f0": 20764,
+   "f1": 20849
+  },
+  {
+   "id": "e13",
+   "scene": "rule",
+   "text": "Under federal law, a funeral home cannot refuse a casket you bought somewhere else. And it cannot charge you a fee for using it.",
+   "start": 695.652,
+   "end": 703.139,
+   "f0": 20870,
+   "f1": 21094
+  },
+  {
+   "id": "e14",
+   "scene": "rule",
+   "text": "Funeral homes must also give you an itemized price list, so you can choose only the goods and services you actually want.",
+   "start": 703.809,
+   "end": 710.525,
+   "f0": 21114,
+   "f1": 21316
+  },
+  {
+   "id": "e15",
+   "scene": "rule",
+   "text": "Many families never use these rights. Because nobody tells them. And because in that moment, buying a casket online can feel like something you shouldn't do.",
+   "start": 711.245,
+   "end": 720.943,
+   "f0": 21337,
+   "f1": 21628
+  },
+  {
+   "id": "e16",
+   "scene": "gasket",
+   "text": "Some caskets also sell an extra promise. A rubber seal, called a gasket, to protect the body.",
+   "start": 721.763,
+   "end": 727.655,
+   "f0": 21653,
+   "f1": 21830
+  },
+  {
+   "id": "e17",
+   "scene": "gasket",
+   "text": "But the Federal Trade Commission warns that no casket can preserve a body forever. And funeral homes are not allowed to claim otherwise.",
+   "start": 728.325,
+   "end": 735.855,
+   "f0": 21850,
+   "f1": 22076
+  },
+  {
+   "id": "e18",
+   "scene": "gasket",
+   "text": "In other words, part of what you're paying for is not protection. It's how it makes you feel.",
+   "start": 736.575,
+   "end": 741.885,
+   "f0": 22097,
+   "f1": 22257
+  },
+  {
+   "id": "e19",
+   "scene": "maria",
+   "text": "Maria walks past the mahogany models. She stops in front of a steel casket in a soft blue color, a little like the bus her father drove.",
+   "start": 742.705,
+   "end": 750.762,
+   "f0": 22281,
+   "f1": 22523
+  },
+  {
+   "id": "e20",
+   "scene": "maria",
+   "text": "Two thousand six hundred dollars. She doesn't ask if there's anything cheaper. Almost nobody does.",
+   "start": 751.432,
+   "end": 757.622,
+   "f0": 22543,
+   "f1": 22729
+  },
+  {
+   "id": "f01",
+   "scene": "gate",
+   "text": "Now Walter needs a place to rest. And this is where a completely different business begins.",
+   "start": 762.242,
+   "end": 768.439,
+   "f0": 22867,
+   "f1": 23053
+  },
+  {
+   "id": "f02",
+   "scene": "gate",
+   "text": "A cemetery sells something unusual. Land that can only be used once. Forever.",
+   "start": 769.109,
+   "end": 775.677,
+   "f0": 23073,
+   "f1": 23270
+  },
+  {
+   "id": "f03",
+   "scene": "grid",
+   "text": "In the United States, a single burial plot typically costs somewhere between one and five thousand dollars. In big cities like New York or Los Angeles, it can be much more.",
+   "start": 776.497,
+   "end": 786.485,
+   "f0": 23295,
+   "f1": 23595
+  },
+  {
+   "id": "f04",
+   "scene": "grid",
+   "text": "Then comes opening and closing the grave. Digging it, and filling it again, often costs over a thousand dollars.",
+   "start": 787.155,
+   "end": 794.124,
+   "f0": 23615,
+   "f1": 23824
+  },
+  {
+   "id": "f05",
+   "scene": "grid",
+   "text": "Then the outer container. Then the headstone, from a few hundred dollars to several thousand, plus installation.",
+   "start": 794.794,
+   "end": 801.935,
+   "f0": 23844,
+   "f1": 24058
+  },
+  {
+   "id": "f06",
+   "scene": "grid",
+   "text": "Together, cemetery costs can add thousands of dollars on top of the funeral home's bill.",
+   "start": 802.605,
+   "end": 807.699,
+   "f0": 24078,
+   "f1": 24231
+  },
+  {
+   "id": "f07",
+   "scene": "decades",
+   "text": "But here's the strangest part of the cemetery business. Its product runs out.",
+   "start": 808.519,
+   "end": 813.621,
+   "f0": 24256,
+   "f1": 24409
+  },
+  {
+   "id": "f08",
+   "scene": "decades",
+   "text": "Every plot that's sold is gone for good. Year after year, the map slowly fills.",
+   "start": 814.291,
+   "end": 820.661,
+   "f0": 24429,
+   "f1": 24620
+  },
+  {
+   "id": "f09",
+   "scene": "decades",
+   "text": "Yet the cemetery still has to mow the grass, fix the roads, and maintain the gates for generations after the last plot is sold.",
+   "start": 821.331,
+   "end": 828.619,
+   "f0": 24640,
+   "f1": 24859
+  },
+  {
+   "id": "f10",
+   "scene": "decades",
+   "text": "So many states require cemeteries to put part of every sale into a perpetual care fund. A pot of money that's invested, so its earnings can pay for maintenance, long after the land is full.",
+   "start": 829.289,
+   "end": 840.102,
+   "f0": 24879,
+   "f1": 25203
+  },
+  {
+   "id": "f11",
+   "scene": "preneed",
+   "text": "That's also why cemeteries love selling plots years in advance. You buy your place while you're healthy, and the cemetery gets your money decades before it has to dig.",
+   "start": 840.922,
+   "end": 850.111,
+   "f0": 25228,
+   "f1": 25503
+  },
+  {
+   "id": "f12",
+   "scene": "preneed",
+   "text": "For the largest operators, cemeteries can be even more profitable than funeral homes. In late 2025, the biggest company in the industry reported gross margins of about thirty-six percent on its cemeteries, compared to about twenty-one percent on its funeral homes.",
+   "start": 850.781,
+   "end": 866.387,
+   "f0": 25523,
+   "f1": 25992
+  },
+  {
+   "id": "f13",
+   "scene": "hongkong",
+   "text": "And when land is truly scarce, the price of a resting place can become extreme.",
+   "start": 867.207,
+   "end": 872.308,
+   "f0": 26016,
+   "f1": 26169
+  },
+  {
+   "id": "f14",
+   "scene": "hongkong",
+   "text": "In Hong Kong, where space is among the most expensive on Earth, a 2022 survey found private niches for urns selling for hundreds of thousands of Hong Kong dollars. The most expensive double niche was priced at about five point two million Hong Kong dollars.",
+   "start": 872.978,
+   "end": 888.576,
+   "f0": 26189,
+   "f1": 26657
+  },
+  {
+   "id": "f15",
+   "scene": "hongkong",
+   "text": "That's for a space on a wall, smaller than a kitchen cabinet.",
+   "start": 889.246,
+   "end": 893.026,
+   "f0": 26677,
+   "f1": 26791
+  },
+  {
+   "id": "f16",
+   "scene": "hongkong",
+   "text": "Public niches are far cheaper. But families have waited years to get one.",
+   "start": 893.846,
+   "end": 898.382,
+   "f0": 26815,
+   "f1": 26951
+  },
+  {
+   "id": "f17",
+   "scene": "hongkong",
+   "text": "When land runs out for the living, it runs out for the dead too. And that's one big reason why more and more families are choosing a different path.",
+   "start": 899.052,
+   "end": 907.224,
+   "f0": 26972,
+   "f1": 27217
+  },
+  {
+   "id": "g01",
+   "scene": "split",
+   "text": "Burial, or cremation?",
+   "start": 911.844,
+   "end": 913.899,
+   "f0": 27355,
+   "f1": 27417
+  },
+  {
+   "id": "g02",
+   "scene": "split",
+   "text": "For most of American history, the answer was obvious. In 1960, fewer than four percent of Americans were cremated.",
+   "start": 914.719,
+   "end": 922.481,
+   "f0": 27442,
+   "f1": 27674
+  },
+  {
+   "id": "g03",
+   "scene": "split",
+   "text": "Today, it's the majority. The National Funeral Directors Association projects that in 2025, about sixty-three percent of Americans will be cremated, and only about thirty-two percent buried.",
+   "start": 923.151,
+   "end": 935.249,
+   "f0": 27695,
+   "f1": 28057
+  },
+  {
+   "id": "g04",
+   "scene": "split",
+   "text": "By 2045, cremation could reach eighty-two percent.",
+   "start": 935.919,
+   "end": 939.833,
+   "f0": 28078,
+   "f1": 28195
+  },
+  {
+   "id": "g05",
+   "scene": "why",
+   "text": "Why the change? Part of it is price.",
+   "start": 940.653,
+   "end": 943.676,
+   "f0": 28220,
+   "f1": 28310
+  },
+  {
+   "id": "g06",
+   "scene": "why",
+   "text": "A funeral with a viewing and cremation had a median cost of about six thousand three hundred dollars. That's about two thousand less than a traditional burial, before the cemetery costs that cremation can avoid entirely.",
+   "start": 944.346,
+   "end": 956.481,
+   "f0": 28330,
+   "f1": 28694
+  },
+  {
+   "id": "g07",
+   "scene": "why",
+   "text": "And a direct cremation, with no embalming, no viewing and no ceremony at the funeral home, can cost a fraction of that.",
+   "start": 957.151,
+   "end": 964.129,
+   "f0": 28715,
+   "f1": 28924
+  },
+  {
+   "id": "g08",
+   "scene": "why",
+   "text": "But it's not just about money. Families move away from their hometowns. Fewer people belong to religious groups that require burial. And more people want something simpler, or more personal.",
+   "start": 964.799,
+   "end": 975.957,
+   "f0": 28944,
+   "f1": 29279
+  },
+  {
+   "id": "g09",
+   "scene": "industry",
+   "text": "For the funeral industry, this shift is a serious challenge.",
+   "start": 976.777,
+   "end": 980.695,
+   "f0": 29303,
+   "f1": 29421
+  },
+  {
+   "id": "g10",
+   "scene": "industry",
+   "text": "Fewer caskets. Fewer vaults. Fewer plots. Fewer of the products that earn the biggest margins.",
+   "start": 981.365,
+   "end": 988.297,
+   "f0": 29441,
+   "f1": 29649
+  },
+  {
+   "id": "g11",
+   "scene": "industry",
+   "text": "So the industry has adapted. Cremation has its own menu now. Urns. Keepsake jewelry. Memorial glass. Niches in columbarium walls. Scattering ceremonies. Even a viewing before the cremation, with a rental casket.",
+   "start": 988.967,
+   "end": 1004.27,
+   "f0": 29669,
+   "f1": 30128
+  },
+  {
+   "id": "g12",
+   "scene": "industry",
+   "text": "The question is no longer whether you'll be cremated. It's how much will be sold around the cremation.",
+   "start": 1004.94,
+   "end": 1010.608,
+   "f0": 30148,
+   "f1": 30318
+  },
+  {
+   "id": "g13",
+   "scene": "choice",
+   "text": "Maria looks at both options. Cremation would save the family thousands.",
+   "start": 1011.428,
+   "end": 1016.128,
+   "f0": 30343,
+   "f1": 30484
+  },
+  {
+   "id": "g14",
+   "scene": "choice",
+   "text": "But Walter always said he wanted to be buried next to his wife, in the cemetery by the river.",
+   "start": 1016.798,
+   "end": 1022.031,
+   "f0": 30504,
+   "f1": 30661
+  },
+  {
+   "id": "g15",
+   "scene": "choice",
+   "text": "So she chooses burial. And that's completely understandable. Because a funeral isn't a spreadsheet. It's a goodbye.",
+   "start": 1022.701,
+   "end": 1030.062,
+   "f0": 30681,
+   "f1": 30902
+  },
+  {
+   "id": "g16",
+   "scene": "choice",
+   "text": "But that also means the most important force in this industry isn't price. It's emotion.",
+   "start": 1030.782,
+   "end": 1036.18,
+   "f0": 30923,
+   "f1": 31085
+  },
+  {
+   "id": "h01",
+   "scene": "mind",
+   "text": "Think about how you normally buy something expensive. A car. A sofa. A phone.",
+   "start": 1040.8,
+   "end": 1046.591,
+   "f0": 31224,
+   "f1": 31398
+  },
+  {
+   "id": "h02",
+   "scene": "mind",
+   "text": "You compare prices. You read reviews. You wait a few days. You walk away if the deal isn't right.",
+   "start": 1047.261,
+   "end": 1053.58,
+   "f0": 31418,
+   "f1": 31607
+  },
+  {
+   "id": "h03",
+   "scene": "mind",
+   "text": "Now take all of that away.",
+   "start": 1054.25,
+   "end": 1055.978,
+   "f0": 31628,
+   "f1": 31679
+  },
+  {
+   "id": "h04",
+   "scene": "pressure",
+   "text": "A funeral purchase happens under almost every condition that makes people spend more.",
+   "start": 1056.798,
+   "end": 1061.304,
+   "f0": 31704,
+   "f1": 31839
+  },
+  {
+   "id": "h05",
+   "scene": "pressure",
+   "text": "Time pressure. The funeral usually happens within days.",
+   "start": 1061.974,
+   "end": 1065.737,
+   "f0": 31859,
+   "f1": 31972
+  },
+  {
+   "id": "h06",
+   "scene": "pressure",
+   "text": "No experience. Most people arrange only a few funerals in their entire life.",
+   "start": 1066.307,
+   "end": 1071.447,
+   "f0": 31989,
+   "f1": 32143
+  },
+  {
+   "id": "h07",
+   "scene": "pressure",
+   "text": "No comparison. Few families call a second funeral home. And many don't know that funeral homes must give them prices over the phone.",
+   "start": 1072.017,
+   "end": 1079.929,
+   "f0": 32161,
+   "f1": 32398
+  },
+  {
+   "id": "h08",
+   "scene": "pressure",
+   "text": "And above all, emotion. Grief, exhaustion, and often guilt.",
+   "start": 1080.499,
+   "end": 1086.398,
+   "f0": 32415,
+   "f1": 32592
+  },
+  {
+   "id": "h09",
+   "scene": "guilt",
+   "text": "Guilt is powerful. Nobody wants to feel that they chose the cheapest option for someone they loved.",
+   "start": 1087.218,
+   "end": 1093.214,
+   "f0": 32617,
+   "f1": 32796
+  },
+  {
+   "id": "h10",
+   "scene": "guilt",
+   "text": "Asking for a discount at a funeral can feel like a betrayal. As if the price of the casket measured how much you cared.",
+   "start": 1093.884,
+   "end": 1100.371,
+   "f0": 32817,
+   "f1": 33011
+  },
+  {
+   "id": "h11",
+   "scene": "guilt",
+   "text": "It doesn't. But in that room, it can feel that way.",
+   "start": 1101.041,
+   "end": 1104.435,
+   "f0": 33031,
+   "f1": 33133
+  },
+  {
+   "id": "h12",
+   "scene": "anchor",
+   "text": "Some sales techniques make that feeling stronger, even when nobody intends to manipulate anyone.",
+   "start": 1105.255,
+   "end": 1110.512,
+   "f0": 33158,
+   "f1": 33315
+  },
+  {
+   "id": "h13",
+   "scene": "anchor",
+   "text": "If the first casket you see costs nine thousand dollars, a three thousand dollar casket suddenly looks modest. That's called anchoring.",
+   "start": 1111.182,
+   "end": 1118.986,
+   "f0": 33335,
+   "f1": 33570
+  },
+  {
+   "id": "h14",
+   "scene": "anchor",
+   "text": "If the options are arranged as good, better, and best, many people pick the middle one, just to feel safe.",
+   "start": 1119.656,
+   "end": 1125.982,
+   "f0": 33590,
+   "f1": 33779
+  },
+  {
+   "id": "h15",
+   "scene": "anchor",
+   "text": "And when a package includes everything, removing an item can feel like removing a piece of respect.",
+   "start": 1126.652,
+   "end": 1132.431,
+   "f0": 33800,
+   "f1": 33973
+  },
+  {
+   "id": "h16",
+   "scene": "sweep",
+   "text": "The government knows these risks. In 2023, Federal Trade Commission staff made undercover phone calls to more than two hundred and fifty funeral homes, asking for prices.",
+   "start": 1133.251,
+   "end": 1143.539,
+   "f0": 33998,
+   "f1": 34306
+  },
+  {
+   "id": "h17",
+   "scene": "sweep",
+   "text": "On thirty-nine of those calls, staff found violations of the Funeral Rule. In one case, a funeral home falsely claimed that local law required embalming.",
+   "start": 1144.209,
+   "end": 1153.803,
+   "f0": 34326,
+   "f1": 34614
+  },
+  {
+   "id": "h18",
+   "scene": "sweep",
+   "text": "In reality, no state law requires routine embalming for every death.",
+   "start": 1154.473,
+   "end": 1158.84,
+   "f0": 34634,
+   "f1": 34765
+  },
+  {
+   "id": "h19",
+   "scene": "sweep",
+   "text": "Most funeral directors are honest people doing a hard, emotional job. Many go far beyond what they're paid for.",
+   "start": 1159.66,
+   "end": 1166.557,
+   "f0": 34790,
+   "f1": 34997
+  },
+  {
+   "id": "h20",
+   "scene": "sweep",
+   "text": "But when a business sells to people at their most vulnerable, even a small push can cost a family thousands.",
+   "start": 1167.227,
+   "end": 1173.645,
+   "f0": 35017,
+   "f1": 35209
+  },
+  {
+   "id": "h21",
+   "scene": "sweep",
+   "text": "And in recent decades, more and more of the funeral homes making those offers belong to the same few companies.",
+   "start": 1174.465,
+   "end": 1180.927,
+   "f0": 35234,
+   "f1": 35428
+  },
+  {
+   "id": "i01",
+   "scene": "street",
+   "text": "Walter's funeral home has the same family name on the sign it's had for sixty years. Hendricks and Sons.",
+   "start": 1185.547,
+   "end": 1192.162,
+   "f0": 35566,
+   "f1": 35765
+  },
+  {
+   "id": "i02",
+   "scene": "street",
+   "text": "Maria assumes it's still a small local business. But she doesn't actually know. And neither do most families.",
+   "start": 1192.832,
+   "end": 1200.009,
+   "f0": 35785,
+   "f1": 36000
+  },
+  {
+   "id": "i03",
+   "scene": "network",
+   "text": "Over the past few decades, large companies have been buying independent funeral homes and cemeteries across North America.",
+   "start": 1200.829,
+   "end": 1207.561,
+   "f0": 36025,
+   "f1": 36227
+  },
+  {
+   "id": "i04",
+   "scene": "network",
+   "text": "The biggest of them is Service Corporation International, based in Houston, Texas.",
+   "start": 1208.231,
+   "end": 1213.034,
+   "f0": 36247,
+   "f1": 36391
+  },
+  {
+   "id": "i05",
+   "scene": "network",
+   "text": "By late 2025, it operated nearly fifteen hundred funeral homes, and about five hundred cemeteries. In 2025 alone, it reported more than four point three billion dollars in revenue.",
+   "start": 1213.704,
+   "end": 1226.146,
+   "f0": 36411,
+   "f1": 36784
+  },
+  {
+   "id": "i06",
+   "scene": "network",
+   "text": "And when large companies buy a funeral home, they often keep the original family name on the sign. Because in this business, trust is everything.",
+   "start": 1226.866,
+   "end": 1235.495,
+   "f0": 36806,
+   "f1": 37065
+  },
+  {
+   "id": "i07",
+   "scene": "why",
+   "text": "Why would a big company want hundreds of funeral homes?",
+   "start": 1236.315,
+   "end": 1239.388,
+   "f0": 37089,
+   "f1": 37182
+  },
+  {
+   "id": "i08",
+   "scene": "why",
+   "text": "Because scale changes the math.",
+   "start": 1240.058,
+   "end": 1242.153,
+   "f0": 37202,
+   "f1": 37265
+  },
+  {
+   "id": "i09",
+   "scene": "why",
+   "text": "One central office can handle billing. Bodies can be prepared at a shared facility. Hearses, limousines, and staff can be shared between nearby locations.",
+   "start": 1242.823,
+   "end": 1252.427,
+   "f0": 37285,
+   "f1": 37573
+  },
+  {
+   "id": "i10",
+   "scene": "why",
+   "text": "Caskets and urns can be bought in huge volumes. And funeral homes and cemeteries in the same area can sell to each other's families.",
+   "start": 1253.097,
+   "end": 1261.313,
+   "f0": 37593,
+   "f1": 37839
+  },
+  {
+   "id": "i11",
+   "scene": "why",
+   "text": "Efficiency can lower costs. But it doesn't always mean lower prices for families. Consumer groups have found that big chains often charge more than nearby independent funeral homes.",
+   "start": 1261.983,
+   "end": 1273.123,
+   "f0": 37859,
+   "f1": 38194
+  },
+  {
+   "id": "i12",
+   "scene": "backlog",
+   "text": "There's one more powerful advantage. Money that hasn't been spent yet.",
+   "start": 1273.943,
+   "end": 1278.713,
+   "f0": 38218,
+   "f1": 38361
+  },
+  {
+   "id": "i13",
+   "scene": "backlog",
+   "text": "Millions of people have already paid for their funerals and cemetery plots in advance. And the industry's largest company says it holds roughly seventeen billion dollars of these future contracts.",
+   "start": 1279.383,
+   "end": 1290.43,
+   "f0": 38382,
+   "f1": 38713
+  },
+  {
+   "id": "i14",
+   "scene": "backlog",
+   "text": "That's seventeen billion dollars of funerals that haven't happened yet.",
+   "start": 1291.15,
+   "end": 1295.377,
+   "f0": 38735,
+   "f1": 38861
+  },
+  {
+   "id": "i15",
+   "scene": "backlog",
+   "text": "So how exactly do you sell a funeral to someone who's still alive?",
+   "start": 1296.197,
+   "end": 1300.348,
+   "f0": 38886,
+   "f1": 39010
+  },
+  {
+   "id": "j01",
+   "scene": "kitchen",
+   "text": "Let's go back ten years. Walter is sixty-eight, and a salesman is sitting at his kitchen table.",
+   "start": 1304.968,
+   "end": 1310.592,
+   "f0": 39149,
+   "f1": 39318
+  },
+  {
+   "id": "j02",
+   "scene": "kitchen",
+   "text": "He's offering a prepaid funeral plan. Choose everything now. Lock in today's prices. And spare your daughter the stress.",
+   "start": 1311.262,
+   "end": 1319.018,
+   "f0": 39338,
+   "f1": 39571
+  },
+  {
+   "id": "j03",
+   "scene": "kitchen",
+   "text": "For many people, that's a genuinely kind thing to do. Planning ahead can protect a family from rushed decisions, and from arguments.",
+   "start": 1319.688,
+   "end": 1327.661,
+   "f0": 39591,
+   "f1": 39830
+  },
+  {
+   "id": "j04",
+   "scene": "how",
+   "text": "Here's how a prepaid plan usually works. You pay the funeral home now, either all at once or in monthly installments.",
+   "start": 1328.481,
+   "end": 1335.496,
+   "f0": 39854,
+   "f1": 40065
+  },
+  {
+   "id": "j05",
+   "scene": "how",
+   "text": "Depending on the state, your money is placed in a trust, or used to buy an insurance policy that will pay the funeral home when you die.",
+   "start": 1336.166,
+   "end": 1343.225,
+   "f0": 40085,
+   "f1": 40297
+  },
+  {
+   "id": "j06",
+   "scene": "how",
+   "text": "Meanwhile, that money can be invested and earn returns. And the funeral home has secured a future customer, sometimes decades in advance.",
+   "start": 1343.895,
+   "end": 1352.307,
+   "f0": 40317,
+   "f1": 40569
+  },
+  {
+   "id": "j07",
+   "scene": "risk",
+   "text": "But prepaid plans come with risks.",
+   "start": 1353.127,
+   "end": 1355.339,
+   "f0": 40594,
+   "f1": 40660
+  },
+  {
+   "id": "j08",
+   "scene": "risk",
+   "text": "If you move to another city, your plan may not transfer easily. If you cancel, you may not get all your money back. And if the company goes out of business, it depends on how well your money was protected.",
+   "start": 1356.009,
+   "end": 1367.485,
+   "f0": 40680,
+   "f1": 41025
+  },
+  {
+   "id": "j09",
+   "scene": "fraud",
+   "text": "Sometimes, it wasn't protected at all.",
+   "start": 1368.155,
+   "end": 1370.63,
+   "f0": 41045,
+   "f1": 41119
+  },
+  {
+   "id": "j10",
+   "scene": "fraud",
+   "text": "In one of the biggest cases in American history, a Missouri company called National Prearranged Services sold prepaid funerals for decades.",
+   "start": 1371.45,
+   "end": 1380.34,
+   "f0": 41143,
+   "f1": 41410
+  },
+  {
+   "id": "j11",
+   "scene": "fraud",
+   "text": "Instead of keeping customers' money safe, executives used it like a personal bank. When the company collapsed in 2008, more than ninety-seven thousand customers in over sixteen states were affected.",
+   "start": 1381.01,
+   "end": 1393.175,
+   "f0": 41430,
+   "f1": 41795
+  },
+  {
+   "id": "j12",
+   "scene": "fraud",
+   "text": "Several executives went to prison, and the court ordered hundreds of millions of dollars in restitution.",
+   "start": 1393.845,
+   "end": 1399.512,
+   "f0": 41815,
+   "f1": 41985
+  },
+  {
+   "id": "j13",
+   "scene": "insurance",
+   "text": "Then there's life insurance. Many families use a life insurance payout to cover funeral costs.",
+   "start": 1400.332,
+   "end": 1405.895,
+   "f0": 42010,
+   "f1": 42177
+  },
+  {
+   "id": "j14",
+   "scene": "insurance",
+   "text": "Some companies sell small policies made just for this, often called final expense or burial insurance, typically worth a few thousand to around twenty-five thousand dollars.",
+   "start": 1406.565,
+   "end": 1416.808,
+   "f0": 42197,
+   "f1": 42504
+  },
+  {
+   "id": "j15",
+   "scene": "insurance",
+   "text": "These can help. But for older buyers, the monthly premiums can add up, and over many years, some people end up paying more in premiums than the policy will ever pay out.",
+   "start": 1417.478,
+   "end": 1427.879,
+   "f0": 42524,
+   "f1": 42836
+  },
+  {
+   "id": "j16",
+   "scene": "walter",
+   "text": "Walter said no to the salesman. Instead, every month, he put fifty dollars into a separate savings account. He wrote on the folder, For Maria. Not for a fancy box.",
+   "start": 1428.699,
+   "end": 1439.77,
+   "f0": 42861,
+   "f1": 43193
+  },
+  {
+   "id": "j17",
+   "scene": "walter",
+   "text": "After ten years, with a little interest, it held about six and a half thousand dollars. Not everything. But enough that Maria didn't need a loan.",
+   "start": 1440.49,
+   "end": 1449.315,
+   "f0": 43215,
+   "f1": 43479
+  },
+  {
+   "id": "j18",
+   "scene": "walter",
+   "text": "Of course, how much a family has to pay depends a lot on where in the world they live.",
+   "start": 1450.135,
+   "end": 1454.959,
+   "f0": 43504,
+   "f1": 43649
+  },
+  {
+   "id": "m01",
+   "scene": "map",
+   "text": "Every culture says goodbye differently. And every culture pays for it differently.",
+   "start": 1459.579,
+   "end": 1464.729,
+   "f0": 43787,
+   "f1": 43942
+  },
+  {
+   "id": "m02",
+   "scene": "uk",
+   "text": "In the United Kingdom, an insurance company's annual report found that a simple attended funeral cost about four thousand two hundred and eighty-five pounds in 2025. And the total cost of dying, including extras and paperwork, was close to ten thousand.",
+   "start": 1465.549,
+   "end": 1481.195,
+   "f0": 43966,
+   "f1": 44436
+  },
+  {
+   "id": "m03",
+   "scene": "japan",
+   "text": "In Japan, funerals were once among the most expensive in the world. Then, during the pandemic, many families switched to small family-only ceremonies. In a 2024 industry survey, the average funeral cost about one point two million yen.",
+   "start": 1481.865,
+   "end": 1497.626,
+   "f0": 44456,
+   "f1": 44929
+  },
+  {
+   "id": "m04",
+   "scene": "ghana",
+   "text": "In Ghana, funerals can be huge public events, with hundreds of guests, music, food, and sometimes spectacular custom coffins shaped like fish, airplanes, or even cocoa pods.",
+   "start": 1498.296,
+   "end": 1510.287,
+   "f0": 44949,
+   "f1": 45309
+  },
+  {
+   "id": "m05",
+   "scene": "ghana",
+   "text": "A grand funeral brings honor to the family. But many families borrow money to pay for it, and some stay in debt for years.",
+   "start": 1510.957,
+   "end": 1518.668,
+   "f0": 45329,
+   "f1": 45560
+  },
+  {
+   "id": "m06",
+   "scene": "toraja",
+   "text": "In the highlands of Indonesia, the Toraja people hold some of the most elaborate funerals on Earth. Families may sacrifice water buffalo, and host guests for days.",
+   "start": 1519.338,
+   "end": 1529.186,
+   "f0": 45580,
+   "f1": 45876
+  },
+  {
+   "id": "m07",
+   "scene": "toraja",
+   "text": "Because these ceremonies are so expensive, families sometimes wait months, or even years, to save enough. Until then, the deceased is cared for at home, and treated as someone who is sick, not gone.",
+   "start": 1529.856,
+   "end": 1542.217,
+   "f0": 45896,
+   "f1": 46267
+  },
+  {
+   "id": "m08",
+   "scene": "lesson",
+   "text": "Different places. Different traditions. But the same pattern appears again and again.",
+   "start": 1543.037,
+   "end": 1548.545,
+   "f0": 46291,
+   "f1": 46456
+  },
+  {
+   "id": "m09",
+   "scene": "lesson",
+   "text": "Wherever a funeral shows love, status, or respect, people feel pressure to spend more than they can afford.",
+   "start": 1549.215,
+   "end": 1555.748,
+   "f0": 46476,
+   "f1": 46672
+  },
+  {
+   "id": "m10",
+   "scene": "lesson",
+   "text": "But that pressure is starting to change. Because a new generation is rethinking what a goodbye should look like.",
+   "start": 1556.418,
+   "end": 1562.781,
+   "f0": 46693,
+   "f1": 46883
+  },
+  {
+   "id": "n01",
+   "scene": "green",
+   "text": "Imagine a funeral with no embalming, no metal casket, and no concrete vault. Just a simple shroud, or a plain wooden box, and a grave in a natural meadow.",
+   "start": 1567.401,
+   "end": 1578.798,
+   "f0": 47022,
+   "f1": 47364
+  },
+  {
+   "id": "n02",
+   "scene": "green",
+   "text": "That's called a green burial. And it's growing, because many people want their final act to be simple, and to give something back to the earth.",
+   "start": 1579.468,
+   "end": 1587.623,
+   "f0": 47384,
+   "f1": 47629
+  },
+  {
+   "id": "n03",
+   "scene": "compost",
+   "text": "Some people go even further. In 2019, Washington became the first American state to legalize human composting.",
+   "start": 1588.293,
+   "end": 1596.16,
+   "f0": 47649,
+   "f1": 47885
+  },
+  {
+   "id": "n04",
+   "scene": "compost",
+   "text": "Over a few weeks, a body is gently turned into soil, which families can use to plant a garden or a tree. By 2025, around thirteen states allowed it.",
+   "start": 1596.83,
+   "end": 1606.982,
+   "f0": 47905,
+   "f1": 48209
+  },
+  {
+   "id": "n05",
+   "scene": "compost",
+   "text": "There's also water cremation, called alkaline hydrolysis, which uses water and chemicals instead of flame, and is legal in a growing number of states.",
+   "start": 1607.652,
+   "end": 1616.663,
+   "f0": 48230,
+   "f1": 48500
+  },
+  {
+   "id": "n06",
+   "scene": "digital",
+   "text": "Death is going digital too. Livestreamed funerals. Online memorial pages. Social media accounts that are turned into memorials.",
+   "start": 1617.483,
+   "end": 1626.098,
+   "f0": 48524,
+   "f1": 48783
+  },
+  {
+   "id": "n07",
+   "scene": "digital",
+   "text": "Some companies even offer to build an AI version of a loved one, trained on their messages and voice. It's comforting to some. And deeply unsettling to others.",
+   "start": 1626.768,
+   "end": 1636.943,
+   "f0": 48803,
+   "f1": 49108
+  },
+  {
+   "id": "n08",
+   "scene": "digital",
+   "text": "And just like caskets, each of these new options can be sold as a basic service, or as a premium one.",
+   "start": 1637.613,
+   "end": 1643.692,
+   "f0": 49128,
+   "f1": 49311
+  },
+  {
+   "id": "n09",
+   "scene": "transparent",
+   "text": "The biggest change may be the simplest. Prices are becoming visible.",
+   "start": 1644.512,
+   "end": 1649.09,
+   "f0": 49335,
+   "f1": 49473
+  },
+  {
+   "id": "n10",
+   "scene": "transparent",
+   "text": "Online comparison sites, direct cremation companies, and consumer groups now make it easier to see what a funeral really costs before you walk through the door.",
+   "start": 1649.76,
+   "end": 1658.631,
+   "f0": 49493,
+   "f1": 49759
+  },
+  {
+   "id": "n11",
+   "scene": "transparent",
+   "text": "And the Federal Trade Commission has been considering updates to the Funeral Rule, including requiring funeral homes to post their prices online.",
+   "start": 1659.301,
+   "end": 1666.785,
+   "f0": 49779,
+   "f1": 50004
+  },
+  {
+   "id": "n12",
+   "scene": "transparent",
+   "text": "Because the industry's oldest advantage was always the same. Families didn't know the price until they were already sitting in the room.",
+   "start": 1667.455,
+   "end": 1674.763,
+   "f0": 50024,
+   "f1": 50243
+  },
+  {
+   "id": "o01",
+   "scene": "service",
+   "text": "It's a cold, bright Saturday morning. Walter's funeral is small. Forty people. His old bus route coworkers stand at the back in their caps.",
+   "start": 1679.383,
+   "end": 1688.867,
+   "f0": 50381,
+   "f1": 50666
+  },
+  {
+   "id": "o02",
+   "scene": "service",
+   "text": "Leo reads a poem. Someone brings a basket of tomatoes from Walter's garden.",
+   "start": 1689.537,
+   "end": 1694.003,
+   "f0": 50686,
+   "f1": 50820
+  },
+  {
+   "id": "o03",
+   "scene": "final",
+   "text": "In the end, Walter's goodbye cost his family a little over sixteen thousand dollars.",
+   "start": 1694.823,
+   "end": 1700.446,
+   "f0": 50845,
+   "f1": 51013
+  },
+  {
+   "id": "o04",
+   "scene": "final",
+   "text": "About six thousand to the funeral home for its services. Two thousand six hundred for the casket. About seven and a half thousand for the plot, opening the grave, the vault, and the headstone. And the rest for flowers and the obituary.",
+   "start": 1701.116,
+   "end": 1714.897,
+   "f0": 51033,
+   "f1": 51447
+  },
+  {
+   "id": "o05",
+   "scene": "final",
+   "text": "His savings folder covered about forty percent. Maria paid the rest over the next year.",
+   "start": 1715.567,
+   "end": 1720.644,
+   "f0": 51467,
+   "f1": 51619
+  },
+  {
+   "id": "o06",
+   "scene": "lifetime",
+   "text": "Think about everything a person pays for over a lifetime. A hospital bill to be born. Diapers. School supplies. The first car. Rent. A wedding. A mortgage. Medicine.",
+   "start": 1721.464,
+   "end": 1733.808,
+   "f0": 51644,
+   "f1": 52014
+  },
+  {
+   "id": "o07",
+   "scene": "lifetime",
+   "text": "And at the very end, one more invoice.",
+   "start": 1734.478,
+   "end": 1737.23,
+   "f0": 52034,
+   "f1": 52117
+  },
+  {
+   "id": "o08",
+   "scene": "balance",
+   "text": "So, does the funeral industry profit from death?",
+   "start": 1738.05,
+   "end": 1741.213,
+   "f0": 52142,
+   "f1": 52236
+  },
+  {
+   "id": "o09",
+   "scene": "balance",
+   "text": "Yes. It's a business. And most of the people in it work hard, at strange hours, doing a job most of us could never do.",
+   "start": 1741.883,
+   "end": 1750.177,
+   "f0": 52256,
+   "f1": 52505
+  },
+  {
+   "id": "o10",
+   "scene": "balance",
+   "text": "But it's also a business where customers rarely compare, rarely negotiate, and rarely know their rights.",
+   "start": 1750.847,
+   "end": 1757.818,
+   "f0": 52525,
+   "f1": 52735
+  },
+  {
+   "id": "o11",
+   "scene": "balance",
+   "text": "And that's what makes the difference between a fair price, and an expensive one.",
+   "start": 1758.488,
+   "end": 1762.518,
+   "f0": 52755,
+   "f1": 52876
+  },
+  {
+   "id": "o12",
+   "scene": "rights",
+   "text": "So here's what families can do. Ask for the itemized price list. Compare at least two funeral homes, even by phone. Remember that you can buy a casket elsewhere. And if you can, talk about your wishes before you need to.",
+   "start": 1763.338,
+   "end": 1777.836,
+   "f0": 52900,
+   "f1": 53335
+  },
+  {
+   "id": "o13",
+   "scene": "rights",
+   "text": "Because the kindest gift you can leave your family might not be an expensive funeral. It might be a plan.",
+   "start": 1778.556,
+   "end": 1784.636,
+   "f0": 53357,
+   "f1": 53539
+  },
+  {
+   "id": "o14",
+   "scene": "end",
+   "text": "Throughout your life, you pay to live.",
+   "start": 1785.656,
+   "end": 1788.198,
+   "f0": 53570,
+   "f1": 53646
+  },
+  {
+   "id": "o15",
+   "scene": "end",
+   "text": "And when your life finally ends, someone may still have one last bill to pay.",
+   "start": 1789.218,
+   "end": 1793.646,
+   "f0": 53677,
+   "f1": 53809
+  },
+  {
+   "id": "o16",
+   "scene": "outro",
+   "text": "If this changed the way you think about the cost of saying goodbye, subscribe to Finn Explains. There are so many money stories hiding in plain sight.",
+   "start": 1795.266,
+   "end": 1803.333,
+   "f0": 53858,
+   "f1": 54100
+  }
+ ]
+}

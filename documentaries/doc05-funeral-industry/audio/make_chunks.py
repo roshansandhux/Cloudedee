@@ -1,0 +1,15 @@
+import json,sys,math
+sys.path.insert(0,'../script'); from lines import LINES, CHAPTERS
+MOOD={'k':'serious, intimate','a':'serious, investigative','b':'gentle, respectful','c':'storytelling','d':'serious, investigative','e':'curious, investigative','f':'curious','g':'serious','h':'gentle, serious','i':'investigative','j':'serious','m':'warm, curious','n':'curious','o':'warm, reflective'}
+chs=[];cur=[]
+for l in LINES:
+    if l[0] in CHAPTERS and cur: chs.append(cur);cur=[]
+    cur.append(l)
+chs.append(cur)
+groups=[]
+for c in chs:
+    k=math.ceil(len(c)/10); n=math.ceil(len(c)/k)
+    groups+=[c[i:i+n] for i in range(0,len(c),n)]
+out=[dict(ids=[l[0] for l in g],text=f"[{MOOD[g[0][0][0]]}] "+" [long pause] ".join(l[2] for l in g)) for g in groups]
+json.dump(out,open('chunks.json','w'),indent=1)
+print(len(out),sum(len(o['text']) for o in out))

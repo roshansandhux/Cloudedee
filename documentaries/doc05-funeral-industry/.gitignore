@@ -1,0 +1,5 @@
+*.wav
+audio/*.wav
+audio/raw/*.wav
+audio/trim/
+__pycache__/
