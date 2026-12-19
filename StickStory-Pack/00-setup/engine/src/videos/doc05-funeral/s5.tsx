@@ -186,6 +186,11 @@ export const Compost: React.FC<SP> = ({d, L}) => {
           <path d="M 800 640 L 940 640" stroke={T.gold} strokeWidth={8} opacity={soil} /><path d="M 950 640 l -24 -16 l 0 32 z" fill={T.gold} opacity={soil} />
           <g transform="translate(1180,800)"><ellipse cx={0} cy={0} rx={200 * soil + 1} ry={60 * soil + 1} fill="#5a3a22" stroke={INK} strokeWidth={5} />
             <g transform={`scale(${tree})`}><rect x={-12} y={-200} width={24} height={200} fill="#6a4a2a" stroke={INK} strokeWidth={4} /><circle cx={0} cy={-260} r={110} fill="#4a8a3a" stroke={INK} strokeWidth={5} /><circle cx={-40} cy={-290} r={40} fill="rgba(255,255,255,0.1)" /></g></g></Svg>
+        <div style={{position: 'absolute', left: 980, top: 330, width: 900, opacity: ramp(f, A(L, 'n03', 20), A(L, 'n03', 34)) * (1 - ramp(f, A(L, 'n04', -10), A(L, 'n04', 4)))}}>
+          <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 180, color: '#7fbf7a', lineHeight: 1, transform: `scale(${0.9 + 0.1 * pop(f, A(L, 'n03', 20), 16)})`, transformOrigin: 'left center'}}>2019</div>
+          <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 46, whiteSpace: 'nowrap', color: T.text, opacity: ramp(f, P(L, 'n03', 0.6), P(L, 'n03', 0.7))}}>Washington · the <span style={{color: T.gold}}>first</span> US state</div>
+          <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 34, color: T.muted, marginTop: 10, opacity: ramp(f, P(L, 'n03', 0.8), P(L, 'n03', 0.9))}}>body → soil</div>
+        </div>
         <div style={{position: 'absolute', left: 1400, top: 140, width: 460, opacity: states}}>
           <svg width="460" height="300"><g>{Array.from({length: 13}).map((_, i) => <rect key={i} x={20 + (i % 5) * 86} y={20 + Math.floor(i / 5) * 86} width={70} height={70} rx={10} fill="#7fbf7a" stroke={INK} strokeWidth={3} opacity={ramp(f, P(L, 'n04', 0.62 + i * 0.015), P(L, 'n04', 0.66 + i * 0.015))} />)}</g></svg>
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.text}}>≈ 13 states <span style={{fontSize: 26, color: T.muted}}>by 2025</span></div>

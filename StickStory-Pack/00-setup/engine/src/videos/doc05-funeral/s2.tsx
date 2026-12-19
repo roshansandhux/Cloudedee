@@ -56,8 +56,15 @@ export const ReceiptScene: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 70% at 40% 45%, #2a2030 0%, #0a0810 80%)'}} />
-      <Receipt x={240} y={110} w={820} rows={rows} scroll={scroll} rot={-1.2} />
-      <div style={{position: 'absolute', left: 1180, top: 150, width: 620}}>
+      <div style={{position: 'absolute', inset: 0, transform: `scale(${1.08 - 0.08 * ramp(f, 0, A(L, 'd04', 0), easeOut)}) translateY(${(1 - ramp(f, 0, A(L, 'd04', 0), easeOut)) * 40}px)`, transformOrigin: '650px 300px'}}>
+        <Receipt x={240} y={110} w={820} rows={rows} scroll={scroll} rot={-1.2} />
+        {rows.filter((r) => f >= r.at).length === 0 && <div style={{position: 'absolute', left: 300, top: 240 + ((f * 3) % 420), width: 700, height: 3, background: 'rgba(242,184,75,0.55)', boxShadow: '0 0 18px rgba(242,184,75,0.6)'}} />}
+      </div>
+      <div style={{position: 'absolute', left: 1180, top: 200, width: 640, opacity: ramp(f, 8, 24) * (1 - ramp(f, A(L, 'd04', -6), A(L, 'd04', 6)))}}>
+        <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 86, color: T.text, lineHeight: 1.05}}>Line<br />by line.</div>
+        <div style={{marginTop: 26, display: 'inline-block', padding: '12px 22px', borderRadius: 12, border: `2px solid ${T.gold}`, background: 'rgba(242,184,75,0.12)', fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.gold, opacity: ramp(f, P(L, 'd03', 0.4), P(L, 'd03', 0.5)), transform: `scale(${0.9 + 0.1 * pop(f, P(L, 'd03', 0.4), 14)})`}}>NFDA 2023 survey · national medians</div>
+      </div>
+      <div style={{position: 'absolute', left: 1180, top: 150, width: 620, opacity: ramp(f, A(L, 'd04', -4), A(L, 'd04', 8))}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 22, letterSpacing: 6, color: T.muted}}>RUNNING TOTAL</div>
         <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 120, color: T.text, textShadow: '0 0 40px rgba(242,184,75,0.3)'}}>${commas(run)}</div>
       </div>
@@ -272,14 +279,18 @@ export const Compare: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <DarkBg tint="50,50,70" seed="cmp" />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 205, textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 30, letterSpacing: 6, color: T.gold, opacity: ramp(f, A(L, 'e09', 14), A(L, 'e09', 26))}}>SAME MODEL · THREE PLACES TO BUY</div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 120, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text}}>The same oak casket</div>
       <Svg>{cols.map(([lab, txt, v, at, c], i) => { const x = 420 + i * 540; const t = ramp(f, +at, +at + 26, easeOut); const h = v / 3500 * 420 * t;
-        return <g key={lab} opacity={t > 0 ? 1 : 0}>
+        const ghost = (1 - ramp(f, +at - 6, +at + 4)) * ramp(f, A(L, 'e09', 30), A(L, 'e09', 44));
+        return <g key={lab}>
+          {i > 0 && <g opacity={ghost}><rect x={x - 110} y={480} width={220} height={420} rx={12} fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth={4} strokeDasharray="16 12" /><text x={x} y={720} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={110} fill="rgba(255,255,255,0.35)" opacity={0.6 + 0.4 * Math.sin(f / 8 + i)}>?</text><text x={x} y={950} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={30} fill="rgba(255,255,255,0.45)">{lab}</text></g>}
+          <g opacity={t > 0 ? 1 : 0}>
           <Casket x={x} y={430} s={0.5} c="#a0703c" wood trim={P5.brass} />
           <rect x={x - 110} y={900 - h} width={220} height={h} rx={12} fill={c} stroke={INK} strokeWidth={5} />
           <text x={x} y={880 - h} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={50} fill={T.text}>{txt}</text>
           <text x={x} y={950} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={30} fill={T.text}>{lab}</text>
-        </g>; })}</Svg>
+        </g></g>; })}</Svg>
       <Src at={A(L, 'e09', 10)} text="Consumers' Checkbook survey (oak casket avg ≈ $3,488 locally vs ≈ $1,195 online); Costco listings" />
     </AbsoluteFill>
   );

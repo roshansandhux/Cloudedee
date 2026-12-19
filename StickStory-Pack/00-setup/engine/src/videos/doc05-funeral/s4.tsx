@@ -354,7 +354,10 @@ export const Fraud: React.FC<SP> = ({d, L}) => {
         <Appear at={A(L, 'j10', 2)}><Lower at={A(L, 'j10', 2)} kicker="Missouri" text="National Prearranged Services" color="#e9899a" x={110} y={150} /></Appear>
         <Svg><g opacity={ramp(f, A(L, 'j10', 0), A(L, 'j10', 14))}>
           <g transform="translate(760,640)"><rect x={-200} y={-180} width={400} height={340} rx={20} fill="#4a4a56" stroke={INK} strokeWidth={8} /><circle cx={0} cy={-10} r={90} fill="#5a5a66" stroke={INK} strokeWidth={6} /><text x={0} y={180 + 50} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={32} fill={T.text}>CUSTOMERS' MONEY</text>
-            <g transform={`rotate(${leak * 100})`}><line x1={0} y1={-90} x2={0} y2={90} stroke={T.text} strokeWidth={8} /><line x1={-90} y1={0} x2={90} y2={0} stroke={T.text} strokeWidth={8} /></g></g>
+            <g transform={`rotate(${leak * 100 + f * 0.6})`}><line x1={0} y1={-90} x2={0} y2={90} stroke={T.text} strokeWidth={8} /><line x1={-90} y1={0} x2={90} y2={0} stroke={T.text} strokeWidth={8} /></g></g>
+          <g opacity={1 - ramp(f, A(L, 'j11', -10), A(L, 'j11', 4))}><text x={1100} y={500} fontFamily={F.head} fontWeight={900} fontSize={64} fill={T.text} opacity={ramp(f, A(L, 'j10', 10), A(L, 'j10', 24))}>Prepaid funerals</text>
+            <text x={1100} y={560} fontFamily={F.head} fontWeight={800} fontSize={36} fill={T.gold} opacity={ramp(f, P(L, 'j10', 0.75), P(L, 'j10', 0.85))}>sold for decades</text>
+            {[0, 1, 2, 3, 4, 5].map((k) => { const t = pop(f, P(L, 'j10', 0.3 + k * 0.08), 12); return <g key={k} opacity={t} transform={`translate(${1110 + k * 110},${640 + (1 - t) * 30})`}><rect x={0} y={0} width={86} height={110} rx={8} fill={P5.paper} stroke={INK} strokeWidth={4} /><rect x={12} y={16} width={62} height={8} fill="#b0a898" /><rect x={12} y={34} width={48} height={8} fill="#b0a898" /><text x={43} y={92} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={26} fill="#3a7a3a">PAID</text></g>; })}</g>
           {leak > 0 && Array.from({length: 10}).map((_, i) => { const q = ((f - A(L, 'j11', 0)) / 50 + i / 10) % 1; return <Coin key={i} x={960 + q * 520} y={560 - Math.sin(q * Math.PI) * 180} r={22} />; })}
           <g opacity={leak}><text x={1500} y={480} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={36} fill={T.gold}>“personal bank”</text></g></g></Svg>
         {leak > 0 && <Person x={1500} y={1000} s={0.46} look={{hair: 'short', hairColor: '#3a3a3a', outfit: 'suit', top: '#3a3a48', accent: T.gold, skin: '#f0c3a0'}} pose="hold" mouth="smile" seed={71} flip />}
@@ -388,12 +391,20 @@ export const Insurance: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <DarkBg tint="40,40,80" seed="ins" />
       <div style={{position: 'absolute', left: 140, top: 160, width: 620}}>
-        <div style={{padding: '30px 36px', background: P5.paper, borderRadius: 8, transform: 'rotate(-2deg)', boxShadow: '0 30px 80px rgba(0,0,0,0.6)', opacity: ramp(f, A(L, 'j13', 0), A(L, 'j13', 14))}}>
+        <div style={{padding: '30px 36px', background: P5.paper, borderRadius: 8, transform: `rotate(${-2 + Math.sin(f / 30) * 0.8}deg) translateY(${Math.sin(f / 22) * 5}px)`, boxShadow: '0 30px 80px rgba(0,0,0,0.6)', opacity: ramp(f, A(L, 'j13', 0), A(L, 'j13', 14))}}>
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 36, color: INK}}>FINAL EXPENSE POLICY</div>
           <div style={{fontFamily: F.body, fontSize: 22, color: '#6a6a74', marginTop: 6}}>also sold as “burial insurance”</div>
           {[0, 1, 2, 3].map((r) => <div key={r} style={{height: 10, background: '#cfc6b0', margin: '18px 0', width: `${90 - r * 12}%`}} />)}
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 30, color: INK, opacity: ramp(f, P(L, 'j14', 0.5), P(L, 'j14', 0.6))}}>coverage: a few thousand → ≈ $25,000</div>
         </div>
+      </div>
+      <div style={{position: 'absolute', left: 900, top: 260, width: 900, opacity: ramp(f, A(L, 'j13', 6), A(L, 'j13', 18)) * (1 - ramp(f, A(L, 'j15', -8), A(L, 'j15', 2)))}}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 30}}>
+          <div style={{padding: '30px 34px', borderRadius: 18, background: 'rgba(127,191,122,0.15)', border: `3px solid ${T.green}`, fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.text, transform: `translateY(${Math.sin(f / 14) * 6}px)`}}>Life insurance<div style={{fontSize: 30, color: T.green}}>payout</div></div>
+          <svg width="160" height="60" style={{opacity: ramp(f, P(L, 'j13', 0.5), P(L, 'j13', 0.6))}}><line x1={0} y1={30} x2={130} y2={30} stroke={T.gold} strokeWidth={8} strokeDasharray="200" strokeDashoffset={200 * (1 - ramp(f, P(L, 'j13', 0.5), P(L, 'j13', 0.7)))} /><path d="M 150 30 l -26 -18 l 0 36 z" fill={T.gold} /></svg>
+          <div style={{padding: '30px 34px', borderRadius: 18, background: 'rgba(233,137,154,0.12)', border: '3px solid #e9899a', fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.text, opacity: ramp(f, P(L, 'j13', 0.65), P(L, 'j13', 0.75))}}>Funeral<div style={{fontSize: 30, color: '#e9899a'}}>bill</div></div>
+        </div>
+        <div style={{marginTop: 50, fontFamily: F.head, fontWeight: 800, fontSize: 36, color: T.gold, opacity: ramp(f, P(L, 'j14', 0.2), P(L, 'j14', 0.3))}}>Small policies, made just for this →</div>
       </div>
       <div style={{position: 'absolute', left: 900, top: 160, width: 900, opacity: ramp(f, A(L, 'j15', -4), A(L, 'j15', 10))}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 5, color: T.muted}}>ILLUSTRATIVE · $10,000 POLICY · ${monthly}/MONTH</div>

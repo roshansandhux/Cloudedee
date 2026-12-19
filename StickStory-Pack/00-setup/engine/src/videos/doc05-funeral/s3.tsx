@@ -202,8 +202,14 @@ export const HongKong: React.FC<SP> = ({d, L}) => {
         </g></Svg>
         <div style={{position: 'absolute', left: 1180, top: 180, width: 680, opacity: 1 - pub}}>
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 5, color: T.muted}}>PRIVATE DOUBLE NICHE · 2022 SURVEY</div>
-          <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 104, color: T.gold}}>HK$<Counter f0={P(L, 'f14', 0.55)} f1={P(L, 'f14', 0.9)} to={5.2} fmt={(v) => v.toFixed(1)} />M</div>
-          <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 32, color: T.text}}>≈ US$660,000</div>
+          {(() => { const top = ramp(f, P(L, 'f14', 0.5), P(L, 'f14', 0.58)); return <div style={{position: 'relative', height: 175}}>
+            <div style={{position: 'absolute', left: 0, top: 0, opacity: 1 - top, transform: `translateY(${-top * 30}px)`}}>
+              <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 84, color: T.text}}>HK$ 100,000s</div>
+              <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 32, color: T.muted}}>typical private niche</div></div>
+            <div style={{position: 'absolute', left: 0, top: 0, opacity: top, transform: `scale(${0.85 + 0.15 * top})`, transformOrigin: 'left center'}}>
+              <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 104, color: T.gold}}>HK$<Counter f0={P(L, 'f14', 0.55)} f1={P(L, 'f14', 0.9)} to={5.2} fmt={(v) => v.toFixed(1)} />M</div>
+              <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 32, color: T.text, opacity: ramp(f, P(L, 'f14', 0.85), P(L, 'f14', 0.92))}}>≈ US$660,000 · the most expensive</div></div>
+          </div>; })()}
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 34, color: '#e9899a', marginTop: 30, opacity: cab}}>for a space on a wall<br />smaller than a kitchen cabinet</div>
         </div>
         <div style={{position: 'absolute', left: 1180, top: 200, width: 680, opacity: pub}}>
