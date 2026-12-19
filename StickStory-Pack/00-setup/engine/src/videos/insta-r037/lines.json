@@ -1,0 +1,68 @@
+{
+"duration": 56.06,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 5.152,
+"text": "The easiest money you'll ever save is a fee you never pay. One village library explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 5.392,
+"t2": 9.98,
+"text": "Borrowing a book is free. Bring it back in seven days. Every day late costs one coin."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 10.22,
+"t2": 12.572,
+"text": "Seven days? Easy. I'll remember. Probably."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 12.812,
+"t2": 18.548,
+"text": "Tyler forgets. Three coins late. Then five. Then four. Twelve coins in fines, for books that were free."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 18.788,
+"t2": 26.394,
+"text": "The second villager is so scared of fines, he never borrows again. He buys every single book instead. His house is now a library."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 26.634,
+"t2": 33.976,
+"text": "Two days before it's due, I tie a string on my finger. And the book waits by my door. I've paid zero fines since forever."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 34.216,
+"t2": 37.152,
+"text": "Here's the twist. The books never cost anything. Forgetting did."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 37.392,
+"t2": 47.654,
+"text": "In real life, set up autopay for at least the minimum on your bills, and add calendar reminders a few days before each due date. Late fees are the easiest money you'll ever save."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 48.394,
+"t2": 53.017,
+"text": "Comment AUTO if you're setting it up today. And check out my channel, the link's in my bio!"
+}
+]
+}

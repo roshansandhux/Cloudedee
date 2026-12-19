@@ -1,0 +1,68 @@
+{
+"duration": 61.73,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.188,
+"text": "Why do some people start January broke? One winter festival explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.428,
+"t2": 10.394,
+"text": "The village festival is in six days. Everyone gives gifts. Three villagers each have twenty coins saved."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 10.634,
+"t2": 13.373,
+"text": "No list, no limit. I'll just grab whatever looks nice!"
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 13.613,
+"t2": 21.109,
+"text": "Tyler fills a whole basket. Then he asks the stall keeper to write the rest on his tab. January Tyler is not going to be happy."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 21.349,
+"t2": 28.456,
+"text": "The second villager panics about money so much, he gives nobody anything. He spends the festival alone, eating cold soup."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 28.697,
+"t2": 38.627,
+"text": "I write one number first. Twenty coins, total. Then I split it. Five for my daughter, four for my grandson, and so on. When the coins are gone, I start knitting."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 38.867,
+"t2": 44.338,
+"text": "Here's the twist. Nobody at the festival remembered what anything cost. They remembered who thought of them."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 44.578,
+"t2": 53.401,
+"text": "In real life, pick your total gift budget before you shop. Split it by person, write it down, and pay with cash or debit. January you will say thank you."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 54.141,
+"t2": 58.694,
+"text": "Comment LIST if you're making yours tonight. And check out my channel, the link's in my bio!"
+}
+]
+}
