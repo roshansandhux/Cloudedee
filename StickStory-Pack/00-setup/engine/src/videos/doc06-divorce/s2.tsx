@@ -18,7 +18,7 @@ export const Kitchen: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <Depth ks={[[0, 960, 540, 1.0], [A(L, 'd02', -10), 960, 600, 1.22], [A(L, 'd03', 0), 960, 560, 1.08], [d, 940, 560, 1.12]]} dof={2.5} layers={[
         {depth: 0.2, node: <><Room wall="#2a2838" wall2="#14121e" floor="#1e1a1c" fy={830} />
-          <Svg><rect x={180} y={180} width={380} height={300} fill="#0a1022" stroke={INK} strokeWidth={10} /><circle cx={460} cy={260} r={30} fill="#e8eef8" opacity={0.8} /><line x1={370} y1={180} x2={370} y2={480} stroke={INK} strokeWidth={8} />
+          <Svg><rect x={620} y={160} width={380} height={300} fill="#0a1022" stroke={INK} strokeWidth={10} /><circle cx={900} cy={240} r={30} fill="#e8eef8" opacity={0.8} /><line x1={810} y1={160} x2={810} y2={460} stroke={INK} strokeWidth={8} />
             <g transform="translate(1520,250)"><circle r={60} fill="#e8e0d0" stroke={INK} strokeWidth={6} /><line x1={0} y1={0} x2={0} y2={-40} stroke={INK} strokeWidth={5} transform={`rotate(${(f / 30) * 6})`} /><line x1={0} y1={0} x2={30} y2={0} stroke={INK} strokeWidth={6} /></g></Svg></>, blur: 1},
         {depth: 1, node: <><Svg><Table x={960} y={700} w={760} /><Lamp x={960} y={360} />
           <rect x={900} y={660} width={46} height={40} rx={6} fill="#e8e0d0" stroke={INK} strokeWidth={4} /><rect x={990} y={664} width={40} height={36} rx={6} fill="#d0d8e8" stroke={INK} strokeWidth={4} /></Svg>
@@ -127,7 +127,7 @@ export const Paths: React.FC<SP> = ({d, L}) => {
         <polyline points={wv} fill="none" stroke={T.red} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" />
         <g opacity={house}><SplitHouse x={960 + 330} y={600} s={0.8} lit={0.4} /><text x={960 + 330} y={660} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.red}>DISAGREE</text></g>
       </Svg>
-      <Appear at={A(L, 'd16', 4)}><div style={{position: 'absolute', left: 1200, top: 120, fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.green}}>UNCONTESTED<div style={{fontSize: 24, color: T.muted}}>paperwork · a signature · done</div></div></Appear>
+      <Appear at={A(L, 'd16', 4)}><div style={{position: 'absolute', left: 980, top: 150, fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.green}}>UNCONTESTED<div style={{fontSize: 24, color: T.muted}}>paperwork · a signature · done</div></div></Appear>
       <Appear at={A(L, 'd17', 4)}><div style={{position: 'absolute', left: 1300, top: 860, fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.red}}>CONTESTED<div style={{fontSize: 24, color: T.muted}}>months · or years</div></div></Appear>
       <Lower at={A(L, 'd15', 0)} out={A(L, 'd16', -4)} kicker="from here" text="two ways" color={GOLD} x={110} y={150} />
       <Ill at={A(L, 'd18', 0)} />
@@ -169,7 +169,7 @@ export const Retainer: React.FC<SP> = ({d, L}) => {
       <div style={{position: 'absolute', left: 1080, top: 260}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: T.muted}}>UPFRONT · OFTEN</div>
         <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 80, color: T.text}}>several $1,000s</div>
-        <Appear at={A(L, 'e04', 0)}><div style={{marginTop: 40, fontFamily: F.head, fontWeight: 900, fontSize: 50, color: lvl < 0.2 ? T.red : GOLD}}>{top > 0.1 ? 'Top it up →' : 'Running low…'}</div></Appear></div>
+        <Appear at={A(L, 'e04', 0)} style={{position: 'relative', inset: 'auto'}}><div style={{marginTop: 40, fontFamily: F.head, fontWeight: 900, fontSize: 50, color: lvl < 0.2 ? T.red : GOLD}}>{top > 0.1 ? 'Top it up →' : 'Running low…'}</div></Appear></div>
       <Ill text="Illustrative · retainers vary widely" />
     </AbsoluteFill>
   );
@@ -292,7 +292,7 @@ export const Market: React.FC<SP> = ({d, L}) => {
           <g opacity={fees}><path d="M 960 820 L 960 980" stroke={T.red} strokeWidth={8} /><rect x={760} y={960} width={400} height={80} rx={14} fill="rgba(255,93,93,0.18)" stroke={T.red} strokeWidth={4} /><text x={960} y={1012} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={32} fill={T.text}>THE INDUSTRY</text>
             {[0, 1, 2].map((i) => { const q = ((f / 30 + i / 3) % 1); return <Coin key={i} x={960} y={760 + q * 200} r={18} />; })}</g>
         </Svg>
-        <div style={{position: 'absolute', left: 660, width: 600, top: 380, textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.cyan, opacity: transfer}}>house + savings: spouse → spouse<br /><span style={{color: T.muted, fontSize: 24}}>a transfer, not revenue</span></div>
+        <div style={{position: 'absolute', left: 660, width: 600, top: 270, textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.cyan, opacity: transfer}}>house + savings: spouse → spouse<br /><span style={{color: T.muted, fontSize: 24}}>a transfer, not revenue</span></div>
         <div style={{position: 'absolute', left: 1180, top: 900, fontFamily: F.head, fontWeight: 900, fontSize: 34, color: T.red, opacity: fees}}>Revenue = the fees</div>
       </div>
     </AbsoluteFill>

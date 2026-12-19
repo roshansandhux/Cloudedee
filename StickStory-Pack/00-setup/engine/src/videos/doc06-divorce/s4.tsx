@@ -69,7 +69,7 @@ export const Forensic: React.FC<SP> = ({d, L}) => {
         <Appear at={P(L, 'i11', 0.6)}><div style={{position: 'absolute', left: 0, right: 0, top: 880, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 40, color: T.text}}>courts can punish it</div></Appear>
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: cost}}>
-        <div style={{position: 'absolute', left: 0, right: 0, top: 260, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 70, color: T.text}}>Forensic accountants are <span style={{color: GOLD}}>expensive</span></div>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 170, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 70, color: T.text}}>Forensic accountants are <span style={{color: GOLD}}>expensive</span></div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 460, display: 'flex', justifyContent: 'center', gap: 80}}>
           {['a lot of money', 'a lot of suspicion'].map((t, i) => <div key={t} style={{padding: '24px 40px', borderRadius: 20, border: `3px solid ${T.cyan}`, background: 'rgba(8,12,22,0.8)', fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.cyan, opacity: pop(f, P(L, 'i12', 0.45 + i * 0.2), 12)}}>{t}</div>)}</div>
       </div>
@@ -151,7 +151,7 @@ export const Business: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <DarkBg tint="50,50,70" seed="bz" />
-      <Svg><Shop x={960} y={560} s={1.6} sign="REYES HARDWARE CO." c="#4a6a8a" /></Svg>
+      <Svg><Shop x={960} y={660} s={1.6} sign="REYES HARDWARE CO." c="#4a6a8a" /></Svg>
       <Lower at={A(L, 'j10', 6)} kicker="when a business owner divorces" text="the company can be the biggest asset" color={GOLD} x={110} y={150} />
       {[['Expert A', '$2,000,000', DAN, 280], ['Expert B', '$1,000,000', CLA, 1340]].map(([n, v, c, x], i) => <div key={n as string} style={{position: 'absolute', left: x as number, top: 640, width: 320, padding: '20px 24px', background: PAPER, borderRadius: 8, transform: `rotate(${i ? 3 : -3}deg) translateY(${(1 - vals) * 40}px)`, opacity: vals, boxShadow: '0 16px 40px rgba(0,0,0,0.5)', fontFamily: F.mono, color: '#2a2a33'}}>
         <div style={{fontSize: 22, fontWeight: 700}}>VALUATION · {n as string}</div><div style={{fontSize: 44, fontWeight: 700, color: c as string}}>{v as string}</div>

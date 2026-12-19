@@ -107,9 +107,9 @@ export const Cold5: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill style={{background: '#06080f'}}>
       <div style={{position: 'absolute', left: 0, top: 0, width: 960 + (1 - right) * 960, height: 1080, overflow: 'hidden', opacity: 1 - q * 0.85}}>
         <Sky top="#1a2238" bot="#5a4a6a" sun={[480, 700, 50]} sunC="#f0c0a0" clouds={0} seed="c5" />
-        <Svg><rect x={0} y={800} width={1920} height={300} fill="#2a2a3a" />
+        <Svg><rect x={0} y={800} width={1920} height={300} fill="#2a2a3a" /></Svg>
           <Person x={480 - apart * 220} y={900} s={0.34} look={DANIEL} pose="down" mouth="flat" flip seed={1} />
-          <Person x={480 + apart * 220} y={900} s={0.34} look={CLAIRE} pose="down" mouth="flat" seed={2} /></Svg>
+          <Person x={480 + apart * 220} y={900} s={0.34} look={CLAIRE} pose="down" mouth="flat" seed={2} />
         <div style={{position: 'absolute', left: 0, width: 960, top: 150, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.text, opacity: io(f, A(L, 'k08', 4))}}>For you:<br /><span style={{color: '#e9899a'}}>the end of a relationship</span></div>
       </div>
       <div style={{position: 'absolute', left: 960, top: 0, width: 960, height: 1080, overflow: 'hidden', opacity: right * (1 - q * 0.85), background: 'linear-gradient(180deg,#0e1a14,#05100a)'}}>
@@ -139,7 +139,7 @@ export const Count: React.FC<SP> = ({d, L}) => {
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: T.muted}}>DIVORCES RECORDED · 2024</div>
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 150, color: T.text, lineHeight: 1}}>≈<Counter f0={A(L, 'a01', 10)} f1={P(L, 'a01', 0.85)} to={663000} fmt={commas} /></div>
           <div style={{fontFamily: F.head, fontWeight: 700, fontSize: 26, color: T.muted, marginTop: 10}}>45 reporting states + D.C.</div>
-          <Appear at={A(L, 'a02', 8)}><div style={{marginTop: 30, fontFamily: F.head, fontWeight: 800, fontSize: 30, color: '#ffb0a0'}}>+ a few states don't report at all</div></Appear>
+          <Appear at={A(L, 'a02', 8)} style={{position: 'relative', inset: 'auto'}}><div style={{marginTop: 30, fontFamily: F.head, fontWeight: 800, fontSize: 30, color: '#ffb0a0'}}>+ a few states don't report at all</div></Appear>
         </div>
         <Src at={A(L, 'a01', 10)} text="CDC / NCHS, 2024 (662,950 divorces, 45 states + DC)" />
       </div>

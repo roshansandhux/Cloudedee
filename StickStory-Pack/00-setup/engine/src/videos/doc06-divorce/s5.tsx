@@ -36,7 +36,7 @@ export const Budget: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <DarkBg tint="40,50,80" seed="bg" />
-      <div style={{position: 'absolute', inset: 0, opacity: 1 - Math.max(two, oecd) * 0.9}}>
+      <div style={{position: 'absolute', inset: 0, opacity: 1 - Math.max(two, oecd)}}>
         <div style={{position: 'absolute', left: 110, top: 140, fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 5, color: T.muted}}>MONTHLY HOUSEHOLD COSTS · home, utilities, groceries, cars, childcare</div>
         {col(300, [[5550, GOLD, '$5,550', A(L, 'l03', 20)]], 'Before')}
         {col(900, [[5320, CLA, '$5,320', A(L, 'l04', 10)], [3000, DAN, '$3,000', A(L, 'l05', 10)]], 'After')}
@@ -104,8 +104,8 @@ export const Gray: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <DarkBg tint="50,50,60" seed="gy" />
-      <Lower at={A(L, 'l14', 4)} kicker="happening later in life" text="gray divorce" color={GOLD} x={110} y={150} />
-      <div style={{opacity: ch * (1 - ramp(f, A(L, 'l16', -4), A(L, 'l16', 8)) * 0.8)}}>
+      <Lower at={A(L, 'l14', 4)} out={A(L, 'l16', -4)} kicker="happening later in life" text="gray divorce" color={GOLD} x={110} y={150} />
+      <div style={{opacity: ch * (1 - ramp(f, A(L, 'l16', -4), A(L, 'l16', 8)))}}>
         {[['Age 50+', '×2', 2, A(L, 'l15', 20)], ['Age 65+', '×3', 3, P(L, 'l15', 0.6)]].map(([l, t, v, at], i) => { const p = ramp(f, at as number, (at as number) + 30, easeOut);
           return <div key={l as string} style={{position: 'absolute', left: 420 + i * 620, bottom: 180, width: 380, textAlign: 'center'}}>
             <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 110, color: i ? T.red : GOLD}}>{p > 0.4 ? t : ''}</div>
@@ -132,7 +132,7 @@ export const TableScene: React.FC<SP> = ({d, L}) => {
       <div style={{position: 'absolute', left: 110, top: 150, opacity: io(f, A(L, 'm02', 0), A(L, 'm03', -4))}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: T.muted}}>THREE MONTHS IN · BOTH LAWYERS</div>
         <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 130, color: T.red}}>$<Counter f0={A(L, 'm02', 10)} f1={P(L, 'm02', 0.6)} to={20000} fmt={commas} /></div>
-        <Appear at={P(L, 'm02', 0.7)}><div style={{fontFamily: F.head, fontWeight: 900, fontSize: 40, color: T.text}}>…and still no deal on the house</div></Appear></div>
+        <Appear at={P(L, 'm02', 0.7)} style={{position: 'relative', inset: 'auto'}}><div style={{fontFamily: F.head, fontWeight: 900, fontSize: 40, color: T.text}}>…and still no deal on the house</div></Appear></div>
       <Svg o={1 - med}><SplitHouse x={1460} y={760} s={1.2} split={0.15 + Math.sin(f / 15) * 0.05} lit={0.3} /></Svg>
       <Statement text="So they try something different." at={A(L, 'm03', 0)} y={330} size={58} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 460, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 150, color: T.green, opacity: ramp(f, P(L, 'm03', 0.5), P(L, 'm03', 0.7)), letterSpacing: 6}}>MEDIATION</div>
@@ -203,17 +203,17 @@ export const Online: React.FC<SP> = ({d, L}) => {
       <DarkBg tint="30,60,80" seed="ol" />
       <div style={{position: 'absolute', inset: 0, opacity: 1 - settle}}>
         <Svg><Laptop x={700} y={820} s={1.4}>
-          <text y={-40} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill="#1a2a44">ONLINE DIVORCE · FLAT FEE</text>
+          <text y={-40} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={20} fill="#1a2a44">ONLINE DIVORCE · FLAT FEE</text>
           {[0, 1, 2].map((i) => <rect key={i} x={-150} y={-10 + i * 30} width={300 * ramp(f, A(L, 'm13', 10 + i * 12), A(L, 'm13', 30 + i * 12))} height={14} rx={6} fill="#9fb8d8" />)}
           <g opacity={ramp(f, P(L, 'm13', 0.6), P(L, 'm13', 0.75))}><rect x={-90} y={90} width={180} height={44} rx={10} fill={T.green} /><text y={120} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={24} fill="#fff">E-FILE ✓</text></g></Laptop></Svg>
         <div style={{position: 'absolute', left: 1180, top: 300}}><div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: T.muted}}>OFTEN</div>
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 80, color: T.text}}>a few $100</div>
-          <Appear at={A(L, 'm14', 0)}><div style={{fontFamily: F.head, fontWeight: 800, fontSize: 34, color: T.green, marginTop: 30, width: 600}}>uncontested divorce ≈ more like filing your taxes</div></Appear></div>
+          <Appear at={A(L, 'm14', 0)} style={{position: 'relative', inset: 'auto'}}><div style={{fontFamily: F.head, fontWeight: 800, fontSize: 34, color: T.green, marginTop: 30, width: 600}}>uncontested divorce ≈ more like filing your taxes</div></Appear></div>
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: settle}}>
         <div style={{position: 'absolute', left: 0, right: 0, top: 130, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text}}>Settled in <span style={{color: T.green}}>two</span> mediation sessions</div>
         <Svg><SplitHouse x={480} y={720} s={1} lit={0.6} /><Coin x={1360} y={600} r={50} /><Coin x={1440} y={640} r={44} />
-          <g transform="translate(1440,820)"><Calendar x={-300} y={0} cell={86} day={(i) => ((i % 7 >= 5 && Math.floor(i / 7) === 0) ? DAN : '#2a3448')} at={P(L, 'm15', 0.5)} /></g>
+          <g transform="translate(1400,660)"><Calendar x={-300} y={0} cell={86} day={(i) => ((i % 7 >= 5 && Math.floor(i / 7) % 2 === 0) ? DAN : CLA)} at={P(L, 'm15', 0.5)} /></g>
           <Dino x={1760} y={1000} s={0.55} bob={4} o={ramp(f, P(L, 'm15', 0.8), P(L, 'm15', 0.9))} /></Svg>
         <div style={{position: 'absolute', left: 300, top: 760, width: 360, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 36, color: CLA, opacity: ramp(f, P(L, 'm15', 0.15), P(L, 'm15', 0.25))}}>Claire: the house</div>
         <div style={{position: 'absolute', left: 1140, top: 300, width: 600, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 36, color: DAN, opacity: ramp(f, P(L, 'm15', 0.3), P(L, 'm15', 0.4))}}>Daniel: cash + retirement</div>

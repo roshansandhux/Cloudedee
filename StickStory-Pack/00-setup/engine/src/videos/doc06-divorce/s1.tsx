@@ -74,7 +74,7 @@ export const ScaleScene: React.FC<SP> = ({d, L}) => {
       <DarkBg tint="40,80,70" seed="scl" />
       <Svg><SplitHouse x={480} y={720} s={1.3} lit={0.7} /></Svg>
       <Person x={400} y={860} s={0.25} look={DANIEL} mouth="smile" seed={1} /><Person x={560} y={860} s={0.25} look={CLAIRE} mouth="smile" seed={2} flip />
-      {items.map((t, i) => <Appear key={t} at={P(L, 'b08', 0.04 + i * 0.13)}><Chip x={260 + (i % 2) * 260} y={160 + Math.floor(i / 2) * 76} text={t} color={T.green} size={30} /></Appear>)}
+      {items.map((t, i) => <Appear key={t} at={P(L, 'b08', 0.04 + i * 0.13)}><Chip x={170 + (i % 2) * 360} y={160 + Math.floor(i / 2) * 76} text={t} color={T.green} size={30} /></Appear>)}
       <Lower at={P(L, 'b08', 0.68)} kicker="economists call it" text="economies of scale" color={T.green} x={110} y={920} />
       <div style={{position: 'absolute', left: 1020, top: 260, width: 780, opacity: io(f, A(L, 'b09', -6))}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 5, color: T.muted, marginBottom: 20}}>COST OF LIVING (illustrative)</div>
@@ -126,7 +126,7 @@ export const Rome: React.FC<SP> = ({d, L}) => {
         <Svg><g transform={`translate(${960},${860})`} opacity={chest}><rect x={-90} y={-70} width={180} height={90} rx={8} fill="#7a4a2a" stroke={INK} strokeWidth={6} /><path d="M -90 -70 Q 0 -130 90 -70" fill="#8a5a36" stroke={INK} strokeWidth={6} />
           {[0, 1, 2, 3, 4].map((i) => <Coin key={i} x={-60 + i * 30 + chest * (i % 2 ? 120 : -120) * ramp(f, B(L, 'c01', -30), B(L, 'c01', 0))} y={-80 - (i % 2) * 10} r={16} />)}
           <text y={60} textAnchor="middle" fontFamily="Georgia, serif" fontWeight={700} fontSize={34} fill="#3a2a1a">DOWRY</text></g></Svg></>}]} />
-      <Lower at={A(L, 'c01', 8)} kicker="ancient Rome" text="either spouse could walk away" color="#9a3a2a" x={110} y={140} />
+      <Lower at={A(L, 'c01', 8)} kicker="ancient Rome" text="either spouse could walk away" color="#9a3a2a" out={A(L, 'c02', -4)} x={110} y={140} />
       <Statement text="Even 2,000 years ago, divorce was partly a financial negotiation." at={A(L, 'c02', 0)} y={130} size={46} w={1600} color="#2a1e12" hi={['financial']} hiColor="#9a3a2a" />
     </AbsoluteFill>
   );
@@ -161,7 +161,7 @@ export const Parliament: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <SepiaBg seed="pl" dark />
-      <Svg o={1 - lux * 0.6}>
+      <Svg o={1 - lux * 0.85}>
         <g transform="translate(960,560)"><rect x={-520} y={-80} width={1040} height={260} fill="#a89070" stroke={INK} strokeWidth={6} />
           {Array.from({length: 13}).map((_, i) => <rect key={i} x={-500 + i * 80} y={-40} width={36} height={180} fill="#6a5a40" stroke={INK} strokeWidth={4} />)}
           <rect x={-60} y={-380} width={120} height={300} fill="#b8a080" stroke={INK} strokeWidth={6} /><path d="M -80 -380 L 0 -470 L 80 -380 Z" fill="#8a7050" stroke={INK} strokeWidth={6} />
@@ -230,7 +230,7 @@ export const NoFault: React.FC<SP> = ({d, L}) => {
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: T.muted}}>CALIFORNIA</div>
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 120, color: T.text, lineHeight: 1}}>1969</div>
           <div style={{fontFamily: F.head, fontWeight: 700, fontSize: 30, color: T.muted, marginTop: 10}}>signed by Gov. Ronald Reagan · in effect 1970</div>
-          <Appear at={A(L, 'c12', 6)}><div style={{marginTop: 40, fontFamily: F.head, fontWeight: 900, fontSize: 48, color: T.green}}>No villain required.</div></Appear></div>
+          <Appear at={A(L, 'c12', 6)} style={{position: 'relative', inset: 'auto'}}><div style={{marginTop: 40, fontFamily: F.head, fontWeight: 900, fontSize: 48, color: T.green}}>No villain required.</div></Appear></div>
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: ramp(f, A(L, 'c13', -6), A(L, 'c13', 6))}}>
         <Svg><TileUS x={420} y={170} cell={88} color={(st, i) => (st === 'CA' ? T.green : st === 'NY' ? (ny ? GOLD : '#2a3448') : (i * 37) % 51 / 51 < spread ? '#3f9a6a' : '#2a3448')} pop={(st) => (st === 'NY' && ny ? Math.abs(Math.sin(f / 7)) : 0)} /></Svg>

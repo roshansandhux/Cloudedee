@@ -68,7 +68,7 @@ export const Divide: React.FC<SP> = ({d, L}) => {
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: T.muted}}>CLAIRE</div>
         <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 96, color: T.text}}>$255,000</div></div>
       {items.map((t, i) => { const at = P(L, 'f08', 0.2 + i * 0.1); const p = ramp(f, at, at + 40); if (f < at) return null;
-        return <div key={t} style={{position: 'absolute', left: 860 + (i - 2.5) * 150 * (1 - p), top: 560 + p * 300, opacity: 1 - p * 0.7, padding: '10px 18px', borderRadius: 10, background: 'rgba(255,93,93,0.2)', border: `2px solid ${T.red}`, fontFamily: F.head, fontWeight: 800, fontSize: 24, color: T.text, whiteSpace: 'nowrap'}}>{t}</div>; })}
+        return <div key={t} style={{position: 'absolute', left: 860 + (i - 2.5) * 150 * (1 - p), top: 560 + p * 180, opacity: 1 - p, padding: '10px 18px', borderRadius: 10, background: 'rgba(255,93,93,0.2)', border: `2px solid ${T.red}`, fontFamily: F.head, fontWeight: 800, fontSize: 24, color: T.text, whiteSpace: 'nowrap'}}>{t}</div>; })}
       <Appear at={P(L, 'f08', 0.2)} out={A(L, 'f09', 0)}><div style={{position: 'absolute', left: 0, right: 0, top: 200, textAlign: 'center', fontFamily: F.mono, fontWeight: 700, fontSize: 64, color: T.red}}>− $40,000</div></Appear>
       <Lower at={A(L, 'f07', 6)} out={A(L, 'f08', -4)} kicker="for this example" text="equal split · taxes & support aside" color={GOLD} x={110} y={150} />
       <Appear at={P(L, 'f08', 0.85)}><div style={{position: 'absolute', left: 0, right: 0, top: 920, textAlign: 'center', fontFamily: F.head, fontWeight: 700, fontSize: 26, color: T.muted}}>paid from cash and investments</div></Appear>
@@ -121,7 +121,7 @@ export const Unequal: React.FC<SP> = ({d, L}) => {
           <Appear at={P(L, 'f16', 0.6)}><div style={{position: 'absolute', left: 140, width: 680, top: 880, textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 28, color: T.red}}>withdraw early → income tax + often a penalty</div></Appear></div>
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: three}}>
-        {[['A dollar in a house', "can't spend it", CLA, '⌂'], ['A dollar in retirement', 'taxes + penalty', T.cyan, '%'], ['A dollar in the bank', 'ready to use', T.green, '$']].map(([t, s, c, ic], i) => { const k = pop(f, P(L, 'f17', 0.05 + i * 0.25), 14);
+        {[['A dollar in a house', "can't spend it", CLA, '⌂'], ['A dollar in retirement', 'taxes + penalty', T.cyan, '%'], ['A dollar in the bank', 'ready to use', T.green, '$']].map(([t, s, c, ic], i) => { const k = pop(f, P(L, 'f17', i * 0.25) - 8, 14);
           return <div key={t} style={{position: 'absolute', left: 160 + i * 560, top: 260, width: 480, textAlign: 'center', opacity: k, transform: `translateY(${(1 - k) * 40}px) rotate(${Math.sin(f / 30 + i) * 2}deg)`}}>
             <div style={{margin: '0 auto', width: 300, height: 160, borderRadius: 16, background: '#8fc48a', border: `6px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 90, color: '#2e5a2c', boxShadow: `0 0 50px ${c}55`}}>{ic}</div>
             <div style={{marginTop: 30, fontFamily: F.head, fontWeight: 900, fontSize: 38, color: T.text}}>{t}</div><div style={{fontFamily: F.head, fontWeight: 800, fontSize: 28, color: c as string}}>{s}</div></div>; })}
@@ -138,11 +138,11 @@ export const Qdro: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <DarkBg tint="40,60,80" seed="qd" />
       <Svg o={1 - niche * 0.7}>
-        <g transform="translate(360,560)"><rect x={-200} y={-150} width={400} height={300} rx={24} fill="#14223a" stroke={CLA} strokeWidth={6} /><text y={-90} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={CLA}>CLAIRE'S 401(k)</text><text y={10} textAnchor="middle" fontFamily={F.mono} fontWeight={700} fontSize={46} fill={T.text}>part = Daniel's</text></g>
+        <g transform="translate(360,560)"><rect x={-200} y={-150} width={400} height={300} rx={24} fill="#14223a" stroke={CLA} strokeWidth={6} /><text y={-90} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={CLA}>CLAIRE'S 401(k)</text><text y={10} textAnchor="middle" fontFamily={F.mono} fontWeight={700} fontSize={34} fill={T.text}>part = Daniel's</text></g>
         <g transform="translate(1560,560)"><rect x={-200} y={-150} width={400} height={300} rx={24} fill="#14223a" stroke={DAN} strokeWidth={6} /><text y={-90} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={DAN}>DANIEL'S IRA</text></g>
         <Doc x={960} y={520} w={300} h={380} title="QDRO" lines={7} stamp="APPROVED" stampC={T.green} stampO={ramp(f, P(L, 'f19', 0.4), P(L, 'f19', 0.55))} o={ramp(f, A(L, 'f19', 0), A(L, 'f19', 14))} />
         {ok > 0 && [0, 1, 2, 3].map((i) => { const q = (f / 36 + i / 4) % 1; return <Coin key={i} x={560 + q * 800} y={800 - Math.sin(q * Math.PI) * 80} r={22} o={ok * (1 - bad)} />; })}
-        <g opacity={bad} transform="translate(960,860)"><rect x={-260} y={-50} width={520} height={100} rx={16} fill="rgba(255,93,93,0.2)" stroke={T.red} strokeWidth={5} /><text y={14} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={36} fill={T.red}>done wrong: tax bill / rejected</text></g>
+        <g opacity={bad} transform="translate(960,860)"><rect x={-340} y={-50} width={680} height={100} rx={16} fill="rgba(255,93,93,0.2)" stroke={T.red} strokeWidth={5} /><text y={12} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.red}>done wrong: tax bill / rejected</text></g>
       </Svg>
       <div style={{position: 'absolute', left: 110, top: 140, fontFamily: F.head, fontWeight: 900, fontSize: 40, color: T.text, opacity: io(f, A(L, 'f19', 20), A(L, 'f21', -6))}}>Qualified Domestic Relations Order</div>
       <Appear at={P(L, 'f20', 0.15)} out={P(L, 'f20', 0.5)}><div style={{position: 'absolute', left: 0, right: 0, top: 860, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 38, color: T.green}}>no 10% early-withdrawal penalty</div></Appear>
@@ -160,7 +160,7 @@ export const IcebergScene: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill style={{background: 'linear-gradient(180deg,#0c1830 0%,#0c1830 48%,#0a2a44 48%,#041020 100%)'}}>
       <div style={{position: 'absolute', inset: 0, transform: `translateY(${-dive * 300}px)`}}>
         <Svg><Water y={520} amp={8} o={0.8} /><Iceberg x={960} y={520} s={1.3} p={dive} /></Svg>
-        <div style={{position: 'absolute', left: 860, top: 330, fontFamily: F.head, fontWeight: 900, fontSize: 34, color: '#14202e'}}>LAWYER FEES</div>
+        <div style={{position: 'absolute', left: 0, right: 0, textAlign: 'center', top: 170, fontFamily: F.head, fontWeight: 900, fontSize: 40, color: '#e8f4ff'}}>LAWYER FEES</div>
         {under.map((t, i) => <div key={t} style={{position: 'absolute', left: 560 + (i % 2) * 500, top: 620 + Math.floor(i / 2) * 90, opacity: ramp(f, P(L, 'g02', 0.2 + i * 0.07), P(L, 'g02', 0.3 + i * 0.07)), fontFamily: F.head, fontWeight: 800, fontSize: 32, color: '#cfeaff'}}>· {t}</div>)}
       </div>
       <Lower at={A(L, 'g01', 6)} out={A(L, 'g02', -4)} kicker="the costs everyone talks about" text="only the tip" color={T.cyan} x={110} y={150} />
@@ -348,7 +348,7 @@ export const Gender: React.FC<SP> = ({d, L}) => {
   const bar = (x: number, v: number, c: string, p: number, l: string) => <div style={{position: 'absolute', left: x, top: 300, width: 160, textAlign: 'center'}}>
     <div style={{height: 400, position: 'relative'}}><div style={{position: 'absolute', top: 0, left: 20, width: 120, height: 8 * v * p, background: c, borderRadius: '0 0 10px 10px'}} /></div>
     <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 48, color: c, marginTop: -390 + 8 * v * p + 10}}>{p > 0.3 ? `−${v}%` : ''}</div>
-    <div style={{position: 'absolute', top: 420, width: 160, fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.text}}>{l}</div></div>;
+    <div style={{position: 'absolute', top: 470, left: -60, width: 280, fontFamily: F.head, fontWeight: 800, fontSize: 28, color: T.text}}>{l}</div></div>;
   return (
     <AbsoluteFill>
       <DarkBg tint="50,50,70" seed="gd" />
@@ -357,7 +357,7 @@ export const Gender: React.FC<SP> = ({d, L}) => {
         <div style={{position: 'absolute', left: 200, top: 170, fontFamily: F.head, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: T.muted}}>OWN WORK INCOME</div>
         {bar(220, 17, DAN, p1, 'Men')}{bar(420, 9, CLA, p1, 'Women')}
         <div style={{position: 'absolute', left: 1000, top: 170, fontFamily: F.head, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: T.muted}}>FAMILY / HOUSEHOLD INCOME</div>
-        {bar(1020, 25, DAN, p2, 'Men (≈ half as much)')}{bar(1260, 48, CLA, p2, 'Women')}
+        {bar(1020, 25, DAN, p2, 'Men (≈ half the drop)')}{bar(1260, 48, CLA, p2, 'Women')}
         <div style={{position: 'absolute', left: 820, top: 260, width: 4, height: 560, background: T.dim}} />
       </div>
       <Statement text="Divorce makes almost everyone poorer. Just in different ways." at={A(L, 'h18', 0)} y={890} size={42} w={1700} hi={['different', 'ways.']} />
