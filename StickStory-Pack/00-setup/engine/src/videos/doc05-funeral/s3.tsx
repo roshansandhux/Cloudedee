@@ -117,7 +117,7 @@ export const Decades: React.FC<SP> = ({d, L}) => {
         <Svg><PlotMap x={250} y={200} cols={22} rows={11} cell={60} fill={f < A(L, 'f08', 0) ? 0.06 : 0.06 + fillT * 0.94} seed="dec" />
           {care > 0 && <g opacity={care}>{[0, 1, 2].map((i) => { const q = ((f / 120) + i / 3) % 1; return <g key={i} transform={`translate(${250 + q * 1320},${250 + i * 240})`}><rect x={-26} y={-16} width={52} height={32} rx={6} fill="#d04a3a" stroke={INK} strokeWidth={4} /><circle cx={-16} cy={18} r={8} fill={INK} /><circle cx={16} cy={18} r={8} fill={INK} /><line x1={-26} y1={-10} x2={-60} y2={-40} stroke={INK} strokeWidth={5} /></g>; })}</g>}
         </Svg>
-        <div style={{position: 'absolute', left: 250, top: 900, fontFamily: F.head, fontWeight: 900, fontSize: 90, color: T.text, opacity: ramp(f, A(L, 'f08', -4), A(L, 'f08', 6))}}>{year}<span style={{fontSize: 34, color: T.muted, marginLeft: 24}}>{Math.round(Math.min(1, 0.06 + fillT * 0.94) * 100)}% sold</span></div>
+        <div style={{position: 'absolute', left: 250, top: 900, fontFamily: F.head, fontWeight: 900, fontSize: 90, color: T.text, opacity: ramp(f, A(L, 'f08', -4), A(L, 'f08', 6)) * (1 - fund)}}>{year}<span style={{fontSize: 34, color: T.muted, marginLeft: 24}}>{Math.round(Math.min(1, 0.06 + fillT * 0.94) * 100)}% sold</span></div>
       </div>
       <Statement text="Its product runs out." at={A(L, 'f07', 4)} out={A(L, 'f08', -2)} y={420} size={96} hi={['runs', 'out.']} hiColor="#e9899a" />
       {fillT >= 0.999 && care < 1 && <Stamp x={1180} y={520} at={B(L, 'f08', -10)} out={A(L, 'f09', 20)} text="SOLD OUT" color={T.red} rot={-10} size={80} />}
@@ -289,7 +289,7 @@ export const GWhy: React.FC<SP> = ({d, L}) => {
         </g>; })}</Svg>
         {bars.map(([t, v, c, at, lbl], i) => <Appear key={t} at={at + 24}><div style={{position: 'absolute', left: 180 + v / 8300 * 1050 + 30, top: 388 + i * 200, fontFamily: F.head, fontWeight: 900, fontSize: 56, color: c}}>{lbl}</div></Appear>)}
         <Appear at={P(L, 'g06', 0.6)}><div style={{position: 'absolute', left: 1300, top: 570, width: 460, padding: '18px 24px', borderRadius: 14, background: 'rgba(8,14,26,0.88)', border: `2px solid ${T.gold}`, fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.text}}>≈ $2,000 less<div style={{fontSize: 24, color: T.muted, marginTop: 6}}>before cemetery costs cremation can skip</div></div></Appear>
-        <Appear at={P(L, 'g07', 0.4)}><div style={{position: 'absolute', left: 700, top: 800, width: 460, fontFamily: F.head, fontWeight: 700, fontSize: 24, color: T.muted}}>no embalming · no viewing · no ceremony at the funeral home</div></Appear>
+        <Appear at={P(L, 'g07', 0.4)}><div style={{position: 'absolute', left: 180, top: 880, width: 900, fontFamily: F.head, fontWeight: 700, fontSize: 26, color: T.muted}}>no embalming · no viewing · no ceremony at the funeral home</div></Appear>
         <Src at={A(L, 'g06', 8)} text="NFDA 2023 General Price List Study, national medians" />
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: life}}>
