@@ -69,6 +69,8 @@ import { Doc04Full, DOC04_FULL_DUR } from "./videos/doc04-insurance/Full";
 import { Doc04Thumb1, Doc04Thumb2, Doc04Thumb3 } from "./videos/doc04-insurance/Thumbs";
 import { Doc05Thumb1, Doc05Thumb2, Doc05Thumb3 } from "./videos/doc05-funeral/Thumbs";
 import { Doc05Full, DOC05_FULL_DUR } from "./videos/doc05-funeral/Full";
+import { Doc06Thumb1, Doc06Thumb2, Doc06Thumb3 } from "./videos/doc06-divorce/Thumbs";
+import { Doc06Full, DOC06_FULL_DUR } from "./videos/doc06-divorce/Full";
 import { Doc02Thumb1, Doc02Thumb2, Doc02Thumb3 } from "./videos/doc02-squid/Thumbs";
 import { Doc02Short1, DOC02_SHORT1_DUR } from "./videos/doc02-squid/short1/Short1";
 import { Doc02Short2, DOC02_SHORT2_DUR } from "./videos/doc02-squid/short1/Short2";
@@ -212,6 +214,10 @@ export const Root: React.FC = () => <>
       <Composition id="Doc05Thumb1" component={Doc05Thumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc05Thumb2" component={Doc05Thumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc05Thumb3" component={Doc05Thumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc06Full" component={Doc06Full} durationInFrames={DOC06_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
+      <Composition id="Doc06Thumb1" component={Doc06Thumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc06Thumb2" component={Doc06Thumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
+      <Composition id="Doc06Thumb3" component={Doc06Thumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc03Short1" component={Doc03Short1} durationInFrames={DOC03_SHORT1_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Doc03Short2" component={Doc03Short2} durationInFrames={DOC03_SHORT2_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Doc03Full" component={Doc03Full} durationInFrames={DOC03_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
