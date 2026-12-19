@@ -16,7 +16,7 @@ export const Svg: React.FC<{children: React.ReactNode; o?: number; style?: React
 export const Lower: React.FC<{at: number; out?: number; kicker?: string; text: string; color?: string; x?: number; y?: number}> = ({at, out, kicker, text, color = T.cyan, x = 110, y = 860}) => {
   const f = useCurrentFrame(); const t = ramp(f, at, at + 16, easeOut) * (out !== undefined ? 1 - ramp(f, out, out + 12) : 1); if (t <= 0) return null;
   return (
-    <div style={{position: 'absolute', left: x, top: y, opacity: t, transform: `translateX(${(1 - t) * -30}px)`}}>
+    <div style={{position: 'absolute', left: x - 18, top: y - 14, padding: '14px 26px 16px 18px', borderRadius: 14, background: 'rgba(6,9,16,0.62)', opacity: t, transform: `translateX(${(1 - t) * -30}px)`}}>
       <div style={{width: 64 * t, height: 3, background: color, marginBottom: 14}} />
       {kicker && <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 20, letterSpacing: 6, color, textTransform: 'uppercase', marginBottom: 6}}>{kicker}</div>}
       <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 40, color: T.text, textShadow: '0 2px 16px rgba(0,0,0,0.9)'}}>{text}</div>

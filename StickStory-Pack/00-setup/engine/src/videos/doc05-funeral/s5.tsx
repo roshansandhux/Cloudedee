@@ -37,7 +37,7 @@ const WorldPins: React.FC<{L: SP['L']; hi?: string; o?: number}> = ({L, hi, o = 
 export const MapScene: React.FC<SP> = ({d, L}) => (
   <AbsoluteFill style={{background: '#060d18'}}>
     <ZoomFrom at={0} from={0.5}><WorldPins L={L} /></ZoomFrom>
-    <Lower at={A(L, 'm01', 4)} kicker="chapter eleven" text="Every culture pays differently" color={T.cyan} x={110} y={140} />
+    <Lower at={A(L, 'm01', 4)} kicker="chapter eleven" text="Every culture pays differently" color={T.cyan} x={110} y={880} />
     <div style={{position: 'absolute', left: 72, top: 1010, opacity: 0.7, fontFamily: F.body, fontWeight: 600, fontSize: 18, color: T.muted}}>Local averages, not directly comparable · NFDA 2023, SunLife 2025, Kamakura Shinsho 2024</div>
   </AbsoluteFill>
 );
@@ -71,7 +71,7 @@ export const Japan: React.FC<SP> = ({d, L}) => {
       <Svg>
         <g transform="translate(960,520)"><rect x={-260} y={-260} width={520} height={360} rx={10} fill="#e8e0d0" stroke={INK} strokeWidth={7} />{[-1, 0, 1].map((k) => <rect key={k} x={-220 + (k + 1) * 150} y={-230} width={120} height={300} fill="#f4efe6" stroke="#c8bea8" strokeWidth={3} />)}
           <rect x={-60} y={-200} width={120} height={150} fill="#2a2a34" stroke={P5.brass} strokeWidth={6} /><Lily x={-160} y={90} s={1.1} /><Lily x={160} y={90} s={1.1} /><Candle x={-80} y={90} s={0.8} seed={1} /><Candle x={80} y={90} s={0.8} seed={2} /></g>
-        {Array.from({length: guests}).map((_, i) => { const row = Math.floor(i / 16), col = i % 16; return <g key={i} transform={`translate(${360 + col * 80},${740 + row * 60})`}><circle cx={0} cy={-26} r={14} fill="#2a2a34" /><rect x={-16} y={-12} width={32} height={36} rx={10} fill="#1e1e26" /></g>; })}
+        {Array.from({length: guests}).map((_, i) => { const row = Math.floor(i / 16), col = i % 16; return <g key={i} transform={`translate(${360 + col * 80},${740 + row * 60})`}><circle cx={0} cy={-26} r={14} fill="#5a5a68" /><rect x={-16} y={-12} width={32} height={36} rx={10} fill="#44444f" /></g>; })}
       </Svg>
       <Lower at={A(L, 'm03', 2)} kicker="Japan" text="From grand to family-only" color="#e9899a" x={110} y={140} />
       <div style={{position: 'absolute', left: 1440, top: 160, width: 420, opacity: ramp(f, P(L, 'm03', 0.65), P(L, 'm03', 0.75))}}>
@@ -141,9 +141,9 @@ export const Lesson: React.FC<SP> = ({d, L}) => {
   const f = useCurrentFrame(); const p = ramp(f, A(L, 'm09', -4), A(L, 'm09', 10)); const nxt = ramp(f, A(L, 'm10', 0), A(L, 'm10', 14));
   return (
     <AbsoluteFill style={{background: '#060d18'}}>
-      <div style={{position: 'absolute', inset: 0, opacity: 1 - p * 0.75}}><WorldPins L={L} /></div>
-      <Statement text="Different places. Different traditions." at={A(L, 'm08', 2)} out={A(L, 'm09', -4)} y={110} size={60} />
-      <Appear at={P(L, 'm08', 0.6)} out={A(L, 'm09', -4)}><div style={{position: 'absolute', left: 0, right: 0, top: 200, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 60, color: T.gold}}>The same pattern.</div></Appear>
+      <div style={{position: 'absolute', inset: 0, opacity: 0.45 - p * 0.25}}><WorldPins L={L} /></div>
+      <Statement text="Different places. Different traditions." at={A(L, 'm08', 2)} out={A(L, 'm09', -4)} y={380} size={64} />
+      <Appear at={P(L, 'm08', 0.6)} out={A(L, 'm09', -4)}><div style={{position: 'absolute', left: 0, right: 0, top: 500, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 72, color: T.gold}}>The same pattern.</div></Appear>
       <div style={{position: 'absolute', inset: 0, opacity: p * (1 - nxt)}}>
         <div style={{position: 'absolute', left: 0, right: 0, top: 300, display: 'flex', justifyContent: 'center', gap: 40}}>{['LOVE', 'STATUS', 'RESPECT'].map((w, i) => <div key={w} style={{padding: '18px 40px', borderRadius: 16, border: `3px solid ${T.gold}`, background: 'rgba(8,12,22,0.9)', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text, opacity: ramp(f, P(L, 'm09', 0.1 + i * 0.12), P(L, 'm09', 0.18 + i * 0.12))}}>{w}</div>)}</div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 520, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 120, color: '#e9899a', opacity: ramp(f, P(L, 'm09', 0.5), P(L, 'm09', 0.6))}}>↓</div>
@@ -219,7 +219,7 @@ export const Digital: React.FC<SP> = ({d, L}) => {
       <div style={{position: 'absolute', inset: 0, opacity: ai * (1 - tier)}}>
         <div style={{position: 'absolute', left: 560, top: 160, width: 800, height: 640, borderRadius: 30, background: '#0e0c16', border: `3px solid ${T.cyan}`, transform: `translateX(${glitch}px)`}}>
           <div style={{padding: '20px 30px', fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 4, color: T.cyan}}>AI MEMORIAL · trained on messages + voice</div>
-          {[['Hi sweetheart. Did you water the tomatoes?', true], ['…Dad?', false]].map(([m, them], i) => <div key={i} style={{margin: '24px 30px', display: 'flex', justifyContent: them ? 'flex-start' : 'flex-end', opacity: ramp(f, P(L, 'n07', 0.25 + i * 0.2), P(L, 'n07', 0.3 + i * 0.2))}}><div style={{maxWidth: 520, padding: '18px 26px', borderRadius: 22, background: them ? '#2a2a3a' : T.cyan, color: them ? T.text : '#05080f', fontFamily: F.body, fontWeight: 700, fontSize: 32}}>{m as string}</div></div>)}
+          {[['Hi sweetheart. How was your day?', true], ['…Mom?', false]].map(([m, them], i) => <div key={i} style={{margin: '24px 30px', display: 'flex', justifyContent: them ? 'flex-start' : 'flex-end', opacity: ramp(f, P(L, 'n07', 0.25 + i * 0.2), P(L, 'n07', 0.3 + i * 0.2))}}><div style={{maxWidth: 520, padding: '18px 26px', borderRadius: 22, background: them ? '#2a2a3a' : T.cyan, color: them ? T.text : '#05080f', fontFamily: F.body, fontWeight: 700, fontSize: 32}}>{m as string}</div></div>)}
         </div>
         <Appear at={P(L, 'n07', 0.6)}><Chip x={250} y={860} text="comforting to some" color={T.green} size={28} /></Appear>
         <Appear at={P(L, 'n07', 0.75)}><Chip x={1300} y={860} text="deeply unsettling to others" color="#e9899a" size={28} /></Appear>
@@ -274,16 +274,16 @@ export const Service: React.FC<SP> = ({d, L}) => {
       <Depth ks={[[0, 960, 600, 1.05], [A(L, 'o02', 0), 900, 580, 1.15], [d, 1000, 600, 1.22]]} dof={2.5} layers={[
         {depth: 0.05, node: <AbsoluteFill style={{background: 'linear-gradient(180deg,#bcd4ec 0%,#eef2f4 60%)'}} />},
         {depth: 0.25, node: <Svg><path d="M 0 640 Q 480 590 960 630 T 1920 610 L 1920 1080 L 0 1080 Z" fill="#9ab08a" /><path d={`M 0 700 Q 600 ${680 + Math.sin(f / 30) * 5} 1200 700 T 1920 690 L 1920 720 Q 1300 740 900 725 T 0 730 Z`} fill="#a8c4d8" /></Svg>, blur: 2},
-        {depth: 0.55, node: <Svg>{Array.from({length: 18}).map((_, i) => { const x = 220 + i * 86 + random('sv' + i) * 20; const bus = i >= 13; return <g key={i} transform={`translate(${x},${800 + (i % 2) * 14})`}><circle cx={0} cy={-90} r={20} fill={['#e6b08c', '#c98e66', '#8a5a3a', '#f0c3a0'][i % 4]} />{bus && <path d="M -22 -100 Q 0 -126 22 -100 L 30 -100 L 30 -94 L -22 -94 Z" fill="#2f4466" />}<rect x={-24} y={-70} width={48} height={74} rx={14} fill={bus ? '#5e7fb0' : '#2a2a34'} /></g>; })}</Svg>, blur: 0.8},
-        {depth: 1, node: <><Svg><rect x={0} y={940} width={1920} height={140} fill="#6a8a54" /><Casket x={960} y={930} s={0.85} c="#8fb4dc" trim="#d8dde6" /><Wreath x={1260} y={820} s={0.7} /><Lily x={680} y={940} s={1.2} />
-          <g opacity={basket} transform={`translate(1380,${960 - basket * 10})`}><path d="M -70 0 L -56 -60 L 56 -60 L 70 0 Z" fill="#b08040" stroke={INK} strokeWidth={5} /><path d="M -50 -60 Q 0 -130 50 -60" fill="none" stroke="#8a6030" strokeWidth={7} /><Tomato x={0} y={-64} s={0.7} n={5} /></g></Svg>
-          <Person x={520} y={1060} s={0.46} look={LEO_BLACK} pose={poem > 0 ? 'hold' : 'down'} mouth={poem > 0 && Math.floor(f / 6) % 2 === 0 ? 'o' : 'flat'} seed={101} prop={poem > 0 ? <rect x={-40} y={-30} width={80} height={56} fill={P5.paper} stroke={INK} strokeWidth={4} /> : undefined} />
-          <Person x={300} y={1060} s={0.46} look={MARIA_BLACK} pose="down" mouth="flat" brow="worry" seed={102} /></>},
+        {depth: 0.55, node: <Svg>{Array.from({length: 18}).map((_, i) => { const x = 400 + i * 80 + random('sv' + i) * 20; const bus = i >= 13; return <g key={i} transform={`translate(${x},${800 + (i % 2) * 14})`}><circle cx={0} cy={-90} r={20} fill={['#e6b08c', '#c98e66', '#8a5a3a', '#f0c3a0'][i % 4]} />{bus && <path d="M -22 -100 Q 0 -126 22 -100 L 30 -100 L 30 -94 L -22 -94 Z" fill="#2f4466" />}<rect x={-24} y={-70} width={48} height={74} rx={14} fill={bus ? '#5e7fb0' : '#2a2a34'} /></g>; })}</Svg>, blur: 0.8},
+        {depth: 1, node: <><Svg><rect x={0} y={940} width={1920} height={140} fill="#6a8a54" /><Casket x={1120} y={930} s={0.85} c="#8fb4dc" trim="#d8dde6" /><Wreath x={1420} y={820} s={0.7} /><Lily x={860} y={940} s={1.2} />
+          <g opacity={basket} transform={`translate(1560,${960 - basket * 10})`}><path d="M -70 0 L -56 -60 L 56 -60 L 70 0 Z" fill="#b08040" stroke={INK} strokeWidth={5} /><path d="M -50 -60 Q 0 -130 50 -60" fill="none" stroke="#8a6030" strokeWidth={7} /><Tomato x={0} y={-64} s={0.7} n={5} /></g></Svg>
+          <Person x={720} y={1060} s={0.46} look={LEO_BLACK} pose={poem > 0 ? 'hold' : 'down'} mouth={poem > 0 && Math.floor(f / 6) % 2 === 0 ? 'o' : 'flat'} seed={101} prop={poem > 0 ? <rect x={-40} y={-30} width={80} height={56} fill={P5.paper} stroke={INK} strokeWidth={4} /> : undefined} />
+          <Person x={520} y={1060} s={0.46} look={MARIA_BLACK} pose="down" mouth="flat" brow="worry" seed={102} /></>},
       ]} />
       <Lower at={A(L, 'o01', 4)} out={A(L, 'o02', -4)} kicker="chapter thirteen" text="A cold, bright Saturday · 40 people" color="#3a6a9a" x={110} y={120} />
       <Appear at={P(L, 'o01', 0.6)} out={A(L, 'o02', -2)}><div style={{position: 'absolute', left: 1360, top: 380, fontFamily: F.head, fontWeight: 900, fontSize: 30, color: '#2f4466'}}>his bus route coworkers ↓</div></Appear>
-      <NameTag x={420} y={560} at={A(L, 'o02', 2)} out={P(L, 'o02', 0.55)} name="Leo reads a poem" color="#e8a060" />
-      <NameTag x={1240} y={560} at={P(L, 'o02', 0.6)} name="tomatoes from Walter's garden" color={T.red} />
+      <NameTag x={600} y={560} at={A(L, 'o02', 2)} out={P(L, 'o02', 0.55)} name="Leo reads a poem" color="#e8a060" />
+      <NameTag x={1400} y={600} at={P(L, 'o02', 0.6)} name="tomatoes from Walter's garden" color={T.red} />
     </AbsoluteFill>
   );
 };
@@ -311,7 +311,7 @@ export const Final: React.FC<SP> = ({d, L}) => {
           <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${cover * 100}%`, background: T.gold}} />
           <div style={{position: 'absolute', left: 20, top: 14, fontFamily: F.head, fontWeight: 900, fontSize: 34, color: INK}}>folder ≈ {Math.round(cover * 100)}%</div></div>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 32, color: T.text, marginTop: 20}}>Maria paid the rest over the next year.</div>
-        <svg width="700" height="260"><Folder x={200} y={150} s={0.9} open={0.6} /></svg>
+        <svg width="700" height="420"><Folder x={260} y={260} s={0.9} open={0.6} /></svg>
       </div>
       <div style={{position: 'absolute', left: 72, top: 1010, opacity: 0.7, fontFamily: F.body, fontWeight: 600, fontSize: 18, color: T.muted}}>Fictional family · typical US prices</div>
     </AbsoluteFill>
@@ -379,8 +379,8 @@ export const Rights: React.FC<SP> = ({d, L}) => {
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: gift}}>
         <Svg><Folder x={960} y={640} s={1.5} text="Our wishes." text2="So you don't have to guess." open={ramp(f, P(L, 'o13', 0.5), P(L, 'o13', 0.75))} rot={-2} /></Svg>
-        <Statement text="The kindest gift might not be an expensive funeral." at={A(L, 'o13', 4)} y={120} size={56} w={1600} color={T.muted} />
-        <Appear at={P(L, 'o13', 0.6)}><div style={{position: 'absolute', left: 0, right: 0, top: 230, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 90, color: T.gold}}>It might be a plan.</div></Appear>
+        <Statement text="The kindest gift might not be an expensive funeral." at={A(L, 'o13', 4)} y={150} size={56} w={1600} color={T.muted} />
+        <Appear at={P(L, 'o13', 0.6)}><div style={{position: 'absolute', left: 0, right: 0, top: 250, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 90, color: T.gold}}>It might be a plan.</div></Appear>
       </div>
       <Src at={A(L, 'o12', 8)} text="FTC Funeral Rule & “Shopping for Funeral Services”" />
     </AbsoluteFill>

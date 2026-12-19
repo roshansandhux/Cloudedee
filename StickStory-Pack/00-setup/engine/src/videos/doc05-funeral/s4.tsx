@@ -51,8 +51,8 @@ export const Pressure: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <DarkBg tint="60,30,50" seed="prs" />
-      <Statement text="Almost every condition that makes people spend more." at={A(L, 'h04', 2)} y={90} size={50} w={1600} hi={['spend', 'more.']} hiColor={T.gold} />
-      {forces.map(([t, s, c, at, ic], i) => { const k = pop(f, at, 18); if (f < at) return null; const x = 170 + (i % 2) * 800, y = 270 + Math.floor(i / 2) * 370; const lvl = ramp(f, at + 6, at + 50, easeOut);
+      <Statement text="Almost every condition that makes people spend more." at={A(L, 'h04', 2)} y={150} size={46} w={1600} hi={['spend', 'more.']} hiColor={T.gold} />
+      {forces.map(([t, s, c, at, ic], i) => { const k = pop(f, at, 18); if (f < at) return null; const x = 170 + (i % 2) * 800, y = 290 + Math.floor(i / 2) * 360; const lvl = ramp(f, at + 6, at + 50, easeOut);
         return <div key={t} style={{position: 'absolute', left: x, top: y, width: 760, height: 330, borderRadius: 22, background: 'rgba(8,10,20,0.85)', border: `2px solid ${c}`, opacity: k, transform: `scale(${0.85 + 0.15 * k})`}}>
           <svg width="300" height="330" style={{position: 'absolute', left: 0, top: 0}}><g transform="translate(150,170)">
             <path d="M -110 40 A 120 120 0 0 1 110 40" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth={22} strokeLinecap="round" />
@@ -79,7 +79,7 @@ export const Guilt: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <Depth ks={[[0, 960, 560, 1.0], [d, 960, 520, 1.12]]} dof={3} layers={[
         {depth: 0.15, node: <><AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 70% at 50% 40%, #3a2a36, #0a080c 85%)'}} /><Beams x={960} o={0.14} /></>},
-        {depth: 1, node: <Svg><g transform="translate(960,330)">
+        {depth: 1, node: <Svg><g transform="translate(960,420)">
           <rect x={-12} y={0} width={24} height={480} fill="#8a7a5a" stroke={INK} strokeWidth={5} /><path d="M -110 480 L 110 480 L 70 440 L -70 440 Z" fill="#8a7a5a" stroke={INK} strokeWidth={5} />
           <g transform={`rotate(${ang})`}>
             <rect x={-420} y={-10} width={840} height={20} rx={10} fill="#b8a06a" stroke={INK} strokeWidth={5} />
@@ -87,9 +87,9 @@ export const Guilt: React.FC<SP> = ({d, L}) => {
             <g transform={`translate(400,0) rotate(${-ang})`}><line x1={0} y1={0} x2={-80} y2={160} stroke={INK} strokeWidth={3} /><line x1={0} y1={0} x2={80} y2={160} stroke={INK} strokeWidth={3} /><path d="M -110 160 Q 0 220 110 160 Z" fill="#8a7a5a" stroke={INK} strokeWidth={5} /><text x={0} y={140} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={110} fill="#e9899a">♥</text></g>
           </g></g></Svg>},
       ]} />
-      <Statement text="Nobody wants to choose the cheapest option for someone they loved." at={A(L, 'h09', 4)} out={A(L, 'h10', -4)} y={90} size={52} w={1600} hi={['cheapest']} hiColor="#e9899a" />
-      <Appear at={P(L, 'h10', 0.35)} out={A(L, 'h11', -4)}><div style={{position: 'absolute', left: 0, right: 0, top: 90, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text}}>As if the price measured <span style={{color: '#e9899a'}}>how much you cared.</span></div></Appear>
-      <Appear at={A(L, 'h11', 0)}><div style={{position: 'absolute', left: 0, right: 0, top: 80, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 110, color: T.gold}}>It doesn't.</div></Appear>
+      <Statement text="Nobody wants to choose the cheapest option for someone they loved." at={A(L, 'h09', 4)} out={A(L, 'h10', -4)} y={150} size={52} w={1600} hi={['cheapest']} hiColor="#e9899a" />
+      <Appear at={P(L, 'h10', 0.35)} out={A(L, 'h11', -4)}><div style={{position: 'absolute', left: 0, right: 0, top: 150, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text}}>As if the price measured <span style={{color: '#e9899a'}}>how much you cared.</span></div></Appear>
+      <Appear at={A(L, 'h11', 0)}><div style={{position: 'absolute', left: 0, right: 0, top: 130, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 110, color: T.gold}}>It doesn't.</div></Appear>
       <Appear at={P(L, 'h11', 0.5)}><div style={{position: 'absolute', left: 0, right: 0, top: 940, textAlign: 'center', fontFamily: F.head, fontWeight: 700, fontSize: 34, color: T.muted}}>but in that room, it can feel that way</div></Appear>
     </AbsoluteFill>
   );
@@ -140,8 +140,8 @@ export const Sweep: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <DarkBg tint="30,50,90" seed="swp" />
       <div style={{position: 'absolute', inset: 0, opacity: (1 - truth) * (1 - honest)}}>
-        <Svg><IconGrid x={150} y={260} cols={25} n={N} gap={44} lit={N} at={P(L, 'h16', 0.4)} dur={60} icon={(x, y, on, i, t) => { const isBad = badSet.has(i) && bad > random('swb' + i); return <g key={i} transform={`translate(${x},${y})`} opacity={t}><rect x={-12} y={-18} width={24} height={36} rx={5} fill={isBad ? T.red : on ? '#8fb8e0' : '#2a3a50'} stroke={INK} strokeWidth={2} /></g>; }} /></Svg>
-        <div style={{position: 'absolute', left: 150, top: 120, fontFamily: F.head, fontWeight: 900, fontSize: 72, color: T.text}}>250+ <span style={{fontSize: 34, color: T.muted}}>undercover calls · FTC · 2023</span></div>
+        <Svg><IconGrid x={150} y={300} cols={25} n={N} gap={44} lit={N} at={P(L, 'h16', 0.4)} dur={60} icon={(x, y, on, i, t) => { const isBad = badSet.has(i) && bad > random('swb' + i); return <g key={i} transform={`translate(${x},${y})`} opacity={t}><rect x={-12} y={-18} width={24} height={36} rx={5} fill={isBad ? T.red : on ? '#8fb8e0' : '#2a3a50'} stroke={INK} strokeWidth={2} /></g>; }} /></Svg>
+        <div style={{position: 'absolute', left: 150, top: 150, fontFamily: F.head, fontWeight: 900, fontSize: 72, color: T.text}}>250+ <span style={{fontSize: 34, color: T.muted}}>undercover calls · FTC · 2023</span></div>
         <div style={{position: 'absolute', left: 1320, top: 720, opacity: bad, fontFamily: F.head, fontWeight: 900, fontSize: 96, color: T.red}}>39<div style={{fontSize: 30, color: T.text}}>calls with violations</div></div>
         <Box x={150} y={760} w={1000} at={P(L, 'h17', 0.5)} c={T.red} size={36}>“Local law <i>requires</i> embalming.”</Box>
         <Stamp x={800} y={800} at={P(L, 'h17', 0.8)} text="FALSE" color={T.red} rot={-10} size={80} />
@@ -176,12 +176,12 @@ export const Street: React.FC<SP> = ({d, L}) => {
   const f = useCurrentFrame(); const q = ramp(f, P(L, 'i02', 0.4), P(L, 'i02', 0.6));
   return (
     <AbsoluteFill>
-      <Depth ks={[[0, 960, 560, 1.0], [A(L, 'i02', 0), 1000, 560, 1.15], [d, 1080, 470, 1.45]]} dof={2.5} layers={[
+      <Depth ks={[[0, 960, 560, 1.0], [A(L, 'i02', 0), 1000, 560, 1.15], [d, 980, 520, 1.3]]} dof={2.5} layers={[
         {depth: 0.05, node: <AbsoluteFill style={{background: 'linear-gradient(180deg,#9cc0e0 0%,#e8e4d4 75%)'}} />},
         {depth: 0.3, node: <Svg><Skyline y={760} c="#a8b4c4" lights={0} seed="st1" h={1.2} /></Svg>, blur: 2},
         {depth: 1, node: <><Svg><rect x={0} y={880} width={1920} height={200} fill="#9a958a" /><rect x={0} y={870} width={1920} height={16} fill="#b8b2a4" />
           <FuneralHome x={1080} y={880} s={0.8} lit={0} sign="HENDRICKS & SONS" small="FUNERAL HOME · EST. 1966" corp={q} /></Svg>
-          <Person x={420} y={1040} s={0.48} look={MARIA_BLACK} pose="down" mouth="flat" brow="worry" seed={51} /></>},
+          <Person x={560} y={1040} s={0.48} look={MARIA_BLACK} pose="down" mouth="flat" brow="worry" seed={51} /></>},
       ]} />
       <Lower at={A(L, 'i01', 6)} out={A(L, 'i02', -2)} kicker="chapter nine" text="Same family name for sixty years" color={T.gold} x={110} y={150} />
       <Appear at={P(L, 'i02', 0.15)}><div style={{position: 'absolute', left: 110, top: 150, width: 640, fontFamily: F.head, fontWeight: 900, fontSize: 48, color: INK}}>A small local business?<div style={{fontSize: 34, color: '#5a3a3a', marginTop: 8, opacity: q}}>Most families don't actually know.</div></div></Appear>
@@ -235,14 +235,14 @@ export const Why: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <DarkBg tint="60,50,30" seed="why" />
       <div style={{position: 'absolute', inset: 0, opacity: 1 - price}}>
-        <Statement text="Scale changes the math." at={A(L, 'i08', 0)} y={70} size={64} hi={['math.']} />
+        <Statement text="Scale changes the math." at={A(L, 'i08', 0)} y={150} size={60} hi={['math.']} />
         <Svg>
           {homes.map(([x, y], i) => <g key={i}><line x1={960} y1={560} x2={x} y2={y} stroke={T.gold} strokeWidth={3} opacity={ramp(f, A(L, 'i09', -10), A(L, 'i09', 10)) * 0.6} /><FuneralHome x={x} y={y + 70} s={0.2} sign="" small="" lit={0.7} /></g>)}
           {ramp(f, P(L, 'i09', 0.6), P(L, 'i09', 0.7)) > 0 && [0, 1].map((k) => { const q = ((f - P(L, 'i09', 0.6)) / 90 + k / 2) % 1; const i0 = Math.floor(q * 6) % 6, i1 = (i0 + 1) % 6; const u = (q * 6) % 1; const x = homes[i0][0] + (homes[i1][0] - homes[i0][0]) * u; const y = homes[i0][1] + (homes[i1][1] - homes[i0][1]) * u; return <Hearse key={k} x={x} y={y + 40} s={0.18} flip={homes[i1][0] < homes[i0][0]} />; })}
           <circle cx={960} cy={560} r={90} fill="#2a2418" stroke={T.gold} strokeWidth={5} /><text x={960} y={572} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.gold}>HUB</text>
         </Svg>
         <div style={{position: 'absolute', left: 1440, top: 200, width: 420}}>{shared.slice(0, nShared).map(([t]) => <div key={t} style={{marginBottom: 14, padding: '10px 18px', borderRadius: 12, background: 'rgba(8,12,22,0.88)', border: `2px solid ${T.gold}`, fontFamily: F.head, fontWeight: 800, fontSize: 26, color: T.text}}>{t}</div>)}</div>
-        <Appear at={A(L, 'i07', 2)} out={A(L, 'i08', -2)}><div style={{position: 'absolute', left: 0, right: 0, top: 80, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text}}>Why hundreds of funeral homes?</div></Appear>
+        <Appear at={A(L, 'i07', 2)} out={A(L, 'i08', -2)}><div style={{position: 'absolute', left: 0, right: 0, top: 150, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text}}>Why hundreds of funeral homes?</div></Appear>
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: price}}>
         <AbsoluteFill style={{background: '#08090e'}} />
@@ -258,7 +258,7 @@ export const Why: React.FC<SP> = ({d, L}) => {
 // ---------------------------------------------------------------- BACKLOG: $17 billion of funerals that haven't happened yet
 export const Backlog: React.FC<SP> = ({d, L}) => {
   const f = useCurrentFrame(); const stack = ramp(f, P(L, 'i13', 0.3), B(L, 'i14', -10)); const q = ramp(f, A(L, 'i15', -4), A(L, 'i15', 10));
-  const n = Math.floor(stack * 90);
+  const n = Math.floor(stack * 72);
   return (
     <AbsoluteFill>
       <Depth ks={[[0, 960, 560, 1.0], [d, 960, 600, 1.15]]} dof={2} layers={[
@@ -266,7 +266,7 @@ export const Backlog: React.FC<SP> = ({d, L}) => {
         {depth: 1, node: <Svg>{Array.from({length: n}).map((_, i) => { const col = i % 9, row = Math.floor(i / 9); return <g key={i} transform={`translate(${560 + col * 92 + (row % 2) * 20},${900 - row * 58}) rotate(${(random('bl' + i) - 0.5) * 8})`}><rect x={-40} y={-26} width={80} height={52} rx={4} fill={P5.paper} stroke={INK} strokeWidth={3} /><rect x={-30} y={-14} width={50} height={5} fill="#b0a898" /><rect x={-30} y={-2} width={40} height={5} fill="#b0a898" /><circle cx={24} cy={12} r={7} fill={T.red} /></g>; })}</Svg>},
       ]} />
       <Statement text="Money that hasn't been spent yet." at={A(L, 'i12', 4)} out={A(L, 'i13', 0)} y={160} size={64} hi={['yet.']} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 90, textAlign: 'center', opacity: ramp(f, A(L, 'i13', 0), A(L, 'i13', 10)) * (1 - q)}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 140, textAlign: 'center', opacity: ramp(f, A(L, 'i13', 0), A(L, 'i13', 10)) * (1 - q)}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 26, letterSpacing: 6, color: T.muted}}>PRE-NEED CONTRACTS · LARGEST COMPANY</div>
         <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 150, color: T.gold, textShadow: '0 0 60px rgba(242,184,75,0.35)'}}>≈ $<Counter f0={P(L, 'i13', 0.55)} f1={P(L, 'i13', 0.95)} to={17} fmt={(v) => v.toFixed(0)} /> BILLION</div>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 38, color: T.text, opacity: ramp(f, A(L, 'i14', 0), A(L, 'i14', 12))}}>of funerals that haven't happened yet</div>
@@ -294,6 +294,7 @@ export const Kitchen: React.FC<SP> = ({d, L}) => {
               <g transform="translate(680,720)"><rect x={-24} y={-40} width={48} height={50} rx={6} fill="#e8e0d0" stroke={INK} strokeWidth={4} /><path d="M 24 -28 q 22 0 22 14 q 0 14 -22 14" fill="none" stroke={INK} strokeWidth={4} /></g></Svg></>},
         ]} />
       </ZoomFrom>
+      <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(20,12,4,0.35) 0%, rgba(20,12,4,0) 30%)'}} />
       <Lower at={A(L, 'j01', 6)} out={A(L, 'j02', -4)} kicker="ten years earlier" text="Walter, 68 · the kitchen table" color={T.gold} x={110} y={150} />
       {['Choose everything now.', "Lock in today's prices.", 'Spare your daughter the stress.'].map((t, i) => <Appear key={t} at={P(L, 'j02', 0.2 + i * 0.25)} out={A(L, 'j03', -4)}><div style={{position: 'absolute', left: 110, top: 150 + i * 80, fontFamily: F.head, fontWeight: 900, fontSize: 48, color: INK}}>“{t}”</div></Appear>)}
       <Box x={110} y={160} w={760} at={A(L, 'j03', 2)} c={T.green}>For many people, a genuinely kind thing to do.<div style={{fontSize: 26, color: T.muted, marginTop: 8}}>no rushed decisions · no arguments</div></Box>
@@ -433,7 +434,7 @@ export const WalterSaves: React.FC<SP> = ({d, L}) => {
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: world}}>
         <FlatMap scale={300} at={[960, 560]} lights={0.5} />
-        <Statement text="It depends a lot on where in the world you live." at={A(L, 'j18', 6)} y={110} size={56} w={1500} hi={['world']} />
+        <Statement text="It depends a lot on where in the world you live." at={A(L, 'j18', 6)} y={150} size={56} w={1500} hi={['world']} />
       </div>
     </AbsoluteFill>
   );

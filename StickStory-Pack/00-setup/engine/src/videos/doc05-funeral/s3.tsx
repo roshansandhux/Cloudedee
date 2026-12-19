@@ -94,7 +94,7 @@ export const GridScene: React.FC<SP> = ({d, L}) => {
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: '#c8d8a8', opacity: ramp(f, A(L, 'f03', 0), A(L, 'f03', 12))}}>THE CEMETERY'S BILL</div>
         {rows.map(([t, v, s, at, c], i) => { const k = pop(f, at, 14); if (f < at) return null; return (
           <div key={t} style={{marginTop: 18, padding: '16px 24px', borderRadius: 14, background: 'rgba(10,12,18,0.86)', borderLeft: `8px solid ${c}`, opacity: k, transform: `translateX(${(1 - k) * 60}px)`}}>
-            <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.head, fontWeight: 900, fontSize: 34, color: T.text}}><span>{t}</span><span style={{color: c}}>{v}</span></div>
+            <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.head, fontWeight: 900, fontSize: 34, color: T.text}}><span>{t}</span><span style={{color: c, marginLeft: 18, textAlign: 'right'}}>{v}</span></div>
             <div style={{fontFamily: F.body, fontWeight: 600, fontSize: 22, color: T.muted, marginTop: 4}}>{s}</div></div>); })}
         <div style={{marginTop: 24, opacity: all, fontFamily: F.head, fontWeight: 900, fontSize: 46, color: T.gold, transform: `scale(${0.9 + all * 0.1})`, transformOrigin: 'left'}}>+ THOUSANDS on top of the funeral home</div>
       </div>
@@ -117,7 +117,7 @@ export const Decades: React.FC<SP> = ({d, L}) => {
         <Svg><PlotMap x={250} y={200} cols={22} rows={11} cell={60} fill={f < A(L, 'f08', 0) ? 0.06 : 0.06 + fillT * 0.94} seed="dec" />
           {care > 0 && <g opacity={care}>{[0, 1, 2].map((i) => { const q = ((f / 120) + i / 3) % 1; return <g key={i} transform={`translate(${250 + q * 1320},${250 + i * 240})`}><rect x={-26} y={-16} width={52} height={32} rx={6} fill="#d04a3a" stroke={INK} strokeWidth={4} /><circle cx={-16} cy={18} r={8} fill={INK} /><circle cx={16} cy={18} r={8} fill={INK} /><line x1={-26} y1={-10} x2={-60} y2={-40} stroke={INK} strokeWidth={5} /></g>; })}</g>}
         </Svg>
-        <div style={{position: 'absolute', left: 250, top: 70, fontFamily: F.head, fontWeight: 900, fontSize: 90, color: T.text, opacity: ramp(f, A(L, 'f08', -4), A(L, 'f08', 6))}}>{year}<span style={{fontSize: 34, color: T.muted, marginLeft: 24}}>{Math.round(Math.min(1, 0.06 + fillT * 0.94) * 100)}% sold</span></div>
+        <div style={{position: 'absolute', left: 250, top: 900, fontFamily: F.head, fontWeight: 900, fontSize: 90, color: T.text, opacity: ramp(f, A(L, 'f08', -4), A(L, 'f08', 6))}}>{year}<span style={{fontSize: 34, color: T.muted, marginLeft: 24}}>{Math.round(Math.min(1, 0.06 + fillT * 0.94) * 100)}% sold</span></div>
       </div>
       <Statement text="Its product runs out." at={A(L, 'f07', 4)} out={A(L, 'f08', -2)} y={420} size={96} hi={['runs', 'out.']} hiColor="#e9899a" />
       {fillT >= 0.999 && care < 1 && <Stamp x={1180} y={520} at={B(L, 'f08', -10)} out={A(L, 'f09', 20)} text="SOLD OUT" color={T.red} rot={-10} size={80} />}
@@ -130,7 +130,7 @@ export const Decades: React.FC<SP> = ({d, L}) => {
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 24, letterSpacing: 6, color: '#c8d8a8'}}>REQUIRED IN MANY STATES</div>
         <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 64, color: T.text}}>Perpetual care fund</div>
         <svg width="760" height="620" style={{marginTop: 10}}>
-          {[0, 1, 2, 3, 4].map((i) => { const at = P(L, 'f10', 0.15 + i * 0.06); const t = ramp(f, at, at + 14); return <g key={i} opacity={t}><path d={`M ${60 + i * 30} 40 C 200 ${60 + i * 10} 220 220 320 ${230 - t * 0}`} fill="none" stroke={T.gold} strokeWidth={3} strokeDasharray="6 8" /><text x={30 + i * 30} y={30} fontFamily={F.head} fontWeight={800} fontSize={18} fill={T.muted}>sale</text></g>; })}
+          {[0, 1, 2, 3, 4].map((i) => { const at = P(L, 'f10', 0.15 + i * 0.06); const t = ramp(f, at, at + 14); return <g key={i} opacity={t}><path d={`M ${60 + i * 30} 40 C 200 ${60 + i * 10} 220 220 320 230`} fill="none" stroke={T.gold} strokeWidth={3} strokeDasharray="6 8" />{i === 0 && <text x={40} y={26} fontFamily={F.head} fontWeight={800} fontSize={22} fill={T.muted}>a share of every sale →</text>}</g>; })}
           <rect x={240} y={220} width={200} height={240} rx={24} fill="rgba(160,220,255,0.12)" stroke="#cfe6ff" strokeWidth={5} />
           <rect x={250} y={460 - 200 * ramp(f, P(L, 'f10', 0.2), P(L, 'f10', 0.6))} width={180} height={200 * ramp(f, P(L, 'f10', 0.2), P(L, 'f10', 0.6))} rx={16} fill={T.gold} opacity={0.75} />
           <text x={340} y={500} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={24} fill={T.text}>invested</text>
@@ -196,7 +196,7 @@ export const HongKong: React.FC<SP> = ({d, L}) => {
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: wall * (1 - out * 0.85)}}>
         <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 70% at 50% 45%, #3a3640, #0c0b10 85%)'}} />
-        <Svg><g transform={`translate(${520 - cab * 200},${130}) scale(${1 + cab * 0.35})`}>
+        <Svg><g transform={`translate(${150 - cab * 40},${150}) scale(${1 + cab * 0.12})`}>
           {Array.from({length: 7 * 9}).map((_, i) => { const c = i % 9, r = Math.floor(i / 9); const isHi = i === hi; return <g key={i}><rect x={c * 98} y={r * 98} width={90} height={90} fill={isHi ? '#c8a050' : '#8a8690'} stroke={INK} strokeWidth={3} /><rect x={c * 98 + 12} y={r * 98 + 12} width={66} height={44} fill={isHi ? '#e8cc88' : '#a8a4ac'} /><circle cx={c * 98 + 45} cy={r * 98 + 72} r={6} fill={isHi ? '#7a5a20' : '#5a5660'} /></g>; })}
           <rect x={(hi % 9) * 98 - 6} y={Math.floor(hi / 9) * 98 - 6} width={102 * 2 - 6} height={102} fill="none" stroke={T.gold} strokeWidth={6} opacity={0.5 + 0.5 * Math.sin(f / 6)} />
         </g></Svg>
@@ -229,7 +229,8 @@ export const Split: React.FC<SP> = ({d, L}) => {
   const draw = ramp(f, P(L, 'g02', 0.2), P(L, 'g03', 0.6)); const proj = ramp(f, A(L, 'g04', 0), P(L, 'g04', 0.8));
   const cutoff = 1960 + draw * 65 + proj * 20;
   const line = pts.filter((p) => p[0] <= Math.max(1960, cutoff)).map((p) => `${gx(p[0])},${gy(p[1])}`).join(' L ');
-  const bur = (y: number) => y <= 1960 ? 92 : 92 - (y - 1960) / 65 * (92 - 31.6);
+  const crem = (y: number) => { for (let k = 1; k < pts.length; k++) if (y <= pts[k][0]) { const [x0, v0] = pts[k - 1], [x1, v1] = pts[k]; return v0 + (v1 - v0) * (y - x0) / (x1 - x0); } return 82.3; };
+  const bur = (y: number) => 95 - crem(y);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', inset: 0, opacity: 1 - chart}}>
@@ -251,13 +252,13 @@ export const Split: React.FC<SP> = ({d, L}) => {
           {[0, 25, 50, 75, 100].map((v) => <g key={v}><line x1={260} y1={gy(v)} x2={1660} y2={gy(v)} stroke="rgba(255,255,255,0.1)" strokeWidth={2} /><text x={230} y={gy(v) + 8} textAnchor="end" fontFamily={F.head} fontWeight={700} fontSize={22} fill={T.muted}>{v}%</text></g>)}
           {[1960, 1980, 2000, 2025, 2045].map((y) => <text key={y} x={gx(y)} y={950} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={26} fill={y === 2045 ? T.gold : T.muted}>{y}</text>)}
           <line x1={gx(2025)} y1={gy(100)} x2={gx(2025)} y2={gy(0)} stroke="rgba(255,255,255,0.25)" strokeWidth={2} strokeDasharray="8 8" />
-          <path d={`M ${[1960, Math.min(cutoff, 2025)].map((y) => `${gx(y)},${gy(bur(y))}`).join(' L ')}`} fill="none" stroke="#7fbf7a" strokeWidth={8} opacity={0.85} />
+          <path d={`M ${pts.filter((p) => p[0] <= Math.min(cutoff, 2025)).map((p) => p[0]).concat([Math.min(cutoff, 2025)]).map((y) => `${gx(y)},${gy(bur(y))}`).join(' L ')}`} fill="none" stroke="#7fbf7a" strokeWidth={8} opacity={0.85} />
           <path d={`M ${line}`} fill="none" stroke={T.gold} strokeWidth={10} strokeLinejoin="round" strokeDasharray={proj > 0 ? undefined : undefined} />
           {cutoff >= 1960 && <circle cx={gx(1960)} cy={gy(3.56)} r={12} fill={T.gold} />}
           {draw >= 1 && <circle cx={gx(2025)} cy={gy(63.4)} r={14} fill={T.gold} stroke={INK} strokeWidth={4} />}
           {proj >= 1 && <circle cx={gx(2045)} cy={gy(82.3)} r={16} fill={T.gold} stroke={INK} strokeWidth={4} />}
         </Svg>
-        <Appear at={P(L, 'g02', 0.6)}><div style={{position: 'absolute', left: gx(1960) + 20, top: gy(3.56) - 110, fontFamily: F.head, fontWeight: 900, fontSize: 52, color: T.gold}}>&lt; 4%<div style={{fontSize: 24, color: T.muted}}>cremated in 1960</div></div></Appear>
+        <Appear at={P(L, 'g02', 0.6)}><div style={{position: 'absolute', left: gx(1960) + 20, top: gy(3.56) - 190, fontFamily: F.head, fontWeight: 900, fontSize: 52, color: T.gold}}>&lt; 4%<div style={{fontSize: 24, color: T.muted}}>cremated in 1960</div></div></Appear>
         <Appear at={P(L, 'g03', 0.55)}><div style={{position: 'absolute', left: gx(2025) - 330, top: gy(63.4) - 130, fontFamily: F.head, fontWeight: 900, fontSize: 60, color: T.gold, textAlign: 'right', width: 300}}>63.4%<div style={{fontSize: 24, color: T.muted}}>cremation, 2025</div></div></Appear>
         <Appear at={P(L, 'g03', 0.8)}><div style={{position: 'absolute', left: gx(2025) - 330, top: gy(31.6) + 10, fontFamily: F.head, fontWeight: 900, fontSize: 48, color: '#7fbf7a', textAlign: 'right', width: 300}}>31.6%<div style={{fontSize: 24, color: T.muted}}>burial</div></div></Appear>
         <Appear at={P(L, 'g04', 0.6)}><div style={{position: 'absolute', left: gx(2045) - 150, top: gy(82.3) - 140, fontFamily: F.head, fontWeight: 900, fontSize: 72, color: T.text, textAlign: 'center', width: 300}}>82.3%<div style={{fontSize: 24, color: T.gold}}>projected 2045</div></div></Appear>
@@ -287,8 +288,8 @@ export const GWhy: React.FC<SP> = ({d, L}) => {
           {i === 2 && <rect x={180 + w} y={380 + i * 200} width={Math.max(0, 1050 - w)} height={84} rx={12} fill="none" stroke="rgba(255,255,255,0.15)" strokeDasharray="10 10" strokeWidth={3} />}
         </g>; })}</Svg>
         {bars.map(([t, v, c, at, lbl], i) => <Appear key={t} at={at + 24}><div style={{position: 'absolute', left: 180 + v / 8300 * 1050 + 30, top: 388 + i * 200, fontFamily: F.head, fontWeight: 900, fontSize: 56, color: c}}>{lbl}</div></Appear>)}
-        <Appear at={P(L, 'g06', 0.6)}><div style={{position: 'absolute', left: 1360, top: 330, width: 460, padding: '18px 24px', borderRadius: 14, background: 'rgba(8,14,26,0.88)', border: `2px solid ${T.gold}`, fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.text}}>≈ $2,000 less<div style={{fontSize: 24, color: T.muted, marginTop: 6}}>before cemetery costs cremation can skip</div></div></Appear>
-        <Appear at={P(L, 'g07', 0.4)}><div style={{position: 'absolute', left: 1360, top: 760, width: 460, fontFamily: F.head, fontWeight: 700, fontSize: 24, color: T.muted}}>no embalming · no viewing · no ceremony at the funeral home</div></Appear>
+        <Appear at={P(L, 'g06', 0.6)}><div style={{position: 'absolute', left: 1300, top: 570, width: 460, padding: '18px 24px', borderRadius: 14, background: 'rgba(8,14,26,0.88)', border: `2px solid ${T.gold}`, fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.text}}>≈ $2,000 less<div style={{fontSize: 24, color: T.muted, marginTop: 6}}>before cemetery costs cremation can skip</div></div></Appear>
+        <Appear at={P(L, 'g07', 0.4)}><div style={{position: 'absolute', left: 700, top: 800, width: 460, fontFamily: F.head, fontWeight: 700, fontSize: 24, color: T.muted}}>no embalming · no viewing · no ceremony at the funeral home</div></Appear>
         <Src at={A(L, 'g06', 8)} text="NFDA 2023 General Price List Study, national medians" />
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: life}}>
@@ -319,7 +320,7 @@ export const GInd: React.FC<SP> = ({d, L}) => {
         {fewer.map(([t, p], i) => { const at = P(L, 'g10', p); const k = ramp(f, at, at + 10); const s = ramp(f, at + 12, at + 22); if (f < at) return null; return (
           <div key={t} style={{position: 'absolute', left: 160 + i * 410, top: 420, width: 370, textAlign: 'center', opacity: k}}>
             <svg width="370" height="220">{i === 0 && <Casket x={185} y={190} s={0.6} c={P5.mahog} wood />}{i === 1 && <rect x={95} y={80} width={180} height={110} rx={6} fill="#8a8a92" stroke={INK} strokeWidth={5} />}{i === 2 && <g transform="translate(95,60)"><PlotMap x={0} y={0} cols={5} rows={4} cell={36} fill={0.5} seed="gi" /></g>}{i === 3 && <text x={185} y={150} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={110} fill={T.gold}>%</text>}
-              <line x1={40} y1={200 - s * 180} x2={40 + s * 290} y2={20 + (1 - s) * 180} stroke={T.red} strokeWidth={s > 0 ? 10 : 0} strokeLinecap="round" /></svg>
+              <line x1={40} y1={200} x2={40 + s * 290} y2={200 - s * 180} stroke={T.red} strokeWidth={s > 0 ? 10 : 0} strokeLinecap="round" /></svg>
             <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 36, color: T.text}}>fewer {t}</div></div>); })}
       </div>
       <div style={{position: 'absolute', inset: 0, opacity: menu * (1 - q * 0.75)}}>
@@ -344,8 +345,7 @@ export const Choice: React.FC<SP> = ({d, L}) => {
       <div style={{position: 'absolute', inset: 0, opacity: 1 - river}}>
         <Depth ks={[[0, 960, 560, 1.05], [d, 940, 600, 1.15]]} dof={2} layers={[
           {depth: 0.15, node: <><Room wall="#3e3a46" wall2="#22202a" floor="#2a2422" fy={800} /><Beams x={1500} o={0.12} /></>},
-          {depth: 1, node: <><Svg><rect x={420} y={760} width={1080} height={30} rx={8} fill="#5a3a26" stroke={INK} strokeWidth={6} /></Svg>
-            <Person x={960} y={1000} s={0.52} look={MARIA_BLACK} pose="hold" mouth="flat" brow="worry" seed={31} /></>},
+          {depth: 1, node: <><Person x={960} y={1000} s={0.52} look={MARIA_BLACK} pose="hold" mouth="flat" brow="worry" seed={31} /></>},
         ]} />
         <Card x={170} y={260} w={480} at={A(L, 'g13', 4)} title="Cremation" kicker="option A" color={T.cyan}><div style={{fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.text}}>saves thousands</div></Card>
         <Card x={1270} y={260} w={480} at={P(L, 'g13', 0.3)} title="Burial" kicker="option B" color="#7fbf7a"><div style={{fontFamily: F.head, fontWeight: 800, fontSize: 30, color: T.text}}>next to his wife</div></Card>
@@ -359,6 +359,7 @@ export const Choice: React.FC<SP> = ({d, L}) => {
             <Headstone x={1060} y={980} s={0.85} text="ELENA" sub="1953 – 2016" c="#a8a8b2" />
             <rect x={1280} y={940} width={360} height={60} rx={10} fill="#3a2a1e" opacity={pick} /><Headstone x={1460} y={980} s={0.85 * pick + 0.001} text="WALTER" sub="1947 – 2025" o={pick} /><Lily x={1180} y={990} s={1.0} /></Svg>},
         ]} />
+        <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(10,6,4,0.45) 0%, rgba(10,6,4,0) 32%)'}} />
         <Lower at={A(L, 'g14', 8)} out={A(L, 'g15', 0)} kicker="what Walter always said" text="“Next to my wife, by the river.”" color="#f0d0a0" x={110} y={150} />
         <Appear at={P(L, 'g15', 0.45)} out={A(L, 'g16', -4)}><div style={{position: 'absolute', left: 110, top: 150, width: 760, fontFamily: F.head, fontWeight: 900, fontSize: 56, color: T.text, textShadow: '0 4px 20px rgba(0,0,0,0.6)'}}>A funeral isn't a spreadsheet.<div style={{color: '#ffe0b0'}}>It's a goodbye.</div></div></Appear>
       </div>

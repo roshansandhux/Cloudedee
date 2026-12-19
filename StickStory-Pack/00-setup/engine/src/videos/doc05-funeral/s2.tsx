@@ -348,7 +348,7 @@ export const Gasket: React.FC<SP> = ({d, L}) => {
 // ---------------------------------------------------------------- MARIA: the soft-blue casket
 export const MariaPick: React.FC<SP> = ({d, L}) => {
   const f = useCurrentFrame();
-  const mx = 300 + ramp(f, 4, P(L, 'e19', 0.55), easeOut) * 660; const tag = ramp(f, A(L, 'e20', 0), A(L, 'e20', 14));
+  const mx = 300 + ramp(f, 4, P(L, 'e19', 0.55), easeOut) * 540; const tag = ramp(f, A(L, 'e20', 0), A(L, 'e20', 14));
   const mem = io(f, P(L, 'e19', 0.7), A(L, 'e20', 4));
   return (
     <AbsoluteFill>
@@ -359,7 +359,7 @@ export const MariaPick: React.FC<SP> = ({d, L}) => {
           <rect x={1080} y={720} width={420} height={26} fill="#2a1e1e" /><Casket x={1290} y={720} s={0.64} c="#8fb4dc" lid={1} trim="#d8dde6" glow={1} />
           <Tag x={1440} y={800} text="$2,600" s={1.3 * easeOutBack(Math.min(1, tag)) + 0.001} rot={-6} />
         </Svg>
-          <Person x={mx} y={980} s={0.52} look={MARIA} pose={mx > 900 ? 'point' : 'down'} mouth="flat" brow="worry" seed={10} /></>},
+          <Person x={mx} y={980} s={0.52} look={MARIA} pose={mx > 800 ? 'point' : 'down'} mouth="flat" brow="worry" seed={10} /></>},
       ]} />
       <div style={{position: 'absolute', left: 1180, top: 160, width: 600, height: 300, borderRadius: 20, overflow: 'hidden', opacity: mem * 0.85, border: '3px solid rgba(255,255,255,0.6)', filter: 'sepia(0.4)'}}>
         <AbsoluteFill style={{background: 'linear-gradient(180deg,#b8d0e0,#e8dcc0)'}} />
