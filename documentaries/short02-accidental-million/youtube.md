@@ -1,6 +1,6 @@
 # short02 – YouTube Shorts upload package (FINN EXPLAINS)
 
-Video: `deliverables/short02/short02-accidental-million.mp4` (1:00, 1080×1920, 30 fps). Narrator: ElevenLabs Hope (510 credits). Music: self-made, −19 dB.
+Video: `deliverables/short02/short02-accidental-million.mp4` (1:00, 1080×1920, 30 fps, −16.6 LUFS). Narrator: ElevenLabs Hope (510 credits). Music: self-made, −19 dB.
 vidIQ has 0 credits, so the titles are unscored. #1 is the owner's pick.
 
 ## Title (recommended)
