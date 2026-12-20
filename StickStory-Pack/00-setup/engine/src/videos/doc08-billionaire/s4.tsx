@@ -202,9 +202,9 @@ const Crash: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <LuxBg seed="cr" tint="200,90,80" />
-      <Svg><Umbrella x={960} y={760} s={1.6 * hedge} open={hedge} c="#2f9e8f" o={hedge} />
-        {Array.from({length: 24}).map((_, i) => { const t = clamp01(wipe * 1.5 - i * 0.02); const x = 560 + (i % 8) * 110, y = 300 + t * 700; const blocked = hedge > 0.5 && i % 3 === 0 && y > 560;
-          return <rect key={i} x={x} y={blocked ? 580 : y} width={70} height={30} rx={4} fill="#7fbf7a" stroke="#111" strokeWidth={3} opacity={t > 0 && t < 1 ? 1 : blocked ? 1 : 0} />; })}</Svg>
+      <Svg><Umbrella x={960} y={1000} s={1.1 * hedge} open={hedge} c="#2f9e8f" o={hedge} />
+        {Array.from({length: 24}).map((_, i) => { const t = clamp01(wipe * 1.5 - i * 0.02); const x = 560 + (i % 8) * 110, y = 300 + t * 700; const blocked = hedge > 0.5 && i % 3 === 0 && y > 470;
+          return <rect key={i} x={x} y={blocked ? 490 : y} width={70} height={30} rx={4} fill="#7fbf7a" stroke="#111" strokeWidth={3} opacity={t > 0 && t < 1 ? 1 : blocked ? 1 : 0} />; })}</Svg>
       <Statement text="The biggest loss isn't insured at all." at={A(L, 'n04', 4)} out={P(L, 'n04', 0.3)} y={140} size={62} hi={['isn\'t']} hiColor={T.red} />
       <Big at={P(L, 'n04', 0.32)} y={100} text="−$240 million" sub="share crash · uninsurable" size={120} color={T.red} />
       <Statement text="A hedge softened part of it. Only part." at={P(L, 'n04', 0.72)} y={900} size={50} hi={['part.']} />

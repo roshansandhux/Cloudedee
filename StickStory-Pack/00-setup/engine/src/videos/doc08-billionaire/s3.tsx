@@ -147,7 +147,7 @@ const Life: React.FC<SP> = ({d, L}) => {
       <div style={{position: 'absolute', left: 200, top: 200, width: 640, padding: 40, borderRadius: 12, background: '#f7f1e2', transform: 'rotate(-2deg)', opacity: ramp(f, A(L, 'i03', 6), A(L, 'i03', 20)), boxShadow: '0 20px 50px rgba(0,0,0,0.4)'}}>
         <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 22, letterSpacing: 5, color: '#8a6a2a'}}>PERMANENT LIFE INSURANCE</div>
         <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 40, color: '#1b1a22', marginTop: 14}}>Death benefit</div>
-        <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 90, color: '#1b1a22'}}>$200,000,000</div></div>
+        <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 70, color: '#1b1a22'}}>$200,000,000</div></div>
       <Svg><Cash x={1350} y={900} p={pay} cols={8} rows={9} s={0.75} /><g opacity={pay}><Tower x={1350} y={560} s={0.45} sign="CRANE LOGISTICS" lit={0.6} seed="lf" /></g></Svg>
       <Statement text="Cash arrives fast. The company stays." at={P(L, 'i03', 0.62)} y={860} x={700} w={1100} size={52} hi={['stays.']} hiColor={T.green} />
       <CaseTag /><Ill />
@@ -186,7 +186,7 @@ const Gen: React.FC<SP> = ({d, L}) => {
         <g transform={`translate(${200 + p * 1500},${780 - Math.sin(p * Math.PI) * 200 - 70})`}><Tower x={0} y={0} s={0.22} sign="" lit={0.8} seed="gb" /></g></Svg>
       <Person x={200} y={790} s={0.3} look={JULIAN} pose="wave" seed={50} />
       <Person x={1700} y={790} s={0.3} look={MAX} pose="hold" seed={51} flip />
-      <Statement text="A bridge from one generation to the next." at={A(L, 'i04b', 4)} y={110} size={62} hi={['bridge']} />
+      <Statement text="A bridge from one generation to the next." at={A(L, 'i04b', 4)} y={110} size={62} hi={['bridge']} hiColor="#9a3d12" color="#2a1a10" />
     </AbsoluteFill>
   );
 };

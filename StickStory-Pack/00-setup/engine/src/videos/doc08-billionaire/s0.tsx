@@ -62,7 +62,7 @@ const Cold2: React.FC<SP> = ({d, L}) => {
         </g>
       </Svg>
       <Statement text="You can afford almost anything." at={A(L, 'k03')} out={A(L, 'k04', -8)} y={110} size={70} hi={['anything.']} />
-      <Statement text="But you have more to lose than almost anyone." at={A(L, 'k04')} y={110} size={64} hi={['lose']} hiColor={T.red} />
+      <Statement text="But you have more to lose than almost anyone." at={A(L, 'k04')} y={70} w={1800} size={58} hi={['lose']} hiColor={T.red} />
     </AbsoluteFill>
   );
 };
@@ -212,9 +212,12 @@ const Two: React.FC<SP> = ({d, L}) => {
       <LuxBg seed="tw" />
       <Svg>
         <circle cx={960} cy={560} r={200 + big * 230} fill="rgba(217,180,106,0.06)" stroke={GOLDL} strokeWidth={4} strokeDasharray="14 10" opacity={big} />
-        <g transform={`translate(${960 - big * 0},${560}) scale(${1 - big * 0.35})`}><Policy x={-210} y={-260} w={420} title="INSURANCE" lines={[]} /></g>
       </Svg>
-      {steps.map(([t, k], i) => { const o = ramp(f, P(L, 'a06', k), P(L, 'a06', k) + 10) * (1 - big * 0.6); return <div key={i} style={{position: 'absolute', left: 960 - 170 * (1 - big * 0.35), width: 340 * (1 - big * 0.35), top: (380 + i * 70 * (1 - big * 0.35)) + big * 90, textAlign: 'center', opacity: o, fontFamily: F.head, fontWeight: 900, fontSize: 30 * (1 - big * 0.35), color: i === 3 ? T.red : '#2a2a34'}}>{t}</div>; })}
+      <div style={{position: 'absolute', inset: 0, transformOrigin: '960px 560px', transform: `scale(${1 - big * 0.4}) translateY(${Math.sin(f / 30) * 6}px)`}}>
+        <Policy x={750} y={300} w={420} title="INSURANCE" lines={[]} fine={1} rot={-2 + Math.sin(f / 40)} o={ramp(f, A(L, 'a06'), A(L, 'a06', 14))}>
+          {steps.map(([t, k], i) => { const o = ramp(f, P(L, 'a06', k), P(L, 'a06', k) + 10) * (1 - big * 0.5); return <div key={i} style={{textAlign: 'center', opacity: o, margin: '18px 0', fontFamily: F.head, fontWeight: 900, fontSize: 30, color: i === 3 ? T.red : '#2a2a34'}}>{t}</div>; })}
+        </Policy>
+      </div>
       {extras.map(([t, k], i) => { const o = ramp(f, P(L, 'a07', k), P(L, 'a07', k) + 12, easeOut); const ang = -2.4 + i * 1.6; return <div key={i} style={{position: 'absolute', left: 960 + Math.cos(ang) * 330 - 120, width: 240, top: 560 + Math.sin(ang) * 300 - 26, textAlign: 'center', opacity: o, padding: '10px 0', borderRadius: 30, background: '#0c0f16', border: `2px solid ${GOLDL}`, fontFamily: F.head, fontWeight: 900, fontSize: 28, color: CHAMP}}>{t}</div>; })}
       <Statement text="Insurance is a contract." at={A(L, 'a06', 10)} out={A(L, 'a07', -8)} y={90} size={60} hi={['contract.']} />
       <Statement text="Wealth protection is bigger." at={A(L, 'a07', 6)} y={70} size={60} hi={['bigger.']} />
