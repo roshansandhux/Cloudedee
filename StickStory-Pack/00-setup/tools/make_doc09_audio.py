@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Original score + sound design for doc09 "How Do Billionaires Actually Pay for Things?" (~27 min): luxury piano + deep strings, tense tonal pulses for disasters, subtle mechanical ticks (clocks, vault, register). numpy only, tonal only
+# OWNER RULE 2026-12-20: no chirpy sounds. After running, high-cut the beds (sfx lowpass 3200, music 3500, ffmpeg, 2 passes).
 (no noise-based sounds: no hiss, whoosh, riser or noise drums). usage: make_doc06_audio.py <timing.json> <out_dir>"""
 import sys, json, wave, numpy as np
 
@@ -441,7 +442,7 @@ for lid, off, kind in ev:
     elif kind == 'gavel': knock(t0, 0.12, 900); thud(t0, 0.2); knock(t0 + 0.35, 0.1, 900); thud(t0 + 0.35, 0.16)
     elif kind == 'ting': bell(91, t0, 0.045, buf=sfx)
     elif kind == 'chime': chime(t0, [79, 83, 86], 0.09, 0.12)
-    elif kind == 'sparkle': sparkle(t0, 0.035)
+    elif kind == 'sparkle': pass  # owner 2026-12-20: no chirpy sparkles
     elif kind == 'coins': coins(t0)
     elif kind == 'register': register(t0)
     elif kind == 'heart': heart(t0, 0.12, buf=sfx); heart(t0 + 1.0, 0.09, buf=sfx)
@@ -453,6 +454,6 @@ for lid, off, kind in ev:
     elif kind == 'ring':
         for i in range(2): beep(t0 + i * 0.5, 1046, 0.045, 0.18); beep(t0 + i * 0.5 + 0.02, 1318, 0.03, 0.16)
     elif kind == 'beeps':
-        for i in range(4): beep(t0 + i * 0.25, 1320 + 110 * i, 0.05)
+        pass  # owner 2026-12-20: no beep twitters
 write(f'{OUT}/sfx.wav', reverb(sfx, 0.18, 1.6))
 print('music + sfx ->', OUT, f'{DUR:.1f}s')
