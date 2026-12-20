@@ -1,0 +1,2564 @@
+{
+ "total": 2098.234,
+ "frames": 62947,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "A World Without Marriage Certificates",
+   "f0": 1510,
+   "f1": 1612
+  },
+  {
+   "n": 2,
+   "title": "How Early Humans Formed Relationships",
+   "f0": 4852,
+   "f1": 4954
+  },
+  {
+   "n": 3,
+   "title": "How Ancient Humans Chose Their Partners",
+   "f0": 11153,
+   "f1": 11255
+  },
+  {
+   "n": 4,
+   "title": "Were Humans Naturally Monogamous?",
+   "f0": 15549,
+   "f1": 15651
+  },
+  {
+   "n": 5,
+   "title": "Love, Jealousy and Attraction",
+   "f0": 20049,
+   "f1": 20151
+  },
+  {
+   "n": 6,
+   "title": "Who Raised the Children?",
+   "f0": 23856,
+   "f1": 23958
+  },
+  {
+   "n": 7,
+   "title": "Relationships Inside Hunter-Gatherer Communities",
+   "f0": 27777,
+   "f1": 27879
+  },
+  {
+   "n": 8,
+   "title": "How Agriculture Transformed Relationships",
+   "f0": 31818,
+   "f1": 31920
+  },
+  {
+   "n": 9,
+   "title": "When Marriage Became Connected to Property",
+   "f0": 36884,
+   "f1": 36986
+  },
+  {
+   "n": 10,
+   "title": "The Earliest Recorded Marriage Laws",
+   "f0": 40659,
+   "f1": 40761
+  },
+  {
+   "n": 11,
+   "title": "Marriage, Religion and Political Power",
+   "f0": 44741,
+   "f1": 44843
+  },
+  {
+   "n": 12,
+   "title": "Dowries, Bridewealth and Family Economics",
+   "f0": 48915,
+   "f1": 49017
+  },
+  {
+   "n": 13,
+   "title": "When Romantic Love Became Central to Marriage",
+   "f0": 52389,
+   "f1": 52491
+  },
+  {
+   "n": 14,
+   "title": "What Would Society Look Like Without Marriage?",
+   "f0": 56348,
+   "f1": 56450
+  },
+  {
+   "n": 15,
+   "title": "Why Humans Choose to Stay Together",
+   "f0": 59251,
+   "f1": 59353
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cold1",
+   "text": "Imagine waking up thirty thousand years ago.",
+   "start": 1.2,
+   "end": 4.448,
+   "f0": 36,
+   "f1": 133
+  },
+  {
+   "id": "k02",
+   "scene": "cold1",
+   "text": "There are no wedding rings. No marriage certificates. No dating apps. No divorce lawyers.",
+   "start": 5.468,
+   "end": 11.469,
+   "f0": 164,
+   "f1": 344
+  },
+  {
+   "id": "k03",
+   "scene": "cold2",
+   "text": "But humans still fall in love. They still experience jealousy. They still have children.",
+   "start": 12.389,
+   "end": 18.038,
+   "f0": 372,
+   "f1": 541
+  },
+  {
+   "id": "k04",
+   "scene": "cold2",
+   "text": "So how do relationships actually work?",
+   "start": 18.858,
+   "end": 21.628,
+   "f0": 566,
+   "f1": 649
+  },
+  {
+   "id": "k05",
+   "scene": "cold3",
+   "text": "Do you stay with one person for your entire life? Does your family choose your partner? And who takes care of your children if you leave?",
+   "start": 22.548,
+   "end": 30.183,
+   "f0": 676,
+   "f1": 905
+  },
+  {
+   "id": "k06",
+   "scene": "cold4",
+   "text": "For most of human history, relationships existed without the legal systems we recognize today.",
+   "start": 31.103,
+   "end": 36.366,
+   "f0": 933,
+   "f1": 1091
+  },
+  {
+   "id": "k07",
+   "scene": "cold4",
+   "text": "Somewhere along the way, love became connected to land, wealth, inheritance and power.",
+   "start": 37.086,
+   "end": 43.047,
+   "f0": 1113,
+   "f1": 1291
+  },
+  {
+   "id": "k08",
+   "scene": "cold5",
+   "text": "But when did that happen?",
+   "start": 43.967,
+   "end": 45.385,
+   "f0": 1319,
+   "f1": 1362
+  },
+  {
+   "id": "k09",
+   "scene": "cold5",
+   "text": "And was marriage originally about love at all?",
+   "start": 46.305,
+   "end": 48.922,
+   "f0": 1389,
+   "f1": 1468
+  },
+  {
+   "id": "a01",
+   "scene": "paper",
+   "text": "Today, a marriage leaves a paper trail. A license. A certificate. A shared bank account. A shared mortgage. Maybe a ring that cost two months of savings.",
+   "start": 53.742,
+   "end": 64.569,
+   "f0": 1612,
+   "f1": 1937
+  },
+  {
+   "id": "a02",
+   "scene": "paper",
+   "text": "In the United States, about half of all adults are married right now. And almost every one of those marriages is registered somewhere by a government.",
+   "start": 65.239,
+   "end": 73.44,
+   "f0": 1957,
+   "f1": 2203
+  },
+  {
+   "id": "a03",
+   "scene": "deep",
+   "text": "But writing is only about five thousand years old. Governments are not much older.",
+   "start": 74.16,
+   "end": 79.454,
+   "f0": 2225,
+   "f1": 2384
+  },
+  {
+   "id": "a04",
+   "scene": "deep",
+   "text": "Humans like us have existed for around three hundred thousand years.",
+   "start": 80.124,
+   "end": 84.113,
+   "f0": 2404,
+   "f1": 2523
+  },
+  {
+   "id": "a05",
+   "scene": "deep",
+   "text": "So for more than ninety-eight percent of our history, there were no certificates to sign, and no officials to sign them.",
+   "start": 84.783,
+   "end": 91.373,
+   "f0": 2543,
+   "f1": 2741
+  },
+  {
+   "id": "a06",
+   "scene": "evid",
+   "text": "That makes this a detective story. And the clues come in four kinds.",
+   "start": 92.293,
+   "end": 96.941,
+   "f0": 2769,
+   "f1": 2908
+  },
+  {
+   "id": "a07",
+   "scene": "evid",
+   "text": "Archaeology. Bones, graves, tools and jewelry, left in the ground.",
+   "start": 97.611,
+   "end": 102.746,
+   "f0": 2928,
+   "f1": 3082
+  },
+  {
+   "id": "a08",
+   "scene": "evid",
+   "text": "Anthropology. Careful observation of hunter-gatherer peoples living today. Not as living fossils, but as modern people whose lives show what is possible.",
+   "start": 103.316,
+   "end": 113.025,
+   "f0": 3099,
+   "f1": 3391
+  },
+  {
+   "id": "a09",
+   "scene": "evid",
+   "text": "Scientific hypotheses, which are educated guesses that still need testing.",
+   "start": 113.595,
+   "end": 118.432,
+   "f0": 3408,
+   "f1": 3553
+  },
+  {
+   "id": "a10",
+   "scene": "evid",
+   "text": "And finally, written records, which only appear at the very end of the story.",
+   "start": 119.002,
+   "end": 123.885,
+   "f0": 3570,
+   "f1": 3717
+  },
+  {
+   "id": "a11",
+   "scene": "evid",
+   "text": "We'll tell you which kind of clue we're using. Because a lot of what you've heard about cavemen and relationships is, honestly, made up.",
+   "start": 124.705,
+   "end": 132.616,
+   "f0": 3741,
+   "f1": 3978
+  },
+  {
+   "id": "a12",
+   "scene": "family",
+   "text": "And to make this feel less like a history lesson, we're going back to a family you may have met before.",
+   "start": 133.636,
+   "end": 139.092,
+   "f0": 4009,
+   "f1": 4173
+  },
+  {
+   "id": "a13",
+   "scene": "family",
+   "text": "Thirty thousand years ago, on the cold steppe of Ice Age Europe, Neka and Oru lived with their children and Grandmother Sena.",
+   "start": 139.762,
+   "end": 147.346,
+   "f0": 4193,
+   "f1": 4420
+  },
+  {
+   "id": "a14",
+   "scene": "family",
+   "text": "Their daughter Tali was eight years old back then.",
+   "start": 148.016,
+   "end": 150.494,
+   "f0": 4440,
+   "f1": 4515
+  },
+  {
+   "id": "a15",
+   "scene": "tali",
+   "text": "Now she's eighteen. And Tali is about to face one of the oldest questions any human has ever faced.",
+   "start": 151.164,
+   "end": 158.03,
+   "f0": 4535,
+   "f1": 4741
+  },
+  {
+   "id": "a16",
+   "scene": "tali",
+   "text": "Who will she share her life with?",
+   "start": 158.75,
+   "end": 160.51,
+   "f0": 4762,
+   "f1": 4815
+  },
+  {
+   "id": "b01",
+   "scene": "band",
+   "text": "Tali's world is small. Her band is around twenty-five or thirty people, moving across the land with the seasons.",
+   "start": 165.13,
+   "end": 172.32,
+   "f0": 4954,
+   "f1": 5170
+  },
+  {
+   "id": "b02",
+   "scene": "band",
+   "text": "She knows every face. Her parents. Her aunt. Her little brother Bo. Two families who joined them a few winters ago.",
+   "start": 172.99,
+   "end": 180.935,
+   "f0": 5190,
+   "f1": 5428
+  },
+  {
+   "id": "b03",
+   "scene": "band",
+   "text": "And that creates a problem. Because most of the young men she knows are either too young, too old, or related to her.",
+   "start": 181.605,
+   "end": 189.22,
+   "f0": 5448,
+   "f1": 5677
+  },
+  {
+   "id": "b03b",
+   "scene": "pov",
+   "text": "Try to picture it from the inside. You wake under a hide blanket, in a shelter of poles and skins. The fire is low. Your breath turns white in the air.",
+   "start": 190.04,
+   "end": 200.267,
+   "f0": 5701,
+   "f1": 6008
+  },
+  {
+   "id": "b03c",
+   "scene": "pov",
+   "text": "Outside, someone is already scraping a hide. A dog barks. Children are arguing about who gets the last piece of dried meat.",
+   "start": 200.937,
+   "end": 208.556,
+   "f0": 6028,
+   "f1": 6257
+  },
+  {
+   "id": "b03d",
+   "scene": "pov",
+   "text": "Every person you see today, you saw yesterday. And you'll see them tomorrow. And the day after that. All winter long.",
+   "start": 209.226,
+   "end": 216.845,
+   "f0": 6277,
+   "f1": 6505
+  },
+  {
+   "id": "b03e",
+   "scene": "pov",
+   "text": "In a world like this, finding a partner isn't a question of swiping. It's a question of geography.",
+   "start": 217.515,
+   "end": 223.492,
+   "f0": 6525,
+   "f1": 6705
+  },
+  {
+   "id": "b04",
+   "scene": "genes",
+   "text": "Here's where a remarkable piece of archaeology helps.",
+   "start": 224.412,
+   "end": 227.482,
+   "f0": 6732,
+   "f1": 6824
+  },
+  {
+   "id": "b05",
+   "scene": "genes",
+   "text": "At a site called Sunghir, in what is now Russia, people buried their dead around thirty-four thousand years ago. Some of them were covered in thousands of tiny ivory beads.",
+   "start": 228.102,
+   "end": 238.544,
+   "f0": 6843,
+   "f1": 7156
+  },
+  {
+   "id": "b06",
+   "scene": "genes",
+   "text": "In 2017, scientists read the DNA of several of those people. They expected a tight family group.",
+   "start": 239.214,
+   "end": 245.906,
+   "f0": 7176,
+   "f1": 7377
+  },
+  {
+   "id": "b07",
+   "scene": "genes",
+   "text": "Instead, they found that none of them were closely related. At most, they were something like second cousins. Even two children buried head to head in the same grave.",
+   "start": 246.576,
+   "end": 256.51,
+   "f0": 7397,
+   "f1": 7695
+  },
+  {
+   "id": "b08",
+   "scene": "net",
+   "text": "The researchers concluded that these people must have belonged to a much wider network. Small groups living apart, but connected to many others.",
+   "start": 257.33,
+   "end": 265.569,
+   "f0": 7720,
+   "f1": 7967
+  },
+  {
+   "id": "b09",
+   "scene": "net",
+   "text": "A network wide enough to find partners outside your own family. And to avoid the dangers of inbreeding.",
+   "start": 266.239,
+   "end": 272.357,
+   "f0": 7987,
+   "f1": 8171
+  },
+  {
+   "id": "b10",
+   "scene": "net",
+   "text": "Modern hunter-gatherers show the same pattern. A study of thirty-two foraging societies found that most people in a band are not genetically related to each other at all.",
+   "start": 273.077,
+   "end": 282.321,
+   "f0": 8192,
+   "f1": 8470
+  },
+  {
+   "id": "b11",
+   "scene": "net",
+   "text": "Brothers, sisters, in-laws, friends, friends of friends. People move between bands throughout their lives.",
+   "start": 282.991,
+   "end": 289.902,
+   "f0": 8490,
+   "f1": 8697
+  },
+  {
+   "id": "b11b",
+   "scene": "migrate",
+   "text": "Those networks could be enormous. Over tens of thousands of years, small connected groups carried people, genes, tools and ideas across entire continents.",
+   "start": 290.722,
+   "end": 301.395,
+   "f0": 8722,
+   "f1": 9042
+  },
+  {
+   "id": "b11c",
+   "scene": "migrate",
+   "text": "Seashells from the Mediterranean have been found hundreds of kilometers inland, at Ice Age sites in central Europe. Objects travelled along these human chains. And so did people.",
+   "start": 302.065,
+   "end": 312.024,
+   "f0": 9062,
+   "f1": 9361
+  },
+  {
+   "id": "b11d",
+   "scene": "migrate",
+   "text": "A young woman might marry into a band two valleys away. Her daughter, two valleys further. In a few generations, a family line could cross a whole region.",
+   "start": 312.694,
+   "end": 321.882,
+   "f0": 9381,
+   "f1": 9656
+  },
+  {
+   "id": "b12",
+   "scene": "gather",
+   "text": "So where do you actually meet someone from another group?",
+   "start": 322.702,
+   "end": 326.063,
+   "f0": 9681,
+   "f1": 9782
+  },
+  {
+   "id": "b13",
+   "scene": "gather",
+   "text": "Among many hunter-gatherers, bands come together at certain times of year. When food is plentiful. Near a river full of fish, or along a migration route.",
+   "start": 326.733,
+   "end": 335.967,
+   "f0": 9802,
+   "f1": 10079
+  },
+  {
+   "id": "b14",
+   "scene": "gather",
+   "text": "For a few weeks, a quiet world of thirty people becomes a crowd of a hundred or more.",
+   "start": 336.637,
+   "end": 341.94,
+   "f0": 10099,
+   "f1": 10258
+  },
+  {
+   "id": "b15",
+   "scene": "gather",
+   "text": "There's trading. Storytelling. Feasting. Dancing.",
+   "start": 342.61,
+   "end": 346.605,
+   "f0": 10278,
+   "f1": 10398
+  },
+  {
+   "id": "b16",
+   "scene": "gather",
+   "text": "And, inevitably, flirting.",
+   "start": 347.225,
+   "end": 349.599,
+   "f0": 10417,
+   "f1": 10488
+  },
+  {
+   "id": "b17",
+   "scene": "kael",
+   "text": "We don't know exactly how Ice Age gatherings looked. That part is a reconstruction.",
+   "start": 350.619,
+   "end": 355.338,
+   "f0": 10519,
+   "f1": 10660
+  },
+  {
+   "id": "b18",
+   "scene": "kael",
+   "text": "But imagine Tali at one of them, by the river in late summer. And a young man from a band that lives three days' walk to the north.",
+   "start": 356.008,
+   "end": 363.368,
+   "f0": 10680,
+   "f1": 10901
+  },
+  {
+   "id": "b19",
+   "scene": "kael",
+   "text": "His name is Kael. He's good at catching fish, terrible at singing, and he can't stop looking at her.",
+   "start": 364.038,
+   "end": 370.648,
+   "f0": 10921,
+   "f1": 11119
+  },
+  {
+   "id": "c01",
+   "scene": "choose",
+   "text": "So how would Tali decide?",
+   "start": 375.168,
+   "end": 377.391,
+   "f0": 11255,
+   "f1": 11322
+  },
+  {
+   "id": "c02",
+   "scene": "choose",
+   "text": "In a world without money, without houses, without bank statements, what makes someone a good partner?",
+   "start": 378.061,
+   "end": 384.264,
+   "f0": 11342,
+   "f1": 11528
+  },
+  {
+   "id": "c03",
+   "scene": "skills",
+   "text": "Anthropologists who have asked hunter-gatherers this question hear surprisingly practical answers.",
+   "start": 384.984,
+   "end": 390.476,
+   "f0": 11550,
+   "f1": 11714
+  },
+  {
+   "id": "c04",
+   "scene": "skills",
+   "text": "Is he a good provider? Is she a hard worker? Are they generous? Are they kind to children? Do they get along with my family?",
+   "start": 391.146,
+   "end": 398.857,
+   "f0": 11734,
+   "f1": 11966
+  },
+  {
+   "id": "c05",
+   "scene": "skills",
+   "text": "Hunting skill matters. But so does reputation. Someone who shares food freely is valued. Someone who hoards it is not.",
+   "start": 399.527,
+   "end": 407.981,
+   "f0": 11986,
+   "f1": 12239
+  },
+  {
+   "id": "c06",
+   "scene": "skills",
+   "text": "In a small band, everyone knows everything about everyone. Your reputation is your resume.",
+   "start": 408.651,
+   "end": 414.707,
+   "f0": 12260,
+   "f1": 12441
+  },
+  {
+   "id": "c07",
+   "scene": "beads",
+   "text": "Looks matter too. And here, archaeology has something to say.",
+   "start": 415.527,
+   "end": 419.252,
+   "f0": 12466,
+   "f1": 12578
+  },
+  {
+   "id": "c08",
+   "scene": "beads",
+   "text": "By forty thousand years ago, humans were making jewelry. Shell beads. Pierced animal teeth. Ivory pendants. Red ochre for decorating skin and clothing.",
+   "start": 419.922,
+   "end": 429.952,
+   "f0": 12598,
+   "f1": 12899
+  },
+  {
+   "id": "c09",
+   "scene": "beads",
+   "text": "One person at Sunghir was buried wearing around three thousand beads. Archaeologists estimate each one took close to an hour to make.",
+   "start": 430.622,
+   "end": 439.038,
+   "f0": 12919,
+   "f1": 13171
+  },
+  {
+   "id": "c10",
+   "scene": "beads",
+   "text": "Ornaments like these probably signaled who you were. Your group. Your status. And maybe, how attractive you wanted to look.",
+   "start": 439.708,
+   "end": 447.378,
+   "f0": 13191,
+   "f1": 13421
+  },
+  {
+   "id": "c11",
+   "scene": "family_say",
+   "text": "But Tali probably doesn't decide alone.",
+   "start": 448.298,
+   "end": 450.994,
+   "f0": 13449,
+   "f1": 13530
+  },
+  {
+   "id": "c12",
+   "scene": "family_say",
+   "text": "In many traditional societies, parents and elders play a big role. Among the Ju'hoansi of southern Africa, first marriages were often arranged by families, especially for very young brides.",
+   "start": 451.664,
+   "end": 463.21,
+   "f0": 13550,
+   "f1": 13896
+  },
+  {
+   "id": "c13",
+   "scene": "family_say",
+   "text": "A marriage there didn't just join two people. It joined two families, who would share food, help, and support for years.",
+   "start": 463.88,
+   "end": 471.615,
+   "f0": 13916,
+   "f1": 14148
+  },
+  {
+   "id": "c14",
+   "scene": "service",
+   "text": "And in many of these societies, a new husband had to prove himself.",
+   "start": 472.285,
+   "end": 476.234,
+   "f0": 14169,
+   "f1": 14287
+  },
+  {
+   "id": "c15",
+   "scene": "service",
+   "text": "Anthropologists call it bride service. The young man moves in with his partner's family, and hunts for them. Sometimes for years.",
+   "start": 476.854,
+   "end": 484.764,
+   "f0": 14306,
+   "f1": 14543
+  },
+  {
+   "id": "c16",
+   "scene": "service",
+   "text": "No ring. No ceremony at a venue. Just a long, very public job interview, with your future mother-in-law watching every spear you throw.",
+   "start": 485.434,
+   "end": 494.09,
+   "f0": 14563,
+   "f1": 14823
+  },
+  {
+   "id": "c17",
+   "scene": "service",
+   "text": "And sometimes, it doesn't work out. Early marriages among the Ju'hoansi often ended quickly. Some anthropologists describe them almost as trial marriages.",
+   "start": 494.91,
+   "end": 504.614,
+   "f0": 14847,
+   "f1": 15138
+  },
+  {
+   "id": "c18",
+   "scene": "tk",
+   "text": "So imagine Kael, a few weeks after the gathering. Walking south with a bundle of dried fish, to join Tali's band.",
+   "start": 505.434,
+   "end": 512.133,
+   "f0": 15163,
+   "f1": 15364
+  },
+  {
+   "id": "c19",
+   "scene": "tk",
+   "text": "He has a lot to prove. And Grandmother Sena is not impressed yet.",
+   "start": 512.803,
+   "end": 517.194,
+   "f0": 15384,
+   "f1": 15516
+  },
+  {
+   "id": "d01",
+   "scene": "q",
+   "text": "Now for one of the most argued-about questions in all of human science.",
+   "start": 521.714,
+   "end": 526.112,
+   "f0": 15651,
+   "f1": 15783
+  },
+  {
+   "id": "d02",
+   "scene": "q",
+   "text": "Are humans naturally monogamous?",
+   "start": 526.782,
+   "end": 528.998,
+   "f0": 15803,
+   "f1": 15870
+  },
+  {
+   "id": "d03",
+   "scene": "atlas",
+   "text": "Let's start with the numbers. In the 1960s, anthropologists built a huge database of the world's cultures, called the Ethnographic Atlas.",
+   "start": 530.018,
+   "end": 538.528,
+   "f0": 15901,
+   "f1": 16156
+  },
+  {
+   "id": "d04",
+   "scene": "atlas",
+   "text": "Of more than twelve hundred societies recorded in it, about eighty-five percent allowed a man to have more than one wife.",
+   "start": 539.198,
+   "end": 545.98,
+   "f0": 16176,
+   "f1": 16379
+  },
+  {
+   "id": "d05",
+   "scene": "atlas",
+   "text": "Only about fifteen percent were strictly monogamous. And just four allowed a woman to have more than one husband.",
+   "start": 546.65,
+   "end": 553.192,
+   "f0": 16400,
+   "f1": 16596
+  },
+  {
+   "id": "d06",
+   "scene": "twist",
+   "text": "So humans are polygamous? Not so fast.",
+   "start": 554.012,
+   "end": 557.794,
+   "f0": 16620,
+   "f1": 16734
+  },
+  {
+   "id": "d07",
+   "scene": "twist",
+   "text": "Because allowing something is very different from doing it.",
+   "start": 558.464,
+   "end": 561.936,
+   "f0": 16754,
+   "f1": 16858
+  },
+  {
+   "id": "d08",
+   "scene": "twist",
+   "text": "Even in societies where polygyny was allowed, most men had only one wife at a time. Having several usually required wealth. Herds, land, status.",
+   "start": 562.606,
+   "end": 573.122,
+   "f0": 16878,
+   "f1": 17194
+  },
+  {
+   "id": "d09",
+   "scene": "twist",
+   "text": "Among the Hadza of Tanzania, for example, only around four percent of men have two wives. And those marriages usually don't last long.",
+   "start": 573.792,
+   "end": 582.006,
+   "f0": 17214,
+   "f1": 17460
+  },
+  {
+   "id": "d09b",
+   "scene": "twist",
+   "text": "And in many hunter-gatherer societies, where there's very little wealth to show off, a second wife is something few men could ever support.",
+   "start": 582.826,
+   "end": 590.352,
+   "f0": 17485,
+   "f1": 17711
+  },
+  {
+   "id": "d10",
+   "scene": "body",
+   "text": "What about biology? Scientists look for hints in our bodies.",
+   "start": 591.172,
+   "end": 595.231,
+   "f0": 17735,
+   "f1": 17857
+  },
+  {
+   "id": "d11",
+   "scene": "body",
+   "text": "In gorillas, where one male controls a group of females, males are about twice the size of females.",
+   "start": 595.901,
+   "end": 601.829,
+   "f0": 17877,
+   "f1": 18055
+  },
+  {
+   "id": "d12",
+   "scene": "body",
+   "text": "In humans, the difference is much smaller. Men are on average maybe fifteen to twenty percent bigger.",
+   "start": 602.499,
+   "end": 608.923,
+   "f0": 18075,
+   "f1": 18268
+  },
+  {
+   "id": "d13",
+   "scene": "body",
+   "text": "Some researchers read that as a sign that our ancestors lived mostly in pair bonds. Others say it's not that simple.",
+   "start": 609.593,
+   "end": 616.742,
+   "f0": 18288,
+   "f1": 18502
+  },
+  {
+   "id": "d14",
+   "scene": "brain",
+   "text": "There's also brain chemistry. Hormones like oxytocin and vasopressin help small mammals called prairie voles form lifelong bonds.",
+   "start": 617.562,
+   "end": 625.979,
+   "f0": 18527,
+   "f1": 18779
+  },
+  {
+   "id": "d15",
+   "scene": "brain",
+   "text": "Humans release the same hormones during touch, sex and childbirth. But we are not prairie voles, and researchers warn against stretching the comparison too far.",
+   "start": 626.649,
+   "end": 636.317,
+   "f0": 18799,
+   "f1": 19090
+  },
+  {
+   "id": "d16",
+   "scene": "serial",
+   "text": "So what's the honest answer?",
+   "start": 637.137,
+   "end": 639.166,
+   "f0": 19114,
+   "f1": 19175
+  },
+  {
+   "id": "d17",
+   "scene": "serial",
+   "text": "Most scientists today would say humans are a pair-bonding species, but a flexible one.",
+   "start": 639.836,
+   "end": 645.148,
+   "f0": 19195,
+   "f1": 19354
+  },
+  {
+   "id": "d18",
+   "scene": "serial",
+   "text": "We tend to form strong bonds with one partner at a time. Those bonds can last a lifetime. But they can also end, and be followed by another one.",
+   "start": 645.818,
+   "end": 654.494,
+   "f0": 19375,
+   "f1": 19635
+  },
+  {
+   "id": "d19",
+   "scene": "serial",
+   "text": "Among the Hadza, divorce is fairly common, especially in the first years. Often it simply means two people stop living together.",
+   "start": 655.164,
+   "end": 662.826,
+   "f0": 19655,
+   "f1": 19885
+  },
+  {
+   "id": "d20",
+   "scene": "serial",
+   "text": "Anthropologists have a name for this pattern. Serial monogamy.",
+   "start": 663.496,
+   "end": 667.197,
+   "f0": 19905,
+   "f1": 20016
+  },
+  {
+   "id": "e01",
+   "scene": "love_q",
+   "text": "But did they love each other? Or is romantic love a modern invention, something poets made up a few centuries ago?",
+   "start": 671.717,
+   "end": 678.844,
+   "f0": 20151,
+   "f1": 20365
+  },
+  {
+   "id": "e02",
+   "scene": "study",
+   "text": "In 1992, two anthropologists went looking for an answer.",
+   "start": 679.664,
+   "end": 683.635,
+   "f0": 20390,
+   "f1": 20509
+  },
+  {
+   "id": "e03",
+   "scene": "study",
+   "text": "They searched the records of one hundred and sixty-six cultures from all over the world, for clear signs of romantic love.",
+   "start": 684.255,
+   "end": 691.05,
+   "f0": 20528,
+   "f1": 20731
+  },
+  {
+   "id": "e04",
+   "scene": "study",
+   "text": "Love songs. Elopements. People describing the pain of longing for someone. Couples running away together against their families' wishes.",
+   "start": 691.72,
+   "end": 699.983,
+   "f0": 20752,
+   "f1": 20999
+  },
+  {
+   "id": "e05",
+   "scene": "study",
+   "text": "They found it in one hundred and forty-seven of them. That's almost nine out of ten.",
+   "start": 700.653,
+   "end": 705.538,
+   "f0": 21020,
+   "f1": 21166
+  },
+  {
+   "id": "e06",
+   "scene": "study",
+   "text": "And they suspected that in the rest, it wasn't missing. It just hadn't been written down by the people studying them.",
+   "start": 706.208,
+   "end": 712.163,
+   "f0": 21186,
+   "f1": 21365
+  },
+  {
+   "id": "e06b",
+   "scene": "study",
+   "text": "And some of the oldest love poetry we know comes from Mesopotamia and ancient Egypt, written thousands of years ago, full of longing and jealousy and impatience. It sounds a lot like a modern love song.",
+   "start": 713.083,
+   "end": 725.342,
+   "f0": 21392,
+   "f1": 21760
+  },
+  {
+   "id": "e07",
+   "scene": "fire_love",
+   "text": "So it's very likely that Tali and Kael felt something we'd recognize. The racing heart. The sleepless nights. The way the whole world narrows down to one person.",
+   "start": 726.262,
+   "end": 736.672,
+   "f0": 21788,
+   "f1": 22100
+  },
+  {
+   "id": "e08",
+   "scene": "jeal",
+   "text": "But love has a shadow.",
+   "start": 737.492,
+   "end": 739.567,
+   "f0": 22125,
+   "f1": 22187
+  },
+  {
+   "id": "e09",
+   "scene": "jeal",
+   "text": "Jealousy has been recorded in cultures all over the world. Psychologists see it as a kind of alarm system, built to protect a relationship from a rival.",
+   "start": 740.287,
+   "end": 749.168,
+   "f0": 22209,
+   "f1": 22475
+  },
+  {
+   "id": "e10",
+   "scene": "jeal",
+   "text": "And in small bands, jealousy could be dangerous. Arguments over partners are among the most common causes of serious conflict that anthropologists record in hunter-gatherer groups.",
+   "start": 749.838,
+   "end": 760.424,
+   "f0": 22495,
+   "f1": 22813
+  },
+  {
+   "id": "e11",
+   "scene": "jeal",
+   "text": "So communities developed ways to calm things down. Joking. Public discussion. Sharing. And, when nothing else worked, one person simply moving to another band.",
+   "start": 761.144,
+   "end": 772.19,
+   "f0": 22834,
+   "f1": 23166
+  },
+  {
+   "id": "e12",
+   "scene": "rival",
+   "text": "Imagine a winter evening. A young hunter from Tali's band, who once hoped to be her partner, makes a sharp joke about Kael's fishing.",
+   "start": 773.01,
+   "end": 782.812,
+   "f0": 23190,
+   "f1": 23484
+  },
+  {
+   "id": "e13",
+   "scene": "rival",
+   "text": "Everyone laughs. Kael laughs too, a little too late.",
+   "start": 783.482,
+   "end": 786.153,
+   "f0": 23504,
+   "f1": 23585
+  },
+  {
+   "id": "e14",
+   "scene": "rival",
+   "text": "In a group of thirty people, sharing one fire all winter, you can't afford to make enemies. Not even out of love.",
+   "start": 786.823,
+   "end": 794.085,
+   "f0": 23605,
+   "f1": 23823
+  },
+  {
+   "id": "f01",
+   "scene": "baby",
+   "text": "The next spring, Tali has a baby. A little girl. Let's call her Lumi.",
+   "start": 798.605,
+   "end": 804.017,
+   "f0": 23958,
+   "f1": 24120
+  },
+  {
+   "id": "f02",
+   "scene": "baby",
+   "text": "And now we reach what may be the real reason humans form lasting relationships at all.",
+   "start": 804.937,
+   "end": 809.831,
+   "f0": 24148,
+   "f1": 24295
+  },
+  {
+   "id": "f03",
+   "scene": "expensive",
+   "text": "Human babies are extraordinarily expensive.",
+   "start": 810.501,
+   "end": 813.854,
+   "f0": 24315,
+   "f1": 24416
+  },
+  {
+   "id": "f04",
+   "scene": "expensive",
+   "text": "A baby chimpanzee can cling to its mother's fur within hours. A human baby can't even hold up its own head.",
+   "start": 814.474,
+   "end": 821.117,
+   "f0": 24434,
+   "f1": 24634
+  },
+  {
+   "id": "f05",
+   "scene": "expensive",
+   "text": "Human children grow slowly. They need food from adults for more than a decade, long before they can gather enough to feed themselves.",
+   "start": 821.787,
+   "end": 829.423,
+   "f0": 24654,
+   "f1": 24883
+  },
+  {
+   "id": "f06",
+   "scene": "expensive",
+   "text": "And among hunter-gatherers, mothers often have their next baby before the last one can feed itself.",
+   "start": 830.093,
+   "end": 835.781,
+   "f0": 24903,
+   "f1": 25073
+  },
+  {
+   "id": "f07",
+   "scene": "expensive",
+   "text": "One mother, alone, can't produce enough food for several hungry children. The maths just doesn't work.",
+   "start": 836.451,
+   "end": 842.901,
+   "f0": 25094,
+   "f1": 25287
+  },
+  {
+   "id": "f08",
+   "scene": "others",
+   "text": "So who fills the gap?",
+   "start": 843.821,
+   "end": 845.523,
+   "f0": 25315,
+   "f1": 25366
+  },
+  {
+   "id": "f09",
+   "scene": "others",
+   "text": "The anthropologist Sarah Blaffer Hrdy has a famous answer. Everyone.",
+   "start": 846.193,
+   "end": 850.865,
+   "f0": 25386,
+   "f1": 25526
+  },
+  {
+   "id": "f10",
+   "scene": "others",
+   "text": "She argues that humans are cooperative breeders. Children are raised not just by mothers, but by fathers, grandparents, aunts, older siblings, and friends.",
+   "start": 851.535,
+   "end": 861.51,
+   "f0": 25546,
+   "f1": 25845
+  },
+  {
+   "id": "f11",
+   "scene": "others",
+   "text": "Scientists call these helpers alloparents. And in many foraging societies, babies are passed from arms to arms all day.",
+   "start": 862.18,
+   "end": 869.958,
+   "f0": 25865,
+   "f1": 26099
+  },
+  {
+   "id": "f12",
+   "scene": "aka",
+   "text": "Fathers matter too. Among the Aka people of central Africa, fathers stay within arm's reach of their babies for almost half of the day.",
+   "start": 870.778,
+   "end": 878.648,
+   "f0": 26123,
+   "f1": 26359
+  },
+  {
+   "id": "f13",
+   "scene": "aka",
+   "text": "That's one of the highest levels of hands-on fathering ever recorded.",
+   "start": 879.318,
+   "end": 883.132,
+   "f0": 26380,
+   "f1": 26494
+  },
+  {
+   "id": "f14",
+   "scene": "gran",
+   "text": "And then there are grandmothers.",
+   "start": 883.952,
+   "end": 885.929,
+   "f0": 26519,
+   "f1": 26578
+  },
+  {
+   "id": "f15",
+   "scene": "gran",
+   "text": "Among the Hadza, older women forage hard, and share much of what they gather with their daughters' children.",
+   "start": 886.599,
+   "end": 892.035,
+   "f0": 26598,
+   "f1": 26761
+  },
+  {
+   "id": "f16",
+   "scene": "gran",
+   "text": "Some researchers think this is why humans live so long after our fertile years end. It's called the grandmother hypothesis. And it's still debated.",
+   "start": 892.705,
+   "end": 901.331,
+   "f0": 26781,
+   "f1": 27040
+  },
+  {
+   "id": "f17",
+   "scene": "gran",
+   "text": "In our story, Grandmother Sena carries Lumi on her back while Tali digs roots. Sena still isn't sure about Kael. But she's completely sure about Lumi.",
+   "start": 902.151,
+   "end": 911.999,
+   "f0": 27065,
+   "f1": 27360
+  },
+  {
+   "id": "f18",
+   "scene": "pair",
+   "text": "This may be the hidden logic of the human pair bond.",
+   "start": 912.919,
+   "end": 915.97,
+   "f0": 27388,
+   "f1": 27479
+  },
+  {
+   "id": "f19",
+   "scene": "pair",
+   "text": "Not just romance. But a partnership to feed hungry, helpless, slow-growing children, with a whole community standing behind it.",
+   "start": 916.64,
+   "end": 924.771,
+   "f0": 27499,
+   "f1": 27743
+  },
+  {
+   "id": "g01",
+   "scene": "share",
+   "text": "So what did a relationship actually look like inside a band like Tali's?",
+   "start": 929.291,
+   "end": 933.638,
+   "f0": 27879,
+   "f1": 28009
+  },
+  {
+   "id": "g02",
+   "scene": "share",
+   "text": "First, it was public. There were no closed doors, no apartments, no private lives in the modern sense.",
+   "start": 934.308,
+   "end": 941.202,
+   "f0": 28029,
+   "f1": 28236
+  },
+  {
+   "id": "g03",
+   "scene": "share",
+   "text": "Everyone knew who slept next to whom. Everyone knew who shared food with whom.",
+   "start": 941.872,
+   "end": 946.458,
+   "f0": 28256,
+   "f1": 28394
+  },
+  {
+   "id": "g04",
+   "scene": "meat",
+   "text": "And sharing was everything. When a hunter brought back meat, it didn't belong only to his partner and children. It was divided across the whole camp.",
+   "start": 947.178,
+   "end": 956.363,
+   "f0": 28415,
+   "f1": 28691
+  },
+  {
+   "id": "g05",
+   "scene": "meat",
+   "text": "Among the Ju'hoansi, a hunter who bragged about a kill was teased until he stopped. Arrogance was treated as a danger to the group.",
+   "start": 957.033,
+   "end": 964.811,
+   "f0": 28711,
+   "f1": 28944
+  },
+  {
+   "id": "g05b",
+   "scene": "meat",
+   "text": "Sharing wasn't just kindness. It was insurance. A hunter who failed for a week still ate, because others shared with him. Next week, he would share with them.",
+   "start": 965.631,
+   "end": 975.252,
+   "f0": 28969,
+   "f1": 29258
+  },
+  {
+   "id": "g05c",
+   "scene": "meat",
+   "text": "And the same was true of partners. A relationship wasn't a private island. It was woven into a web of debts, favors and friendships.",
+   "start": 975.922,
+   "end": 984.449,
+   "f0": 29278,
+   "f1": 29533
+  },
+  {
+   "id": "g06",
+   "scene": "nothing",
+   "text": "That also means something important. There was very little to inherit.",
+   "start": 985.269,
+   "end": 989.517,
+   "f0": 29558,
+   "f1": 29686
+  },
+  {
+   "id": "g07",
+   "scene": "nothing",
+   "text": "A spear. A few tools. Some beads. A hide blanket.",
+   "start": 990.187,
+   "end": 994.337,
+   "f0": 29706,
+   "f1": 29830
+  },
+  {
+   "id": "g08",
+   "scene": "nothing",
+   "text": "No land. No house. No savings. Nothing that a family could pile up for generations.",
+   "start": 995.007,
+   "end": 1001.642,
+   "f0": 29850,
+   "f1": 30049
+  },
+  {
+   "id": "g09",
+   "scene": "equal",
+   "text": "And because there was little property, there was usually little reason to control who married whom for economic reasons.",
+   "start": 1002.462,
+   "end": 1008.817,
+   "f0": 30074,
+   "f1": 30265
+  },
+  {
+   "id": "g10",
+   "scene": "equal",
+   "text": "Many anthropologists describe mobile hunter-gatherer societies as relatively equal. Not perfectly equal. But no one could get much richer than anyone else.",
+   "start": 1009.487,
+   "end": 1018.927,
+   "f0": 30285,
+   "f1": 30568
+  },
+  {
+   "id": "g11",
+   "scene": "leave",
+   "text": "What happened when a relationship ended?",
+   "start": 1019.747,
+   "end": 1021.706,
+   "f0": 30592,
+   "f1": 30651
+  },
+  {
+   "id": "g12",
+   "scene": "leave",
+   "text": "Usually, nothing very dramatic. One partner moved to another camp, often to relatives. Children typically stayed with their mother, surrounded by the same helpers as before.",
+   "start": 1022.376,
+   "end": 1032.532,
+   "f0": 30671,
+   "f1": 30976
+  },
+  {
+   "id": "g13",
+   "scene": "leave",
+   "text": "No court. No lawyers. No dividing a house. Just a quieter fire, and some gossip for a few weeks.",
+   "start": 1033.202,
+   "end": 1040.329,
+   "f0": 30996,
+   "f1": 31210
+  },
+  {
+   "id": "g14",
+   "scene": "variety",
+   "text": "But be careful. Hunter-gatherers were never all the same.",
+   "start": 1041.249,
+   "end": 1044.757,
+   "f0": 31237,
+   "f1": 31343
+  },
+  {
+   "id": "g15",
+   "scene": "variety",
+   "text": "Some groups, especially those living near rich fishing grounds, stored food, built permanent villages, and developed clear differences in wealth.",
+   "start": 1045.427,
+   "end": 1053.684,
+   "f0": 31363,
+   "f1": 31611
+  },
+  {
+   "id": "g16",
+   "scene": "variety",
+   "text": "And as we'll see, the moment wealth could be stored, relationships began to change.",
+   "start": 1054.354,
+   "end": 1059.465,
+   "f0": 31631,
+   "f1": 31784
+  },
+  {
+   "id": "h01",
+   "scene": "thaw",
+   "text": "Around twenty thousand years ago, the ice reached its maximum. Then, slowly, the world began to warm.",
+   "start": 1063.985,
+   "end": 1071.83,
+   "f0": 31920,
+   "f1": 32155
+  },
+  {
+   "id": "h02",
+   "scene": "thaw",
+   "text": "Glaciers retreated. Sea levels rose. Forests spread over the old steppe. The mammoths disappeared.",
+   "start": 1072.5,
+   "end": 1080.268,
+   "f0": 32175,
+   "f1": 32408
+  },
+  {
+   "id": "h03",
+   "scene": "map",
+   "text": "Over tens of thousands of years, humans had spread out of Africa, across Asia, into Europe and Australia. And around this time, they reached the Americas too.",
+   "start": 1080.988,
+   "end": 1090.865,
+   "f0": 32430,
+   "f1": 32726
+  },
+  {
+   "id": "h04",
+   "scene": "farm",
+   "text": "And around eleven or twelve thousand years ago, in a region of the Middle East called the Fertile Crescent, something new happened.",
+   "start": 1091.685,
+   "end": 1098.561,
+   "f0": 32751,
+   "f1": 32957
+  },
+  {
+   "id": "h05",
+   "scene": "farm",
+   "text": "People began to plant wild wheat and barley. They began to keep sheep and goats.",
+   "start": 1099.231,
+   "end": 1104.096,
+   "f0": 32977,
+   "f1": 33123
+  },
+  {
+   "id": "h06",
+   "scene": "farm",
+   "text": "Over thousands of years, farming appeared independently in several places around the world. China. New Guinea. Mexico. The Andes. Africa.",
+   "start": 1104.766,
+   "end": 1115.102,
+   "f0": 33143,
+   "f1": 33453
+  },
+  {
+   "id": "h07",
+   "scene": "village",
+   "text": "Farming changed everything about daily life. Including love.",
+   "start": 1115.922,
+   "end": 1120.17,
+   "f0": 33478,
+   "f1": 33605
+  },
+  {
+   "id": "h08",
+   "scene": "village",
+   "text": "Farmers couldn't just walk away. A field takes months to grow. A harvest has to be stored. A house of mud bricks stays where it is built.",
+   "start": 1120.84,
+   "end": 1130.023,
+   "f0": 33625,
+   "f1": 33901
+  },
+  {
+   "id": "h09",
+   "scene": "village",
+   "text": "So people settled down. Camps became villages. Villages became towns.",
+   "start": 1130.693,
+   "end": 1136.379,
+   "f0": 33921,
+   "f1": 34091
+  },
+  {
+   "id": "h09b",
+   "scene": "village",
+   "text": "Within a few thousand years, some villages held hundreds of people, and later thousands. Far too many for everyone to know everyone else.",
+   "start": 1137.199,
+   "end": 1145.449,
+   "f0": 34116,
+   "f1": 34363
+  },
+  {
+   "id": "h10",
+   "scene": "ama",
+   "text": "Let's jump forward in our story. Not thirty thousand years ago, but about nine thousand.",
+   "start": 1146.269,
+   "end": 1151.312,
+   "f0": 34388,
+   "f1": 34539
+  },
+  {
+   "id": "h11",
+   "scene": "ama",
+   "text": "Meet Ama and Teo, a young couple in a farming village of mud-brick houses. Somewhere, far back in time, they might even be distant descendants of Tali and Kael.",
+   "start": 1151.982,
+   "end": 1161.763,
+   "f0": 34559,
+   "f1": 34853
+  },
+  {
+   "id": "h12",
+   "scene": "ama",
+   "text": "Ama grinds grain for hours every day. Teo works the fields and herds the goats. They have five children. More than Tali ever had.",
+   "start": 1162.433,
+   "end": 1170.767,
+   "f0": 34873,
+   "f1": 35123
+  },
+  {
+   "id": "h13",
+   "scene": "kids",
+   "text": "That's not a coincidence. Farming families often had babies closer together, because grain porridge could feed a toddler earlier.",
+   "start": 1171.587,
+   "end": 1178.318,
+   "f0": 35148,
+   "f1": 35350
+  },
+  {
+   "id": "h14",
+   "scene": "kids",
+   "text": "And children were useful workers. They could scare birds from the crops, fetch water, and watch the goats.",
+   "start": 1178.988,
+   "end": 1185.55,
+   "f0": 35370,
+   "f1": 35567
+  },
+  {
+   "id": "h15",
+   "scene": "kids",
+   "text": "Populations grew fast. But farmers' bones often show more disease, worse teeth, and shorter heights than those of the hunter-gatherers before them.",
+   "start": 1186.22,
+   "end": 1195.051,
+   "f0": 35587,
+   "f1": 35852
+  },
+  {
+   "id": "h16",
+   "scene": "iso",
+   "text": "Something else may have shifted too.",
+   "start": 1195.871,
+   "end": 1197.907,
+   "f0": 35876,
+   "f1": 35937
+  },
+  {
+   "id": "h17",
+   "scene": "iso",
+   "text": "Scientists can read where a person grew up from chemical traces in their teeth, called strontium isotopes.",
+   "start": 1198.577,
+   "end": 1204.372,
+   "f0": 35957,
+   "f1": 36131
+  },
+  {
+   "id": "h18",
+   "scene": "iso",
+   "text": "In cemeteries of some of Europe's first farmers, around seven thousand years ago, women were more often from somewhere else than men.",
+   "start": 1205.042,
+   "end": 1212.463,
+   "f0": 36151,
+   "f1": 36374
+  },
+  {
+   "id": "h19",
+   "scene": "iso",
+   "text": "Many researchers read that as a sign that wives moved to their husbands' villages. Others argue the pattern is more mixed. But it hints at something new.",
+   "start": 1213.133,
+   "end": 1221.779,
+   "f0": 36394,
+   "f1": 36653
+  },
+  {
+   "id": "h20",
+   "scene": "iso",
+   "text": "Families were starting to plan who married whom. Because now, there was something worth planning for.",
+   "start": 1222.499,
+   "end": 1228.361,
+   "f0": 36675,
+   "f1": 36851
+  },
+  {
+   "id": "i01",
+   "scene": "land",
+   "text": "That something was property.",
+   "start": 1232.881,
+   "end": 1235.185,
+   "f0": 36986,
+   "f1": 37056
+  },
+  {
+   "id": "i02",
+   "scene": "land",
+   "text": "For a hunter-gatherer, land belonged to everyone and to no one. For a farmer, a field you cleared and planted was a field you wanted to keep.",
+   "start": 1236.005,
+   "end": 1244.686,
+   "f0": 37080,
+   "f1": 37341
+  },
+  {
+   "id": "i03",
+   "scene": "land",
+   "text": "And a field you wanted to keep was a field you wanted to pass on.",
+   "start": 1245.356,
+   "end": 1248.923,
+   "f0": 37361,
+   "f1": 37468
+  },
+  {
+   "id": "i04",
+   "scene": "herit",
+   "text": "This is the turning point. Once wealth could be inherited, the question of who your children were suddenly mattered a great deal.",
+   "start": 1249.743,
+   "end": 1257.209,
+   "f0": 37492,
+   "f1": 37716
+  },
+  {
+   "id": "i05",
+   "scene": "herit",
+   "text": "Who gets the field when Teo dies? Who gets the goats? Who gets the house?",
+   "start": 1257.879,
+   "end": 1262.561,
+   "f0": 37736,
+   "f1": 37877
+  },
+  {
+   "id": "i06",
+   "scene": "herit",
+   "text": "For the first time, a relationship wasn't only about companionship and raising children. It was about the future of a family's wealth.",
+   "start": 1263.231,
+   "end": 1270.686,
+   "f0": 37897,
+   "f1": 38121
+  },
+  {
+   "id": "i06b",
+   "scene": "herit",
+   "text": "Archaeologists see this in graves. In some later farming cemeteries, a few people were buried with far more objects than others. Copper, gold, fine pottery, weapons.",
+   "start": 1271.506,
+   "end": 1282.49,
+   "f0": 38145,
+   "f1": 38475
+  },
+  {
+   "id": "i06c",
+   "scene": "herit",
+   "text": "For the first time, some families were clearly richer than others. And richer families had a lot more to protect.",
+   "start": 1283.16,
+   "end": 1289.639,
+   "f0": 38495,
+   "f1": 38689
+  },
+  {
+   "id": "i07",
+   "scene": "cattle",
+   "text": "Scientists have actually tested this idea.",
+   "start": 1290.459,
+   "end": 1292.82,
+   "f0": 38714,
+   "f1": 38785
+  },
+  {
+   "id": "i08",
+   "scene": "cattle",
+   "text": "In 2003, researchers studied sixty-eight societies in Africa, and traced how their customs changed as cattle herding spread.",
+   "start": 1293.44,
+   "end": 1301.472,
+   "f0": 38803,
+   "f1": 39044
+  },
+  {
+   "id": "i09",
+   "scene": "cattle",
+   "text": "They found that when groups acquired cattle, they often switched from passing wealth through the mother's line to passing it through the father's line.",
+   "start": 1302.142,
+   "end": 1309.377,
+   "f0": 39064,
+   "f1": 39281
+  },
+  {
+   "id": "i10",
+   "scene": "cattle",
+   "text": "Cattle could be inherited, multiplied and fought over. And the rules of family life bent around them.",
+   "start": 1310.047,
+   "end": 1316.113,
+   "f0": 39301,
+   "f1": 39483
+  },
+  {
+   "id": "i11",
+   "scene": "control",
+   "text": "And when inheritance flowed from fathers to sons, many societies became far more concerned with controlling women's relationships.",
+   "start": 1316.933,
+   "end": 1324.154,
+   "f0": 39508,
+   "f1": 39725
+  },
+  {
+   "id": "i12",
+   "scene": "control",
+   "text": "Who a daughter married. Whether a wife was faithful. Whose child would inherit the land.",
+   "start": 1324.824,
+   "end": 1330.233,
+   "f0": 39745,
+   "f1": 39907
+  },
+  {
+   "id": "i13",
+   "scene": "control",
+   "text": "Historians and anthropologists debate exactly how and why this happened. But again and again, across very different places, wealth and control over marriage rose together.",
+   "start": 1330.903,
+   "end": 1341.371,
+   "f0": 39927,
+   "f1": 40241
+  },
+  {
+   "id": "i14",
+   "scene": "ama2",
+   "text": "For Ama and Teo, this means their eldest son will inherit the field. Their daughters will marry into other families.",
+   "start": 1342.191,
+   "end": 1348.838,
+   "f0": 40266,
+   "f1": 40465
+  },
+  {
+   "id": "i15",
+   "scene": "ama2",
+   "text": "And those marriages will be negotiated. Carefully. Over goats.",
+   "start": 1349.508,
+   "end": 1354.167,
+   "f0": 40485,
+   "f1": 40625
+  },
+  {
+   "id": "j01",
+   "scene": "sumer",
+   "text": "About five thousand years ago, in southern Mesopotamia, in what is now Iraq, people began writing on wet clay with reeds.",
+   "start": 1358.687,
+   "end": 1366.504,
+   "f0": 40761,
+   "f1": 40995
+  },
+  {
+   "id": "j02",
+   "scene": "sumer",
+   "text": "At first, they wrote mostly about grain, sheep and taxes. But soon, they were writing about marriage too.",
+   "start": 1367.174,
+   "end": 1374.111,
+   "f0": 41015,
+   "f1": 41223
+  },
+  {
+   "id": "j03",
+   "scene": "uruk",
+   "text": "Around 2350 before our era, a ruler of the city of Lagash called Urukagina announced a set of reforms.",
+   "start": 1374.931,
+   "end": 1382.019,
+   "f0": 41248,
+   "f1": 41461
+  },
+  {
+   "id": "j04",
+   "scene": "uruk",
+   "text": "One famous line says that in former days, women took two husbands. And that now, this was forbidden.",
+   "start": 1382.689,
+   "end": 1389.303,
+   "f0": 41481,
+   "f1": 41679
+  },
+  {
+   "id": "j05",
+   "scene": "uruk",
+   "text": "Scholars still argue about what that line really means. But it shows that marriage was already something rulers wanted to control.",
+   "start": 1389.973,
+   "end": 1396.88,
+   "f0": 41699,
+   "f1": 41906
+  },
+  {
+   "id": "j06",
+   "scene": "urnammu",
+   "text": "Around 2100 before our era, the laws of a king named Ur-Nammu set a price on ending a marriage.",
+   "start": 1397.7,
+   "end": 1404.123,
+   "f0": 41931,
+   "f1": 42124
+  },
+  {
+   "id": "j07",
+   "scene": "urnammu",
+   "text": "If a man divorced his first wife, he had to pay her one mina of silver. That's about half a kilogram.",
+   "start": 1404.793,
+   "end": 1410.824,
+   "f0": 42144,
+   "f1": 42325
+  },
+  {
+   "id": "j08",
+   "scene": "urnammu",
+   "text": "Some of the oldest marriage laws ever written are, essentially, rules about money.",
+   "start": 1411.494,
+   "end": 1416.37,
+   "f0": 42345,
+   "f1": 42491
+  },
+  {
+   "id": "j09",
+   "scene": "hamm",
+   "text": "And then, around 1754 before our era, came the Code of Hammurabi, carved on a tall black stone.",
+   "start": 1417.19,
+   "end": 1424.352,
+   "f0": 42516,
+   "f1": 42731
+  },
+  {
+   "id": "j10",
+   "scene": "hamm",
+   "text": "Out of two hundred and eighty-two laws, dozens deal with marriage, divorce, dowries and inheritance.",
+   "start": 1425.022,
+   "end": 1431.451,
+   "f0": 42751,
+   "f1": 42944
+  },
+  {
+   "id": "j11",
+   "scene": "hamm",
+   "text": "Law one hundred and twenty-eight says something remarkable. If a man takes a wife, but doesn't draw up a contract for her, that woman is not his wife.",
+   "start": 1432.121,
+   "end": 1441.634,
+   "f0": 42964,
+   "f1": 43249
+  },
+  {
+   "id": "j12",
+   "scene": "hamm",
+   "text": "No contract, no marriage. Almost four thousand years ago.",
+   "start": 1442.304,
+   "end": 1446.869,
+   "f0": 43269,
+   "f1": 43406
+  },
+  {
+   "id": "j13",
+   "scene": "tablet",
+   "text": "We even have real marriage contracts from that time.",
+   "start": 1447.789,
+   "end": 1450.405,
+   "f0": 43434,
+   "f1": 43512
+  },
+  {
+   "id": "j14",
+   "scene": "tablet",
+   "text": "In a trading town called Kanesh, in today's Turkey, archaeologists found a small clay tablet about four thousand years old.",
+   "start": 1451.025,
+   "end": 1458.225,
+   "f0": 43531,
+   "f1": 43747
+  },
+  {
+   "id": "j15",
+   "scene": "tablet",
+   "text": "It records the marriage of a man named Laqipum to a woman named Hatala.",
+   "start": 1458.895,
+   "end": 1463.126,
+   "f0": 43767,
+   "f1": 43894
+  },
+  {
+   "id": "j16",
+   "scene": "tablet",
+   "text": "It says that if, within two years, she hasn't given him a child, she will buy an enslaved woman to bear one for them.",
+   "start": 1463.796,
+   "end": 1470.528,
+   "f0": 43914,
+   "f1": 44116
+  },
+  {
+   "id": "j17",
+   "scene": "tablet",
+   "text": "And that whichever of them chooses to divorce the other must pay five minas of silver.",
+   "start": 1471.198,
+   "end": 1475.694,
+   "f0": 44136,
+   "f1": 44271
+  },
+  {
+   "id": "j18",
+   "scene": "tablet",
+   "text": "It's often called one of the oldest known prenuptial agreements. Infertility, divorce and a financial penalty, all in a few lines of clay.",
+   "start": 1476.364,
+   "end": 1485.216,
+   "f0": 44291,
+   "f1": 44556
+  },
+  {
+   "id": "j19",
+   "scene": "tablet",
+   "text": "The people in it were real. Their worries feel strangely modern.",
+   "start": 1485.936,
+   "end": 1490.257,
+   "f0": 44578,
+   "f1": 44708
+  },
+  {
+   "id": "l01",
+   "scene": "kings",
+   "text": "As cities grew into kingdoms, marriage became something even bigger. A tool of power.",
+   "start": 1494.777,
+   "end": 1501.112,
+   "f0": 44843,
+   "f1": 45033
+  },
+  {
+   "id": "l02",
+   "scene": "amarna",
+   "text": "Around 1350 before our era, kings across the Middle East wrote letters to one another on clay tablets. Hundreds of them were found in Egypt, at a place called Amarna.",
+   "start": 1501.832,
+   "end": 1512.019,
+   "f0": 45055,
+   "f1": 45361
+  },
+  {
+   "id": "l03",
+   "scene": "amarna",
+   "text": "Many are about marriage. Foreign kings sent their daughters to the pharaoh, with huge gifts of gold, horses and jewelry.",
+   "start": 1512.689,
+   "end": 1520.353,
+   "f0": 45381,
+   "f1": 45611
+  },
+  {
+   "id": "l04",
+   "scene": "amarna",
+   "text": "But when the king of Babylon asked for an Egyptian princess in return, the pharaoh refused.",
+   "start": 1521.023,
+   "end": 1526.182,
+   "f0": 45631,
+   "f1": 45785
+  },
+  {
+   "id": "l05",
+   "scene": "amarna",
+   "text": "He wrote that, from time immemorial, no daughter of the king of Egypt had ever been given to anyone.",
+   "start": 1526.852,
+   "end": 1532.919,
+   "f0": 45806,
+   "f1": 45988
+  },
+  {
+   "id": "l06",
+   "scene": "amarna",
+   "text": "Marriage was diplomacy. And whoever gave a daughter, and whoever received one, showed who was more powerful.",
+   "start": 1533.589,
+   "end": 1540.093,
+   "f0": 46008,
+   "f1": 46203
+  },
+  {
+   "id": "l07",
+   "scene": "europe",
+   "text": "For thousands of years, royal families used marriage this way. To seal peace treaties. To merge kingdoms. To claim thrones.",
+   "start": 1540.913,
+   "end": 1549.367,
+   "f0": 46227,
+   "f1": 46481
+  },
+  {
+   "id": "l08",
+   "scene": "europe",
+   "text": "One European dynasty, the Habsburgs, was so good at it that a saying grew up around them. Let others wage war. You, happy Austria, marry.",
+   "start": 1550.037,
+   "end": 1559.482,
+   "f0": 46501,
+   "f1": 46784
+  },
+  {
+   "id": "l09",
+   "scene": "europe",
+   "text": "Love had almost nothing to do with it. Some royal brides met their husbands for the first time on their wedding day.",
+   "start": 1560.152,
+   "end": 1566.97,
+   "f0": 46805,
+   "f1": 47009
+  },
+  {
+   "id": "l10",
+   "scene": "church",
+   "text": "Religion shaped marriage too. Many religions turned it into a sacred bond, with rules about who could marry, how, and whether it could ever end.",
+   "start": 1567.79,
+   "end": 1576.869,
+   "f0": 47034,
+   "f1": 47306
+  },
+  {
+   "id": "l11",
+   "scene": "church",
+   "text": "In medieval Europe, a couple could actually marry simply by promising themselves to each other, even in private, with no priest and no witnesses.",
+   "start": 1577.539,
+   "end": 1585.843,
+   "f0": 47326,
+   "f1": 47575
+  },
+  {
+   "id": "l12",
+   "scene": "church",
+   "text": "That caused endless disputes. So in 1563, the Catholic Church ruled that a marriage was only valid before a priest and witnesses.",
+   "start": 1586.513,
+   "end": 1595.473,
+   "f0": 47595,
+   "f1": 47864
+  },
+  {
+   "id": "l13",
+   "scene": "church",
+   "text": "Two centuries later, England passed a law requiring a formal ceremony and an official register.",
+   "start": 1596.143,
+   "end": 1601.577,
+   "f0": 47884,
+   "f1": 48047
+  },
+  {
+   "id": "l14",
+   "scene": "church",
+   "text": "Slowly, marriage moved from a promise between two families to a record kept by institutions.",
+   "start": 1602.247,
+   "end": 1608.101,
+   "f0": 48067,
+   "f1": 48243
+  },
+  {
+   "id": "l14b",
+   "scene": "church",
+   "text": "And a written record had a big advantage. It could prove who was married to whom, which children were legitimate, and who had a right to inherit.",
+   "start": 1608.921,
+   "end": 1616.761,
+   "f0": 48268,
+   "f1": 48503
+  },
+  {
+   "id": "l15",
+   "scene": "rome",
+   "text": "And in between, the Romans had already turned marriage into a legal matter, with rules for dowries, divorce and inheritance. The emperor Augustus even passed laws punishing citizens who stayed unmarried.",
+   "start": 1617.581,
+   "end": 1629.365,
+   "f0": 48527,
+   "f1": 48881
+  },
+  {
+   "id": "m01",
+   "scene": "pay",
+   "text": "So far, we've seen marriage tied to property, power and law. But in most of the world, marriage also came with a direct payment.",
+   "start": 1633.885,
+   "end": 1642.557,
+   "f0": 49017,
+   "f1": 49277
+  },
+  {
+   "id": "m02",
+   "scene": "pay",
+   "text": "And which way that payment flowed tells you a lot about a society.",
+   "start": 1643.227,
+   "end": 1647.035,
+   "f0": 49297,
+   "f1": 49411
+  },
+  {
+   "id": "m03",
+   "scene": "bride",
+   "text": "The most common system, by far, is bridewealth. The groom's family pays the bride's family.",
+   "start": 1647.855,
+   "end": 1653.649,
+   "f0": 49436,
+   "f1": 49609
+  },
+  {
+   "id": "m04",
+   "scene": "bride",
+   "text": "In the Ethnographic Atlas, some form of bridewealth appears in more than half of all societies. Often in cattle, goats, shells, or tools.",
+   "start": 1654.319,
+   "end": 1663.313,
+   "f0": 49630,
+   "f1": 49899
+  },
+  {
+   "id": "m05",
+   "scene": "bride",
+   "text": "It isn't simply buying a wife, although critics have sometimes seen it that way. It compensates her family for losing a worker. And it binds two families together.",
+   "start": 1663.983,
+   "end": 1673.761,
+   "f0": 49919,
+   "f1": 50213
+  },
+  {
+   "id": "m06",
+   "scene": "bride",
+   "text": "If the marriage fails, the wealth may have to be returned. So both families have a reason to keep the couple together.",
+   "start": 1674.431,
+   "end": 1680.75,
+   "f0": 50233,
+   "f1": 50422
+  },
+  {
+   "id": "m07",
+   "scene": "dowry",
+   "text": "Dowry flows the other way. The bride's family gives wealth, often to the couple or to the groom's family.",
+   "start": 1681.57,
+   "end": 1687.598,
+   "f0": 50447,
+   "f1": 50628
+  },
+  {
+   "id": "m08",
+   "scene": "dowry",
+   "text": "It's much rarer, found in only a few percent of societies. But those societies include many of the large farming civilizations of Europe and Asia, where land and status mattered enormously.",
+   "start": 1688.268,
+   "end": 1699.612,
+   "f0": 50648,
+   "f1": 50988
+  },
+  {
+   "id": "m09",
+   "scene": "dowry",
+   "text": "A dowry could help a daughter marry into a wealthier family. It could also be her share of the family inheritance, given early.",
+   "start": 1700.282,
+   "end": 1707.585,
+   "f0": 51008,
+   "f1": 51228
+  },
+  {
+   "id": "m10",
+   "scene": "dowry",
+   "text": "And in some places, rising dowry demands have caused real suffering, pushing families deep into debt.",
+   "start": 1708.255,
+   "end": 1714.936,
+   "f0": 51248,
+   "f1": 51448
+  },
+  {
+   "id": "m11",
+   "scene": "mosuo",
+   "text": "Not every society tied children to marriage at all.",
+   "start": 1715.756,
+   "end": 1718.603,
+   "f0": 51473,
+   "f1": 51558
+  },
+  {
+   "id": "m12",
+   "scene": "mosuo",
+   "text": "Among the Mosuo people in southwest China, many couples practice what's called a walking marriage.",
+   "start": 1719.273,
+   "end": 1725.113,
+   "f0": 51578,
+   "f1": 51753
+  },
+  {
+   "id": "m13",
+   "scene": "mosuo",
+   "text": "Partners don't move in together. A man visits a woman at night, and walks home in the morning.",
+   "start": 1725.783,
+   "end": 1730.789,
+   "f0": 51773,
+   "f1": 51924
+  },
+  {
+   "id": "m14",
+   "scene": "mosuo",
+   "text": "Children are raised in their mother's household, by their mother, her brothers and her family. Property stays with the household.",
+   "start": 1731.459,
+   "end": 1738.287,
+   "f0": 51944,
+   "f1": 52149
+  },
+  {
+   "id": "m15",
+   "scene": "mosuo",
+   "text": "It's a reminder that there has never been one natural form of family. Humans have invented many.",
+   "start": 1738.957,
+   "end": 1745.17,
+   "f0": 52169,
+   "f1": 52355
+  },
+  {
+   "id": "n01",
+   "scene": "shift",
+   "text": "So when did love become the main reason to marry?",
+   "start": 1749.69,
+   "end": 1753.361,
+   "f0": 52491,
+   "f1": 52601
+  },
+  {
+   "id": "n02",
+   "scene": "shift",
+   "text": "Much more recently than most people think.",
+   "start": 1754.031,
+   "end": 1756.501,
+   "f0": 52621,
+   "f1": 52695
+  },
+  {
+   "id": "n03",
+   "scene": "coontz",
+   "text": "The historian Stephanie Coontz argues that, for most of history, marriage was too important economically and politically to be left to something as unpredictable as love.",
+   "start": 1757.321,
+   "end": 1767.463,
+   "f0": 52720,
+   "f1": 53024
+  },
+  {
+   "id": "n04",
+   "scene": "coontz",
+   "text": "People loved their spouses, often deeply. But love was hoped for after the wedding, not required before it.",
+   "start": 1768.133,
+   "end": 1775.09,
+   "f0": 53044,
+   "f1": 53253
+  },
+  {
+   "id": "n05",
+   "scene": "letters",
+   "text": "That began to change in the late seventeen hundreds, in Western Europe and North America.",
+   "start": 1775.91,
+   "end": 1780.555,
+   "f0": 53277,
+   "f1": 53417
+  },
+  {
+   "id": "n06",
+   "scene": "letters",
+   "text": "New ideas about individual freedom and happiness spread. Novels about passionate love became bestsellers. Young people began insisting on choosing for themselves.",
+   "start": 1781.225,
+   "end": 1791.894,
+   "f0": 53437,
+   "f1": 53757
+  },
+  {
+   "id": "n07",
+   "scene": "letters",
+   "text": "Parents and preachers warned that marriages based on love would be unstable. In a way, they were right. If love is the reason to marry, losing love becomes a reason to leave.",
+   "start": 1792.564,
+   "end": 1803.614,
+   "f0": 53777,
+   "f1": 54108
+  },
+  {
+   "id": "n08",
+   "scene": "wage",
+   "text": "The economy mattered too. Factories and wages meant that young people could earn money away from their parents' farms.",
+   "start": 1804.434,
+   "end": 1811.102,
+   "f0": 54133,
+   "f1": 54333
+  },
+  {
+   "id": "n09",
+   "scene": "wage",
+   "text": "If you didn't need your father's land, you didn't need his permission either.",
+   "start": 1811.772,
+   "end": 1815.728,
+   "f0": 54353,
+   "f1": 54472
+  },
+  {
+   "id": "n09b",
+   "scene": "wage",
+   "text": "Courtship changed too. Instead of families negotiating over land, young people met at dances, at church, at work. Later, at the movies. And today, mostly online.",
+   "start": 1816.548,
+   "end": 1827.768,
+   "f0": 54496,
+   "f1": 54833
+  },
+  {
+   "id": "n09c",
+   "scene": "wage",
+   "text": "In many countries, meeting a partner through an app is now one of the most common ways couples get together. A gathering by the river, rebuilt on a phone screen.",
+   "start": 1828.438,
+   "end": 1837.645,
+   "f0": 54853,
+   "f1": 55129
+  },
+  {
+   "id": "n10",
+   "scene": "modern",
+   "text": "Over the twentieth century, marriage kept changing. Women won rights to own property, to earn, to vote and to divorce. Contraception separated sex from pregnancy.",
+   "start": 1838.465,
+   "end": 1849.527,
+   "f0": 55154,
+   "f1": 55486
+  },
+  {
+   "id": "n11",
+   "scene": "modern",
+   "text": "And marriage became, for many people, a partnership of two equals, chosen for love.",
+   "start": 1850.197,
+   "end": 1855.879,
+   "f0": 55506,
+   "f1": 55676
+  },
+  {
+   "id": "n12",
+   "scene": "industry",
+   "text": "Ironically, the more marriage became about love, the more money it began to attract.",
+   "start": 1856.699,
+   "end": 1861.66,
+   "f0": 55701,
+   "f1": 55850
+  },
+  {
+   "id": "n13",
+   "scene": "industry",
+   "text": "Engagement rings. Wedding venues. Dresses. Photographers. Honeymoons. In the United States, a typical wedding now costs tens of thousands of dollars.",
+   "start": 1862.33,
+   "end": 1872.509,
+   "f0": 55870,
+   "f1": 56175
+  },
+  {
+   "id": "n14",
+   "scene": "industry",
+   "text": "Tali and Kael would not understand a single item on that bill.",
+   "start": 1873.179,
+   "end": 1877.148,
+   "f0": 56195,
+   "f1": 56314
+  },
+  {
+   "id": "o01",
+   "scene": "now",
+   "text": "So what if marriage disappeared tomorrow?",
+   "start": 1881.668,
+   "end": 1884.768,
+   "f0": 56450,
+   "f1": 56543
+  },
+  {
+   "id": "o02",
+   "scene": "now",
+   "text": "In some ways, we're already testing that.",
+   "start": 1885.438,
+   "end": 1888.028,
+   "f0": 56563,
+   "f1": 56641
+  },
+  {
+   "id": "o03",
+   "scene": "stats",
+   "text": "In the United States, about half of adults are married. That's far lower than a few decades ago.",
+   "start": 1888.698,
+   "end": 1894.508,
+   "f0": 56661,
+   "f1": 56835
+  },
+  {
+   "id": "o04",
+   "scene": "stats",
+   "text": "A record one in four forty-year-olds has never been married. And more couples simply live together without marrying.",
+   "start": 1895.178,
+   "end": 1902.028,
+   "f0": 56855,
+   "f1": 57061
+  },
+  {
+   "id": "o05",
+   "scene": "stats",
+   "text": "In some Nordic countries, most children are now born to parents who are not married. Many of those parents stay together for decades anyway.",
+   "start": 1902.698,
+   "end": 1910.278,
+   "f0": 57081,
+   "f1": 57308
+  },
+  {
+   "id": "o06",
+   "scene": "legal",
+   "text": "But here's the thing. Even without marriage, modern life would still need answers to the questions marriage answers.",
+   "start": 1911.098,
+   "end": 1917.548,
+   "f0": 57333,
+   "f1": 57526
+  },
+  {
+   "id": "o07",
+   "scene": "legal",
+   "text": "Who inherits when someone dies? Who makes medical decisions? Who pays for the children? Who gets the house?",
+   "start": 1918.218,
+   "end": 1924.758,
+   "f0": 57547,
+   "f1": 57743
+  },
+  {
+   "id": "o08",
+   "scene": "legal",
+   "text": "Today, marriage is a bundle of hundreds of legal rights and duties, about taxes, inheritance, health care and property.",
+   "start": 1925.428,
+   "end": 1933.167,
+   "f0": 57763,
+   "f1": 57995
+  },
+  {
+   "id": "o09",
+   "scene": "legal",
+   "text": "Remove marriage, and governments would have to rebuild that bundle another way. Through contracts. Through registrations. Through courts.",
+   "start": 1933.837,
+   "end": 1941.747,
+   "f0": 58015,
+   "f1": 58252
+  },
+  {
+   "id": "o09b",
+   "scene": "legal",
+   "text": "In fact, some countries already offer registered partnerships or civil unions, which give many of the same rights without the word marriage.",
+   "start": 1942.567,
+   "end": 1950.461,
+   "f0": 58277,
+   "f1": 58514
+  },
+  {
+   "id": "o10",
+   "scene": "echo",
+   "text": "And in a strange way, that would take us back toward the beginning.",
+   "start": 1951.281,
+   "end": 1955.298,
+   "f0": 58538,
+   "f1": 58659
+  },
+  {
+   "id": "o11",
+   "scene": "echo",
+   "text": "Thirty thousand years ago, Tali had no certificate. What held her life together was a web of people. A partner, parents, a grandmother, friends, a whole band.",
+   "start": 1955.968,
+   "end": 1966.913,
+   "f0": 58679,
+   "f1": 59007
+  },
+  {
+   "id": "o12",
+   "scene": "echo",
+   "text": "Marriage may be one of the ways societies replaced that web, once they became too big for everyone to know everyone.",
+   "start": 1967.583,
+   "end": 1973.913,
+   "f0": 59027,
+   "f1": 59217
+  },
+  {
+   "id": "p01",
+   "scene": "why",
+   "text": "So, what did humans do before marriage existed?",
+   "start": 1978.433,
+   "end": 1981.891,
+   "f0": 59353,
+   "f1": 59457
+  },
+  {
+   "id": "p02",
+   "scene": "why",
+   "text": "They did almost everything we do. They met, flirted, chose, argued, fell in love, raised children, and sometimes separated.",
+   "start": 1982.611,
+   "end": 1991.972,
+   "f0": 59478,
+   "f1": 59759
+  },
+  {
+   "id": "p03",
+   "scene": "why",
+   "text": "What they didn't have were contracts, certificates, dowries written in silver, and wedding bills.",
+   "start": 1992.642,
+   "end": 1998.218,
+   "f0": 59779,
+   "f1": 59947
+  },
+  {
+   "id": "p04",
+   "scene": "recap",
+   "text": "Pair bonds are probably very old, much older than writing. But there is no single moment when marriage was invented.",
+   "start": 1999.038,
+   "end": 2006.231,
+   "f0": 59971,
+   "f1": 60187
+  },
+  {
+   "id": "p05",
+   "scene": "recap",
+   "text": "It grew slowly. From partnerships for raising children, to alliances between families, to contracts about land and wealth, and finally, to a choice made for love.",
+   "start": 2006.901,
+   "end": 2017.193,
+   "f0": 60207,
+   "f1": 60516
+  },
+  {
+   "id": "p06",
+   "scene": "recap",
+   "text": "And at almost every step, the more there was to inherit, the more rules surrounded who could love whom.",
+   "start": 2017.863,
+   "end": 2023.835,
+   "f0": 60536,
+   "f1": 60715
+  },
+  {
+   "id": "p06b",
+   "scene": "recap",
+   "text": "It's also worth remembering what didn't change. Children still need many people around them. Couples still need friends and family behind them. And love still doesn't follow anybody's rules.",
+   "start": 2024.755,
+   "end": 2036.129,
+   "f0": 60743,
+   "f1": 61084
+  },
+  {
+   "id": "p07",
+   "scene": "old",
+   "text": "Back on the Ice Age steppe, many winters have passed.",
+   "start": 2037.049,
+   "end": 2040.679,
+   "f0": 61111,
+   "f1": 61220
+  },
+  {
+   "id": "p08",
+   "scene": "old",
+   "text": "Grandmother Sena is gone now. Lumi is grown, and walks north each summer to the gathering by the river.",
+   "start": 2041.349,
+   "end": 2047.848,
+   "f0": 61240,
+   "f1": 61435
+  },
+  {
+   "id": "p09",
+   "scene": "old",
+   "text": "Tali and Kael sit by the fire, older and slower. He still can't sing. She still laughs at him for it.",
+   "start": 2048.518,
+   "end": 2056.0,
+   "f0": 61456,
+   "f1": 61680
+  },
+  {
+   "id": "p10",
+   "scene": "end",
+   "text": "Long before humans wrote marriage contracts, exchanged rings or built wedding venues, they were already searching for companionship, raising children and building lives together.",
+   "start": 2057.12,
+   "end": 2067.598,
+   "f0": 61714,
+   "f1": 62028
+  },
+  {
+   "id": "p11",
+   "scene": "end",
+   "text": "Civilization changed the rules. Agriculture changed the economics. Governments changed the laws.",
+   "start": 2068.818,
+   "end": 2075.243,
+   "f0": 62065,
+   "f1": 62257
+  },
+  {
+   "id": "p12",
+   "scene": "end",
+   "text": "But beneath thousands of years of tradition remains one of humanity's oldest desires: finding someone to share life with.",
+   "start": 2076.463,
+   "end": 2084.167,
+   "f0": 62294,
+   "f1": 62525
+  },
+  {
+   "id": "p13",
+   "scene": "outro",
+   "text": "If you enjoyed this journey into our ancient past, subscribe to Finn Explains. There are so many stories hiding in plain sight.",
+   "start": 2085.987,
+   "end": 2093.514,
+   "f0": 62580,
+   "f1": 62805
+  }
+ ]
+}
