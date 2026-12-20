@@ -163,15 +163,17 @@ const Cost: React.FC<SP> = ({d, L}) => {
 const JetS: React.FC<SP> = ({d, L}) => {
   const f = useCurrentFrame(); const fly = ramp(f, 0, A(L, 'd02'), (x) => x);
   const cock = ramp(f, A(L, 'd02b'), A(L, 'd02b', 16));
+  const post = Math.max(0, f - A(L, 'd02')); const bob = Math.sin(f / 22) * 10;
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{opacity: 1 - cock}}>
         <Horizon top="#f3a86a" mid="#ffe0b4" ground="#3a3a40" gy={830} sun={[1500, 640, 70]} sunC="#ffb26a" seed="jt" />
         <Svg><rect x={0} y={830} width={1920} height={250} fill="#2a2a30" />{Array.from({length: 10}).map((_, i) => <rect key={i} x={((i * 260 - f * 6) % 2600) - 300} y={930} width={140} height={14} fill="#e8e8e8" opacity={0.7} />)}
-          <Jet x={960 + fly * 200} y={790 - fly * fly * 420} s={1.1} rot={-fly * 10} gear={fly < 0.4} /></Svg>
+          {Array.from({length: 4}).map((_, i) => <ellipse key={'c' + i} cx={((i * 610 + 2400 - f * (1.6 + i * 0.5)) % 2400) - 200} cy={260 + i * 110} rx={150 + i * 30} ry={34} fill="#fff3e2" opacity={0.55} />)}
+          <Jet x={960 + fly * 200 + post * 0.9} y={790 - fly * fly * 420 + (post > 0 ? bob - post * 0.25 : 0)} s={1.1 - Math.min(post, 400) * 0.0008} rot={-fly * 10 + (post > 0 ? Math.sin(f / 30) * 2 : 0)} gear={fly < 0.4} /></Svg>
         <Big at={A(L, 'd01', 4)} out={P(L, 'd01', 0.45)} y={130} text="$35 million jet" size={90} />
         <Card x={1260} y={140} w={560} at={P(L, 'd01', 0.5)} out={B(L, 'd01')} kicker="Hull insurance" title="< 1% of value / yr"><div style={{fontFamily: F.head, fontWeight: 900, fontSize: 40, color: GOLDL}}>well over $100,000</div></Card>
-        <div style={{position: 'absolute', left: 120, top: 120, opacity: io(f, A(L, 'd02', 10))}}>
+        <div style={{position: 'absolute', left: 90, top: 100, padding: '22px 34px', borderRadius: 18, background: 'rgba(26,22,30,0.82)', boxShadow: '0 12px 40px rgba(0,0,0,0.35)', opacity: io(f, A(L, 'd02', 10)), transform: `translateY(${(1 - io(f, A(L, 'd02', 10))) * 30}px) scale(${1 + Math.sin(f / 40) * 0.006})`}}>
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 28, letterSpacing: 5, color: CHAMP}}>THE BIGGER BILL IS THE PEOPLE</div>
           <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 110, color: T.text, textShadow: `0 0 40px ${GOLDL}66`}}>$50–100M</div>
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 28, color: GOLDL}}>typical liability · large jets often far more</div></div>
