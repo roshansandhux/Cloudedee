@@ -64,6 +64,8 @@ import { KitTest as Doc03KitTest } from "./videos/doc03-ancient/KitTest";
 import { Doc03Thumb1, Doc03Thumb2, Doc03Thumb3 } from "./videos/doc03-ancient/Thumbs";
 import { Doc03Full, DOC03_FULL_DUR } from "./videos/doc03-ancient/Full";
 import { Doc03Short1, DOC03_SHORT1_DUR } from "./videos/doc03-ancient/shorts/Short1";
+import { Short01Debt, SHORT01_DUR } from "./videos/short01-debt/Short";
+import { Short02Million, SHORT02_DUR } from "./videos/short02-million/Short";
 import { Doc03Short2, DOC03_SHORT2_DUR } from "./videos/doc03-ancient/shorts/Short2";
 import { Doc04Full, DOC04_FULL_DUR } from "./videos/doc04-insurance/Full";
 import { Doc04Thumb1, Doc04Thumb2, Doc04Thumb3 } from "./videos/doc04-insurance/Thumbs";
@@ -229,6 +231,8 @@ export const Root: React.FC = () => <>
       <Composition id="Doc07Thumb2" component={Doc07Thumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc07Thumb3" component={Doc07Thumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc03Short1" component={Doc03Short1} durationInFrames={DOC03_SHORT1_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
+      <Composition id="Short01Debt" component={Short01Debt} durationInFrames={SHORT01_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
+      <Composition id="Short02Million" component={Short02Million} durationInFrames={SHORT02_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Doc03Short2" component={Doc03Short2} durationInFrames={DOC03_SHORT2_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Doc03Full" component={Doc03Full} durationInFrames={DOC03_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
       <Composition id="Doc03KitTest" component={Doc03KitTest} width={1920} height={1080} fps={30} durationInFrames={40} />

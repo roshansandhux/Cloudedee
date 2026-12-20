@@ -1,0 +1,897 @@
+[
+ {
+  "word": "Let's",
+  "start": 0.1,
+  "end": 0.42
+ },
+ {
+  "word": "say",
+  "start": 0.42,
+  "end": 0.56
+ },
+ {
+  "word": "you",
+  "start": 0.56,
+  "end": 0.75
+ },
+ {
+  "word": "die",
+  "start": 0.75,
+  "end": 1.07
+ },
+ {
+  "word": "tomorrow",
+  "start": 1.07,
+  "end": 1.67
+ },
+ {
+  "word": "owing",
+  "start": 1.67,
+  "end": 2.01
+ },
+ {
+  "word": "the",
+  "start": 2.01,
+  "end": 2.1
+ },
+ {
+  "word": "bank",
+  "start": 2.1,
+  "end": 2.38
+ },
+ {
+  "word": "a",
+  "start": 2.38,
+  "end": 2.49
+ },
+ {
+  "word": "hundred",
+  "start": 2.49,
+  "end": 3.03
+ },
+ {
+  "word": "thousand",
+  "start": 3.03,
+  "end": 3.43
+ },
+ {
+  "word": "dollars",
+  "start": 3.43,
+  "end": 4.07
+ },
+ {
+  "word": "Does",
+  "start": 4.38,
+  "end": 4.53
+ },
+ {
+  "word": "your",
+  "start": 4.53,
+  "end": 4.62
+ },
+ {
+  "word": "family",
+  "start": 4.62,
+  "end": 5.02
+ },
+ {
+  "word": "have",
+  "start": 5.02,
+  "end": 5.19
+ },
+ {
+  "word": "to",
+  "start": 5.19,
+  "end": 5.28
+ },
+ {
+  "word": "pay",
+  "start": 5.28,
+  "end": 5.67
+ },
+ {
+  "word": "it",
+  "start": 5.67,
+  "end": 5.75
+ },
+ {
+  "word": "Or",
+  "start": 6.07,
+  "end": 6.41
+ },
+ {
+  "word": "does",
+  "start": 6.41,
+  "end": 6.63
+ },
+ {
+  "word": "the",
+  "start": 6.63,
+  "end": 6.72
+ },
+ {
+  "word": "bank",
+  "start": 6.72,
+  "end": 6.96
+ },
+ {
+  "word": "just",
+  "start": 6.96,
+  "end": 7.15
+ },
+ {
+  "word": "lose",
+  "start": 7.15,
+  "end": 7.37
+ },
+ {
+  "word": "its",
+  "start": 7.37,
+  "end": 7.52
+ },
+ {
+  "word": "money",
+  "start": 7.52,
+  "end": 7.93
+ },
+ {
+  "word": "Well",
+  "start": 8.41,
+  "end": 8.73
+ },
+ {
+  "word": "dying",
+  "start": 8.93,
+  "end": 9.36
+ },
+ {
+  "word": "doesn't",
+  "start": 9.36,
+  "end": 9.65
+ },
+ {
+  "word": "automatically",
+  "start": 9.76,
+  "end": 10.42
+ },
+ {
+  "word": "erase",
+  "start": 10.42,
+  "end": 10.81
+ },
+ {
+  "word": "your",
+  "start": 10.81,
+  "end": 10.91
+ },
+ {
+  "word": "debt",
+  "start": 10.91,
+  "end": 11.35
+ },
+ {
+  "word": "Everything",
+  "start": 11.71,
+  "end": 12.13
+ },
+ {
+  "word": "you",
+  "start": 12.13,
+  "end": 12.26
+ },
+ {
+  "word": "leave",
+  "start": 12.26,
+  "end": 12.46
+ },
+ {
+  "word": "behind",
+  "start": 12.46,
+  "end": 13.06
+ },
+ {
+  "word": "your",
+  "start": 13.21,
+  "end": 13.32
+ },
+ {
+  "word": "money",
+  "start": 13.32,
+  "end": 13.88
+ },
+ {
+  "word": "your",
+  "start": 13.88,
+  "end": 14.02
+ },
+ {
+  "word": "house",
+  "start": 14.02,
+  "end": 14.62
+ },
+ {
+  "word": "your",
+  "start": 14.62,
+  "end": 14.72
+ },
+ {
+  "word": "car",
+  "start": 14.72,
+  "end": 15.19
+ },
+ {
+  "word": "becomes",
+  "start": 15.48,
+  "end": 15.88
+ },
+ {
+  "word": "part",
+  "start": 15.88,
+  "end": 16.12
+ },
+ {
+  "word": "of",
+  "start": 16.12,
+  "end": 16.22
+ },
+ {
+  "word": "what's",
+  "start": 16.22,
+  "end": 16.39
+ },
+ {
+  "word": "called",
+  "start": 16.39,
+  "end": 16.73
+ },
+ {
+  "word": "your",
+  "start": 16.73,
+  "end": 16.96
+ },
+ {
+  "word": "estate",
+  "start": 16.96,
+  "end": 17.66
+ },
+ {
+  "word": "And",
+  "start": 17.94,
+  "end": 18.12
+ },
+ {
+  "word": "creditors",
+  "start": 18.12,
+  "end": 18.71
+ },
+ {
+  "word": "generally",
+  "start": 18.71,
+  "end": 19.19
+ },
+ {
+  "word": "get",
+  "start": 19.19,
+  "end": 19.38
+ },
+ {
+  "word": "paid",
+  "start": 19.38,
+  "end": 19.67
+ },
+ {
+  "word": "before",
+  "start": 19.67,
+  "end": 20.19
+ },
+ {
+  "word": "your",
+  "start": 20.19,
+  "end": 20.32
+ },
+ {
+  "word": "family",
+  "start": 20.32,
+  "end": 20.74
+ },
+ {
+  "word": "receives",
+  "start": 20.74,
+  "end": 21.12
+ },
+ {
+  "word": "their",
+  "start": 21.12,
+  "end": 21.27
+ },
+ {
+  "word": "inheritance",
+  "start": 21.27,
+  "end": 22.06
+ },
+ {
+  "word": "But",
+  "start": 22.45,
+  "end": 22.69
+ },
+ {
+  "word": "here's",
+  "start": 22.69,
+  "end": 22.95
+ },
+ {
+  "word": "where",
+  "start": 22.95,
+  "end": 23.08
+ },
+ {
+  "word": "it",
+  "start": 23.08,
+  "end": 23.15
+ },
+ {
+  "word": "gets",
+  "start": 23.15,
+  "end": 23.35
+ },
+ {
+  "word": "interesting",
+  "start": 23.35,
+  "end": 24.04
+ },
+ {
+  "word": "What",
+  "start": 24.51,
+  "end": 24.65
+ },
+ {
+  "word": "if",
+  "start": 24.65,
+  "end": 24.79
+ },
+ {
+  "word": "you",
+  "start": 24.79,
+  "end": 24.93
+ },
+ {
+  "word": "owe",
+  "start": 24.93,
+  "end": 25.16
+ },
+ {
+  "word": "a",
+  "start": 25.16,
+  "end": 25.21
+ },
+ {
+  "word": "hundred",
+  "start": 25.21,
+  "end": 25.67
+ },
+ {
+  "word": "thousand",
+  "start": 25.67,
+  "end": 26.0
+ },
+ {
+  "word": "dollars",
+  "start": 26.0,
+  "end": 26.58
+ },
+ {
+  "word": "but",
+  "start": 26.58,
+  "end": 26.75
+ },
+ {
+  "word": "leave",
+  "start": 26.75,
+  "end": 26.94
+ },
+ {
+  "word": "behind",
+  "start": 26.94,
+  "end": 27.41
+ },
+ {
+  "word": "only",
+  "start": 27.41,
+  "end": 27.72
+ },
+ {
+  "word": "twenty",
+  "start": 27.72,
+  "end": 28.13
+ },
+ {
+  "word": "thousand",
+  "start": 28.13,
+  "end": 28.46
+ },
+ {
+  "word": "dollars",
+  "start": 28.46,
+  "end": 29.01
+ },
+ {
+  "word": "That",
+  "start": 29.36,
+  "end": 29.52
+ },
+ {
+  "word": "remaining",
+  "start": 29.52,
+  "end": 29.98
+ },
+ {
+  "word": "eighty",
+  "start": 29.98,
+  "end": 30.25
+ },
+ {
+  "word": "thousand",
+  "start": 30.25,
+  "end": 30.58
+ },
+ {
+  "word": "dollars",
+  "start": 30.58,
+  "end": 31.1
+ },
+ {
+  "word": "It",
+  "start": 31.42,
+  "end": 31.55
+ },
+ {
+  "word": "generally",
+  "start": 31.55,
+  "end": 32.03
+ },
+ {
+  "word": "goes",
+  "start": 32.03,
+  "end": 32.41
+ },
+ {
+  "word": "unpaid",
+  "start": 32.41,
+  "end": 33.01
+ },
+ {
+  "word": "if",
+  "start": 33.01,
+  "end": 33.2
+ },
+ {
+  "word": "nobody",
+  "start": 33.2,
+  "end": 33.65
+ },
+ {
+  "word": "else",
+  "start": 33.65,
+  "end": 33.87
+ },
+ {
+  "word": "is",
+  "start": 33.87,
+  "end": 34.03
+ },
+ {
+  "word": "legally",
+  "start": 34.03,
+  "end": 34.43
+ },
+ {
+  "word": "responsible",
+  "start": 34.43,
+  "end": 35.18
+ },
+ {
+  "word": "Your",
+  "start": 35.55,
+  "end": 35.65
+ },
+ {
+  "word": "children",
+  "start": 35.65,
+  "end": 36.15
+ },
+ {
+  "word": "don't",
+  "start": 36.15,
+  "end": 36.45
+ },
+ {
+  "word": "automatically",
+  "start": 36.45,
+  "end": 37.13
+ },
+ {
+  "word": "inherit",
+  "start": 37.13,
+  "end": 37.49
+ },
+ {
+  "word": "your",
+  "start": 37.49,
+  "end": 37.64
+ },
+ {
+  "word": "debt",
+  "start": 37.64,
+  "end": 38.04
+ },
+ {
+  "word": "But",
+  "start": 38.46,
+  "end": 38.6
+ },
+ {
+  "word": "there's",
+  "start": 38.6,
+  "end": 38.8
+ },
+ {
+  "word": "a",
+  "start": 38.8,
+  "end": 38.84
+ },
+ {
+  "word": "catch",
+  "start": 38.84,
+  "end": 39.34
+ },
+ {
+  "word": "If",
+  "start": 39.7,
+  "end": 39.8
+ },
+ {
+  "word": "someone",
+  "start": 39.8,
+  "end": 40.14
+ },
+ {
+  "word": "co-signed",
+  "start": 40.14,
+  "end": 40.68
+ },
+ {
+  "word": "your",
+  "start": 40.68,
+  "end": 40.79
+ },
+ {
+  "word": "loan",
+  "start": 40.79,
+  "end": 41.14
+ },
+ {
+  "word": "or",
+  "start": 41.14,
+  "end": 41.32
+ },
+ {
+  "word": "shared",
+  "start": 41.32,
+  "end": 41.69
+ },
+ {
+  "word": "your",
+  "start": 41.69,
+  "end": 41.79
+ },
+ {
+  "word": "credit",
+  "start": 41.79,
+  "end": 42.08
+ },
+ {
+  "word": "card",
+  "start": 42.08,
+  "end": 42.3
+ },
+ {
+  "word": "account",
+  "start": 42.3,
+  "end": 42.72
+ },
+ {
+  "word": "they",
+  "start": 42.96,
+  "end": 43.07
+ },
+ {
+  "word": "could",
+  "start": 43.07,
+  "end": 43.24
+ },
+ {
+  "word": "still",
+  "start": 43.24,
+  "end": 43.77
+ },
+ {
+  "word": "owe",
+  "start": 43.77,
+  "end": 43.91
+ },
+ {
+  "word": "the",
+  "start": 43.91,
+  "end": 44.02
+ },
+ {
+  "word": "money",
+  "start": 44.02,
+  "end": 44.39
+ },
+ {
+  "word": "Certain",
+  "start": 44.73,
+  "end": 45.07
+ },
+ {
+  "word": "state",
+  "start": 45.07,
+  "end": 45.37
+ },
+ {
+  "word": "laws",
+  "start": 45.37,
+  "end": 45.67
+ },
+ {
+  "word": "can",
+  "start": 45.67,
+  "end": 45.82
+ },
+ {
+  "word": "also",
+  "start": 45.82,
+  "end": 46.22
+ },
+ {
+  "word": "make",
+  "start": 46.22,
+  "end": 46.42
+ },
+ {
+  "word": "your",
+  "start": 46.42,
+  "end": 46.51
+ },
+ {
+  "word": "spouse",
+  "start": 46.51,
+  "end": 46.92
+ },
+ {
+  "word": "responsible",
+  "start": 46.92,
+  "end": 47.61
+ },
+ {
+  "word": "And",
+  "start": 48.02,
+  "end": 48.14
+ },
+ {
+  "word": "that",
+  "start": 48.14,
+  "end": 48.27
+ },
+ {
+  "word": "car",
+  "start": 48.27,
+  "end": 48.52
+ },
+ {
+  "word": "you",
+  "start": 48.52,
+  "end": 48.65
+ },
+ {
+  "word": "haven't",
+  "start": 48.65,
+  "end": 48.91
+ },
+ {
+  "word": "paid",
+  "start": 48.91,
+  "end": 49.16
+ },
+ {
+  "word": "off",
+  "start": 49.16,
+  "end": 49.44
+ },
+ {
+  "word": "The",
+  "start": 49.74,
+  "end": 49.82
+ },
+ {
+  "word": "lender",
+  "start": 49.82,
+  "end": 50.21
+ },
+ {
+  "word": "could",
+  "start": 50.21,
+  "end": 50.39
+ },
+ {
+  "word": "take",
+  "start": 50.39,
+  "end": 50.61
+ },
+ {
+  "word": "it",
+  "start": 50.61,
+  "end": 50.71
+ },
+ {
+  "word": "back",
+  "start": 50.71,
+  "end": 51.11
+ },
+ {
+  "word": "So",
+  "start": 51.64,
+  "end": 52.05
+ },
+ {
+  "word": "if",
+  "start": 52.21,
+  "end": 52.32
+ },
+ {
+  "word": "a",
+  "start": 52.32,
+  "end": 52.37
+ },
+ {
+  "word": "debt",
+  "start": 52.37,
+  "end": 52.61
+ },
+ {
+  "word": "collector",
+  "start": 52.61,
+  "end": 53.04
+ },
+ {
+  "word": "ever",
+  "start": 53.18,
+  "end": 53.41
+ },
+ {
+  "word": "calls",
+  "start": 53.41,
+  "end": 53.75
+ },
+ {
+  "word": "you",
+  "start": 53.75,
+  "end": 53.87
+ },
+ {
+  "word": "about",
+  "start": 53.87,
+  "end": 54.1
+ },
+ {
+  "word": "a",
+  "start": 54.1,
+  "end": 54.17
+ },
+ {
+  "word": "deceased",
+  "start": 54.17,
+  "end": 54.67
+ },
+ {
+  "word": "relative's",
+  "start": 54.67,
+  "end": 55.14
+ },
+ {
+  "word": "debt",
+  "start": 55.14,
+  "end": 55.47
+ },
+ {
+  "word": "don't",
+  "start": 55.78,
+  "end": 56.08
+ },
+ {
+  "word": "immediately",
+  "start": 56.08,
+  "end": 56.74
+ },
+ {
+  "word": "pay",
+  "start": 56.74,
+  "end": 57.11
+ },
+ {
+  "word": "Ask",
+  "start": 57.49,
+  "end": 57.74
+ },
+ {
+  "word": "for",
+  "start": 57.74,
+  "end": 57.88
+ },
+ {
+  "word": "proof",
+  "start": 57.88,
+  "end": 58.23
+ },
+ {
+  "word": "in",
+  "start": 58.23,
+  "end": 58.38
+ },
+ {
+  "word": "writing",
+  "start": 58.38,
+  "end": 58.93
+ },
+ {
+  "word": "Because",
+  "start": 59.21,
+  "end": 59.48
+ },
+ {
+  "word": "inheriting",
+  "start": 59.48,
+  "end": 59.95
+ },
+ {
+  "word": "someone's",
+  "start": 59.95,
+  "end": 60.31
+ },
+ {
+  "word": "belongings",
+  "start": 60.31,
+  "end": 60.95
+ },
+ {
+  "word": "doesn't",
+  "start": 60.95,
+  "end": 61.34
+ },
+ {
+  "word": "automatically",
+  "start": 61.34,
+  "end": 62.09
+ },
+ {
+  "word": "mean",
+  "start": 62.09,
+  "end": 62.32
+ },
+ {
+  "word": "inheriting",
+  "start": 62.32,
+  "end": 62.84
+ },
+ {
+  "word": "their",
+  "start": 62.84,
+  "end": 62.98
+ },
+ {
+  "word": "bills",
+  "start": 62.98,
+  "end": 63.68
+ }
+]
