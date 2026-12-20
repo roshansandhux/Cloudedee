@@ -223,7 +223,7 @@ export const NoFault: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <DarkBg tint="40,70,110" seed="nf" />
-      <div style={{position: 'absolute', inset: 0, opacity: 1 - ramp(f, A(L, 'c13', -6), A(L, 'c13', 6))}}>
+      <div style={{position: 'absolute', inset: 0, opacity: 1 - ramp(f, A(L, 'c13', -6), A(L, 'c13', 6)), transform: `scale(${1 + Math.min(f, 600) * 0.00016}) translateX(${-Math.min(f, 600) * 0.05}px)`, transformOrigin: '50% 55%'}}>
         <Svg><Doc x={620} y={560} w={520} h={680} title="FAMILY LAW ACT · 1969" lines={12} sign={ramp(f, P(L, 'c11', 0.3), P(L, 'c11', 0.55))} stamp="NO FAULT" stampC={T.green} stampO={ramp(f, A(L, 'c12', 0), A(L, 'c12', 12))} rot={-2} />
           <g transform={`translate(${740 + ramp(f, P(L, 'c11', 0.3), P(L, 'c11', 0.55)) * 160},${820}) rotate(30)`}><rect x={-8} y={-120} width={16} height={140} fill="#2a3a8a" stroke={INK} strokeWidth={4} /><path d="M -8 20 L 0 44 L 8 20 Z" fill="#d8b25a" /></g></Svg>
         <div style={{position: 'absolute', left: 1080, top: 260}}>
