@@ -1,0 +1,75 @@
+{
+"duration": 63.64,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 3.974,
+"text": "Are you paying money just to get your own money? One village well explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.214,
+"t2": 10.975,
+"text": "Every villager can use the well in their own village for free. The well over in the next village charges one coin a bucket."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 11.215,
+"t2": 18.131,
+"text": "And your own village charges one more coin, just for using someone else's well. Two coins for one bucket of your own water."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 18.371,
+"t2": 22.03,
+"text": "The far well is right next to my favorite bakery. Two coins, who cares?"
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 22.27,
+"t2": 25.876,
+"text": "Five trips a week. Ten coins a week, just to get water he already had."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 26.116,
+"t2": 32.412,
+"text": "The second villager refuses to pay any well. He only drinks rainwater. He spends a lot of time staring at clouds."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 32.652,
+"t2": 39.145,
+"text": "I walk to my own well once a week and fill one big jug. Zero coins. And the walk is good for my knees."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 39.385,
+"t2": 43.212,
+"text": "Here's the twist. The water was always free. The trip to the wrong well wasn't."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 43.452,
+"t2": 54.286,
+"text": "In real life, out of network ATMs can charge a fee, and your bank might charge another one. Use your own bank's ATMs, plan bigger withdrawals, or ask for cash back at the store checkout."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 55.026,
+"t2": 60.599,
+"text": "Comment CASH if you've paid an ATM fee this month. And check out my channel, the link's in my bio!"
+}
+]
+}

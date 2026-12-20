@@ -31,6 +31,7 @@ import { Post030, Post031 } from "./videos/insta-p030/Posts";
 import { Post032, Post033 } from "./videos/insta-p032/Posts";
 import { Post034, Post035 } from "./videos/insta-p034/Posts";
 import { Post036, Post037 } from "./videos/insta-p036/Posts";
+import { Post038, Post039 } from "./videos/insta-p038/Posts";
 import { Post001 } from "./videos/insta-p001/Post";
 import { Reel002, R002_DUR } from "./videos/insta-r002/Reel";
 import { Reel003, R003_DUR } from "./videos/insta-r003/Reel";
@@ -68,6 +69,8 @@ import { Reel034, R034_DUR } from "./videos/insta-r034/Reel";
 import { Reel035, R035_DUR } from "./videos/insta-r035/Reel";
 import { Reel036, R036_DUR } from "./videos/insta-r036/Reel";
 import { Reel037, R037_DUR } from "./videos/insta-r037/Reel";
+import { Reel038, R038_DUR } from "./videos/insta-r038/Reel";
+import { Reel039, R039_DUR } from "./videos/insta-r039/Reel";
 import { Reel001, R001_DUR } from "./videos/insta-r001/Reel";
 import { Short1 as F10S1, Short2 as F10S2, S1_DUR as F10S1_DUR, S2_DUR as F10S2_DUR } from "./videos/fin10-nvidia-history/Shorts";
 import { Thumb1 as F10T1, Thumb2 as F10T2, Thumb3 as F10T3 } from "./videos/fin10-nvidia-history/Thumbs";
@@ -129,6 +132,8 @@ export const Root: React.FC = () => <>
   <Composition id="InstaP035" component={Post035} width={1080} height={1350} fps={30} durationInFrames={1} />
   <Composition id="InstaP036" component={Post036} width={1080} height={1350} fps={30} durationInFrames={1} />
   <Composition id="InstaP037" component={Post037} width={1080} height={1350} fps={30} durationInFrames={1} />
+  <Composition id="InstaP038" component={Post038} width={1080} height={1350} fps={30} durationInFrames={1} />
+  <Composition id="InstaP039" component={Post039} width={1080} height={1350} fps={30} durationInFrames={1} />
   <Composition id="InstaP001" component={Post001} width={1080} height={1350} fps={30} durationInFrames={1} />
   <Composition id="InstaR002" component={Reel002} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R002_DUR * 30)} />
   <Composition id="InstaR003" component={Reel003} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R003_DUR * 30)} />
@@ -166,6 +171,8 @@ export const Root: React.FC = () => <>
   <Composition id="InstaR035" component={Reel035} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R035_DUR * 30)} />
   <Composition id="InstaR036" component={Reel036} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R036_DUR * 30)} />
   <Composition id="InstaR037" component={Reel037} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R037_DUR * 30)} />
+  <Composition id="InstaR038" component={Reel038} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R038_DUR * 30)} />
+  <Composition id="InstaR039" component={Reel039} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R039_DUR * 30)} />
   <Composition id="InstaR001" component={Reel001} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(R001_DUR * 30)} />
   <Composition id="Fin10Short1" component={F10S1} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F10S1_DUR * 30)} />
   <Composition id="Fin10Short2" component={F10S2} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(F10S2_DUR * 30)} />

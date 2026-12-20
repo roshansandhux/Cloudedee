@@ -1,0 +1,75 @@
+{
+"duration": 63.84,
+"lines": [
+{
+"id": "f01",
+"who": "finn",
+"t": 0.1,
+"t2": 4.591,
+"text": "Zero percent interest can turn into ALL the interest. One blacksmith explains it."
+},
+{
+"id": "f02",
+"who": "finn",
+"t": 4.831,
+"t2": 12.506,
+"text": "The blacksmith sells a new plough for twenty four coins. His sign says no interest for twelve moons. Tiny letters: if paid in full."
+},
+{
+"id": "t01",
+"who": "tyler",
+"t": 12.746,
+"t2": 15.31,
+"text": "No interest? Then there's no rush. I'll pay whenever."
+},
+{
+"id": "f03",
+"who": "finn",
+"t": 15.55,
+"t2": 19.878,
+"text": "Tyler pays a little, here and there. At moon twelve, he still owes one single coin."
+},
+{
+"id": "f04",
+"who": "finn",
+"t": 20.118,
+"t2": 25.905,
+"text": "And the blacksmith adds the interest for all twelve moons. Not on one coin. On the whole plough, from day one."
+},
+{
+"id": "f05",
+"who": "finn",
+"t": 26.145,
+"t2": 32.184,
+"text": "The second villager is so scared of deals, he digs his whole field with his hands. It is a very small field."
+},
+{
+"id": "r01",
+"who": "ruth",
+"t": 32.424,
+"t2": 40.51,
+"text": "I divide twenty four by eleven moons, not twelve. A little over two coins a moon. I finish a moon early, and pay zero interest."
+},
+{
+"id": "f06",
+"who": "finn",
+"t": 40.75,
+"t2": 45.124,
+"text": "Here's the twist. The deal was never free. It was free only if you finished on time."
+},
+{
+"id": "f07",
+"who": "finn",
+"t": 45.364,
+"t2": 55.058,
+"text": "In real life, many no interest if paid in full deals work like this. Divide the price by the months, minus one, and set up autopay. Then it really is zero percent."
+},
+{
+"id": "cta",
+"who": "finn",
+"t": 55.798,
+"t2": 60.803,
+"text": "Comment ZERO if you've seen one of these deals. And check out my channel, the link's in my bio!"
+}
+]
+}
