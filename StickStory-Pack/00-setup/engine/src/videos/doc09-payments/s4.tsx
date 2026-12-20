@@ -25,7 +25,7 @@ const Tax: React.FC<SP> = ({d, L}) => {
           <text y={80} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={44} fill="#fff">≈$15.9M</text></g>}
       </Svg>
       <div style={{position: 'absolute', left: 1080, top: 640, opacity: ramp(f, P(L, 'm02', 0.6), P(L, 'm02', 0.7)), fontFamily: F.head, fontWeight: 900, fontSize: 40, color: CHAMP}}>20% + 3.8% federal tax<div style={{fontFamily: F.body, fontWeight: 600, fontSize: 26, color: T.muted}}>on a gain of almost the whole $70M</div></div>
-      <Statement text="Selling has a price too." at={A(L, 'm01', 4)} y={100} size={62} hi={['price']} />
+      <Statement text="Selling has a price too." at={A(L, 'm01', 4)} y={125} size={62} hi={['price']} />
       <Ill text="Illustrative · federal long-term capital gains + NIIT; state tax not included" />
       <CaseTag />
     </AbsoluteFill>
@@ -45,7 +45,7 @@ const Tax2: React.FC<SP> = ({d, L}) => {
           {Array.from({length: Math.floor(y)}).map((_, i) => <line key={i} x1={-150} y1={-3.5 * (i + 1) * 26} x2={150} y2={-3.5 * (i + 1) * 26} stroke="#1b1a22" strokeWidth={3} />)}
           <text y={-3.5 * y * 26 - 24} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={44} fill={T.text}>${(3.5 * y).toFixed(1)}M</text><text y={50} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={CHAMP}>INTEREST · {Math.floor(y)} YRS</text></g>
       </Svg>
-      <Statement text="A loan isn't income." at={A(L, 'm03', 4)} out={P(L, 'm03', 0.75)} y={110} size={62} hi={["isn't", 'income.']} />
+      <Statement text="A loan isn't income." at={A(L, 'm03', 4)} out={P(L, 'm03', 0.75)} y={125} size={62} hi={["isn't", 'income.']} />
       <Statement text="Five years of interest > the tax." at={P(L, 'm03', 0.78)} y={110} size={62} hi={['>']} hiColor={T.red} />
       <Ill text="Illustrative · 5% on $70M = $3.5M a year" />
     </AbsoluteFill>
@@ -105,7 +105,7 @@ const Bbd2: React.FC<SP> = ({d, L}) => {
       <AbsoluteFill style={{opacity: 1 - many}}><Svg><Scale x={960} y={560} s={1.3} tilt={tilt}
         left={<g><text textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.green}>GROWTH</text></g>}
         right={<g><text textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.red}>INTEREST + RISK</text></g>} /></Svg>
-        <Statement text="It isn't free money. It's a bet." at={A(L, 'm06', 2)} y={110} size={66} hi={['free', 'bet.']} /></AbsoluteFill>
+        <Statement text="It isn't free money. It's a bet." at={A(L, 'm06', 2)} y={125} size={66} hi={['free', 'bet.']} /></AbsoluteFill>
       <AbsoluteFill style={{opacity: many}}>
         {['SELL SHARES REGULARLY', 'PAY ENORMOUS TAX BILLS', 'GIVE MUCH OF IT AWAY'].map((t, i) => { const o = ramp(f, P(L, 'm07', 0.25 + i * 0.22), P(L, 'm07', 0.25 + i * 0.22) + 12, easeOutBack);
           return <div key={i} style={{position: 'absolute', left: 460, top: 330 + i * 160, width: 1000, textAlign: 'center', opacity: clamp01(o), transform: `translateX(${(1 - clamp01(o)) * -60}px)`, padding: '24px 0', borderRadius: 20, background: 'rgba(6,9,16,0.75)', border: `2px solid ${GOLDL}88`, fontFamily: F.head, fontWeight: 900, fontSize: 48, color: T.text}}>{t}</div>; })}
@@ -129,7 +129,7 @@ const Taxother: React.FC<SP> = ({d, L}) => {
         {['US', 'UK', 'SWITZERLAND', 'JAPAN', 'SINGAPORE', 'GERMANY'].map((t, i) => { const o = ramp(f, P(L, 'm92', 0.05 + i * 0.07), P(L, 'm92', 0.05 + i * 0.07) + 12, easeOutBack); const x = 360 + (i % 3) * 600, y = 380 + Math.floor(i / 3) * 280;
           return <g key={i} opacity={clamp01(o)} transform={`translate(${x},${y})`}><rect x={-240} y={-100} width={480} height={200} rx={20} fill="#0f1626" stroke={T.cyan} strokeWidth={3} /><text y={-30} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={38} fill={T.text}>{t}</text>
             {['GAINS', 'INHERIT', 'LOANS'].map((r, j) => <g key={j}><text x={-160 + j * 160} y={50} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={16} fill={CHAMP}>{r}</text><circle cx={-160 + j * 160} cy={16} r={12} fill={[T.green, GOLDL, T.red][(i + j + Math.floor(f / 40)) % 3]} /></g>)}</g>; })}
-      </Svg><Statement text="Rules vary — and they change." at={A(L, 'm92', 2)} y={80} size={60} hi={['change.']} /></AbsoluteFill>
+      </Svg><Statement text="Rules vary — and they change." at={A(L, 'm92', 2)} y={125} size={60} hi={['change.']} /></AbsoluteFill>
     </AbsoluteFill>
   );
 };
@@ -167,7 +167,7 @@ const Call: React.FC<SP> = ({d, L}) => {
           {['ADD COLLATERAL', 'REPAY PART', 'OR THE BANK SELLS'].map((t, i) => <g key={i} opacity={ramp(f, P(L, 'n03', 0.55 + i * 0.13), P(L, 'n03', 0.55 + i * 0.13) + 10)}><SvgPill x={1360} y={700 + i * 100} text={t} size={30} c={i === 2 ? '#5a1e22' : '#2a3448'} fg={i === 2 ? T.red : T.text} /></g>)}</g>}
       </Svg>
       <Big at={A(L, 'n03', 4)} out={P(L, 'n03', 0.3)} x={1340} y={300} text="$90M cushion" sub="160 − 70" color={T.green} size={90} />
-      <Statement text="In a panic, the bank can tighten the rules." at={A(L, 'n03b', 4)} y={90} size={56} hi={['tighten']} hiColor={T.red} />
+      <Statement text="In a panic, the bank can tighten the rules." at={A(L, 'n03b', 4)} y={125} size={56} hi={['tighten']} hiColor={T.red} />
       <Ill text="Illustrative · banks set their own limits and haircuts" />
     </AbsoluteFill>
   );
@@ -181,7 +181,7 @@ const Spiral: React.FC<SP> = ({d, L}) => {
       <LuxBg seed="spi" tint="200,90,80" />
       <Svg><g transform={`translate(960,540) rotate(${f * 2})`}>{['SELLING', 'LOWER PRICES', 'MORE CALLS', 'MORE SELLING'].map((t, i) => { const a = (i / 4) * Math.PI * 2; return <g key={i} transform={`translate(${Math.cos(a) * 290},${Math.sin(a) * 290}) rotate(${-f * 2})`}><circle r={120} fill="#2a1416" stroke={T.red} strokeWidth={5} /><text y={10} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={26} fill={T.text}>{t}</text></g>; })}
         <circle r={340} fill="none" stroke={T.red} strokeWidth={4} strokeDasharray="20 20" /></g></Svg>
-      <Statement text="Forced selling feeds on itself." at={A(L, 'n04', 2)} y={60} size={58} hi={['itself.']} hiColor={T.red} />
+      <Statement text="Forced selling feeds on itself." at={A(L, 'n04', 2)} y={125} size={58} hi={['itself.']} hiColor={T.red} />
     </AbsoluteFill>
   );
 };
@@ -251,8 +251,8 @@ const Lesson: React.FC<SP> = ({d, L}) => {
         <g transform="translate(1360,640)" opacity={b}>{Array.from({length: 9}).map((_, i) => <rect key={i} x={-210 + (i % 3) * 140} y={-140 * (Math.floor(i / 3) + 1)} width={130} height={130} rx={10} fill={['#3c78c8', '#45a98a', '#c9a24a'][i % 3]} stroke="#1b1a22" strokeWidth={4} />)}
           <text y={-440} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.green}>DIVERSIFIED</text><text y={60} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={CHAMP}>+ SMALL LOAN + SPARE CASH</text></g>
       </Svg>
-      <Statement text="The problem wasn't spending." at={A(L, 'n91', 2)} out={A(L, 'n92', -4)} y={80} size={60} hi={["wasn't", 'spending.']} />
-      <Statement text="A bad week — or a disaster." at={P(L, 'n92', 0.55)} y={80} size={60} hi={['disaster.']} hiColor={T.red} />
+      <Statement text="The problem wasn't spending." at={A(L, 'n91', 2)} out={A(L, 'n92', -4)} y={125} size={60} hi={["wasn't", 'spending.']} />
+      <Statement text="A bad week — or a disaster." at={P(L, 'n92', 0.55)} y={125} size={60} hi={['disaster.']} hiColor={T.red} />
     </AbsoluteFill>
   );
 };
@@ -269,13 +269,13 @@ const Avail: React.FC<SP> = ({d, L}) => {
           <span style={{position: 'relative'}}>$10,000,000,000<span style={{position: 'absolute', left: -20, right: -20, top: '50%', height: 14, background: T.red, transform: `scaleX(${not}) rotate(-3deg)`, transformOrigin: 'left', borderRadius: 7}} /></span></div>
         <Statement text="Cash + what banks will lend against assets they trust." at={A(L, 'o02', 4)} y={620} size={52} w={1600} hi={['lend', 'trust.']} />
       </AbsoluteFill>
-      <AbsoluteFill style={{opacity: lend * (1 - shrink * 0.85)}}>
+      <AbsoluteFill style={{opacity: lend * (1 - Math.min(1, shrink * 2))}}>
         {rows.map(([t, v, c, k], i) => { const o = ramp(f, P(L, 'o02b', k), P(L, 'o02b', k) + 20, easeOut); return <div key={i} style={{position: 'absolute', left: 220, top: 260 + i * 150, display: 'flex', alignItems: 'center', gap: 30, opacity: ramp(f, P(L, 'o02b', k), P(L, 'o02b', k) + 8)}}>
           <div style={{width: 520, fontFamily: F.head, fontWeight: 900, fontSize: 36, color: T.text, textAlign: 'right'}}>{t}</div>
           <div style={{width: 900, height: 70, borderRadius: 35, background: '#1a2132', overflow: 'hidden'}}><div style={{width: `${v * 100 * o}%`, height: '100%', background: c}} /></div></div>; })}
         <div style={{position: 'absolute', left: 760, top: 180, fontFamily: F.head, fontWeight: 800, fontSize: 26, letterSpacing: 5, color: GOLDL}}>HOW MUCH A BANK MAY LEND · ILLUSTRATIVE</div>
       </AbsoluteFill>
-      <AbsoluteFill style={{opacity: shrink}}><Svg>{Array.from({length: 10}).map((_, i) => <g key={i} transform={`translate(${240 + i * 160},${560})`}><rect x={-60} y={-200 * (1 - shrink * (0.3 + 0.6 * ((i * 7) % 10) / 10))} width={120} height={200 * (1 - shrink * (0.3 + 0.6 * ((i * 7) % 10) / 10))} rx={8} fill={GOLDL} stroke="#1b1a22" strokeWidth={3} /></g>)}</Svg>
+      <AbsoluteFill style={{opacity: Math.max(0, shrink * 2 - 1)}}><Svg>{Array.from({length: 10}).map((_, i) => <g key={i} transform={`translate(${240 + i * 160},${560})`}><rect x={-60} y={-200 * (1 - shrink * (0.3 + 0.6 * ((i * 7) % 10) / 10))} width={120} height={200 * (1 - shrink * (0.3 + 0.6 * ((i * 7) % 10) / 10))} rx={8} fill={GOLDL} stroke="#1b1a22" strokeWidth={3} /></g>)}</Svg>
         <Statement text="Many rich-list fortunes would shrink if cashed out in one day." at={A(L, 'o02c', 4)} y={700} size={52} w={1600} hi={['shrink']} hiColor={T.red} /></AbsoluteFill>
       <CaseTag text="FICTIONAL CASE STUDY · ILLUSTRATIVE NUMBERS" />
     </AbsoluteFill>
@@ -318,7 +318,7 @@ const Avail3: React.FC<SP> = ({d, L}) => {
         <g opacity={fin} transform="translate(1340,880)"><rect x={-120} y={-600} width={240} height={600} fill="none" stroke={T.muted} strokeWidth={3} strokeDasharray="8 8" /><text y={-620} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.muted}>$10B (to scale: off the chart)</text>
           <rect x={-120} y={-600 * 0.04 * 10} width={240} height={600 * 0.04 * 10} fill={GOLDL} opacity={0.4} /></g>
       </Svg>
-      <Statement text="Still enormous. But not ten billion. Not even close." at={A(L, 'o93', 2)} y={110} size={58} w={1600} hi={['Not', 'close.']} />
+      <Statement text="Still enormous. But not ten billion. Not even close." at={A(L, 'o93', 2)} y={125} size={58} w={1600} hi={['Not', 'close.']} />
       <CaseTag text="FICTIONAL CASE STUDY · ILLUSTRATIVE NUMBERS" />
     </AbsoluteFill>
   );

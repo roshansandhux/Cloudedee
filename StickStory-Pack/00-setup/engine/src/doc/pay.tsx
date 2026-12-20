@@ -192,7 +192,7 @@ export const Bag: React.FC<{x: number; y: number; s?: number; label?: string; c?
 
 // ---------------------------------------------------------------- price tag / chip label (svg)
 export const SvgPill: React.FC<{x: number; y: number; text: string; c?: string; fg?: string; size?: number; o?: number; s?: number}> = ({x, y, text, c = GOLDL, fg = '#14110a', size = 28, o = 1, s = 1}) => {
-  const w = text.length * size * 0.62 + size * 1.4;
+  const w = text.length * size * 0.74 + size * 1.4;
   return <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}><rect x={-w / 2} y={-size * 0.95} width={w} height={size * 1.9} rx={size * 0.95} fill={c} stroke={INK} strokeWidth={4} />
     <text y={size * 0.36} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={size} fill={fg}>{text}</text></g>;
 };

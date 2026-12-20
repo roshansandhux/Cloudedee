@@ -155,8 +155,8 @@ const Sbl: React.FC<SP> = ({d, L}) => {
         <VaultDoor x={960} y={540} r={170} open={0.15 + pl * 0.4} spin={f * 0.8} glow={pl} />
         <g opacity={ln} transform={`translate(${960 + ln * 520},560)`}><Bag x={0} y={60} s={1.1} label="$70M" /><text y={140} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={GOLDL}>LOAN</text></g>
       </Svg>
-      <Statement text="He won't sell. He'll borrow against them." at={A(L, 'g01', 4)} out={A(L, 'g02', -4)} y={110} size={60} hi={['borrow']} />
-      <Statement text="Securities-backed loan" at={A(L, 'g02', 2)} y={110} size={70} hi={['Securities-backed']} />
+      <Statement text="He won't sell. He'll borrow against them." at={A(L, 'g01', 4)} out={A(L, 'g02', -4)} y={125} size={60} hi={['borrow']} />
+      <Statement text="Securities-backed loan" at={A(L, 'g02', 2)} y={125} size={70} hi={['Securities-backed']} />
       <DayTime text="9:30 AM" at={A(L, 'g01')} /><CaseTag text="FICTIONAL CASE STUDY · ILLUSTRATIVE NUMBERS" y={52} />
     </AbsoluteFill>
   );
@@ -178,7 +178,7 @@ const Sbl2: React.FC<SP> = ({d, L}) => {
       </Svg></AbsoluteFill>
       <AbsoluteFill style={{opacity: bank}}><Svg><BankB x={960} y={820} s={0.9} name="LENDING BANK" c="#e6d4a8" glow={1} />
         {['SELLABLE COLLATERAL', 'LOW LOSSES', 'CLIENT STAYS'].map((t, i) => { const o = ramp(f, P(L, 'g03b', 0.15 + i * 0.27), P(L, 'g03b', 0.15 + i * 0.27) + 14, easeOutBack); return <g key={i} opacity={clamp01(o)}><SvgPill x={420 + i * 540} y={250} text={t} size={34} c="#2a3448" fg={T.text} /></g>; })}</Svg>
-        <Statement text="Why do banks like these loans?" at={A(L, 'g03b', 2)} out={P(L, 'g03b', 0.15)} y={110} size={58} hi={['banks']} /></AbsoluteFill>
+        <Statement text="Why do banks like these loans?" at={A(L, 'g03b', 2)} out={P(L, 'g03b', 0.15)} y={125} size={58} hi={['banks']} /></AbsoluteFill>
       <CaseTag text="FICTIONAL CASE STUDY · ILLUSTRATIVE NUMBERS" />
     </AbsoluteFill>
   );
@@ -200,7 +200,7 @@ const Ltv: React.FC<SP> = ({d, L}) => {
           <g transform="translate(560,560)"><rect x={-220} y={-160} width={440} height={320} rx={24} fill="#0f1626" stroke={T.red} strokeWidth={4} /><polyline points="-150,60 -60,0 30,30 140,-80" fill="none" stroke={T.green} strokeWidth={8} /><line x1={-180} y1={-130} x2={180} y2={130} stroke={T.red} strokeWidth={14} /><text y={210} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.red}>MORE STOCKS ✕</text></g>
           {['HOUSES', 'TAXES', 'A JET'].map((t, i) => <g key={i} opacity={ramp(f, P(L, 'g05b', 0.5 + i * 0.12), P(L, 'g05b', 0.5 + i * 0.12) + 10)}><SvgPill x={1300} y={380 + i * 140} text={t + ' ✓'} size={44} c="#163d2a" fg={T.green} /></g>)}</g>}
       </Svg>
-      <Statement text="Loan-to-value ratio" at={A(L, 'g04', 2)} out={A(L, 'g05', -4)} y={90} size={64} hi={['Loan-to-value']} />
+      <Statement text="Loan-to-value ratio" at={A(L, 'g04', 2)} out={A(L, 'g05', -4)} y={125} size={64} hi={['Loan-to-value']} />
       {warn > 0 && rules <= 0 && <Src text="FINRA Investor Insights / SEC Investor Alert on securities-backed lines of credit" />}
       <CaseTag text="FICTIONAL CASE STUDY · ILLUSTRATIVE NUMBERS" />
     </AbsoluteFill>
@@ -313,7 +313,7 @@ const Llc: React.FC<SP> = ({d, L}) => {
           <text y={30} textAnchor="middle" fontFamily={F.body} fontWeight={600} fontSize={32} fill={T.text}>who is really behind all-cash buys by companies</text>
           <text y={110} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={GOLDL}>?  →  REAL OWNER</text></g>}
       </Svg>
-      <Statement text="The buyer often isn't Alexander at all." at={A(L, 'h04', 2)} out={A(L, 'h05', -4)} y={70} size={56} hi={["isn't"]} />
+      <Statement text="The buyer often isn't Alexander at all." at={A(L, 'h04', 2)} out={A(L, 'h05', -4)} y={125} size={56} hi={["isn't"]} />
       {gto > 0 && <Src text="FinCEN Geographic Targeting Orders (residential real estate)" />}
       <CaseTag />
     </AbsoluteFill>
@@ -330,7 +330,7 @@ const Carry: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <LuxBg seed="ca" />
       <Svg><g opacity={1 - rule * 0.6}><Estate x={460} y={760} s={0.8} kind="villa" lit={0.3} /><StackBar x={1000} y={880} w={240} h={620} segs={segs} size={30} /></g></Svg>
-      <Statement text="Costs most buyers forget." at={A(L, 'h91', 2)} out={A(L, 'h92', -4)} y={80} size={56} hi={['forget.']} />
+      <Statement text="Costs most buyers forget." at={A(L, 'h91', 2)} out={A(L, 'h92', -4)} y={125} size={56} hi={['forget.']} />
       {rule > 0 && <div style={{position: 'absolute', left: 0, width: 1920, top: 300, textAlign: 'center', opacity: rule}}>
         <div style={{display: 'inline-block', padding: '30px 60px', borderRadius: 26, background: 'rgba(6,9,16,0.85)', border: `2px solid ${GOLDL}`}}>
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 28, letterSpacing: 6, color: GOLDL}}>RULE OF THUMB · 1–2% A YEAR</div>

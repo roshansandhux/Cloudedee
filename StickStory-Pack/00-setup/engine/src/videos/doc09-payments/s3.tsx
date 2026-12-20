@@ -55,7 +55,7 @@ const Jetrun: React.FC<SP> = ({d, L}) => {
       <AbsoluteFill style={{opacity: fin}}><Svg>
         <BankB x={480} y={800} s={0.7} name="AVIATION LENDER" c="#d4dbe6" /><Flow a={[620, 520]} b={[1160, 460]} p={ramp(f, P(L, 'i03b', 0.3), P(L, 'i03b', 0.5))} c={GOLDL} arc={80} />
         <Jet x={1400} y={480} s={0.6} /><rect x={1200} y={560} width={400} height={80} rx={14} fill="#0f1626" stroke={GOLDL} strokeWidth={3} /><text x={1400} y={612} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={GOLDL}>COLLATERAL: THE JET</text>
-      </Svg><Statement text="Like a mortgage — on a plane." at={P(L, 'i03b', 0.5)} y={110} size={60} hi={['plane.']} /></AbsoluteFill>
+      </Svg><Statement text="Like a mortgage — on a plane." at={P(L, 'i03b', 0.5)} y={125} size={60} hi={['plane.']} /></AbsoluteFill>
       <Ill text="Illustrative split · operating costs vary by jet and use" />
     </AbsoluteFill>
   );
@@ -79,8 +79,8 @@ const YachtS: React.FC<SP> = ({d, L}) => {
         {guar > 0 && <g opacity={guar * (1 - ramp(f, A(L, 'i05b'), A(L, 'i05b', 14)))} transform="translate(1500,300)"><rect x={-260} y={-90} width={520} height={180} rx={20} fill="#163d2a" stroke={T.green} strokeWidth={4} />
           <text y={-20} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.green}>REFUND GUARANTEE</text><text y={30} textAnchor="middle" fontFamily={F.body} fontWeight={600} fontSize={24} fill={T.text}>from the shipyard's bank</text></g>}
       </Svg>
-      <Statement text="A $100 million superyacht — paid in stages." at={A(L, 'i04', 4)} out={A(L, 'i05', -4)} y={70} size={54} hi={['stages.']} />
-      <Statement text="Lenders are cautious. Yachts can sail away." at={P(L, 'i05b', 0.35)} y={70} size={56} hi={['sail', 'away.']} />
+      <Statement text="A $100 million superyacht — paid in stages." at={A(L, 'i04', 4)} out={A(L, 'i05', -4)} y={125} size={54} hi={['stages.']} />
+      <Statement text="Lenders are cautious. Yachts can sail away." at={P(L, 'i05b', 0.35)} y={125} size={56} hi={['sail', 'away.']} />
       <CaseTag />
     </AbsoluteFill>
   );
@@ -114,7 +114,7 @@ const Depreciate: React.FC<SP> = ({d, L}) => {
         <LineChart x={220} y={240} w={1100} h={520} pts={[[0, 1], [0.2, 0.82], [0.4, 0.7], [0.6, 0.6], [0.8, 0.53], [1, 0.47]]} p={dep} color={T.red} />
         <Jet x={1560} y={400} s={0.45} /><Yacht x={1560} y={650} s={0.35} />
         <text x={770} y={830} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.muted}>YEARS OF OWNERSHIP →</text>
-      </Svg><Statement text="Not investments. Expensive tools and pleasures." at={P(L, 'i91', 0.6)} y={90} size={52} hi={['tools', 'pleasures.']} /></AbsoluteFill>
+      </Svg><Statement text="Not investments. Expensive tools and pleasures." at={P(L, 'i91', 0.6)} y={125} size={52} hi={['tools', 'pleasures.']} /></AbsoluteFill>
       <AbsoluteFill style={{opacity: alt * (1 - sheet)}}><Svg>
         <g transform="translate(560,520)"><circle r={200} fill="#0f1626" stroke={GOLDL} strokeWidth={4} /><path d="M 0 0 L 0 -200 A 200 200 0 0 1 190 -60 Z" fill={GOLDL} opacity={0.85} />
           <Jet x={0} y={0} s={0.25} /><text y={260} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.text}>FRACTIONAL · JET CARDS</text></g>
@@ -124,7 +124,7 @@ const Depreciate: React.FC<SP> = ({d, L}) => {
         {['Purchase', 'Pilots + crew', 'Fuel', 'Hangar', 'Maintenance', 'Depreciation'].map((t, i) => <g key={i} opacity={ramp(f, P(L, 'i93', 0.3) + i * 5, P(L, 'i93', 0.3) + i * 5 + 8)}><text x={-400} y={-170 + i * 62} fontFamily={F.mono} fontSize={30} fill={T.text}>{t}</text>
           <text x={400} y={-170 + i * 62} textAnchor="end" fontFamily={F.mono} fontSize={30} fill={i === 5 ? T.red : GOLDL}>{['$70.0M', '$1.2M/yr', '$1.1M/yr', '$0.3M/yr', '$0.8M/yr', '−$4M/yr'][i]}</text></g>)}
         <line x1={-400} y1={200} x2={400} y2={200} stroke={T.muted} strokeWidth={2} /></Tablet></Svg>
-        <Statement text="Time is worth it to him — and he knows the price." at={A(L, 'i93', 4)} y={60} size={50} hi={['price.']} /><Ill text="Illustrative numbers" /></AbsoluteFill>
+        <Statement text="Time is worth it to him — and he knows the price." at={A(L, 'i93', 4)} y={125} size={50} hi={['price.']} /><Ill text="Illustrative numbers" /></AbsoluteFill>
       <CaseTag />
     </AbsoluteFill>
   );
@@ -160,8 +160,8 @@ const Deal2: React.FC<SP> = ({d, L}) => {
         {carry > 0 && <g transform={`translate(960,${560 - 0})`} opacity={carry}>{Array.from({length: 5}).map((_, i) => <rect key={i} x={-150} y={-480 + i * 46 + (1 - carry) * -200} width={300} height={40} rx={6} fill="#a63a3a" stroke="#1b1a22" strokeWidth={3} />)}
           <text y={-500 + (1 - carry) * -200} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.red}>DEBT</text></g>}
       </Svg>
-      <Statement text="Leveraged buyout" at={P(L, 'j02b', 0.45)} y={90} size={76} hi={['Leveraged']} />
-      {lbo <= 0 && <Statement text="Profits will have to repay the debt." at={A(L, 'j02b', 4)} y={90} size={56} hi={['repay']} />}
+      <Statement text="Leveraged buyout" at={P(L, 'j02b', 0.45)} out={P(L, 'j02b', 0.6)} y={125} size={76} hi={['Leveraged']} />
+      {lbo <= 0 && <Statement text="Profits will have to repay the debt." at={A(L, 'j02b', 4)} y={125} size={56} hi={['repay']} />}
       <Lower at={P(L, 'j02b', 0.75)} kicker="The twist" text="The bought company carries the debt" color={T.red} />
     </AbsoluteFill>
   );
@@ -208,7 +208,7 @@ const Dealroom: React.FC<SP> = ({d, L}) => {
       <Person x={480} y={960} s={0.38} look={LAWYER} pose="type" mouth="flat" seed={21} />
       <Person x={960} y={960} s={0.38} look={ACCT} pose="point" mouth="flat" seed={22} />
       <Person x={1440} y={960} s={0.38} look={BANKER} pose="type" mouth="flat" seed={23} flip />
-      <Statement text="Due diligence — months, and millions." at={A(L, 'j91', 4)} out={A(L, 'j92', -4)} y={110} size={60} hi={['Due', 'diligence']} />
+      <Statement text="Due diligence — months, and millions." at={A(L, 'j91', 4)} out={A(L, 'j92', -4)} y={125} size={60} hi={['Due', 'diligence']} />
       <CaseTag />
     </AbsoluteFill>
   );
@@ -222,7 +222,7 @@ const Fo: React.FC<SP> = ({d, L}) => {
       <LuxBg seed="fo" />
       <Svg o={off}><Tower x={960} y={900} s={1.1} sign="HALE FAMILY OFFICE" lit={0.8} floors={7} /><GoldDust n={30} seed="fod" /></Svg>
       <Statement text="Not Alexander." at={P(L, 'l01', 0.55)} out={A(L, 'l02', -4)} y={400} size={110} hi={['Not']} hiColor={T.red} />
-      <Big at={P(L, 'l02', 0.6)} x={1500} y={300} text=">8,000" sub="single-family offices worldwide (2024)" color={GOLDL} size={110} />
+      <Big at={P(L, 'l02', 0.6)} x={1520} y={300} text=">8,000" sub="single-family offices (2024)" color={GOLDL} size={110} />
       <Lower at={A(L, 'l02', 10)} out={P(L, 'l02', 0.55)} kicker="Family office" text="A private company that runs his money" color={GOLDL} />
       {off > 0.5 && <Src text="Deloitte Private, The Family Office Insights Series (2024)" />}
       <CaseTag />
@@ -260,7 +260,7 @@ const Dinner: React.FC<SP> = ({d, L}) => {
             <text x={-180} y={-86 + i * 62} fontFamily={F.head} fontWeight={800} fontSize={22} fill={T.text}>{t}</text><text x={180} y={-86 + i * 62} textAnchor="end" fontFamily={F.head} fontWeight={900} fontSize={24} fill={T.green}>APPROVE ✓</text></g>)}
         </Tablet></g></Svg>
       <Person x={760} y={940} s={0.44} look={ALEX} pose="give" mouth="smile" seed={24} />
-      <Statement text="Big bills, paid by people he barely sees." at={P(L, 'l04', 0.35)} y={90} size={54} hi={['barely', 'sees.']} />
+      <Statement text="Big bills, paid by people he barely sees." at={P(L, 'l04', 0.35)} y={125} size={54} hi={['barely', 'sees.']} />
       <DayTime text="8:30 PM" at={A(L, 'l04')} /><CaseTag y={52} />
     </AbsoluteFill>
   );
@@ -302,7 +302,7 @@ const Fostaff: React.FC<SP> = ({d, L}) => {
         {['ACCOUNTS', 'PROPERTIES', 'BILLS', 'LOANS', 'CASH PLAN', 'CURRENCIES'].map((t, i) => { const o = ramp(f, P(L, 'l92', 0.1 + i * 0.07), P(L, 'l92', 0.1 + i * 0.07) + 10, easeOutBack); const x = -360 + (i % 3) * 360, y = -150 + Math.floor(i / 3) * 260;
           return <g key={i} opacity={clamp01(o)} transform={`translate(${x},${y})`}><rect x={-160} y={-100} width={320} height={200} rx={18} fill="#14203a" stroke={GOLDL} strokeWidth={3} /><text y={-50} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={28} fill={CHAMP}>{t}</text>
             <polyline points={Array.from({length: 8}).map((_, j) => `${-130 + j * 37},${50 - 30 * Math.sin(j + i + f / 20)}`).join(' ')} fill="none" stroke={GOLDL} strokeWidth={4} /></g>; })}
-      </Tablet></Svg><Statement text="One view of everything." at={A(L, 'l92', 2)} y={50} size={56} hi={['One', 'view']} /></AbsoluteFill>
+      </Tablet></Svg><Statement text="One view of everything." at={A(L, 'l92', 2)} y={125} size={56} hi={['One', 'view']} /></AbsoluteFill>
       <CaseTag />
     </AbsoluteFill>
   );

@@ -28,7 +28,7 @@ const Accts: React.FC<SP> = ({d, L}) => {
               <text x={x + 12} y={y + 16} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={24} fill={T.text}>{t}</text></g>; })}
         </Svg>},
       ]} />
-      <Statement text="Not one account. Dozens." at={A(L, 'c01', 2)} out={A(L, 'c02b', -6)} y={80} size={64} hi={['Dozens.']} />
+      <Statement text="Not one account. Dozens." at={A(L, 'c01', 2)} out={A(L, 'c02b', -6)} y={880} size={64} hi={['Dozens.']} />
       {pages > 0 && <div style={{position: 'absolute', left: 1440, top: 640, opacity: ramp(f, A(L, 'c02b'), A(L, 'c02b', 14))}}>
         {Array.from({length: 8}).map((_, i) => <div key={i} style={{position: 'absolute', left: i * 4, top: -i * 6 - pages * i * 10, width: 300, height: 380, background: '#f4f1ea', border: '3px solid #1b1a22', borderRadius: 6, transform: `rotate(${(i % 3 - 1) * 3}deg)`}} />)}
         <div style={{position: 'absolute', left: 0, top: 400, width: 320, textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 34, color: GOLDL}}>HUNDREDS OF PAGES</div>
@@ -70,7 +70,7 @@ const Fdic: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <LuxBg seed="fd" tint="111,214,255" />
       <Svg>
-        <Shield x={520} y={520} s={1.3} c={T.teal} check={1} label="$250,000" />
+        <Shield x={520} y={520} s={1.3} c={T.teal} check={0} label="$250,000" />
         <text x={520} y={800} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={34} fill={T.text}>DEPOSIT INSURANCE</text>
         <g transform={`translate(1300,${560})`}>
           <rect x={-40} y={-30 - big * 300} width={80} height={30 + big * 300} rx={8} fill={GOLDL} stroke="#1b1a22" strokeWidth={4} opacity={1 - spread} />
@@ -79,7 +79,7 @@ const Fdic: React.FC<SP> = ({d, L}) => {
             <rect x={-30} y={-180} width={60} height={50} rx={6} fill={i === 3 ? '#e9e4c8' : GOLDL} stroke="#1b1a22" strokeWidth={3} /><text y={-148} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={14} fill="#1b1a22">{i === 3 ? 'T-BILLS' : 'BANK'}</text></g>)}
         </g>
       </Svg>
-      <Statement text="Spread across banks — and parked in government debt." at={P(L, 'c04', 0.62)} y={110} size={50} hi={['government', 'debt.']} />
+      <Statement text="Spread across banks — and parked in government debt." at={P(L, 'c04', 0.62)} y={125} size={50} hi={['government', 'debt.']} />
       <Src text="FDIC: $250,000 per depositor, per bank, per ownership category" />
     </AbsoluteFill>
   );
@@ -124,7 +124,7 @@ const LayersS: React.FC<SP> = ({d, L}) => {
         {depth: 1, node: <Svg><Layers x={960} y={300} lays={lays} hi={hi} lh={140} /><text x={1700} y={330} fontFamily={F.head} fontWeight={900} fontSize={30} fill="#7fdc7a" textAnchor="middle">FAST</text>
           <line x1={1700} y1={350} x2={1700} y2={820} stroke={CHAMP} strokeWidth={4} /><path d="M 1686 806 L 1700 830 L 1714 806" fill={CHAMP} /><text x={1700} y={870} fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.red} textAnchor="middle">SLOW</text></Svg>},
       ]} />
-      <Statement text="A fortune comes in layers." at={A(L, 'c06', 2)} y={90} size={60} hi={['layers.']} />
+      <Statement text="A fortune comes in layers." at={A(L, 'c06', 2)} y={125} size={60} hi={['layers.']} />
       <CaseTag />
     </AbsoluteFill>
   );
@@ -162,8 +162,8 @@ const Ladder: React.FC<SP> = ({d, L}) => {
         {storm > 0 && <g opacity={storm}>{Array.from({length: 14}).map((_, i) => { const x = 120 + i * 130; const y = 260 + 60 * Math.sin(i * 1.3 + f / 8); return <polyline key={i} points={`${x},${y} ${x + 30},${y + 50} ${x + 10},${y + 60} ${x + 40},${y + 120}`} stroke={T.red} strokeWidth={5} fill="none" />; })}
           <path d="M 300 430 Q 960 200 1620 430" stroke={GOLDL} strokeWidth={14} fill="none" opacity={shield} /></g>}
       </Svg>
-      <Statement text="It isn't there for jets. It's there so he never sells in a panic." at={A(L, 'c92', 4)} y={90} size={50} w={1600} hi={['never', 'panic.']} />
-      {shield <= 0 && <Statement text="Keep 2–3 years of spending safe." at={A(L, 'c91', 6)} y={110} size={62} hi={['2–3', 'years']} />}
+      <Statement text="It isn't there for jets. It's there so he never sells in a panic." at={A(L, 'c92', 4)} y={125} size={50} w={1600} hi={['never', 'panic.']} />
+      {shield <= 0 && <Statement text="Keep 2–3 years of spending safe." at={A(L, 'c91', 6)} y={125} size={62} hi={['2–3', 'years']} />}
       <CaseTag />
     </AbsoluteFill>
   );
@@ -199,7 +199,7 @@ const Pbank2: React.FC<SP> = ({d, L}) => {
       <AbsoluteFill style={{opacity: 1 - sp}}><Svg><BankB x={1400} y={840} s={0.9} name="PRIVATE BANK" c="#e6d4a8" glow={1} />
         {streams.map(([t, x, c], i) => { const o = k(x); return <g key={i} opacity={o}><Flow a={[520, 320 + i * 200]} b={[1220, 560]} p={o} c={c} arc={-40 + i * 40} />
           <rect x={150} y={280 + i * 200} width={420} height={84} rx={42} fill="#0f1626" stroke={c} strokeWidth={4} /><text x={360} y={334 + i * 200} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={28} fill={T.text}>{t}</text></g>; })}</Svg>
-        <Statement text="The bank isn't being generous." at={A(L, 'd03', 2)} y={80} size={58} hi={['generous.']} /></AbsoluteFill>
+        <Statement text="The bank isn't being generous." at={A(L, 'd03', 2)} y={125} size={58} hi={['generous.']} /></AbsoluteFill>
       <AbsoluteFill style={{opacity: sp}}><Svg>
         <Clock x={500} y={520} r={150} h={8} m={15 + Math.min(45, (f - A(L, 'd04')) / 6)} />
         {[0, 1, 2, 3].map((i) => { const o = ramp(f, P(L, 'd04', 0.2 + i * 0.12), P(L, 'd04', 0.2 + i * 0.12) + 14, easeOutBack); return <g key={i} opacity={clamp01(o)}><NodeBox x={1260} y={260 + i * 150} w={520} h={110} label={['Check collateral', 'Price a loan', 'Draft documents', 'Schedule funding'][i]} c={GOLDL} icon={'✓'} glow={o} /></g>; })}
@@ -225,7 +225,7 @@ const Pbank3: React.FC<SP> = ({d, L}) => {
           return <g key={i} opacity={clamp01(o)} transform={`translate(960,${360 + i * 170})`}><rect x={-440} y={-60} width={880} height={120} rx={20} fill="#0f1626" stroke={i === 2 ? GOLDL : T.teal} strokeWidth={4} />
             <circle cx={-370} r={34} fill={i === 2 ? GOLDL : T.teal} /><text x={-370} y={14} textAnchor="middle" fontSize={40} fontFamily={F.head} fontWeight={900} fill="#0b0f18">✓</text>
             <text x={40} y={14} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={40} fill={T.text}>{t}</text></g>; })}
-      </Svg><Statement text="But it isn't magic." at={A(L, 'd06', 2)} y={90} size={66} hi={['magic.']} /></AbsoluteFill>
+      </Svg><Statement text="But it isn't magic." at={A(L, 'd06', 2)} y={125} size={66} hi={['magic.']} /></AbsoluteFill>
     </AbsoluteFill>
   );
 };
@@ -245,9 +245,9 @@ const Pbank4: React.FC<SP> = ({d, L}) => {
           {['CUT CREDIT', 'MORE COLLATERAL', 'END RELATIONSHIP'].map((t, i) => { const o = ramp(f, P(L, 'd92', 0.25 + i * 0.2), P(L, 'd92', 0.25 + i * 0.2) + 12, easeOutBack); return <g key={i} opacity={clamp01(o)} transform={`translate(${520 + i * 440},820) scale(${clamp01(o)})`}>
             <rect x={-200} y={-50} width={400} height={100} rx={18} fill="#2a1416" stroke={T.red} strokeWidth={4} /><text y={14} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={32} fill={T.red}>{t}</text></g>; })}</g>}
       </Svg>
-      <Statement text="Everything is a relationship." at={P(L, 'd91', 0.7)} out={A(L, 'd92', -4)} y={110} size={62} hi={['relationship.']} />
-      <Statement text="Relationships cut both ways." at={A(L, 'd92', 2)} out={A(L, 'd93', -4)} y={110} size={62} hi={['both']} hiColor={T.red} />
-      <Statement text="Still a business deciding whom to lend to." at={A(L, 'd93', 2)} y={110} size={58} hi={['business']} />
+      <Statement text="Everything is a relationship." at={P(L, 'd91', 0.7)} out={A(L, 'd92', -4)} y={125} size={62} hi={['relationship.']} />
+      <Statement text="Relationships cut both ways." at={A(L, 'd92', 2)} out={A(L, 'd93', -4)} y={125} size={62} hi={['both']} hiColor={T.red} />
+      <Statement text="Still a business deciding whom to lend to." at={A(L, 'd93', 2)} y={125} size={58} hi={['business']} />
       <Src text="Illustrative rates" />
     </AbsoluteFill>
   );
@@ -265,7 +265,7 @@ const Coffee: React.FC<SP> = ({d, L}) => {
         <CardSvg x={1060 - 160 + tap * 120} y={500 + tap * 40} s={0.4} rot={-10} shine={f / 50} /></Svg>
       <Person x={720} y={940} s={0.46} look={ALEX_CASUAL} pose="give" mouth="smile" seed={10} />
       <Person x={1380} y={940} s={0.42} look={BARISTA} pose="down" mouth="smile" seed={11} flip />
-      <Statement text="Yes — a credit card. Like everyone else." at={P(L, 'e01', 0.4)} y={60} size={54} hi={['credit', 'card.']} />
+      <Statement text="Yes — a credit card. Like everyone else." at={P(L, 'e01', 0.4)} y={372} size={50} color="#2a1f18" hi={['credit', 'card.']} hiColor="#b5462a" />
       <CaseTag y={52} /><DayTime text="8:40 AM" />
     </AbsoluteFill>
   );
@@ -364,7 +364,7 @@ const Decline: React.FC<SP> = ({d, L}) => {
       <LuxBg seed="de" tint="200,90,80" />
       <Svg><Terminal x={760} y={600} s={1.2} bad={bad} /><CardSvg x={1300} y={520} s={0.9} rot={10 + Math.sin(f / 4) * bad * 2} />
         <g opacity={ramp(f, P(L, 'e07', 0.4), P(L, 'e07', 0.5))}><rect x={1080} y={720} width={460} height={120} rx={20} fill="#2a1416" stroke={T.red} strokeWidth={4} /><text x={1310} y={796} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={36} fill={T.red}>FRAUD CHECK</text></g></Svg>
-      <Statement text="The system doesn't care who you are." at={P(L, 'e07', 0.55)} y={110} size={60} hi={["doesn't", 'care']} hiColor={T.red} />
+      <Statement text="The system doesn't care who you are." at={P(L, 'e07', 0.55)} y={125} size={60} hi={["doesn't", 'care']} hiColor={T.red} />
     </AbsoluteFill>
   );
 };
@@ -384,8 +384,8 @@ const Perks: React.FC<SP> = ({d, L}) => {
           {ban > 0 && <g opacity={ban} transform={`translate(${960 + 260},540) scale(${0.6 + 0.6 * ban})`}><Handset x={0} y={0} s={1.2} ring={1} name="BANKER" /></g>}
         </g>}
       </Svg>
-      <Statement text="A card most people can't get says something." at={A(L, 'e92', 2)} out={A(L, 'e93', -4)} y={100} size={54} hi={['says']} />
-      <Statement text="For real money: the banker on his phone." at={P(L, 'e93', 0.3)} y={100} size={58} hi={['banker']} />
+      <Statement text="A card most people can't get says something." at={A(L, 'e92', 2)} out={A(L, 'e93', -4)} y={125} size={54} hi={['says']} />
+      <Statement text="For real money: the banker on his phone." at={P(L, 'e93', 0.3)} y={125} size={58} hi={['banker']} />
     </AbsoluteFill>
   );
 };

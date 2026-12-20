@@ -71,7 +71,7 @@ const Cold3: React.FC<SP> = ({d, L}) => {
           <text y={80} textAnchor="middle" fontFamily={F.body} fontWeight={600} fontSize={24} fill="#5a5048">available balance</text>
         </g>
       </Svg>
-      <Statement text="Tied up in companies, stocks and real estate." at={A(L, 'k05', 2)} y={120} size={56} hi={['companies,', 'stocks', 'real', 'estate.']} />
+      <Statement text="Tied up in companies, stocks and real estate." at={A(L, 'k05', 2)} y={125} size={56} hi={['companies,', 'stocks', 'real', 'estate.']} />
     </AbsoluteFill>
   );
 };
@@ -96,7 +96,7 @@ const Cold4: React.FC<SP> = ({d, L}) => {
         {box(1, <CardSvg x={0} y={-30} s={0.9} rot={-6 + Math.sin(f / 16) * 3} shine={f / 60} />, 'A special card?')}
         {box(2, <Handset x={0} y={-30} s={0.9} ring={op[2] > 0.5 ? 1 : 0} name="BANKER" />, 'Call someone?')}
       </Svg>
-      <Statement text="So what do you do?" at={A(L, 'k06')} y={90} size={70} hi={['do?']} />
+      <Statement text="So what do you do?" at={A(L, 'k06')} y={125} size={70} hi={['do?']} />
     </AbsoluteFill>
   );
 };
@@ -122,8 +122,8 @@ const Cold5: React.FC<SP> = ({d, L}) => {
           </g>
         </Svg>},
       ]} />
-      <Statement text="Having money vs. being wealthy." at={A(L, 'k08', 4)} y={110} size={66} hi={['money', 'wealthy.']} />
-      {two <= 0 && <Statement text="An entirely different financial system." at={A(L, 'k07', 4)} y={110} size={62} hi={['different']} />}
+      <Statement text="Having money vs. being wealthy." at={A(L, 'k08', 4)} y={125} size={66} hi={['money', 'wealthy.']} />
+      {two <= 0 && <Statement text="An entirely different financial system." at={A(L, 'k07', 4)} y={125} size={62} hi={['different']} />}
     </AbsoluteFill>
   );
 };
@@ -243,7 +243,7 @@ const Tour: React.FC<SP> = ({d, L}) => {
         </Svg>},
       ]} />
       <Statement text="Every one of those sends bills." at={A(L, 'a92', 2)} out={A(L, 'a93', -6)} y={830} size={58} hi={['bills.']} />
-      <Statement text="What is $10 billion, really?" at={P(L, 'a93', 0.55)} y={120} size={62} hi={['really?']} />
+      <Statement text="What is $10 billion, really?" at={P(L, 'a93', 0.55)} y={125} size={62} hi={['really?']} />
       {bills < 0 && null}
       <CaseTag />
     </AbsoluteFill>
@@ -316,7 +316,7 @@ const Busy: React.FC<SP> = ({d, L}) => {
             <text x={jx} y={890} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.text}>{t}</text></g>; })}
         {emp > 0 && <g opacity={emp}><rect x={1560} y={260} width={300} height={180} rx={20} fill="#2a1416" stroke={T.red} strokeWidth={5} /><text x={1710} y={340} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={36} fill={T.red}>EMERGENCY</text><text x={1710} y={395} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={36} fill={T.text}>FUND?</text></g>}
       </Svg>
-      <Statement text="Even his cash is busy." at={A(L, 'b07', 2)} y={110} size={64} hi={['busy.']} />
+      <Statement text="Even his cash is busy." at={A(L, 'b07', 2)} y={125} size={64} hi={['busy.']} />
       <CaseTag />
     </AbsoluteFill>
   );
@@ -333,7 +333,7 @@ const Jet50: React.FC<SP> = ({d, L}) => {
         <g transform="translate(1220,860)"><rect x={-150} y={-500 * t} width={300} height={500 * t} rx={10} fill={GOLDL} stroke="#1b1a22" strokeWidth={5} /><text y={60} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={44} fill={T.text}>JET $70M</text></g>
         {t > 0.9 && <g opacity={ramp(f, P(L, 'b06', 0.5), P(L, 'b06', 0.6))}><rect x={550} y={360 - 0} width={300} height={500 * (20 / 70)} fill="none" stroke={T.red} strokeWidth={5} strokeDasharray="14 10" /><text x={700} y={340} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={54} fill={T.red}>−$20M</text></g>}
       </Svg>
-      <Statement text="Even a billionaire can't just pay from checking." at={P(L, 'b06', 0.55)} y={100} size={54} hi={["can't"]} hiColor={T.red} />
+      <Statement text="Even a billionaire can't just pay from checking." at={P(L, 'b06', 0.55)} y={125} size={54} hi={["can't"]} hiColor={T.red} />
       <CaseTag />
     </AbsoluteFill>
   );
@@ -359,13 +359,13 @@ const Paper: React.FC<SP> = ({d, L}) => {
           <polyline points={Array.from({length: 40}).map((_, i) => `${i * 27},${-520 + (i / 39 < sold ? (i / 39) ** 1.4 * 420 : 0)}`).join(' ')} fill="none" stroke={T.red} strokeWidth={8} />
           <text x={0} y={-560} fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.text}>SHARE PRICE AS HE SELLS</text></g>
         {Array.from({length: 10}).map((_, i) => { const u = clamp01((sold * 10 - i)); if (u <= 0) return null; return <g key={i} opacity={1 - u * 0.6} transform={`translate(${1400 + (i % 3) * 120},${300 + i * 50 - u * 80})`}><rect x={-50} y={-24} width={100} height={48} rx={6} fill="#3c78c8" stroke="#1b1a22" strokeWidth={3} /><text y={8} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={20} fill="#fff">SHARES</text></g>; })}
-      </Svg><Statement text="Part of the fortune vanishes on the way to the bank." at={P(L, 'b92', 0.6)} y={100} size={50} hi={['vanishes']} hiColor={T.red} /></AbsoluteFill>
+      </Svg><Statement text="Part of the fortune vanishes on the way to the bank." at={P(L, 'b92', 0.6)} y={125} size={50} hi={['vanishes']} hiColor={T.red} /></AbsoluteFill>
       <AbsoluteFill style={{opacity: s2}}><Svg>
         <g transform="translate(960,560)">{Array.from({length: 12}).map((_, i) => { const open = i === 2 || i === 5 || i === 8 || i === 11; return <g key={i} transform={`translate(${(i % 6) * 220 - 550},${Math.floor(i / 6) * 220 - 110})`}>
           <rect x={-90} y={-90} width={180} height={180} rx={16} fill={open ? '#163d2a' : '#2a1416'} stroke={open ? T.green : T.red} strokeWidth={4} />
           <text y={-30} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={26} fill={T.text}>{['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'][i]}</text>
           <text y={30} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={24} fill={open ? T.green : T.red}>{open ? 'WINDOW' : 'CLOSED'}</text></g>; })}</g></Svg>
-        <Statement text="Insiders may only trade in certain windows." at={A(L, 'b93', 4)} y={90} size={54} hi={['windows.']} />
+        <Statement text="Insiders may only trade in certain windows." at={A(L, 'b93', 4)} y={125} size={54} hi={['windows.']} />
         <Lower at={P(L, 'b93', 0.6)} kicker="And every sale" text="is disclosed publicly" color={GOLDL} /></AbsoluteFill>
       <CaseTag text="ILLUSTRATIVE" />
     </AbsoluteFill>
