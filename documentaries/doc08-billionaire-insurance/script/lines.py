@@ -132,7 +132,7 @@ LINES = [
 ('n03b', 'tally', "His houses and yacht sit in separate companies, so they can't simply be seized. But Julian is personally liable, so he settles by paying from his cash and bonds.", 0.6),
 ('n04', 'crash', "And the biggest loss isn't insured at all. The share crash wipes two hundred and forty million off his net worth. A hedge on part of his shares softened it. Only part.", .6),
 ('n04b', 'hedge', 'That hedge was a collar. He bought the right to sell some shares at a floor price, and paid for it by giving up gains above a ceiling. Founders rarely hedge everything, because they want to keep control of their company.', 0.6),
-('n05', 'end', "Julian ends the year worth around six hundred and eighty million. Still very rich. The insurance did its job. The largest losses came from where insurance doesn't reach.", 1.0),
+('n05', 'net', "Julian ends the year worth around six hundred and eighty million. Still very rich. The insurance did its job. The largest losses came from where insurance doesn't reach.", 1.0),
 
 # ---------------- CH14 WHAT EVEN BILLIONAIRES CANNOT INSURE ----------------
 ('o01', 'cant', "No insurer pays because your stocks fell or your company made a bad decision.", .45),
