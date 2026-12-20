@@ -486,6 +486,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Built in StickStory-Pack/00-setup/engine/src/videos/doc06-divorce (s0–s5, common, Full.tsx, Thumbs.tsx); new kit src/doc/div.tsx (Ring, SplitHouse, BillClock, Sheet, BankStmt, Net, Gavel, Doc, Folder, Iceberg, Scale, TileUS, Calendar, Hourglass, Bill with tear, Braid…). Audio/script/sources in documentaries/doc06-divorce-economy; score tools/make_doc06_audio.py (piano duet for family, dark strings for negotiations, clock ticks during billing, silences before reveals), music −22 dB.
 - Thumbnails: dark red/gold "LOVE = DEBT." broken ring in money (recommended), split coral/blue "LOVE HAS A PRICE." torn bill, wooden desk "THE FINAL BILL." $40,000 invoice.
 
+### doc07 – "What Did Humans Do Before Marriage Existed?" (34:58, prehistory/anthropology documentary, Hope narrator, FINN EXPLAINS wordmark)
+- Owner's brief + hook used verbatim; exact recommended ending = lines p10–p12. No universal "invention date" of marriage; every claim carries an on-screen evidence tag (`EvTag`: ARCHAEOLOGY / ANTHROPOLOGY / SCIENTIFIC HYPOTHESIS / WRITTEN RECORD / reconstruction).
+- Recurring fictional characters (labelled): **Tali** (doc03 daughter, now 18, `TALI18`, later `TALI_OLD`), **Kael** (from another band, can't sing, `KAEL`/`KAEL_OLD`), baby **Lumi** (later `LUMI_GROWN`), Grandmother **Sena**; ~9,000 years ago farming couple **Ama & Teo** (five kids, goats). Real names only from records (Urukagina, Ur-Nammu, Hammurabi, Laqipum & Hatala of Kanesh).
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc07-marriage (s0–s6, common, Full.tsx, Thumbs.tsx); new kit src/doc/mar.tsx (EvTag, looks, Shell, Vole, Gorilla, Helix, MudHouse, Village, Field, Goat, Cow, Quern, Tooth, ClayTablet, Stele, Silver, Ziggurat, Castle, Crown, Church, Register, City, WeddingArch, AppPhone, Factory, WoodHouse, Heart, TimeTrack). Audio/script/sources/youtube.md in documentaries/doc07-before-marriage; score tools/make_doc07_audio.py, music −22 dB.
+- Thumbnails: night campfire "BEFORE MARRIAGE." (recommended), golden close-up "LOVE 30,000 YEARS AGO", cave + golden ring "WHO INVENTED LOVE?".
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
