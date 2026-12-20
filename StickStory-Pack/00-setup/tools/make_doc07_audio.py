@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Original score + sound design for doc07 "What Did Humans Do Before Marriage Existed?" (~35 min): bone flute + hide drum for the Ice Age, piano for family, deep strings for history. numpy only, tonal only
+# OWNER FIX 2026-12-20: no chirpy sounds (crackle/bird/sparkle/beeps off, flute an octave lower). After running, high-cut the beds:
+#   ffmpeg -i mix/sfx.wav -af "lowpass=f=3200:p=2,lowpass=f=3200" ... ; ffmpeg -i mix/music.wav -af "lowpass=f=3500:p=2,lowpass=f=3500" ...
 (no noise-based sounds: no hiss, whoosh, riser or noise drums). usage: make_doc06_audio.py <timing.json> <out_dir>"""
 import sys, json, wave, numpy as np
 
@@ -175,11 +177,13 @@ def knock(t0, gain=0.12, f0=1900, pan=0.0):  # flint click (tonal)
     n = int(0.06 * SR); t = np.arange(n) / SR
     s = np.sin(2 * np.pi * f0 * t) * np.exp(-t * 260) + 0.7 * np.sin(2 * np.pi * f0 * 1.73 * t) * np.exp(-t * 330) + 0.5 * np.sin(2 * np.pi * 320 * t) * np.exp(-t * 90)
     place(sfx, s, t0, gain, pan)
-def crackle(t0, d, rate=5.0, gain=0.03):  # fire crackle from tiny tonal pops (no noise)
+def crackle(t0, d, rate=5.0, gain=0.03):  # owner 2026-12-20: chirpy pops removed (sounded like birds)
+    return
     t = t0
     while t < t0 + d:
         pop(t, gain * (0.5 + rng.random()), 900 + 1500 * rng.random(), pan=rng.uniform(-0.6, 0.6)); t += rng.exponential(1 / rate)
-def bird(t0, gain=0.04, pan=0.3):
+def bird(t0, gain=0.04, pan=0.3):  # owner 2026-12-20: no bird chirps
+    return
     for i in range(3):
         n = int(0.12 * SR); tt = np.arange(n) / SR; f = 2600 + 900 * np.sin(np.pi * tt / 0.12) + 300 * i
         place(sfx, np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.12) ** 2, t0 + i * 0.16, gain, pan)
@@ -196,7 +200,7 @@ PENTA = [0, 2, 4, 7, 9]
 def melody(root, a, b, gain=0.05, step=1.6, seed=1, pan=0.2):
     r = np.random.default_rng(seed); t = a; idx = 2
     while t < b - 2:
-        idx = int(np.clip(idx + r.choice([-2, -1, -1, 0, 1, 1, 2]), 0, 9)); m = root + 12 + PENTA[idx % 5] + 12 * (idx // 5)
+        idx = int(np.clip(idx + r.choice([-2, -1, -1, 0, 1, 1, 2]), 0, 9)); m = root + PENTA[idx % 5] + 12 * (idx // 5)
         d = step * r.choice([1, 1, 1.5, 2]); flute(m, t, d * 0.85, gain, pan * np.sin(t)); t += d + (step if r.random() < 0.25 else 0)
 
 # ================================================================== doc05 additions: deep tonal strings
@@ -391,12 +395,12 @@ for lid, off, kind in ev:
     elif kind == 'knock': knock(t0, 0.09, 1500); knock(t0 + 0.14, 0.06, 1100)
     elif kind == 'ting': bell(91, t0, 0.045, buf=sfx)
     elif kind == 'chime': chime(t0, [76, 79, 84], 0.09, 0.12)
-    elif kind == 'sparkle': sparkle(t0, 0.035)
+    elif kind == 'sparkle': pass  # removed (high chirpy bells)
     elif kind == 'coins': coins(t0)
     elif kind == 'register': register(t0)
     elif kind == 'heart': heart(t0, 0.12, buf=sfx); heart(t0 + 1.0, 0.09, buf=sfx)
     elif kind == 'swoop': swoop(t0, 0.05)
-    elif kind == 'flash': beep(t0, 2400, 0.05, 0.04); bell(100, t0 + 0.02, 0.03, buf=sfx)
+    elif kind == 'flash': pass  # removed (high beep)
     elif kind == 'bird': bird(t0, 0.035); bird(t0 + 2.2, 0.03, -0.3)
     elif kind == 'howl': howl(t0 + 0.5, 0.03)
     elif kind == 'growl': growl(t0, 0.1)
@@ -404,6 +408,6 @@ for lid, off, kind in ev:
     elif kind == 'drums':
         for i in range(10): hand(t0 + i * 0.33, 0.07 if i % 2 else 0.1, 120 if i % 2 else 95, buf=sfx)
     elif kind == 'beeps':
-        for i in range(4): beep(t0 + i * 0.25, 1320 + 110 * i, 0.05)
+        pass  # removed (high beeps)
 write(f'{OUT}/sfx.wav', reverb(sfx, 0.18, 1.6))
 print('music + sfx ->', OUT, f'{DUR:.1f}s')
