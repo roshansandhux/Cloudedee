@@ -20,7 +20,7 @@ export const Thaw: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <Depth ks={[[0, 960, 540, 1.05], [d, 960, 560, 1.12]]} layers={[
-        {depth: 0.2, node: <Steppe pal={mixPal(mixPal(PAL.day, {...PAL.day, ground: '#dfe6ee', grass: '#e8eef4', mid: '#b8c4d0'}, 0.7), NEO, t)} seed="th" sun={[1600, 260, 32]} snowField={1 - t} clouds={0.6}>
+        {depth: 0.2, node: <Steppe pal={mixPal(mixPal(PAL.day, {...PAL.day, ground: '#dfe6ee', grass: '#e8eef4', mid: '#b8c4d0'}, 0.7), NEO, t)} seed="th" sun={[980, 230, 32]} snowField={1 - t} clouds={0.6}>
           <g opacity={1 - t}><Beast kind="mammoth" x={1300} y={720} s={0.3} walk={0.4} /><Beast kind="mammoth" x={1500} y={730} s={0.24} walk={0.4} seed={2} /></g>
           {Array.from({length: 10}).map((_, i) => { const s = clamp01(t * 1.6 - i * 0.06) * (0.4 + (i % 3) * 0.12); return s > 0 ? <Tree key={i} x={120 + i * 190} y={760 + (i % 2) * 30} s={s} seed={i} /> : null; })}
         </Steppe>},
@@ -99,7 +99,7 @@ export const VillageScene: React.FC<SP> = ({d, L}) => {
   return (
     <AbsoluteFill>
       <Depth ks={[[0, 960, 540, 1.2], [A(L, 'h09'), 960, 560, 1.0], [A(L, 'h09b'), 960, 520, 0.85], [d, 960, 500, 0.82]]} layers={[
-        {depth: 0.2, node: <Steppe pal={NEO} seed="vl" sun={[1700, 220, 30]} clouds={0.6}>
+        {depth: 0.2, node: <Steppe pal={NEO} seed="vl" sun={[900, 200, 30]} clouds={0.6}>
           <g opacity={1 - v}>{[400, 760, 1160, 1500].map((x, i) => <Hut key={i} x={x} y={790} s={0.4} seed={i} />)}</g>
           <Village x0={260} x1={1660} y={800} n={7} s={0.75} seed="vv" p={v} />
           <g opacity={big}><Village x0={-300} x1={300} y={770} n={4} s={0.5} seed="vw" /><Village x0={1650} x1={2250} y={770} n={4} s={0.5} seed="ve" /></g>
@@ -241,7 +241,7 @@ export const Land: React.FC<SP> = ({d, L}) => {
 
 // ---------------------------------------------------------------- CH9 inheritance, rich graves
 export const Herit: React.FC<SP> = ({d, L}) => {
-  const f = useCurrentFrame(); const qs = io(f, A(L, 'i05', -4), A(L, 'i06b', -6)); const graves = ramp(f, A(L, 'i06b', -4), A(L, 'i06b', 14));
+  const f = useCurrentFrame(); const qs = io(f, A(L, 'i05', -4), A(L, 'i06', -4)); const graves = ramp(f, A(L, 'i06b', -4), A(L, 'i06b', 14));
   const gap = ramp(f, A(L, 'i06c', 0), P(L, 'i06c', 0.5), easeOut);
   return (
     <AbsoluteFill>
@@ -316,11 +316,11 @@ export const Control: React.FC<SP> = ({d, L}) => {
           {['FATHER', 'SON', 'GRANDSON'].map((t, i) => <g key={t} opacity={ramp(f, A(L, 'i11', 6) + i * 12, A(L, 'i11', 18) + i * 12)}><rect x={260 + i * 300} y={500} width={240} height={90} rx={45} fill="rgba(30,20,16,0.9)" stroke={T.gold} strokeWidth={3} />
             <text x={380 + i * 300} y={558} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.gold}>{t}</text>{i < 2 && <path d={`M ${505 + i * 300} 545 l 50 0`} stroke={T.gold} strokeWidth={5} />}</g>)}
         </g>
-        <g opacity={rise}><line x1={300} y1={860} x2={1620} y2={860} stroke="rgba(255,255,255,0.3)" strokeWidth={4} />
-          <path d={`M 300 840 Q 900 ${840 - 200 * rise} ${300 + 1320 * rise} ${840 - 380 * rise}`} stroke={T.gold} strokeWidth={8} fill="none" />
-          <path d={`M 300 850 Q 900 ${850 - 180 * rise} ${300 + 1320 * rise} ${850 - 340 * rise}`} stroke={T.red} strokeWidth={8} fill="none" />
-          <text x={1640} y={840 - 380 * rise} fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.gold}>wealth</text>
-          <text x={1640} y={890 - 340 * rise} fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.red}>control over marriage</text></g>
+        <g opacity={rise}><line x1={300} y1={860} x2={1400} y2={860} stroke="rgba(255,255,255,0.3)" strokeWidth={4} />
+          <path d={`M 300 840 Q 900 ${840 - 200 * rise} ${300 + 1100 * rise} ${840 - 380 * rise}`} stroke={T.gold} strokeWidth={8} fill="none" />
+          <path d={`M 300 850 Q 900 ${850 - 180 * rise} ${300 + 1100 * rise} ${850 - 340 * rise}`} stroke={T.red} strokeWidth={8} fill="none" />
+          <text x={1420} y={840 - 380 * rise} fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.gold}>wealth</text>
+          <text x={1420} y={890 - 340 * rise} fontFamily={F.head} fontWeight={900} fontSize={30} fill={T.red}>control over marriage</text></g>
       </Svg>
       <Statement text="…more concern with controlling women's relationships" at={A(L, 'i11', 30)} out={A(L, 'i12', -4)} y={160} size={52} />
       {["WHO A DAUGHTER MARRIED", "WHETHER A WIFE WAS FAITHFUL", "WHOSE CHILD WOULD INHERIT"].map((t, i) => <Appear key={t} at={P(L, 'i12', 0.03 + i * 0.3)} out={A(L, 'i13', -4)}><Chip x={1300} y={300 + i * 90} text={t} color={T.red} size={30} center /></Appear>)}
@@ -347,7 +347,7 @@ export const Ama2: React.FC<SP> = ({d, L}) => {
         </>},
       ]} />
       <NameTag x={420} y={600} at={P(L, 'i14', 0.2)} out={A(L, 'i15', -4)} name="eldest son" sub="inherits the field" />
-      <Appear at={P(L, 'i14', 0.55)} out={A(L, 'i15', -4)}><Chip x={1650} y={540} text="DAUGHTERS MARRY INTO OTHER FAMILIES" color="#ff8aa8" size={24} center /></Appear>
+      <Appear at={P(L, 'i14', 0.55)} out={A(L, 'i15', -4)}><Chip x={1380} y={520} text="DAUGHTERS MARRY INTO OTHER FAMILIES" color="#ff8aa8" size={24} center /></Appear>
       <Statement text="Negotiated. Carefully. Over goats." at={A(L, 'i15', 2)} y={160} size={64} hi={['goats.']} />
       <ReconTag /><Ill text="Illustrative reconstruction · Ama and Teo are fictional" at={10} />
     </AbsoluteFill>
