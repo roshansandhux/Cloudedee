@@ -1,0 +1,882 @@
+[
+ {
+  "word": "Imagine",
+  "start": 0.0,
+  "end": 0.5
+ },
+ {
+  "word": "starting",
+  "start": 0.5,
+  "end": 0.88
+ },
+ {
+  "word": "a",
+  "start": 0.88,
+  "end": 0.94
+ },
+ {
+  "word": "chicken",
+  "start": 0.94,
+  "end": 1.39
+ },
+ {
+  "word": "restaurant",
+  "start": 1.39,
+  "end": 1.89
+ },
+ {
+  "word": "in",
+  "start": 1.89,
+  "end": 1.99
+ },
+ {
+  "word": "your",
+  "start": 1.99,
+  "end": 2.11
+ },
+ {
+  "word": "garage",
+  "start": 2.11,
+  "end": 2.73
+ },
+ {
+  "word": "Ten",
+  "start": 3.16,
+  "end": 3.42
+ },
+ {
+  "word": "years",
+  "start": 3.42,
+  "end": 3.64
+ },
+ {
+  "word": "later",
+  "start": 3.64,
+  "end": 4.02
+ },
+ {
+  "word": "it's",
+  "start": 4.35,
+  "end": 4.48
+ },
+ {
+  "word": "worth",
+  "start": 4.48,
+  "end": 4.7
+ },
+ {
+  "word": "a",
+  "start": 4.7,
+  "end": 4.85
+ },
+ {
+  "word": "billion",
+  "start": 4.85,
+  "end": 5.56
+ },
+ {
+  "word": "dollars",
+  "start": 5.56,
+  "end": 6.2
+ },
+ {
+  "word": "Then",
+  "start": 6.72,
+  "end": 7.13
+ },
+ {
+  "word": "one",
+  "start": 7.13,
+  "end": 7.36
+ },
+ {
+  "word": "morning",
+  "start": 7.36,
+  "end": 7.82
+ },
+ {
+  "word": "you",
+  "start": 8.1,
+  "end": 8.21
+ },
+ {
+  "word": "walk",
+  "start": 8.21,
+  "end": 8.47
+ },
+ {
+  "word": "into",
+  "start": 8.47,
+  "end": 8.69
+ },
+ {
+  "word": "your",
+  "start": 8.69,
+  "end": 8.9
+ },
+ {
+  "word": "own",
+  "start": 8.9,
+  "end": 9.11
+ },
+ {
+  "word": "restaurant",
+  "start": 9.11,
+  "end": 9.87
+ },
+ {
+  "word": "and",
+  "start": 9.87,
+  "end": 10.01
+ },
+ {
+  "word": "someone",
+  "start": 10.01,
+  "end": 10.38
+ },
+ {
+  "word": "tells",
+  "start": 10.38,
+  "end": 10.68
+ },
+ {
+  "word": "you",
+  "start": 10.68,
+  "end": 10.96
+ },
+ {
+  "word": "you're",
+  "start": 10.96,
+  "end": 11.13
+ },
+ {
+  "word": "fired",
+  "start": 11.13,
+  "end": 11.8
+ },
+ {
+  "word": "How",
+  "start": 12.24,
+  "end": 12.45
+ },
+ {
+  "word": "is",
+  "start": 12.45,
+  "end": 12.56
+ },
+ {
+  "word": "that",
+  "start": 12.56,
+  "end": 12.69
+ },
+ {
+  "word": "even",
+  "start": 12.69,
+  "end": 12.93
+ },
+ {
+  "word": "possible",
+  "start": 12.93,
+  "end": 13.6
+ },
+ {
+  "word": "Let's",
+  "start": 14.12,
+  "end": 14.39
+ },
+ {
+  "word": "say",
+  "start": 14.39,
+  "end": 14.59
+ },
+ {
+  "word": "you",
+  "start": 14.59,
+  "end": 14.77
+ },
+ {
+  "word": "originally",
+  "start": 14.77,
+  "end": 15.36
+ },
+ {
+  "word": "owned",
+  "start": 15.36,
+  "end": 15.66
+ },
+ {
+  "word": "one",
+  "start": 15.66,
+  "end": 15.85
+ },
+ {
+  "word": "hundred",
+  "start": 15.85,
+  "end": 16.27
+ },
+ {
+  "word": "percent",
+  "start": 16.27,
+  "end": 16.72
+ },
+ {
+  "word": "of",
+  "start": 16.72,
+  "end": 16.81
+ },
+ {
+  "word": "your",
+  "start": 16.81,
+  "end": 16.92
+ },
+ {
+  "word": "chicken",
+  "start": 16.92,
+  "end": 17.24
+ },
+ {
+  "word": "company",
+  "start": 17.24,
+  "end": 17.74
+ },
+ {
+  "word": "But",
+  "start": 18.06,
+  "end": 18.33
+ },
+ {
+  "word": "you",
+  "start": 18.33,
+  "end": 18.49
+ },
+ {
+  "word": "needed",
+  "start": 18.49,
+  "end": 18.75
+ },
+ {
+  "word": "money",
+  "start": 18.75,
+  "end": 19.02
+ },
+ {
+  "word": "to",
+  "start": 19.02,
+  "end": 19.15
+ },
+ {
+  "word": "expand",
+  "start": 19.15,
+  "end": 19.73
+ },
+ {
+  "word": "So",
+  "start": 20.06,
+  "end": 20.41
+ },
+ {
+  "word": "you",
+  "start": 20.41,
+  "end": 20.57
+ },
+ {
+  "word": "sold",
+  "start": 20.57,
+  "end": 20.9
+ },
+ {
+  "word": "shares",
+  "start": 20.9,
+  "end": 21.3
+ },
+ {
+  "word": "to",
+  "start": 21.3,
+  "end": 21.43
+ },
+ {
+  "word": "investors",
+  "start": 21.43,
+  "end": 22.19
+ },
+ {
+  "word": "More",
+  "start": 22.58,
+  "end": 22.82
+ },
+ {
+  "word": "restaurants",
+  "start": 22.82,
+  "end": 23.65
+ },
+ {
+  "word": "More",
+  "start": 23.65,
+  "end": 23.84
+ },
+ {
+  "word": "investors",
+  "start": 23.84,
+  "end": 24.65
+ },
+ {
+  "word": "More",
+  "start": 24.76,
+  "end": 24.99
+ },
+ {
+  "word": "money",
+  "start": 24.99,
+  "end": 25.46
+ },
+ {
+  "word": "Eventually",
+  "start": 25.89,
+  "end": 26.72
+ },
+ {
+  "word": "you",
+  "start": 26.72,
+  "end": 26.87
+ },
+ {
+  "word": "own",
+  "start": 26.87,
+  "end": 27.13
+ },
+ {
+  "word": "just",
+  "start": 27.13,
+  "end": 27.39
+ },
+ {
+  "word": "twenty",
+  "start": 27.39,
+  "end": 27.79
+ },
+ {
+  "word": "percent",
+  "start": 27.79,
+  "end": 28.19
+ },
+ {
+  "word": "of",
+  "start": 28.19,
+  "end": 28.27
+ },
+ {
+  "word": "the",
+  "start": 28.27,
+  "end": 28.35
+ },
+ {
+  "word": "company",
+  "start": 28.35,
+  "end": 28.88
+ },
+ {
+  "word": "But",
+  "start": 29.3,
+  "end": 29.44
+ },
+ {
+  "word": "here's",
+  "start": 29.44,
+  "end": 29.72
+ },
+ {
+  "word": "the",
+  "start": 29.72,
+  "end": 29.8
+ },
+ {
+  "word": "catch",
+  "start": 29.8,
+  "end": 30.31
+ },
+ {
+  "word": "Being",
+  "start": 30.62,
+  "end": 30.89
+ },
+ {
+  "word": "the",
+  "start": 30.89,
+  "end": 30.96
+ },
+ {
+  "word": "founder",
+  "start": 30.96,
+  "end": 31.73
+ },
+ {
+  "word": "being",
+  "start": 31.73,
+  "end": 31.96
+ },
+ {
+  "word": "the",
+  "start": 31.96,
+  "end": 32.12
+ },
+ {
+  "word": "owner",
+  "start": 32.12,
+  "end": 32.58
+ },
+ {
+  "word": "and",
+  "start": 32.58,
+  "end": 33.03
+ },
+ {
+  "word": "being",
+  "start": 33.03,
+  "end": 33.26
+ },
+ {
+  "word": "the",
+  "start": 33.26,
+  "end": 33.33
+ },
+ {
+  "word": "CEO",
+  "start": 33.33,
+  "end": 34.19
+ },
+ {
+  "word": "are",
+  "start": 34.19,
+  "end": 34.34
+ },
+ {
+  "word": "three",
+  "start": 34.34,
+  "end": 34.81
+ },
+ {
+  "word": "different",
+  "start": 34.81,
+  "end": 35.33
+ },
+ {
+  "word": "things",
+  "start": 35.33,
+  "end": 35.84
+ },
+ {
+  "word": "Shareholders",
+  "start": 36.21,
+  "end": 36.95
+ },
+ {
+  "word": "generally",
+  "start": 36.95,
+  "end": 37.43
+ },
+ {
+  "word": "elect",
+  "start": 37.43,
+  "end": 37.77
+ },
+ {
+  "word": "a",
+  "start": 37.77,
+  "end": 37.85
+ },
+ {
+  "word": "board",
+  "start": 37.85,
+  "end": 38.09
+ },
+ {
+  "word": "of",
+  "start": 38.09,
+  "end": 38.17
+ },
+ {
+  "word": "directors",
+  "start": 38.17,
+  "end": 38.9
+ },
+ {
+  "word": "And",
+  "start": 39.04,
+  "end": 39.2
+ },
+ {
+  "word": "that",
+  "start": 39.2,
+  "end": 39.4
+ },
+ {
+  "word": "board",
+  "start": 39.4,
+  "end": 39.72
+ },
+ {
+  "word": "can",
+  "start": 39.72,
+  "end": 39.96
+ },
+ {
+  "word": "usually",
+  "start": 39.96,
+  "end": 40.33
+ },
+ {
+  "word": "decide",
+  "start": 40.33,
+  "end": 40.76
+ },
+ {
+  "word": "who",
+  "start": 40.76,
+  "end": 41.08
+ },
+ {
+  "word": "runs",
+  "start": 41.08,
+  "end": 41.35
+ },
+ {
+  "word": "the",
+  "start": 41.35,
+  "end": 41.42
+ },
+ {
+  "word": "company",
+  "start": 41.42,
+  "end": 41.93
+ },
+ {
+  "word": "If",
+  "start": 42.32,
+  "end": 42.44
+ },
+ {
+  "word": "the",
+  "start": 42.44,
+  "end": 42.53
+ },
+ {
+  "word": "board",
+  "start": 42.53,
+  "end": 42.83
+ },
+ {
+  "word": "loses",
+  "start": 42.83,
+  "end": 43.13
+ },
+ {
+  "word": "confidence",
+  "start": 43.13,
+  "end": 43.73
+ },
+ {
+  "word": "in",
+  "start": 43.73,
+  "end": 43.83
+ },
+ {
+  "word": "you",
+  "start": 43.83,
+  "end": 44.13
+ },
+ {
+  "word": "it",
+  "start": 44.31,
+  "end": 44.42
+ },
+ {
+  "word": "can",
+  "start": 44.42,
+  "end": 44.54
+ },
+ {
+  "word": "replace",
+  "start": 44.54,
+  "end": 45.07
+ },
+ {
+  "word": "you",
+  "start": 45.07,
+  "end": 45.23
+ },
+ {
+  "word": "as",
+  "start": 45.23,
+  "end": 45.37
+ },
+ {
+  "word": "CEO",
+  "start": 45.37,
+  "end": 46.1
+ },
+ {
+  "word": "But",
+  "start": 46.6,
+  "end": 46.74
+ },
+ {
+  "word": "wait",
+  "start": 46.74,
+  "end": 47.04
+ },
+ {
+  "word": "Do",
+  "start": 47.39,
+  "end": 47.51
+ },
+ {
+  "word": "you",
+  "start": 47.51,
+  "end": 47.65
+ },
+ {
+  "word": "lose",
+  "start": 47.65,
+  "end": 47.91
+ },
+ {
+  "word": "all",
+  "start": 47.91,
+  "end": 48.16
+ },
+ {
+  "word": "your",
+  "start": 48.16,
+  "end": 48.32
+ },
+ {
+  "word": "money",
+  "start": 48.32,
+  "end": 48.62
+ },
+ {
+  "word": "too",
+  "start": 48.62,
+  "end": 49.01
+ },
+ {
+  "word": "Not",
+  "start": 49.5,
+  "end": 49.71
+ },
+ {
+  "word": "necessarily",
+  "start": 49.71,
+  "end": 50.48
+ },
+ {
+  "word": "You",
+  "start": 50.84,
+  "end": 50.96
+ },
+ {
+  "word": "can",
+  "start": 50.96,
+  "end": 51.1
+ },
+ {
+  "word": "lose",
+  "start": 51.1,
+  "end": 51.33
+ },
+ {
+  "word": "your",
+  "start": 51.33,
+  "end": 51.45
+ },
+ {
+  "word": "job",
+  "start": 51.45,
+  "end": 51.86
+ },
+ {
+  "word": "while",
+  "start": 51.86,
+  "end": 51.98
+ },
+ {
+  "word": "keeping",
+  "start": 51.98,
+  "end": 52.37
+ },
+ {
+  "word": "your",
+  "start": 52.37,
+  "end": 52.49
+ },
+ {
+  "word": "shares",
+  "start": 52.49,
+  "end": 53.01
+ },
+ {
+  "word": "and",
+  "start": 53.01,
+  "end": 53.16
+ },
+ {
+  "word": "remaining",
+  "start": 53.16,
+  "end": 53.62
+ },
+ {
+  "word": "incredibly",
+  "start": 53.62,
+  "end": 54.43
+ },
+ {
+  "word": "wealthy",
+  "start": 54.43,
+  "end": 54.96
+ },
+ {
+  "word": "So",
+  "start": 55.44,
+  "end": 55.8
+ },
+ {
+  "word": "how",
+  "start": 55.8,
+  "end": 56.05
+ },
+ {
+  "word": "do",
+  "start": 56.05,
+  "end": 56.14
+ },
+ {
+  "word": "some",
+  "start": 56.14,
+  "end": 56.44
+ },
+ {
+  "word": "founders",
+  "start": 56.44,
+  "end": 56.82
+ },
+ {
+  "word": "protect",
+  "start": 56.82,
+  "end": 57.17
+ },
+ {
+  "word": "themselves",
+  "start": 57.17,
+  "end": 57.8
+ },
+ {
+  "word": "They",
+  "start": 58.19,
+  "end": 58.32
+ },
+ {
+  "word": "use",
+  "start": 58.32,
+  "end": 58.53
+ },
+ {
+  "word": "special",
+  "start": 58.53,
+  "end": 59.04
+ },
+ {
+  "word": "voting",
+  "start": 59.04,
+  "end": 59.38
+ },
+ {
+  "word": "shares",
+  "start": 59.38,
+  "end": 59.77
+ },
+ {
+  "word": "that",
+  "start": 59.77,
+  "end": 59.93
+ },
+ {
+  "word": "give",
+  "start": 59.93,
+  "end": 60.1
+ },
+ {
+  "word": "them",
+  "start": 60.1,
+  "end": 60.29
+ },
+ {
+  "word": "greater",
+  "start": 60.29,
+  "end": 60.69
+ },
+ {
+  "word": "control",
+  "start": 60.69,
+  "end": 61.26
+ },
+ {
+  "word": "Because",
+  "start": 61.57,
+  "end": 61.89
+ },
+ {
+  "word": "building",
+  "start": 61.89,
+  "end": 62.25
+ },
+ {
+  "word": "a",
+  "start": 62.25,
+  "end": 62.32
+ },
+ {
+  "word": "billion-dollar",
+  "start": 62.32,
+  "end": 63.05
+ },
+ {
+  "word": "company",
+  "start": 63.05,
+  "end": 63.59
+ },
+ {
+  "word": "doesn't",
+  "start": 63.59,
+  "end": 64.05
+ },
+ {
+  "word": "automatically",
+  "start": 64.05,
+  "end": 64.74
+ },
+ {
+  "word": "mean",
+  "start": 64.74,
+  "end": 65.02
+ },
+ {
+  "word": "you'll",
+  "start": 65.02,
+  "end": 65.15
+ },
+ {
+  "word": "control",
+  "start": 65.15,
+  "end": 65.57
+ },
+ {
+  "word": "it",
+  "start": 65.57,
+  "end": 65.66
+ },
+ {
+  "word": "forever",
+  "start": 65.66,
+  "end": 66.28
+ }
+]

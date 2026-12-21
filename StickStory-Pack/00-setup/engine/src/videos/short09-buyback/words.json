@@ -1,0 +1,972 @@
+[
+ {
+  "word": "Imagine",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "owning",
+  "start": 0.54,
+  "end": 0.94
+ },
+ {
+  "word": "a",
+  "start": 0.94,
+  "end": 0.99
+ },
+ {
+  "word": "pizza",
+  "start": 0.99,
+  "end": 1.41
+ },
+ {
+  "word": "company",
+  "start": 1.41,
+  "end": 1.89
+ },
+ {
+  "word": "that",
+  "start": 1.89,
+  "end": 2.06
+ },
+ {
+  "word": "spends",
+  "start": 2.06,
+  "end": 2.43
+ },
+ {
+  "word": "millions",
+  "start": 2.43,
+  "end": 3.05
+ },
+ {
+  "word": "of",
+  "start": 3.05,
+  "end": 3.13
+ },
+ {
+  "word": "dollars",
+  "start": 3.13,
+  "end": 3.69
+ },
+ {
+  "word": "buying",
+  "start": 3.69,
+  "end": 3.96
+ },
+ {
+  "word": "pieces",
+  "start": 3.96,
+  "end": 4.47
+ },
+ {
+  "word": "of",
+  "start": 4.47,
+  "end": 4.57
+ },
+ {
+  "word": "itself",
+  "start": 4.57,
+  "end": 5.14
+ },
+ {
+  "word": "Sounds",
+  "start": 5.56,
+  "end": 5.88
+ },
+ {
+  "word": "completely",
+  "start": 5.88,
+  "end": 6.42
+ },
+ {
+  "word": "pointless",
+  "start": 6.42,
+  "end": 7.01
+ },
+ {
+  "word": "right",
+  "start": 7.01,
+  "end": 7.37
+ },
+ {
+  "word": "But",
+  "start": 7.76,
+  "end": 7.93
+ },
+ {
+  "word": "some",
+  "start": 7.93,
+  "end": 8.15
+ },
+ {
+  "word": "of",
+  "start": 8.15,
+  "end": 8.24
+ },
+ {
+  "word": "the",
+  "start": 8.24,
+  "end": 8.33
+ },
+ {
+  "word": "world's",
+  "start": 8.33,
+  "end": 8.7
+ },
+ {
+  "word": "biggest",
+  "start": 8.7,
+  "end": 9.16
+ },
+ {
+  "word": "companies",
+  "start": 9.16,
+  "end": 9.74
+ },
+ {
+  "word": "do",
+  "start": 9.74,
+  "end": 9.95
+ },
+ {
+  "word": "exactly",
+  "start": 9.95,
+  "end": 10.66
+ },
+ {
+  "word": "that",
+  "start": 10.66,
+  "end": 10.9
+ },
+ {
+  "word": "Imagine",
+  "start": 11.57,
+  "end": 11.99
+ },
+ {
+  "word": "your",
+  "start": 11.99,
+  "end": 12.13
+ },
+ {
+  "word": "pizza",
+  "start": 12.13,
+  "end": 12.44
+ },
+ {
+  "word": "company",
+  "start": 12.44,
+  "end": 12.93
+ },
+ {
+  "word": "is",
+  "start": 12.93,
+  "end": 13.04
+ },
+ {
+  "word": "divided",
+  "start": 13.04,
+  "end": 13.52
+ },
+ {
+  "word": "into",
+  "start": 13.52,
+  "end": 13.79
+ },
+ {
+  "word": "ten",
+  "start": 13.79,
+  "end": 14.14
+ },
+ {
+  "word": "equal",
+  "start": 14.14,
+  "end": 14.51
+ },
+ {
+  "word": "shares",
+  "start": 14.51,
+  "end": 15.08
+ },
+ {
+  "word": "You",
+  "start": 15.43,
+  "end": 15.66
+ },
+ {
+  "word": "own",
+  "start": 15.66,
+  "end": 15.93
+ },
+ {
+  "word": "one",
+  "start": 15.93,
+  "end": 16.21
+ },
+ {
+  "word": "share",
+  "start": 16.21,
+  "end": 16.62
+ },
+ {
+  "word": "meaning",
+  "start": 16.93,
+  "end": 17.4
+ },
+ {
+  "word": "you",
+  "start": 17.4,
+  "end": 17.56
+ },
+ {
+  "word": "own",
+  "start": 17.56,
+  "end": 17.77
+ },
+ {
+  "word": "ten",
+  "start": 17.77,
+  "end": 18.04
+ },
+ {
+  "word": "percent",
+  "start": 18.04,
+  "end": 18.44
+ },
+ {
+  "word": "of",
+  "start": 18.44,
+  "end": 18.54
+ },
+ {
+  "word": "the",
+  "start": 18.54,
+  "end": 18.61
+ },
+ {
+  "word": "company",
+  "start": 18.61,
+  "end": 19.13
+ },
+ {
+  "word": "Now",
+  "start": 19.58,
+  "end": 19.78
+ },
+ {
+  "word": "the",
+  "start": 19.78,
+  "end": 19.87
+ },
+ {
+  "word": "company",
+  "start": 19.87,
+  "end": 20.31
+ },
+ {
+  "word": "uses",
+  "start": 20.31,
+  "end": 20.69
+ },
+ {
+  "word": "its",
+  "start": 20.69,
+  "end": 20.81
+ },
+ {
+  "word": "extra",
+  "start": 20.81,
+  "end": 21.18
+ },
+ {
+  "word": "cash",
+  "start": 21.18,
+  "end": 21.58
+ },
+ {
+  "word": "to",
+  "start": 21.58,
+  "end": 21.72
+ },
+ {
+  "word": "buy",
+  "start": 21.72,
+  "end": 21.96
+ },
+ {
+  "word": "back",
+  "start": 21.96,
+  "end": 22.24
+ },
+ {
+  "word": "two",
+  "start": 22.24,
+  "end": 22.51
+ },
+ {
+  "word": "shares",
+  "start": 22.51,
+  "end": 22.94
+ },
+ {
+  "word": "and",
+  "start": 22.94,
+  "end": 23.09
+ },
+ {
+  "word": "retire",
+  "start": 23.09,
+  "end": 23.53
+ },
+ {
+  "word": "them",
+  "start": 23.53,
+  "end": 23.83
+ },
+ {
+  "word": "Only",
+  "start": 24.23,
+  "end": 24.59
+ },
+ {
+  "word": "eight",
+  "start": 24.59,
+  "end": 24.81
+ },
+ {
+  "word": "shares",
+  "start": 24.81,
+  "end": 25.16
+ },
+ {
+  "word": "remain",
+  "start": 25.16,
+  "end": 25.63
+ },
+ {
+  "word": "You",
+  "start": 26.03,
+  "end": 26.21
+ },
+ {
+  "word": "still",
+  "start": 26.21,
+  "end": 26.57
+ },
+ {
+  "word": "own",
+  "start": 26.57,
+  "end": 26.78
+ },
+ {
+  "word": "one",
+  "start": 26.78,
+  "end": 27.09
+ },
+ {
+  "word": "share",
+  "start": 27.09,
+  "end": 27.5
+ },
+ {
+  "word": "But",
+  "start": 27.86,
+  "end": 28.02
+ },
+ {
+  "word": "something",
+  "start": 28.02,
+  "end": 28.46
+ },
+ {
+  "word": "just",
+  "start": 28.46,
+  "end": 28.71
+ },
+ {
+  "word": "changed",
+  "start": 28.71,
+  "end": 29.28
+ },
+ {
+  "word": "Instead",
+  "start": 29.73,
+  "end": 30.08
+ },
+ {
+  "word": "of",
+  "start": 30.08,
+  "end": 30.17
+ },
+ {
+  "word": "owning",
+  "start": 30.17,
+  "end": 30.55
+ },
+ {
+  "word": "ten",
+  "start": 30.55,
+  "end": 30.87
+ },
+ {
+  "word": "percent",
+  "start": 30.87,
+  "end": 31.21
+ },
+ {
+  "word": "of",
+  "start": 31.21,
+  "end": 31.29
+ },
+ {
+  "word": "the",
+  "start": 31.29,
+  "end": 31.36
+ },
+ {
+  "word": "company",
+  "start": 31.36,
+  "end": 31.87
+ },
+ {
+  "word": "you",
+  "start": 32.21,
+  "end": 32.4
+ },
+ {
+  "word": "now",
+  "start": 32.4,
+  "end": 32.71
+ },
+ {
+  "word": "own",
+  "start": 32.71,
+  "end": 33.0
+ },
+ {
+  "word": "twelve",
+  "start": 33.0,
+  "end": 33.37
+ },
+ {
+  "word": "and",
+  "start": 33.37,
+  "end": 33.47
+ },
+ {
+  "word": "a",
+  "start": 33.47,
+  "end": 33.5
+ },
+ {
+  "word": "half",
+  "start": 33.5,
+  "end": 33.84
+ },
+ {
+  "word": "percent",
+  "start": 33.84,
+  "end": 34.32
+ },
+ {
+  "word": "You",
+  "start": 34.78,
+  "end": 34.92
+ },
+ {
+  "word": "didn't",
+  "start": 34.92,
+  "end": 35.18
+ },
+ {
+  "word": "buy",
+  "start": 35.18,
+  "end": 35.41
+ },
+ {
+  "word": "anything",
+  "start": 35.41,
+  "end": 36.03
+ },
+ {
+  "word": "yet",
+  "start": 36.2,
+  "end": 36.36
+ },
+ {
+  "word": "your",
+  "start": 36.36,
+  "end": 36.53
+ },
+ {
+  "word": "ownership",
+  "start": 36.53,
+  "end": 37.02
+ },
+ {
+  "word": "percentage",
+  "start": 37.02,
+  "end": 37.5
+ },
+ {
+  "word": "increased",
+  "start": 37.5,
+  "end": 38.26
+ },
+ {
+  "word": "This",
+  "start": 38.69,
+  "end": 38.91
+ },
+ {
+  "word": "is",
+  "start": 38.91,
+  "end": 39.04
+ },
+ {
+  "word": "called",
+  "start": 39.04,
+  "end": 39.48
+ },
+ {
+  "word": "a",
+  "start": 39.48,
+  "end": 39.53
+ },
+ {
+  "word": "stock",
+  "start": 39.53,
+  "end": 40.06
+ },
+ {
+  "word": "buyback",
+  "start": 40.06,
+  "end": 40.66
+ },
+ {
+  "word": "Companies",
+  "start": 41.15,
+  "end": 41.61
+ },
+ {
+  "word": "can",
+  "start": 41.61,
+  "end": 41.77
+ },
+ {
+  "word": "use",
+  "start": 41.77,
+  "end": 42.03
+ },
+ {
+  "word": "buybacks",
+  "start": 42.03,
+  "end": 42.55
+ },
+ {
+  "word": "to",
+  "start": 42.55,
+  "end": 42.65
+ },
+ {
+  "word": "return",
+  "start": 42.65,
+  "end": 43.06
+ },
+ {
+  "word": "money",
+  "start": 43.06,
+  "end": 43.32
+ },
+ {
+  "word": "to",
+  "start": 43.32,
+  "end": 43.44
+ },
+ {
+  "word": "shareholders",
+  "start": 43.44,
+  "end": 44.21
+ },
+ {
+  "word": "and",
+  "start": 44.21,
+  "end": 44.38
+ },
+ {
+  "word": "reduce",
+  "start": 44.38,
+  "end": 44.81
+ },
+ {
+  "word": "the",
+  "start": 44.81,
+  "end": 44.9
+ },
+ {
+  "word": "number",
+  "start": 44.9,
+  "end": 45.25
+ },
+ {
+  "word": "of",
+  "start": 45.25,
+  "end": 45.35
+ },
+ {
+  "word": "outstanding",
+  "start": 45.35,
+  "end": 45.94
+ },
+ {
+  "word": "shares",
+  "start": 45.94,
+  "end": 46.5
+ },
+ {
+  "word": "But",
+  "start": 46.89,
+  "end": 47.07
+ },
+ {
+  "word": "here's",
+  "start": 47.07,
+  "end": 47.28
+ },
+ {
+  "word": "the",
+  "start": 47.28,
+  "end": 47.36
+ },
+ {
+  "word": "catch",
+  "start": 47.36,
+  "end": 47.87
+ },
+ {
+  "word": "A",
+  "start": 48.22,
+  "end": 48.29
+ },
+ {
+  "word": "buyback",
+  "start": 48.29,
+  "end": 48.95
+ },
+ {
+  "word": "isn't",
+  "start": 48.95,
+  "end": 49.24
+ },
+ {
+  "word": "free",
+  "start": 49.24,
+  "end": 49.48
+ },
+ {
+  "word": "money",
+  "start": 49.48,
+  "end": 49.91
+ },
+ {
+  "word": "The",
+  "start": 50.24,
+  "end": 50.31
+ },
+ {
+  "word": "company",
+  "start": 50.31,
+  "end": 50.75
+ },
+ {
+  "word": "had",
+  "start": 50.75,
+  "end": 50.96
+ },
+ {
+  "word": "to",
+  "start": 50.96,
+  "end": 51.05
+ },
+ {
+  "word": "spend",
+  "start": 51.05,
+  "end": 51.48
+ },
+ {
+  "word": "cash",
+  "start": 51.48,
+  "end": 51.92
+ },
+ {
+  "word": "to",
+  "start": 51.92,
+  "end": 52.03
+ },
+ {
+  "word": "purchase",
+  "start": 52.03,
+  "end": 52.51
+ },
+ {
+  "word": "those",
+  "start": 52.51,
+  "end": 52.69
+ },
+ {
+  "word": "shares",
+  "start": 52.69,
+  "end": 53.26
+ },
+ {
+  "word": "And",
+  "start": 53.58,
+  "end": 53.72
+ },
+ {
+  "word": "if",
+  "start": 53.72,
+  "end": 53.8
+ },
+ {
+  "word": "it",
+  "start": 53.8,
+  "end": 53.9
+ },
+ {
+  "word": "pays",
+  "start": 53.9,
+  "end": 54.21
+ },
+ {
+  "word": "too",
+  "start": 54.21,
+  "end": 54.38
+ },
+ {
+  "word": "much",
+  "start": 54.38,
+  "end": 54.82
+ },
+ {
+  "word": "it",
+  "start": 55.1,
+  "end": 55.17
+ },
+ {
+  "word": "can",
+  "start": 55.17,
+  "end": 55.29
+ },
+ {
+  "word": "actually",
+  "start": 55.29,
+  "end": 55.78
+ },
+ {
+  "word": "destroy",
+  "start": 55.78,
+  "end": 56.4
+ },
+ {
+  "word": "shareholder",
+  "start": 56.4,
+  "end": 56.98
+ },
+ {
+  "word": "value",
+  "start": 56.98,
+  "end": 57.52
+ },
+ {
+  "word": "So",
+  "start": 57.94,
+  "end": 58.41
+ },
+ {
+  "word": "why",
+  "start": 58.41,
+  "end": 58.7
+ },
+ {
+  "word": "not",
+  "start": 58.7,
+  "end": 58.88
+ },
+ {
+  "word": "simply",
+  "start": 58.88,
+  "end": 59.22
+ },
+ {
+  "word": "pay",
+  "start": 59.22,
+  "end": 59.43
+ },
+ {
+  "word": "dividends",
+  "start": 59.43,
+  "end": 60.09
+ },
+ {
+  "word": "Buybacks",
+  "start": 60.49,
+  "end": 61.02
+ },
+ {
+  "word": "give",
+  "start": 61.02,
+  "end": 61.2
+ },
+ {
+  "word": "companies",
+  "start": 61.2,
+  "end": 61.7
+ },
+ {
+  "word": "another",
+  "start": 61.7,
+  "end": 62.32
+ },
+ {
+  "word": "often",
+  "start": 62.42,
+  "end": 62.73
+ },
+ {
+  "word": "more",
+  "start": 62.73,
+  "end": 63.0
+ },
+ {
+  "word": "flexible",
+  "start": 63.0,
+  "end": 63.59
+ },
+ {
+  "word": "way",
+  "start": 63.59,
+  "end": 63.8
+ },
+ {
+  "word": "to",
+  "start": 63.8,
+  "end": 63.94
+ },
+ {
+  "word": "return",
+  "start": 63.94,
+  "end": 64.31
+ },
+ {
+  "word": "capital",
+  "start": 64.31,
+  "end": 64.87
+ },
+ {
+  "word": "A",
+  "start": 65.27,
+  "end": 65.32
+ },
+ {
+  "word": "stock",
+  "start": 65.32,
+  "end": 65.7
+ },
+ {
+  "word": "buyback",
+  "start": 65.7,
+  "end": 66.16
+ },
+ {
+  "word": "can",
+  "start": 66.16,
+  "end": 66.32
+ },
+ {
+  "word": "make",
+  "start": 66.32,
+  "end": 66.56
+ },
+ {
+  "word": "your",
+  "start": 66.56,
+  "end": 66.67
+ },
+ {
+  "word": "slice",
+  "start": 66.67,
+  "end": 67.01
+ },
+ {
+  "word": "of",
+  "start": 67.01,
+  "end": 67.09
+ },
+ {
+  "word": "the",
+  "start": 67.09,
+  "end": 67.16
+ },
+ {
+  "word": "company",
+  "start": 67.16,
+  "end": 67.58
+ },
+ {
+  "word": "bigger",
+  "start": 67.58,
+  "end": 68.1
+ },
+ {
+  "word": "But",
+  "start": 68.43,
+  "end": 68.59
+ },
+ {
+  "word": "that",
+  "start": 68.59,
+  "end": 68.78
+ },
+ {
+  "word": "doesn't",
+  "start": 68.78,
+  "end": 69.06
+ },
+ {
+  "word": "automatically",
+  "start": 69.06,
+  "end": 69.8
+ },
+ {
+  "word": "make",
+  "start": 69.8,
+  "end": 70.02
+ },
+ {
+  "word": "the",
+  "start": 70.02,
+  "end": 70.14
+ },
+ {
+  "word": "entire",
+  "start": 70.14,
+  "end": 70.68
+ },
+ {
+  "word": "pizza",
+  "start": 70.68,
+  "end": 71.08
+ },
+ {
+  "word": "more",
+  "start": 71.08,
+  "end": 71.3
+ },
+ {
+  "word": "valuable",
+  "start": 71.3,
+  "end": 71.89
+ }
+]
