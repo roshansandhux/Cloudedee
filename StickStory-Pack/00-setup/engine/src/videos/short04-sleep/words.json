@@ -1,0 +1,842 @@
+[
+ {
+  "word": "You've",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "fallen",
+  "start": 0.19,
+  "end": 0.55
+ },
+ {
+  "word": "asleep",
+  "start": 0.55,
+  "end": 0.95
+ },
+ {
+  "word": "thousands",
+  "start": 0.95,
+  "end": 1.67
+ },
+ {
+  "word": "of",
+  "start": 1.67,
+  "end": 1.75
+ },
+ {
+  "word": "times",
+  "start": 1.75,
+  "end": 2.13
+ },
+ {
+  "word": "in",
+  "start": 2.13,
+  "end": 2.22
+ },
+ {
+  "word": "your",
+  "start": 2.22,
+  "end": 2.33
+ },
+ {
+  "word": "life",
+  "start": 2.33,
+  "end": 2.76
+ },
+ {
+  "word": "But",
+  "start": 3.17,
+  "end": 3.38
+ },
+ {
+  "word": "try",
+  "start": 3.38,
+  "end": 3.77
+ },
+ {
+  "word": "remembering",
+  "start": 3.77,
+  "end": 4.34
+ },
+ {
+  "word": "the",
+  "start": 4.34,
+  "end": 4.47
+ },
+ {
+  "word": "exact",
+  "start": 4.47,
+  "end": 4.98
+ },
+ {
+  "word": "second",
+  "start": 4.98,
+  "end": 5.4
+ },
+ {
+  "word": "you",
+  "start": 5.4,
+  "end": 5.49
+ },
+ {
+  "word": "fell",
+  "start": 5.49,
+  "end": 5.69
+ },
+ {
+  "word": "asleep",
+  "start": 5.69,
+  "end": 6.06
+ },
+ {
+  "word": "last",
+  "start": 6.06,
+  "end": 6.35
+ },
+ {
+  "word": "night",
+  "start": 6.35,
+  "end": 6.61
+ },
+ {
+  "word": "You",
+  "start": 7.08,
+  "end": 7.19
+ },
+ {
+  "word": "can't",
+  "start": 7.19,
+  "end": 7.69
+ },
+ {
+  "word": "right",
+  "start": 7.69,
+  "end": 8.0
+ },
+ {
+  "word": "Here's",
+  "start": 8.57,
+  "end": 8.86
+ },
+ {
+  "word": "why",
+  "start": 8.86,
+  "end": 9.22
+ },
+ {
+  "word": "Imagine",
+  "start": 9.73,
+  "end": 10.16
+ },
+ {
+  "word": "your",
+  "start": 10.16,
+  "end": 10.34
+ },
+ {
+  "word": "brain",
+  "start": 10.34,
+  "end": 10.67
+ },
+ {
+  "word": "is",
+  "start": 10.67,
+  "end": 10.84
+ },
+ {
+  "word": "a",
+  "start": 10.84,
+  "end": 10.87
+ },
+ {
+  "word": "security",
+  "start": 10.87,
+  "end": 11.42
+ },
+ {
+  "word": "camera",
+  "start": 11.42,
+  "end": 11.91
+ },
+ {
+  "word": "recording",
+  "start": 12.02,
+  "end": 12.51
+ },
+ {
+  "word": "everything",
+  "start": 12.68,
+  "end": 13.2
+ },
+ {
+  "word": "you",
+  "start": 13.2,
+  "end": 13.31
+ },
+ {
+  "word": "experience",
+  "start": 13.31,
+  "end": 14.1
+ },
+ {
+  "word": "When",
+  "start": 14.56,
+  "end": 14.68
+ },
+ {
+  "word": "you're",
+  "start": 14.68,
+  "end": 14.86
+ },
+ {
+  "word": "awake",
+  "start": 14.86,
+  "end": 15.49
+ },
+ {
+  "word": "it's",
+  "start": 15.49,
+  "end": 15.65
+ },
+ {
+  "word": "constantly",
+  "start": 15.65,
+  "end": 16.35
+ },
+ {
+  "word": "recording",
+  "start": 16.35,
+  "end": 16.83
+ },
+ {
+  "word": "information",
+  "start": 16.83,
+  "end": 17.47
+ },
+ {
+  "word": "that",
+  "start": 17.47,
+  "end": 17.64
+ },
+ {
+  "word": "could",
+  "start": 17.64,
+  "end": 17.94
+ },
+ {
+  "word": "become",
+  "start": 17.94,
+  "end": 18.29
+ },
+ {
+  "word": "memories",
+  "start": 18.29,
+  "end": 18.92
+ },
+ {
+  "word": "But",
+  "start": 19.4,
+  "end": 19.52
+ },
+ {
+  "word": "as",
+  "start": 19.52,
+  "end": 19.68
+ },
+ {
+  "word": "you",
+  "start": 19.68,
+  "end": 19.76
+ },
+ {
+  "word": "fall",
+  "start": 19.76,
+  "end": 19.99
+ },
+ {
+  "word": "asleep",
+  "start": 19.99,
+  "end": 20.59
+ },
+ {
+  "word": "the",
+  "start": 20.86,
+  "end": 20.93
+ },
+ {
+  "word": "systems",
+  "start": 20.93,
+  "end": 21.41
+ },
+ {
+  "word": "responsible",
+  "start": 21.41,
+  "end": 22.04
+ },
+ {
+  "word": "for",
+  "start": 22.04,
+  "end": 22.23
+ },
+ {
+  "word": "attention",
+  "start": 22.23,
+  "end": 22.85
+ },
+ {
+  "word": "and",
+  "start": 22.85,
+  "end": 23.03
+ },
+ {
+  "word": "forming",
+  "start": 23.03,
+  "end": 23.43
+ },
+ {
+  "word": "new",
+  "start": 23.43,
+  "end": 23.63
+ },
+ {
+  "word": "memories",
+  "start": 23.63,
+  "end": 24.22
+ },
+ {
+  "word": "start",
+  "start": 24.22,
+  "end": 24.6
+ },
+ {
+  "word": "changing",
+  "start": 24.6,
+  "end": 25.2
+ },
+ {
+  "word": "But",
+  "start": 25.65,
+  "end": 25.92
+ },
+ {
+  "word": "here's",
+  "start": 25.92,
+  "end": 26.2
+ },
+ {
+  "word": "where",
+  "start": 26.2,
+  "end": 26.36
+ },
+ {
+  "word": "it",
+  "start": 26.36,
+  "end": 26.45
+ },
+ {
+  "word": "gets",
+  "start": 26.45,
+  "end": 26.69
+ },
+ {
+  "word": "weird",
+  "start": 26.69,
+  "end": 27.26
+ },
+ {
+  "word": "Your",
+  "start": 27.69,
+  "end": 27.83
+ },
+ {
+  "word": "brain",
+  "start": 27.83,
+  "end": 28.17
+ },
+ {
+  "word": "doesn't",
+  "start": 28.17,
+  "end": 28.45
+ },
+ {
+  "word": "completely",
+  "start": 28.45,
+  "end": 29.18
+ },
+ {
+  "word": "switch",
+  "start": 29.18,
+  "end": 29.52
+ },
+ {
+  "word": "off",
+  "start": 29.52,
+  "end": 29.91
+ },
+ {
+  "word": "You",
+  "start": 30.33,
+  "end": 30.42
+ },
+ {
+  "word": "can",
+  "start": 30.42,
+  "end": 30.57
+ },
+ {
+  "word": "still",
+  "start": 30.57,
+  "end": 30.81
+ },
+ {
+  "word": "hear",
+  "start": 30.81,
+  "end": 31.03
+ },
+ {
+  "word": "sounds",
+  "start": 31.03,
+  "end": 31.8
+ },
+ {
+  "word": "experience",
+  "start": 31.8,
+  "end": 32.45
+ },
+ {
+  "word": "strange",
+  "start": 32.45,
+  "end": 32.84
+ },
+ {
+  "word": "thoughts",
+  "start": 32.84,
+  "end": 33.31
+ },
+ {
+  "word": "and",
+  "start": 33.54,
+  "end": 33.79
+ },
+ {
+  "word": "sometimes",
+  "start": 33.79,
+  "end": 34.46
+ },
+ {
+  "word": "even",
+  "start": 34.56,
+  "end": 34.82
+ },
+ {
+  "word": "see",
+  "start": 34.82,
+  "end": 35.03
+ },
+ {
+  "word": "dreamlike",
+  "start": 35.03,
+  "end": 35.63
+ },
+ {
+  "word": "images",
+  "start": 35.63,
+  "end": 36.26
+ },
+ {
+  "word": "Yet",
+  "start": 36.67,
+  "end": 37.17
+ },
+ {
+  "word": "you",
+  "start": 37.17,
+  "end": 37.34
+ },
+ {
+  "word": "might",
+  "start": 37.34,
+  "end": 37.62
+ },
+ {
+  "word": "remember",
+  "start": 37.62,
+  "end": 38.1
+ },
+ {
+  "word": "none",
+  "start": 38.1,
+  "end": 38.49
+ },
+ {
+  "word": "of",
+  "start": 38.49,
+  "end": 38.61
+ },
+ {
+  "word": "it",
+  "start": 38.61,
+  "end": 38.81
+ },
+ {
+  "word": "And",
+  "start": 39.27,
+  "end": 39.42
+ },
+ {
+  "word": "it",
+  "start": 39.42,
+  "end": 39.52
+ },
+ {
+  "word": "gets",
+  "start": 39.52,
+  "end": 39.77
+ },
+ {
+  "word": "even",
+  "start": 39.77,
+  "end": 40.02
+ },
+ {
+  "word": "stranger",
+  "start": 40.02,
+  "end": 40.81
+ },
+ {
+  "word": "If",
+  "start": 41.22,
+  "end": 41.33
+ },
+ {
+  "word": "someone",
+  "start": 41.33,
+  "end": 41.65
+ },
+ {
+  "word": "wakes",
+  "start": 41.65,
+  "end": 42.03
+ },
+ {
+  "word": "you",
+  "start": 42.03,
+  "end": 42.15
+ },
+ {
+  "word": "during",
+  "start": 42.15,
+  "end": 42.42
+ },
+ {
+  "word": "the",
+  "start": 42.42,
+  "end": 42.5
+ },
+ {
+  "word": "earliest",
+  "start": 42.63,
+  "end": 43.09
+ },
+ {
+  "word": "stage",
+  "start": 43.09,
+  "end": 43.35
+ },
+ {
+  "word": "of",
+  "start": 43.35,
+  "end": 43.41
+ },
+ {
+  "word": "sleep",
+  "start": 43.41,
+  "end": 43.88
+ },
+ {
+  "word": "you",
+  "start": 44.19,
+  "end": 44.31
+ },
+ {
+  "word": "might",
+  "start": 44.31,
+  "end": 44.49
+ },
+ {
+  "word": "genuinely",
+  "start": 44.49,
+  "end": 45.23
+ },
+ {
+  "word": "believe",
+  "start": 45.23,
+  "end": 45.64
+ },
+ {
+  "word": "you",
+  "start": 45.64,
+  "end": 45.78
+ },
+ {
+  "word": "were",
+  "start": 45.78,
+  "end": 45.92
+ },
+ {
+  "word": "never",
+  "start": 45.92,
+  "end": 46.37
+ },
+ {
+  "word": "asleep",
+  "start": 46.37,
+  "end": 46.92
+ },
+ {
+  "word": "That's",
+  "start": 47.42,
+  "end": 47.65
+ },
+ {
+  "word": "because",
+  "start": 47.65,
+  "end": 47.99
+ },
+ {
+  "word": "falling",
+  "start": 47.99,
+  "end": 48.36
+ },
+ {
+  "word": "asleep",
+  "start": 48.36,
+  "end": 48.76
+ },
+ {
+  "word": "isn't",
+  "start": 48.76,
+  "end": 49.16
+ },
+ {
+  "word": "like",
+  "start": 49.16,
+  "end": 49.35
+ },
+ {
+  "word": "turning",
+  "start": 49.35,
+  "end": 49.7
+ },
+ {
+  "word": "off",
+  "start": 49.7,
+  "end": 49.87
+ },
+ {
+  "word": "a",
+  "start": 49.87,
+  "end": 49.9
+ },
+ {
+  "word": "light",
+  "start": 49.9,
+  "end": 50.32
+ },
+ {
+  "word": "It's",
+  "start": 50.7,
+  "end": 50.89
+ },
+ {
+  "word": "more",
+  "start": 50.89,
+  "end": 51.09
+ },
+ {
+  "word": "like",
+  "start": 51.09,
+  "end": 51.38
+ },
+ {
+  "word": "slowly",
+  "start": 51.38,
+  "end": 52.06
+ },
+ {
+  "word": "lowering",
+  "start": 52.06,
+  "end": 52.57
+ },
+ {
+  "word": "a",
+  "start": 52.57,
+  "end": 52.62
+ },
+ {
+  "word": "dimmer",
+  "start": 52.62,
+  "end": 52.99
+ },
+ {
+  "word": "switch",
+  "start": 52.99,
+  "end": 53.49
+ },
+ {
+  "word": "Your",
+  "start": 53.98,
+  "end": 54.15
+ },
+ {
+  "word": "awareness",
+  "start": 54.15,
+  "end": 54.69
+ },
+ {
+  "word": "gradually",
+  "start": 54.69,
+  "end": 55.39
+ },
+ {
+  "word": "fades",
+  "start": 55.39,
+  "end": 55.96
+ },
+ {
+  "word": "making",
+  "start": 56.23,
+  "end": 56.51
+ },
+ {
+  "word": "it",
+  "start": 56.51,
+  "end": 56.63
+ },
+ {
+  "word": "difficult",
+  "start": 56.63,
+  "end": 57.1
+ },
+ {
+  "word": "to",
+  "start": 57.1,
+  "end": 57.21
+ },
+ {
+  "word": "remember",
+  "start": 57.21,
+  "end": 57.58
+ },
+ {
+  "word": "the",
+  "start": 57.58,
+  "end": 57.73
+ },
+ {
+  "word": "exact",
+  "start": 57.73,
+  "end": 58.17
+ },
+ {
+  "word": "transition",
+  "start": 58.17,
+  "end": 58.82
+ },
+ {
+  "word": "So",
+  "start": 59.39,
+  "end": 59.75
+ },
+ {
+  "word": "tonight",
+  "start": 59.75,
+  "end": 60.35
+ },
+ {
+  "word": "try",
+  "start": 60.65,
+  "end": 60.89
+ },
+ {
+  "word": "catching",
+  "start": 60.89,
+  "end": 61.34
+ },
+ {
+  "word": "the",
+  "start": 61.34,
+  "end": 61.42
+ },
+ {
+  "word": "moment",
+  "start": 61.42,
+  "end": 61.77
+ },
+ {
+  "word": "you",
+  "start": 61.77,
+  "end": 61.86
+ },
+ {
+  "word": "fall",
+  "start": 61.86,
+  "end": 62.13
+ },
+ {
+  "word": "asleep",
+  "start": 62.13,
+  "end": 62.66
+ },
+ {
+  "word": "You'll",
+  "start": 63.03,
+  "end": 63.19
+ },
+ {
+  "word": "probably",
+  "start": 63.19,
+  "end": 63.7
+ },
+ {
+  "word": "be",
+  "start": 63.7,
+  "end": 63.87
+ },
+ {
+  "word": "asleep",
+  "start": 63.87,
+  "end": 64.26
+ },
+ {
+  "word": "before",
+  "start": 64.26,
+  "end": 64.56
+ },
+ {
+  "word": "you",
+  "start": 64.56,
+  "end": 64.71
+ },
+ {
+  "word": "realize",
+  "start": 64.71,
+  "end": 65.13
+ },
+ {
+  "word": "you've",
+  "start": 65.13,
+  "end": 65.26
+ },
+ {
+  "word": "missed",
+  "start": 65.26,
+  "end": 65.53
+ },
+ {
+  "word": "it",
+  "start": 65.53,
+  "end": 65.92
+ }
+]

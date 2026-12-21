@@ -41,7 +41,7 @@ const Captions: React.FC = () => {
 
 // ---------- drawn props ----------
 /** toddler – feet at (x,y); walk = phase in frames (0 = still) */
-const Baby: React.FC<{x: number; y: number; s?: number; walk?: number; mouth?: 'smile' | 'o' | 'open' | 'flat'; onesie?: string; eyes?: number; arm?: number; o?: number; flip?: boolean; touch?: number}> = ({x, y, s = 1, walk = 0, mouth = 'smile', onesie = '#8fc7e8', eyes = 1, arm = 0, o = 1, flip = false, touch = 0}) => {
+export const Baby: React.FC<{x: number; y: number; s?: number; walk?: number; mouth?: 'smile' | 'o' | 'open' | 'flat'; onesie?: string; eyes?: number; arm?: number; o?: number; flip?: boolean; touch?: number}> = ({x, y, s = 1, walk = 0, mouth = 'smile', onesie = '#8fc7e8', eyes = 1, arm = 0, o = 1, flip = false, touch = 0}) => {
   const f = useCurrentFrame(); const ph = walk ? f / 4 : 0; const sw = walk ? Math.sin(ph) : 0; const bob = walk ? Math.abs(Math.sin(ph)) * -10 : Math.sin(f / 18) * 2;
   const blink = ((f + 13) % 97) < 4 ? 0.15 : 1; const ey = eyes * blink;
   const sh = (c: string) => c;
@@ -78,7 +78,7 @@ const Motes: React.FC<{seed: string; c?: string; n?: number; up?: number}> = ({s
     return <circle key={i} cx={x + Math.sin(f / 35 + i) * 14} cy={y} r={2 + random(seed + 'r' + i) * 4} fill={`rgba(${c},${0.12 + 0.4 * random(seed + 'o' + i)})`} />; })}</VSvg>;
 };
 /** memory photo (polaroid) with an svg scene inside; burn = 0..1 dissolves it */
-const Polaroid: React.FC<{x: number; y: number; w?: number; rot?: number; label?: string; burn?: number; gray?: number; children: React.ReactNode; o?: number}> = ({x, y, w = 420, rot = 0, label, burn = 0, gray = 0, children, o = 1}) => {
+export const Polaroid: React.FC<{x: number; y: number; w?: number; rot?: number; label?: string; burn?: number; gray?: number; children: React.ReactNode; o?: number}> = ({x, y, w = 420, rot = 0, label, burn = 0, gray = 0, children, o = 1}) => {
   const h = w * 1.18; const inner = w - 40;
   return (
     <div style={{position: 'absolute', left: x - w / 2, top: y - h / 2, width: w, height: h, transform: `rotate(${rot}deg)`, opacity: o * (1 - burn), filter: `grayscale(${gray}) blur(${burn * 6}px)`}}>
@@ -96,7 +96,7 @@ const Particles: React.FC<{x: number; y: number; w: number; h: number; p: number
 // brain (side view, facing left) – centred on (0,0), ~700 px wide at s=1
 const BRAIN = 'M -340 30 C -372 -120 -262 -286 -70 -306 C 110 -324 296 -250 344 -94 C 368 -6 336 70 268 98 C 236 112 214 118 196 122 C 150 150 80 160 20 150 C -40 176 -120 182 -180 150 C -250 140 -322 104 -340 30 Z';
 const GYRI = ['M -280 -120 Q -220 -170 -160 -130 Q -110 -200 -40 -170', 'M -20 -250 Q 40 -200 20 -140 Q 70 -110 130 -150', 'M 160 -230 Q 200 -170 260 -150 Q 300 -100 290 -40', 'M -300 -20 Q -240 -60 -180 -20 Q -120 -60 -60 -30', 'M 40 -70 Q 100 -30 160 -70 Q 210 -40 250 10', 'M -240 70 Q -170 40 -100 80 Q -40 50 20 90', 'M -150 -240 Q -110 -280 -60 -250'];
-const Brain: React.FC<{x: number; y: number; s?: number; hip?: number; o?: number; reveal?: number}> = ({x, y, s = 1, hip = 0, o = 1, reveal = 1}) => {
+export const Brain: React.FC<{x: number; y: number; s?: number; hip?: number; o?: number; reveal?: number}> = ({x, y, s = 1, hip = 0, o = 1, reveal = 1}) => {
   const f = useCurrentFrame(); const pulse = 0.6 + 0.4 * Math.sin(f / 6);
   return (
     <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
@@ -115,7 +115,7 @@ const Brain: React.FC<{x: number; y: number; s?: number; hip?: number; o?: numbe
   );
 };
 /** neuron: soma + dendrites, grows with p */
-const Neuron: React.FC<{x: number; y: number; s?: number; p: number; c?: string; seed: string}> = ({x, y, s = 1, p, c = CY, seed}) => {
+export const Neuron: React.FC<{x: number; y: number; s?: number; p: number; c?: string; seed: string}> = ({x, y, s = 1, p, c = CY, seed}) => {
   if (p <= 0) return null; const n = 5;
   return (
     <g transform={`translate(${x},${y}) scale(${s})`}>
