@@ -277,7 +277,7 @@ const Ltt: React.FC<SP> = ({d, L}) => {
 };
 
 const Usmort: React.FC<SP> = ({d, L}) => {
-  const f = useCurrentFrame(); const line = ramp(f, P(L, 'i08', 0.4), P(L, 'i08', 0.95), easeOut); const lk = ramp(f, P(L, 'i08', 0.85), P(L, 'i08', 0.95), easeOutBack);
+  const f = useCurrentFrame(); const line = ramp(f, A(L, 'i08', 8), P(L, 'i08', 0.95), easeOut); const lk = ramp(f, P(L, 'i08', 0.85), P(L, 'i08', 0.95), easeOutBack);
   const what = ramp(f, A(L, 'i09'), P(L, 'i09', 0.6), (x) => x);
   return (
     <AbsoluteFill>
@@ -293,7 +293,10 @@ const Usmort: React.FC<SP> = ({d, L}) => {
         </g>
         <Lock x={1530} y={440} s={1.2 * lk} />
       </Svg>
+      <Statement text="Two countries. Two very different mortgages." at={A(L, 'i07', 3)} out={A(L, 'i08')} y={470} size={52} hi={['different']} />
       <Big at={P(L, 'i08', 0.6)} y={720} text="$1,620 / month" size={90} color={US} sub="locked for all 30 years" />
+      <Stamp x={960} y={975} at={A(L, 'i09', 10)} out={P(L, 'i09', 0.5)} text="RATES FALL → REFINANCE" color="#45d98a" size={40} rot={-3} />
+      <Stamp x={960} y={975} at={P(L, 'i09', 0.55)} text="RATES RISE → NO CHANGE" color="#9cc4ff" size={40} rot={3} />
       <SrcTop text="Freddie Mac PMMS, Dec 2026 (30-yr fixed average)" />
     </AbsoluteFill>
   );

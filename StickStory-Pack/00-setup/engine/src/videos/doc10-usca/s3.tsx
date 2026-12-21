@@ -116,6 +116,8 @@ const Usbill: React.FC<SP> = ({d, L}) => {
           <text y={16} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={26} fill="#0f3320">2022</text>
         </g>
       </Svg>
+      <Statement text="Many plans set the limit lower." at={P(L, 'l05', 0.4)} out={A(L, 'l06')} y={700} size={46} hi={['lower.']} />
+      <Stamp x={1300} y={860} at={P(L, 'l05', 0.72)} out={A(L, 'l06')} text="PAINFUL · NOT A DISASTER" color={T.gold} size={48} rot={-4} />
       <div style={{position: 'absolute', left: 680, top: 740, fontFamily: F.head, fontWeight: 900, fontSize: 44, color: T.text, opacity: shield}}>No Surprises Act: most surprise <br />out-of-network ER bills banned</div>
       <Src text="HHS/CMS 2026 maximum out-of-pocket ($10,600 self-only) · No Surprises Act (2022)" />
     </AbsoluteFill>
@@ -289,7 +291,7 @@ const Compare: React.FC<SP> = ({d, L}) => {
 };
 
 const Snowball: React.FC<SP> = ({d, L}) => {
-  const f = useCurrentFrame(); const p = ramp(f, A(L, 'm08'), P(L, 'm08', 0.9), (x) => x);
+  const f = useCurrentFrame(); const p = ramp(f, P(L, 'm07', 0.35), P(L, 'm08', 0.9), (x) => x);
   const X0 = 440, X1 = 1480, Y0 = 700, H = 440;
   const val = (t: number, growth: boolean) => { let v = 0; for (let y = 0; y < Math.round(43 * t); y++) v = v * (growth ? 1.04 : 1) + 1; return v; };
   const max = val(1, true);

@@ -470,6 +470,8 @@ const Gap: React.FC<SP> = ({d, L}) => {
       {p > 0 && <>
         <Svg><PairBars x={360} y={380} w={820} a={102000} b={67000} max={110000} p={p} la="Alex · $102,000" lb="Chris · $67,000" h={90} title="SAME JOB · SAME DEGREE · U.S. $" /></Svg>
         <Big at={P(L, 'f06', 0.2)} y={720} text="+52%" size={150} color={US} sub="higher wages for skilled professionals in the U.S." />
+        <Stamp x={480} y={250} at={P(L, 'f06', 0.45)} text="SAME JOB" color="#9cc4ff" size={52} rot={-5} />
+        <Stamp x={1440} y={250} at={P(L, 'f06', 0.6)} text="SAME DEGREE" color="#ffb3ae" size={52} rot={5} />
       </>}
     </AbsoluteFill>
   );
@@ -610,6 +612,8 @@ const Hidden: React.FC<SP> = ({d, L}) => {
       <DuoBg seed="hi" split={0.6} />
       <Svg><StackBar x={260} y={900} w={300} h={620} segs={segs} total={102000 * 0.36} size={28} /></Svg>
       <Statement text="Chris's taxes include his health insurance. Alex's don't." at={A(L, 'g07', 2)} out={A(L, 'g09')} y={180} x={1360} w={900} size={48} hi={['include', "don't."]} />
+      <Stamp x={1360} y={420} at={P(L, 'g07', 0.55)} out={A(L, 'g08', 30)} text="OHIP · INCLUDED" color="#45d98a" size={50} rot={-4} />
+      <Statement text="Family coverage, straight out of the paycheck" at={A(L, 'g08', 10)} out={A(L, 'g09')} y={560} x={1360} w={900} size={42} hi={['paycheck']} />
       <Big at={A(L, 'g09', 4)} y={380} x={1360} text="33%+" size={170} color={T.gold} sub="Alex's real share" />
       <Src text="KFF Employer Health Benefits Survey 2025 (family premium worker share $6,850; avg deductible)" />
     </AbsoluteFill>

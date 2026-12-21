@@ -258,6 +258,8 @@ const Usestate: React.FC<SP> = ({d, L}) => {
       </Svg>
       {t2 > 0 && t3 <= 0 && <>
         <Big at={A(L, 'p04', 4)} y={140} text="ESTATE TAX: $0" size={100} color="#45d98a" sub="federal only above $15 million per person · Michigan: none" />
+        <Statement text="Alex's estate: far below $15,000,000" at={P(L, 'p04', 0.35)} y={420} size={44} hi={['below']} />
+        <Stamp x={960} y={880} at={P(L, 'p04', 0.68)} text="NOTHING TAKEN AT DEATH" color="#45d98a" size={56} rot={-4} />
       </>}
       {t2 <= 0 && <Statement text="Alex's estate" at={A(L, 'p03', 2)} y={140} size={60} hi={['estate']} hiColor="#9cc4ff" />}
       {t3 > 0 && <Statement text="What his children inherit" at={A(L, 'p05', 2)} y={140} size={60} />}
@@ -325,14 +327,14 @@ const Final: React.FC<SP> = ({d, L}) => {
 };
 
 // ---------------------------------------------------------------- CH16 scoreboard
-type Row = {k: string; id: string; a: number; b: number; note?: string};
+type Row = {k: string; id: string; a: number; b: number; note?: string; tip?: string};
 const ROWS: Row[] = [
-  {k: 'Lifetime earnings', id: 'q02', a: 4500000, b: 3000000},
-  {k: 'Income & payroll taxes', id: 'q03', a: 1150000, b: 780000},
-  {k: 'Health premiums + deductibles', id: 'q04', a: 300000, b: 0, note: 'in taxes'},
-  {k: 'House · whole purchase', id: 'q05', a: 643000, b: 875000},
-  {k: 'Net worth at 65', id: 'q06', a: 1720000, b: 1490000},
-  {k: 'Children inherit · after tax', id: 'q07', a: 1470000, b: 1150000},
+  {k: 'Lifetime earnings', id: 'q02', a: 4500000, b: 3000000, tip: 'Alex earned about 50% more'},
+  {k: 'Income & payroll taxes', id: 'q03', a: 1150000, b: 780000, tip: 'Same share: ≈ 25% of their pay'},
+  {k: 'Health premiums + deductibles', id: 'q04', a: 300000, b: 0, note: 'in taxes', tip: 'Chris: no separate premium bills'},
+  {k: 'House · whole purchase', id: 'q05', a: 643000, b: 875000, tip: 'Chris paid ≈ $232,000 more'},
+  {k: 'Net worth at 65', id: 'q06', a: 1720000, b: 1490000, tip: 'Alex ahead by ≈ $230,000'},
+  {k: 'Children inherit · after tax', id: 'q07', a: 1470000, b: 1150000, tip: '≈ $300,000 more for Alex\'s kids'},
 ];
 const Board: React.FC<{L: SP['L']; upto: number; bars?: boolean}> = ({L, upto, bars = true}) => {
   const f = useCurrentFrame();
@@ -350,6 +352,8 @@ const Board: React.FC<{L: SP['L']; upto: number; bars?: boolean}> = ({L, upto, b
             <div style={{width: 260, textAlign: 'right', fontWeight: 900, fontSize: 40, color: winA ? '#cfe2ff' : '#8a95a6'}}>{fmtMoney(r.a)}</div>
             <div style={{width: 260, textAlign: 'right', fontWeight: 900, fontSize: 40, color: !winA ? '#ffd6d3' : '#8a95a6'}}>{r.note ?? fmtMoney(r.b)}</div></div>; })}
       </div>
+      {bars && cur && cur.b === 0 && <Stamp x={1300} y={880} at={P(L, cur.id, 0.35)} text="PAID THROUGH TAXES" color="#ffb3ae" size={52} rot={-4} />}
+      {bars && cur?.tip && <Statement text={cur.tip} at={P(L, cur.id, 0.72)} y={740} size={42} />}
       {bars && cur && cur.b > 0 && <Svg><PairBars x={420} y={840} w={900} a={cur.a} b={cur.b} max={Math.max(cur.a, cur.b) * 1.1} p={p} la={fmtMoney(cur.a)} lb={fmtMoney(cur.b)} h={60} /></Svg>}
     </>
   );
