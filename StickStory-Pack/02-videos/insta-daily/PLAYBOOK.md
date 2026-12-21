@@ -1,3 +1,5 @@
+> **STOPPED by the owner on 2026-12-21: do not build or publish any Instagram content until the owner asks again.**
+
 # Finnomics Instagram – daily playbook (owner-approved 2026-12-01)
 
 **Owner order (2026-12-01):** every day make **2 Reels + 2 image posts** and **auto-publish them at 7:00 AM Toronto time**
