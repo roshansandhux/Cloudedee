@@ -15,7 +15,6 @@ const Bassinet: React.FC<{x: number; y: number; c: string; lit: number; flag: 'u
   <g transform={`translate(${x},${y})`}>
     <ellipse cx={0} cy={210} rx={300} ry={30} fill="rgba(0,0,0,0.35)" />
     <path d="M -230 0 L 230 0 L 200 150 L -200 150 Z" fill="#e8eef5" stroke={INK} strokeWidth={6} opacity={0.4 + 0.6 * lit} />
-    <rect x={-200} y={150} width={14} height={60} fill="#b8c2cc" /><rect x={186} y={150} width={14} height={60} fill="#b8c2cc" />
     <g opacity={lit}><Baby x={0} y={-10} s={1.25} c={c} /></g>
     <g opacity={lit}><Flag x={0} y={110} w={110} kind={flag} wave={0.5} /></g>
   </g>
@@ -162,14 +161,14 @@ const Rules: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <DuoBg seed="ru" k={0.5} />
       <Svg>
-        <Person x={420} y={760} s={0.42} look={ALEX} o={0.9} />
-        <Person x={640} y={760} s={0.42} look={CHRIS} o={0.9} flip />
         {docs.map((t, i) => { const at = P(L, 'a03', 0.25 + i * 0.07); const o = ramp(f, at, at + 12, easeOut);
           return <g key={i} transform={`translate(${1220 + i * 34},${300 + i * 70}) rotate(${(i % 2 ? 1 : -1) * 3})`} opacity={o}>
             <rect x={0} y={0} width={420} height={110} rx={10} fill="#f4f1ea" stroke={INK} strokeWidth={4} />
             <text x={24} y={50} fontFamily={F.head} fontWeight={900} fontSize={28} fill="#1b1a22">{t}</text>
             <rect x={24} y={70} width={260} height={14} rx={4} fill="#c9c2b4" /></g>; })}
       </Svg>
+        <Person x={420} y={760} s={0.42} look={ALEX} o={0.9} />
+        <Person x={640} y={760} s={0.42} look={CHRIS} o={0.9} flip />
       <Stamp x={530} y={340} at={A(L, 'a03', 6)} text="FICTIONAL" color={T.gold} rot={-8} size={64} />
       <Stamp x={1450} y={830} at={P(L, 'a03', 0.45)} text="REAL" color="#45d98a" rot={6} size={80} />
       <Statement text="Today's prices. Today's laws. Today's money." at={P(L, 'a03', 0.6)} y={110} size={48} hi={["Today's"]} />
@@ -218,8 +217,6 @@ const Ward: React.FC<SP> = ({d, L}) => {
           <rect x={300} y={600} width={620} height={110} rx={20} fill="#e8eef5" stroke={INK} strokeWidth={6} />
           <rect x={300} y={560} width={160} height={70} rx={20} fill="#fff" stroke={INK} strokeWidth={5} />
           <rect x={320} y={710} width={16} height={110} fill="#9aa4ae" /><rect x={880} y={710} width={16} height={110} fill="#9aa4ae" />
-          <Person x={1020} y={830} s={0.46} look={{...ALEX, top: '#46628c', hairColor: '#3a2a1e', mustache: true}} flip />
-          <Person x={560} y={820} s={0.4} look={WIFE_A} />
           <Baby x={600} y={560} s={0.6} c={US} />
           <g transform="translate(1340,300)" opacity={ramp(f, P(L, 'b01', 0.4), P(L, 'b01', 0.55))}>
             <rect x={0} y={0} width={420} height={250} rx={20} fill="#eef3fa" stroke={INK} strokeWidth={5} />
@@ -230,6 +227,8 @@ const Ward: React.FC<SP> = ({d, L}) => {
             <rect x={24} y={190} width={200} height={20} rx={5} fill="#c9d3e0" />
           </g>
         </Svg>
+          <Person x={1020} y={830} s={0.46} look={{...ALEX, top: '#46628c', hairColor: '#3a2a1e', mustache: true}} flip />
+          <Person x={190} y={830} s={0.4} look={WIFE_A} />
       </Push>
       <Lower at={A(L, 'b01', 6)} kicker="Michigan · day one" text="Insurance through Dad's job" color={US} />
     </AbsoluteFill>
@@ -292,10 +291,10 @@ const Ohip: React.FC<SP> = ({d, L}) => {
         <Svg>
           <rect x={300} y={600} width={620} height={110} rx={20} fill="#f2ebe8" stroke={INK} strokeWidth={6} />
           <rect x={300} y={560} width={160} height={70} rx={20} fill="#fff" stroke={INK} strokeWidth={5} />
-          <Person x={1020} y={830} s={0.46} look={{...CHRIS, top: '#8c4a4e', hairColor: '#8a6a3a', beard: true}} flip />
-          <Person x={560} y={820} s={0.4} look={WIFE_C} />
           <Baby x={600} y={560} s={0.6} c={CA} />
         </Svg>
+          <Person x={1020} y={830} s={0.46} look={{...CHRIS, top: '#8c4a4e', hairColor: '#8a6a3a', beard: true}} flip />
+          <Person x={190} y={830} s={0.4} look={WIFE_C} />
       </Push>
       <Svg>
         <g transform="translate(1340,260)" opacity={ramp(f, A(L, 'b06', 4), A(L, 'b06', 18))}>
@@ -410,7 +409,7 @@ const Stacks: React.FC<SP> = ({d, L}) => {
   return (
     <Duel d={d} seed="st"
       l={{art: <CoinStack x={480} y={560} n={18 * g} c="#e8c24a" />, amt: 37400, at: P(L, 'c05', 0.6), label: 'Child Tax Credit, to 17', y: 600}}
-      r={{art: <CoinStack x={480} y={560} n={(18 * 59689 / 37400 * (1 - conv) + 18 * 41451 / 37400 * conv) * g} c="#e8c24a" />, amt: conv > 0 ? 41451 : 59689, from: conv > 0 ? 59689 : 0, at: conv > 0 ? A(L, 'c06') : P(L, 'c05', 0.3), label: conv > 0 ? 'in U.S. dollars' : 'Canada Child Benefit, to 17', y: 600}}>
+      r={{art: <CoinStack x={480} y={560} n={(18 * 59689 / 37400 * (1 - conv) + 18 * 41451 / 37400 * conv) * g} c="#e8c24a" />, amt: conv > 0 ? 41451 : 59689, from: conv > 0 ? 59689 : 0, at: conv > 0 ? A(L, 'c06') : P(L, 'c05', 0.3), label: conv > 0 ? 'in U.S. dollars' : 'Canada Child Benefit, to 17', y: 600, cur: conv > 0 ? 'US' : 'CA'}}>
       {conv > 0 && <Statement text="A small win for Chris." at={P(L, 'c06', 0.4)} y={180} size={56} hiColor="#ffb3ae" hi={['Chris.']} />}
     </Duel>
   );
@@ -506,9 +505,9 @@ const Mesp: React.FC<SP> = ({d, L}) => {
   const f = useCurrentFrame(); const g = ramp(f, A(L, 'c15'), B(L, 'c15'), (x) => x);
   return (
     <Duel d={d} seed="me"
-      l={{art: <><Jar x={480} y={620} fill={0.15 + 0.55 * g} label="529 PLAN" c="#3c78c8" /><text x={480} y={230} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill="#9cc4ff" opacity={ramp(f, P(L, 'c14', 0.4), P(L, 'c14', 0.5))}>state tax deduction · tax-free growth</text></>,
+      l={{art: <><Jar x={480} y={620} fill={0.15 + 0.55 * g} label="529 PLAN" c="#3c78c8" /><text x={480} y={300} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill="#9cc4ff" opacity={ramp(f, P(L, 'c14', 0.4), P(L, 'c14', 0.5))}>state tax deduction · tax-free growth</text></>,
         text: 'no matching grant', textAt: P(L, 'c14', 0.2), y: 540, textColor: '#9cc4ff'}}
-      r={{art: <><Jar x={480} y={620} fill={0.2 + 0.65 * g} label="RESP" c="#c8323a" /><text x={480} y={230} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill="#45d98a" opacity={g > 0 ? 1 : 0}>+ free government grant</text></>,
+      r={{art: <><Jar x={480} y={620} fill={0.2 + 0.65 * g} label="RESP" c="#c8323a" /><text x={480} y={300} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={30} fill="#45d98a" opacity={g > 0 ? 1 : 0}>+ free government grant</text></>,
         text: 'Another small point for Chris', textAt: P(L, 'c15', 0.7), y: 540, textColor: '#ffb3ae'}}>
       <Statement text="Both save $50 a month." at={A(L, 'c15', 2)} y={170} size={50} />
     </Duel>
@@ -529,9 +528,9 @@ const School: React.FC<SP> = ({d, L}) => {
               <path d="M -60 -300 L 0 -380 L 60 -300 Z" fill={c} stroke={INK} strokeWidth={5} /><rect x={-4} y={-450} width={6} height={80} fill="#9aa4ae" />
               {[-220, -120, 120, 220].map((wx, i) => <rect key={i} x={wx - 35} y={-240} width={70} height={80} fill="rgba(255,214,130,0.7)" stroke={INK} strokeWidth={4} />)}
               <rect x={-50} y={-130} width={100} height={130} fill="#5a3a2a" stroke={INK} strokeWidth={5} />
-              <Person x={-200} y={0} s={0.22} look={s ? CHRIS : ALEX} pose="wave" />
             </g>; })}
         </Svg>
+        {[0, 1].map((s) => <Person key={s} x={(s ? 1440 : 480) - 200} y={800} s={0.22} look={s ? CHRIS : ALEX} pose="wave" seed={s} />)}
       </Push>
       <Stamp x={960} y={300} at={P(L, 'c12', 0.2)} text="PUBLIC SCHOOL: FREE" color="#45d98a" size={56} rot={-4} />
       <Statement text="Already incredibly expensive." at={P(L, 'c12', 0.72)} y={130} size={56} hi={['expensive.']} />

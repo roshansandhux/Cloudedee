@@ -132,13 +132,13 @@ export const Push: React.FC<{d: number; z?: [number, number]; ox?: number; oy?: 
   return <AbsoluteFill style={{transform: `scale(${k})`, transformOrigin: `${ox}px ${oy}px`}}>{children}</AbsoluteFill>;
 };
 
-export type Side = {art?: React.ReactNode; amt?: number; at?: number; label?: string; sub?: string; size?: number; y?: number; from?: number; text?: string; textAt?: number; textColor?: string};
+export type Side = {art?: React.ReactNode; amt?: number; at?: number; label?: string; sub?: string; size?: number; y?: number; from?: number; text?: string; textAt?: number; textColor?: string; cur?: 'US' | 'CA'};
 const SideView: React.FC<{s: Side; cur: 'US' | 'CA'}> = ({s, cur}) => {
   const f = useCurrentFrame();
   return (
     <>
       <Half tint={cur === 'US' ? 'us' : 'ca'}>{s.art}</Half>
-      {s.amt !== undefined && <Amount x={480} y={s.y ?? 600} at={s.at ?? 0} to={s.amt} from={s.from} cur={cur} label={s.label} sub={s.sub} size={s.size ?? 96} />}
+      {s.amt !== undefined && <Amount x={480} y={s.y ?? 600} at={s.at ?? 0} to={s.amt} from={s.from} cur={s.cur ?? cur} label={s.label} sub={s.sub} size={s.size ?? 96} />}
       {s.text && f >= (s.textAt ?? 0) && <div style={{position: 'absolute', left: 60, width: 840, top: (s.y ?? 600) + 150, textAlign: 'center', opacity: ramp(f, s.textAt ?? 0, (s.textAt ?? 0) + 14), fontFamily: F.head, fontWeight: 800, fontSize: 34, color: s.textColor ?? T.text, textShadow: '0 2px 12px rgba(0,0,0,0.9)'}}>{s.text}</div>}
     </>
   );

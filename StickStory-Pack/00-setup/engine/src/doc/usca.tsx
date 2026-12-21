@@ -176,9 +176,9 @@ export const RiverMap: React.FC<{p?: number; pins?: number; label?: number; nigh
       <path d={river} fill="url(#rmW)" opacity={clamp01(p * 1.5)} />
       <path d={river} fill="none" stroke="#7fc4ef" strokeWidth={3} opacity={0.6 * p} strokeDasharray="14 10" strokeDashoffset={-f * 0.8} />
       {label > 0 && <g opacity={label}>
-        <text x={560} y={180} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={56} letterSpacing={14} fill="#cfe2ff" opacity={0.85}>MICHIGAN</text>
+        <text x={660} y={180} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={56} letterSpacing={14} fill="#cfe2ff" opacity={0.85}>MICHIGAN</text>
         <text x={560} y={220} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={22} letterSpacing={6} fill="#9cc4ff">UNITED STATES</text>
-        <text x={1480} y={180} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={56} letterSpacing={14} fill="#ffd6d3" opacity={0.85}>ONTARIO</text>
+        <text x={1400} y={180} textAnchor="middle" fontFamily={F.head} fontWeight={900} fontSize={56} letterSpacing={14} fill="#ffd6d3" opacity={0.85}>ONTARIO</text>
         <text x={1480} y={220} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={22} letterSpacing={6} fill="#ffb3ae">CANADA</text>
         <text transform="translate(1000,640) rotate(66)" textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={20} letterSpacing={8} fill="#bfe3ff">DETROIT RIVER</text>
       </g>}
@@ -236,16 +236,16 @@ export const Amount: React.FC<{x: number; y: number; at: number; to: number; cur
 };
 
 /** paired horizontal bars US vs CA (svg) */
-export const PairBars: React.FC<{x: number; y: number; w: number; a: number; b: number; max: number; p: number; la: string; lb: string; h?: number; title?: string}> = ({x, y, w, a, b, max, p, la, lb, h = 64, title}) => (
+export const PairBars: React.FC<{x: number; y: number; w: number; a: number; b: number; max: number; p: number; la: string; lb: string; h?: number; title?: string; na?: string; nb?: string; ca?: string; cb?: string}> = ({x, y, w, a, b, max, p, la, lb, h = 64, title, na = 'ALEX', nb = 'CHRIS', ca = US, cb = CA}) => (
   <g transform={`translate(${x},${y})`}>
     {title && <text x={0} y={-24} fontFamily={F.head} fontWeight={800} fontSize={24} letterSpacing={5} fill={T.muted}>{title}</text>}
     <rect x={0} y={0} width={w} height={h} rx={h / 2} fill="rgba(255,255,255,0.06)" />
-    <rect x={0} y={0} width={Math.max(h, (w * a * p) / max)} height={h} rx={h / 2} fill={US} />
-    <text x={22} y={h * 0.66} fontFamily={F.head} fontWeight={900} fontSize={h * 0.46} fill="#fff">ALEX</text>
+    <rect x={0} y={0} width={Math.max(h, (w * a * p) / max)} height={h} rx={h / 2} fill={ca} />
+    <text x={22} y={h * 0.66} fontFamily={F.head} fontWeight={900} fontSize={h * 0.46} fill="#fff">{na}</text>
     <text x={w + 20} y={h * 0.68} fontFamily={F.head} fontWeight={900} fontSize={h * 0.56} fill="#cfe2ff" opacity={clamp01(p * 2 - 0.6)}>{la}</text>
     <rect x={0} y={h + 22} width={w} height={h} rx={h / 2} fill="rgba(255,255,255,0.06)" />
-    <rect x={0} y={h + 22} width={Math.max(h, (w * b * p) / max)} height={h} rx={h / 2} fill={CA} />
-    <text x={22} y={h + 22 + h * 0.66} fontFamily={F.head} fontWeight={900} fontSize={h * 0.46} fill="#fff">CHRIS</text>
+    <rect x={0} y={h + 22} width={Math.max(h, (w * b * p) / max)} height={h} rx={h / 2} fill={cb} />
+    <text x={22} y={h + 22 + h * 0.66} fontFamily={F.head} fontWeight={900} fontSize={h * 0.46} fill="#fff">{nb}</text>
     <text x={w + 20} y={h + 22 + h * 0.68} fontFamily={F.head} fontWeight={900} fontSize={h * 0.56} fill="#ffd6d3" opacity={clamp01(p * 2 - 0.6)}>{lb}</text>
   </g>
 );
