@@ -511,6 +511,10 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - **short02 "What Happens If You Accidentally Receive $1 Million?"** (1:00): first frame "FREE $1,000,000?", bank-app phone balance jump → confused guy → villa + yellow sports car party that freezes grey ("WELL… NOT EXACTLY.") → lock → ATM → REVERSED, balance → −$198,760 → $200,000 tag → REPAY/LAWSUIT/CRIMINAL CHARGES papers + gavel → month calendar → checklist + bank → $1,000,000 morphs to −$200,000. Tag "Fictional example · U.S. law…".
 - Code: StickStory-Pack/00-setup/engine/src/videos/short01-debt + short02-million (short02 imports Bg/Dust/Push/Stamp/Money from short01). Scores tools/make_short01_audio.py / make_short02_audio.py (tonal, beds high-cut). Audio/script/youtube.md in documentaries/short01-debt-when-you-die, short02-accidental-million.
 
+### short03 – "Why Can't You Remember Being a Baby?" (1:02, vertical Short, Hope narrator ×1.07 speed, music −19 dB)
+- Owner's script verbatim; science hedged (neurogenesis/language/self-awareness = proposed explanations). 13 cuts: walking adult morphs to toddler → freeze → "MEMORY NOT FOUND" dissolve, nursery, polaroid "firsts" going grey, 0–20 timeline with 0–3 blacked out (INFANTILE AMNESIA), mom + mobile (faces/voices), skull → brain with glowing hippocampus, neuron forest + fading old path, puzzle pieces, mirror test + word bubbles, memory roots under the adult, baby→child→teen→adult with baby reflection.
+- Code StickStory-Pack/00-setup/engine/src/videos/short03-baby (custom `Baby` toddler, `Brain`, `Neuron`, `Polaroid`), score tools/make_short03_audio.py (E-minor piano, synapse blips, pulses), audio/script/youtube.md in documentaries/short03-baby-memories.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
