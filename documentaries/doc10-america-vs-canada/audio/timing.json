@@ -1,6 +1,6 @@
 {
- "total": 2105.19,
- "frames": 63156,
+ "total": 2107.166,
+ "frames": 63215,
  "chapters": [
   {
    "n": 1,
@@ -47,56 +47,56 @@
   {
    "n": 8,
    "title": "Buying Their First Car",
-   "f0": 25720,
-   "f1": 25822
+   "f0": 25780,
+   "f1": 25882
   },
   {
    "n": 9,
    "title": "The Biggest Purchase of Their Lives",
-   "f0": 28845,
-   "f1": 28947
+   "f0": 28905,
+   "f1": 29007
   },
   {
    "n": 10,
    "title": "Starting a Family",
-   "f0": 34930,
-   "f1": 35032
+   "f0": 34989,
+   "f1": 35091
   },
   {
    "n": 11,
    "title": "The Medical Emergency",
-   "f0": 38281,
-   "f1": 38383
+   "f0": 38340,
+   "f1": 38442
   },
   {
    "n": 12,
    "title": "Building Their Wealth",
-   "f0": 42579,
-   "f1": 42681
+   "f0": 42638,
+   "f1": 42740
   },
   {
    "n": 13,
    "title": "What If They Lose Everything?",
-   "f0": 47174,
-   "f1": 47276
+   "f0": 47233,
+   "f1": 47335
   },
   {
    "n": 14,
    "title": "Their Final Paycheck",
-   "f0": 50139,
-   "f1": 50241
+   "f0": 50198,
+   "f1": 50300
   },
   {
    "n": 15,
    "title": "The Economics of Dying",
-   "f0": 54510,
-   "f1": 54612
+   "f0": 54569,
+   "f1": 54671
   },
   {
    "n": 16,
    "title": "The Final Financial Scoreboard",
-   "f0": 58034,
-   "f1": 58136
+   "f0": 58093,
+   "f1": 58195
   }
  ],
  "lines": [
@@ -742,1109 +742,1109 @@
   {
    "id": "g01",
    "scene": "paystub",
-   "text": "So let's open their paychecks at age thirty-five, when both are still single.",
+   "text": "So let's open their paychecks at age thirty-five. To keep it simple, we'll tax each of them as a single earner.",
    "start": 730.681,
-   "end": 735.073,
+   "end": 737.049,
    "f0": 21920,
-   "f1": 22052
+   "f1": 22111
   },
   {
    "id": "g02",
    "scene": "ustax",
    "text": "On a hundred and two thousand dollars, Alex pays about thirteen thousand six hundred in federal income tax. Seven thousand eight hundred for Social Security and Medicare. And about four thousand one hundred to Michigan, which has a flat income tax of four point two five percent.",
-   "start": 735.693,
-   "end": 750.812,
-   "f0": 22071,
-   "f1": 22524
+   "start": 737.669,
+   "end": 752.788,
+   "f0": 22130,
+   "f1": 22584
   },
   {
    "id": "g03",
    "scene": "ustax",
    "text": "Total: about twenty-five thousand five hundred dollars. Exactly twenty-five percent of his salary.",
-   "start": 751.532,
-   "end": 757.694,
-   "f0": 22546,
-   "f1": 22731
+   "start": 753.508,
+   "end": 759.67,
+   "f0": 22605,
+   "f1": 22790
   },
   {
    "id": "g03b",
    "scene": "bananas",
    "text": "Picture Alex's salary as a hundred bananas. The government takes twenty-five of them. Now picture Chris's salary the same way. His government takes about twenty-six.",
-   "start": 758.514,
-   "end": 768.392,
-   "f0": 22755,
-   "f1": 23052
+   "start": 760.49,
+   "end": 770.368,
+   "f0": 22815,
+   "f1": 23111
   },
   {
    "id": "g04",
    "scene": "catax",
    "text": "On ninety-six and a half thousand Canadian dollars, Chris pays about twelve thousand six hundred in federal tax, and about six thousand four hundred to Ontario, including a health premium.",
-   "start": 769.212,
-   "end": 779.581,
-   "f0": 23076,
-   "f1": 23387
+   "start": 771.188,
+   "end": 781.557,
+   "f0": 23136,
+   "f1": 23447
   },
   {
    "id": "g05",
    "scene": "catax",
    "text": "Then four thousand six hundred to the Canada Pension Plan, and one thousand one hundred to Employment Insurance. Total: about twenty-four thousand seven hundred dollars. Twenty-five point six percent.",
-   "start": 780.301,
-   "end": 792.114,
-   "f0": 23409,
-   "f1": 23763
+   "start": 782.277,
+   "end": 794.09,
+   "f0": 23468,
+   "f1": 23823
   },
   {
    "id": "g06",
    "scene": "same",
    "text": "Wait. Aren't Canadians supposed to pay much higher taxes? For a middle-class engineer, the share is almost identical.",
-   "start": 792.934,
-   "end": 800.193,
-   "f0": 23788,
-   "f1": 24006
+   "start": 794.91,
+   "end": 802.169,
+   "f0": 23847,
+   "f1": 24065
   },
   {
    "id": "g07",
    "scene": "hidden",
    "text": "But there's a catch. Chris's taxes include his health insurance. Alex's don't.",
-   "start": 801.013,
-   "end": 806.539,
-   "f0": 24030,
-   "f1": 24196
+   "start": 802.989,
+   "end": 808.515,
+   "f0": 24090,
+   "f1": 24255
   },
   {
    "id": "g08",
    "scene": "hidden",
    "text": "When Alex gets married and covers his family through work, the average worker pays about six thousand eight hundred and fifty dollars a year in premiums, straight out of the paycheck. Plus a deductible of almost two thousand dollars before the plan pays much.",
-   "start": 807.259,
-   "end": 821.27,
-   "f0": 24218,
-   "f1": 24638
+   "start": 809.235,
+   "end": 823.246,
+   "f0": 24277,
+   "f1": 24697
   },
   {
    "id": "g09",
    "scene": "hidden",
    "text": "Add that to his taxes, and Alex's real share rises above thirty-three percent.",
-   "start": 821.99,
-   "end": 827.017,
-   "f0": 24660,
-   "f1": 24811
+   "start": 823.966,
+   "end": 828.993,
+   "f0": 24719,
+   "f1": 24870
   },
   {
    "id": "g10",
    "scene": "sales",
    "text": "And when they shop, it changes again. Michigan's sales tax is six percent. In Ontario, the harmonized sales tax is thirteen percent.",
-   "start": 827.837,
-   "end": 836.498,
-   "f0": 24835,
-   "f1": 25095
+   "start": 829.813,
+   "end": 838.474,
+   "f0": 24894,
+   "f1": 25154
   },
   {
    "id": "g11",
    "scene": "sales",
    "text": "Here's the good news for both: basic groceries are tax-free in Michigan and in Canada. Before either of them buys a single banana, the government has already taken part of their paycheck. But the banana itself? Nobody taxes that.",
-   "start": 837.218,
-   "end": 850.801,
-   "f0": 25117,
-   "f1": 25524
+   "start": 839.194,
+   "end": 852.777,
+   "f0": 25176,
+   "f1": 25583
   },
   {
    "id": "g12",
    "scene": "sales",
    "text": "A new television, though, costs Chris more than twice as much in sales tax.",
-   "start": 851.521,
-   "end": 855.924,
-   "f0": 25546,
-   "f1": 25678
+   "start": 853.497,
+   "end": 857.9,
+   "f0": 25605,
+   "f1": 25737
   },
   {
    "id": "h01",
    "scene": "lot",
    "text": "With steady jobs, both buy a new car. Both choose an average new vehicle.",
-   "start": 860.744,
-   "end": 865.563,
-   "f0": 25822,
-   "f1": 25967
+   "start": 862.72,
+   "end": 867.539,
+   "f0": 25882,
+   "f1": 26026
   },
   {
    "id": "h02",
    "scene": "price",
    "text": "In the U.S., the average new vehicle now sells for about fifty-one thousand dollars. Add Michigan's six percent sales tax, and it's about fifty-four thousand.",
-   "start": 866.183,
-   "end": 875.421,
-   "f0": 25985,
-   "f1": 26263
+   "start": 868.159,
+   "end": 877.397,
+   "f0": 26045,
+   "f1": 26322
   },
   {
    "id": "h03",
    "scene": "price",
    "text": "In Canada, the average new vehicle is listed for about sixty-three thousand Canadian dollars. Add thirteen percent HST, and Chris's price is about seventy-one thousand. In U.S. money, roughly forty-nine thousand five hundred.",
-   "start": 876.141,
-   "end": 889.968,
-   "f0": 26284,
-   "f1": 26699
+   "start": 878.117,
+   "end": 891.944,
+   "f0": 26344,
+   "f1": 26758
   },
   {
    "id": "h04",
    "scene": "loan",
    "text": "Both put five thousand dollars down and borrow the rest for six years at seven percent interest.",
-   "start": 890.788,
-   "end": 896.193,
-   "f0": 26724,
-   "f1": 26886
+   "start": 892.764,
+   "end": 898.169,
+   "f0": 26783,
+   "f1": 26945
   },
   {
    "id": "h05",
    "scene": "loan",
    "text": "Alex pays about eight hundred and forty dollars a month, and over eleven thousand dollars in interest. Chris pays about one thousand one hundred and thirty Canadian dollars a month, and fifteen thousand in interest.",
-   "start": 896.813,
-   "end": 908.523,
-   "f0": 26904,
-   "f1": 27256
+   "start": 898.789,
+   "end": 910.499,
+   "f0": 26964,
+   "f1": 27315
   },
   {
    "id": "h06",
    "scene": "running",
    "text": "But the price on the windshield is only the beginning of what this car will cost them.",
-   "start": 909.343,
-   "end": 913.618,
-   "f0": 27280,
-   "f1": 27409
+   "start": 911.319,
+   "end": 915.594,
+   "f0": 27340,
+   "f1": 27468
   },
   {
    "id": "h07",
    "scene": "insure",
    "text": "Michigan has some of the most expensive car insurance in the United States. Around two thousand seven hundred dollars a year on average. Ontario drivers pay around two thousand five hundred Canadian.",
-   "start": 914.338,
-   "end": 925.469,
-   "f0": 27430,
-   "f1": 27764
+   "start": 916.314,
+   "end": 927.445,
+   "f0": 27489,
+   "f1": 27823
   },
   {
    "id": "h08",
-   "scene": "running",
+   "scene": "running2",
    "text": "Then come gas, oil changes, winter tires, repairs, parking. And every year, the car loses value.",
-   "start": 926.189,
-   "end": 934.231,
-   "f0": 27786,
-   "f1": 28027
+   "start": 928.165,
+   "end": 936.207,
+   "f0": 27845,
+   "f1": 28086
   },
   {
    "id": "h09",
    "scene": "cardash",
    "text": "Over six years, each of them will spend more than seventy thousand dollars in their own currency just to own and run this one car. A car isn't really a purchase. It's a subscription.",
-   "start": 934.951,
-   "end": 946.272,
-   "f0": 28049,
-   "f1": 28388
+   "start": 936.927,
+   "end": 948.248,
+   "f0": 28108,
+   "f1": 28447
   },
   {
    "id": "h10",
    "scene": "paidoff",
    "text": "Six years later, both loans are finally paid off. Both keep driving the same car for another five years, with no payment at all. Those quiet, payment-free years are when both of them start to get ahead.",
-   "start": 947.692,
-   "end": 960.097,
-   "f0": 28431,
-   "f1": 28803
+   "start": 949.668,
+   "end": 962.073,
+   "f0": 28490,
+   "f1": 28862
   },
   {
    "id": "i01",
    "scene": "houses",
    "text": "At thirty-one, both get married. And soon, they want a house. A simple three-bedroom home in the suburbs. Identical houses, on opposite sides of the border.",
-   "start": 964.917,
-   "end": 974.661,
-   "f0": 28947,
-   "f1": 29240
+   "start": 966.893,
+   "end": 976.637,
+   "f0": 29007,
+   "f1": 29299
   },
   {
    "id": "i02",
    "scene": "hprice",
    "text": "Alex's house in suburban Michigan costs about three hundred thousand dollars, close to the typical sale price in the state.",
-   "start": 975.381,
-   "end": 981.585,
-   "f0": 29261,
-   "f1": 29448
+   "start": 977.357,
+   "end": 983.561,
+   "f0": 29321,
+   "f1": 29507
   },
   {
    "id": "i03",
    "scene": "hprice",
    "text": "Chris's identical house in suburban Ontario costs about eight hundred thousand Canadian dollars, close to Ontario's average home price this year. That's about five hundred and fifty-five thousand U.S. dollars.",
-   "start": 982.305,
-   "end": 993.699,
-   "f0": 29469,
-   "f1": 29811
+   "start": 984.281,
+   "end": 995.675,
+   "f0": 29528,
+   "f1": 29870
   },
   {
    "id": "i04",
    "scene": "hprice",
    "text": "Same bedrooms. Same backyard. Almost twice the price.",
-   "start": 994.519,
-   "end": 998.818,
-   "f0": 29836,
-   "f1": 29965
+   "start": 996.495,
+   "end": 1000.794,
+   "f0": 29895,
+   "f1": 30024
   },
   {
    "id": "i05",
    "scene": "fhsa",
    "text": "Chris has a secret weapon for the down payment: a First Home Savings Account. He can put in up to eight thousand dollars a year, forty thousand in total, deduct it from his taxes, and take it out tax-free to buy his first home.",
-   "start": 999.738,
-   "end": 1012.706,
-   "f0": 29992,
-   "f1": 30381
+   "start": 1001.714,
+   "end": 1014.682,
+   "f0": 30051,
+   "f1": 30440
   },
   {
    "id": "i06",
    "scene": "down",
    "text": "Both put twenty percent down. For Alex, that's sixty thousand dollars. For Chris, a hundred and sixty thousand. Even with his new account, it takes Chris and his wife years longer to save.",
-   "start": 1013.426,
-   "end": 1025.0,
-   "f0": 30403,
-   "f1": 30750
+   "start": 1015.402,
+   "end": 1026.976,
+   "f0": 30462,
+   "f1": 30809
   },
   {
    "id": "i06b",
    "scene": "ltt",
    "text": "Chris also pays Ontario's land transfer tax when he buys: about twelve thousand five hundred dollars, minus a first-time buyer refund of up to four thousand. In Michigan, the transfer tax is usually paid by the seller, not the buyer.",
-   "start": 1025.82,
-   "end": 1039.192,
-   "f0": 30775,
-   "f1": 31176
+   "start": 1027.796,
+   "end": 1041.168,
+   "f0": 30834,
+   "f1": 31235
   },
   {
    "id": "i07",
    "scene": "usmort",
    "text": "Now the mortgages. And here the two countries work completely differently.",
-   "start": 1040.012,
-   "end": 1044.712,
-   "f0": 31200,
-   "f1": 31341
+   "start": 1041.988,
+   "end": 1046.688,
+   "f0": 31260,
+   "f1": 31401
   },
   {
    "id": "i08",
    "scene": "usmort",
    "text": "Alex takes the classic American mortgage: thirty years, fixed. The rate today is about seven point one five percent. His payment is about one thousand six hundred and twenty dollars a month, and it's locked in for all thirty years.",
-   "start": 1045.332,
-   "end": 1059.07,
-   "f0": 31360,
-   "f1": 31772
+   "start": 1047.308,
+   "end": 1061.046,
+   "f0": 31419,
+   "f1": 31831
   },
   {
    "id": "i09",
    "scene": "usmort",
    "text": "If rates fall, he can usually refinance. If rates rise, it doesn't matter. His payment never changes.",
-   "start": 1059.79,
-   "end": 1066.388,
-   "f0": 31794,
-   "f1": 31992
+   "start": 1061.766,
+   "end": 1068.364,
+   "f0": 31853,
+   "f1": 32051
   },
   {
    "id": "i10",
    "scene": "camort",
    "text": "Chris takes the classic Canadian mortgage: paid off over twenty-five years, but with a fixed rate for only five years. His rate is lower, about four point eight four percent. Still, on a much bigger loan, his payment is about three thousand six hundred and sixty dollars a month.",
-   "start": 1067.208,
-   "end": 1083.605,
-   "f0": 32016,
-   "f1": 32508
+   "start": 1069.184,
+   "end": 1085.581,
+   "f0": 32076,
+   "f1": 32567
   },
   {
    "id": "i11",
    "scene": "renew",
    "text": "Here's the twist. After five years, Chris must renew at whatever rates are then.",
-   "start": 1084.325,
-   "end": 1089.294,
-   "f0": 32530,
-   "f1": 32679
+   "start": 1086.301,
+   "end": 1091.27,
+   "f0": 32589,
+   "f1": 32738
   },
   {
    "id": "i12",
    "scene": "renew",
    "text": "If rates are one point higher, his payment jumps by about three hundred dollars a month. Two points higher, by more than six hundred.",
-   "start": 1090.014,
-   "end": 1097.547,
-   "f0": 32700,
-   "f1": 32926
+   "start": 1091.99,
+   "end": 1099.523,
+   "f0": 32760,
+   "f1": 32986
   },
   {
    "id": "i13",
    "scene": "renew",
    "text": "Both buy identical houses. Five years later, their mortgage payments could tell completely different stories.",
-   "start": 1098.367,
-   "end": 1104.623,
-   "f0": 32951,
-   "f1": 33139
+   "start": 1100.343,
+   "end": 1106.599,
+   "f0": 33010,
+   "f1": 33198
   },
   {
    "id": "i14",
    "scene": "share",
    "text": "With household incomes around a hundred and fifty thousand in local money, Alex's mortgage eats about thirteen percent of the family's gross income. Chris's eats about twenty-nine percent.",
-   "start": 1105.443,
-   "end": 1115.65,
-   "f0": 33163,
-   "f1": 33469
+   "start": 1107.419,
+   "end": 1117.626,
+   "f0": 33223,
+   "f1": 33529
   },
   {
    "id": "i14b",
    "scene": "years",
    "text": "Think of it in years. Alex's house costs about two years of his family's income. Chris's costs more than five.",
-   "start": 1116.37,
-   "end": 1123.406,
-   "f0": 33491,
-   "f1": 33702
+   "start": 1118.346,
+   "end": 1125.382,
+   "f0": 33550,
+   "f1": 33761
   },
   {
    "id": "i15",
    "scene": "proptax",
    "text": "Then there's property tax. Alex pays around four thousand dollars a year. Chris, with a much more expensive house, pays around eight thousand Canadian.",
-   "start": 1124.226,
-   "end": 1132.878,
-   "f0": 33727,
-   "f1": 33986
+   "start": 1126.202,
+   "end": 1134.854,
+   "f0": 33786,
+   "f1": 34046
   },
   {
    "id": "i16",
    "scene": "interest",
    "text": "Over thirty years, Alex will pay about three hundred and forty thousand dollars in interest. That sounds terrible. But because his house was cheaper, the whole purchase still costs him far less than Chris pays for his.",
-   "start": 1133.598,
-   "end": 1146.629,
-   "f0": 34008,
-   "f1": 34399
+   "start": 1135.574,
+   "end": 1148.605,
+   "f0": 34067,
+   "f1": 34458
   },
   {
    "id": "i17",
    "scene": "gains",
    "text": "There is one more difference, far in the future. When Chris sells his home, any profit is completely tax-free. Alex's profit is tax-free only up to five hundred thousand dollars for a married couple. In a house like his, he'll probably never reach that limit.",
-   "start": 1147.349,
-   "end": 1162.908,
-   "f0": 34420,
-   "f1": 34887
+   "start": 1149.325,
+   "end": 1164.884,
+   "f0": 34480,
+   "f1": 34947
   },
   {
    "id": "j01",
    "scene": "wedding",
    "text": "We skipped something. The wedding. An average American wedding costs around thirty-three thousand dollars. In Canada, around thirty-two thousand Canadian. Both couples keep theirs smaller, and put the difference toward the house.",
-   "start": 1167.728,
-   "end": 1181.095,
-   "f0": 35032,
-   "f1": 35433
+   "start": 1169.704,
+   "end": 1183.071,
+   "f0": 35091,
+   "f1": 35492
   },
   {
    "id": "j02",
    "scene": "baby2",
    "text": "At thirty-three, Alex and his wife have their first child. Chris and his wife, too. Two years later, a second.",
-   "start": 1181.915,
-   "end": 1188.833,
-   "f0": 35457,
-   "f1": 35665
+   "start": 1183.891,
+   "end": 1190.809,
+   "f0": 35517,
+   "f1": 35724
   },
   {
    "id": "j03",
    "scene": "leave",
    "text": "This is where the countries feel most different. Chris's wife can take maternity and parental leave paid by Employment Insurance: fifty-five percent of her earnings, up to seven hundred and twenty-nine dollars a week.",
-   "start": 1189.553,
-   "end": 1201.111,
-   "f0": 35687,
-   "f1": 36033
+   "start": 1191.529,
+   "end": 1203.087,
+   "f0": 35746,
+   "f1": 36093
   },
   {
    "id": "j04",
    "scene": "leave",
    "text": "Together, maternity and parental benefits can last about a year. If Chris shares the leave, they get a few extra weeks. Her job is protected while she's away.",
-   "start": 1201.831,
-   "end": 1210.507,
-   "f0": 36055,
-   "f1": 36315
+   "start": 1203.807,
+   "end": 1212.483,
+   "f0": 36114,
+   "f1": 36374
   },
   {
    "id": "j05",
    "scene": "fmla",
    "text": "Alex's wife has a federal right to twelve weeks of leave. Unpaid. And only if her employer is big enough and she has worked there long enough.",
-   "start": 1211.227,
-   "end": 1219.545,
-   "f0": 36337,
-   "f1": 36586
+   "start": 1213.203,
+   "end": 1221.521,
+   "f0": 36396,
+   "f1": 36646
   },
   {
    "id": "j06",
    "scene": "fmla",
    "text": "Michigan has no state paid family leave program. Whether she gets paid depends entirely on her employer. Many professional jobs offer some paid leave. Many others don't.",
-   "start": 1220.265,
-   "end": 1230.857,
-   "f0": 36608,
-   "f1": 36926
+   "start": 1222.241,
+   "end": 1232.833,
+   "f0": 36667,
+   "f1": 36985
   },
   {
    "id": "j07",
    "scene": "care2",
    "text": "Now two children need daycare at the same time. In Michigan, about twenty-four thousand dollars a year. In Ontario, about nine thousand five hundred Canadian.",
-   "start": 1231.677,
-   "end": 1241.299,
-   "f0": 36950,
-   "f1": 37239
+   "start": 1233.653,
+   "end": 1243.275,
+   "f0": 37010,
+   "f1": 37298
   },
   {
    "id": "j08",
    "scene": "benefit2",
    "text": "And the benefits change. Alex's family gets two Child Tax Credits, four thousand four hundred dollars a year. Chris's family, with a higher household income now, still gets about six thousand five hundred dollars a year in Canada Child Benefit while both kids are small.",
-   "start": 1242.019,
-   "end": 1257.202,
-   "f0": 37261,
-   "f1": 37716
+   "start": 1243.995,
+   "end": 1259.178,
+   "f0": 37320,
+   "f1": 37775
   },
   {
    "id": "j09",
    "scene": "squeeze",
    "text": "For Alex, these are the most squeezed years of his life. Daycare costs more than his mortgage. For Chris, it's the mortgage that squeezes. Daycare is the smaller bill.",
-   "start": 1257.922,
-   "end": 1268.049,
-   "f0": 37738,
-   "f1": 38041
+   "start": 1259.898,
+   "end": 1270.025,
+   "f0": 37797,
+   "f1": 38101
   },
   {
    "id": "j09b",
    "scene": "squeeze",
    "text": "And just when the numbers finally start to look good, life throws them its hardest test.",
-   "start": 1269.469,
-   "end": 1274.611,
-   "f0": 38084,
-   "f1": 38238
+   "start": 1271.445,
+   "end": 1276.587,
+   "f0": 38143,
+   "f1": 38298
   },
   {
    "id": "l01",
    "scene": "morning",
    "text": "Everything is going perfectly. Until one morning, at forty-five, Alex wakes up with chest pain.",
-   "start": 1279.431,
-   "end": 1286.132,
-   "f0": 38383,
-   "f1": 38584
+   "start": 1281.407,
+   "end": 1288.108,
+   "f0": 38442,
+   "f1": 38643
   },
   {
    "id": "l02",
    "scene": "er",
    "text": "And to keep it fair, on the same morning, so does Chris.",
-   "start": 1287.152,
-   "end": 1290.885,
-   "f0": 38615,
-   "f1": 38727
+   "start": 1289.128,
+   "end": 1292.861,
+   "f0": 38674,
+   "f1": 38786
   },
   {
    "id": "l03",
    "scene": "er",
    "text": "Both are rushed to the emergency room. Both have a heart attack. Both get a stent, a few days in hospital, and months of recovery. And in both countries, nobody asks about money before treating them.",
-   "start": 1291.705,
-   "end": 1304.153,
-   "f0": 38751,
-   "f1": 39125
+   "start": 1293.681,
+   "end": 1306.129,
+   "f0": 38810,
+   "f1": 39184
   },
   {
    "id": "l04",
    "scene": "usbill",
    "text": "Alex's hospital bill could easily reach tens of thousands of dollars. His employer plan pays most of it. But he pays his deductible, then his share of the rest, until he reaches his plan's out-of-pocket maximum.",
-   "start": 1304.973,
-   "end": 1317.422,
-   "f0": 39149,
-   "f1": 39523
+   "start": 1306.949,
+   "end": 1319.398,
+   "f0": 39208,
+   "f1": 39582
   },
   {
    "id": "l05",
    "scene": "usbill",
    "text": "By law, most plans can't make one person pay more than ten thousand six hundred dollars a year for covered care in 2026. Many plans set the limit lower. For Alex, it's a painful bill, but not a disaster.",
-   "start": 1318.142,
-   "end": 1331.44,
-   "f0": 39544,
-   "f1": 39943
+   "start": 1320.118,
+   "end": 1333.416,
+   "f0": 39604,
+   "f1": 40002
   },
   {
    "id": "l06",
    "scene": "usbill",
    "text": "Since 2022, a federal law also protects him from most surprise bills from out-of-network doctors in an emergency.",
-   "start": 1332.16,
-   "end": 1338.981,
-   "f0": 39965,
-   "f1": 40169
+   "start": 1334.136,
+   "end": 1340.957,
+   "f0": 40024,
+   "f1": 40229
   },
   {
    "id": "l07",
    "scene": "cabill",
    "text": "Chris's hospital stay, his surgery and his doctors cost him nothing. But when he goes home, he needs medicines for the rest of his life.",
-   "start": 1339.801,
-   "end": 1347.938,
-   "f0": 40194,
-   "f1": 40438
+   "start": 1341.777,
+   "end": 1349.914,
+   "f0": 40253,
+   "f1": 40497
   },
   {
    "id": "l08",
    "scene": "cabill",
    "text": "In Ontario, prescription drugs for working-age adults aren't fully covered by the public plan. Chris uses his employer's drug plan. Without one, he could apply for provincial help based on income.",
-   "start": 1348.658,
-   "end": 1360.223,
-   "f0": 40460,
-   "f1": 40807
+   "start": 1350.634,
+   "end": 1362.199,
+   "f0": 40519,
+   "f1": 40866
   },
   {
    "id": "l09",
    "scene": "income",
    "text": "Then there's the money nobody talks about: lost income. Both need about two months off work.",
-   "start": 1361.043,
-   "end": 1367.211,
-   "f0": 40831,
-   "f1": 41016
+   "start": 1363.019,
+   "end": 1369.187,
+   "f0": 40891,
+   "f1": 41076
   },
   {
    "id": "l10",
    "scene": "income",
    "text": "Chris can claim Employment Insurance sickness benefits, up to twenty-six weeks. Alex has no state program in Michigan. He depends on sick days and his employer's disability insurance, if he has it.",
-   "start": 1367.931,
-   "end": 1379.322,
-   "f0": 41038,
-   "f1": 41380
+   "start": 1369.907,
+   "end": 1381.298,
+   "f0": 41097,
+   "f1": 41439
   },
   {
    "id": "l11",
    "scene": "wait",
    "text": "But Canada has its own cost: time. For non-emergency care, Ontario patients waited a median of about twenty-two weeks from a family doctor's referral to treatment in 2026. That's the shortest in Canada. Some provinces wait much longer.",
-   "start": 1380.142,
-   "end": 1395.889,
-   "f0": 41404,
-   "f1": 41877
+   "start": 1382.118,
+   "end": 1397.865,
+   "f0": 41464,
+   "f1": 41936
   },
   {
    "id": "l12",
    "scene": "premiums",
    "text": "And remember Alex's premiums. Over his working life, his share of health insurance premiums plus deductibles adds up to more than three hundred thousand dollars. Even in years when he never gets sick.",
-   "start": 1396.609,
-   "end": 1408.216,
-   "f0": 41898,
-   "f1": 42246
+   "start": 1398.585,
+   "end": 1410.192,
+   "f0": 41958,
+   "f1": 42306
   },
   {
    "id": "l13",
    "scene": "premiums",
    "text": "Chris paid for his heart attack long before he had it. Through taxes. Alex paid for his through premiums. Both paid. They just paid differently.",
-   "start": 1408.936,
-   "end": 1417.866,
-   "f0": 42268,
-   "f1": 42536
+   "start": 1410.912,
+   "end": 1419.842,
+   "f0": 42327,
+   "f1": 42595
   },
   {
    "id": "m01",
    "scene": "savers",
    "text": "Back at work, both decide to get serious about investing. And both countries give them powerful tools.",
-   "start": 1422.686,
-   "end": 1429.136,
-   "f0": 42681,
-   "f1": 42874
+   "start": 1424.662,
+   "end": 1431.112,
+   "f0": 42740,
+   "f1": 42933
   },
   {
    "id": "m02",
    "scene": "k401",
    "text": "Alex has a 401(k) at work. In 2026, he can put in up to twenty-four thousand five hundred dollars a year, before tax. His employer adds fifty cents for every dollar he saves, up to six percent of his pay. Free money.",
-   "start": 1429.856,
-   "end": 1444.237,
-   "f0": 42896,
-   "f1": 43327
+   "start": 1431.832,
+   "end": 1446.213,
+   "f0": 42955,
+   "f1": 43386
   },
   {
    "id": "m03",
    "scene": "roth",
    "text": "He also opens a Roth IRA. He puts in up to seven thousand five hundred dollars a year from money that's already taxed. But everything it earns can come out tax-free in retirement.",
-   "start": 1444.957,
-   "end": 1455.849,
-   "f0": 43349,
-   "f1": 43675
+   "start": 1446.933,
+   "end": 1457.825,
+   "f0": 43408,
+   "f1": 43735
   },
   {
    "id": "m04",
    "scene": "rrsp",
    "text": "Chris has an RRSP, which works a lot like Alex's 401(k). He can contribute eighteen percent of last year's income, up to thirty-three thousand eight hundred and ten dollars in 2026, and deduct it from his taxes. His employer adds a match too.",
-   "start": 1456.569,
-   "end": 1471.44,
-   "f0": 43697,
-   "f1": 44143
+   "start": 1458.545,
+   "end": 1473.416,
+   "f0": 43756,
+   "f1": 44202
   },
   {
    "id": "m05",
    "scene": "tfsa",
    "text": "And Chris has the Tax-Free Savings Account. Seven thousand dollars of new room every year. Whatever he earns inside, he can withdraw tax-free, at any age, for any reason, and put the room back the next year.",
-   "start": 1472.16,
-   "end": 1484.922,
-   "f0": 44165,
-   "f1": 44548
+   "start": 1474.136,
+   "end": 1486.898,
+   "f0": 44224,
+   "f1": 44607
   },
   {
    "id": "m06",
    "scene": "compare",
    "text": "Chris discovers an account where investment gains can be withdrawn tax-free. But Alex has his own advantage: a bigger salary, in a stronger currency, to fill his accounts with.",
-   "start": 1485.642,
-   "end": 1495.578,
-   "f0": 44569,
-   "f1": 44867
+   "start": 1487.618,
+   "end": 1497.554,
+   "f0": 44629,
+   "f1": 44927
   },
   {
    "id": "m07",
    "scene": "snowball",
    "text": "To keep it fair, both save the same share: ten percent of their pay, plus a three percent employer match. Every year, from twenty-two to sixty-five, invested in diversified funds.",
-   "start": 1496.398,
-   "end": 1507.434,
-   "f0": 44892,
-   "f1": 45223
+   "start": 1498.374,
+   "end": 1509.41,
+   "f0": 44951,
+   "f1": 45282
   },
   {
    "id": "m08",
    "scene": "snowball",
    "text": "We'll assume their money grows four percent a year after inflation. Over forty-three years, compound growth does most of the work.",
-   "start": 1508.154,
-   "end": 1515.318,
-   "f0": 45245,
-   "f1": 45460
+   "start": 1510.13,
+   "end": 1517.294,
+   "f0": 45304,
+   "f1": 45519
   },
   {
    "id": "m08b",
    "scene": "hens",
    "text": "Think of every dollar they save as a hen. Each year, the hens lay eggs, and the eggs grow into more hens. By sixty-five, more than half of their flock never came out of their paychecks at all. It came from growth.",
-   "start": 1516.038,
-   "end": 1529.231,
-   "f0": 45481,
-   "f1": 45877
+   "start": 1518.014,
+   "end": 1531.207,
+   "f0": 45540,
+   "f1": 45936
   },
   {
    "id": "m09",
-   "scene": "snowball",
+   "scene": "at65",
    "text": "At sixty-five, Alex's investments are worth about one point four two million dollars. Chris's: about one point three five million Canadian. About nine hundred and forty thousand U.S. dollars.",
-   "start": 1529.951,
-   "end": 1542.093,
-   "f0": 45899,
-   "f1": 46263
+   "start": 1531.927,
+   "end": 1544.069,
+   "f0": 45958,
+   "f1": 46322
   },
   {
    "id": "m09b",
    "scene": "crash",
    "text": "Of course, real markets don't rise in a straight line. At fifty-eight, a crash wipes thirty percent off both portfolios in a few months. Both feel sick. Both are tempted to sell.",
-   "start": 1542.913,
-   "end": 1554.82,
-   "f0": 46287,
-   "f1": 46645
+   "start": 1544.889,
+   "end": 1556.796,
+   "f0": 46347,
+   "f1": 46704
   },
   {
    "id": "m09c",
    "scene": "crash",
    "text": "Neither does. Within a few years, both accounts recover and climb higher. The biggest risk to their savings was never the market. It was panic.",
-   "start": 1555.54,
-   "end": 1564.909,
-   "f0": 46666,
-   "f1": 46947
+   "start": 1557.516,
+   "end": 1566.885,
+   "f0": 46725,
+   "f1": 47007
   },
   {
    "id": "m10",
-   "scene": "snowball",
+   "scene": "samehab",
    "text": "Same habits. Same percentage. The difference comes almost entirely from salary.",
-   "start": 1565.729,
-   "end": 1571.037,
-   "f0": 46972,
-   "f1": 47131
+   "start": 1567.705,
+   "end": 1573.013,
+   "f0": 47031,
+   "f1": 47190
   },
   {
    "id": "n01",
    "scene": "email",
    "text": "Age fifty-two. Tomorrow morning, both receive an email telling them they no longer have a job. Their factories are moving.",
-   "start": 1575.857,
-   "end": 1583.476,
-   "f0": 47276,
-   "f1": 47504
+   "start": 1577.833,
+   "end": 1585.452,
+   "f0": 47335,
+   "f1": 47564
   },
   {
    "id": "n02",
    "scene": "ui",
    "text": "Alex files for unemployment insurance in Michigan. The most he can receive in 2026 is five hundred and thirty dollars a week, for up to twenty-six weeks.",
-   "start": 1584.396,
-   "end": 1593.035,
-   "f0": 47532,
-   "f1": 47791
+   "start": 1586.372,
+   "end": 1595.011,
+   "f0": 47591,
+   "f1": 47850
   },
   {
    "id": "n03",
    "scene": "ei",
    "text": "Chris applies for Employment Insurance. Fifty-five percent of his earnings, up to seven hundred and twenty-nine Canadian dollars a week. Depending on how long he worked and the local unemployment rate, it can last from fourteen to forty-five weeks.",
-   "start": 1593.755,
-   "end": 1607.042,
-   "f0": 47813,
-   "f1": 48211
+   "start": 1595.731,
+   "end": 1609.018,
+   "f0": 47872,
+   "f1": 48271
   },
   {
    "id": "n04",
    "scene": "ei",
    "text": "Convert it, and Chris's weekly cheque is about five hundred and six U.S. dollars. Almost the same as Alex's.",
-   "start": 1607.762,
-   "end": 1614.028,
-   "f0": 48233,
-   "f1": 48421
+   "start": 1609.738,
+   "end": 1616.004,
+   "f0": 48292,
+   "f1": 48480
   },
   {
    "id": "n05",
    "scene": "cobra",
    "text": "But Alex just lost something else: his family's health insurance. He can keep it through a program called COBRA, but now he pays the full premium himself. For a family plan, that can be more than two thousand dollars a month.",
-   "start": 1614.848,
-   "end": 1628.037,
-   "f0": 48445,
-   "f1": 48841
+   "start": 1616.824,
+   "end": 1630.013,
+   "f0": 48505,
+   "f1": 48900
   },
   {
    "id": "n06",
    "scene": "cobra",
    "text": "Or he can switch to a marketplace plan, where help may depend on his income. Chris's health coverage doesn't change at all. It was never tied to his job.",
-   "start": 1628.757,
-   "end": 1637.128,
-   "f0": 48863,
-   "f1": 49114
+   "start": 1630.733,
+   "end": 1639.104,
+   "f0": 48922,
+   "f1": 49173
   },
   {
    "id": "n07",
    "scene": "fund",
    "text": "This is where an emergency fund matters more than any country. Both kept about six months of expenses in savings. Both find new jobs within five months.",
-   "start": 1637.948,
-   "end": 1646.73,
-   "f0": 49138,
-   "f1": 49402
+   "start": 1639.924,
+   "end": 1648.706,
+   "f0": 49198,
+   "f1": 49461
   },
   {
    "id": "n07b",
    "scene": "fund",
    "text": "Five months. Not years. But for a family with two teenagers and a mortgage, five months without a paycheck can feel like forever.",
-   "start": 1647.45,
-   "end": 1655.461,
-   "f0": 49424,
-   "f1": 49664
+   "start": 1649.426,
+   "end": 1657.437,
+   "f0": 49483,
+   "f1": 49723
   },
   {
    "id": "n08",
    "scene": "bankrupt",
    "text": "Without that cushion, things can spiral. Both countries have a legal way out of crushing debt: bankruptcy in the U.S., and bankruptcy or a consumer proposal in Canada. Neither is easy, and both can damage credit for years.",
-   "start": 1656.281,
-   "end": 1669.88,
-   "f0": 49688,
-   "f1": 50096
+   "start": 1658.257,
+   "end": 1671.856,
+   "f0": 49748,
+   "f1": 50156
   },
   {
    "id": "o01",
    "scene": "party",
    "text": "Age sixty-five. A retirement party, a cake, a handshake. For the first time in decades, neither of them receives a paycheck from an employer.",
-   "start": 1674.7,
-   "end": 1684.377,
-   "f0": 50241,
-   "f1": 50531
+   "start": 1676.676,
+   "end": 1686.353,
+   "f0": 50300,
+   "f1": 50591
   },
   {
    "id": "o02",
    "scene": "ss",
    "text": "Alex claims Social Security. Because he earned well for a long career, he'd get about two thousand eight hundred and seventy dollars a month at sixty-five. If he waited until sixty-seven, he'd get more. The average retired worker today gets about two thousand and seventy.",
-   "start": 1685.197,
-   "end": 1700.228,
-   "f0": 50556,
-   "f1": 51007
+   "start": 1687.173,
+   "end": 1702.204,
+   "f0": 50615,
+   "f1": 51066
   },
   {
    "id": "o03",
    "scene": "medicare",
    "text": "He also joins Medicare. But it isn't free either. The standard premium for doctor coverage is about two hundred and three dollars a month in 2026, and most retirees add extra coverage for prescriptions and gaps.",
-   "start": 1700.948,
-   "end": 1713.593,
-   "f0": 51028,
-   "f1": 51408
+   "start": 1702.924,
+   "end": 1715.569,
+   "f0": 51088,
+   "f1": 51467
   },
   {
    "id": "o04",
    "scene": "cpp",
    "text": "Chris collects two government pensions. The Canada Pension Plan pays up to about fifteen hundred dollars a month today. But the plan is being expanded. By the time someone like Chris retires, the maximum will be about two thousand one hundred and forty dollars a month in today's money.",
-   "start": 1714.413,
-   "end": 1729.547,
-   "f0": 51432,
-   "f1": 51886
+   "start": 1716.389,
+   "end": 1731.523,
+   "f0": 51492,
+   "f1": 51946
   },
   {
    "id": "o05",
    "scene": "oas",
    "text": "On top of that, Old Age Security: about seven hundred and forty dollars a month for nearly everyone who lived in Canada long enough. Low-income seniors can also get an extra supplement.",
-   "start": 1730.267,
-   "end": 1740.47,
-   "f0": 51908,
-   "f1": 52214
+   "start": 1732.243,
+   "end": 1742.446,
+   "f0": 51967,
+   "f1": 52273
   },
   {
    "id": "o06",
    "scene": "pensions",
    "text": "Together, about two thousand eight hundred and eighty Canadian dollars a month. Almost exactly Alex's number, in a smaller currency. About two thousand U.S. dollars.",
-   "start": 1741.19,
-   "end": 1751.304,
-   "f0": 52236,
-   "f1": 52539
+   "start": 1743.166,
+   "end": 1753.28,
+   "f0": 52295,
+   "f1": 52598
   },
   {
    "id": "o06b",
    "scene": "oasclaw",
    "text": "There's a catch for wealthier Canadians. If Chris's income in retirement were above roughly ninety-five thousand dollars, the government would start taking back part of his Old Age Security. Chris stays below that line.",
-   "start": 1752.124,
-   "end": 1764.472,
-   "f0": 52564,
-   "f1": 52934
+   "start": 1754.1,
+   "end": 1766.448,
+   "f0": 52623,
+   "f1": 52993
   },
   {
    "id": "o06c",
    "scene": "rmd",
    "text": "Neither can leave his retirement account untouched forever. Alex must start minimum withdrawals at seventy-three. Chris must convert his RRSP into an income fund by the end of the year he turns seventy-one, and withdraw a minimum every year after.",
-   "start": 1765.192,
-   "end": 1779.526,
-   "f0": 52956,
-   "f1": 53386
+   "start": 1767.168,
+   "end": 1781.502,
+   "f0": 53015,
+   "f1": 53445
   },
   {
    "id": "o06d",
    "scene": "odb",
    "text": "Health costs change too. At sixty-five, Chris joins the Ontario Drug Benefit, which covers most of his prescriptions for a small yearly deductible and a few dollars per prescription. Alex chooses a Medicare drug plan, with its own premiums and copays.",
-   "start": 1780.246,
-   "end": 1795.162,
-   "f0": 53407,
-   "f1": 53855
+   "start": 1782.222,
+   "end": 1797.138,
+   "f0": 53467,
+   "f1": 53914
   },
   {
    "id": "o07",
    "scene": "drawdown",
    "text": "Then both start drawing from their savings. A common rule of thumb is about four percent a year. For Alex, about fifty-seven thousand dollars a year. For Chris, about fifty-four thousand Canadian.",
-   "start": 1795.982,
-   "end": 1807.742,
-   "f0": 53879,
-   "f1": 54232
+   "start": 1797.958,
+   "end": 1809.718,
+   "f0": 53939,
+   "f1": 54292
   },
   {
    "id": "o08",
    "scene": "drawdown",
    "text": "Their houses are paid off. Their kids have left. For the first time in their lives, both feel rich in time.",
-   "start": 1808.462,
-   "end": 1815.568,
-   "f0": 54254,
-   "f1": 54467
+   "start": 1810.438,
+   "end": 1817.544,
+   "f0": 54313,
+   "f1": 54526
   },
   {
    "id": "p01",
    "scene": "eighty",
    "text": "At eighty, both men pass away, peacefully, on the same day. Their wives died a year earlier. Even after their hearts stop beating, their financial stories aren't finished.",
-   "start": 1820.388,
-   "end": 1831.744,
-   "f0": 54612,
-   "f1": 54952
+   "start": 1822.364,
+   "end": 1833.72,
+   "f0": 54671,
+   "f1": 55012
   },
   {
    "id": "p02",
    "scene": "funeral",
    "text": "The funerals come first. In the U.S., the median funeral with a viewing and burial costs about eight thousand three hundred dollars, not counting the plot. In Canada, a typical funeral costs a similar amount in Canadian dollars.",
-   "start": 1832.664,
-   "end": 1845.786,
-   "f0": 54980,
-   "f1": 55374
+   "start": 1834.64,
+   "end": 1847.762,
+   "f0": 55039,
+   "f1": 55433
   },
   {
    "id": "p03",
    "scene": "usestate",
    "text": "Alex's estate: a paid-off house, about a million dollars in his 401(k), and about three hundred and fifty thousand in his Roth IRA.",
-   "start": 1846.506,
-   "end": 1854.635,
-   "f0": 55395,
-   "f1": 55639
+   "start": 1848.482,
+   "end": 1856.611,
+   "f0": 55454,
+   "f1": 55698
   },
   {
    "id": "p04",
    "scene": "usestate",
    "text": "Is there an estate tax? Only on estates above fifteen million dollars per person. And Michigan has no estate or inheritance tax. So nothing is taken at death.",
-   "start": 1855.355,
-   "end": 1865.316,
-   "f0": 55661,
-   "f1": 55959
+   "start": 1857.331,
+   "end": 1867.292,
+   "f0": 55720,
+   "f1": 56019
   },
   {
    "id": "p05",
    "scene": "usestate",
    "text": "His children inherit the house at today's value, with no capital gains tax on its rise in value. The Roth is tax-free. But the 401(k) money was never taxed, so they pay income tax on it as they withdraw it, within ten years.",
-   "start": 1866.036,
-   "end": 1879.49,
-   "f0": 55981,
-   "f1": 56385
+   "start": 1868.012,
+   "end": 1881.466,
+   "f0": 56040,
+   "f1": 56444
   },
   {
    "id": "p06",
    "scene": "caestate",
    "text": "Canada has no inheritance tax at all. But it has something else: when you die, the government treats you as if you sold everything on your last day.",
-   "start": 1880.31,
-   "end": 1889.051,
-   "f0": 56409,
-   "f1": 56672
+   "start": 1882.286,
+   "end": 1891.027,
+   "f0": 56469,
+   "f1": 56731
   },
   {
    "id": "p07",
    "scene": "caestate",
    "text": "Chris's house is his principal residence, so it's exempt. His Tax-Free Savings Account passes tax-free. But his retirement fund, about nine hundred and fifty thousand dollars, is added to his income in the year he dies.",
-   "start": 1889.771,
-   "end": 1902.327,
-   "f0": 56693,
-   "f1": 57070
+   "start": 1891.747,
+   "end": 1904.303,
+   "f0": 56752,
+   "f1": 57129
   },
   {
    "id": "p08",
    "scene": "caestate",
    "text": "Because his wife died first, there's no one to roll it over to. Taxed at the top rates, about half of it goes to the government. Around four hundred and seventy-five thousand Canadian dollars.",
-   "start": 1903.047,
-   "end": 1913.402,
-   "f0": 57091,
-   "f1": 57402
+   "start": 1905.023,
+   "end": 1915.378,
+   "f0": 57151,
+   "f1": 57461
   },
   {
    "id": "p09",
    "scene": "probate",
    "text": "Then Ontario charges an estate administration tax: about one and a half percent of the estate above fifty thousand dollars. On his house, around eleven thousand dollars.",
-   "start": 1914.122,
-   "end": 1924.146,
-   "f0": 57424,
-   "f1": 57724
+   "start": 1916.098,
+   "end": 1926.122,
+   "f0": 57483,
+   "f1": 57784
   },
   {
    "id": "p10",
    "scene": "final",
    "text": "Alex's children pay tax slowly, over years. Chris's estate pays most of it at once, on the last tax return of his life.",
-   "start": 1924.966,
-   "end": 1933.034,
-   "f0": 57749,
-   "f1": 57991
+   "start": 1926.942,
+   "end": 1935.01,
+   "f0": 57808,
+   "f1": 58050
   },
   {
    "id": "q01",
    "scene": "board",
    "text": "So after decades of working, spending and saving, how much wealth did each of them actually build? Let's put both dashboards side by side, in U.S. dollars.",
-   "start": 1937.854,
-   "end": 1947.983,
-   "f0": 58136,
-   "f1": 58440
+   "start": 1939.83,
+   "end": 1949.959,
+   "f0": 58195,
+   "f1": 58499
   },
   {
    "id": "q02",
    "scene": "earn",
    "text": "Lifetime earnings. Alex: about four and a half million dollars. Chris: about four point three million Canadian, or three million U.S. Alex earns one and a half million more.",
-   "start": 1948.803,
-   "end": 1961.274,
-   "f0": 58464,
-   "f1": 58838
+   "start": 1950.779,
+   "end": 1963.25,
+   "f0": 58523,
+   "f1": 58898
   },
   {
    "id": "q03",
    "scene": "taxes",
    "text": "Lifetime income and payroll taxes. Both paid about twenty-five percent of everything they earned. Alex about one point one five million dollars, Chris about seven hundred and eighty thousand in U.S. money.",
-   "start": 1961.994,
-   "end": 1974.53,
-   "f0": 58860,
-   "f1": 59236
+   "start": 1963.97,
+   "end": 1976.506,
+   "f0": 58919,
+   "f1": 59295
   },
   {
    "id": "q04",
    "scene": "health",
    "text": "Health insurance. Alex paid more than three hundred thousand dollars in premiums and deductibles while working, plus Medicare premiums after sixty-five. Chris paid through the same taxes he was already paying.",
-   "start": 1975.25,
-   "end": 1987.182,
-   "f0": 59258,
-   "f1": 59615
+   "start": 1977.226,
+   "end": 1989.158,
+   "f0": 59317,
+   "f1": 59675
   },
   {
    "id": "q05",
    "scene": "house",
    "text": "Housing. Alex's house cost less and took a smaller bite of his income. Chris's took almost a third of his family's income for years, but became his biggest asset.",
-   "start": 1987.902,
-   "end": 1998.119,
-   "f0": 59637,
-   "f1": 59944
+   "start": 1989.878,
+   "end": 2000.095,
+   "f0": 59696,
+   "f1": 60003
   },
   {
    "id": "q06",
    "scene": "nw",
    "text": "Net worth at sixty-five, including their homes. Alex: about one point seven two million dollars. Chris: about two point one five million Canadian. That's about one point four nine million U.S.",
-   "start": 1998.839,
-   "end": 2011.838,
-   "f0": 59965,
-   "f1": 60355
+   "start": 2000.815,
+   "end": 2013.814,
+   "f0": 60024,
+   "f1": 60414
   },
   {
    "id": "q07",
    "scene": "heirs",
    "text": "And what their children inherit, after taxes. Alex's: about one point four seven million dollars. Chris's: about one point six six million Canadian. About one point one five million U.S.",
-   "start": 2012.658,
-   "end": 2025.506,
-   "f0": 60380,
-   "f1": 60765
+   "start": 2014.634,
+   "end": 2027.482,
+   "f0": 60439,
+   "f1": 60824
   },
   {
    "id": "q07b",
    "scene": "heirs",
    "text": "The difference: about three hundred thousand U.S. dollars, in favor of Alex's children.",
-   "start": 2026.426,
-   "end": 2031.814,
-   "f0": 60793,
-   "f1": 60954
+   "start": 2028.402,
+   "end": 2033.79,
+   "f0": 60852,
+   "f1": 61014
   },
   {
    "id": "q08",
    "scene": "verdict",
    "text": "In pure dollars, Alex wins. Higher pay, in a stronger currency, compounded for forty years, is very hard to beat.",
-   "start": 2032.734,
-   "end": 2040.938,
-   "f0": 60982,
-   "f1": 61228
+   "start": 2034.71,
+   "end": 2042.914,
+   "f0": 61041,
+   "f1": 61287
   },
   {
    "id": "q09",
    "scene": "verdict",
    "text": "But that's not the whole story. Chris's life cost less in the moments when life is hardest. When he was born. When his children were babies. When his heart failed. When he lost his job.",
-   "start": 2041.758,
-   "end": 2053.037,
-   "f0": 61253,
-   "f1": 61591
+   "start": 2043.734,
+   "end": 2055.013,
+   "f0": 61312,
+   "f1": 61650
   },
   {
    "id": "q10",
    "scene": "verdict",
    "text": "Alex had more money. Chris had a stronger net under him. Alex carried more risk, and was paid for carrying it.",
-   "start": 2053.757,
-   "end": 2060.649,
-   "f0": 61613,
-   "f1": 61819
+   "start": 2055.733,
+   "end": 2062.625,
+   "f0": 61672,
+   "f1": 61879
   },
   {
    "id": "q11",
    "scene": "caveat",
    "text": "And remember: this was one simulation, with two engineers, in two places, under today's rules. A nurse in Toronto, a teacher in Detroit, a family without insurance, or a different exchange rate could change the result completely.",
-   "start": 2061.569,
-   "end": 2075.206,
-   "f0": 61847,
-   "f1": 62256
+   "start": 2063.545,
+   "end": 2077.182,
+   "f0": 61906,
+   "f1": 62315
   },
   {
    "id": "q12",
    "scene": "end",
    "text": "Two babies were born at exactly the same second. They lived the same life, eighty years, on opposite sides of a river.",
-   "start": 2076.026,
-   "end": 2083.488,
-   "f0": 62281,
-   "f1": 62505
+   "start": 2078.002,
+   "end": 2085.464,
+   "f0": 62340,
+   "f1": 62564
   },
   {
    "id": "q13",
    "scene": "end",
    "text": "The border didn't decide who worked harder. It decided what their work was worth, what their mistakes would cost, and who would catch them if they fell.",
-   "start": 2084.308,
-   "end": 2092.155,
-   "f0": 62529,
-   "f1": 62765
+   "start": 2086.284,
+   "end": 2094.131,
+   "f0": 62589,
+   "f1": 62824
   },
   {
    "id": "q14",
    "scene": "end",
    "text": "So, which life would you choose? The bigger paycheck, or the stronger safety net?",
-   "start": 2093.075,
-   "end": 2097.97,
-   "f0": 62792,
-   "f1": 62939
+   "start": 2095.051,
+   "end": 2099.946,
+   "f0": 62852,
+   "f1": 62998
   }
  ]
 }

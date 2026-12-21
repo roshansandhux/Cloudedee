@@ -85,6 +85,7 @@ import { Doc07Thumb1, Doc07Thumb2, Doc07Thumb3 } from "./videos/doc07-marriage/T
 import { Doc07Full, DOC07_FULL_DUR } from "./videos/doc07-marriage/Full";
 import { Doc08Full, DOC08_FULL_DUR } from "./videos/doc08-billionaire/Full";
 import { Doc09Full, DOC09_FULL_DUR } from "./videos/doc09-payments/Full";
+import { Doc10Full, DOC10_FULL_DUR } from "./videos/doc10-usca/Full";
 import { Doc02Thumb1, Doc02Thumb2, Doc02Thumb3 } from "./videos/doc02-squid/Thumbs";
 import { Doc02Short1, DOC02_SHORT1_DUR } from "./videos/doc02-squid/short1/Short1";
 import { Doc02Short2, DOC02_SHORT2_DUR } from "./videos/doc02-squid/short1/Short2";
@@ -235,6 +236,7 @@ export const Root: React.FC = () => <>
       <Composition id="Doc07Full" component={Doc07Full} durationInFrames={DOC07_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
       <Composition id="Doc08Full" component={Doc08Full} durationInFrames={DOC08_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
       <Composition id="Doc09Full" component={Doc09Full} durationInFrames={DOC09_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
+      <Composition id="Doc10Full" component={Doc10Full} durationInFrames={DOC10_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
       <Composition id="Doc07Thumb1" component={Doc07Thumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc07Thumb2" component={Doc07Thumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="Doc07Thumb3" component={Doc07Thumb3} width={1920} height={1080} fps={30} durationInFrames={1} />

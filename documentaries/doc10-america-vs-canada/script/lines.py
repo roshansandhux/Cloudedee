@@ -91,7 +91,7 @@ LINES = [
 ('f08b', 'prices', 'And the gap between them is about to get stranger. Because now, the government wants its share.', 1.2),
 
 # ---------------- CH7 THE GOVERNMENT TAKES ITS SHARE ----------------
-('g01', 'paystub', "So let's open their paychecks at age thirty-five, when both are still single.", .4),
+('g01', 'paystub', "So let's open their paychecks at age thirty-five. To keep it simple, we'll tax each of them as a single earner.", .4),
 ('g02', 'ustax', "On a hundred and two thousand dollars, Alex pays about thirteen thousand six hundred in federal income tax. Seven thousand eight hundred for Social Security and Medicare. And about four thousand one hundred to Michigan, which has a flat income tax of four point two five percent.", .5),
 ('g03', 'ustax', "Total: about twenty-five thousand five hundred dollars. Exactly twenty-five percent of his salary.", .6),
 ('g03b', 'bananas', "Picture Alex's salary as a hundred bananas. The government takes twenty-five of them. Now picture Chris's salary the same way. His government takes about twenty-six.", 0.6),
@@ -113,7 +113,7 @@ LINES = [
 ('h05', 'loan', "Alex pays about eight hundred and forty dollars a month, and over eleven thousand dollars in interest. Chris pays about one thousand one hundred and thirty Canadian dollars a month, and fifteen thousand in interest.", .6),
 ('h06', 'running', "But the price on the windshield is only the beginning of what this car will cost them.", .5),
 ('h07', 'insure', "Michigan has some of the most expensive car insurance in the United States. Around two thousand seven hundred dollars a year on average. Ontario drivers pay around two thousand five hundred Canadian.", .5),
-('h08', 'running', "Then come gas, oil changes, winter tires, repairs, parking. And every year, the car loses value.", .5),
+('h08', 'running2', "Then come gas, oil changes, winter tires, repairs, parking. And every year, the car loses value.", .5),
 ('h09', 'cardash', "Over six years, each of them will spend more than seventy thousand dollars in their own currency just to own and run this one car. A car isn't really a purchase. It's a subscription.", 1.2),
 ('h10', 'paidoff', 'Six years later, both loans are finally paid off. Both keep driving the same car for another five years, with no payment at all. Those quiet, payment-free years are when both of them start to get ahead.', 1.2),
 
@@ -175,10 +175,10 @@ LINES = [
 ('m07', 'snowball', "To keep it fair, both save the same share: ten percent of their pay, plus a three percent employer match. Every year, from twenty-two to sixty-five, invested in diversified funds.", .5),
 ('m08', 'snowball', "We'll assume their money grows four percent a year after inflation. Over forty-three years, compound growth does most of the work.", .5),
 ('m08b', 'hens', 'Think of every dollar they save as a hen. Each year, the hens lay eggs, and the eggs grow into more hens. By sixty-five, more than half of their flock never came out of their paychecks at all. It came from growth.', 0.5),
-('m09', 'snowball', "At sixty-five, Alex's investments are worth about one point four two million dollars. Chris's: about one point three five million Canadian. About nine hundred and forty thousand U.S. dollars.", .6),
+('m09', 'at65', "At sixty-five, Alex's investments are worth about one point four two million dollars. Chris's: about one point three five million Canadian. About nine hundred and forty thousand U.S. dollars.", .6),
 ('m09b', 'crash', "Of course, real markets don't rise in a straight line. At fifty-eight, a crash wipes thirty percent off both portfolios in a few months. Both feel sick. Both are tempted to sell.", .5),
 ('m09c', 'crash', "Neither does. Within a few years, both accounts recover and climb higher. The biggest risk to their savings was never the market. It was panic.", .6),
-('m10', 'snowball', "Same habits. Same percentage. The difference comes almost entirely from salary.", 1.2),
+('m10', 'samehab', "Same habits. Same percentage. The difference comes almost entirely from salary.", 1.2),
 
 # ---------------- CH13 WHAT IF THEY LOSE EVERYTHING? ----------------
 ('n01', 'email', "Age fifty-two. Tomorrow morning, both receive an email telling them they no longer have a job. Their factories are moving.", .7),
