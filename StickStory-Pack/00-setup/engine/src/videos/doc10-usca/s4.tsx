@@ -353,7 +353,7 @@ const Board: React.FC<{L: SP['L']; upto: number; bars?: boolean}> = ({L, upto, b
             <div style={{width: 260, textAlign: 'right', fontWeight: 900, fontSize: 40, color: !winA ? '#ffd6d3' : '#8a95a6'}}>{r.note ?? fmtMoney(r.b)}</div></div>; })}
       </div>
       {bars && cur && cur.b === 0 && <Stamp x={1300} y={880} at={P(L, cur.id, 0.35)} text="PAID THROUGH TAXES" color="#ffb3ae" size={52} rot={-4} />}
-      {bars && cur?.tip && <Statement text={cur.tip} at={P(L, cur.id, 0.72)} y={740} size={42} />}
+      {bars && cur?.tip && <Statement text={cur.tip} at={P(L, cur.id, 0.5)} y={740} size={42} />}
       {bars && cur && cur.b > 0 && <Svg><PairBars x={420} y={840} w={900} a={cur.a} b={cur.b} max={Math.max(cur.a, cur.b) * 1.1} p={p} la={fmtMoney(cur.a)} lb={fmtMoney(cur.b)} h={60} /></Svg>}
     </>
   );
@@ -378,6 +378,7 @@ const Heirs: React.FC<SP> = ({d, L}) => {
     <AbsoluteFill>
       <DuoBg seed="hr" />
       <div style={{opacity: 1 - 0.88 * gap}}><Board L={L} upto={5} bars={gap <= 0} /></div>
+      <Stamp x={960} y={740} at={P(L, 'q07', 0.18)} out={P(L, 'q07', 0.45)} text="AFTER ALL TAXES" color={T.gold} size={52} rot={-4} />
       {gap > 0 && <Big at={A(L, 'q07b')} y={420} text="≈ $300,000" size={150} color={US} sub="more for Alex's children" />}
     </AbsoluteFill>
   );
