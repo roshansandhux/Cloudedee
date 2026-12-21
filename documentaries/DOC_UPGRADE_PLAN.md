@@ -66,3 +66,15 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
   contactless cards have no battery, powered by the reader's 13.56 MHz field; chip makes a one-time cryptogram;
   merchants are usually paid 1–3 business days later (Stripe, Shopify settlement guides).
 - **doc06 divorce economy (29:33, 2026-12-19):** new divorce kit `src/doc/div.tsx` (cracking Ring, SplitHouse that splits into two tinted halves, BillClock with six-minute ticks, two-column balance Sheets, BankStmt with flagged rows, transaction Net with moving packets, TileUS community-property map, Iceberg of hidden costs, Calendar custody grid, Hourglass, tearing Bill). Score `tools/make_doc06_audio.py` adds a two-voice piano `duet()` that drifts apart, a `neg()` negotiation bed and clock ticks during billing. Every special animation from the brief is in: marriage timeline, house split, billing clock, property division, forensic statements + network, follow the money, retirement race, historical reconstruction, contested-vs-negotiated cost, ripple effect. Lesson: never `git add -A` a documentaries folder – mix/ wavs (340 MB) blocked the push; `documentaries/doc*/audio/mix/` is now gitignored.
+- **doc10 American vs Canadian life (35:07, 2026-12-21):** new kit `src/doc/usca.tsx`, built for side-by-side "two lives" documentaries:
+  - two live financial dashboards (`DashPanel` + `dashAt` keyframes from research/dash.py), shown in every money scene
+  - `Duel`/`Side` split scenes with a per-side currency override (`cur`) for converted amounts
+  - `PairBars` with custom names/colours
+  - CoinStack, Home, RiverMap (Detroit/Windsor), Banana/Hen/Egg analogies, Flag, Baby
+  - scoreboard `Board` built row by row
+
+  The lifetime model (`research/model.py`) decided the winner; it was not scripted beforehand. Score `tools/make_doc10_audio.py` mixes doc09's lux/tense/clock cues with doc06's `fam()`/`neg()` beds, plus `hole()` dips before every reveal.
+
+  Lessons:
+  - Person is HTML-positioned: never nest it inside `<Svg>`.
+  - Keep bottom corners free when dashboards are on screen.
