@@ -1,0 +1,1304 @@
+{
+ "total": 1523.343,
+ "frames": 45700,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Oldest Human Who Ever Lived",
+   "f0": 2741,
+   "f1": 2843
+  },
+  {
+   "n": 2,
+   "title": "Why Your Body Starts Aging",
+   "f0": 6558,
+   "f1": 6660
+  },
+  {
+   "n": 3,
+   "title": "The Invisible Damage Inside You",
+   "f0": 10322,
+   "f1": 10424
+  },
+  {
+   "n": 4,
+   "title": "The Cellular Clock",
+   "f0": 14566,
+   "f1": 14668
+  },
+  {
+   "n": 5,
+   "title": "Why Your Body Can't Repair Everything",
+   "f0": 17542,
+   "f1": 17644
+  },
+  {
+   "n": 6,
+   "title": "The Cells That Refuse to Die",
+   "f0": 21470,
+   "f1": 21572
+  },
+  {
+   "n": 7,
+   "title": "Why Cancer Makes Immortality Difficult",
+   "f0": 24421,
+   "f1": 24523
+  },
+  {
+   "n": 8,
+   "title": "Animals That Live for Centuries",
+   "f0": 27524,
+   "f1": 27626
+  },
+  {
+   "n": 9,
+   "title": "What Would Kill a 150-Year-Old?",
+   "f0": 31967,
+   "f1": 32069
+  },
+  {
+   "n": 10,
+   "title": "Can Scientists Reverse Aging?",
+   "f0": 35353,
+   "f1": 35455
+  },
+  {
+   "n": 11,
+   "title": "What If Humans Lived for 200 Years?",
+   "f0": 39363,
+   "f1": 39465
+  },
+  {
+   "n": 12,
+   "title": "Would You Really Want To?",
+   "f0": 42203,
+   "f1": 42305
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "cake",
+   "text": "Imagine waking up tomorrow morning on your two hundredth birthday.",
+   "start": 1.2,
+   "end": 5.063,
+   "f0": 36,
+   "f1": 152
+  },
+  {
+   "id": "k02",
+   "scene": "mirror",
+   "text": "You open your eyes. You get out of bed. You walk toward the bathroom mirror. And somehow, the person staring back at you looks barely fifty.",
+   "start": 5.983,
+   "end": 15.099,
+   "f0": 179,
+   "f1": 453
+  },
+  {
+   "id": "k03",
+   "scene": "memories",
+   "text": "You still remember your childhood. Your first day of school. Your first job. Your first love. But all of those things happened more than a hundred and fifty years ago.",
+   "start": 15.919,
+   "end": 25.74,
+   "f0": 478,
+   "f1": 772
+  },
+  {
+   "id": "k04",
+   "scene": "timelapse",
+   "text": "You've watched entire generations come and go. You've seen countries change, technologies disappear, and inventions arrive that nobody could have imagined when you were born.",
+   "start": 26.56,
+   "end": 36.178,
+   "f0": 797,
+   "f1": 1085
+  },
+  {
+   "id": "k05",
+   "scene": "careers",
+   "text": "You've had enough time to become a doctor, retire, become an astronaut, retire again, and start an entirely different career. And you might still have decades left.",
+   "start": 36.898,
+   "end": 46.914,
+   "f0": 1107,
+   "f1": 1407
+  },
+  {
+   "id": "k06",
+   "scene": "compare",
+   "text": "Sounds impossible, right? Well, here's the strange part. Some animals on this planet can live for more than two hundred years. And one kind of shark may reach nearly four hundred.",
+   "start": 47.834,
+   "end": 58.425,
+   "f0": 1435,
+   "f1": 1753
+  },
+  {
+   "id": "k07",
+   "scene": "compare",
+   "text": "Meanwhile, despite everything humans have achieved, no verified human has ever reached one hundred and twenty-three.",
+   "start": 59.245,
+   "end": 65.778,
+   "f0": 1777,
+   "f1": 1973
+  },
+  {
+   "id": "k08",
+   "scene": "medic",
+   "text": "We can replace failing organs. We can operate on a beating heart. We can read the genetic instructions that built your body. Yet we still can't stop ourselves from growing old.",
+   "start": 66.798,
+   "end": 76.843,
+   "f0": 2004,
+   "f1": 2305
+  },
+  {
+   "id": "k09",
+   "scene": "why",
+   "text": "Why? What is happening inside your body, right now, that stands between you and two centuries? And could the first person to reach two hundred already be alive today?",
+   "start": 77.863,
+   "end": 88.343,
+   "f0": 2336,
+   "f1": 2650
+  },
+  {
+   "id": "k10",
+   "scene": "why",
+   "text": "Let's find out.",
+   "start": 89.163,
+   "end": 89.933,
+   "f0": 2675,
+   "f1": 2698
+  },
+  {
+   "id": "a01",
+   "scene": "jeanne",
+   "text": "On February twenty-first, 1875, a girl named Jeanne Calment was born in Arles, in the south of France.",
+   "start": 94.753,
+   "end": 101.827,
+   "f0": 2843,
+   "f1": 3055
+  },
+  {
+   "id": "a02",
+   "scene": "jeanne",
+   "text": "The Eiffel Tower hadn't been built. There were no airplanes. The car, as we know it, hadn't even been invented.",
+   "start": 102.447,
+   "end": 109.325,
+   "f0": 3073,
+   "f1": 3280
+  },
+  {
+   "id": "a03",
+   "scene": "jtime",
+   "text": "Jeanne lived through two world wars, the arrival of television, the first footsteps on the Moon, and the birth of the World Wide Web.",
+   "start": 110.045,
+   "end": 117.778,
+   "f0": 3301,
+   "f1": 3533
+  },
+  {
+   "id": "a04",
+   "scene": "jage",
+   "text": "When she died in 1997, she was one hundred and twenty-two years and one hundred and sixty-four days old. She is still the oldest person ever verified.",
+   "start": 118.598,
+   "end": 128.394,
+   "f0": 3558,
+   "f1": 3852
+  },
+  {
+   "id": "a05",
+   "scene": "jage",
+   "text": "Some researchers have questioned her record, but experts who re-checked the evidence stand by it. And nobody else in history has even reached a hundred and twenty.",
+   "start": 129.214,
+   "end": 138.04,
+   "f0": 3876,
+   "f1": 4141
+  },
+  {
+   "id": "a06",
+   "scene": "gap",
+   "text": "Right now, in December 2026, the oldest living person is a hundred and sixteen. And even Jeanne was almost seventy-eight years short of two hundred.",
+   "start": 138.86,
+   "end": 147.985,
+   "f0": 4166,
+   "f1": 4440
+  },
+  {
+   "id": "a07",
+   "scene": "rising",
+   "text": "But wait. Haven't humans been living longer and longer? Average life expectancy around the world has more than doubled since 1900. So isn't it just a matter of time before someone reaches one fifty, then one eighty, then two hundred?",
+   "start": 149.005,
+   "end": 163.176,
+   "f0": 4470,
+   "f1": 4895
+  },
+  {
+   "id": "a08",
+   "scene": "village",
+   "text": "There's a problem with that idea. Imagine a village with ten children. Five die as babies, from disease. The other five live to eighty.",
+   "start": 163.996,
+   "end": 172.793,
+   "f0": 4920,
+   "f1": 5184
+  },
+  {
+   "id": "a09",
+   "scene": "village",
+   "text": "The average lifespan in that village is about forty. Not because people get old at forty, but because so many never get the chance to grow old.",
+   "start": 173.513,
+   "end": 181.837,
+   "f0": 5205,
+   "f1": 5455
+  },
+  {
+   "id": "a10",
+   "scene": "village2",
+   "text": "Now give the village clean water, vaccines and antibiotics. All ten children live to eighty. The average doubles. But look at the oldest person in the village. Still eighty.",
+   "start": 182.657,
+   "end": 193.821,
+   "f0": 5480,
+   "f1": 5815
+  },
+  {
+   "id": "a11",
+   "scene": "ceiling",
+   "text": "That's the difference between average life expectancy and maximum lifespan. Medicine has been brilliant at helping more people reach old age. Moving the far edge of old age is a much harder problem.",
+   "start": 194.741,
+   "end": 206.556,
+   "f0": 5842,
+   "f1": 6197
+  },
+  {
+   "id": "a12",
+   "scene": "ceiling",
+   "text": "To see why, we have to go inside the body. And the first surprise is this: aging doesn't start when your hair turns gray. It's at work for years before you notice.",
+   "start": 207.376,
+   "end": 217.274,
+   "f0": 6221,
+   "f1": 6518
+  },
+  {
+   "id": "b01",
+   "scene": "elias",
+   "text": "Meet Elias. He's fictional, he's twenty-five, and he wants to live to two hundred. We'll follow his body, decade by decade, and see what gets in his way.",
+   "start": 221.994,
+   "end": 231.512,
+   "f0": 6660,
+   "f1": 6945
+  },
+  {
+   "id": "b02",
+   "scene": "car",
+   "text": "Think of a brand-new car. On day one, the engine purrs, the brakes bite, and every part does its job. Now drive it every single day for eighty years. The engine wears. The metal rusts. The wiring fails.",
+   "start": 232.332,
+   "end": 246.885,
+   "f0": 6970,
+   "f1": 7407
+  },
+  {
+   "id": "b03",
+   "scene": "repair",
+   "text": "But Elias has something no car has. He can repair himself. Cut his finger, and the skin closes. Break a bone, and the body rebuilds it.",
+   "start": 247.705,
+   "end": 256.974,
+   "f0": 7431,
+   "f1": 7709
+  },
+  {
+   "id": "b04",
+   "scene": "repair",
+   "text": "In fact, your body replaces around three hundred and thirty billion cells every day. That's almost four million every second.",
+   "start": 257.694,
+   "end": 266.045,
+   "f0": 7731,
+   "f1": 7981
+  },
+  {
+   "id": "b05",
+   "scene": "city",
+   "text": "So here's the obvious question. If your body can repair itself, why can't it just keep going forever?",
+   "start": 266.865,
+   "end": 272.813,
+   "f0": 8006,
+   "f1": 8184
+  },
+  {
+   "id": "b06",
+   "scene": "city",
+   "text": "Picture your body as a city, with millions of buildings. Every day, maintenance crews fix the roads, replace the windows, clean the streets, and repair the power lines. For decades, it works beautifully.",
+   "start": 273.633,
+   "end": 286.133,
+   "f0": 8209,
+   "f1": 8584
+  },
+  {
+   "id": "b07",
+   "scene": "city2",
+   "text": "Then, slowly, the trucks start breaking down. Some crews get slower. Some damage gets buried where nobody can reach it. And one day, the maintenance department needs maintenance.",
+   "start": 286.853,
+   "end": 298.586,
+   "f0": 8606,
+   "f1": 8958
+  },
+  {
+   "id": "b08",
+   "scene": "systems",
+   "text": "That is one of the central problems of aging. Damage builds up, while the systems that manage the damage get weaker. Tissues regenerate less. Broken proteins pile up. Cells stop answering each other's signals.",
+   "start": 299.506,
+   "end": 312.944,
+   "f0": 8985,
+   "f1": 9388
+  },
+  {
+   "id": "b09",
+   "scene": "hallmarks",
+   "text": "In 2023, a major scientific review listed twelve hallmarks of aging. Twelve different processes, including DNA damage, exhausted stem cells, and failing cellular power plants, all tangled together.",
+   "start": 313.764,
+   "end": 326.93,
+   "f0": 9413,
+   "f1": 9808
+  },
+  {
+   "id": "b10",
+   "scene": "hallmarks",
+   "text": "And that's what makes aging so hard to fix. There isn't one broken part to replace. There are twelve, and each one pulls on the others.",
+   "start": 327.65,
+   "end": 336.669,
+   "f0": 9829,
+   "f1": 10100
+  },
+  {
+   "id": "b11",
+   "scene": "dive",
+   "text": "So let's start with the one hiding inside almost every cell Elias has. His DNA.",
+   "start": 337.489,
+   "end": 342.739,
+   "f0": 10125,
+   "f1": 10282
+  },
+  {
+   "id": "c01",
+   "scene": "book",
+   "text": "Think of your DNA as an enormous instruction manual. About three billion letters, packed into a space far too small to see. It tells your cells how to build proteins, repair tissue, and keep you alive.",
+   "start": 347.459,
+   "end": 360.166,
+   "f0": 10424,
+   "f1": 10805
+  },
+  {
+   "id": "c02",
+   "scene": "book",
+   "text": "And every time a cell divides, it has to copy the whole thing first.",
+   "start": 360.886,
+   "end": 365.091,
+   "f0": 10827,
+   "f1": 10953
+  },
+  {
+   "id": "c03",
+   "scene": "copy",
+   "text": "Imagine copying an encyclopedia by hand, again and again, for decades. Sooner or later, you'd make mistakes. Your cells have proofreaders that catch almost all of them. Almost.",
+   "start": 365.811,
+   "end": 377.736,
+   "f0": 10974,
+   "f1": 11332
+  },
+  {
+   "id": "c04",
+   "scene": "damage",
+   "text": "But copying isn't the only danger. Sunlight damages DNA. So does smoke. So does the ordinary chemistry of being alive. By some estimates, each of your cells takes tens of thousands of tiny hits every single day.",
+   "start": 378.656,
+   "end": 392.824,
+   "f0": 11360,
+   "f1": 11785
+  },
+  {
+   "id": "c05",
+   "scene": "damage",
+   "text": "Nearly all of them get fixed. A few don't. And occasionally, a wrong letter becomes permanent.",
+   "start": 393.644,
+   "end": 400.121,
+   "f0": 11809,
+   "f1": 12004
+  },
+  {
+   "id": "c06",
+   "scene": "bread",
+   "text": "How bad can one mistake be? Imagine a bread recipe that calls for one teaspoon of salt. Somewhere in the copying, the one becomes a ten. Same recipe. Same ingredients. Terrible bread.",
+   "start": 400.941,
+   "end": 413.387,
+   "f0": 12028,
+   "f1": 12402
+  },
+  {
+   "id": "c07",
+   "scene": "muts",
+   "text": "Most of these changes do nothing you'd ever notice. Some disturb how a cell works. And certain combinations, in the wrong cell, can lead to cancer. We'll come back to that one, because it may be the biggest obstacle of all.",
+   "start": 414.207,
+   "end": 427.592,
+   "f0": 12426,
+   "f1": 12828
+  },
+  {
+   "id": "c08",
+   "scene": "protein",
+   "text": "DNA isn't the only thing wearing out. Your cells run on proteins, thousands of tiny tools that only work if they're folded into the right shape. A bent key won't open the lock.",
+   "start": 428.512,
+   "end": 439.545,
+   "f0": 12855,
+   "f1": 13186
+  },
+  {
+   "id": "c09",
+   "scene": "protein",
+   "text": "Your body recycles most of the broken ones. But the recycling crew slows down with age, and the trash starts to pile up.",
+   "start": 440.265,
+   "end": 447.384,
+   "f0": 13208,
+   "f1": 13422
+  },
+  {
+   "id": "c10",
+   "scene": "eye",
+   "text": "There's one place you can actually see it. The lens of your eye. The proteins at its center were made before you were born, and you keep them for life. When they get damaged, they clump together, and the lens turns cloudy. That's a cataract.",
+   "start": 448.204,
+   "end": 462.662,
+   "f0": 13446,
+   "f1": 13880
+  },
+  {
+   "id": "c11",
+   "scene": "eye",
+   "text": "By eighty, more than half of Americans have had one, or had surgery to fix it. Surgeons can swap in an artificial lens. Now imagine having to do that for every system in the body. For two hundred years.",
+   "start": 463.482,
+   "end": 476.387,
+   "f0": 13904,
+   "f1": 14292
+  },
+  {
+   "id": "c12",
+   "scene": "tips",
+   "text": "Elias is forty-five now. He feels fine. But at the tips of his chromosomes, something is getting shorter.",
+   "start": 477.307,
+   "end": 484.2,
+   "f0": 14319,
+   "f1": 14526
+  },
+  {
+   "id": "d01",
+   "scene": "lace",
+   "text": "Look at the end of a shoelace. That little plastic tip stops the threads from fraying. Your chromosomes have tips too. They're called telomeres.",
+   "start": 488.92,
+   "end": 497.491,
+   "f0": 14668,
+   "f1": 14925
+  },
+  {
+   "id": "d02",
+   "scene": "shorten",
+   "text": "They stop the ends of your chromosomes from being mistaken for broken DNA. But in many of your cells, every division leaves them a little shorter.",
+   "start": 498.211,
+   "end": 506.47,
+   "f0": 14946,
+   "f1": 15194
+  },
+  {
+   "id": "d03",
+   "scene": "dish",
+   "text": "In the 1960s, a biologist named Leonard Hayflick noticed that ordinary human cells in a dish divide around forty to sixty times. And then they stop.",
+   "start": 507.29,
+   "end": 517.038,
+   "f0": 15219,
+   "f1": 15511
+  },
+  {
+   "id": "d04",
+   "scene": "dish",
+   "text": "When telomeres get too short, the cell reads it as danger, and it puts on the brakes for good. It's a safety mechanism. A cell that can't protect its chromosomes isn't allowed to make copies of itself.",
+   "start": 517.858,
+   "end": 529.271,
+   "f0": 15536,
+   "f1": 15878
+  },
+  {
+   "id": "d05",
+   "scene": "enzyme",
+   "text": "So here's the tempting idea. If short telomeres help wear us out, why not just make them longer? Your body already knows how. There's an enzyme that rebuilds them, called telomerase.",
+   "start": 530.091,
+   "end": 541.481,
+   "f0": 15903,
+   "f1": 16244
+  },
+  {
+   "id": "d06",
+   "scene": "rogue",
+   "text": "But guess who else loves telomerase. Cancer. Close to nine out of ten human cancers switch it back on, so they can keep dividing with no limit.",
+   "start": 542.301,
+   "end": 551.913,
+   "f0": 16269,
+   "f1": 16557
+  },
+  {
+   "id": "d07",
+   "scene": "rogue",
+   "text": "The same tool that could help your tissues renew themselves could also hand a dangerous cell the keys.",
+   "start": 552.633,
+   "end": 558.14,
+   "f0": 16579,
+   "f1": 16744
+  },
+  {
+   "id": "d08",
+   "scene": "noclock",
+   "text": "And there's one more thing you should know. There is no countdown in your body that hits zero on your hundred and twentieth birthday. Telomere length can't tell you when you'll die. Lab mice have much longer telomeres than we do, and they rarely live past three.",
+   "start": 558.96,
+   "end": 573.263,
+   "f0": 16769,
+   "f1": 17198
+  },
+  {
+   "id": "d09",
+   "scene": "balance",
+   "text": "Your body isn't a clock. It's a balancing act, between renewing itself and protecting itself. Push one side too hard, and the other side falls.",
+   "start": 574.083,
+   "end": 583.429,
+   "f0": 17222,
+   "f1": 17503
+  },
+  {
+   "id": "e01",
+   "scene": "parts",
+   "text": "So what if Elias could order a full set of spare parts? A younger heart. Fresh kidneys. Strong muscles. Clean lungs. Would he be young again?",
+   "start": 588.149,
+   "end": 598.556,
+   "f0": 17644,
+   "f1": 17957
+  },
+  {
+   "id": "e02",
+   "scene": "parts",
+   "text": "Not quite. Because a lot of aging happens at a scale no surgeon can reach.",
+   "start": 599.376,
+   "end": 604.715,
+   "f0": 17981,
+   "f1": 18141
+  },
+  {
+   "id": "e03",
+   "scene": "mito",
+   "text": "Zoom into one of his cells, and you can find hundreds, sometimes thousands, of tiny structures called mitochondria. They turn food into usable energy. Think of them as generators, powering the whole city.",
+   "start": 605.435,
+   "end": 617.75,
+   "f0": 18163,
+   "f1": 18533
+  },
+  {
+   "id": "e04",
+   "scene": "mito",
+   "text": "With age, some of those generators get damaged. They make less power, and more mess. And when the lights flicker in enough buildings, the whole city feels it.",
+   "start": 618.47,
+   "end": 628.009,
+   "f0": 18554,
+   "f1": 18840
+  },
+  {
+   "id": "e05",
+   "scene": "stem",
+   "text": "Then there are the stem cells, the body's spare builders. Some make new blood. Some repair muscle. Some rebuild the lining of your gut every few days. As the years pass, many of them slow down, or run out.",
+   "start": 628.829,
+   "end": 642.598,
+   "f0": 18865,
+   "f1": 19278
+  },
+  {
+   "id": "e06",
+   "scene": "knee",
+   "text": "That's one reason a scraped knee at eight is gone in days, and a bad fall at eighty can take months.",
+   "start": 643.318,
+   "end": 649.409,
+   "f0": 19300,
+   "f1": 19482
+  },
+  {
+   "id": "e07",
+   "scene": "reserve",
+   "text": "But here's what really matters. When you're young, your body carries a huge amount of spare capacity. Your heart can pump far more than it needs at rest. Your lungs, your kidneys, and your immune system all have extra room.",
+   "start": 650.229,
+   "end": 663.589,
+   "f0": 19507,
+   "f1": 19908
+  },
+  {
+   "id": "e08",
+   "scene": "bounce",
+   "text": "Scientists call the ability to take a hit and bounce back, resilience. In 2021, one team tracked how long people's blood markers took to recover from stress. The older the person, the slower the recovery.",
+   "start": 664.309,
+   "end": 676.988,
+   "f0": 19929,
+   "f1": 20310
+  },
+  {
+   "id": "e09",
+   "scene": "bounce",
+   "text": "When they stretched that trend forward, the ability to recover disappeared completely, somewhere between a hundred and twenty and a hundred and fifty. It's a model, not a deadline. But it's a warning.",
+   "start": 677.708,
+   "end": 689.67,
+   "f0": 20331,
+   "f1": 20690
+  },
+  {
+   "id": "e10",
+   "scene": "domino",
+   "text": "Because when resilience is gone, small problems become big ones. An infection keeps you in bed. Bed makes you weaker. Weakness makes you fall. And a fall can start everything again, only worse.",
+   "start": 690.59,
+   "end": 704.266,
+   "f0": 20718,
+   "f1": 21128
+  },
+  {
+   "id": "e11",
+   "scene": "sixty",
+   "text": "At sixty, Elias still bounces back. But inside him, something strange has been collecting. Cells that stopped working, and refuse to leave.",
+   "start": 705.086,
+   "end": 714.331,
+   "f0": 21153,
+   "f1": 21430
+  },
+  {
+   "id": "f01",
+   "scene": "factory",
+   "text": "Imagine a factory. One day, a machine gets damaged, so it shuts itself down. Smart. Better no products than dangerous ones.",
+   "start": 719.051,
+   "end": 727.936,
+   "f0": 21572,
+   "f1": 21838
+  },
+  {
+   "id": "f02",
+   "scene": "factory",
+   "text": "But nobody removes it. It just sits there, taking up space, leaking fumes that make the machines around it run badly too.",
+   "start": 728.656,
+   "end": 736.378,
+   "f0": 21860,
+   "f1": 22091
+  },
+  {
+   "id": "f03",
+   "scene": "zombie",
+   "text": "Something like that happens in your body. Damaged or stressed cells can enter a state called senescence. They stop dividing, but they don't die. Scientists have a nickname for them. Zombie cells.",
+   "start": 737.198,
+   "end": 749.306,
+   "f0": 22116,
+   "f1": 22479
+  },
+  {
+   "id": "f04",
+   "scene": "good",
+   "text": "They're not all villains. Stopping a damaged cell from copying itself helps protect you from cancer. And some of these cells even help wounds heal.",
+   "start": 750.126,
+   "end": 758.235,
+   "f0": 22504,
+   "f1": 22747
+  },
+  {
+   "id": "f05",
+   "scene": "good",
+   "text": "The trouble starts when they pile up. They leak signals that irritate the cells around them, and feed a slow, constant inflammation that comes with age.",
+   "start": 758.955,
+   "end": 767.415,
+   "f0": 22769,
+   "f1": 23022
+  },
+  {
+   "id": "f06",
+   "scene": "mice",
+   "text": "So scientists asked a wild question. What if you could clear them out?",
+   "start": 768.235,
+   "end": 772.459,
+   "f0": 23047,
+   "f1": 23174
+  },
+  {
+   "id": "f07",
+   "scene": "mice",
+   "text": "In one study, old mice, roughly the equivalent of a seventy-five to ninety-year-old person, were given a drug combination that removes some of these cells. After treatment, they survived about thirty-six percent longer than untreated mice.",
+   "start": 773.279,
+   "end": 786.79,
+   "f0": 23198,
+   "f1": 23604
+  },
+  {
+   "id": "f08",
+   "scene": "but",
+   "text": "But a mouse is not a person. Human trials are still small and early. Remove the wrong cells, and you could break something useful. Nobody has shown that this makes people live longer.",
+   "start": 787.61,
+   "end": 798.702,
+   "f0": 23628,
+   "f1": 23961
+  },
+  {
+   "id": "f09",
+   "scene": "but",
+   "text": "Still, think about what those mice mean. At least some parts of aging aren't fixed. They can be nudged.",
+   "start": 799.522,
+   "end": 806.133,
+   "f0": 23986,
+   "f1": 24184
+  },
+  {
+   "id": "f10",
+   "scene": "enemy",
+   "text": "Which brings us to the enemy that waits behind almost every solution. And it's made of us.",
+   "start": 807.053,
+   "end": 812.727,
+   "f0": 24212,
+   "f1": 24382
+  },
+  {
+   "id": "g01",
+   "scene": "diner",
+   "text": "Imagine you run a restaurant that makes a thousand sandwiches a day. You've got inspectors checking every ingredient and every plate. You're very, very good.",
+   "start": 817.447,
+   "end": 826.871,
+   "f0": 24523,
+   "f1": 24806
+  },
+  {
+   "id": "g02",
+   "scene": "diner",
+   "text": "Now keep that restaurant open for two hundred years. That's seventy-three million sandwiches. How many dangerous ones does it take to ruin you? Just one.",
+   "start": 827.591,
+   "end": 837.619,
+   "f0": 24828,
+   "f1": 25129
+  },
+  {
+   "id": "g03",
+   "scene": "guards",
+   "text": "That's the problem your body faces with cancer. Every time a cell divides, there's a tiny chance of a harmful change. Most are repaired. Some damaged cells are ordered to shut down, or to destroy themselves. Your immune system hunts down others.",
+   "start": 838.539,
+   "end": 852.906,
+   "f0": 25156,
+   "f1": 25587
+  },
+  {
+   "id": "g04",
+   "scene": "guards",
+   "text": "But sometimes, one cell picks up the right combination of wrong changes, slips past every guard, and starts to grow.",
+   "start": 853.626,
+   "end": 861.013,
+   "f0": 25609,
+   "f1": 25830
+  },
+  {
+   "id": "g05",
+   "scene": "agerisk",
+   "text": "And time is on its side. In the United States, half of all people diagnosed with cancer are sixty-seven or older.",
+   "start": 861.833,
+   "end": 868.73,
+   "f0": 25855,
+   "f1": 26062
+  },
+  {
+   "id": "g06",
+   "scene": "trap",
+   "text": "So this is the trap. To live two hundred years, Elias needs cells that can keep renewing for centuries. But cells that keep renewing without limits sound an awful lot like cancer.",
+   "start": 869.55,
+   "end": 880.438,
+   "f0": 26087,
+   "f1": 26413
+  },
+  {
+   "id": "g07",
+   "scene": "peto",
+   "text": "And now, a mystery. If every cell is a risk, then bigger animals, with more cells, should get far more cancer. An elephant should be full of tumors. A whale should barely make it to adulthood.",
+   "start": 881.358,
+   "end": 893.42,
+   "f0": 26441,
+   "f1": 26803
+  },
+  {
+   "id": "g08",
+   "scene": "peto",
+   "text": "But that's not what happens. It's called Peto's paradox. Elephants seem to die of cancer less often than we do, possibly because they carry at least twenty copies of a gene that stops damaged cells. We have one.",
+   "start": 894.24,
+   "end": 907.334,
+   "f0": 26827,
+   "f1": 27220
+  },
+  {
+   "id": "g09",
+   "scene": "ice",
+   "text": "So nature has already solved problems that we haven't. And one of the best solutions of all may be swimming in the dark, under Arctic ice.",
+   "start": 908.154,
+   "end": 916.134,
+   "f0": 27245,
+   "f1": 27484
+  },
+  {
+   "id": "h01",
+   "scene": "shark",
+   "text": "Somewhere in the freezing dark of the North Atlantic, there may be a shark that was alive before the United States was a country. Meet the Greenland shark.",
+   "start": 920.854,
+   "end": 930.225,
+   "f0": 27626,
+   "f1": 27907
+  },
+  {
+   "id": "h02",
+   "scene": "shark",
+   "text": "It can grow to about five meters long, but it grows less than a centimeter a year. And females may not be ready to have babies until they're around a hundred and fifty.",
+   "start": 930.945,
+   "end": 940.376,
+   "f0": 27928,
+   "f1": 28211
+  },
+  {
+   "id": "h03",
+   "scene": "lens",
+   "text": "How do you ask a shark its age? In 2016, scientists looked inside its eyes. The center of the lens forms before birth and is never replaced, just like yours. So the carbon inside it is a time stamp.",
+   "start": 941.196,
+   "end": 954.956,
+   "f0": 28236,
+   "f1": 28649
+  },
+  {
+   "id": "h04",
+   "scene": "lens",
+   "text": "The biggest shark they tested was estimated at about three hundred and ninety-two years old, give or take a hundred and twenty. Even at the low end, that's two hundred and seventy-two.",
+   "start": 955.776,
+   "end": 965.908,
+   "f0": 28673,
+   "f1": 28977
+  },
+  {
+   "id": "h05",
+   "scene": "newton",
+   "text": "If that middle estimate is right, this animal was already swimming before Isaac Newton was born.",
+   "start": 966.728,
+   "end": 972.326,
+   "f0": 29002,
+   "f1": 29170
+  },
+  {
+   "id": "h06",
+   "scene": "slow",
+   "text": "But a shark's life runs at a very different speed. It's cold, it's slow, and it isn't a mammal. So let's find someone closer to home.",
+   "start": 973.146,
+   "end": 982.394,
+   "f0": 29194,
+   "f1": 29472
+  },
+  {
+   "id": "h07",
+   "scene": "whale",
+   "text": "The bowhead whale. Warm-blooded. Breathes air. Nurses its young. And it can live for more than two hundred years.",
+   "start": 983.214,
+   "end": 992.192,
+   "f0": 29496,
+   "f1": 29766
+  },
+  {
+   "id": "h08",
+   "scene": "lance",
+   "text": "There's a remarkable clue. In 2007, Alaskan hunters found a piece of an old weapon inside a bowhead. It came from a type of explosive lance patented in 1879. That whale had probably been carrying it for more than a century.",
+   "start": 993.012,
+   "end": 1007.936,
+   "f0": 29790,
+   "f1": 30238
+  },
+  {
+   "id": "h09",
+   "scene": "fix",
+   "text": "A bowhead has vastly more cells than you do, and it lives far longer. So why isn't it full of tumors? In 2025, a study in the journal Nature found a surprise. Its cells aren't better at destroying themselves. They're better at fixing their DNA.",
+   "start": 1008.856,
+   "end": 1024.715,
+   "f0": 30266,
+   "f1": 30741
+  },
+  {
+   "id": "h10",
+   "scene": "twofab",
+   "text": "Picture two factories. One throws away anything with a flaw. The other has incredible repair technicians, who fix it so well, you'd never know. The elephant looks more like the first factory. The bowhead looks more like the second.",
+   "start": 1025.535,
+   "end": 1039.24,
+   "f0": 30766,
+   "f1": 31177
+  },
+  {
+   "id": "h11",
+   "scene": "borrow",
+   "text": "Could we just borrow the whale's trick? When scientists put one of its repair proteins into human cells in the lab, repair improved. But a dish is not a body. Evolution tuned that whale over millions of years, for a completely different life.",
+   "start": 1040.06,
+   "end": 1055.077,
+   "f0": 31202,
+   "f1": 31652
+  },
+  {
+   "id": "h12",
+   "scene": "proof",
+   "text": "Still, the whale proves something extraordinary. A mammal living for two hundred years isn't science fiction. It's happening right now.",
+   "start": 1055.897,
+   "end": 1064.239,
+   "f0": 31677,
+   "f1": 31927
+  },
+  {
+   "id": "i01",
+   "scene": "p150",
+   "text": "So let's cheat. Let's say science somehow carries Elias to his hundred and fiftieth birthday. This part is imaginary. No verified human has come close.",
+   "start": 1068.959,
+   "end": 1079.52,
+   "f0": 32069,
+   "f1": 32386
+  },
+  {
+   "id": "i02",
+   "scene": "scan",
+   "text": "He's beaten cancer twice. His heart is still beating. But what does the rest of him look like?",
+   "start": 1080.24,
+   "end": 1086.548,
+   "f0": 32407,
+   "f1": 32596
+  },
+  {
+   "id": "i03",
+   "scene": "scan",
+   "text": "His muscles have been shrinking since his thirties. His bones are thinner. His blood vessels are stiffer. His kidneys filter less. His immune system struggles with new threats. And his brain has carried a hundred and fifty years of wear.",
+   "start": 1087.268,
+   "end": 1101.753,
+   "f0": 32618,
+   "f1": 33053
+  },
+  {
+   "id": "i04",
+   "scene": "three",
+   "text": "And here's the cruel part. Curing one disease doesn't cure aging. A well-known longevity researcher has estimated that if we cured every form of cancer, average life expectancy would rise by only about three years.",
+   "start": 1102.573,
+   "end": 1115.597,
+   "f0": 33077,
+   "f1": 33468
+  },
+  {
+   "id": "i05",
+   "scene": "three",
+   "text": "Three years. Because if cancer doesn't get you, heart disease, infection or dementia is standing right behind it.",
+   "start": 1116.517,
+   "end": 1123.923,
+   "f0": 33496,
+   "f1": 33718
+  },
+  {
+   "id": "i06",
+   "scene": "linked",
+   "text": "Replace the heart? Fine. What about the vessels it pumps into? The brain it feeds? Everything is connected, and everything is the same age.",
+   "start": 1124.743,
+   "end": 1133.853,
+   "f0": 33742,
+   "f1": 34016
+  },
+  {
+   "id": "i07",
+   "scene": "coin",
+   "text": "Then there's the math. Among people who live past a hundred and five, the chance of dying within a year is roughly fifty percent. It's a coin flip.",
+   "start": 1134.673,
+   "end": 1143.058,
+   "f0": 34040,
+   "f1": 34292
+  },
+  {
+   "id": "i08",
+   "scene": "coin",
+   "text": "Take one million people that old, and flip a coin for each of them, every year. After one year, five hundred thousand are left. After ten years, about a thousand. After twenty, statistically, fewer than one.",
+   "start": 1143.778,
+   "end": 1156.579,
+   "f0": 34313,
+   "f1": 34697
+  },
+  {
+   "id": "i09",
+   "scene": "odds",
+   "text": "To get from a hundred and ten to two hundred, you'd have to win that coin flip ninety times in a row. The odds are around one in a thousand trillion trillion.",
+   "start": 1157.499,
+   "end": 1166.771,
+   "f0": 34725,
+   "f1": 35003
+  },
+  {
+   "id": "i10",
+   "scene": "hill",
+   "text": "So there doesn't need to be a wall. A steep enough hill does the same job. Getting to two hundred means changing the hill. Changing how fast we age.",
+   "start": 1167.691,
+   "end": 1177.111,
+   "f0": 35031,
+   "f1": 35313
+  },
+  {
+   "id": "j01",
+   "scene": "clinic",
+   "text": "Now imagine Elias walks into a clinic on his eightieth birthday. The doctor doesn't treat a disease. She offers to give his cells back some of the abilities they had decades ago. Could that ever be real?",
+   "start": 1181.831,
+   "end": 1193.911,
+   "f0": 35455,
+   "f1": 35817
+  },
+  {
+   "id": "j02",
+   "scene": "rapa",
+   "text": "There are real clues. In 2009, scientists gave a drug called rapamycin to mice that were already old, about the mouse version of sixty. They still lived longer. By one measure of maximum lifespan, fourteen percent longer for females, and nine percent for males.",
+   "start": 1194.731,
+   "end": 1211.147,
+   "f0": 35842,
+   "f1": 36334
+  },
+  {
+   "id": "j03",
+   "scene": "rapa",
+   "text": "But in people, that drug can weaken the immune system, and nobody has proved that it slows human aging.",
+   "start": 1211.867,
+   "end": 1217.564,
+   "f0": 36356,
+   "f1": 36527
+  },
+  {
+   "id": "j04",
+   "scene": "books",
+   "text": "Others are looking at the instructions themselves. Imagine two copies of the same book. One is clean. The other is covered in bookmarks, sticky notes, and crossed-out pages. The words are the same. But the reader gets a different story.",
+   "start": 1218.384,
+   "end": 1231.616,
+   "f0": 36552,
+   "f1": 36948
+  },
+  {
+   "id": "j05",
+   "scene": "books",
+   "text": "Your DNA has notes like that too. Chemical marks that tell each cell which genes to use. And with age, those notes get messy.",
+   "start": 1232.336,
+   "end": 1240.096,
+   "f0": 36970,
+   "f1": 37203
+  },
+  {
+   "id": "j06",
+   "scene": "reset",
+   "text": "In 2012, a Nobel Prize went to work showing that an adult cell can be reset, all the way back to a blank, youthful state. But reset it completely, and it forgets what it is. A skin cell stops being skin. So the new idea is to turn the dial back only part of the way.",
+   "start": 1240.916,
+   "end": 1257.777,
+   "f0": 37227,
+   "f1": 37733
+  },
+  {
+   "id": "j07",
+   "scene": "trial",
+   "text": "And in 2026, for the first time, that idea was tested inside human beings. A handful of volunteers with eye disease got an experimental gene therapy, injected into the eye. It's an early safety trial. It is not a cure for aging. But a door has opened.",
+   "start": 1258.597,
+   "end": 1275.226,
+   "f0": 37758,
+   "f1": 38257
+  },
+  {
+   "id": "j08",
+   "scene": "bottle",
+   "text": "So be careful when someone sells you youth in a bottle. A biological age test that goes backward doesn't prove you'll live longer. And no treatment on Earth has been shown to take a human to two hundred.",
+   "start": 1276.146,
+   "end": 1287.466,
+   "f0": 38284,
+   "f1": 38624
+  },
+  {
+   "id": "j09",
+   "scene": "debate",
+   "text": "Scientists don't even agree on whether there's a limit. Some studies find that the risk of death levels off after a hundred and five, as if there's no wall at all. Others say that unless we slow aging itself, radical life extension this century is implausible.",
+   "start": 1288.286,
+   "end": 1302.933,
+   "f0": 38649,
+   "f1": 39088
+  },
+  {
+   "id": "j10",
+   "scene": "debate2",
+   "text": "But let's say they crack it. Let's say Elias gets his two hundred years, and so does everyone else. What would that world look like?",
+   "start": 1303.753,
+   "end": 1310.78,
+   "f0": 39113,
+   "f1": 39323
+  },
+  {
+   "id": "l01",
+   "scene": "lifebar",
+   "text": "You graduate at twenty-two. At sixty-five, instead of retiring, you're not even a third of the way through.",
+   "start": 1315.5,
+   "end": 1322.104,
+   "f0": 39465,
+   "f1": 39663
+  },
+  {
+   "id": "l02",
+   "scene": "lifebar",
+   "text": "Thirty years as an engineer. Twenty studying and practicing medicine. Forty exploring the world. And you'd still have almost ninety years to go.",
+   "start": 1322.824,
+   "end": 1332.522,
+   "f0": 39685,
+   "f1": 39976
+  },
+  {
+   "id": "l03",
+   "scene": "dinner",
+   "text": "Marriage could mean a hundred and fifty years with the same person. A family dinner could seat seven generations. Imagine asking your great-great-great-great-grandmother what the world used to be like, and she just tells you.",
+   "start": 1333.342,
+   "end": 1346.096,
+   "f0": 40000,
+   "f1": 40383
+  },
+  {
+   "id": "l04",
+   "scene": "century",
+   "text": "And think of what people could do. A scientist could spend a century on a single problem. A musician could practice for a hundred and fifty years. That knowledge wouldn't be in a book. It would still be in the room.",
+   "start": 1346.916,
+   "end": 1359.39,
+   "f0": 40407,
+   "f1": 40782
+  },
+  {
+   "id": "l05",
+   "scene": "retire",
+   "text": "But now do the math on retirement. You work for forty years, and your savings have to last for a hundred and thirty-five more. No pension system on Earth was built for that.",
+   "start": 1360.21,
+   "end": 1369.904,
+   "f0": 40806,
+   "f1": 41097
+  },
+  {
+   "id": "l06",
+   "scene": "ladder",
+   "text": "The best jobs could be held by people with a hundred years of experience. Homes might not change hands for generations. You might inherit your parents' house at a hundred and seventy.",
+   "start": 1370.724,
+   "end": 1380.582,
+   "f0": 41122,
+   "f1": 41417
+  },
+  {
+   "id": "l07",
+   "scene": "price",
+   "text": "And then, the hardest question of all. Who gets it? Imagine a treatment that adds fifty healthy years, and costs ten million dollars. The gap between rich and poor would no longer be measured in houses or cars. It would be measured in birthdays.",
+   "start": 1381.402,
+   "end": 1396.423,
+   "f0": 41442,
+   "f1": 41893
+  },
+  {
+   "id": "l08",
+   "scene": "howwell",
+   "text": "All of this is speculation. But it points to something we skipped. We've been asking how long. We haven't asked how well.",
+   "start": 1397.443,
+   "end": 1405.434,
+   "f0": 41923,
+   "f1": 42163
+  },
+  {
+   "id": "m01",
+   "scene": "party",
+   "text": "So let's go back to that two hundredth birthday. The candles are burning. The whole family is waiting for you to make a wish. And in front of you, there are two doors.",
+   "start": 1410.154,
+   "end": 1420.211,
+   "f0": 42305,
+   "f1": 42606
+  },
+  {
+   "id": "m02",
+   "scene": "doors",
+   "text": "Behind the first, you live two hundred years. But you spend the last hundred of them sick, weak, and slowly losing the things you can do on your own.",
+   "start": 1421.031,
+   "end": 1430.156,
+   "f0": 42631,
+   "f1": 42905
+  },
+  {
+   "id": "m03",
+   "scene": "doors",
+   "text": "Behind the second, you live a hundred years. And for nearly all of them, you can walk, laugh, learn, travel, and recognize every face you love.",
+   "start": 1430.976,
+   "end": 1440.752,
+   "f0": 42929,
+   "f1": 43223
+  },
+  {
+   "id": "m04",
+   "scene": "doors",
+   "text": "Which door would you choose?",
+   "start": 1441.772,
+   "end": 1443.075,
+   "f0": 43253,
+   "f1": 43292
+  },
+  {
+   "id": "m05",
+   "scene": "span",
+   "text": "Scientists have names for this. Lifespan is how long you live. Healthspan is how long you live well.",
+   "start": 1444.495,
+   "end": 1451.019,
+   "f0": 43335,
+   "f1": 43531
+  },
+  {
+   "id": "m06",
+   "scene": "span",
+   "text": "And right now, there's a gap between them. Around the world, people spend an average of nearly ten years living with disease or disability. In the United States, it's more than twelve.",
+   "start": 1451.739,
+   "end": 1462.65,
+   "f0": 43552,
+   "f1": 43879
+  },
+  {
+   "id": "m07",
+   "scene": "span",
+   "text": "So maybe the greatest victory in this whole story isn't a two-hundred-year-old. Maybe it's closing that gap. For everyone.",
+   "start": 1463.47,
+   "end": 1471.53,
+   "f0": 43904,
+   "f1": 44146
+  },
+  {
+   "id": "m08",
+   "scene": "locks",
+   "text": "Why can't humans live for two hundred years? Because there isn't one lock on the door. There are many. And we've only just started picking the first.",
+   "start": 1472.55,
+   "end": 1481.046,
+   "f0": 44177,
+   "f1": 44431
+  },
+  {
+   "id": "m09",
+   "scene": "crib",
+   "text": "Maybe one day, we'll open them. Maybe someone will blow out a hundred and fifty candles. Maybe even two hundred. And maybe that person is already here, asleep in a crib tonight, with no idea.",
+   "start": 1482.066,
+   "end": 1494.454,
+   "f0": 44462,
+   "f1": 44834
+  },
+  {
+   "id": "m10",
+   "scene": "lastmirror",
+   "text": "But until then, you have what Jeanne Calment had, and what that whale under the ice has. A morning. One more day.",
+   "start": 1495.474,
+   "end": 1502.947,
+   "f0": 44864,
+   "f1": 45088
+  },
+  {
+   "id": "m11",
+   "scene": "lastmirror",
+   "text": "So if someone offered you another hundred years of healthy life tomorrow, would you take them?",
+   "start": 1504.067,
+   "end": 1509.331,
+   "f0": 45122,
+   "f1": 45280
+  },
+  {
+   "id": "m12",
+   "scene": "lastmirror",
+   "text": "And what would you do with all that extra time?",
+   "start": 1511.751,
+   "end": 1514.123,
+   "f0": 45353,
+   "f1": 45424
+  }
+ ]
+}
