@@ -78,3 +78,5 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
   Lessons:
   - Person is HTML-positioned: never nest it inside `<Svg>`.
   - Keep bottom corners free when dashboards are on screen.
+
+- **doc11 200 years (25:23, 2026-12-22):** new biology kit `src/doc/life.tsx` (one character at any age from 0 to 200, cells with moods, DNA, body city, sea animals). `engine/stills_par.sh` renders ~60 check frames in under a minute. Score adds a bell `birthday()` motif that returns broken in ch9 and whole at the end. Lesson: keep titles off tall props (doors, trees, bodies) and give every scene an image within its first second.

@@ -528,6 +528,11 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
   2. Notebook pay stubs "SAME JOB."
   3. Daylight twin houses "SAME HOUSE?!"
 
+### doc11 – "Why Can't Humans Live for 200 Years?" (25:23, science documentary, Hope narrator, FINN EXPLAINS wordmark, video only – owner)
+- Fictional recurring character **Elias** (shown from newborn to 200 with `AgeHead`/`Elias`, age-driven hair, wrinkles, glasses); seven-generation family `FAM`. Labels on screen for every imagined scene; never claims a proven age limit or a proven treatment.
+- 12 chapters: Calment 122 → hallmarks → DNA damage → telomeres → repair → zombie cells → cancer → whales/sharks → what kills at 150 → reversing aging → 200-year society → two doors + mirror ending.
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc11-200years (s0–s4, common, Full.tsx); new biology kit src/doc/life.tsx (AgeHead, Elias, Cake with 200 candles, Cell kinds, DNA, Chromo, Mito, Body, BodyCity, FactoryHall, Shark, Bowhead, Mirror, DoorBig, Lock…). Fast parallel stills: engine/stills_par.sh. Audio/script/sources/youtube.md in documentaries/doc11-200-years; score tools/make_doc11_audio.py (bell birthday motif, sea chapter with whale song), music −22 dB.
+
 ### short01 / short02 – standalone vertical Shorts (owner briefs 2026-12-20, Hope narrator, music −19 dB, no channel intro)
 - **short01 "What Happens to Your Debt When You Die?"** (1:05): first frame "YOU DIED. / YOU OWE $100,000.", gravestone → family vs bank → eraser fails → ESTATE box (money/house/car) → creditors first → $100K − $20K bars → $80K dissolves UNPAID → kids shield → co-signer/joint card → community-property map → repo truck → collector call → belongings vs bills. Captions: numbers yellow, debt words red. Tag "U.S. law — exceptions apply · not legal advice". Sources CFPB + FTC.
 - **short02 "What Happens If You Accidentally Receive $1 Million?"** (1:00): first frame "FREE $1,000,000?", bank-app phone balance jump → confused guy → villa + yellow sports car party that freezes grey ("WELL… NOT EXACTLY.") → lock → ATM → REVERSED, balance → −$198,760 → $200,000 tag → REPAY/LAWSUIT/CRIMINAL CHARGES papers + gavel → month calendar → checklist + bank → $1,000,000 morphs to −$200,000. Tag "Fictional example · U.S. law…".
