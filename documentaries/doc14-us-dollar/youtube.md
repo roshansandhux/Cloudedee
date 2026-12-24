@@ -1,6 +1,6 @@
 # doc14 – YouTube upload package (FINN EXPLAINS)
 
-- **Video:** `deliverables/doc14/doc14-us-dollar.mp4` (1920×1080, 30 fps, music −22 dB).
+- **Video:** `deliverables/doc14/doc14-us-dollar-v2.mp4` (1920×1080, 30 fps, music −22 dB).
 - **Video only:** no Shorts, no thumbnails made.
 - **vidIQ:** 0 credits, so the titles are unscored.
 
