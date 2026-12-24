@@ -1,6 +1,6 @@
 # Script guide – use for EVERY new video (from doc14 on)
 
-Source: a script-writing lesson the owner sent on 2026-12-24, adapted to FINN EXPLAINS. Our own rules in CLAUDE.md still win
+Source: two lessons the owner sent on 2026-12-24 (script writing + 18 retention tactics), adapted to FINN EXPLAINS. Our own rules in CLAUDE.md still win
 (true facts, hedged claims, no begging for subscribers, "you" not "I").
 
 **Core idea: the title makes a promise. Every part of the script must give the viewer a bit MORE than they expected.**
@@ -35,6 +35,31 @@ No greeting, no logo card, no "in this video I will".
 - Recap 2–4 points as pictures, not as a list.
 - One last gift: a new thought or image that returns to the opening. Then the question for the comments. The subscribe button is visual only.
 
+## Holding attention (second lesson from the owner, 18 retention tactics, 2026-12-24)
+**Prove, don't promise.** Show the most extraordinary true thing in the first 5–10 s. Never "stay to the end to see…".
+How this fits "best point second": the opening shows the strongest FACT or IMAGE, unexplained. The body explains it later.
+
+Every long video uses these six:
+1. **Proof first** – the strongest image or fact opens the video.
+2. **A goal with visible progress** – something counted on screen (fires left, days, dollars) that changes in every chapter.
+3. **A force that pushes back** – cold, time, debt, a fee, a rule. Not a made-up villain where the facts have none.
+4. **One planted mystery** – shown in the first quarter, mentioned again around the middle, solved in the last quarter.
+5. **Stakes for one person** – what this named character loses if it goes wrong, said BEFORE it happens.
+6. **Gap before answer** – make the viewer want the fact first: question → fact → new question.
+
+Pick 2–3 more that suit the topic, and change the mix each time (YouTube "repetitive content" risk):
+- a real deadline · a contest or ranking · a new problem when the middle goes flat · from small to extreme (each step bigger)
+- a familiar pain point before its solution · the question everybody is already asking · "here is what could go wrong"
+- a counterintuitive fact as chapter opener
+
+Always:
+- **Skip the dull parts:** set-up, travel and lists of dates in one or two sentences or a 10–20 s montage.
+- **Clarity:** after every jump in time or place, one line or tag says where we are. A confused viewer leaves.
+- **Mood follows the story:** music changes when the feeling changes, with silence before the big reveals. Mark mood changes in the script.
+- **Lively voice:** put energy into the WRITING (short lines, contrasts, real questions). Hope stays at her natural speed.
+
+Not for us: shouting, dares or cash prizes, fake countdowns, invented danger, stopping to advertise a newsletter.
+
 ## Mentioning other videos or links
 Only where it truly answers the point being made, one sentence, then move on. Long videos: at most once, never in the first half.
 
@@ -51,6 +76,10 @@ Only where it truly answers the point being made, one sentence, then move on. Lo
 - [ ] Every chapter has example + meaning, and ends on an open question (list them; no repeats)
 - [ ] The promise made in the intro is paid off, and the title is answered plainly
 - [ ] The ending returns to the opening with something new
+- [ ] The first 10 s SHOW something extraordinary and true (no promise to wait for)
+- [ ] The six always-tactics are marked in the outline: proof, progress, opposing force, mystery (planted / reminded / solved), stakes, gaps
+- [ ] The extra tactics are a different mix from the last video
+- [ ] No stretch longer than 60 s without a new question, problem or surprise
 - [ ] Every surprising claim has a source in sources.md
 
 ## Test on our own work: doc13 "Only Human Species Left"
@@ -59,3 +88,5 @@ Only where it truly answers the point being made, one sentence, then move on. Lo
 - **Improve next time:** the common belief is only hinted at ("the one most people learned in school") and should be said outright;
   the roll call of six species comes before the first big surprise; ch. 4 and ch. 10 end on a closed sentence, with no re-hook;
   the title answer comes late, so tease a piece of it halfway.
+- **Retention check:** progress (six fires), opposing force (cold, thin numbers), mystery ("clue in your own body") and mood changes are there.
+  Missing: a reminder of that mystery halfway, and personal stakes for Suri and Dorn; we never say what either of them could lose.
