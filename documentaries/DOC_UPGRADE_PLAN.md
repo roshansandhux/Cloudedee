@@ -39,6 +39,7 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
    moving segments, readability at phone size, chapter timestamps vs final render, extra review of the first 60 s.
 
 ## Story and script rules
+- **Start with `SCRIPT_GUIDE.md`** (owner, 2026-12-24) and pass its checklist before generating voices.
 - First 5–10 s: unexpected situation / surprising verified fact / mystery + "you" (hook checklist in CLAUDE.md).
 - Immersive "you / imagine / we", one big question for the whole film, a new open loop every 30–60 s that pays off later.
 - Real history, human stories, comparisons; no filler or repeated explanations; chapters connected to one story; emotional ending that calls back to the opening.
