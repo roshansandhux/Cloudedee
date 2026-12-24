@@ -389,6 +389,7 @@ def dark(n, prog, root, gain=1.0, mode='', bright=560, a=None, b=None):  # cold 
 
 C = [[48, 55, 60, 64], [45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59]]; CM = [[36, 43, 48, 51], [32, 39, 44, 48], [39, 46, 51, 55], [34, 41, 46, 50]]; AM = [[33, 40, 45, 52], [29, 36, 41, 48], [36, 43, 48, 52], [31, 38, 43, 50]]
 
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import nochirp; nochirp.apply(globals())  # OWNER RULE: no bird-like sounds
 # promise tune: eight notes; `gap` = indexes that stay silent (the missing sentence)
 PM = [60, 64, 67, 72, 71, 67, 69, 67]
 def prom(a, gap=(), gain=0.055, step=0.7, shift=0, end=1e9):
