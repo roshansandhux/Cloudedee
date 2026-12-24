@@ -1,5 +1,6 @@
 // Finnomics documentary library: theme, easing/keyframe helpers, cinematic overlays, typography, source tags, counters.
 // Reusable across every documentary episode (src/videos/doc*/).
+import {GRAIN_TILE} from './graintile';
 import React from 'react';
 import {AbsoluteFill, interpolate, random, useCurrentFrame} from 'remotion';
 import '@fontsource/montserrat/600.css';
@@ -135,3 +136,8 @@ export const Wordmark: React.FC<{o?: number}> = ({o = 1}) => (
     FINN<span style={{color: T.gold}}>O</span>MICS
   </div>
 );
+/** same look as Grain but ~free to render: a pre-made noise tile that jumps every frame */
+export const FastGrain: React.FC<{opacity?: number}> = ({opacity = 0.05}) => {
+  const f = useCurrentFrame(); const k = f % 12;
+  return <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'overlay', opacity, backgroundImage: `url(${GRAIN_TILE})`, backgroundPosition: `${(k * 137) % 320}px ${(k * 211) % 320}px`}} />;
+};

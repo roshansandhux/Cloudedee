@@ -1,0 +1,1169 @@
+{
+ "total": 1223.171,
+ "frames": 36695,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Last Eight Minutes",
+   "f0": 1868,
+   "f1": 1970
+  },
+  {
+   "n": 2,
+   "title": "Lights Out",
+   "f0": 4934,
+   "f1": 5036
+  },
+  {
+   "n": 3,
+   "title": "The Straight Line",
+   "f0": 7645,
+   "f1": 7747
+  },
+  {
+   "n": 4,
+   "title": "The Sky Falls Silent",
+   "f0": 9945,
+   "f1": 10047
+  },
+  {
+   "n": 5,
+   "title": "The First Long Night",
+   "f0": 12872,
+   "f1": 12974
+  },
+  {
+   "n": 6,
+   "title": "The Factories Stop",
+   "f0": 16648,
+   "f1": 16750
+  },
+  {
+   "n": 7,
+   "title": "The Frost",
+   "f0": 20351,
+   "f1": 20453
+  },
+  {
+   "n": 8,
+   "title": "People in the Dark",
+   "f0": 23104,
+   "f1": 23206
+  },
+  {
+   "n": 9,
+   "title": "The Warm Places",
+   "f0": 25706,
+   "f1": 25808
+  },
+  {
+   "n": 10,
+   "title": "The Sun Comes Back",
+   "f0": 28442,
+   "f1": 28544
+  },
+  {
+   "n": 11,
+   "title": "The New Year",
+   "f0": 31013,
+   "f1": 31115
+  },
+  {
+   "n": 12,
+   "title": "Good Morning",
+   "f0": 33977,
+   "f1": 34079
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "vanish",
+   "text": "If the Sun disappeared right now, you wouldn't know it.",
+   "start": 1.2,
+   "end": 4.568,
+   "f0": 36,
+   "f1": 137
+  },
+  {
+   "id": "k02",
+   "scene": "normal",
+   "text": "The sky would still be blue. Your shadow would still be on the ground. For eight minutes and nineteen seconds, everything would feel completely normal.",
+   "start": 5.588,
+   "end": 14.322,
+   "f0": 168,
+   "f1": 430
+  },
+  {
+   "id": "k03",
+   "scene": "switch",
+   "text": "Then somebody would switch off the sky.",
+   "start": 15.142,
+   "end": 17.648,
+   "f0": 454,
+   "f1": 529
+  },
+  {
+   "id": "k04",
+   "scene": "town",
+   "text": "No sunset. No warning. Just noon, and then stars.",
+   "start": 18.968,
+   "end": 23.375,
+   "f0": 569,
+   "f1": 701
+  },
+  {
+   "id": "k05",
+   "scene": "week",
+   "text": "Now imagine it stays that way for one week. Just seven days. You've been on vacations longer than that. How bad could it be?",
+   "start": 24.295,
+   "end": 31.827,
+   "f0": 729,
+   "f1": 955
+  },
+  {
+   "id": "k06",
+   "scene": "flash",
+   "text": "By day two, crops in the tropics are being damaged. By day five, summer towns are freezing hard. Satellites are falling silent over your head.",
+   "start": 32.647,
+   "end": 41.833,
+   "f0": 979,
+   "f1": 1255
+  },
+  {
+   "id": "k07",
+   "scene": "flash",
+   "text": "And then the Sun comes back. Same size. Same light. Same place. And something about Earth is changed forever.",
+   "start": 42.653,
+   "end": 50.702,
+   "f0": 1280,
+   "f1": 1521
+  },
+  {
+   "id": "k08",
+   "scene": "ask",
+   "text": "So what really happens, hour by hour, when you take away the one thing every human has always had? And why wouldn't it be over when the light returns?",
+   "start": 51.822,
+   "end": 60.937,
+   "f0": 1555,
+   "f1": 1828
+  },
+  {
+   "id": "a01",
+   "scene": "kansas",
+   "text": "It's a Tuesday in June, in Kansas City. Twelve o'clock, eighty degrees.",
+   "start": 65.657,
+   "end": 70.364,
+   "f0": 1970,
+   "f1": 2111
+  },
+  {
+   "id": "a02",
+   "scene": "nora",
+   "text": "Nora works in a control room that keeps the electricity flowing. Her daughter Lily is eight, and she's at home, watering a small sunflower on the windowsill.",
+   "start": 70.984,
+   "end": 79.621,
+   "f0": 2130,
+   "f1": 2389
+  },
+  {
+   "id": "a03",
+   "scene": "joe",
+   "text": "An hour away, Grandpa Joe is walking through his corn. It's up to his knees, and it's looking good.",
+   "start": 80.341,
+   "end": 86.376,
+   "f0": 2410,
+   "f1": 2591
+  },
+  {
+   "id": "a04",
+   "scene": "gone",
+   "text": "And ninety-three million miles away, the Sun is already gone.",
+   "start": 87.296,
+   "end": 91.806,
+   "f0": 2619,
+   "f1": 2754
+  },
+  {
+   "id": "a05",
+   "scene": "impossible",
+   "text": "Let's be honest about one thing. This can't happen. The Sun can't just vanish, and it can't pop back into place. Nature has no switch for that. But if we break that one rule, we can ask what the rest of physics would do.",
+   "start": 92.826,
+   "end": 106.733,
+   "f0": 2785,
+   "f1": 3202
+  },
+  {
+   "id": "a06",
+   "scene": "photons",
+   "text": "Light is the fastest thing there is. And it still needs more than eight minutes to cross the gap between the Sun and your face.",
+   "start": 107.553,
+   "end": 114.505,
+   "f0": 3227,
+   "f1": 3435
+  },
+  {
+   "id": "a07",
+   "scene": "photons",
+   "text": "So the sunlight you feel is old. It's a letter that was mailed eight minutes ago. And right now, the last letters are on their way.",
+   "start": 115.225,
+   "end": 123.392,
+   "f0": 3457,
+   "f1": 3702
+  },
+  {
+   "id": "a08",
+   "scene": "gravity",
+   "text": "But surely we'd feel the gravity disappear? Surely Earth would jerk sideways?",
+   "start": 124.312,
+   "end": 129.397,
+   "f0": 3729,
+   "f1": 3882
+  },
+  {
+   "id": "a09",
+   "scene": "gravity",
+   "text": "No. Gravity isn't instant either. In 2017, scientists caught two dead stars crashing together. The ripple in gravity and the flash of light had traveled for around a hundred and thirty million years. They arrived less than two seconds apart.",
+   "start": 130.117,
+   "end": 145.813,
+   "f0": 3904,
+   "f1": 4374
+  },
+  {
+   "id": "a10",
+   "scene": "gravity",
+   "text": "So Earth would keep circling an empty spot in space, held by a pull from a Sun that doesn't exist anymore.",
+   "start": 146.633,
+   "end": 153.696,
+   "f0": 4399,
+   "f1": 4611
+  },
+  {
+   "id": "a11",
+   "scene": "lastsec",
+   "text": "Lily finishes watering. Joe checks one last row. Nora takes a sip of coffee. It's eight minutes and eighteen seconds past noon.",
+   "start": 154.616,
+   "end": 163.252,
+   "f0": 4638,
+   "f1": 4898
+  },
+  {
+   "id": "b01",
+   "scene": "dark",
+   "text": "And then it's night.",
+   "start": 167.872,
+   "end": 169.419,
+   "f0": 5036,
+   "f1": 5083
+  },
+  {
+   "id": "b02",
+   "scene": "dark",
+   "text": "Not like a sunset, where the color drains out slowly. More like a lamp being unplugged. There's no Sun left to light the air, so the blue is simply gone.",
+   "start": 170.639,
+   "end": 180.521,
+   "f0": 5119,
+   "f1": 5416
+  },
+  {
+   "id": "b03",
+   "scene": "stars",
+   "text": "In its place, thousands of stars. They were always there. You just couldn't see them through the daylight.",
+   "start": 181.341,
+   "end": 187.556,
+   "f0": 5440,
+   "f1": 5627
+  },
+  {
+   "id": "b04",
+   "scene": "moon",
+   "text": "Then comes the strangest part. The Moon goes out too. The Moon has no light of its own. It's a gray rock that reflects the Sun. When a full Moon hangs on the dark side of the world, it would vanish about two and a half seconds after the daylight does.",
+   "start": 188.376,
+   "end": 202.785,
+   "f0": 5651,
+   "f1": 6084
+  },
+  {
+   "id": "b05",
+   "scene": "planets",
+   "text": "The planets follow, one at a time. Light has to travel out to them and back again. If Jupiter is at its closest, you could still watch it shine for more than an hour. Saturn could last two and a half hours. Tiny ghosts, still lit by a Sun that's gone.",
+   "start": 203.605,
+   "end": 219.25,
+   "f0": 6108,
+   "f1": 6577
+  },
+  {
+   "id": "b06",
+   "scene": "animals",
+   "text": "On Joe's farm, the chickens walk back to the coop. The crickets start to sing. We know animals do things like this, because we've seen it during total eclipses.",
+   "start": 220.17,
+   "end": 228.691,
+   "f0": 6605,
+   "f1": 6861
+  },
+  {
+   "id": "b07",
+   "scene": "animals",
+   "text": "But an eclipse gives the light back in a few minutes. Joe looks at his watch. Ten minutes. Twenty. An hour.",
+   "start": 229.411,
+   "end": 237.018,
+   "f0": 6882,
+   "f1": 7111
+  },
+  {
+   "id": "b08",
+   "scene": "lily",
+   "text": "Lily is standing at the window with her sunflower. She calls her mom and asks one question. Mom, did we do something wrong?",
+   "start": 237.938,
+   "end": 245.591,
+   "f0": 7138,
+   "f1": 7368
+  },
+  {
+   "id": "b09",
+   "scene": "grid",
+   "text": "Nora doesn't answer right away. Because on the big screen in front of her, a whole kind of power plant just fell to zero.",
+   "start": 246.811,
+   "end": 253.825,
+   "f0": 7404,
+   "f1": 7615
+  },
+  {
+   "id": "c01",
+   "scene": "sling",
+   "text": "At the very same moment, something enormous happened that nobody felt.",
+   "start": 258.245,
+   "end": 262.743,
+   "f0": 7747,
+   "f1": 7882
+  },
+  {
+   "id": "c02",
+   "scene": "sling",
+   "text": "Swing a ball around on a string. The string keeps pulling it into a circle. Now let go. The ball doesn't fly outward. It simply goes straight, in whatever direction it was already moving.",
+   "start": 263.563,
+   "end": 274.492,
+   "f0": 7907,
+   "f1": 8235
+  },
+  {
+   "id": "c03",
+   "scene": "straight",
+   "text": "The Sun's gravity was the string. Earth is the ball. And Earth is moving at sixty-seven thousand miles an hour.",
+   "start": 275.312,
+   "end": 282.566,
+   "f0": 8259,
+   "f1": 8477
+  },
+  {
+   "id": "c04",
+   "scene": "straight",
+   "text": "So why isn't everyone thrown against a wall? Because you're moving at exactly the same speed as the floor. It's like riding in a smooth airplane. You don't feel speed. You feel changes in speed. And this change is far too gentle to notice.",
+   "start": 283.386,
+   "end": 298.502,
+   "f0": 8502,
+   "f1": 8955
+  },
+  {
+   "id": "c05",
+   "scene": "moonstay",
+   "text": "The Moon comes along for the ride. It's held by Earth, not by the Sun. So we travel together, two dark worlds, side by side.",
+   "start": 299.322,
+   "end": 307.355,
+   "f0": 8980,
+   "f1": 9221
+  },
+  {
+   "id": "c06",
+   "scene": "tides",
+   "text": "Even the ocean only shrugs. The Moon causes most of our tides, but the Sun adds almost half as much again. Without it, the highest tides would be a little lower.",
+   "start": 308.175,
+   "end": 317.892,
+   "f0": 9245,
+   "f1": 9537
+  },
+  {
+   "id": "c07",
+   "scene": "drift",
+   "text": "Every day, we'd travel about one point six million miles in a straight line, instead of a gentle curve. Remember that line. It looks harmless. It's the most important thing in this story.",
+   "start": 318.712,
+   "end": 330.271,
+   "f0": 9561,
+   "f1": 9908
+  },
+  {
+   "id": "d01",
+   "scene": "iss",
+   "text": "Two hundred and fifty miles up, an astronaut named Ama is waiting for sunrise.",
+   "start": 334.891,
+   "end": 339.916,
+   "f0": 10047,
+   "f1": 10197
+  },
+  {
+   "id": "d02",
+   "scene": "iss",
+   "text": "On the International Space Station, that's normal. It circles the Earth every ninety minutes, and spends about thirty-five of them in shadow. Batteries carry it through the dark part.",
+   "start": 340.636,
+   "end": 349.957,
+   "f0": 10219,
+   "f1": 10499
+  },
+  {
+   "id": "d03",
+   "scene": "isswait",
+   "text": "Thirty-five minutes pass. Then forty. Then fifty. Her sunrise is late. For the first time in the history of the station, it isn't coming.",
+   "start": 350.677,
+   "end": 360.706,
+   "f0": 10520,
+   "f1": 10821
+  },
+  {
+   "id": "d04",
+   "scene": "issoff",
+   "text": "The crew would switch off everything they could live without. The experiments. The lights. The heaters nobody needs. And within hours, they'd have to think about climbing into their capsules and going home.",
+   "start": 361.726,
+   "end": 372.488,
+   "f0": 10852,
+   "f1": 11175
+  },
+  {
+   "id": "d05",
+   "scene": "sats",
+   "text": "But thousands of satellites have nobody on board to save them. Nearly all of them run on sunlight. Many are built to survive about an hour of darkness, sometimes a little more. Not a day. Not a week.",
+   "start": 373.308,
+   "end": 385.312,
+   "f0": 11199,
+   "f1": 11559
+  },
+  {
+   "id": "d06",
+   "scene": "gps",
+   "text": "You may not think you use satellites. But every map on your phone listens to them. So do ships, airplanes and delivery trucks.",
+   "start": 386.132,
+   "end": 393.637,
+   "f0": 11584,
+   "f1": 11809
+  },
+  {
+   "id": "d07",
+   "scene": "clock",
+   "text": "And here's what most people don't know. GPS is also a clock. Phone networks, banks and power grids use its signal to agree on what time it is.",
+   "start": 394.356,
+   "end": 403.47,
+   "f0": 11831,
+   "f1": 12104
+  },
+  {
+   "id": "d08",
+   "scene": "clock",
+   "text": "Good systems have backup clocks. For a while, they'd hold. But they'd slowly drift apart, like a band that lost its drummer.",
+   "start": 404.29,
+   "end": 411.771,
+   "f0": 12129,
+   "f1": 12353
+  },
+  {
+   "id": "d09",
+   "scene": "aurora",
+   "text": "There's one beautiful goodbye. The Sun also blows out a stream of tiny particles, and most of those are slow. They need two to four days to get here. So in the far north and south, the sky could still glow green with a wind from a missing Sun.",
+   "start": 412.691,
+   "end": 427.958,
+   "f0": 12381,
+   "f1": 12839
+  },
+  {
+   "id": "e01",
+   "scene": "thermo",
+   "text": "It's midnight. Twelve hours without the Sun. It's about seventy degrees outside. Honestly, it feels like a nice summer night.",
+   "start": 432.478,
+   "end": 440.836,
+   "f0": 12974,
+   "f1": 13225
+  },
+  {
+   "id": "e02",
+   "scene": "blanket",
+   "text": "Earth doesn't freeze in an instant, because it's wrapped in a blanket. The air, the clouds and the ground are all holding heat from yesterday.",
+   "start": 441.656,
+   "end": 449.757,
+   "f0": 13250,
+   "f1": 13493
+  },
+  {
+   "id": "e03",
+   "scene": "leak",
+   "text": "But a blanket doesn't make heat. It only slows down the loss. And every second, that heat is leaking into space.",
+   "start": 450.477,
+   "end": 457.786,
+   "f0": 13514,
+   "f1": 13734
+  },
+  {
+   "id": "e04",
+   "scene": "budget",
+   "text": "Think of your bank account. Normally the Sun makes a deposit every morning, and every night you spend a little. Now the deposits have stopped. The spending hasn't.",
+   "start": 458.606,
+   "end": 468.453,
+   "f0": 13758,
+   "f1": 14054
+  },
+  {
+   "id": "e05",
+   "scene": "estimate",
+   "text": "How fast would it drop? One planetary scientist at Caltech estimated that Earth's surface could fall below zero Fahrenheit in about a week. We ran our own simple calculation for a summer town far from the sea, and landed close to that.",
+   "start": 469.273,
+   "end": 482.903,
+   "f0": 14078,
+   "f1": 14487
+  },
+  {
+   "id": "e06",
+   "scene": "drop",
+   "text": "After two days, about fifty degrees. After three, about forty. After four, freezing.",
+   "start": 483.723,
+   "end": 490.471,
+   "f0": 14512,
+   "f1": 14714
+  },
+  {
+   "id": "e07",
+   "scene": "coast",
+   "text": "But not everywhere. Water is a much better savings account than land. In our estimate, the top of the open ocean would cool by only about one degree in the whole week.",
+   "start": 491.291,
+   "end": 504.142,
+   "f0": 14739,
+   "f1": 15124
+  },
+  {
+   "id": "e08",
+   "scene": "coast",
+   "text": "So the coasts stay milder. But warm water next to freezing land is a recipe for wild weather. Think fog, wind, and huge bands of snow, like the storms that bury towns beside the Great Lakes.",
+   "start": 504.862,
+   "end": 515.359,
+   "f0": 15146,
+   "f1": 15461
+  },
+  {
+   "id": "e09",
+   "scene": "nora2",
+   "text": "Back in the control room, Nora has a new problem. Solar made almost nine percent of the world's electricity in 2025. That's gone. But the bigger problem is what everybody does next.",
+   "start": 516.279,
+   "end": 528.283,
+   "f0": 15488,
+   "f1": 15848
+  },
+  {
+   "id": "e10",
+   "scene": "nora2",
+   "text": "Every light is on. At noon. And as the cold arrives, every heater follows. Demand climbs, and climbs, and climbs.",
+   "start": 529.003,
+   "end": 538.655,
+   "f0": 15870,
+   "f1": 16160
+  },
+  {
+   "id": "e11",
+   "scene": "texas",
+   "text": "We've seen what cold can do to a grid that isn't ready for it. In February 2021, a freeze in Texas left more than four and a half million people without power. That was one state, for a few days, with the Sun still shining.",
+   "start": 539.475,
+   "end": 553.81,
+   "f0": 16184,
+   "f1": 16614
+  },
+  {
+   "id": "f01",
+   "scene": "leaf",
+   "text": "Day three. The most important machines on Earth have all stopped working. And most people haven't noticed.",
+   "start": 558.33,
+   "end": 565.184,
+   "f0": 16750,
+   "f1": 16956
+  },
+  {
+   "id": "f02",
+   "scene": "leaf",
+   "text": "Inside every green leaf are tiny factories. They take in air and water, and they use sunlight to build sugar. It's called photosynthesis. Almost everything you've ever eaten started right there.",
+   "start": 565.904,
+   "end": 577.97,
+   "f0": 16977,
+   "f1": 17339
+  },
+  {
+   "id": "f03",
+   "scene": "leafoff",
+   "text": "When the light went out, those factories stopped within moments. All of them. In every forest, every field and every ocean, on the same day.",
+   "start": 578.79,
+   "end": 587.946,
+   "f0": 17364,
+   "f1": 17638
+  },
+  {
+   "id": "f04",
+   "scene": "oxygen",
+   "text": "So are we about to run out of oxygen? This is the fear everyone has. And the answer is no. The air already holds enough oxygen to last for thousands of years.",
+   "start": 588.866,
+   "end": 599.774,
+   "f0": 17666,
+   "f1": 17993
+  },
+  {
+   "id": "f05",
+   "scene": "trees",
+   "text": "The big trees are fine too. A tree is like a family with a full pantry. It has sugar stored in its trunk and roots, and it can live on that for a long time.",
+   "start": 600.594,
+   "end": 609.637,
+   "f0": 18018,
+   "f1": 18289
+  },
+  {
+   "id": "f06",
+   "scene": "small",
+   "text": "The small ones aren't so lucky. In the ocean, tiny drifting plants do about half of all the photosynthesis on Earth. They have almost no pantry at all.",
+   "start": 610.356,
+   "end": 619.808,
+   "f0": 18311,
+   "f1": 18594
+  },
+  {
+   "id": "f07",
+   "scene": "chain",
+   "text": "And everything stands on top of them. Tiny animals eat the tiny plants. Small fish eat the tiny animals. Big fish eat the small fish. Take away the bottom, and the whole tower starts to shake.",
+   "start": 620.528,
+   "end": 633.66,
+   "f0": 18616,
+   "f1": 19010
+  },
+  {
+   "id": "f08",
+   "scene": "asteroid",
+   "text": "Has anything like this ever really happened? Yes. Sixty-six million years ago, an asteroid hit the Earth. And what came next was darkness.",
+   "start": 634.58,
+   "end": 645.057,
+   "f0": 19037,
+   "f1": 19352
+  },
+  {
+   "id": "f09",
+   "scene": "asteroid",
+   "text": "Computer models suggest that soot blocked so much sunlight that plants couldn't grow for more than a year. The dinosaurs that survived the impact had nothing left to eat.",
+   "start": 645.877,
+   "end": 655.535,
+   "f0": 19376,
+   "f1": 19666
+  },
+  {
+   "id": "f10",
+   "scene": "sprout",
+   "text": "That was more than a year. We're only losing a week. So on Lily's windowsill, the sunflower does something strange. It starts to grow faster.",
+   "start": 656.355,
+   "end": 666.148,
+   "f0": 19691,
+   "f1": 19984
+  },
+  {
+   "id": "f11",
+   "scene": "sprout",
+   "text": "It's pale, and thin, and stretching. It's spending the last of its energy on one gamble. That somewhere, a little higher, there's still some light.",
+   "start": 666.968,
+   "end": 677.14,
+   "f0": 20009,
+   "f1": 20314
+  },
+  {
+   "id": "g01",
+   "scene": "joenight",
+   "text": "Day four. Grandpa Joe is in his field with a flashlight. The thermometer on the barn says thirty-two.",
+   "start": 681.76,
+   "end": 688.123,
+   "f0": 20453,
+   "f1": 20644
+  },
+  {
+   "id": "g02",
+   "scene": "frost",
+   "text": "Corn is a summer plant. It can handle a cool night. But below about twenty-eight degrees, for a few hours, the water inside the plant turns to ice and tears it apart.",
+   "start": 688.943,
+   "end": 699.162,
+   "f0": 20668,
+   "f1": 20975
+  },
+  {
+   "id": "g03",
+   "scene": "frost",
+   "text": "By the next day, it's twenty-four. And there's no morning coming to warm it up.",
+   "start": 699.882,
+   "end": 704.551,
+   "f0": 20996,
+   "f1": 21137
+  },
+  {
+   "id": "g04",
+   "scene": "world",
+   "text": "Now picture that everywhere at once. This is what makes it different from every bad harvest in history. Normally, when one country has a disaster, another country has a good year.",
+   "start": 705.571,
+   "end": 716.005,
+   "f0": 21167,
+   "f1": 21480
+  },
+  {
+   "id": "g05",
+   "scene": "tropics",
+   "text": "The tropics might be hit the hardest. Plants in Canada and Norway know what winter is. A banana plant doesn't. It can be damaged at around fifty degrees, long before anything freezes.",
+   "start": 716.825,
+   "end": 727.599,
+   "f0": 21505,
+   "f1": 21828
+  },
+  {
+   "id": "g06",
+   "scene": "june",
+   "text": "And in June, half the world is in the middle of its growing season. A lot of the rice, the corn and the soybeans for the next year is standing outside.",
+   "start": 728.419,
+   "end": 736.903,
+   "f0": 21853,
+   "f1": 22107
+  },
+  {
+   "id": "g07",
+   "scene": "animals2",
+   "text": "Farm animals can live in the cold, if they have shelter, food and water that isn't ice. Joe's cows are pressed together in the barn. He's breaking the ice on their water every few hours, and he hasn't slept.",
+   "start": 737.823,
+   "end": 749.694,
+   "f0": 22135,
+   "f1": 22491
+  },
+  {
+   "id": "g08",
+   "scene": "stores",
+   "text": "So does the world starve this week? No. The world has a pantry too. In late 2026, countries were expected to hold almost a billion tons of stored grain. That's roughly four months of what we use.",
+   "start": 750.514,
+   "end": 763.682,
+   "f0": 22515,
+   "f1": 22910
+  },
+  {
+   "id": "g09",
+   "scene": "stores",
+   "text": "Four months sounds like plenty. Until you ask when the next harvest is.",
+   "start": 764.502,
+   "end": 768.812,
+   "f0": 22935,
+   "f1": 23064
+  },
+  {
+   "id": "h01",
+   "scene": "shelves",
+   "text": "Day five. In movies, this is where everybody goes crazy. The store windows break. The neighbors turn on each other.",
+   "start": 773.532,
+   "end": 781.596,
+   "f0": 23206,
+   "f1": 23448
+  },
+  {
+   "id": "h02",
+   "scene": "neighbors",
+   "text": "But researchers have studied real disasters for more than sixty years, and they keep finding something else. Mass panic is rare. Most people help. They share food. They check on the old man next door.",
+   "start": 782.416,
+   "end": 794.718,
+   "f0": 23472,
+   "f1": 23842
+  },
+  {
+   "id": "h03",
+   "scene": "neighbors",
+   "text": "On Nora's street, eleven families move into three houses. Fewer rooms to heat. More hands. More jokes.",
+   "start": 795.538,
+   "end": 802.7,
+   "f0": 23866,
+   "f1": 24081
+  },
+  {
+   "id": "h04",
+   "scene": "clockbody",
+   "text": "The dark does something to your mind, though. Your body has its own clock, and every morning, sunlight sets it to the right time.",
+   "start": 803.62,
+   "end": 810.8,
+   "f0": 24109,
+   "f1": 24324
+  },
+  {
+   "id": "h05",
+   "scene": "cave",
+   "text": "In 1962, a French scientist named Michel Siffre lived alone in a cave for two months. No Sun. No clock. When his team called him out, he thought he still had almost a month to go. He'd lost twenty-five days.",
+   "start": 811.52,
+   "end": 825.953,
+   "f0": 24346,
+   "f1": 24779
+  },
+  {
+   "id": "h06",
+   "scene": "svalbard",
+   "text": "But people can get used to darkness. In Svalbard, in the far north of Norway, the Sun stays down for months every winter. Around twenty-four hundred people live there. They go to school. They walk their dogs. They have parties.",
+   "start": 826.873,
+   "end": 839.891,
+   "f0": 24806,
+   "f1": 25197
+  },
+  {
+   "id": "h07",
+   "scene": "svalbard",
+   "text": "So what's the difference? They have warm houses. They have full shops. And they know the exact date when the Sun is coming back.",
+   "start": 840.711,
+   "end": 848.267,
+   "f0": 25221,
+   "f1": 25448
+  },
+  {
+   "id": "h08",
+   "scene": "power",
+   "text": "Nobody on Nora's street knows that. And on day six, at sixteen degrees, the power goes out.",
+   "start": 849.487,
+   "end": 855.533,
+   "f0": 25485,
+   "f1": 25666
+  },
+  {
+   "id": "i01",
+   "scene": "globe",
+   "text": "If it lasted longer, where on Earth could anyone survive? The answer isn't up in the sky. It's under your feet.",
+   "start": 860.253,
+   "end": 868.542,
+   "f0": 25808,
+   "f1": 26056
+  },
+  {
+   "id": "i02",
+   "scene": "iceland",
+   "text": "The inside of our planet is still hot. In Iceland, around nine out of ten homes are heated with hot water from underground. In Reykjavik, the radiators would still be warm.",
+   "start": 869.362,
+   "end": 879.886,
+   "f0": 26081,
+   "f1": 26397
+  },
+  {
+   "id": "i03",
+   "scene": "compareheat",
+   "text": "But don't move there just yet. The Sun gives our planet more than three thousand times as much energy as the heat that leaks up from inside it. It can warm a city. It can't warm a world.",
+   "start": 880.706,
+   "end": 891.844,
+   "f0": 26421,
+   "f1": 26755
+  },
+  {
+   "id": "i04",
+   "scene": "dive",
+   "text": "Now go deeper. Down through the ocean, past the last blue light, to a place the Sun has never touched.",
+   "start": 892.764,
+   "end": 899.859,
+   "f0": 26783,
+   "f1": 26996
+  },
+  {
+   "id": "i05",
+   "scene": "vents",
+   "text": "In 1977, explorers near the Galapagos Islands found hot water pouring out of cracks in the seafloor. And around it, crowded together in total darkness, was life. Clams, crabs, and giant worms as tall as a person.",
+   "start": 900.679,
+   "end": 916.081,
+   "f0": 27020,
+   "f1": 27482
+  },
+  {
+   "id": "i06",
+   "scene": "vents",
+   "text": "Down there, the food chain doesn't start with light. It starts with tiny microbes that live on chemicals from the rock.",
+   "start": 916.901,
+   "end": 923.232,
+   "f0": 27507,
+   "f1": 27697
+  },
+  {
+   "id": "i07",
+   "scene": "vents",
+   "text": "The Sun has been gone for a week. And nobody down here has noticed.",
+   "start": 923.952,
+   "end": 928.172,
+   "f0": 27719,
+   "f1": 27845
+  },
+  {
+   "id": "i08",
+   "scene": "iceball",
+   "text": "What if it stayed away for good? The surface of the sea would freeze over. But ice floats, and thick ice is a good blanket. Deep below, water could stay liquid for hundreds of years or more.",
+   "start": 929.292,
+   "end": 941.853,
+   "f0": 27879,
+   "f1": 28256
+  },
+  {
+   "id": "i09",
+   "scene": "iceball",
+   "text": "Life would find a way to continue. But it wouldn't be our kind.",
+   "start": 942.673,
+   "end": 946.863,
+   "f0": 28280,
+   "f1": 28406
+  },
+  {
+   "id": "j01",
+   "scene": "day7",
+   "text": "Day seven. Tuesday, twelve o'clock. It's eight degrees in Kansas City, in the middle of June.",
+   "start": 951.483,
+   "end": 958.281,
+   "f0": 28544,
+   "f1": 28748
+  },
+  {
+   "id": "j02",
+   "scene": "back",
+   "text": "Ninety-three million miles away, in the exact same spot, the Sun is back.",
+   "start": 959.101,
+   "end": 964.414,
+   "f0": 28773,
+   "f1": 28932
+  },
+  {
+   "id": "j03",
+   "scene": "back",
+   "text": "And nobody knows it yet.",
+   "start": 965.134,
+   "end": 966.504,
+   "f0": 28954,
+   "f1": 28995
+  },
+  {
+   "id": "j04",
+   "scene": "wait",
+   "text": "One minute. Three minutes. Five. The light is on its way, across all that dark.",
+   "start": 967.724,
+   "end": 974.361,
+   "f0": 29032,
+   "f1": 29231
+  },
+  {
+   "id": "j05",
+   "scene": "wait",
+   "text": "Nora is wrapped in every blanket they own. Lily is holding the flowerpot against her chest, inside her coat.",
+   "start": 975.181,
+   "end": 981.439,
+   "f0": 29255,
+   "f1": 29443
+  },
+  {
+   "id": "j06",
+   "scene": "light",
+   "text": "Eight minutes and nineteen seconds. And then...",
+   "start": 982.559,
+   "end": 985.601,
+   "f0": 29477,
+   "f1": 29568
+  },
+  {
+   "id": "j07",
+   "scene": "light",
+   "text": "Morning. In the middle of the day.",
+   "start": 987.221,
+   "end": 989.746,
+   "f0": 29617,
+   "f1": 29692
+  },
+  {
+   "id": "j08",
+   "scene": "street",
+   "text": "People walk out into the snow and just stand there with their eyes closed. Strangers hug. Somebody is laughing and can't stop.",
+   "start": 991.166,
+   "end": 999.46,
+   "f0": 29735,
+   "f1": 29984
+  },
+  {
+   "id": "j09",
+   "scene": "melt",
+   "text": "So is it over? The air near the ground starts to warm the same day. But fresh snow is bright, and bright things throw sunlight back into space. It could take weeks for the cold to let go.",
+   "start": 1000.48,
+   "end": 1012.636,
+   "f0": 30014,
+   "f1": 30379
+  },
+  {
+   "id": "j10",
+   "scene": "melt",
+   "text": "The oceans save us here. They kept most of their heat, and now they give it back. One week isn't enough to lock the planet in ice.",
+   "start": 1013.456,
+   "end": 1021.162,
+   "f0": 30404,
+   "f1": 30635
+  },
+  {
+   "id": "j11",
+   "scene": "field",
+   "text": "The pipes are broken. Many satellites will never wake up. And in Joe's field, every single plant is dead. The Sun came back. The harvest didn't.",
+   "start": 1022.082,
+   "end": 1032.349,
+   "f0": 30662,
+   "f1": 30970
+  },
+  {
+   "id": "l01",
+   "scene": "line",
+   "text": "And now, remember that straight line.",
+   "start": 1037.169,
+   "end": 1039.938,
+   "f0": 31115,
+   "f1": 31198
+  },
+  {
+   "id": "l02",
+   "scene": "line",
+   "text": "For seven days, there was no string. So Earth didn't curve. It traveled about eleven million miles, straight ahead. And that carried us a little too far from the Sun. Less than one percent. It sounds like nothing.",
+   "start": 1040.858,
+   "end": 1054.671,
+   "f0": 31226,
+   "f1": 31640
+  },
+  {
+   "id": "l03",
+   "scene": "newpath",
+   "text": "But it isn't only where you are. It's which way you're going. When the Sun's gravity grabs us again, we're no longer moving around it. We're moving slightly away from it.",
+   "start": 1055.491,
+   "end": 1064.975,
+   "f0": 31665,
+   "f1": 31949
+  },
+  {
+   "id": "l04",
+   "scene": "newpath",
+   "text": "Our old path was almost a perfect circle. The new one is stretched, like an egg.",
+   "start": 1065.795,
+   "end": 1071.398,
+   "f0": 31974,
+   "f1": 32142
+  },
+  {
+   "id": "l05",
+   "scene": "calendar",
+   "text": "We calculated it. In our simple model, a year would no longer be three hundred and sixty-five days. It would be about three hundred and seventy-three.",
+   "start": 1072.318,
+   "end": 1080.341,
+   "f0": 32170,
+   "f1": 32410
+  },
+  {
+   "id": "l06",
+   "scene": "calendar",
+   "text": "Eight extra days. Every year. Forever. Every calendar on Earth would be wrong. Your birthday would slowly wander through the seasons.",
+   "start": 1081.261,
+   "end": 1090.662,
+   "f0": 32438,
+   "f1": 32720
+  },
+  {
+   "id": "l07",
+   "scene": "egg",
+   "text": "And an egg-shaped path has a near side and a far side. At the far point, sunlight would be almost a quarter weaker than today. At the near point, about a quarter stronger.",
+   "start": 1091.582,
+   "end": 1101.207,
+   "f0": 32747,
+   "f1": 33036
+  },
+  {
+   "id": "l08",
+   "scene": "autumn",
+   "text": "Guess when we'd reach the far point for the first time. In our model, a little over three months later. Late September. Right after the world lost its harvest, the Sun would start to fade.",
+   "start": 1102.027,
+   "end": 1112.749,
+   "f0": 33061,
+   "f1": 33382
+  },
+  {
+   "id": "l09",
+   "scene": "planets2",
+   "text": "And it's not just us. Every planet flew off its track for a week. Mercury, the fastest one, would be thrown the furthest off its old path. The whole solar system would be a clock that somebody dropped.",
+   "start": 1113.769,
+   "end": 1125.255,
+   "f0": 33413,
+   "f1": 33758
+  },
+  {
+   "id": "l10",
+   "scene": "planets2",
+   "text": "One week without the Sun. And nothing would ever run on the old time again.",
+   "start": 1126.175,
+   "end": 1131.148,
+   "f0": 33785,
+   "f1": 33934
+  },
+  {
+   "id": "m01",
+   "scene": "hour",
+   "text": "Here's a number to remember. In about one hour, the Sun sends Earth roughly as much energy as all of humanity uses in a whole year. One hour. Free. Every day of your life.",
+   "start": 1135.968,
+   "end": 1148.573,
+   "f0": 34079,
+   "f1": 34457
+  },
+  {
+   "id": "m02",
+   "scene": "everything",
+   "text": "The bread on your table is sunlight. The wood in your floor is sunlight. The wind, the rain and the rivers are moved by it. Even the oil in your car is sunlight, caught by tiny living things millions of years ago.",
+   "start": 1149.493,
+   "end": 1162.761,
+   "f0": 34485,
+   "f1": 34883
+  },
+  {
+   "id": "m03",
+   "scene": "everything",
+   "text": "We say we live on planet Earth. But really, we live on the Sun. We're just standing a safe distance away.",
+   "start": 1163.581,
+   "end": 1170.161,
+   "f0": 34907,
+   "f1": 35105
+  },
+  {
+   "id": "m04",
+   "scene": "relax",
+   "text": "And the good news? You can relax. The Sun isn't going anywhere. It has about five billion years of fuel left. It'll be there tomorrow. It doesn't even need an alarm clock.",
+   "start": 1171.381,
+   "end": 1181.88,
+   "f0": 35141,
+   "f1": 35456
+  },
+  {
+   "id": "m05",
+   "scene": "sill",
+   "text": "One morning, a few weeks later, Lily puts her sunflower back on the windowsill. It's crooked. It's much too tall. One of its leaves is gone.",
+   "start": 1182.9,
+   "end": 1191.721,
+   "f0": 35487,
+   "f1": 35752
+  },
+  {
+   "id": "m06",
+   "scene": "sill",
+   "text": "But overnight, it has moved. The whole little plant has bent itself over, toward the glass.",
+   "start": 1192.541,
+   "end": 1198.303,
+   "f0": 35776,
+   "f1": 35949
+  },
+  {
+   "id": "m07",
+   "scene": "sill",
+   "text": "Nobody told it where to look.",
+   "start": 1199.223,
+   "end": 1200.803,
+   "f0": 35977,
+   "f1": 36024
+  },
+  {
+   "id": "m08",
+   "scene": "finalq",
+   "text": "Tomorrow morning, the Sun will come up, and almost nobody will notice. So here's my question for you. If you knew it was the last sunrise for a week, where would you want to be standing?",
+   "start": 1202.223,
+   "end": 1213.451,
+   "f0": 36067,
+   "f1": 36404
+  }
+ ]
+}
