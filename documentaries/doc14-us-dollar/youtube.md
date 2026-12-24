@@ -31,7 +31,19 @@ We follow one imagined family, the Wards, and a wooden box with nine pieces of m
 The Ward family is imagined. The banknotes are simplified drawings. The events and numbers are real, and sources are shown on screen. This is history, not financial advice.
 
 Chapters
-@@CHAPTERS@@
+0:00 The missing sentence
+0:52 The Paper Promise
+2:12 The Foreign Dollar
+3:22 Not Worth a Continental
+4:54 Eight Thousand Moneys
+6:25 The Greenback
+7:55 Pound Against Dollar
+9:31 The Missing Sentence
+11:09 Three Weeks in a Hotel
+12:32 One Weekend in August
+14:04 Nothing Behind It
+15:50 Everywhere
+17:41 What Is It Worth?
 
 Sources (main)
 - U.S. Mint; U.S. Currency Education Program; Federal Reserve Board FAQ

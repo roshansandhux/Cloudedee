@@ -1,78 +1,78 @@
 {
- "total": 1169.56,
- "frames": 35087,
+ "total": 1164.178,
+ "frames": 34925,
  "chapters": [
   {
    "n": 1,
    "title": "The Paper Promise",
-   "f0": 1670,
-   "f1": 1760
+   "f0": 1579,
+   "f1": 1669
   },
   {
    "n": 2,
    "title": "The Foreign Dollar",
-   "f0": 4052,
-   "f1": 4142
+   "f0": 3962,
+   "f1": 4052
   },
   {
    "n": 3,
    "title": "Not Worth a Continental",
-   "f0": 6165,
-   "f1": 6255
+   "f0": 6089,
+   "f1": 6179
   },
   {
    "n": 4,
    "title": "Eight Thousand Moneys",
-   "f0": 8916,
-   "f1": 9006
+   "f0": 8821,
+   "f1": 8911
   },
   {
    "n": 5,
    "title": "The Greenback",
-   "f0": 11728,
-   "f1": 11818
+   "f0": 11565,
+   "f1": 11655
   },
   {
    "n": 6,
    "title": "Pound Against Dollar",
-   "f0": 14439,
-   "f1": 14529
+   "f0": 14266,
+   "f1": 14356
   },
   {
    "n": 7,
    "title": "The Missing Sentence",
-   "f0": 17311,
-   "f1": 17401
+   "f0": 17153,
+   "f1": 17243
   },
   {
    "n": 8,
    "title": "Three Weeks in a Hotel",
-   "f0": 20217,
-   "f1": 20307
+   "f0": 20085,
+   "f1": 20175
   },
   {
    "n": 9,
    "title": "One Weekend in August",
-   "f0": 22703,
-   "f1": 22793
+   "f0": 22577,
+   "f1": 22667
   },
   {
    "n": 10,
    "title": "Nothing Behind It",
-   "f0": 25400,
-   "f1": 25490
+   "f0": 25333,
+   "f1": 25423
   },
   {
    "n": 11,
    "title": "Everywhere",
-   "f0": 28565,
-   "f1": 28655
+   "f0": 28520,
+   "f1": 28610
   },
   {
    "n": 12,
    "title": "What Is It Worth?",
-   "f0": 31862,
-   "f1": 31952
+   "f0": 31835,
+   "f1": 31925
   }
  ],
  "lines": [
@@ -81,1098 +81,1098 @@
    "scene": "wallet",
    "text": "The dollar in your wallet is the most powerful money on Earth. And there's a sentence missing from it.",
    "start": 1.2,
-   "end": 7.788,
+   "end": 6.796,
    "f0": 36,
-   "f1": 234
+   "f1": 204
   },
   {
    "id": "k02",
    "scene": "missing",
    "text": "This bill was printed in the nineteen twenties. Look at the small print. Redeemable in gold, on demand. Now look at yours. It's gone.",
-   "start": 8.808,
-   "end": 17.245,
-   "f0": 264,
-   "f1": 517
+   "start": 7.816,
+   "end": 16.265,
+   "f0": 234,
+   "f1": 488
   },
   {
    "id": "k03",
    "scene": "belief",
    "text": "You might have learned that the dollar conquered the world because it was as good as gold.",
-   "start": 18.365,
-   "end": 24.237,
-   "f0": 551,
-   "f1": 727
+   "start": 17.385,
+   "end": 21.789,
+   "f0": 522,
+   "f1": 654
   },
   {
    "id": "k04",
    "scene": "trades",
    "text": "But the gold promise is dead. And today, the dollar is on one side of almost nine out of every ten currency trades on the planet.",
-   "start": 24.957,
-   "end": 33.155,
-   "f0": 749,
-   "f1": 995
+   "start": 22.509,
+   "end": 30.835,
+   "f0": 675,
+   "f1": 925
   },
   {
    "id": "k05",
    "scene": "box",
    "text": "So how did a piece of paper with nothing behind it beat every other money there is?",
-   "start": 34.175,
-   "end": 39.631,
-   "f0": 1025,
-   "f1": 1189
+   "start": 31.855,
+   "end": 36.751,
+   "f0": 956,
+   "f1": 1103
   },
   {
    "id": "k06",
    "scene": "box",
    "text": "The answer fits inside one wooden box. One family, more than three hundred years, and nine pieces of money.",
-   "start": 40.451,
-   "end": 47.337,
-   "f0": 1214,
-   "f1": 1420
+   "start": 37.571,
+   "end": 44.675,
+   "f0": 1127,
+   "f1": 1340
   },
   {
    "id": "k07",
    "scene": "box",
    "text": "Some of them became worthless. One was nearly a crime to keep. And one of them still works today.",
-   "start": 48.157,
-   "end": 54.447,
-   "f0": 1445,
-   "f1": 1633
+   "start": 45.495,
+   "end": 51.412,
+   "f0": 1365,
+   "f1": 1542
   },
   {
    "id": "a01",
    "scene": "boston",
    "text": "Boston, December, sixteen ninety. Samuel Ward has just come home from a war. We made Samuel up, and his family too. But the war was real, and so was his problem.",
-   "start": 58.667,
-   "end": 68.773,
-   "f0": 1760,
-   "f1": 2063
+   "start": 55.632,
+   "end": 67.048,
+   "f0": 1669,
+   "f1": 2011
   },
   {
    "id": "a02",
    "scene": "boston",
    "text": "Massachusetts had sent an army to capture Quebec, and expected to pay the men with whatever they captured. They lost. There was nothing to share.",
-   "start": 69.593,
-   "end": 78.745,
-   "f0": 2088,
-   "f1": 2362
+   "start": 67.868,
+   "end": 76.978,
+   "f0": 2036,
+   "f1": 2309
   },
   {
    "id": "a03",
    "scene": "soldiers",
    "text": "Now the soldiers want their wages, and the colony is broke. If Samuel isn't paid, his family doesn't get through the winter.",
-   "start": 79.665,
-   "end": 87.565,
-   "f0": 2390,
-   "f1": 2627
+   "start": 77.898,
+   "end": 85.799,
+   "f0": 2337,
+   "f1": 2574
   },
   {
    "id": "a04",
    "scene": "bill1",
    "text": "So the colony prints something new. Seven thousand pounds, on paper. It's the first government paper money in what will become the United States.",
-   "start": 88.485,
-   "end": 97.637,
-   "f0": 2655,
-   "f1": 2929
+   "start": 86.719,
+   "end": 95.75,
+   "f0": 2602,
+   "f1": 2873
   },
   {
    "id": "a05",
    "scene": "shop",
    "text": "But would you take it? It isn't gold. It isn't silver. It's a note from a government that just ran out of money.",
-   "start": 98.557,
-   "end": 105.741,
-   "f0": 2957,
-   "f1": 3172
+   "start": 96.67,
+   "end": 103.321,
+   "f0": 2900,
+   "f1": 3100
   },
   {
    "id": "a06",
    "scene": "tax",
    "text": "Then the colony finds a trick that still holds up your money today. You can pay your taxes with it. And if you do, it counts for five percent extra.",
-   "start": 106.661,
-   "end": 115.992,
-   "f0": 3200,
-   "f1": 3480
+   "start": 104.241,
+   "end": 113.218,
+   "f0": 3127,
+   "f1": 3397
   },
   {
    "id": "a07",
    "scene": "tax",
    "text": "Suddenly everybody who owes taxes has a reason to want the paper. Not because of what it's made of. Because of who has to take it back.",
-   "start": 116.912,
-   "end": 125.467,
-   "f0": 3507,
-   "f1": 3764
+   "start": 114.138,
+   "end": 122.761,
+   "f0": 3424,
+   "f1": 3683
   },
   {
    "id": "a08",
    "scene": "box1",
    "text": "The first piece goes in the box. But notice what it's called. Shillings. Pounds. So where did the dollar come from?",
-   "start": 126.487,
-   "end": 133.851,
-   "f0": 3795,
-   "f1": 4016
+   "start": 123.781,
+   "end": 130.842,
+   "f0": 3713,
+   "f1": 3925
   },
   {
    "id": "b01",
    "scene": "spanish",
    "text": "The American dollar wasn't American.",
-   "start": 138.071,
-   "end": 140.724,
-   "f0": 4142,
-   "f1": 4222
+   "start": 135.062,
+   "end": 137.248,
+   "f0": 4052,
+   "f1": 4117
   },
   {
    "id": "b02",
    "scene": "valley",
    "text": "It starts with a silver mine, in a valley in what's now the Czech Republic. Around fifteen twenty, they struck big, heavy coins there. The valley was called Joachimsthal.",
-   "start": 141.744,
-   "end": 152.386,
-   "f0": 4252,
-   "f1": 4572
+   "start": 138.268,
+   "end": 149.003,
+   "f0": 4148,
+   "f1": 4470
   },
   {
    "id": "b03",
    "scene": "valley",
    "text": "The coins were Joachimsthalers. That's a mouthful, so people said thaler. Then daler. Then, in English, dollar.",
-   "start": 153.106,
-   "end": 160.231,
-   "f0": 4593,
-   "f1": 4807
+   "start": 149.723,
+   "end": 157.029,
+   "f0": 4492,
+   "f1": 4711
   },
   {
    "id": "b04",
    "scene": "ship",
    "text": "Spain made a silver coin about the same size, from the mines of Mexico and Peru. English speakers called that a dollar too. And it went everywhere.",
-   "start": 161.151,
-   "end": 170.422,
-   "f0": 4835,
-   "f1": 5113
+   "start": 157.949,
+   "end": 167.336,
+   "f0": 4738,
+   "f1": 5020
   },
   {
    "id": "b05",
    "scene": "ship",
    "text": "Boston. Manila. Canton. Long before the American dollar, there was already a world dollar. It just had a Spanish king on it.",
-   "start": 171.242,
-   "end": 179.142,
-   "f0": 5137,
-   "f1": 5374
+   "start": 168.156,
+   "end": 176.223,
+   "f0": 5045,
+   "f1": 5287
   },
   {
    "id": "b06",
    "scene": "act",
    "text": "When the United States finally defined its own dollar, in seventeen ninety-two, the law said it would be worth the same as a Spanish one.",
-   "start": 180.062,
-   "end": 188.737,
-   "f0": 5402,
-   "f1": 5662
+   "start": 177.143,
+   "end": 185.301,
+   "f0": 5314,
+   "f1": 5559
   },
   {
    "id": "b07",
    "scene": "act",
    "text": "And Spanish coins stayed legal money in American shops until eighteen fifty-seven.",
-   "start": 189.457,
-   "end": 194.853,
-   "f0": 5684,
-   "f1": 5846
+   "start": 186.021,
+   "end": 191.434,
+   "f0": 5581,
+   "f1": 5743
   },
   {
    "id": "b08",
    "scene": "box2",
    "text": "A Spanish dollar goes in the box. Solid silver. But between that coin and that law, America made a mistake so big, it became a saying.",
-   "start": 195.773,
-   "end": 204.269,
-   "f0": 5873,
-   "f1": 6128
+   "start": 192.354,
+   "end": 201.75,
+   "f0": 5771,
+   "f1": 6052
   },
   {
    "id": "c01",
    "scene": "print",
    "text": "How do you fight the richest empire on Earth, with no treasury, and no power to tax?",
-   "start": 208.489,
-   "end": 214.004,
-   "f0": 6255,
-   "f1": 6420
+   "start": 205.97,
+   "end": 211.154,
+   "f0": 6179,
+   "f1": 6335
   },
   {
    "id": "c02",
    "scene": "print",
    "text": "You print. In seventeen seventy-five, the Continental Congress starts making its own dollars. A few million. Then tens of millions. Then more than two hundred and forty million.",
-   "start": 214.824,
-   "end": 225.884,
-   "f0": 6445,
-   "f1": 6777
+   "start": 211.974,
+   "end": 223.729,
+   "f0": 6359,
+   "f1": 6712
   },
   {
    "id": "c03",
    "scene": "hannah",
    "text": "Hannah Ward is Samuel's great-granddaughter. She sews shirts for the army, and she's paid in these. Every bill she saves is meant to buy back her family's farm.",
-   "start": 226.804,
-   "end": 236.85,
-   "f0": 6804,
-   "f1": 7105
+   "start": 224.649,
+   "end": 234.76,
+   "f0": 6739,
+   "f1": 7043
   },
   {
    "id": "c04",
    "scene": "phoenix",
    "text": "And out in New York harbor, on a British warship called the Phoenix, men are printing them too. Fakes. The enemy is attacking the money itself.",
-   "start": 237.77,
-   "end": 246.802,
-   "f0": 7133,
-   "f1": 7404
+   "start": 235.68,
+   "end": 244.449,
+   "f0": 7070,
+   "f1": 7333
   },
   {
    "id": "c05",
    "scene": "fall",
    "text": "Watch what happens to Hannah's savings. At first, one paper dollar buys one silver dollar. By early seventeen eighty-one, it takes about seventy-five. In some places, more than a hundred.",
-   "start": 247.822,
-   "end": 259.478,
-   "f0": 7435,
-   "f1": 7784
+   "start": 245.469,
+   "end": 258.149,
+   "f0": 7364,
+   "f1": 7744
   },
   {
    "id": "c06",
    "scene": "fall",
    "text": "By May, it's finished. Shops won't touch it. Hannah has a drawer full of dollars, and no farm.",
-   "start": 260.498,
-   "end": 266.609,
-   "f0": 7815,
-   "f1": 7998
+   "start": 259.169,
+   "end": 264.971,
+   "f0": 7775,
+   "f1": 7949
   },
   {
    "id": "c07",
    "scene": "worth",
    "text": "People had a phrase for something useless. Not worth a Continental.",
-   "start": 267.729,
-   "end": 272.231,
-   "f0": 8032,
-   "f1": 8167
+   "start": 266.091,
+   "end": 269.991,
+   "f0": 7983,
+   "f1": 8100
   },
   {
    "id": "c08",
    "scene": "worth",
    "text": "Remember Samuel's paper? He could pay his taxes with it. Congress couldn't collect any. That was the difference.",
-   "start": 273.051,
-   "end": 280.235,
-   "f0": 8192,
-   "f1": 8407
+   "start": 270.811,
+   "end": 277.43,
+   "f0": 8124,
+   "f1": 8323
   },
   {
    "id": "c09",
    "scene": "box3",
    "text": "The founders were so shaken that the first coin law came with a death penalty, for any mint officer who cheated on the metal.",
-   "start": 281.155,
-   "end": 289.115,
-   "f0": 8435,
-   "f1": 8673
+   "start": 278.35,
+   "end": 285.869,
+   "f0": 8350,
+   "f1": 8576
   },
   {
    "id": "c10",
    "scene": "box3",
    "text": "Three pieces in the box. One already worthless. And the next kind of money was even stranger.",
-   "start": 289.935,
-   "end": 295.987,
-   "f0": 8698,
-   "f1": 8880
+   "start": 286.689,
+   "end": 292.816,
+   "f0": 8601,
+   "f1": 8784
   },
   {
    "id": "d01",
    "scene": "travel",
    "text": "You know that small panic when a shop turns down your card? Imagine it happening in every town you ride through.",
-   "start": 300.207,
-   "end": 307.391,
-   "f0": 9006,
-   "f1": 9222
+   "start": 297.036,
+   "end": 303.5,
+   "f0": 8911,
+   "f1": 9105
   },
   {
    "id": "d02",
    "scene": "travel",
    "text": "It's eighteen thirty-eight. Josiah Ward is going west, to buy land in Michigan. He has two hundred dollars. But they aren't government dollars. There's no such thing as a government bill now.",
-   "start": 308.211,
-   "end": 320.105,
-   "f0": 9246,
-   "f1": 9603
+   "start": 304.32,
+   "end": 316.558,
+   "f0": 9130,
+   "f1": 9497
   },
   {
    "id": "d03",
    "scene": "banks",
    "text": "Private banks print their own. By eighteen sixty there were around eight thousand different kinds. Different sizes. Different pictures. Different values.",
-   "start": 320.925,
-   "end": 330.554,
-   "f0": 9628,
-   "f1": 9917
+   "start": 317.378,
+   "end": 326.897,
+   "f0": 9521,
+   "f1": 9807
   },
   {
    "id": "d04",
    "scene": "banks",
    "text": "And the farther a bill gets from its bank, the less it's worth. Josiah's money shrinks as he rides.",
-   "start": 331.374,
-   "end": 337.783,
-   "f0": 9941,
-   "f1": 10134
+   "start": 327.717,
+   "end": 333.964,
+   "f0": 9832,
+   "f1": 10019
   },
   {
    "id": "d05",
    "scene": "book",
    "text": "Shopkeepers kept a thick little book under the counter, just to look up which bills were bad, and which were fake. By one common estimate, up to a third were fake.",
-   "start": 338.703,
-   "end": 348.928,
-   "f0": 10161,
-   "f1": 10468
+   "start": 334.884,
+   "end": 345.077,
+   "f0": 10047,
+   "f1": 10352
   },
   {
    "id": "d06",
    "scene": "kegs",
    "text": "So who was checking the banks? In Michigan, inspectors came to count the silver. At one bank they were shown boxes full of coins.",
-   "start": 349.848,
-   "end": 358.046,
-   "f0": 10495,
-   "f1": 10741
+   "start": 345.997,
+   "end": 354.3,
+   "f0": 10380,
+   "f1": 10629
   },
   {
    "id": "d07",
    "scene": "kegs",
    "text": "One of the inspectors later described what was under the top layer. Nails. And broken glass.",
-   "start": 358.766,
-   "end": 364.758,
-   "f0": 10763,
-   "f1": 10943
+   "start": 355.02,
+   "end": 360.852,
+   "f0": 10651,
+   "f1": 10826
   },
   {
    "id": "d08",
    "scene": "kegs",
    "text": "At others, the same coins were hurried through the woods at night, to be counted again at the next bank in the morning.",
-   "start": 365.778,
-   "end": 373.38,
-   "f0": 10973,
-   "f1": 11201
+   "start": 361.872,
+   "end": 368.39,
+   "f0": 10856,
+   "f1": 11052
   },
   {
    "id": "d09",
    "scene": "box4",
    "text": "Josiah reaches Michigan with a bill from a bank that has already closed. Into the box it goes.",
-   "start": 374.3,
-   "end": 380.411,
-   "f0": 11229,
-   "f1": 11412
+   "start": 369.31,
+   "end": 375.204,
+   "f0": 11079,
+   "f1": 11256
   },
   {
    "id": "d10",
    "scene": "box4",
    "text": "A country with eight thousand moneys can't conquer the world. It can barely buy a horse. So what could force everyone onto one dollar?",
-   "start": 381.231,
-   "end": 389.727,
-   "f0": 11437,
-   "f1": 11692
+   "start": 376.024,
+   "end": 384.293,
+   "f0": 11281,
+   "f1": 11529
   },
   {
    "id": "e01",
    "scene": "war",
    "text": "A war. In eighteen sixty-two, the United States is tearing itself apart, and the Union can't pay for it with coins.",
-   "start": 393.947,
-   "end": 401.311,
-   "f0": 11818,
-   "f1": 12039
+   "start": 388.513,
+   "end": 396.118,
+   "f0": 11655,
+   "f1": 11884
   },
   {
    "id": "e02",
    "scene": "green",
    "text": "So Congress does the thing it swore it would never do again. It prints. The backs are green, and soldiers call them greenbacks.",
-   "start": 402.131,
-   "end": 410.209,
-   "f0": 12064,
-   "f1": 12306
+   "start": 396.938,
+   "end": 404.971,
+   "f0": 11908,
+   "f1": 12149
   },
   {
    "id": "e03",
    "scene": "green",
    "text": "Now read one closely. It says the United States will pay you five dollars. It doesn't say in what. There's no gold promise here either.",
-   "start": 411.029,
-   "end": 419.585,
-   "f0": 12331,
-   "f1": 12588
+   "start": 405.791,
+   "end": 414.716,
+   "f0": 12174,
+   "f1": 12441
   },
   {
    "id": "e04",
    "scene": "daniel",
    "text": "Daniel Ward gets his in an army camp in Virginia. He knows the family story. He knows about Hannah's drawer. Is he holding the same worthless paper?",
-   "start": 420.605,
-   "end": 429.936,
-   "f0": 12618,
-   "f1": 12898
+   "start": 415.736,
+   "end": 425.157,
+   "f0": 12472,
+   "f1": 12755
   },
   {
    "id": "e05",
    "scene": "diff",
    "text": "He isn't. This time there are taxes. There's a limit, four hundred and fifty million. And in the end, there's a government that wins.",
-   "start": 430.956,
-   "end": 439.392,
-   "f0": 12929,
-   "f1": 13182
+   "start": 426.177,
+   "end": 433.996,
+   "f0": 12785,
+   "f1": 13020
   },
   {
    "id": "e06",
    "scene": "diff",
    "text": "Prices still climbed. But the money lived.",
-   "start": 440.212,
-   "end": 443.223,
-   "f0": 13206,
-   "f1": 13297
+   "start": 434.816,
+   "end": 437.307,
+   "f0": 13044,
+   "f1": 13119
   },
   {
    "id": "e07",
    "scene": "tax10",
    "text": "Then Washington finishes off the eight thousand rivals, without banning a single one. It puts a ten percent tax on their notes. Within two years, they've almost vanished.",
-   "start": 444.043,
-   "end": 454.686,
-   "f0": 13321,
-   "f1": 13641
+   "start": 438.127,
+   "end": 448.657,
+   "f0": 13144,
+   "f1": 13460
   },
   {
    "id": "e08",
    "scene": "secret",
    "text": "And to catch the counterfeiters, it creates a small new police force, in eighteen sixty-five. The Secret Service. Guarding presidents came later. First, it guarded the dollar.",
-   "start": 455.506,
-   "end": 466.446,
-   "f0": 13665,
-   "f1": 13993
+   "start": 449.477,
+   "end": 460.95,
+   "f0": 13484,
+   "f1": 13829
   },
   {
    "id": "e09",
    "scene": "box5",
    "text": "Daniel keeps one five-dollar bill for the box. Remember that one. We'll come back to it.",
-   "start": 467.466,
-   "end": 473.22,
-   "f0": 14024,
-   "f1": 14197
+   "start": 461.97,
+   "end": 467.377,
+   "f0": 13859,
+   "f1": 14021
   },
   {
    "id": "e10",
    "scene": "box5",
    "text": "America finally had one money. There was just one small thing missing. Nobody else wanted it.",
-   "start": 474.04,
-   "end": 480.091,
-   "f0": 14221,
-   "f1": 14403
+   "start": 468.197,
+   "end": 474.329,
+   "f0": 14046,
+   "f1": 14230
   },
   {
    "id": "f01",
    "scene": "nobody",
    "text": "By nineteen thirteen, America had the biggest economy in the world. And its money was a nobody.",
-   "start": 484.311,
-   "end": 490.482,
-   "f0": 14529,
-   "f1": 14714
+   "start": 478.549,
+   "end": 484.804,
+   "f0": 14356,
+   "f1": 14544
   },
   {
    "id": "f02",
    "scene": "pound",
    "text": "World trade ran on the British pound. A Brazilian selling coffee to New York was often paid through London, in pounds.",
-   "start": 491.302,
-   "end": 498.844,
-   "f0": 14739,
-   "f1": 14965
+   "start": 485.624,
+   "end": 493.368,
+   "f0": 14569,
+   "f1": 14801
   },
   {
    "id": "f03",
    "scene": "library",
    "text": "Why? Because America's banks kept blowing up. In nineteen oh seven, a run spread through New York, and there was no central bank to stop it.",
-   "start": 499.664,
-   "end": 508.518,
-   "f0": 14990,
-   "f1": 15256
+   "start": 494.188,
+   "end": 503.069,
+   "f0": 14826,
+   "f1": 15092
   },
   {
    "id": "f04",
    "scene": "library",
    "text": "So a private banker did it. J. P. Morgan called the city's trust company presidents to his library, and locked the doors, until they agreed to put in the money.",
-   "start": 509.338,
-   "end": 519.384,
-   "f0": 15280,
-   "f1": 15582
+   "start": 503.889,
+   "end": 513.92,
+   "f0": 15117,
+   "f1": 15418
   },
   {
    "id": "f05",
    "scene": "fed",
    "text": "It worked. And it scared everyone. What if next time, there's no Morgan? Six years later, America created the Federal Reserve.",
-   "start": 520.404,
-   "end": 528.423,
-   "f0": 15612,
-   "f1": 15853
+   "start": 514.94,
+   "end": 523.14,
+   "f0": 15448,
+   "f1": 15694
   },
   {
    "id": "f06",
    "scene": "race",
    "text": "Then came the race. Pound against dollar. In nineteen fourteen, Europe went to war with itself, and it needed food, steel and guns.",
-   "start": 529.343,
-   "end": 537.66,
-   "f0": 15880,
-   "f1": 16130
+   "start": 524.06,
+   "end": 532.498,
+   "f0": 15722,
+   "f1": 15975
   },
   {
    "id": "f07",
    "scene": "race",
    "text": "America had all three, and it wanted to be paid. Before the war, America owed Europe billions. After it, Europe owed America.",
-   "start": 538.48,
-   "end": 546.44,
-   "f0": 16154,
-   "f1": 16393
+   "start": 533.318,
+   "end": 541.662,
+   "f0": 16000,
+   "f1": 16250
   },
   {
    "id": "f08",
    "scene": "race",
    "text": "By the middle of the nineteen twenties, central banks held about as many dollars as pounds. A century of British money, caught in about ten years.",
-   "start": 547.36,
-   "end": 556.571,
-   "f0": 16421,
-   "f1": 16697
+   "start": 542.582,
+   "end": 551.603,
+   "f0": 16277,
+   "f1": 16548
   },
   {
    "id": "f09",
    "scene": "box6",
    "text": "Clara Ward puts a twenty-dollar gold piece in the box that decade. And a new twenty-dollar bill, with that sentence printed on it. Redeemable in gold, on demand.",
-   "start": 557.591,
-   "end": 567.697,
-   "f0": 16728,
-   "f1": 17031
+   "start": 552.623,
+   "end": 563.372,
+   "f0": 16579,
+   "f1": 16901
   },
   {
    "id": "f10",
    "scene": "box6",
    "text": "To Clara, those two are the same thing. That's the whole point of the sentence. So what would it take to break it?",
-   "start": 568.517,
-   "end": 575.821,
-   "f0": 17056,
-   "f1": 17275
+   "start": 564.192,
+   "end": 570.559,
+   "f0": 16926,
+   "f1": 17117
   },
   {
    "id": "g01",
    "scene": "radio",
    "text": "April, nineteen thirty-three. One in four workers has no job. Thousands of banks have failed. And Clara has a deadline.",
-   "start": 580.041,
-   "end": 587.643,
-   "f0": 17401,
-   "f1": 17629
+   "start": 574.779,
+   "end": 582.817,
+   "f0": 17243,
+   "f1": 17484
   },
   {
    "id": "g02",
    "scene": "order",
    "text": "The president has signed an order. By the first of May, Americans must hand their gold coins to a bank. The punishment for hiding them is up to ten thousand dollars, or ten years in prison.",
-   "start": 588.563,
-   "end": 600.338,
-   "f0": 17657,
-   "f1": 18010
+   "start": 583.737,
+   "end": 595.875,
+   "f0": 17512,
+   "f1": 17876
   },
   {
    "id": "g03",
    "scene": "clara",
    "text": "Clara has eight gold coins, counting the one in the box. That's nearly every dollar she's managed to save since the banks started closing. The rule lets a person keep a hundred dollars' worth. So five can stay. Three have to go.",
-   "start": 601.258,
-   "end": 615.358,
-   "f0": 18038,
-   "f1": 18461
+   "start": 596.795,
+   "end": 611.589,
+   "f0": 17904,
+   "f1": 18348
   },
   {
    "id": "g04",
    "scene": "clara",
    "text": "She stands in line, and pushes three gold coins across the counter. She gets three paper bills back. Same number. Twenty dollars each.",
-   "start": 616.278,
-   "end": 624.774,
-   "f0": 18488,
-   "f1": 18743
+   "start": 612.509,
+   "end": 621.436,
+   "f0": 18375,
+   "f1": 18643
   },
   {
    "id": "g05",
    "scene": "price",
    "text": "Nine months later, the government changes the price of gold. It was about twenty dollars an ounce. Now it's thirty-five.",
-   "start": 625.794,
-   "end": 633.455,
-   "f0": 18774,
-   "f1": 19004
+   "start": 622.456,
+   "end": 629.898,
+   "f0": 18674,
+   "f1": 18897
   },
   {
    "id": "g06",
    "scene": "price",
    "text": "Clara still has sixty dollars. But measured in gold, her paper just lost about forty percent. Overnight.",
-   "start": 634.275,
-   "end": 640.983,
-   "f0": 19028,
-   "f1": 19229
+   "start": 630.718,
+   "end": 637.639,
+   "f0": 18922,
+   "f1": 19129
   },
   {
    "id": "g07",
    "scene": "sentence",
    "text": "And that's where the sentence went. From nineteen thirty-four, new bills no longer promised gold to anyone in America.",
-   "start": 642.003,
-   "end": 649.545,
-   "f0": 19260,
-   "f1": 19486
+   "start": 638.659,
+   "end": 645.771,
+   "f0": 19160,
+   "f1": 19373
   },
   {
    "id": "g08",
    "scene": "why",
    "text": "It sounds like theft, and some people still call it that. But the government had a reason. As long as every dollar was chained to gold, it couldn't add money to an economy that was starving for it.",
-   "start": 650.465,
-   "end": 662.717,
-   "f0": 19514,
-   "f1": 19882
+   "start": 646.691,
+   "end": 658.595,
+   "f0": 19401,
+   "f1": 19758
   },
   {
    "id": "g09",
    "scene": "box7",
    "text": "But here's the twist. The sentence was gone for Clara. For foreign governments, the promise was still alive. And it was about to buy the world.",
-   "start": 663.637,
-   "end": 672.669,
-   "f0": 19909,
-   "f1": 20180
+   "start": 659.515,
+   "end": 668.284,
+   "f0": 19785,
+   "f1": 20049
   },
   {
    "id": "h01",
    "scene": "hotel",
    "text": "July, nineteen forty-four. A grand hotel in the mountains of New Hampshire. Seven hundred and thirty people, from forty-four countries, have three weeks to design the money of the world.",
-   "start": 676.889,
-   "end": 688.486,
-   "f0": 20307,
-   "f1": 20655
+   "start": 672.504,
+   "end": 684.785,
+   "f0": 20175,
+   "f1": 20544
   },
   {
    "id": "h02",
    "scene": "hotel",
    "text": "The war isn't even over yet. And everyone in the building knows one number.",
-   "start": 689.306,
-   "end": 694.284,
-   "f0": 20679,
-   "f1": 20829
+   "start": 685.605,
+   "end": 689.954,
+   "f0": 20568,
+   "f1": 20699
   },
   {
    "id": "h03",
    "scene": "gold",
    "text": "The United States holds about two thirds of the world's monetary gold.",
-   "start": 695.104,
-   "end": 699.785,
-   "f0": 20853,
-   "f1": 20994
+   "start": 690.774,
+   "end": 694.775,
+   "f0": 20723,
+   "f1": 20843
   },
   {
    "id": "h04",
    "scene": "bancor",
    "text": "Britain's great economist, John Maynard Keynes, has a different idea. A new money, that belongs to no country at all. He wants to call it the bancor.",
-   "start": 700.905,
-   "end": 710.295,
-   "f0": 21027,
-   "f1": 21309
+   "start": 695.895,
+   "end": 705.443,
+   "f0": 20877,
+   "f1": 21163
   },
   {
    "id": "h05",
    "scene": "bancor",
    "text": "It's fair. It's clever. And it loses. Because Britain is in debt, and America has the gold.",
-   "start": 711.115,
-   "end": 717.047,
-   "f0": 21333,
-   "f1": 21511
+   "start": 706.263,
+   "end": 711.921,
+   "f0": 21188,
+   "f1": 21358
   },
   {
    "id": "h06",
    "scene": "wheel",
    "text": "The deal is simple. Every country ties its money to the dollar. And the dollar is tied to gold, at thirty-five dollars an ounce.",
-   "start": 717.967,
-   "end": 726.106,
-   "f0": 21539,
-   "f1": 21783
+   "start": 712.841,
+   "end": 721.074,
+   "f0": 21385,
+   "f1": 21632
   },
   {
    "id": "h07",
    "scene": "wheel",
    "text": "Think about that. If you were a central bank anywhere on Earth, the dollar was now as good as gold. And unlike gold, it paid interest.",
-   "start": 726.926,
-   "end": 735.422,
-   "f0": 21808,
-   "f1": 22063
+   "start": 721.894,
+   "end": 730.357,
+   "f0": 21657,
+   "f1": 21911
   },
   {
    "id": "h08",
    "scene": "frank",
    "text": "Clara's son, Frank, is a soldier in Europe when the war ends. He finds out that his dollars work everywhere. In Paris. In Rome. Even in Berlin. He saves one for the box.",
-   "start": 736.442,
-   "end": 747.024,
-   "f0": 22093,
-   "f1": 22411
+   "start": 731.377,
+   "end": 743.004,
+   "f0": 21941,
+   "f1": 22290
   },
   {
    "id": "h09",
    "scene": "frank",
    "text": "That's the moment most people think the story ends. America wins, and the dollar rules. But the prize had a hole in it.",
-   "start": 747.944,
-   "end": 755.546,
-   "f0": 22438,
-   "f1": 22666
+   "start": 743.924,
+   "end": 751.347,
+   "f0": 22318,
+   "f1": 22540
   },
   {
    "id": "i01",
    "scene": "hole",
    "text": "Here's what could go wrong. The world needs dollars to trade. So America has to keep sending dollars out. But every dollar it sends is another claim on the same pile of gold.",
-   "start": 759.766,
-   "end": 770.647,
-   "f0": 22793,
-   "f1": 23119
+   "start": 755.567,
+   "end": 766.856,
+   "f0": 22667,
+   "f1": 23006
   },
   {
    "id": "i02",
    "scene": "hole",
    "text": "Around nineteen fifty-nine, the two lines meet. Foreigners hold as many dollars as America has gold. After that, the promise only works as long as nobody checks.",
-   "start": 771.567,
-   "end": 781.673,
-   "f0": 23147,
-   "f1": 23450
+   "start": 767.776,
+   "end": 779.02,
+   "f0": 23033,
+   "f1": 23371
   },
   {
    "id": "i03",
    "scene": "france",
    "text": "Then somebody checks. In nineteen sixty-five, France's president, Charles de Gaulle, says the world should go back to gold. And France starts trading in its dollars, by the hundreds of millions.",
-   "start": 782.693,
-   "end": 794.766,
-   "f0": 23481,
-   "f1": 23843
+   "start": 780.04,
+   "end": 792.381,
+   "f0": 23401,
+   "f1": 23771
   },
   {
    "id": "i04",
    "scene": "camp",
    "text": "By August nineteen seventy-one, even Britain wants protection, for about three billion dollars. President Nixon takes his advisers to Camp David. No outside phone calls.",
-   "start": 795.686,
-   "end": 806.269,
-   "f0": 23871,
-   "f1": 24188
+   "start": 793.301,
+   "end": 805.325,
+   "f0": 23799,
+   "f1": 24160
   },
   {
    "id": "i05",
    "scene": "camp",
    "text": "They have one weekend. On Monday morning, the markets open. If word gets out before then, everybody runs for the gold at once.",
-   "start": 807.089,
-   "end": 815.108,
-   "f0": 24213,
-   "f1": 24453
+   "start": 806.145,
+   "end": 814.354,
+   "f0": 24184,
+   "f1": 24431
   },
   {
    "id": "i06",
    "scene": "tv",
    "text": "Sunday night, families sit down in front of the television. And the president tells them the gold window is closed. For now, he says.",
-   "start": 816.128,
-   "end": 824.564,
-   "f0": 24484,
-   "f1": 24737
+   "start": 815.374,
+   "end": 823.726,
+   "f0": 24461,
+   "f1": 24712
   },
   {
    "id": "i07",
    "scene": "tv",
    "text": "That was more than fifty years ago. It never opened again.",
-   "start": 825.684,
-   "end": 829.649,
-   "f0": 24771,
-   "f1": 24889
+   "start": 824.846,
+   "end": 828.133,
+   "f0": 24745,
+   "f1": 24844
   },
   {
    "id": "i08",
    "scene": "cut",
    "text": "So that's the sentence missing from your money. It went in two steps. First for you. Then for everybody.",
-   "start": 830.769,
-   "end": 837.477,
-   "f0": 24923,
-   "f1": 25124
+   "start": 829.253,
+   "end": 835.586,
+   "f0": 24878,
+   "f1": 25068
   },
   {
    "id": "i09",
    "scene": "cut",
    "text": "And now comes the question everybody asks. If there's nothing behind it, why didn't the dollar die that night?",
-   "start": 838.397,
-   "end": 845.462,
-   "f0": 25152,
-   "f1": 25364
+   "start": 836.506,
+   "end": 843.203,
+   "f0": 25095,
+   "f1": 25296
   },
   {
    "id": "j01",
    "scene": "fallb",
    "text": "It almost did. In the nineteen seventies, prices climbed and climbed. By March nineteen eighty, inflation was close to fifteen percent.",
-   "start": 849.682,
-   "end": 858.237,
-   "f0": 25490,
-   "f1": 25747
+   "start": 847.423,
+   "end": 856.601,
+   "f0": 25423,
+   "f1": 25698
   },
   {
    "id": "j02",
    "scene": "oil",
    "text": "But the world still needed dollars, for one very practical reason. Oil was priced in them. When oil shot up, so did everybody's need for dollars.",
-   "start": 859.057,
-   "end": 868.209,
-   "f0": 25772,
-   "f1": 26046
+   "start": 857.421,
+   "end": 866.998,
+   "f0": 25723,
+   "f1": 26010
   },
   {
    "id": "j03",
    "scene": "oil",
    "text": "You may have heard of a secret treaty that forced this. There's no good evidence of one. What did happen is quieter, and more interesting.",
-   "start": 869.029,
-   "end": 877.764,
-   "f0": 26071,
-   "f1": 26333
+   "start": 867.818,
+   "end": 876.054,
+   "f0": 26035,
+   "f1": 26282
   },
   {
    "id": "j04",
    "scene": "saudi",
    "text": "In nineteen seventy-four, Washington asked Saudi Arabia to put its oil money into American government debt. The king agreed, if it stayed strictly secret. It stayed that way for forty-one years.",
-   "start": 878.584,
-   "end": 890.657,
-   "f0": 26358,
-   "f1": 26720
+   "start": 876.874,
+   "end": 890.223,
+   "f0": 26306,
+   "f1": 26707
   },
   {
    "id": "j05",
    "scene": "volcker",
    "text": "That kept the dollars moving. But somebody still had to make them worth holding. That job went to the head of the Federal Reserve, Paul Volcker. And he did it the hard way.",
-   "start": 891.677,
-   "end": 902.439,
-   "f0": 26750,
-   "f1": 27073
+   "start": 891.243,
+   "end": 901.77,
+   "f0": 26737,
+   "f1": 27053
   },
   {
    "id": "j06",
    "scene": "volcker",
    "text": "He let interest rates go to twenty percent. Building stopped. Unemployment passed ten percent. Farmers drove their tractors to Washington.",
-   "start": 903.259,
-   "end": 911.993,
-   "f0": 27098,
-   "f1": 27360
+   "start": 902.59,
+   "end": 911.739,
+   "f0": 27078,
+   "f1": 27352
   },
   {
    "id": "j07",
    "scene": "wood",
    "text": "Home builders put stamps on pieces of lumber, and mailed them to his office. This is the wood, they were saying, for the houses we can't build.",
-   "start": 912.813,
-   "end": 921.846,
-   "f0": 27384,
-   "f1": 27655
+   "start": 912.559,
+   "end": 921.285,
+   "f0": 27377,
+   "f1": 27639
   },
   {
    "id": "j08",
    "scene": "wood",
    "text": "It hurt millions of people. But by nineteen eighty-three, inflation was under four percent. And the world had learned something about this strange new money.",
-   "start": 922.866,
-   "end": 932.733,
-   "f0": 27686,
-   "f1": 27982
+   "start": 922.305,
+   "end": 931.605,
+   "f0": 27669,
+   "f1": 27948
   },
   {
    "id": "j09",
    "scene": "behind",
    "text": "There was something behind it after all. Not gold. A government that could tax. A market where you could always sell. And a central bank willing to be hated.",
-   "start": 933.553,
-   "end": 943.42,
-   "f0": 28007,
-   "f1": 28303
+   "start": 932.425,
+   "end": 942.206,
+   "f0": 27973,
+   "f1": 28266
   },
   {
    "id": "j10",
    "scene": "behind",
    "text": "Samuel's trick, from sixteen ninety. Only now, the whole world was in on it. How far could that go?",
-   "start": 944.54,
-   "end": 950.95,
-   "f0": 28336,
-   "f1": 28528
+   "start": 943.326,
+   "end": 949.462,
+   "f0": 28300,
+   "f1": 28484
   },
   {
    "id": "l01",
    "scene": "map",
    "text": "Farther than you'd guess. Most hundred-dollar bills don't live in America. The Federal Reserve estimates about two thirds of them are abroad.",
-   "start": 955.17,
-   "end": 964.083,
-   "f0": 28655,
-   "f1": 28922
+   "start": 953.682,
+   "end": 962.269,
+   "f0": 28610,
+   "f1": 28868
   },
   {
    "id": "l02",
    "scene": "map",
    "text": "In safes. Under mattresses. In countries where the local money has let people down. And there are more hundreds in the world now than ones.",
-   "start": 964.903,
-   "end": 973.697,
-   "f0": 28947,
-   "f1": 29211
+   "start": 963.089,
+   "end": 971.696,
+   "f0": 28893,
+   "f1": 29151
   },
   {
    "id": "l03",
    "scene": "crisis",
    "text": "Now look at two thousand and eight. American banks light the fire. The whole system burns. So people should run away from the dollar. Right?",
-   "start": 974.617,
-   "end": 983.471,
-   "f0": 29239,
-   "f1": 29504
+   "start": 972.616,
+   "end": 981.734,
+   "f0": 29178,
+   "f1": 29452
   },
   {
    "id": "l04",
    "scene": "crisis",
    "text": "They run toward it. Banks all over the world owe dollars, and suddenly can't get any. So the Federal Reserve lends to fourteen other central banks. At the peak, more than five hundred and eighty billion.",
-   "start": 984.391,
-   "end": 997.001,
-   "f0": 29532,
-   "f1": 29910
+   "start": 982.654,
+   "end": 995.487,
+   "f0": 29480,
+   "f1": 29865
   },
   {
    "id": "l05",
    "scene": "crisis",
    "text": "The crisis started in America, and it made the American dollar stronger. That's what taking over the world looks like.",
-   "start": 997.921,
-   "end": 1005.463,
-   "f0": 29938,
-   "f1": 30164
+   "start": 996.407,
+   "end": 1003.188,
+   "f0": 29892,
+   "f1": 30096
   },
   {
    "id": "l06",
    "scene": "trap",
    "text": "It works like a language. You don't learn English because it's the best one. You learn it because everyone else did. Money is the same. People use dollars because people use dollars.",
-   "start": 1006.483,
-   "end": 1017.84,
-   "f0": 30194,
-   "f1": 30535
+   "start": 1004.208,
+   "end": 1015.422,
+   "f0": 30126,
+   "f1": 30463
   },
   {
    "id": "l07",
    "scene": "crack",
    "text": "But languages fade too. In two thousand and one, the dollar made up just over seventy percent of the world's known reserves. Today it's under fifty-seven.",
-   "start": 1018.86,
-   "end": 1028.549,
-   "f0": 30566,
-   "f1": 30856
+   "start": 1016.442,
+   "end": 1026.759,
+   "f0": 30493,
+   "f1": 30803
   },
   {
    "id": "l08",
    "scene": "crack",
    "text": "No single rival took its place. The euro is around twenty. And central banks have gone back to an old friend. They've been buying around a thousand tons of gold a year.",
-   "start": 1029.369,
-   "end": 1039.892,
-   "f0": 30881,
-   "f1": 31197
+   "start": 1027.579,
+   "end": 1038.472,
+   "f0": 30827,
+   "f1": 31154
   },
   {
    "id": "l09",
    "scene": "coin",
    "text": "Meanwhile, the dollar has found a new body. Digital tokens, each one meant to be worth a dollar. About two hundred and eighty billion of them. Nearly all of these tokens, worldwide, copy the same money.",
-   "start": 1040.912,
-   "end": 1053.462,
-   "f0": 31227,
-   "f1": 31604
+   "start": 1039.492,
+   "end": 1052.818,
+   "f0": 31185,
+   "f1": 31585
   },
   {
    "id": "l10",
    "scene": "coin",
    "text": "And they run on a promise. One of these, for one real dollar, on demand. Does that sound familiar?",
-   "start": 1054.482,
-   "end": 1060.832,
-   "f0": 31634,
-   "f1": 31825
+   "start": 1053.838,
+   "end": 1059.963,
+   "f0": 31615,
+   "f1": 31799
   },
   {
    "id": "m01",
    "scene": "maya",
    "text": "Today, the box belongs to Maya Ward. She opens it on her kitchen table, and she asks what anyone would ask. What's all this worth?",
-   "start": 1065.052,
-   "end": 1073.309,
-   "f0": 31952,
-   "f1": 32199
+   "start": 1064.183,
+   "end": 1072.38,
+   "f0": 31925,
+   "f1": 32171
   },
   {
    "id": "m02",
    "scene": "lay",
    "text": "Samuel's paper. Hannah's Continental. Josiah's bill, from a bank that's gone. As money, nothing. Only a collector would want them.",
-   "start": 1074.229,
-   "end": 1082.487,
-   "f0": 32227,
-   "f1": 32475
+   "start": 1073.3,
+   "end": 1082.163,
+   "f0": 32199,
+   "f1": 32465
   },
   {
    "id": "m03",
    "scene": "coin20",
    "text": "Clara's gold coin? The metal alone is worth about three and a half thousand dollars.",
-   "start": 1083.407,
-   "end": 1088.922,
-   "f0": 32502,
-   "f1": 32668
+   "start": 1083.083,
+   "end": 1088.062,
+   "f0": 32492,
+   "f1": 32642
   },
   {
    "id": "m04",
    "scene": "coin20",
    "text": "Her paper twenty, the one that promised gold? It's worth twenty dollars. And it buys about what eighty cents did, when she put it there.",
-   "start": 1089.742,
-   "end": 1098.357,
-   "f0": 32692,
-   "f1": 32951
+   "start": 1088.882,
+   "end": 1096.799,
+   "f0": 32666,
+   "f1": 32904
   },
   {
    "id": "m05",
    "scene": "five",
    "text": "And then, Daniel's greenback, from the Civil War. The one with no gold promise at all.",
-   "start": 1099.477,
-   "end": 1105.112,
-   "f0": 32984,
-   "f1": 33153
+   "start": 1097.919,
+   "end": 1103.19,
+   "f0": 32938,
+   "f1": 33096
   },
   {
    "id": "m06",
    "scene": "five",
    "text": "Maya could walk into a shop today, and by law, it's still five dollars.",
-   "start": 1105.932,
-   "end": 1110.672,
-   "f0": 33178,
-   "f1": 33320
+   "start": 1104.01,
+   "end": 1108.469,
+   "f0": 33120,
+   "f1": 33254
   },
   {
    "id": "m07",
    "scene": "answer",
    "text": "So how did the dollar take over the world? War broke its rivals. Gold opened the door. And when the gold was gone, everyone was already inside.",
-   "start": 1111.792,
-   "end": 1120.824,
-   "f0": 33354,
-   "f1": 33625
+   "start": 1109.589,
+   "end": 1118.768,
+   "f0": 33288,
+   "f1": 33563
   },
   {
    "id": "m08",
    "scene": "answer",
    "text": "It was never only the metal. It was a promise, and enough people who believed that everyone else would believe it too.",
-   "start": 1121.844,
-   "end": 1129.386,
-   "f0": 33655,
-   "f1": 33882
+   "start": 1119.788,
+   "end": 1126.644,
+   "f0": 33594,
+   "f1": 33799
   },
   {
    "id": "m09",
    "scene": "empty",
    "text": "There's one space left in the box. The ninth piece. Maya looks at her phone, where nearly all of her money is. And there's nothing she can put in.",
-   "start": 1130.406,
-   "end": 1139.618,
-   "f0": 33912,
-   "f1": 34189
+   "start": 1127.664,
+   "end": 1136.385,
+   "f0": 33830,
+   "f1": 34092
   },
   {
    "id": "m10",
    "scene": "empty",
    "text": "So she takes out a one-dollar bill, and turns it over. There's still one short sentence on the back. It ends with the word trust.",
-   "start": 1140.838,
-   "end": 1149.036,
-   "f0": 34225,
-   "f1": 34471
+   "start": 1137.605,
+   "end": 1145.482,
+   "f0": 34128,
+   "f1": 34364
   },
   {
    "id": "m11",
    "scene": "empty",
    "text": "Then she lays it in the box, and closes the lid.",
-   "start": 1150.156,
-   "end": 1153.525,
-   "f0": 34505,
-   "f1": 34606
+   "start": 1146.602,
+   "end": 1149.24,
+   "f0": 34398,
+   "f1": 34477
   },
   {
    "id": "m12",
    "scene": "q",
    "text": "One day, somebody will open it again. What do you think that dollar will be worth?",
-   "start": 1154.945,
-   "end": 1160.34,
-   "f0": 34648,
-   "f1": 34810
+   "start": 1150.66,
+   "end": 1154.958,
+   "f0": 34520,
+   "f1": 34649
   }
  ]
 }
