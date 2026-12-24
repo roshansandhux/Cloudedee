@@ -47,7 +47,9 @@ Every long video uses these six:
 5. **Stakes for one person** – what this named character loses if it goes wrong, said BEFORE it happens.
 6. **Gap before answer** – make the viewer want the fact first: question → fact → new question.
 
-Pick 2–3 more that suit the topic, and change the mix each time (YouTube "repetitive content" risk):
+**Owner rule (2026-12-24): use ALL the tactics in every next long video**, so these too, spread over the chapters (one or two per chapter).
+What changes each time is HOW and WHERE each one appears (YouTube "repetitive content" risk). Each must be true to the facts:
+a deadline is a real one, a contest compares real things. In Shorts: as many as fit naturally, at least proof first, a gap, stakes and a payoff.
 - a real deadline · a contest or ranking · a new problem when the middle goes flat · from small to extreme (each step bigger)
 - a familiar pain point before its solution · the question everybody is already asking · "here is what could go wrong"
 - a counterintuitive fact as chapter opener
@@ -79,7 +81,7 @@ Only where it truly answers the point being made, one sentence, then move on. Lo
 - [ ] The ending returns to the opening with something new
 - [ ] The first 10 s SHOW something extraordinary and true (no promise to wait for)
 - [ ] The six always-tactics are marked in the outline: proof, progress, opposing force, mystery (planted / reminded / solved), stakes, gaps
-- [ ] The extra tactics are a different mix from the last video
+- [ ] ALL 18 tactics are in the outline, each with its line ids, and none is done the same way as in the last video
 - [ ] No stretch longer than 60 s without a new question, problem or surprise
 - [ ] Every surprising claim has a source in sources.md
 
