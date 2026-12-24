@@ -3,7 +3,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import timing from './timing.json';
-import {T, ramp, Grain, Vignette, LightLeak} from '../../doc/lib';
+import {T, ramp, FastGrain, Vignette, LightLeak} from '../../doc/lib';
 import {ChapterCard, ChapterChip, Lines} from '../../doc/kit';
 import {WordmarkFE} from '../../doc/ins';
 import {SP} from './common';
@@ -75,7 +75,7 @@ export const Doc11Full: React.FC<{withAudio?: boolean}> = ({withAudio}) => (
       </Sequence>
     ))}
     {TL.chapters.map((c) => <LightLeak key={'lk' + c.n} at={c.f0 - 10} dur={30} color="217,180,106" />)}
-    <Vignette strength={0.6} /><Grain opacity={0.045} />
+    <Vignette strength={0.6} /><FastGrain opacity={0.045} />
     <Chrome />
     {withAudio && <Audio src={staticFile('doc11/full_mix.wav')} />}
   </AbsoluteFill>

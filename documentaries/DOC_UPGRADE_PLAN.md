@@ -80,3 +80,7 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
   - Keep bottom corners free when dashboards are on screen.
 
 - **doc11 200 years (25:23, 2026-12-22):** new biology kit `src/doc/life.tsx` (one character at any age from 0 to 200, cells with moods, DNA, body city, sea animals). `engine/stills_par.sh` renders ~60 check frames in under a minute. Score adds a bell `birthday()` motif that returns broken in ch9 and whole at the end. Lesson: keep titles off tall props (doors, trees, bodies) and give every scene an image within its first second.
+
+- **doc12 Sun gone for one week (20:23, 2026-12-24):** new space/cold kit `src/doc/nosun.tsx` (sun and earth with faces, ISS, satellites, town and farm that go from day to snow, sunflower, aurora, thermometer, day + temperature HUD). Score `tools/make_doc12_audio.py`: sun motif that returns thin in the dark and full at sunrise, tonal wind, near-silence before the sunrise.
+  - **Render speed:** use `engine/render_fast.mjs` (Remotion API directly, about 2x the CLI speed, resumable) and `FastGrain` (ready-made noise tile) instead of `Grain`.
+  - Lessons: `Person` brow "worry" looks angry, use "raise"; dark text on light backgrounds must not get a dark outline; `Statement` is unreadable on pale scenes, use a pill (`Tagx`).
