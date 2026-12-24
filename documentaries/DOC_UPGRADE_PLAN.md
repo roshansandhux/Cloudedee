@@ -84,3 +84,5 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
 - **doc12 Sun gone for one week (20:23, 2026-12-24):** new space/cold kit `src/doc/nosun.tsx` (sun and earth with faces, ISS, satellites, town and farm that go from day to snow, sunflower, aurora, thermometer, day + temperature HUD). Score `tools/make_doc12_audio.py`: sun motif that returns thin in the dark and full at sunrise, tonal wind, near-silence before the sunrise.
   - **Render speed:** use `engine/render_fast.mjs` (Remotion API directly, about 2x the CLI speed, resumable) and `FastGrain` (ready-made noise tile) instead of `Grain`.
   - Lessons: `Person` brow "worry" looks angry, use "raise"; dark text on light backgrounds must not get a dark outline; `Statement` is unreadable on pale scenes, use a pill (`Tagx`).
+
+- **doc13 Only human species left (18:51, 2026-12-24):** new kit `src/doc/homs.tsx` (six human species as rigs + skulls, savanna, jungle, island shore, cave, flames). Score `tools/make_doc13_audio.py`: a six-note motif, one note per fire, that gets shorter as the fires go out and returns whole at the end. HUD of six fires only appears at turning points.

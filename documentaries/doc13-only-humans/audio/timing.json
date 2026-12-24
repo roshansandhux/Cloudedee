@@ -1,0 +1,1169 @@
+{
+ "total": 1131.304,
+ "frames": 33939,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Six Fires",
+   "f0": 1675,
+   "f1": 1777
+  },
+  {
+   "n": 2,
+   "title": "The Champion",
+   "f0": 3904,
+   "f1": 4006
+  },
+  {
+   "n": 3,
+   "title": "The Rings in the Dark",
+   "f0": 6994,
+   "f1": 7096
+  },
+  {
+   "n": 4,
+   "title": "The Ghost",
+   "f0": 10276,
+   "f1": 10378
+  },
+  {
+   "n": 5,
+   "title": "The Island of Small People",
+   "f0": 13371,
+   "f1": 13473
+  },
+  {
+   "n": 6,
+   "title": "The Times We Lost",
+   "f0": 16214,
+   "f1": 16316
+  },
+  {
+   "n": 7,
+   "title": "The Other Fire",
+   "f0": 18457,
+   "f1": 18559
+  },
+  {
+   "n": 8,
+   "title": "Four Suspects",
+   "f0": 20773,
+   "f1": 20875
+  },
+  {
+   "n": 9,
+   "title": "The Smallest Push",
+   "f0": 23906,
+   "f1": 24008
+  },
+  {
+   "n": 10,
+   "title": "The Web",
+   "f0": 26105,
+   "f1": 26207
+  },
+  {
+   "n": 11,
+   "title": "They Never Left",
+   "f0": 29400,
+   "f1": 29502
+  },
+  {
+   "n": 12,
+   "title": "The Last Fire",
+   "f0": 31397,
+   "f1": 31499
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "last",
+   "text": "You belong to the last human species on Earth.",
+   "start": 1.2,
+   "end": 4.097,
+   "f0": 36,
+   "f1": 123
+  },
+  {
+   "id": "k02",
+   "scene": "crowd",
+   "text": "That probably feels normal. There are lions and tigers and leopards. There are dozens of kinds of monkeys. But there's only one kind of human.",
+   "start": 5.117,
+   "end": 14.127,
+   "f0": 154,
+   "f1": 424
+  },
+  {
+   "id": "k03",
+   "scene": "crowd",
+   "text": "Here's the strange part. For most of our history, that wasn't true.",
+   "start": 14.947,
+   "end": 19.076,
+   "f0": 448,
+   "f1": 572
+  },
+  {
+   "id": "k04",
+   "scene": "fires",
+   "text": "Go back three hundred thousand years, and look down at the planet at night. You might see at least six kinds of humans, sitting around six different fires.",
+   "start": 20.096,
+   "end": 28.403,
+   "f0": 603,
+   "f1": 852
+  },
+  {
+   "id": "k05",
+   "scene": "fires",
+   "text": "Some were big and powerful. Some were no taller than a four-year-old. And one by one, the fires went out.",
+   "start": 29.323,
+   "end": 36.608,
+   "f0": 880,
+   "f1": 1098
+  },
+  {
+   "id": "k06",
+   "scene": "one",
+   "text": "All except one.",
+   "start": 37.828,
+   "end": 39.488,
+   "f0": 1135,
+   "f1": 1185
+  },
+  {
+   "id": "k07",
+   "scene": "ask",
+   "text": "So who put them out? Was it the ice? Was it hunger? Or was it us?",
+   "start": 40.808,
+   "end": 45.808,
+   "f0": 1224,
+   "f1": 1374
+  },
+  {
+   "id": "k08",
+   "scene": "ask",
+   "text": "I'll warn you now. The answer isn't the one most people learned in school. And one of the biggest clues is sitting inside your own body.",
+   "start": 46.728,
+   "end": 54.606,
+   "f0": 1402,
+   "f1": 1638
+  },
+  {
+   "id": "a01",
+   "scene": "suri",
+   "text": "Let's start with a girl. We'll call her Suri. We made her up, but her world was real. It's about forty-seven thousand years ago, somewhere in western Asia.",
+   "start": 59.226,
+   "end": 69.199,
+   "f0": 1777,
+   "f1": 2076
+  },
+  {
+   "id": "a02",
+   "scene": "suri",
+   "text": "Suri is one of us. Homo sapiens. Give her a phone and a school bag, and nobody on your street would look twice.",
+   "start": 69.919,
+   "end": 77.435,
+   "f0": 2098,
+   "f1": 2323
+  },
+  {
+   "id": "a03",
+   "scene": "glow",
+   "text": "One night she looks across the valley and sees something she can't explain. A light. Another fire. And nobody she knows is over there.",
+   "start": 78.355,
+   "end": 87.276,
+   "f0": 2351,
+   "f1": 2618
+  },
+  {
+   "id": "a04",
+   "scene": "roster",
+   "text": "Who could it be? Let's meet the family.",
+   "start": 88.396,
+   "end": 90.982,
+   "f0": 2652,
+   "f1": 2729
+  },
+  {
+   "id": "a05",
+   "scene": "roster",
+   "text": "In Africa, there's us. And in the south, a small human called Homo naledi, with a brain less than half the size of yours.",
+   "start": 91.702,
+   "end": 99.236,
+   "f0": 2751,
+   "f1": 2977
+  },
+  {
+   "id": "a06",
+   "scene": "roster",
+   "text": "In Europe and western Asia, the Neanderthals. Farther east, the Denisovans. On the island of Java, Homo erectus. And on another island, called Flores, some of the smallest humans who ever lived.",
+   "start": 99.956,
+   "end": 112.867,
+   "f0": 2999,
+   "f1": 3386
+  },
+  {
+   "id": "a07",
+   "scene": "cousins",
+   "text": "They weren't unfinished versions of us. Evolution isn't a ladder, with us standing at the top. It's more like a family tree. These were our cousins.",
+   "start": 113.687,
+   "end": 122.907,
+   "f0": 3411,
+   "f1": 3687
+  },
+  {
+   "id": "a08",
+   "scene": "cousins",
+   "text": "Imagine a family photo with six people in it. And today, five of the chairs are empty.",
+   "start": 123.727,
+   "end": 128.902,
+   "f0": 3712,
+   "f1": 3867
+  },
+  {
+   "id": "b01",
+   "scene": "champ",
+   "text": "If staying alive were a sport, we wouldn't be the champions. Not even close.",
+   "start": 133.522,
+   "end": 138.373,
+   "f0": 4006,
+   "f1": 4151
+  },
+  {
+   "id": "b02",
+   "scene": "champ",
+   "text": "That title belongs to Homo erectus. They appeared around two million years ago. They were tall, with long legs, and bodies made for walking.",
+   "start": 139.193,
+   "end": 148.296,
+   "f0": 4176,
+   "f1": 4449
+  },
+  {
+   "id": "b03",
+   "scene": "walk",
+   "text": "And walk they did. They were probably the first humans to leave Africa. No map. No shoes. Nobody ahead of them who could say what was over the next hill.",
+   "start": 149.016,
+   "end": 158.336,
+   "f0": 4470,
+   "f1": 4750
+  },
+  {
+   "id": "b04",
+   "scene": "movie",
+   "text": "How long did they last? Turn their whole time on Earth into a two-hour movie. Our entire species would fit into about nineteen minutes.",
+   "start": 159.156,
+   "end": 167.592,
+   "f0": 4775,
+   "f1": 5028
+  },
+  {
+   "id": "b05",
+   "scene": "movie",
+   "text": "And everything from the pyramids to your phone? About seventeen seconds.",
+   "start": 168.312,
+   "end": 173.036,
+   "f0": 5049,
+   "f1": 5191
+  },
+  {
+   "id": "b06",
+   "scene": "tooth",
+   "text": "They may even have looked after each other. In the country of Georgia, scientists found the skull of a man who had lost all but one of his teeth, years before he died.",
+   "start": 174.156,
+   "end": 183.288,
+   "f0": 5225,
+   "f1": 5499
+  },
+  {
+   "id": "b07",
+   "scene": "tooth",
+   "text": "Maybe somebody mashed his food for him. We can't prove it. Toothless apes have survived alone. But somehow, he kept eating.",
+   "start": 184.008,
+   "end": 192.001,
+   "f0": 5520,
+   "f1": 5760
+  },
+  {
+   "id": "b08",
+   "scene": "java",
+   "text": "So what beats a champion like that? Their last known home was the island of Java, a little over a hundred thousand years ago.",
+   "start": 192.921,
+   "end": 200.348,
+   "f0": 5788,
+   "f1": 6010
+  },
+  {
+   "id": "b09",
+   "scene": "java",
+   "text": "It was open country, with grass and big animals. Good hunting ground. Then the climate turned warmer and wetter, and thick rainforest spread across the island.",
+   "start": 201.068,
+   "end": 211.088,
+   "f0": 6032,
+   "f1": 6333
+  },
+  {
+   "id": "b10",
+   "scene": "jungle",
+   "text": "Think about that. The land wasn't dying. It was turning green. But it was the wrong kind of green.",
+   "start": 211.908,
+   "end": 218.601,
+   "f0": 6357,
+   "f1": 6558
+  },
+  {
+   "id": "b11",
+   "scene": "jungle",
+   "text": "After that, we find no more of them. And here's an important detail. As far as we know, our species hadn't even reached Java yet.",
+   "start": 219.421,
+   "end": 227.567,
+   "f0": 6583,
+   "f1": 6827
+  },
+  {
+   "id": "b12",
+   "scene": "out1",
+   "text": "The first fire goes out. And we weren't there.",
+   "start": 228.487,
+   "end": 231.698,
+   "f0": 6855,
+   "f1": 6951
+  },
+  {
+   "id": "c01",
+   "scene": "insult",
+   "text": "Call someone a Neanderthal today, and it's an insult. It means slow. It means stupid.",
+   "start": 236.518,
+   "end": 242.644,
+   "f0": 7096,
+   "f1": 7279
+  },
+  {
+   "id": "c02",
+   "scene": "cave",
+   "text": "So come with me into a cave in France. We're walking away from the daylight. A hundred steps. Two hundred. It's completely black, and we keep going.",
+   "start": 243.464,
+   "end": 253.477,
+   "f0": 7304,
+   "f1": 7604
+  },
+  {
+   "id": "c03",
+   "scene": "rings",
+   "text": "More than three hundred meters in, there's something on the floor. Rings. Someone broke about four hundred pieces of stalagmite, and laid them out in circles. And someone lit fires on them.",
+   "start": 254.297,
+   "end": 265.62,
+   "f0": 7629,
+   "f1": 7969
+  },
+  {
+   "id": "c04",
+   "scene": "rings",
+   "text": "They're about a hundred and seventy-six thousand years old. The only humans we know of in Europe back then were Neanderthals.",
+   "start": 266.54,
+   "end": 273.304,
+   "f0": 7996,
+   "f1": 8199
+  },
+  {
+   "id": "c05",
+   "scene": "rings",
+   "text": "What were the rings for? Nobody knows. But you don't do that by accident. You need light. You need a plan. And you need friends.",
+   "start": 274.024,
+   "end": 283.339,
+   "f0": 8221,
+   "f1": 8500
+  },
+  {
+   "id": "c06",
+   "scene": "body",
+   "text": "Neanderthals were short, wide and powerful. They had big noses, heavy brows, and brains about as large as ours.",
+   "start": 284.359,
+   "end": 291.533,
+   "f0": 8531,
+   "f1": 8746
+  },
+  {
+   "id": "c07",
+   "scene": "fire4",
+   "text": "In England, scientists found signs that someone was making fire on purpose, four hundred thousand years ago. Probably early Neanderthals.",
+   "start": 292.253,
+   "end": 301.268,
+   "f0": 8768,
+   "f1": 9038
+  },
+  {
+   "id": "c08",
+   "scene": "shan",
+   "text": "And in Iraq, there was a man we call Shanidar One. He was partly blind. He was mostly deaf. He'd lost part of his right arm.",
+   "start": 302.088,
+   "end": 310.415,
+   "f0": 9063,
+   "f1": 9312
+  },
+  {
+   "id": "c09",
+   "scene": "shan",
+   "text": "In the Ice Age, that sounds like a death sentence. But he lived into his forties. The simplest explanation is that somebody kept showing up for him.",
+   "start": 311.135,
+   "end": 319.859,
+   "f0": 9334,
+   "f1": 9596
+  },
+  {
+   "id": "c10",
+   "scene": "myth",
+   "text": "You may have heard that Neanderthals got hurt like rodeo riders. That idea is out of date. A study in 2018 found that early modern humans hurt their heads about as often.",
+   "start": 320.979,
+   "end": 331.109,
+   "f0": 9629,
+   "f1": 9933
+  },
+  {
+   "id": "c11",
+   "scene": "myth",
+   "text": "So they were strong. They were smart. And they cared. Which makes the mystery worse, not better. If they weren't stupid, why aren't they here?",
+   "start": 331.829,
+   "end": 341.219,
+   "f0": 9955,
+   "f1": 10237
+  },
+  {
+   "id": "d01",
+   "scene": "finger",
+   "text": "Some cousins left us caves full of bones. One of them left almost nothing.",
+   "start": 345.939,
+   "end": 351.391,
+   "f0": 10378,
+   "f1": 10542
+  },
+  {
+   "id": "d02",
+   "scene": "finger",
+   "text": "In 2008, in a cave in Siberia called Denisova, scientists picked up a tiny piece of a finger bone. It belonged to a girl. It looked completely ordinary.",
+   "start": 352.211,
+   "end": 363.031,
+   "f0": 10566,
+   "f1": 10891
+  },
+  {
+   "id": "d03",
+   "scene": "dna",
+   "text": "Then they read her DNA. She wasn't one of us. She wasn't a Neanderthal. She was somebody nobody had ever heard of.",
+   "start": 363.751,
+   "end": 372.029,
+   "f0": 10913,
+   "f1": 11161
+  },
+  {
+   "id": "d04",
+   "scene": "dna",
+   "text": "For the first time in history, we'd discovered a new kind of human without knowing what they looked like. We called them Denisovans.",
+   "start": 372.849,
+   "end": 380.602,
+   "f0": 11185,
+   "f1": 11418
+  },
+  {
+   "id": "d05",
+   "scene": "well",
+   "text": "Now for the good part. In 1933, a worker was building a bridge in the Chinese city of Harbin, and he found a huge, strange skull. The city was under Japanese occupation. So the story goes that he hid it at the bottom of a well.",
+   "start": 381.522,
+   "end": 396.599,
+   "f0": 11446,
+   "f1": 11898
+  },
+  {
+   "id": "d06",
+   "scene": "well",
+   "text": "And he told no one. For about eighty-five years. Only near the end of his life did he tell his family.",
+   "start": 397.319,
+   "end": 403.726,
+   "f0": 11920,
+   "f1": 12112
+  },
+  {
+   "id": "d07",
+   "scene": "face",
+   "text": "In 2025, scientists found ancient proteins in that skull, and DNA in the hardened plaque on its tooth. The match? Denisovan. Some experts want more proof. But we may finally be looking at the ghost's face.",
+   "start": 404.546,
+   "end": 418.807,
+   "f0": 12136,
+   "f1": 12564
+  },
+  {
+   "id": "d08",
+   "scene": "face",
+   "text": "It had a massive brow. A wide face. And a brain as big as yours.",
+   "start": 419.627,
+   "end": 424.629,
+   "f0": 12589,
+   "f1": 12739
+  },
+  {
+   "id": "d09",
+   "scene": "tibet",
+   "text": "Denisovans were tough, too. One of their jawbones comes from the edge of the Tibetan Plateau, more than ten thousand feet up, where the air is thin. And it's at least a hundred and sixty thousand years old.",
+   "start": 425.549,
+   "end": 437.793,
+   "f0": 12766,
+   "f1": 13134
+  },
+  {
+   "id": "d10",
+   "scene": "tibet",
+   "text": "They lived from frozen mountains to warm islands. And then, somehow, they vanished too.",
+   "start": 438.613,
+   "end": 444.387,
+   "f0": 13158,
+   "f1": 13332
+  },
+  {
+   "id": "e01",
+   "scene": "flores",
+   "text": "Now imagine an island where everything is the wrong size.",
+   "start": 449.107,
+   "end": 453.062,
+   "f0": 13473,
+   "f1": 13592
+  },
+  {
+   "id": "e02",
+   "scene": "flores",
+   "text": "The elephants are small. The lizards are giants. There's a stork that stands nearly six feet tall.",
+   "start": 453.882,
+   "end": 460.427,
+   "f0": 13616,
+   "f1": 13813
+  },
+  {
+   "id": "e03",
+   "scene": "small",
+   "text": "And walking between them are humans, about three and a half feet tall. They have brains around a third the size of yours.",
+   "start": 461.147,
+   "end": 467.914,
+   "f0": 13834,
+   "f1": 14037
+  },
+  {
+   "id": "e04",
+   "scene": "small",
+   "text": "They were found in 2003, on the island of Flores. Their name is Homo floresiensis, but almost everyone calls them the Hobbits.",
+   "start": 468.734,
+   "end": 477.031,
+   "f0": 14062,
+   "f1": 14311
+  },
+  {
+   "id": "e05",
+   "scene": "small",
+   "text": "Small brain. Small body. And still, they made stone tools, and they lived beside Komodo dragons. Would you last a week?",
+   "start": 477.751,
+   "end": 486.125,
+   "f0": 14333,
+   "f1": 14584
+  },
+  {
+   "id": "e06",
+   "scene": "luzon",
+   "text": "They weren't the only islanders. In the Philippines, scientists found a few teeth and bones from yet another small human. How many more are out there, still waiting under a cave floor? We don't know.",
+   "start": 487.045,
+   "end": 498.654,
+   "f0": 14611,
+   "f1": 14960
+  },
+  {
+   "id": "e07",
+   "scene": "drought",
+   "text": "So what happened on Flores? In 2025, scientists read the island's old rainfall in the stone of a cave. And they found a long, terrible drought.",
+   "start": 499.574,
+   "end": 510.156,
+   "f0": 14987,
+   "f1": 15305
+  },
+  {
+   "id": "e08",
+   "scene": "drought",
+   "text": "By about sixty-one thousand years ago, the rain had dropped by more than a third. The rivers shrank. The little elephants became rare. And the Hobbits depended on both.",
+   "start": 510.876,
+   "end": 521.733,
+   "f0": 15326,
+   "f1": 15652
+  },
+  {
+   "id": "e09",
+   "scene": "trap",
+   "text": "On a continent, you can walk away from a drought. On an island, you walk until you reach the sea.",
+   "start": 522.553,
+   "end": 528.754,
+   "f0": 15677,
+   "f1": 15863
+  },
+  {
+   "id": "e10",
+   "scene": "trap",
+   "text": "Their last traces are about fifty thousand years old. And right around that time, a new kind of human was moving through those islands.",
+   "start": 529.774,
+   "end": 537.338,
+   "f0": 15893,
+   "f1": 16120
+  },
+  {
+   "id": "e11",
+   "scene": "trap",
+   "text": "Us.",
+   "start": 538.458,
+   "end": 539.057,
+   "f0": 16154,
+   "f1": 16172
+  },
+  {
+   "id": "f01",
+   "scene": "lost",
+   "text": "It would be easy to guess the rest. We showed up, and everyone else fell over. But that's not what happened. At first, we were the ones who lost.",
+   "start": 543.877,
+   "end": 553.426,
+   "f0": 16316,
+   "f1": 16603
+  },
+  {
+   "id": "f02",
+   "scene": "lost",
+   "text": "Our species left Africa early, and more than once. There's a jawbone in Israel that's at least a hundred and seventy-seven thousand years old. It's one of ours.",
+   "start": 554.346,
+   "end": 564.22,
+   "f0": 16630,
+   "f1": 16927
+  },
+  {
+   "id": "f03",
+   "scene": "lost2",
+   "text": "Those people didn't take over the world. Their line seems to have faded away. Later, other sapiens lived in the same region for thousands of years.",
+   "start": 564.94,
+   "end": 573.545,
+   "f0": 16948,
+   "f1": 17206
+  },
+  {
+   "id": "f04",
+   "scene": "lost2",
+   "text": "And then they disappeared too. And guess who we find living there afterward? Neanderthals.",
+   "start": 574.265,
+   "end": 579.828,
+   "f0": 17228,
+   "f1": 17395
+  },
+  {
+   "id": "f05",
+   "scene": "ranis",
+   "text": "Even much later, around forty-five thousand years ago, a small group of our people lived in icy central Europe. We have their DNA. They were hunters. They were families.",
+   "start": 580.948,
+   "end": 591.264,
+   "f0": 17428,
+   "f1": 17738
+  },
+  {
+   "id": "f06",
+   "scene": "ranis",
+   "text": "And they've left no trace in anyone alive today. Their whole branch just ends.",
+   "start": 591.984,
+   "end": 597.502,
+   "f0": 17760,
+   "f1": 17925
+  },
+  {
+   "id": "f07",
+   "scene": "coin",
+   "text": "So if you'd been watching a hundred thousand years ago, you wouldn't have bet on us. We were just another human, in just another fire's light, hoping for a good winter.",
+   "start": 598.522,
+   "end": 608.054,
+   "f0": 17956,
+   "f1": 18242
+  },
+  {
+   "id": "f08",
+   "scene": "coin",
+   "text": "Something changed. And before we get to what it was, we need to go back to that valley.",
+   "start": 608.974,
+   "end": 613.906,
+   "f0": 18269,
+   "f1": 18417
+  },
+  {
+   "id": "g01",
+   "scene": "cross",
+   "text": "In the morning, Suri crosses the river. And on the other side, there's a boy. He's shorter than her, but much stronger. He has a big nose, and careful eyes.",
+   "start": 618.626,
+   "end": 629.258,
+   "f0": 18559,
+   "f1": 18878
+  },
+  {
+   "id": "g02",
+   "scene": "cross",
+   "text": "We'll call him Dorn. He's a Neanderthal. And for a moment, neither of them moves.",
+   "start": 630.078,
+   "end": 635.762,
+   "f0": 18902,
+   "f1": 19073
+  },
+  {
+   "id": "g03",
+   "scene": "meet",
+   "text": "What happened when we met? Fear? Fighting? Trading? Probably all of it, in different places. But we know one thing for certain.",
+   "start": 636.982,
+   "end": 645.692,
+   "f0": 19109,
+   "f1": 19371
+  },
+  {
+   "id": "g04",
+   "scene": "baby",
+   "text": "Some of them had children together.",
+   "start": 646.612,
+   "end": 648.578,
+   "f0": 19398,
+   "f1": 19457
+  },
+  {
+   "id": "g05",
+   "scene": "baby",
+   "text": "It's written in our DNA. Most of the mixing that we still carry started around forty-seven thousand years ago, and it went on for about seven thousand years. That's not one strange night. That's hundreds of generations.",
+   "start": 649.698,
+   "end": 663.216,
+   "f0": 19491,
+   "f1": 19896
+  },
+  {
+   "id": "g06",
+   "scene": "denny",
+   "text": "And it wasn't only us. In that same Siberian cave, scientists found a bone from a teenage girl. They nicknamed her Denny.",
+   "start": 664.136,
+   "end": 671.644,
+   "f0": 19924,
+   "f1": 20149
+  },
+  {
+   "id": "g07",
+   "scene": "denny",
+   "text": "Her mother was a Neanderthal. Her father was a Denisovan. She lived about ninety thousand years ago. Two kinds of human, one kid, holding both their hands.",
+   "start": 672.364,
+   "end": 682.524,
+   "f0": 20171,
+   "f1": 20476
+  },
+  {
+   "id": "g08",
+   "scene": "babyq",
+   "text": "So were we really different species? Scientists still argue about it. Nature doesn't draw neat lines. We do.",
+   "start": 683.544,
+   "end": 691.198,
+   "f0": 20506,
+   "f1": 20736
+  },
+  {
+   "id": "h01",
+   "scene": "board",
+   "text": "By about forty thousand years ago, the Neanderthals were gone. So let's treat it like a case. Four suspects.",
+   "start": 695.818,
+   "end": 703.062,
+   "f0": 20875,
+   "f1": 21092
+  },
+  {
+   "id": "h02",
+   "scene": "sus1",
+   "text": "Suspect one. Murder. Did we hunt them down? In Iraq, there's a Neanderthal with a wound in his rib that could have come from a thrown spear. Maybe one of ours.",
+   "start": 703.882,
+   "end": 713.963,
+   "f0": 21116,
+   "f1": 21419
+  },
+  {
+   "id": "h03",
+   "scene": "sus1",
+   "text": "But one wound isn't a war. If there was a great battle, nobody has ever found it.",
+   "start": 714.683,
+   "end": 719.867,
+   "f0": 21440,
+   "f1": 21596
+  },
+  {
+   "id": "h04",
+   "scene": "sus2",
+   "text": "Suspect two. Climate. The weather back then could swing wildly, sometimes within a single lifetime. But Neanderthals had already lived through ice ages, again and again.",
+   "start": 720.787,
+   "end": 731.889,
+   "f0": 21624,
+   "f1": 21957
+  },
+  {
+   "id": "h05",
+   "scene": "sus3",
+   "text": "Suspect three. Their own families. Some groups were tiny and cut off. One man in France, nicknamed Thorin, came from a line that had been separate for around fifty thousand years. Their neighbors were only about ten days away on foot.",
+   "start": 732.709,
+   "end": 747.279,
+   "f0": 21981,
+   "f1": 22418
+  },
+  {
+   "id": "h06",
+   "scene": "sus3",
+   "text": "Case closed? Not so fast. In June 2026, scientists published DNA from twenty-seven late Neanderthals in Belgium and France. And those groups were mixed, connected, and showed no sign of genetic decline.",
+   "start": 748.099,
+   "end": 761.77,
+   "f0": 22443,
+   "f1": 22853
+  },
+  {
+   "id": "h07",
+   "scene": "sus4",
+   "text": "Suspect four. Us. Not with spears. Just by being there.",
+   "start": 762.69,
+   "end": 767.582,
+   "f0": 22881,
+   "f1": 23027
+  },
+  {
+   "id": "h08",
+   "scene": "sus4",
+   "text": "In November 2026, researchers built thousands of virtual Ice Age Europes on a computer. When they left our species out, the Neanderthals almost always made it.",
+   "start": 768.402,
+   "end": 778.342,
+   "f0": 23052,
+   "f1": 23350
+  },
+  {
+   "id": "h09",
+   "scene": "sus4",
+   "text": "When they added us, the chance of extinction shot up. We'd be eating the same deer. Camping by the same rivers. Filling up the empty places between their groups.",
+   "start": 779.162,
+   "end": 788.936,
+   "f0": 23375,
+   "f1": 23668
+  },
+  {
+   "id": "h10",
+   "scene": "verdict",
+   "text": "It's only a model. It isn't a confession. But it points to something much quieter than murder.",
+   "start": 789.756,
+   "end": 795.547,
+   "f0": 23693,
+   "f1": 23866
+  },
+  {
+   "id": "i01",
+   "scene": "small2",
+   "text": "We imagine extinction as a big event. An explosion. A last stand. But it can be so slow that nobody notices.",
+   "start": 800.267,
+   "end": 808.548,
+   "f0": 24008,
+   "f1": 24256
+  },
+  {
+   "id": "i02",
+   "scene": "count",
+   "text": "Try this. Start with ten thousand people. Now let every generation be just two percent smaller than the one before.",
+   "start": 809.368,
+   "end": 816.606,
+   "f0": 24281,
+   "f1": 24498
+  },
+  {
+   "id": "i03",
+   "scene": "count",
+   "text": "Your grandmother grew up in a camp of fifty. You grow up in a camp of forty-eight. Would you panic? You wouldn't even talk about it.",
+   "start": 817.326,
+   "end": 824.912,
+   "f0": 24520,
+   "f1": 24747
+  },
+  {
+   "id": "i04",
+   "scene": "count",
+   "text": "But keep going. In a little over eleven thousand years, there's nobody left. No battle. No disaster. Just two fewer, out of every hundred.",
+   "start": 825.832,
+   "end": 835.714,
+   "f0": 24775,
+   "f1": 25071
+  },
+  {
+   "id": "i05",
+   "scene": "thin",
+   "text": "And they were already few. One genetic study suggests the Neanderthals had only around twenty-four hundred people having children at a time. In all, there were more of them. But still very few.",
+   "start": 836.834,
+   "end": 848.23,
+   "f0": 25105,
+   "f1": 25447
+  },
+  {
+   "id": "i06",
+   "scene": "thin",
+   "text": "When you're that few, luck becomes dangerous. One hard winter. One sickness. One hunting trip that doesn't come home.",
+   "start": 849.05,
+   "end": 857.184,
+   "f0": 25471,
+   "f1": 25716
+  },
+  {
+   "id": "i07",
+   "scene": "absorb",
+   "text": "And there's a gentler possibility. Some of their children grew up in our camps. A big river can swallow a small one, without a fight. You just can't see the small river anymore.",
+   "start": 858.204,
+   "end": 868.835,
+   "f0": 25746,
+   "f1": 26065
+  },
+  {
+   "id": "j01",
+   "scene": "why",
+   "text": "But the winters were hard for us too. So why did we make it through?",
+   "start": 873.555,
+   "end": 877.666,
+   "f0": 26207,
+   "f1": 26330
+  },
+  {
+   "id": "j02",
+   "scene": "why",
+   "text": "The usual answer is, we were smarter. It's a nice story. It's also very hard to prove. They had big brains. They had fire. They had tools.",
+   "start": 878.486,
+   "end": 888.485,
+   "f0": 26355,
+   "f1": 26655
+  },
+  {
+   "id": "j03",
+   "scene": "bead",
+   "text": "A better clue is much smaller. It's a bead, made from the shell of an ostrich egg.",
+   "start": 889.305,
+   "end": 894.502,
+   "f0": 26679,
+   "f1": 26835
+  },
+  {
+   "id": "j04",
+   "scene": "bead",
+   "text": "Scientists compared more than fifteen hundred of these beads, from eastern and southern Africa. Starting around fifty thousand years ago, people almost two thousand miles apart were making them nearly the same way.",
+   "start": 895.222,
+   "end": 907.407,
+   "f0": 26857,
+   "f1": 27222
+  },
+  {
+   "id": "j05",
+   "scene": "web",
+   "text": "Nobody walked that far for a necklace. The idea walked. From hand to hand. From camp to camp.",
+   "start": 908.227,
+   "end": 914.641,
+   "f0": 27247,
+   "f1": 27439
+  },
+  {
+   "id": "j06",
+   "scene": "web",
+   "text": "So what is a bead, really? It's a message. It says, I know people. And if things go wrong here, I have somewhere to go.",
+   "start": 915.561,
+   "end": 923.932,
+   "f0": 27467,
+   "f1": 27718
+  },
+  {
+   "id": "j07",
+   "scene": "idea",
+   "text": "Now think about what that does to knowledge. In a small, lonely group, the best toolmaker falls through the ice, and the skill is gone with her.",
+   "start": 924.852,
+   "end": 933.179,
+   "f0": 27746,
+   "f1": 27995
+  },
+  {
+   "id": "j08",
+   "scene": "idea",
+   "text": "In a web, five other camps already learned it. The person dies. The idea doesn't.",
+   "start": 933.899,
+   "end": 939.847,
+   "f0": 28017,
+   "f1": 28195
+  },
+  {
+   "id": "j09",
+   "scene": "niche",
+   "text": "There's more. By about seventy thousand years ago, our people in Africa were moving into places they'd mostly avoided. Thick rainforest. Dry desert. We were practicing for everywhere.",
+   "start": 940.867,
+   "end": 952.565,
+   "f0": 28226,
+   "f1": 28577
+  },
+  {
+   "id": "j10",
+   "scene": "niche",
+   "text": "Remember Homo erectus, and the wrong kind of green? We learned to live in the wrong kind of green.",
+   "start": 953.385,
+   "end": 958.912,
+   "f0": 28602,
+   "f1": 28767
+  },
+  {
+   "id": "j11",
+   "scene": "careful",
+   "text": "But let's be careful. Neanderthals had connections too. And scientists warn that other humans may have been flexible in ways we haven't found yet. This is the best idea we have. It isn't the last word.",
+   "start": 959.932,
+   "end": 972.02,
+   "f0": 28798,
+   "f1": 29161
+  },
+  {
+   "id": "j12",
+   "scene": "careful",
+   "text": "And some of it was simply luck. Being in the right place, with enough people, when the bad years came.",
+   "start": 972.94,
+   "end": 978.671,
+   "f0": 29188,
+   "f1": 29360
+  },
+  {
+   "id": "l01",
+   "scene": "mirror",
+   "text": "Remember the clue inside your own body? Here it is.",
+   "start": 983.391,
+   "end": 986.72,
+   "f0": 29502,
+   "f1": 29602
+  },
+  {
+   "id": "l02",
+   "scene": "mirror",
+   "text": "If your family comes from outside Africa, about one to two percent of your DNA is Neanderthal. Many African families carry some as well, usually less, from people who moved back.",
+   "start": 987.54,
+   "end": 998.193,
+   "f0": 29626,
+   "f1": 29946
+  },
+  {
+   "id": "l03",
+   "scene": "pieces",
+   "text": "And you don't all carry the same pieces. Put everyone's pieces together, and maybe forty percent of the Neanderthal genome is still walking around today. In offices. In classrooms. In line for coffee.",
+   "start": 999.013,
+   "end": 1011.399,
+   "f0": 29970,
+   "f1": 30342
+  },
+  {
+   "id": "l04",
+   "scene": "covid",
+   "text": "Some of it matters. One Neanderthal stretch of DNA raises the risk of getting very sick with COVID. Another one seems to lower it.",
+   "start": 1012.319,
+   "end": 1020.308,
+   "f0": 30370,
+   "f1": 30609
+  },
+  {
+   "id": "l05",
+   "scene": "tibet2",
+   "text": "And in Tibet, many people breathe easily in thin air, partly because of a gene that came from the Denisovans. Someone who died on a frozen mountain is still helping a child climb one.",
+   "start": 1021.128,
+   "end": 1032.248,
+   "f0": 30634,
+   "f1": 30967
+  },
+  {
+   "id": "l06",
+   "scene": "pieces2",
+   "text": "In some parts of the Philippines and Papua New Guinea, up to around five percent of a person's DNA is Denisovan.",
+   "start": 1033.268,
+   "end": 1039.43,
+   "f0": 30998,
+   "f1": 31183
+  },
+  {
+   "id": "l07",
+   "scene": "pieces2",
+   "text": "So the fires didn't all go out. Somebody carried a few of the coals home.",
+   "start": 1040.25,
+   "end": 1045.253,
+   "f0": 31207,
+   "f1": 31358
+  },
+  {
+   "id": "m01",
+   "scene": "chairs",
+   "text": "So why are we the only human species left?",
+   "start": 1049.973,
+   "end": 1053.0,
+   "f0": 31499,
+   "f1": 31590
+  },
+  {
+   "id": "m02",
+   "scene": "chairs",
+   "text": "Not because we were the strongest. Not because we'd been here the longest. And maybe not even because we were the smartest.",
+   "start": 1053.92,
+   "end": 1061.175,
+   "f0": 31618,
+   "f1": 31835
+  },
+  {
+   "id": "m03",
+   "scene": "chairs",
+   "text": "The rainforest took one. A drought may have taken another. We may have crowded some out. We took some in. And when our own fires went out, somebody nearby still had a flame.",
+   "start": 1061.995,
+   "end": 1072.698,
+   "f0": 31860,
+   "f1": 32181
+  },
+  {
+   "id": "m04",
+   "scene": "lonely",
+   "text": "But think about what we lost. Someone else who could make a fire. Someone else who could look up at the stars and wonder. For the first time in millions of years, there's nobody else to ask.",
+   "start": 1073.918,
+   "end": 1086.034,
+   "f0": 32218,
+   "f1": 32581
+  },
+  {
+   "id": "m05",
+   "scene": "today",
+   "text": "There are more than eight billion of us now. We've never been so many. And we've never been so alone.",
+   "start": 1087.154,
+   "end": 1093.641,
+   "f0": 32615,
+   "f1": 32809
+  },
+  {
+   "id": "m06",
+   "scene": "today",
+   "text": "And the thing that may have saved us is still very simple. Know your neighbors. Share what you learn. Keep a place by the fire.",
+   "start": 1094.661,
+   "end": 1102.478,
+   "f0": 32840,
+   "f1": 33074
+  },
+  {
+   "id": "m07",
+   "scene": "end",
+   "text": "Forty-seven thousand years ago, two children looked at each other across a river. One of them has eight billion relatives today.",
+   "start": 1103.698,
+   "end": 1111.235,
+   "f0": 33111,
+   "f1": 33337
+  },
+  {
+   "id": "m08",
+   "scene": "end",
+   "text": "And the other one? Look in the mirror.",
+   "start": 1112.155,
+   "end": 1114.226,
+   "f0": 33365,
+   "f1": 33427
+  },
+  {
+   "id": "m09",
+   "scene": "finalq",
+   "text": "So here's my question for you. If one of the others were still alive today, which one would you want to meet?",
+   "start": 1115.746,
+   "end": 1121.584,
+   "f0": 33472,
+   "f1": 33648
+  }
+ ]
+}
