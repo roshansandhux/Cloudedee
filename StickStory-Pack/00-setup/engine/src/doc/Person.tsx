@@ -102,8 +102,8 @@ export const Person: React.FC<{
           {L.old && <path d="M -180 -740 Q -170 -720 -150 -730" stroke={skinSh} strokeWidth={6} fill="none" />}
           {/* face */}
           <g transform={`translate(${gaze * 10},0)`}>
-            <rect x={-72} y={-812} width={96} height={20} rx={10} fill={L.old ? '#9a9a9a' : INK} transform={brow === 'raise' ? 'translate(0,-12) rotate(-4,-24,-801)' : brow === 'worry' ? 'rotate(10,-24,-801)' : undefined} />
-            <rect x={56} y={-812} width={88} height={20} rx={10} fill={L.old ? '#9a9a9a' : INK} transform={brow === 'raise' ? 'translate(0,-12) rotate(6,100,-801)' : brow === 'worry' ? 'rotate(-10,100,-801)' : undefined} />
+            <rect x={-72} y={-812} width={96} height={20} rx={10} fill={L.old ? '#9a9a9a' : INK} transform={brow === 'raise' ? 'translate(0,-12) rotate(-4,-24,-801)' : brow === 'worry' ? 'translate(0,-6) rotate(-13,-24,-801)' : undefined} />
+            <rect x={56} y={-812} width={88} height={20} rx={10} fill={L.old ? '#9a9a9a' : INK} transform={brow === 'raise' ? 'translate(0,-12) rotate(6,100,-801)' : brow === 'worry' ? 'translate(0,-6) rotate(13,100,-801)' : undefined} />
             <rect x={-36} y={-796} width={20} height={58 * bl} rx={10} fill={INK} transform={`translate(0,${(1 - bl) * 29})`} />
             <rect x={88} y={-796} width={20} height={58 * bl} rx={10} fill={INK} transform={`translate(0,${(1 - bl) * 29})`} />
             {L.glasses && <g fill="none" stroke={INK} strokeWidth={8}><circle cx={-26} cy={-766} r={44} /><circle cx={98} cy={-766} r={44} /><line x1={18} y1={-770} x2={54} y2={-770} /></g>}

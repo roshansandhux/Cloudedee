@@ -12,3 +12,4 @@ StickStory-Pack/00-setup/engine/public/*/*vo.wav
 __pycache__/
 documentaries/doc*/audio/mix/
 documentaries/short*/audio/
+documentaries/doc*/audio/trim/
