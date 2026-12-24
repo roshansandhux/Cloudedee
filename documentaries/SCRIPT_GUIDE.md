@@ -54,6 +54,7 @@ Pick 2–3 more that suit the topic, and change the mix each time (YouTube "repe
 
 Always:
 - **Skip the dull parts:** set-up, travel and lists of dates in one or two sentences or a 10–20 s montage.
+- **Only the best moments:** build the video like a highlight reel. In the outline, score every beat 1–5 and cut or shorten everything under 3.
 - **Clarity:** after every jump in time or place, one line or tag says where we are. A confused viewer leaves.
 - **Mood follows the story:** music changes when the feeling changes, with silence before the big reveals. Mark mood changes in the script.
 - **Lively voice:** put energy into the WRITING (short lines, contrasts, real questions). Hope stays at her natural speed.
