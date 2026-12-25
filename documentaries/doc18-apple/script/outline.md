@@ -1,0 +1,8 @@
+# doc18 – What If Apple Went Bankrupt Tomorrow?
+**Viewer expects:** black screens, stocks crash, Samsung wins. **We beat it:** bankruptcy isn't closing; the danger is slow; it's all about WHO STANDS WHERE IN THE LINE.
+NEW: door 7 / door 11 · Apple at $0 alone ≈ the 7% circuit breaker · Reset is the dangerous button · Apple holds developers' money · Cirrus 91% · Apple itself bought Nortel/Kodak pieces · 22 months vs 9 months test.
+Device: a phone with ten apps (HUD), one opens per chapter. Tess's four things: $7,400, fund, gift card, photos.
+## The 18 tactics
+1 proof first k01–k06, k08 · 2 progress: ten apps HUD + Tess's four things · 3 opposing force: the line / fear · 4 mystery: the wallet a12–a13 → b17, e19 → g10–g14 · 5 stakes k12–k13 · 6 gap first b01, h01, d06 · 7 real deadline: gift card April 21 c20, rent · 8 ranking suppliers e09–e12, line order a08 · 9 new problem in the middle g06, h08 · 10 small→extreme rings i05 · 11 familiar pain: unpaid money, updates · 12 everybody's question b10 "I don't own any" · 13 what could go wrong c11, c24, h20 · 14 counterintuitive openers a03, c01, g01 · 15 skip dull: j12 in two lines · 16 clarity: clock + place tags · 17 mood: hush → panic → quiet → dark → warm · 18 lively writing
+Chapter hooks: it's almost nine thirty / does the phone work / the number that scares her / next people in line / unlock the store / who's calling / how would you knock it down / the quiet one / one thing on Tess's phone.
+Checklist: all YES (title k01–k03, belief k07, contrast k08, plan k09, proof k10; answer j01–j03; ending returns to the wake-up j16). Not financial advice; no claim that Apple is in trouble.
