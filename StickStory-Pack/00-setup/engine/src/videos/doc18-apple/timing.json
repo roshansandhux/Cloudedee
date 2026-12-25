@@ -1,0 +1,2093 @@
+{
+ "total": 1929.293641618496,
+ "frames": 57879,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Unthinkable",
+   "f0": 2647,
+   "f1": 2707
+  },
+  {
+   "n": 2,
+   "title": "The Stock Market Panic",
+   "f0": 6774,
+   "f1": 6834
+  },
+  {
+   "n": 3,
+   "title": "Your iPhone, Day One",
+   "f0": 12976,
+   "f1": 13036
+  },
+  {
+   "n": 4,
+   "title": "The Developers",
+   "f0": 20020,
+   "f1": 20080
+  },
+  {
+   "n": 5,
+   "title": "The Suppliers",
+   "f0": 24989,
+   "f1": 25049
+  },
+  {
+   "n": 6,
+   "title": "The Employees",
+   "f0": 31323,
+   "f1": 31383
+  },
+  {
+   "n": 7,
+   "title": "The Competitors",
+   "f0": 35977,
+   "f1": 36037
+  },
+  {
+   "n": 8,
+   "title": "Could It Really Happen?",
+   "f0": 41874,
+   "f1": 41934
+  },
+  {
+   "n": 9,
+   "title": "The Bigger Picture",
+   "f0": 48909,
+   "f1": 48969
+  },
+  {
+   "n": 10,
+   "title": "The Verdict",
+   "f0": 53966,
+   "f1": 54026
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "wake",
+   "text": "Tomorrow morning, you wake up. Your iPhone still turns on.",
+   "start": 1.2,
+   "end": 4.552601156069364,
+   "f0": 36,
+   "f1": 137
+  },
+  {
+   "id": "k02",
+   "scene": "wake",
+   "text": "But the Apple you know no longer exists.",
+   "start": 5.237601156069364,
+   "end": 7.549739884393063,
+   "f0": 157,
+   "f1": 226
+  },
+  {
+   "id": "k03",
+   "scene": "filed",
+   "text": "The company behind the App Store, Apple Pay, iCloud, and the iPhone, has just filed for bankruptcy.",
+   "start": 8.159739884393064,
+   "end": 13.882283236994219,
+   "f0": 245,
+   "f1": 416
+  },
+  {
+   "id": "k04",
+   "scene": "panic",
+   "text": "Millions of investors panic. Stock markets plunge.",
+   "start": 14.64228323699422,
+   "end": 17.532456647398845,
+   "f0": 439,
+   "f1": 526
+  },
+  {
+   "id": "k05",
+   "scene": "panic",
+   "text": "Suppliers stop shipping. Developers don't know if they'll get paid.",
+   "start": 17.992456647398846,
+   "end": 21.86528901734104,
+   "f0": 540,
+   "f1": 656
+  },
+  {
+   "id": "k06",
+   "scene": "panic",
+   "text": "So, what actually happens next?",
+   "start": 22.47528901734104,
+   "end": 24.267196531791907,
+   "f0": 674,
+   "f1": 728
+  },
+  {
+   "id": "k07",
+   "scene": "myth",
+   "text": "Most people picture the same thing. A black screen. One day it works, and the next day it's a very expensive mirror.",
+   "start": 25.177196531791907,
+   "end": 31.882398843930634,
+   "f0": 755,
+   "f1": 956
+  },
+  {
+   "id": "k08",
+   "scene": "myth",
+   "text": "That's wrong. On day one, your phone would work almost perfectly. The dangerous part is slower, and it's hiding in places you've never thought to look.",
+   "start": 32.417398843930634,
+   "end": 41.1457225433526,
+   "f0": 973,
+   "f1": 1234
+  },
+  {
+   "id": "k09",
+   "scene": "plan",
+   "text": "So let's break the biggest consumer company on Earth, on paper, and follow the cracks. Ten apps on one phone. Behind each one is somebody who loses something.",
+   "start": 41.8307225433526,
+   "end": 50.96367052023121,
+   "f0": 1255,
+   "f1": 1529
+  },
+  {
+   "id": "k10",
+   "scene": "plan",
+   "text": "Every number about the real Apple in this film comes from its own reports, or from public records. The bankruptcy is made up. And at the end, you'll know how close to impossible it really is.",
+   "start": 51.57367052023121,
+   "end": 62.61413294797688,
+   "f0": 1547,
+   "f1": 1878
+  },
+  {
+   "id": "k11",
+   "scene": "tess",
+   "text": "Meet Tess. We made her up, but there are a lot of people like her.",
+   "start": 63.29913294797687,
+   "end": 67.11416184971098,
+   "f0": 1899,
+   "f1": 2013
+  },
+  {
+   "id": "k12",
+   "scene": "tess",
+   "text": "She has one small app. It reminds you to water your plants. Tomorrow, Apple owes her seven thousand four hundred dollars, and that's her rent.",
+   "start": 67.57416184971098,
+   "end": 75.7822543352601,
+   "f0": 2027,
+   "f1": 2273
+  },
+  {
+   "id": "k13",
+   "scene": "tess",
+   "text": "She has forty thousand dollars in a retirement fund, a hundred-dollar Apple gift card in a drawer, and thirty-one thousand photos in iCloud. Eleven of them are the last pictures of her dad.",
+   "start": 76.3922543352601,
+   "end": 87.31710982658959,
+   "f0": 2292,
+   "f1": 2620
+  },
+  {
+   "id": "a01",
+   "scene": "court",
+   "text": "It's four in the morning in California. No alarm goes off. No doors are chained shut. A lawyer clicks a button, and a file lands in a court computer.",
+   "start": 90.22710982658958,
+   "end": 98.83982658959536,
+   "f0": 2707,
+   "f1": 2965
+  },
+  {
+   "id": "a02",
+   "scene": "court",
+   "text": "That's how the biggest companies fall. Lehman Brothers, a bank with more than six hundred billion dollars in assets, filed in the middle of the night, on a Monday, in September, two thousand eight.",
+   "start": 99.37482658959536,
+   "end": 110.76210982658958,
+   "f0": 2981,
+   "f1": 3323
+  },
+  {
+   "id": "a03",
+   "scene": "word",
+   "text": "And here's the first surprise. In America, bankruptcy doesn't mean closed.",
+   "start": 111.44710982658958,
+   "end": 115.72456647398843,
+   "f0": 3343,
+   "f1": 3472
+  },
+  {
+   "id": "a04",
+   "scene": "word",
+   "text": "There are two main doors. Behind door seven, the lights go off, and everything gets sold. Behind door eleven, the company stays open, while a judge holds everyone back.",
+   "start": 116.25956647398843,
+   "end": 125.97054913294797,
+   "f0": 3488,
+   "f1": 3779
+  },
+  {
+   "id": "a05",
+   "scene": "word",
+   "text": "A giant almost always runs for door eleven.",
+   "start": 126.58054913294797,
+   "end": 129.06609826589593,
+   "f0": 3797,
+   "f1": 3872
+  },
+  {
+   "id": "a06",
+   "scene": "freeze",
+   "text": "The second that file lands, an invisible wall goes up. Lawyers call it the automatic stay.",
+   "start": 129.67609826589594,
+   "end": 134.87841040462428,
+   "f0": 3890,
+   "f1": 4046
+  },
+  {
+   "id": "a07",
+   "scene": "freeze",
+   "text": "Nobody can grab the money. Nobody can take the computers. Everyone Apple owes has to stop, and wait in line.",
+   "start": 135.33841040462426,
+   "end": 141.58118497109825,
+   "f0": 4060,
+   "f1": 4247
+  },
+  {
+   "id": "a15",
+   "scene": "papers",
+   "text": "What's actually in that file? The first pages are almost boring. A name. An address. A tick in a box.",
+   "start": 142.19118497109824,
+   "end": 148.02933526011557,
+   "f0": 4266,
+   "f1": 4441
+  },
+  {
+   "id": "a16",
+   "scene": "papers",
+   "text": "Then comes a list that every reporter on Earth will be hunting for. The twenty biggest names that Apple owes. Lenders. Screen makers. Chip makers. Each one learns, in public, how much it might lose.",
+   "start": 148.48933526011558,
+   "end": 159.93442196531788,
+   "f0": 4455,
+   "f1": 4798
+  },
+  {
+   "id": "a17",
+   "scene": "papers",
+   "text": "And something odd. No one storms the building. Usually, the same managers stay at their desks, and keep running the place, with a judge looking over their shoulder.",
+   "start": 160.5444219653179,
+   "end": 170.02419075144508,
+   "f0": 4816,
+   "f1": 5101
+  },
+  {
+   "id": "a08",
+   "scene": "line",
+   "text": "Remember that line. It's the most important thing in this story. Because the order is not first come, first served.",
+   "start": 170.70919075144505,
+   "end": 177.35658959537568,
+   "f0": 5121,
+   "f1": 5321
+  },
+  {
+   "id": "a09",
+   "scene": "line",
+   "text": "At the front, whoever has a claim on something solid, and the people running the case. Then part of the workers' pay. Then the huge crowd of everyone else: suppliers, lenders, and maybe developers like Tess.",
+   "start": 177.89158959537568,
+   "end": 189.85690751445082,
+   "f0": 5337,
+   "f1": 5696
+  },
+  {
+   "id": "a10",
+   "scene": "line",
+   "text": "And at the very back, last in line, stand the owners. The shareholders. They get what's left. Usually, that's nothing.",
+   "start": 190.4669075144508,
+   "end": 197.28771676300573,
+   "f0": 5714,
+   "f1": 5919
+  },
+  {
+   "id": "a11",
+   "scene": "news",
+   "text": "By five, the first alert is out. By six, it's on every screen on Earth, and most of those people are reading it on an iPhone.",
+   "start": 198.04771676300572,
+   "end": 205.27315028901728,
+   "f0": 5941,
+   "f1": 6158
+  },
+  {
+   "id": "a12",
+   "scene": "bag",
+   "text": "One strange detail, before the markets open. Apple has been in a room like this before. It wasn't the company going broke. It was sitting on the other side, with its wallet out.",
+   "start": 205.80815028901728,
+   "end": 216.03936416184965,
+   "f0": 6174,
+   "f1": 6481
+  },
+  {
+   "id": "a13",
+   "scene": "bag",
+   "text": "Hold on to that. It tells you who shows up when a giant dies.",
+   "start": 216.57436416184964,
+   "end": 220.10037572254328,
+   "f0": 6497,
+   "f1": 6603
+  },
+  {
+   "id": "a14",
+   "scene": "bag",
+   "text": "But nobody's thinking about that now. In New York, it's almost nine thirty.",
+   "start": 220.7103757225433,
+   "end": 225.04563583815022,
+   "f0": 6621,
+   "f1": 6751
+  },
+  {
+   "id": "b01",
+   "scene": "bell",
+   "text": "How much money is about to vanish? Just before Christmas of twenty twenty-six, Apple was worth about five trillion dollars.",
+   "start": 227.80563583815024,
+   "end": 234.9154624277456,
+   "f0": 6834,
+   "f1": 7047
+  },
+  {
+   "id": "b02",
+   "scene": "bell",
+   "text": "Share that out, and it's more than fourteen thousand dollars for every single person in the United States. Every baby included.",
+   "start": 235.4504624277456,
+   "end": 242.79150289017335,
+   "f0": 7064,
+   "f1": 7284
+  },
+  {
+   "id": "b03",
+   "scene": "halt",
+   "text": "The first thing that happens is, nothing. Trading in the stock is stopped, so everyone can read the news.",
+   "start": 243.47650289017335,
+   "end": 249.54586705202306,
+   "f0": 7304,
+   "f1": 7486
+  },
+  {
+   "id": "b04",
+   "scene": "halt",
+   "text": "When it starts again, there are millions of sellers. And no reason to buy, because the owners are at the back of the line.",
+   "start": 250.08086705202305,
+   "end": 257.1328901734103,
+   "f0": 7502,
+   "f1": 7714
+  },
+  {
+   "id": "b05",
+   "scene": "breaker",
+   "text": "Now look at the rest of the market. The five hundred biggest companies in America make up one famous index. Apple alone is more than seven percent of it.",
+   "start": 257.8178901734103,
+   "end": 266.66182080924847,
+   "f0": 7735,
+   "f1": 8000
+  },
+  {
+   "id": "b06",
+   "scene": "breaker",
+   "text": "And seven percent happens to be a very special number. If the whole index falls seven percent in a day, an emergency brake kicks in, and every stock in the country stops trading for fifteen minutes.",
+   "start": 267.1968208092485,
+   "end": 278.6419075144508,
+   "f0": 8016,
+   "f1": 8359
+  },
+  {
+   "id": "b07",
+   "scene": "breaker",
+   "text": "So do the math. If Apple went to zero, and not one other company lost a cent, that single stock would drag the market right down to the brake. All by itself.",
+   "start": 279.2519075144508,
+   "end": 288.3270520231213,
+   "f0": 8378,
+   "f1": 8650
+  },
+  {
+   "id": "b08",
+   "scene": "brakes",
+   "text": "That brake was pulled four times in March of twenty twenty, when the pandemic hit. There's a second one at thirteen percent. And a third at twenty, which sends everybody home for the day.",
+   "start": 289.1620520231213,
+   "end": 299.9713005780346,
+   "f0": 8675,
+   "f1": 8999
+  },
+  {
+   "id": "b09",
+   "scene": "brakes",
+   "text": "The last two have never been used. On this morning, people would be watching them.",
+   "start": 300.5063005780346,
+   "end": 305.24618497109816,
+   "f0": 9015,
+   "f1": 9157
+  },
+  {
+   "id": "b19",
+   "scene": "lehman",
+   "text": "To see how strange that is, take the day Lehman Brothers died. It's the most famous bankruptcy of our time.",
+   "start": 306.0061849710982,
+   "end": 312.1911560693641,
+   "f0": 9180,
+   "f1": 9366
+  },
+  {
+   "id": "b20",
+   "scene": "lehman",
+   "text": "That Monday, the big index fell by a bit less than five percent. The whole panic, every bank, every company, all added up. In our story, one name does more than that, before anybody else even panics.",
+   "start": 312.6511560693641,
+   "end": 324.1540462427745,
+   "f0": 9380,
+   "f1": 9725
+  },
+  {
+   "id": "b10",
+   "scene": "youown",
+   "text": "But I don't own any Apple stock, you say. Are you sure?",
+   "start": 324.91404624277453,
+   "end": 328.09323699421964,
+   "f0": 9747,
+   "f1": 9843
+  },
+  {
+   "id": "b11",
+   "scene": "youown",
+   "text": "About six in ten American adults own stocks, and most hold them through a fund or a retirement plan. If yours follows the big index, then for every hundred dollars you save, more than seven are Apple.",
+   "start": 328.6282369942196,
+   "end": 340.1889306358381,
+   "f0": 9859,
+   "f1": 10206
+  },
+  {
+   "id": "b12",
+   "scene": "youown",
+   "text": "Tess has never bought a share of Apple in her life. She loses about three thousand dollars before breakfast. And that's only the part with Apple's name on it.",
+   "start": 340.7989306358381,
+   "end": 349.9318786127167,
+   "f0": 10224,
+   "f1": 10498
+  },
+  {
+   "id": "b13",
+   "scene": "funds",
+   "text": "The biggest owners are not billionaires in towers. They're fund companies, holding shares for teachers, nurses, and truck drivers.",
+   "start": 350.6168786127167,
+   "end": 358.1313294797687,
+   "f0": 10519,
+   "f1": 10744
+  },
+  {
+   "id": "b14",
+   "scene": "funds",
+   "text": "And those funds have a rule. When a company goes bankrupt, it's thrown out of the index. So they have to sell, at the worst price, on the worst day.",
+   "start": 358.5913294797687,
+   "end": 367.1462427745664,
+   "f0": 10758,
+   "f1": 11014
+  },
+  {
+   "id": "b15",
+   "scene": "spread",
+   "text": "Then the fear jumps. If Apple can fail, what's safe? People don't wait for an answer. They sell the healthy companies, too.",
+   "start": 367.8312427745664,
+   "end": 374.9410693641618,
+   "f0": 11035,
+   "f1": 11248
+  },
+  {
+   "id": "b16",
+   "scene": "spread",
+   "text": "Has one company ever been that big in one market? Yes. In Canada, in the year two thousand, a telecom giant called Nortel was about a third of the main Toronto index.",
+   "start": 375.4760693641618,
+   "end": 385.0714450867051,
+   "f0": 11264,
+   "f1": 11552
+  },
+  {
+   "id": "b17",
+   "scene": "spread",
+   "text": "Then it collapsed. Nine years later it was bankrupt. The owners were left with nothing. Remember that name, Nortel. It's coming back.",
+   "start": 385.60644508670515,
+   "end": 393.29430635838145,
+   "f0": 11568,
+   "f1": 11799
+  },
+  {
+   "id": "b21",
+   "scene": "bonds",
+   "text": "And the people who lent Apple money? It has sold about seventy-nine billion dollars of I O Us, called bonds. Insurance companies love them, because they're supposed to be boring.",
+   "start": 394.05430635838144,
+   "end": 404.3433236994219,
+   "f0": 11822,
+   "f1": 12130
+  },
+  {
+   "id": "b22",
+   "scene": "bonds",
+   "text": "Lenders stand ahead of owners in the line, so they'd probably get something. But when? In the Lehman case, more than a hundred and fifteen billion dollars was handed back to people. One part of it took fourteen years to close.",
+   "start": 404.8783236994219,
+   "end": 417.9419075144508,
+   "f0": 12146,
+   "f1": 12538
+  },
+  {
+   "id": "b23",
+   "scene": "bonds",
+   "text": "Fourteen years. A child who was in kindergarten when it started, could drive a car by the end.",
+   "start": 418.5519075144508,
+   "end": 423.9854335260115,
+   "f0": 12557,
+   "f1": 12720
+  },
+  {
+   "id": "b18",
+   "scene": "noon",
+   "text": "By noon, the numbers are too big to feel. So Tess does what you'd do. She picks up her phone, to see if it still works.",
+   "start": 424.8204335260115,
+   "end": 431.69904624277456,
+   "f0": 12745,
+   "f1": 12951
+  },
+  {
+   "id": "c01",
+   "scene": "works",
+   "text": "It works. Of course it works.",
+   "start": 434.53404624277454,
+   "end": 436.2103468208092,
+   "f0": 13036,
+   "f1": 13086
+  },
+  {
+   "id": "c02",
+   "scene": "works",
+   "text": "A call goes through your phone company, not through Apple. So does a normal text. The camera, the alarm, the maps you've saved, all of that lives inside the phone.",
+   "start": 436.67034682080924,
+   "end": 446.0923121387283,
+   "f0": 13100,
+   "f1": 13383
+  },
+  {
+   "id": "c03",
+   "scene": "works",
+   "text": "There are more than two and a half billion Apple devices in use. Not one of them goes dark that morning.",
+   "start": 446.7023121387283,
+   "end": 452.71387283236993,
+   "f0": 13401,
+   "f1": 13581
+  },
+  {
+   "id": "c04",
+   "scene": "pay",
+   "text": "What about Apple Pay? Tess holds her breath, and taps for a coffee. It goes through.",
+   "start": 453.39887283236993,
+   "end": 458.2543641618497,
+   "f0": 13602,
+   "f1": 13748
+  },
+  {
+   "id": "c05",
+   "scene": "pay",
+   "text": "That surprises people. But your money was never at Apple. The bank keeps the money. The phone holds a special number that stands in for your card. Apple says it doesn't even keep your real card number.",
+   "start": 458.7143641618497,
+   "end": 470.3328612716763,
+   "f0": 13761,
+   "f1": 14110
+  },
+  {
+   "id": "c06",
+   "scene": "pay",
+   "text": "The trouble would start with the next card. To add a new one, somebody's servers have to answer.",
+   "start": 470.9428612716763,
+   "end": 476.4919942196532,
+   "f0": 14128,
+   "f1": 14295
+  },
+  {
+   "id": "c07",
+   "scene": "cords",
+   "text": "And that's the real map of your phone. It's not one object. It's an object with a lot of invisible strings, running to buildings you've never seen.",
+   "start": 477.25199421965317,
+   "end": 485.7491040462428,
+   "f0": 14318,
+   "f1": 14572
+  },
+  {
+   "id": "c08",
+   "scene": "cords",
+   "text": "iMessage, one string. iCloud, another. The App Store, Apple Music, Find My. Cut a string, and that part goes quiet. Blue bubbles have to turn back into plain texts. Rented songs stop. Your photos stop syncing.",
+   "start": 486.28410404624276,
+   "end": 498.3650289017341,
+   "f0": 14589,
+   "f1": 14951
+  },
+  {
+   "id": "c09",
+   "scene": "macday",
+   "text": "We've seen a small version. On November twelfth, twenty twenty, one of Apple's servers struggled, for about two hours.",
+   "start": 499.0500289017341,
+   "end": 505.870838150289,
+   "f0": 14972,
+   "f1": 15176
+  },
+  {
+   "id": "c10",
+   "scene": "macday",
+   "text": "All over the world, Mac computers froze when people clicked on an app. Not internet apps. Apps already sitting on the machine. The computers were checking in with Apple, and Apple was slow to answer.",
+   "start": 506.330838150289,
+   "end": 517.8337283236995,
+   "f0": 15190,
+   "f1": 15535
+  },
+  {
+   "id": "c11",
+   "scene": "reset",
+   "text": "So here's the most dangerous button on your phone, in this story. It isn't delete. It's reset.",
+   "start": 518.5937283236995,
+   "end": 524.0272543352602,
+   "f0": 15558,
+   "f1": 15721
+  },
+  {
+   "id": "c12",
+   "scene": "reset",
+   "text": "Wipe an iPhone clean, and before it starts again, it asks Apple's servers for permission. It's how stolen phones get blocked. If no one's there to answer, you're holding a mirror after all.",
+   "start": 524.5622543352601,
+   "end": 535.4871098265896,
+   "f0": 15737,
+   "f1": 16065
+  },
+  {
+   "id": "c22",
+   "scene": "clock3",
+   "text": "So put it on a clock. Day one, you barely notice.",
+   "start": 536.2471098265896,
+   "end": 539.0794797687862,
+   "f0": 16087,
+   "f1": 16172
+  },
+  {
+   "id": "c23",
+   "scene": "clock3",
+   "text": "Month one, the repair desk runs out of parts, and the extra warranty you paid for turns into a piece of paper that somebody might honor.",
+   "start": 539.5394797687861,
+   "end": 547.4007514450867,
+   "f0": 16186,
+   "f1": 16422
+  },
+  {
+   "id": "c24",
+   "scene": "clock3",
+   "text": "Year one is the real danger, and you can't see it. No more security updates. Every phone has holes that nobody has found yet. When one is found, somebody has to fix it, and send the fix to a billion pockets. If no one does, the thieves get a map, and you keep the same old lock.",
+   "start": 547.9357514450867,
+   "end": 564.0051156069364,
+   "f0": 16438,
+   "f1": 16920
+  },
+  {
+   "id": "c13",
+   "scene": "berry",
+   "text": "It happened to another famous phone. On January fourth, twenty twenty-two, BlackBerry switched off its old services.",
+   "start": 564.8401156069364,
+   "end": 571.545317919075,
+   "f0": 16945,
+   "f1": 17146
+  },
+  {
+   "id": "c14",
+   "scene": "berry",
+   "text": "Phones that turned on perfectly well could no longer be trusted to call, or text, or even reach nine one one. And BlackBerry wasn't bankrupt. It had simply moved on.",
+   "start": 572.0053179190751,
+   "end": 581.5428901734103,
+   "f0": 17160,
+   "f1": 17446
+  },
+  {
+   "id": "c15",
+   "scene": "lights",
+   "text": "Would that happen to Apple on day one? Almost certainly not, and the reason is money.",
+   "start": 582.3028901734103,
+   "end": 587.2161849710982,
+   "f0": 17469,
+   "f1": 17616
+  },
+  {
+   "id": "c16",
+   "scene": "lights",
+   "text": "Apple's services, the stores, the storage, the subscriptions, brought in one hundred and twenty-three billion dollars in its last financial year. No judge switches off the machine that's paying the bills.",
+   "start": 587.6761849710982,
+   "end": 599.468092485549,
+   "f0": 17630,
+   "f1": 17984
+  },
+  {
+   "id": "c17",
+   "scene": "lights",
+   "text": "The servers would keep running. The real question is, who would own them?",
+   "start": 600.0780924855491,
+   "end": 604.2977456647399,
+   "f0": 18002,
+   "f1": 18129
+  },
+  {
+   "id": "c25",
+   "scene": "cash2",
+   "text": "There's one more thing to check. Some people keep money in Apple Cash, the little balance you get when a friend pays you back.",
+   "start": 604.9827456647398,
+   "end": 612.2659826589595,
+   "f0": 18149,
+   "f1": 18368
+  },
+  {
+   "id": "c26",
+   "scene": "cash2",
+   "text": "That sounds like Apple's money. But it sits at an ordinary bank, called Green Dot. Apple says so in the small print. And if you've confirmed who you are, it can be covered by the same insurance as your checking account.",
+   "start": 612.7259826589594,
+   "end": 625.3849421965317,
+   "f0": 18382,
+   "f1": 18762
+  },
+  {
+   "id": "c18",
+   "scene": "data",
+   "text": "When the DNA company twenty-three and Me went bankrupt in twenty twenty-five, its most valuable thing was its customers. Their genetic data was part of a sale, for three hundred and five million dollars.",
+   "start": 626.0699421965317,
+   "end": 637.8040462427745,
+   "f0": 18782,
+   "f1": 19134
+  },
+  {
+   "id": "c19",
+   "scene": "data",
+   "text": "More than half the states pushed back in court. A privacy expert was brought in, and the buyer had to make promises. But the point is, your data can end up on the table.",
+   "start": 638.3390462427744,
+   "end": 648.1078323699421,
+   "f0": 19150,
+   "f1": 19443
+  },
+  {
+   "id": "c20",
+   "scene": "card",
+   "text": "Oh, and that gift card in the drawer? When Toys R Us shut down, its gift cards worked for a few more weeks. Then came a last day. After April twenty-first, you were just one more person in the line.",
+   "start": 648.7928323699421,
+   "end": 660.2379190751444,
+   "f0": 19464,
+   "f1": 19807
+  },
+  {
+   "id": "c21",
+   "scene": "card",
+   "text": "So Tess runs to spend hers. Then she opens her laptop, and sees the number that really scares her.",
+   "start": 660.8479190751443,
+   "end": 666.5126589595374,
+   "f0": 19825,
+   "f1": 19995
+  },
+  {
+   "id": "d01",
+   "scene": "owed",
+   "text": "Seven thousand four hundred dollars. It isn't a loan. It isn't a favor. People already paid it, for her app, last month.",
+   "start": 669.3476589595374,
+   "end": 676.2840751445085,
+   "f0": 20080,
+   "f1": 20289
+  },
+  {
+   "id": "d02",
+   "scene": "owed",
+   "text": "But they didn't pay Tess. They paid Apple. Apple takes its cut, holds the rest, and sends it on, usually within forty-five days after the month closes.",
+   "start": 676.7440751445085,
+   "end": 685.4723988439305,
+   "f0": 20302,
+   "f1": 20564
+  },
+  {
+   "id": "d03",
+   "scene": "owed",
+   "text": "So on any given morning, Apple is holding money that belongs, in spirit, to a huge crowd of small businesses. And this morning, everything Apple holds is frozen.",
+   "start": 686.0823988439305,
+   "end": 695.3887572254334,
+   "f0": 20582,
+   "f1": 20862
+  },
+  {
+   "id": "d04",
+   "scene": "whose",
+   "text": "Is it Apple's money, or hers? Lawyers could fight over that for a year.",
+   "start": 696.1487572254334,
+   "end": 700.252803468208,
+   "f0": 20884,
+   "f1": 21008
+  },
+  {
+   "id": "d05",
+   "scene": "whose",
+   "text": "If the judge says it was always hers, she gets it back. If the judge says it's just another debt, she goes to the crowded middle of the line, and hopes for cents on the dollar.",
+   "start": 700.712803468208,
+   "end": 710.8862138728323,
+   "f0": 21021,
+   "f1": 21327
+  },
+  {
+   "id": "d06",
+   "scene": "street",
+   "text": "Now zoom out. How big is the street she works on?",
+   "start": 711.6462138728323,
+   "end": 714.4785838150289,
+   "f0": 21349,
+   "f1": 21434
+  },
+  {
+   "id": "d07",
+   "scene": "street",
+   "text": "A study paid for by Apple counted one point four trillion dollars of sales going through apps in twenty twenty-five. Most of it isn't games. It's groceries, taxis, plane tickets, clothes, and ads.",
+   "start": 714.9385838150288,
+   "end": 726.2680635838149,
+   "f0": 21448,
+   "f1": 21788
+  },
+  {
+   "id": "d08",
+   "scene": "street",
+   "text": "Apple takes no cut at all on more than ninety percent of it. So the shops on the street are far bigger than the landlord's rent. And the whole street has one front door.",
+   "start": 726.803063583815,
+   "end": 736.5718497109826,
+   "f0": 21804,
+   "f1": 22097
+  },
+  {
+   "id": "d18",
+   "scene": "rush",
+   "text": "Eight hundred and fifty million people walk down that street every week. That's more than twice the number of people in the United States.",
+   "start": 737.2568497109826,
+   "end": 745.2337283236993,
+   "f0": 22118,
+   "f1": 22357
+  },
+  {
+   "id": "d09",
+   "scene": "door",
+   "text": "What happens if that door sticks? Not an explosion. A slow freeze. Nobody can publish a fix. Your bank finds a security hole, and can't send you the update.",
+   "start": 745.9937283236993,
+   "end": 755.0110693641617,
+   "f0": 22380,
+   "f1": 22650
+  },
+  {
+   "id": "d10",
+   "scene": "door",
+   "text": "New phones can't get old apps. And some apps are signed with a kind of digital key, that Apple can cancel.",
+   "start": 755.6210693641617,
+   "end": 761.7482369942195,
+   "f0": 22669,
+   "f1": 22852
+  },
+  {
+   "id": "d11",
+   "scene": "keys",
+   "text": "Facebook learned what that means, in January of twenty nineteen. After a fight over the rules, Apple canceled a key that Facebook used for its own staff.",
+   "start": 762.2832369942195,
+   "end": 771.1271676300577,
+   "f0": 22868,
+   "f1": 23134
+  },
+  {
+   "id": "d12",
+   "scene": "keys",
+   "text": "In one morning, the apps its workers used every day, for things like the lunch menu and the shuttle bus, stopped opening. It was fixed in about two days. But for two days, one of the richest companies in the world couldn't open its own apps.",
+   "start": 771.5871676300576,
+   "end": 785.5178034682078,
+   "f0": 23148,
+   "f1": 23566
+  },
+  {
+   "id": "d16",
+   "scene": "subs",
+   "text": "Then there are the subscriptions. Millions of people pay for apps through Apple, month after month, without thinking about it.",
+   "start": 786.2778034682079,
+   "end": 793.5610404624276,
+   "f0": 23588,
+   "f1": 23807
+  },
+  {
+   "id": "d17",
+   "scene": "subs",
+   "text": "Apple knows who they are. Tess doesn't. She has eleven hundred customers, and not one email address. If the store goes silent, she can't even tell them where she went.",
+   "start": 794.0210404624275,
+   "end": 803.674219653179,
+   "f0": 23821,
+   "f1": 24110
+  },
+  {
+   "id": "d13",
+   "scene": "choice",
+   "text": "The big names would survive. They have websites, Android apps, and armies of engineers. A bank, a taxi giant, a streaming service, they'd be hurt, and they'd rebuild.",
+   "start": 804.434219653179,
+   "end": 814.0295953757224,
+   "f0": 24133,
+   "f1": 24421
+  },
+  {
+   "id": "d14",
+   "scene": "choice",
+   "text": "Tess has an army of one. If she moves her app to Android, she has to build most of it again, and find her customers again. While the rent is due.",
+   "start": 814.5645953757223,
+   "end": 822.9460982658958,
+   "f0": 24437,
+   "f1": 24688
+  },
+  {
+   "id": "d15",
+   "scene": "choice",
+   "text": "And she's the lucky kind. She makes something out of nothing but code. The next people in line make things out of glass, metal, and borrowed money.",
+   "start": 823.6310982658957,
+   "end": 832.1282080924854,
+   "f0": 24709,
+   "f1": 24964
+  },
+  {
+   "id": "e01",
+   "scene": "parts",
+   "text": "Take one iPhone, and pull it apart. This isn't an Apple product. It's a group photo.",
+   "start": 834.9632080924853,
+   "end": 839.818699421965,
+   "f0": 25049,
+   "f1": 25195
+  },
+  {
+   "id": "e02",
+   "scene": "parts",
+   "text": "Glass from Corning, made in Kentucky. Chips made by TSMC, in Taiwan. Camera sensors from Sony. Screens from Samsung. And in the end, a Foxconn worker puts it all together.",
+   "start": 840.3536994219651,
+   "end": 850.2380924855489,
+   "f0": 25211,
+   "f1": 25507
+  },
+  {
+   "id": "e03",
+   "scene": "parts",
+   "text": "Look at that one again. Samsung. Apple's biggest rival, and one of its biggest suppliers. If Apple falls, Samsung wins a customer, and loses one, on the same day.",
+   "start": 850.8480924855489,
+   "end": 860.2122543352599,
+   "f0": 25525,
+   "f1": 25806
+  },
+  {
+   "id": "e04",
+   "scene": "stop",
+   "text": "So why do suppliers stop shipping? It isn't anger. It's arithmetic.",
+   "start": 860.9722543352599,
+   "end": 864.8450867052021,
+   "f0": 25829,
+   "f1": 25945
+  },
+  {
+   "id": "e05",
+   "scene": "stop",
+   "text": "If you sent a truck of parts last week, and you haven't been paid, that bill just got frozen. Would you send another truck tomorrow?",
+   "start": 865.3050867052021,
+   "end": 872.9351445086703,
+   "f0": 25959,
+   "f1": 26188
+  },
+  {
+   "id": "e06",
+   "scene": "stop",
+   "text": "So they ask for cash first. And a company in trouble suddenly needs more cash than it's ever needed, at the exact moment that no one will lend it any.",
+   "start": 873.4701445086704,
+   "end": 882.1406647398843,
+   "f0": 26204,
+   "f1": 26464
+  },
+  {
+   "id": "e07",
+   "scene": "promise",
+   "text": "How much are we talking about? In its last yearly report, Apple had promised to buy about one hundred and seventeen billion dollars of things. Most of that within twelve months.",
+   "start": 882.9006647398843,
+   "end": 893.1318786127167,
+   "f0": 26487,
+   "f1": 26794
+  },
+  {
+   "id": "e08",
+   "scene": "promise",
+   "text": "Somebody has already hired the workers for those promises. Somebody has already bought the machines.",
+   "start": 893.6668786127167,
+   "end": 899.4472254335259,
+   "f0": 26810,
+   "f1": 26983
+  },
+  {
+   "id": "e09",
+   "scene": "cirrus",
+   "text": "So who gets hurt worst? Let's rank them. Foxconn, the famous one, is safer than you'd think. Gadgets used to be about half its sales. Now it's under a third, because it builds so many computers for A I.",
+   "start": 900.207225433526,
+   "end": 911.8835260115607,
+   "f0": 27006,
+   "f1": 27357
+  },
+  {
+   "id": "e10",
+   "scene": "cirrus",
+   "text": "TSMC would feel it badly, but it has a long line of other customers waiting for chips.",
+   "start": 912.4185260115606,
+   "end": 917.3896242774566,
+   "f0": 27373,
+   "f1": 27522
+  },
+  {
+   "id": "e11",
+   "scene": "cirrus",
+   "text": "Now a company you may have never heard of. Cirrus Logic, in Texas. It makes tiny chips that handle sound and power. Last year, ninety-one percent of its sales came from one customer.",
+   "start": 917.8496242774565,
+   "end": 928.3698554913294,
+   "f0": 27535,
+   "f1": 27851
+  },
+  {
+   "id": "e12",
+   "scene": "cirrus",
+   "text": "Ninety-one cents of every dollar. One phone call away from nine.",
+   "start": 928.9048554913294,
+   "end": 932.6042774566473,
+   "f0": 27867,
+   "f1": 27978
+  },
+  {
+   "id": "e21",
+   "scene": "gt",
+   "text": "Does it ever go the other way? Can a supplier fall first? Yes, and it happened fast.",
+   "start": 933.4392774566473,
+   "end": 938.2947687861271,
+   "f0": 28003,
+   "f1": 28149
+  },
+  {
+   "id": "e22",
+   "scene": "gt",
+   "text": "In twenty thirteen, a company called GT Advanced made a huge deal, to grow sapphire for Apple, a glass almost as hard as diamond. Apple agreed to lend it more than half a billion dollars, for a giant factory in Arizona.",
+   "start": 938.7547687861271,
+   "end": 951.4137283236994,
+   "f0": 28163,
+   "f1": 28542
+  },
+  {
+   "id": "e23",
+   "scene": "gt",
+   "text": "It didn't go well. The new iPhone was shown to the world, with an ordinary glass screen. Less than four weeks later, GT Advanced was in bankruptcy court.",
+   "start": 951.9487283236994,
+   "end": 960.7926589595376,
+   "f0": 28558,
+   "f1": 28824
+  },
+  {
+   "id": "e24",
+   "scene": "gt",
+   "text": "One customer can lift you up. And one customer can be the whole floor.",
+   "start": 961.4026589595375,
+   "end": 965.448901734104,
+   "f0": 28842,
+   "f1": 28963
+  },
+  {
+   "id": "e13",
+   "scene": "imag",
+   "text": "That's not a scary story. We've seen what one phone call can do.",
+   "start": 966.208901734104,
+   "end": 969.9083236994219,
+   "f0": 28986,
+   "f1": 29097
+  },
+  {
+   "id": "e14",
+   "scene": "imag",
+   "text": "In April, twenty seventeen, Apple told a British company, Imagination Technologies, that it would stop using its graphics designs. Not that day. Within two years.",
+   "start": 970.2933236994219,
+   "end": 979.6574855491328,
+   "f0": 29109,
+   "f1": 29390
+  },
+  {
+   "id": "e15",
+   "scene": "imag",
+   "text": "By lunchtime, its shares had lost more than sixty percent.",
+   "start": 980.1924855491328,
+   "end": 983.5450867052022,
+   "f0": 29406,
+   "f1": 29506
+  },
+  {
+   "id": "e16",
+   "scene": "town",
+   "text": "And under the companies, there are towns. In Harrodsburg, Kentucky, there's a glass factory where people have been working since the nineteen fifties.",
+   "start": 984.3050867052021,
+   "end": 992.975606936416,
+   "f0": 29529,
+   "f1": 29789
+  },
+  {
+   "id": "e17",
+   "scene": "town",
+   "text": "Apple has promised two and a half billion dollars, so that all the glass on the front of its phones and watches comes from there.",
+   "start": 993.435606936416,
+   "end": 1000.89225433526,
+   "f0": 29803,
+   "f1": 30027
+  },
+  {
+   "id": "e18",
+   "scene": "town",
+   "text": "Now think of the diner across the road from that factory. The diner has no contract with Apple. It isn't in any line, in any court. It just gets quiet.",
+   "start": 1001.3522543352599,
+   "end": 1010.0805780346818,
+   "f0": 30041,
+   "f1": 30302
+  },
+  {
+   "id": "e25",
+   "scene": "city",
+   "text": "And then there's a city. In Zhengzhou, in China, stands a Foxconn plant so big that people call it iPhone City. In the busy season, reports have put it at around two hundred thousand workers.",
+   "start": 1010.8405780346818,
+   "end": 1021.8810404624274,
+   "f0": 30325,
+   "f1": 30656
+  },
+  {
+   "id": "e26",
+   "scene": "city",
+   "text": "They sleep in dormitories nearby. They eat in its canteens. For them, this isn't news about a stock. It's the question of whether there's a shift tonight.",
+   "start": 1022.4160404624275,
+   "end": 1031.3177745664739,
+   "f0": 30672,
+   "f1": 30940
+  },
+  {
+   "id": "e19",
+   "scene": "bag2",
+   "text": "By now, a few people in suits are looking at the wreck, and doing a different kind of math. Remember the wallet? We'll get there.",
+   "start": 1032.1527745664737,
+   "end": 1039.6094219653176,
+   "f0": 30965,
+   "f1": 31188
+  },
+  {
+   "id": "e20",
+   "scene": "bag2",
+   "text": "First, somebody has to unlock the store at ten o'clock.",
+   "start": 1040.1444219653176,
+   "end": 1043.3236127167627,
+   "f0": 31204,
+   "f1": 31300
+  },
+  {
+   "id": "f01",
+   "scene": "store",
+   "text": "This is Omar. He's made up, too. He fixes screens at an Apple store, and he's good with people who are about to cry.",
+   "start": 1046.0836127167627,
+   "end": 1052.7888150289014,
+   "f0": 31383,
+   "f1": 31584
+  },
+  {
+   "id": "f02",
+   "scene": "store",
+   "text": "Does he go to work today? Yes. And it'll be the busiest day of his life.",
+   "start": 1053.3238150289014,
+   "end": 1057.485664739884,
+   "f0": 31600,
+   "f1": 31725
+  },
+  {
+   "id": "f03",
+   "scene": "store",
+   "text": "There are roughly five hundred and forty Apple stores, in twenty-seven countries. This morning, every one of them has a crowd outside. Some want to buy one last phone. Most want an answer.",
+   "start": 1058.020664739884,
+   "end": 1068.8877167630055,
+   "f0": 31741,
+   "f1": 32067
+  },
+  {
+   "id": "f04",
+   "scene": "wages",
+   "text": "Does he get paid? In a case like this, one of the first things a company asks the judge is, please, let us pay our people. Judges almost always say yes.",
+   "start": 1069.6477167630055,
+   "end": 1078.4338439306355,
+   "f0": 32089,
+   "f1": 32353
+  },
+  {
+   "id": "f05",
+   "scene": "wages",
+   "text": "And there's a safety net in the law. If a worker is owed wages when the company files, up to seventeen thousand, one hundred and fifty dollars of it moves close to the front of the line.",
+   "start": 1078.9688439306356,
+   "end": 1089.7202890173407,
+   "f0": 32369,
+   "f1": 32692
+  },
+  {
+   "id": "f06",
+   "scene": "wages",
+   "text": "So the next paycheck is probably fine. It's everything after it that isn't.",
+   "start": 1090.3302890173406,
+   "end": 1094.6655491329475,
+   "f0": 32710,
+   "f1": 32840
+  },
+  {
+   "id": "f17",
+   "scene": "circuit",
+   "text": "Because door eleven doesn't always stay open. In November, two thousand eight, a big electronics chain called Circuit City walked through it, and promised to keep going.",
+   "start": 1095.4255491329475,
+   "end": 1105.1943352601152,
+   "f0": 32863,
+   "f1": 33156
+  },
+  {
+   "id": "f18",
+   "scene": "circuit",
+   "text": "It couldn't find a buyer. By January, the judge let it close. By March, every store was empty, and about thirty-four thousand people were out of work.",
+   "start": 1105.729335260115,
+   "end": 1114.399855491329,
+   "f0": 33172,
+   "f1": 33432
+  },
+  {
+   "id": "f19",
+   "scene": "circuit",
+   "text": "Four months, from we're still open, to everything must go.",
+   "start": 1114.9348554913288,
+   "end": 1118.2874566473981,
+   "f0": 33448,
+   "f1": 33549
+  },
+  {
+   "id": "f07",
+   "scene": "count",
+   "text": "Apple has about one hundred and sixty-seven thousand employees. That's a full football stadium, twice.",
+   "start": 1119.1224566473982,
+   "end": 1125.0184104046236,
+   "f0": 33574,
+   "f1": 33751
+  },
+  {
+   "id": "f08",
+   "scene": "count",
+   "text": "Behind them stand people who wear no badge. Cleaners, drivers, security guards, call centers, the factories. The count gets blurry fast, and no one has a clean number.",
+   "start": 1125.5534104046235,
+   "end": 1135.206589595375,
+   "f0": 33767,
+   "f1": 34056
+  },
+  {
+   "id": "f09",
+   "scene": "shares",
+   "text": "And there's a cruel twist for the engineers. In this business, a big part of your pay comes as company shares.",
+   "start": 1135.8915895953749,
+   "end": 1142.249971098265,
+   "f0": 34077,
+   "f1": 34267
+  },
+  {
+   "id": "f10",
+   "scene": "shares",
+   "text": "So on one morning, you can lose your salary and your savings, because they were the same company.",
+   "start": 1142.709971098265,
+   "end": 1148.31690751445,
+   "f0": 34281,
+   "f1": 34450
+  },
+  {
+   "id": "f11",
+   "scene": "nortel",
+   "text": "Remember Nortel? When it went under, retired workers were still counting on it. In the end, many saw their pensions cut by about a third. In some places, closer to half.",
+   "start": 1149.15190751445,
+   "end": 1158.9206936416176,
+   "f0": 34475,
+   "f1": 34768
+  },
+  {
+   "id": "f12",
+   "scene": "after",
+   "text": "What happens to people who lose good jobs in a wave like that? Economists followed workers in Washington State, after the crash of two thousand eight.",
+   "start": 1159.6806936416176,
+   "end": 1168.3512138728315,
+   "f0": 34790,
+   "f1": 35051
+  },
+  {
+   "id": "f13",
+   "scene": "after",
+   "text": "Five years later, they were still earning about sixteen percent less than people who had kept their jobs.",
+   "start": 1168.8112138728316,
+   "end": 1174.8805780346813,
+   "f0": 35064,
+   "f1": 35246
+  },
+  {
+   "id": "f14",
+   "scene": "seeds",
+   "text": "But here's the other half, and it's better. When Nokia fell in Finland, thousands of engineers walked out with everything they knew.",
+   "start": 1175.5655780346813,
+   "end": 1183.1956358381494,
+   "f0": 35267,
+   "f1": 35496
+  },
+  {
+   "id": "f15",
+   "scene": "seeds",
+   "text": "Many started their own companies. One study found that those start-ups grew faster than the others around them. You can bankrupt a company. You can't bankrupt what its people know.",
+   "start": 1183.6556358381495,
+   "end": 1194.060260115606,
+   "f0": 35510,
+   "f1": 35822
+  },
+  {
+   "id": "f16",
+   "scene": "seeds",
+   "text": "So where would all that talent go? Watch who's already calling.",
+   "start": 1194.745260115606,
+   "end": 1198.386878612716,
+   "f0": 35842,
+   "f1": 35952
+  },
+  {
+   "id": "g01",
+   "scene": "hole",
+   "text": "Good news for the rivals, right? Their biggest competitor just fell over. But look at the size of the hole.",
+   "start": 1201.221878612716,
+   "end": 1207.4068497109818,
+   "f0": 36037,
+   "f1": 36222
+  },
+  {
+   "id": "g02",
+   "scene": "hole",
+   "text": "In twenty twenty-five, Apple shipped about two hundred and forty-eight million iPhones. That's roughly one in five of all the smartphones sold. Or about eight, every second, day and night.",
+   "start": 1207.9418497109818,
+   "end": 1218.8089017341033,
+   "f0": 36238,
+   "f1": 36564
+  },
+  {
+   "id": "g03",
+   "scene": "hole",
+   "text": "No one has eight spare phones a second sitting in a cupboard.",
+   "start": 1219.4189017341032,
+   "end": 1222.9449132947968,
+   "f0": 36583,
+   "f1": 36688
+  },
+  {
+   "id": "g04",
+   "scene": "race",
+   "text": "So it's a race. Samsung is right behind, almost level already, with the factories to grow. Then Xiaomi, and a crowd of others from China.",
+   "start": 1223.6299132947968,
+   "end": 1231.5489884393055,
+   "f0": 36709,
+   "f1": 36946
+  },
+  {
+   "id": "g05",
+   "scene": "race",
+   "text": "But most of them need the same things. The same chip makers, the same camera sensors, the same kind of workers. Yesterday, Apple was first in that line. Today, everyone runs for its place.",
+   "start": 1232.0839884393054,
+   "end": 1242.9510404624268,
+   "f0": 36963,
+   "f1": 37289
+  },
+  {
+   "id": "g17",
+   "scene": "lg",
+   "text": "We've seen a small rehearsal. In April, twenty twenty-one, LG gave up on phones. In America, it had been the third biggest name, with close to one phone in ten.",
+   "start": 1243.6360404624268,
+   "end": 1252.8845953757216,
+   "f0": 37309,
+   "f1": 37587
+  },
+  {
+   "id": "g18",
+   "scene": "lg",
+   "text": "Did people mourn? They walked into the same shops, and bought whatever stood on the next shelf. A Samsung, or a Motorola. That's how fast we forget a name.",
+   "start": 1253.4195953757217,
+   "end": 1262.379132947976,
+   "f0": 37603,
+   "f1": 37871
+  },
+  {
+   "id": "g06",
+   "scene": "google",
+   "text": "And Google? It makes Android, the system on almost every other phone. So Google wins. Right?",
+   "start": 1263.139132947976,
+   "end": 1268.4570520231205,
+   "f0": 37894,
+   "f1": 38054
+  },
+  {
+   "id": "g07",
+   "scene": "google",
+   "text": "Not so fast. In one year, Google paid Apple around twenty billion dollars, just to be the search box on the iPhone. That came out in court.",
+   "start": 1268.9920520231203,
+   "end": 1277.026734104045,
+   "f0": 38070,
+   "f1": 38311
+  },
+  {
+   "id": "g08",
+   "scene": "google",
+   "text": "You don't pay twenty billion dollars for a door, unless a lot of people walk through it. If the door disappears, those people don't all come back.",
+   "start": 1277.5617341040452,
+   "end": 1286.0010404624268,
+   "f0": 38327,
+   "f1": 38580
+  },
+  {
+   "id": "g09",
+   "scene": "micro",
+   "text": "And Microsoft gets offices full of people, asking for new laptops. Everybody gains something. And everybody has the same thought in the middle of the night. If it could happen to them.",
+   "start": 1286.7610404624268,
+   "end": 1297.3968786127157,
+   "f0": 38603,
+   "f1": 38922
+  },
+  {
+   "id": "g19",
+   "scene": "switch",
+   "text": "And what about you? Say you walk into a shop, and pick a phone from someone else. It's a good phone. It'll take you an evening to learn.",
+   "start": 1298.1568786127157,
+   "end": 1306.0181502890161,
+   "f0": 38945,
+   "f1": 39181
+  },
+  {
+   "id": "g20",
+   "scene": "switch",
+   "text": "Then the small things start. Your Apple Watch won't talk to it. The cable's the same, but the chats you had for ten years live somewhere else. The movies you bought are in the other store.",
+   "start": 1306.4781502890162,
+   "end": 1317.3452023121376,
+   "f0": 39194,
+   "f1": 39520
+  },
+  {
+   "id": "g21",
+   "scene": "switch",
+   "text": "That's not an accident. It's called lock-in, and it's one of the best businesses ever built. It feels like comfort, right up to the day you have to leave.",
+   "start": 1317.8802023121375,
+   "end": 1326.7819364161837,
+   "f0": 39536,
+   "f1": 39803
+  },
+  {
+   "id": "g10",
+   "scene": "solve",
+   "text": "And now, the wallet. Because the biggest prize isn't Apple's customers. It's Apple's pieces.",
+   "start": 1327.6169364161838,
+   "end": 1332.9348554913283,
+   "f0": 39829,
+   "f1": 39988
+  },
+  {
+   "id": "g11",
+   "scene": "solve",
+   "text": "In two thousand eleven, the bankrupt Nortel put its last treasure on the table. Six thousand patents, the ideas inside phones and networks.",
+   "start": 1333.4698554913282,
+   "end": 1341.504537572253,
+   "f0": 40004,
+   "f1": 40245
+  },
+  {
+   "id": "g12",
+   "scene": "solve",
+   "text": "Google bid first, nine hundred million dollars. After four days, the price was four and a half billion. And the biggest check in the winning group, about two point six billion, was written by Apple.",
+   "start": 1341.964537572253,
+   "end": 1353.4096242774554,
+   "f0": 40259,
+   "f1": 40602
+  },
+  {
+   "id": "g13",
+   "scene": "solve2",
+   "text": "That's why Apple knows this room. It has been the one picking through the ruins. When Kodak went bankrupt, the next year, Apple was in the group that bought patents there, too.",
+   "start": 1354.2446242774554,
+   "end": 1364.4180346820797,
+   "f0": 40627,
+   "f1": 40933
+  },
+  {
+   "id": "g14",
+   "scene": "solve2",
+   "text": "So who would come for Apple's pieces? The same faces. The chip designers. The patents. The maps, the music, the name itself. Every rival, with its wallet out.",
+   "start": 1364.9530346820798,
+   "end": 1374.0859826589583,
+   "f0": 40949,
+   "f1": 41223
+  },
+  {
+   "id": "g15",
+   "scene": "solve2",
+   "text": "Except, there's a catch. If the only ones rich enough to buy the pieces are the giants, a court has to ask if they should be allowed to. The judge wants the best price. The rest of us want a choice of phones.",
+   "start": 1374.6959826589584,
+   "end": 1386.7191040462417,
+   "f0": 41241,
+   "f1": 41602
+  },
+  {
+   "id": "g16",
+   "scene": "solve2",
+   "text": "It's a good story. The biggest company falls, and its rivals eat it. There's just one problem. How would you ever knock it down?",
+   "start": 1387.4791040462417,
+   "end": 1394.8779479768775,
+   "f0": 41624,
+   "f1": 41846
+  },
+  {
+   "id": "h01",
+   "scene": "safe",
+   "text": "Let's try to kill it. Honestly. We'll use its own numbers, from the year that ended in September, twenty twenty-six.",
+   "start": 1397.7879479768776,
+   "end": 1404.4931502890163,
+   "f0": 41934,
+   "f1": 42135
+  },
+  {
+   "id": "h02",
+   "scene": "safe",
+   "text": "Apple sold four hundred and seventy-nine billion dollars of stuff. After every cost and every tax, it kept one hundred and thirty-two billion.",
+   "start": 1405.0281502890164,
+   "end": 1413.2362427745654,
+   "f0": 42151,
+   "f1": 42397
+  },
+  {
+   "id": "h03",
+   "scene": "safe",
+   "text": "That's profit. About three hundred and sixty million dollars a day. A quarter of a million, every minute.",
+   "start": 1413.6962427745655,
+   "end": 1419.7656069364152,
+   "f0": 42411,
+   "f1": 42593
+  },
+  {
+   "id": "h04",
+   "scene": "debt",
+   "text": "Does it have debt? Yes, about eighty billion dollars. That sounds terrible.",
+   "start": 1420.5256069364152,
+   "end": 1424.860867052022,
+   "f0": 42616,
+   "f1": 42746
+  },
+  {
+   "id": "h05",
+   "scene": "debt",
+   "text": "Now open the safe. In cash, and things it can turn into cash, one hundred and thirty-seven billion. It could pay off every loan it has, and still have more than fifty billion left.",
+   "start": 1425.320867052022,
+   "end": 1435.7254913294787,
+   "f0": 42760,
+   "f1": 43072
+  },
+  {
+   "id": "h06",
+   "scene": "test1",
+   "text": "So let's be cruel. From tomorrow, nobody buys anything. No phones, no apps, no songs. Zero sales. How long could Apple keep paying its own people and its own offices?",
+   "start": 1436.4854913294787,
+   "end": 1446.080867052022,
+   "f0": 43095,
+   "f1": 43382
+  },
+  {
+   "id": "h07",
+   "scene": "test1",
+   "text": "About twenty-two months. Almost two years, selling absolutely nothing.",
+   "start": 1446.615867052022,
+   "end": 1450.6621098265884,
+   "f0": 43398,
+   "f1": 43520
+  },
+  {
+   "id": "h08",
+   "scene": "test2",
+   "text": "Impressive. But be careful, because this is where most people stop. We forgot the promises.",
+   "start": 1451.4971098265885,
+   "end": 1456.7572254335248,
+   "f0": 43545,
+   "f1": 43703
+  },
+  {
+   "id": "h09",
+   "scene": "test2",
+   "text": "Remember the billions in parts it has already agreed to buy? Add those. Add the loans that come due. Run it again.",
+   "start": 1457.292225433525,
+   "end": 1463.8818208092475,
+   "f0": 43719,
+   "f1": 43916
+  },
+  {
+   "id": "h10",
+   "scene": "test2",
+   "text": "Now it lasts about nine months. It's our own rough estimate, and it assumes that Apple keeps every promise. But look at what it tells you.",
+   "start": 1464.4918208092474,
+   "end": 1472.4686994219642,
+   "f0": 43935,
+   "f1": 44174
+  },
+  {
+   "id": "h11",
+   "scene": "test2",
+   "text": "Even the richest company on Earth is less than a year away from trouble, if every customer leaves at once. What protects it isn't the safe. It's the line at the door, every single morning.",
+   "start": 1473.0036994219643,
+   "end": 1483.8707514450857,
+   "f0": 44190,
+   "f1": 44516
+  },
+  {
+   "id": "h23",
+   "scene": "run",
+   "text": "Does that sound impossible? Everybody leaving at once? It has a name. It's called a run.",
+   "start": 1484.7807514450856,
+   "end": 1489.8674566473976,
+   "f0": 44543,
+   "f1": 44696
+  },
+  {
+   "id": "h24",
+   "scene": "run",
+   "text": "In March of twenty twenty-three, customers of Silicon Valley Bank tried to pull out forty-two billion dollars. In one day. On their phones. By the next morning, the bank was gone.",
+   "start": 1490.3274566473976,
+   "end": 1500.6742774566462,
+   "f0": 44710,
+   "f1": 45020
+  },
+  {
+   "id": "h25",
+   "scene": "run",
+   "text": "And Lehman? On paper, it had six hundred and thirty-nine billion dollars of things, and it owed six hundred and nineteen. When people got scared, there was almost nothing underneath. Apple is the opposite. It owes less than it holds. That's why this story is so hard to make true.",
+   "start": 1501.2842774566461,
+   "end": 1517.469248554912,
+   "f0": 45039,
+   "f1": 45524
+  },
+  {
+   "id": "h12",
+   "scene": "past",
+   "text": "And there was a time when that line got very short.",
+   "start": 1518.304248554912,
+   "end": 1521.2522254335247,
+   "f0": 45549,
+   "f1": 45638
+  },
+  {
+   "id": "h13",
+   "scene": "past",
+   "text": "In nineteen ninety-six, Apple lost eight hundred and sixteen million dollars. The next year, it lost another billion. It had too many products, and nobody could tell them apart.",
+   "start": 1521.7122254335247,
+   "end": 1531.943439306357,
+   "f0": 45651,
+   "f1": 45958
+  },
+  {
+   "id": "h14",
+   "scene": "past",
+   "text": "Steve Jobs, who came back that year, later said the company had been ninety days from going broke.",
+   "start": 1532.4784393063571,
+   "end": 1538.1431791907503,
+   "f0": 45974,
+   "f1": 46144
+  },
+  {
+   "id": "h15",
+   "scene": "past",
+   "text": "Records from that summer show that it still had more than a billion in cash. So maybe ninety days was a storyteller's number. But the direction was clear. It was running out of people who believed.",
+   "start": 1538.60317919075,
+   "end": 1549.9904624277442,
+   "f0": 46158,
+   "f1": 46500
+  },
+  {
+   "id": "h16",
+   "scene": "rescue",
+   "text": "Then somebody threw it a rope. And you'd never guess who. Its oldest enemy.",
+   "start": 1550.7504624277444,
+   "end": 1555.0857225433513,
+   "f0": 46523,
+   "f1": 46653
+  },
+  {
+   "id": "h17",
+   "scene": "rescue",
+   "text": "In August, nineteen ninety-seven, Microsoft put one hundred and fifty million dollars into Apple, and promised to keep making Office for the Mac for five years. The crowd booed.",
+   "start": 1555.6207225433513,
+   "end": 1565.8519364161837,
+   "f0": 46669,
+   "f1": 46976
+  },
+  {
+   "id": "h18",
+   "scene": "rescue",
+   "text": "The money was nice. But the promise was worth more. It told every customer, and every developer, it's safe to stay.",
+   "start": 1566.3869364161837,
+   "end": 1573.0343352601144,
+   "f0": 46992,
+   "f1": 47191
+  },
+  {
+   "id": "h19",
+   "scene": "rescue",
+   "text": "Then Apple cut most of its products, and started again. Four years later came the iPod. Ten years later, the thing in your pocket.",
+   "start": 1573.6443352601143,
+   "end": 1581.1587861271664,
+   "f0": 47209,
+   "f1": 47435
+  },
+  {
+   "id": "h26",
+   "scene": "one",
+   "text": "There's one more thing in those numbers. Remember Cirrus Logic, and its ninety-one percent?",
+   "start": 1581.9937861271662,
+   "end": 1587.2539017341026,
+   "f0": 47460,
+   "f1": 47618
+  },
+  {
+   "id": "h27",
+   "scene": "one",
+   "text": "Apple has a little of that, too. More than half of all its sales, fifty-three cents of every dollar, come from one product. The iPhone.",
+   "start": 1587.7139017341026,
+   "end": 1595.517369942195,
+   "f0": 47631,
+   "f1": 47866
+  },
+  {
+   "id": "h28",
+   "scene": "one",
+   "text": "Watches, headphones, music, storage, most of it hangs from the same hook. As long as people love that one thing, the hook holds.",
+   "start": 1596.1273699421952,
+   "end": 1603.526213872831,
+   "f0": 47884,
+   "f1": 48106
+  },
+  {
+   "id": "h20",
+   "scene": "ways",
+   "text": "So what could really bring it down today? Not one bad phone. It would need something enormous.",
+   "start": 1604.286213872831,
+   "end": 1609.7197398843916,
+   "f0": 48129,
+   "f1": 48292
+  },
+  {
+   "id": "h21",
+   "scene": "ways",
+   "text": "A war that stops the chip factories. A hidden fraud, like the one that sank Enron. Governments breaking the business apart. Or the oldest killer of them all. Something new comes along, and people simply stop caring.",
+   "start": 1610.1797398843917,
+   "end": 1622.6074855491315,
+   "f0": 48305,
+   "f1": 48678
+  },
+  {
+   "id": "h22",
+   "scene": "ways",
+   "text": "The first three are loud. The last one's quiet. And history says, it's the quiet one you should worry about.",
+   "start": 1623.2174855491317,
+   "end": 1629.4602601156057,
+   "f0": 48697,
+   "f1": 48884
+  },
+  {
+   "id": "i01",
+   "scene": "small",
+   "text": "Say it happened anyway. How far would the cracks run?",
+   "start": 1632.2952601156057,
+   "end": 1635.3588439306347,
+   "f0": 48969,
+   "f1": 49061
+  },
+  {
+   "id": "i02",
+   "scene": "small",
+   "text": "There's a country that knows. Around the year two thousand, Nokia, one phone company, was close to three percent of everything Finland produced. By some counts, more.",
+   "start": 1635.8938439306346,
+   "end": 1645.489219653178,
+   "f0": 49077,
+   "f1": 49365
+  },
+  {
+   "id": "i03",
+   "scene": "small",
+   "text": "When it shrank, the whole country's growth shrank. In two thousand nine, it took a full percentage point away, all alone.",
+   "start": 1646.0242196531779,
+   "end": 1653.018439306357,
+   "f0": 49381,
+   "f1": 49591
+  },
+  {
+   "id": "i04",
+   "scene": "big",
+   "text": "America is much bigger than Finland. One company can't sink it. But a shock doesn't need to sink you, to change your mood.",
+   "start": 1653.703439306357,
+   "end": 1660.7554624277443,
+   "f0": 49611,
+   "f1": 49823
+  },
+  {
+   "id": "i05",
+   "scene": "big",
+   "text": "Think of it in rings. In the middle, Apple's own workers. Then the suppliers. Then the shops, the shippers, the diner. And the last ring is the widest, and it isn't made of money at all.",
+   "start": 1661.3654624277444,
+   "end": 1672.1169075144496,
+   "f0": 49841,
+   "f1": 50164
+  },
+  {
+   "id": "i06",
+   "scene": "big",
+   "text": "It's confidence. You read the news, and you don't lose your job. But you decide to keep the old car. So does your neighbor. So do ten million others. That's how a story about one company becomes a story about everyone.",
+   "start": 1672.6519075144497,
+   "end": 1685.2530635838139,
+   "f0": 50180,
+   "f1": 50558
+  },
+  {
+   "id": "i17",
+   "scene": "credit",
+   "text": "And there's a crack that nobody films. The price of borrowing.",
+   "start": 1686.088063583814,
+   "end": 1689.6718786127155,
+   "f0": 50583,
+   "f1": 50690
+  },
+  {
+   "id": "i18",
+   "scene": "credit",
+   "text": "If lenders just got burned by the safest name on the list, they look at everyone else again. The bakery that wants a new oven. The young couple who want a house. The answer isn't no. It's yes, but it'll cost you more.",
+   "start": 1690.1318786127156,
+   "end": 1702.6752312138717,
+   "f0": 50704,
+   "f1": 51080
+  },
+  {
+   "id": "i07",
+   "scene": "cashflow",
+   "text": "Then there's the money that just stops arriving. Last year, Apple sent more than a hundred billion dollars to its owners, by paying dividends, and buying back its own shares.",
+   "start": 1703.4352312138717,
+   "end": 1713.4930346820797,
+   "f0": 51103,
+   "f1": 51405
+  },
+  {
+   "id": "i08",
+   "scene": "cashflow",
+   "text": "Pension funds count on that. And it spent almost forty-six billion on research. That's next year's ideas, for a whole industry that copies Apple, fights Apple, and sells to Apple.",
+   "start": 1714.0280346820798,
+   "end": 1724.3748554913284,
+   "f0": 51421,
+   "f1": 51731
+  },
+  {
+   "id": "i15",
+   "scene": "ideas",
+   "text": "You wouldn't notice the ideas going missing. No one ever misses a thing that was never made.",
+   "start": 1725.1348554913284,
+   "end": 1730.452774566473,
+   "f0": 51754,
+   "f1": 51914
+  },
+  {
+   "id": "i16",
+   "scene": "ideas",
+   "text": "But think of what came after the first iPhone. Ride apps. Food apps. A camera in every pocket. Whole jobs that didn't have a name. When a company that size stops, we lose the phone we know, and also the next thing, that nobody can describe yet.",
+   "start": 1730.912774566473,
+   "end": 1745.0168208092475,
+   "f0": 51927,
+   "f1": 52351
+  },
+  {
+   "id": "i09",
+   "scene": "rescue2",
+   "text": "Would the government let it happen? In two thousand nine, it didn't let General Motors go. It put in about fifty billion dollars.",
+   "start": 1745.8518208092476,
+   "end": 1753.3084682080914,
+   "f0": 52376,
+   "f1": 52599
+  },
+  {
+   "id": "i10",
+   "scene": "rescue2",
+   "text": "GM went through bankruptcy in only forty days. The factories kept running. Even the car warranties were backed by the United States government.",
+   "start": 1753.8434682080915,
+   "end": 1762.1093641618488,
+   "f0": 52615,
+   "f1": 52863
+  },
+  {
+   "id": "i11",
+   "scene": "rescue2",
+   "text": "But look who paid. The people who owned the old GM shares got nothing. The company was saved. The owners weren't.",
+   "start": 1762.6443641618487,
+   "end": 1769.176156069363,
+   "f0": 52879,
+   "f1": 53075
+  },
+  {
+   "id": "i12",
+   "scene": "regrow",
+   "text": "And then, slowly, something odd. The world grows around the hole.",
+   "start": 1769.936156069363,
+   "end": 1773.693381502889,
+   "f0": 53098,
+   "f1": 53211
+  },
+  {
+   "id": "i13",
+   "scene": "regrow",
+   "text": "People still want phones. Somebody makes them. Somebody hires Omar. The songs move to another shelf. In ten years, a child asks what an iPhone was, and someone laughs, and tries to explain.",
+   "start": 1774.153381502889,
+   "end": 1785.0782369942185,
+   "f0": 53225,
+   "f1": 53552
+  },
+  {
+   "id": "i14",
+   "scene": "regrow",
+   "text": "Nortel's gone. The internet still works. That's the strange comfort in all of this. The company was never the thing we needed. But some things would be lost on the way. And one of them is sitting on Tess's phone.",
+   "start": 1785.6882369942184,
+   "end": 1797.942572254334,
+   "f0": 53571,
+   "f1": 53938
+  },
+  {
+   "id": "j01",
+   "scene": "verdict",
+   "text": "So here's the plain answer. Could Apple go bankrupt tomorrow? As close to no as real life ever gets.",
+   "start": 1800.852572254334,
+   "end": 1806.6329190751433,
+   "f0": 54026,
+   "f1": 54199
+  },
+  {
+   "id": "j02",
+   "scene": "verdict",
+   "text": "One of the big credit agencies, Moody's, gives it the very best grade there is. Companies like that don't die overnight.",
+   "start": 1807.1679190751433,
+   "end": 1814.1043352601143,
+   "f0": 54215,
+   "f1": 54423
+  },
+  {
+   "id": "j03",
+   "scene": "verdict",
+   "text": "And if it somehow did, you wouldn't wake up to a black screen. You'd wake up to a line. Who gets paid, who waits, and who buys what's left.",
+   "start": 1814.6393352601144,
+   "end": 1822.6740173410392,
+   "f0": 54439,
+   "f1": 54680
+  },
+  {
+   "id": "j04",
+   "scene": "never",
+   "text": "Could it ever happen? That's a different question, and the honest answer is, of course.",
+   "start": 1823.5090173410392,
+   "end": 1828.5379190751432,
+   "f0": 54705,
+   "f1": 54856
+  },
+  {
+   "id": "j05",
+   "scene": "never",
+   "text": "In the nineteen sixties, a company on the list of America's five hundred biggest could expect to stay for more than thirty years. Today, it's closer to fifteen.",
+   "start": 1828.9979190751433,
+   "end": 1838.246473988438,
+   "f0": 54870,
+   "f1": 55147
+  },
+  {
+   "id": "j06",
+   "scene": "never",
+   "text": "Kodak was a giant. Nokia was a giant. Nortel was a giant. On their best day, every one of them looked like the safest bet in the world.",
+   "start": 1838.7814739884382,
+   "end": 1846.5849421965306,
+   "f0": 55163,
+   "f1": 55398
+  },
+  {
+   "id": "j07",
+   "scene": "lessons",
+   "text": "So what's worth taking home? If you run a business, three things.",
+   "start": 1847.3449421965306,
+   "end": 1851.1021676300566,
+   "f0": 55420,
+   "f1": 55533
+  },
+  {
+   "id": "j08",
+   "scene": "lessons",
+   "text": "Cash isn't laziness. It's time. Then, count your customers, and if one of them is ninety-one percent, you don't have a customer. You have a boss.",
+   "start": 1851.4871676300565,
+   "end": 1859.86867052023,
+   "f0": 55545,
+   "f1": 55796
+  },
+  {
+   "id": "j09",
+   "scene": "lessons",
+   "text": "And trust is the first thing to build, because it's the last thing you can borrow.",
+   "start": 1860.40367052023,
+   "end": 1865.1435549132937,
+   "f0": 55812,
+   "f1": 55954
+  },
+  {
+   "id": "j10",
+   "scene": "yours",
+   "text": "If you don't run a business, there's one thing, and it takes an afternoon.",
+   "start": 1865.9035549132936,
+   "end": 1870.1810115606925,
+   "f0": 55977,
+   "f1": 56105
+  },
+  {
+   "id": "j11",
+   "scene": "yours",
+   "text": "Look at your phone. Ask, which of this is mine? The songs, probably rented. The apps, borrowed. The money's at the bank. But the pictures. Those are yours. Do you have them anywhere else?",
+   "start": 1870.6410115606925,
+   "end": 1881.4502601156057,
+   "f0": 56119,
+   "f1": 56444
+  },
+  {
+   "id": "j12",
+   "scene": "tessend",
+   "text": "In our story, Tess waits eleven months, and gets some of her money back. Her app opens again, in a different store. The plants survive.",
+   "start": 1882.2852601156058,
+   "end": 1890.0887283236982,
+   "f0": 56469,
+   "f1": 56703
+  },
+  {
+   "id": "j13",
+   "scene": "tessend",
+   "text": "But that's not what she did first. On that first morning, before the markets, before the lawyers, before the coffee, she plugged in an old hard drive.",
+   "start": 1890.6237283236983,
+   "end": 1899.2942485549122,
+   "f0": 56719,
+   "f1": 56979
+  },
+  {
+   "id": "j14",
+   "scene": "tessend",
+   "text": "Thirty-one thousand photos. It took until dark. And when it was done, she took eleven of them, and had them printed on paper.",
+   "start": 1899.829248554912,
+   "end": 1907.0546820809236,
+   "f0": 56995,
+   "f1": 57212
+  },
+  {
+   "id": "j15",
+   "scene": "last",
+   "text": "No password. No server. No company that has to stay alive.",
+   "start": 1907.9646820809237,
+   "end": 1911.317283236993,
+   "f0": 57239,
+   "f1": 57340
+  },
+  {
+   "id": "j16",
+   "scene": "last",
+   "text": "Tomorrow morning, you'll wake up, and your phone will turn on, and Apple will be fine. But if it all went quiet, what's the one thing on there you'd run to save?",
+   "start": 1912.077283236993,
+   "end": 1921.3836416184959,
+   "f0": 57362,
+   "f1": 57642
+  }
+ ]
+}

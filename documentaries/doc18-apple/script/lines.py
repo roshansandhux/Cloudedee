@@ -57,7 +57,7 @@ LINES = [
 ('b21','bonds',"And the people who lent Apple money? It has sold about seventy-nine billion dollars of I O Us, called bonds. Insurance companies love them, because they're supposed to be boring.",.5),
 ('b22','bonds',"Lenders stand ahead of owners in the line, so they'd probably get something. But when? In the Lehman case, more than a hundred and fifteen billion dollars was handed back to people. One part of it took fourteen years to close.",.6),
 ('b23','bonds',"Fourteen years. A child who was in kindergarten when it started, could drive a car by the end.",.9),
-('b18','spread',"By noon, the numbers are too big to feel. So Tess does what you'd do. She picks up her phone, to see if it still works.",.9),
+('b18','noon',"By noon, the numbers are too big to feel. So Tess does what you'd do. She picks up her phone, to see if it still works.",.9),
 
 # 3
 ('c01','works',"It works. Of course it works.",.4),
