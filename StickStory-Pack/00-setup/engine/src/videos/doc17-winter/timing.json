@@ -1,42 +1,42 @@
 {
- "total": 773.281,
- "frames": 23198,
+ "total": 746.464,
+ "frames": 22394,
  "chapters": [
   {
    "n": 1,
    "title": "The Wind",
-   "f0": 2122,
-   "f1": 2182
+   "f0": 2178,
+   "f1": 2238
   },
   {
    "n": 2,
    "title": "The Night",
-   "f0": 5378,
-   "f1": 5438
+   "f0": 5521,
+   "f1": 5581
   },
   {
    "n": 3,
    "title": "The Hunger",
-   "f0": 9665,
-   "f1": 9725
+   "f0": 9922,
+   "f1": 9982
   },
   {
    "n": 4,
    "title": "Bad Luck",
-   "f0": 13968,
-   "f1": 14028
+   "f0": 14241,
+   "f1": 14301
   },
   {
    "n": 5,
    "title": "The Shell",
-   "f0": 17339,
-   "f1": 17399
+   "f0": 17234,
+   "f1": 17294
   },
   {
    "n": 6,
    "title": "Line One Hundred and Fifty",
-   "f0": 20859,
-   "f1": 20919
+   "f0": 20377,
+   "f1": 20437
   }
  ],
  "lines": [
@@ -45,846 +45,846 @@
    "scene": "strip",
    "text": "Your body was built for a warm afternoon. With no clothes on, sitting still, you're only comfortable down to about twenty-eight degrees Celsius.",
    "start": 1.2,
-   "end": 8.965,
+   "end": 9.203,
    "f0": 36,
-   "f1": 269
+   "f1": 276
   },
   {
    "id": "k02",
    "scene": "strip",
    "text": "Below that, you're already paying to stay alive.",
-   "start": 9.5,
-   "end": 11.69,
-   "f0": 285,
-   "f1": 351
+   "start": 9.738,
+   "end": 12.01,
+   "f0": 292,
+   "f1": 360
   },
   {
    "id": "k03",
    "scene": "ice",
    "text": "Now go back thirty thousand years, to a river in what is now southern Russia. It's far below freezing. The wind doesn't stop. The sun is up for less than eight hours. And there are people living here. With children.",
-   "start": 12.3,
-   "end": 23.961,
-   "f0": 369,
-   "f1": 719
+   "start": 12.62,
+   "end": 24.623,
+   "f0": 379,
+   "f1": 739
   },
   {
    "id": "k04",
    "scene": "myth",
    "text": "You probably learned the answer in school. They had fire.",
-   "start": 24.571,
-   "end": 27.162,
-   "f0": 737,
-   "f1": 815
+   "start": 25.233,
+   "end": 27.912,
+   "f0": 757,
+   "f1": 837
   },
   {
    "id": "k05",
    "scene": "myth",
    "text": "Fire helped. But fire alone would have killed them, and we'll show you how. So would meat. So would a warm coat.",
-   "start": 27.697,
-   "end": 33.349,
-   "f0": 831,
-   "f1": 1000
+   "start": 28.447,
+   "end": 34.251,
+   "f0": 853,
+   "f1": 1028
   },
   {
    "id": "k06",
    "scene": "four",
    "text": "Because winter doesn't kill in one way. It has four killers. And each one runs on its own clock.",
-   "start": 33.959,
-   "end": 38.963,
-   "f0": 1019,
-   "f1": 1169
+   "start": 34.861,
+   "end": 40.003,
+   "f0": 1046,
+   "f1": 1200
   },
   {
    "id": "k07",
    "scene": "four",
    "text": "The wind needs minutes. The night needs hours. Hunger needs weeks. And the last one can take you on any day it likes.",
-   "start": 39.423,
-   "end": 45.797,
-   "f0": 1183,
-   "f1": 1374
+   "start": 40.463,
+   "end": 47.016,
+   "f0": 1214,
+   "f1": 1410
   },
   {
    "id": "k08",
    "scene": "meet",
    "text": "This is Runa. This is her son, Pell. He's six. We made them up. But the place they live is real, and so is everything they own.",
-   "start": 46.482,
-   "end": 53.49,
-   "f0": 1394,
-   "f1": 1605
+   "start": 47.701,
+   "end": 54.923,
+   "f0": 1431,
+   "f1": 1648
   },
   {
    "id": "k09",
    "scene": "meet",
    "text": "If Runa gets one thing wrong this winter, she won't be the one who dies first. He will.",
-   "start": 54.1,
-   "end": 58.546,
-   "f0": 1623,
-   "f1": 1756
+   "start": 55.533,
+   "end": 60.113,
+   "f0": 1666,
+   "f1": 1803
   },
   {
    "id": "k10",
    "scene": "shell",
    "text": "Around his neck, Pell wears a small shell. It comes from a sea he has never seen, hundreds of kilometers away. Remember it. Of everything in this camp, it may be the thing that saves his life.",
-   "start": 59.231,
-   "end": 69.815,
-   "f0": 1777,
-   "f1": 2094
+   "start": 60.798,
+   "end": 71.703,
+   "f0": 1824,
+   "f1": 2151
   },
   {
    "id": "a01",
    "scene": "stick",
    "text": "Runa has a stick. Every evening she cuts one line in it. When there are a hundred and fifty lines, the ice on the river should break.",
-   "start": 72.725,
-   "end": 79.716,
-   "f0": 2182,
-   "f1": 2391
+   "start": 74.613,
+   "end": 81.791,
+   "f0": 2238,
+   "f1": 2454
   },
   {
    "id": "a02",
    "scene": "stick",
    "text": "Tonight, she cuts the first one.",
-   "start": 80.251,
-   "end": 81.696,
-   "f0": 2408,
-   "f1": 2451
+   "start": 82.326,
+   "end": 83.811,
+   "f0": 2470,
+   "f1": 2514
   },
   {
    "id": "a03",
    "scene": "wind",
    "text": "The first killer is already outside. Still air is a good blanket. Your body warms a thin layer of it, and wears it like a shirt. Wind steals that shirt, again and again, as fast as you can make it.",
-   "start": 82.306,
-   "end": 93.545,
-   "f0": 2469,
-   "f1": 2806
+   "start": 84.421,
+   "end": 95.971,
+   "f0": 2533,
+   "f1": 2879
   },
   {
    "id": "a04",
    "scene": "wind",
    "text": "At minus twenty-eight with wind chill, bare skin can freeze in about thirty minutes. In stronger cold, in ten.",
-   "start": 94.08,
-   "end": 100.113,
-   "f0": 2822,
-   "f1": 3003
+   "start": 96.506,
+   "end": 102.723,
+   "f0": 2895,
+   "f1": 3082
   },
   {
    "id": "a05",
    "scene": "lice",
    "text": "So people made clothes. When? We know because of an insect that nobody likes.",
-   "start": 100.723,
-   "end": 105.059,
-   "f0": 3022,
-   "f1": 3152
+   "start": 103.333,
+   "end": 107.788,
+   "f0": 3100,
+   "f1": 3234
   },
   {
    "id": "a06",
    "scene": "lice",
    "text": "Clothing lice live only in clothes. They split off from head lice at least eighty-three thousand years ago, and perhaps a hundred and seventy thousand. No clothes, no clothing lice.",
-   "start": 105.519,
-   "end": 115.49,
-   "f0": 3166,
-   "f1": 3465
+   "start": 108.248,
+   "end": 118.515,
+   "f0": 3247,
+   "f1": 3555
   },
   {
    "id": "a07",
    "scene": "drape",
    "text": "But the first clothes were probably a hide, thrown over the shoulders like a cape. And a cape has a problem. The wind just walks in underneath.",
-   "start": 116.1,
-   "end": 123.798,
-   "f0": 3483,
-   "f1": 3714
+   "start": 119.125,
+   "end": 127.056,
+   "f0": 3574,
+   "f1": 3812
   },
   {
    "id": "a08",
    "scene": "needle",
    "text": "The answer weighs less than a paper clip. A sliver of bone, with a hole in one end. The oldest needles with an eye are about forty thousand years old, and they come from Siberia. Of course they do.",
-   "start": 124.408,
-   "end": 135.331,
-   "f0": 3732,
-   "f1": 4060
+   "start": 127.666,
+   "end": 138.906,
+   "f0": 3830,
+   "f1": 4167
   },
   {
    "id": "a09",
    "scene": "needle",
    "text": "A needle turns a cape into sleeves. And then into something even better. A second layer, underneath.",
-   "start": 135.866,
-   "end": 141.255,
-   "f0": 4076,
-   "f1": 4238
+   "start": 139.441,
+   "end": 145.0,
+   "f0": 4183,
+   "f1": 4350
   },
   {
    "id": "a10",
    "scene": "needle",
    "text": "One researcher put it in one sentence. It basically comes down to making underwear.",
-   "start": 141.79,
-   "end": 146.27,
-   "f0": 4254,
-   "f1": 4388
+   "start": 145.535,
+   "end": 150.152,
+   "f0": 4366,
+   "f1": 4505
   },
   {
    "id": "a11",
    "scene": "toes",
    "text": "And look at their feet. A person who died near Beijing, about forty thousand years ago, had strong legs, but thin little toe bones. The kind you grow when you've worn shoes all your life.",
-   "start": 147.03,
-   "end": 157.241,
-   "f0": 4411,
-   "f1": 4717
+   "start": 150.912,
+   "end": 161.427,
+   "f0": 4527,
+   "f1": 4843
   },
   {
    "id": "a12",
    "scene": "sweat",
    "text": "So Pell gets fur trousers, a hood, and boots. And here's how a warm coat can kill him. He runs. He plays. He sweats.",
-   "start": 157.851,
-   "end": 164.595,
-   "f0": 4736,
-   "f1": 4938
+   "start": 162.037,
+   "end": 168.973,
+   "f0": 4861,
+   "f1": 5069
   },
   {
    "id": "a13",
    "scene": "sweat",
    "text": "Wet fur doesn't hold air. When he stops running, his own sweat starts to freeze him. So the rule in cold places isn't, keep warm. It's, never get hot.",
-   "start": 165.13,
-   "end": 173.876,
-   "f0": 4954,
-   "f1": 5216
+   "start": 169.508,
+   "end": 178.512,
+   "f0": 5085,
+   "f1": 5355
   },
   {
    "id": "a14",
    "scene": "sun",
    "text": "The wind is beaten. It's three in the afternoon. And the sun is going down.",
-   "start": 174.561,
-   "end": 178.369,
-   "f0": 5237,
-   "f1": 5351
+   "start": 179.197,
+   "end": 183.115,
+   "f0": 5376,
+   "f1": 5493
   },
   {
    "id": "b01",
    "scene": "long",
    "text": "In the middle of winter, night here lasts sixteen hours.",
-   "start": 181.279,
-   "end": 183.833,
-   "f0": 5438,
-   "f1": 5515
+   "start": 186.025,
+   "end": 188.667,
+   "f0": 5581,
+   "f1": 5660
   },
   {
    "id": "b02",
    "scene": "long",
    "text": "The second killer isn't a storm. It's lying still. Asleep, your body turns its heating down. And the cold comes from the one side you forget about.",
-   "start": 184.368,
-   "end": 192.231,
-   "f0": 5531,
-   "f1": 5767
+   "start": 189.202,
+   "end": 197.287,
+   "f0": 5676,
+   "f1": 5919
   },
   {
    "id": "b03",
    "scene": "ground",
    "text": "The ground.",
-   "start": 192.766,
-   "end": 193.35,
-   "f0": 5783,
-   "f1": 5800
+   "start": 197.822,
+   "end": 198.432,
+   "f0": 5935,
+   "f1": 5953
   },
   {
    "id": "b04",
    "scene": "ground",
    "text": "Frozen earth pulls heat out of you far faster than air does. You can have the best fire in the world, and die with a warm face and a frozen back.",
-   "start": 193.96,
-   "end": 201.705,
-   "f0": 5819,
-   "f1": 6051
+   "start": 199.042,
+   "end": 206.994,
+   "f0": 5971,
+   "f1": 6210
   },
   {
    "id": "b05",
    "scene": "bed",
    "text": "The answer is older than you'd believe. In Border Cave, in South Africa, people slept on beds of cut grass, laid on top of soft ash. Two hundred thousand years ago.",
-   "start": 202.315,
-   "end": 211.977,
-   "f0": 6069,
-   "f1": 6359
+   "start": 207.604,
+   "end": 217.549,
+   "f0": 6228,
+   "f1": 6526
   },
   {
    "id": "b06",
    "scene": "bed",
    "text": "The ash kept them off the ground, and probably kept crawling insects out of the bed. They even burned old beds, and made new ones. Somebody, two hundred thousand years ago, was changing the sheets.",
-   "start": 212.512,
-   "end": 223.065,
-   "f0": 6375,
-   "f1": 6692
+   "start": 218.084,
+   "end": 228.931,
+   "f0": 6543,
+   "f1": 6868
   },
   {
    "id": "b07",
    "scene": "fire",
    "text": "Then there's the fire. And here's how a fire can kill you.",
-   "start": 223.825,
-   "end": 226.489,
-   "f0": 6715,
-   "f1": 6795
+   "start": 229.691,
+   "end": 232.439,
+   "f0": 6891,
+   "f1": 6973
   },
   {
    "id": "b08",
    "scene": "fire",
    "text": "One. It eats. All night, every night. On this open grassland, there are hardly any trees. Two. It smokes. In a closed tent, smoke can choke you. And three. Everyone falls asleep.",
-   "start": 226.949,
-   "end": 237.595,
-   "f0": 6808,
-   "f1": 7128
+   "start": 232.899,
+   "end": 243.84,
+   "f0": 6987,
+   "f1": 7315
   },
   {
    "id": "b09",
    "scene": "bone",
    "text": "They solved the first one in a way that sounds like a joke. They burned bones.",
-   "start": 238.205,
-   "end": 242.104,
-   "f0": 7146,
-   "f1": 7263
+   "start": 244.45,
+   "end": 248.475,
+   "f0": 7333,
+   "f1": 7454
   },
   {
    "id": "b10",
    "scene": "bone",
    "text": "The spongy parts are full of fat. You still need some wood to get it going. But then it burns with tall, bright flames. Archaeologists find the burnt bone and the charcoal lying together.",
-   "start": 242.639,
-   "end": 252.957,
-   "f0": 7279,
-   "f1": 7589
+   "start": 249.01,
+   "end": 259.633,
+   "f0": 7470,
+   "f1": 7789
   },
   {
    "id": "b11",
    "scene": "ring",
    "text": "And they had bones to spare. Near this river, about twenty-five thousand years ago, people built a ring, twelve meters wide, out of nearly three thousand mammoth bones. From at least sixty mammoths.",
-   "start": 253.567,
-   "end": 264.423,
-   "f0": 7607,
-   "f1": 7933
+   "start": 260.243,
+   "end": 271.421,
+   "f0": 7807,
+   "f1": 8143
   },
   {
    "id": "b12",
    "scene": "ring",
    "text": "You'd think it was a house. For a long time, everybody did. But the people who dug it up found surprisingly few signs of daily life. Perhaps it was a store for food. Perhaps a place that mattered in another way. Nobody knows.",
-   "start": 264.958,
-   "end": 277.56,
-   "f0": 7949,
-   "f1": 8327
+   "start": 271.956,
+   "end": 284.925,
+   "f0": 8159,
+   "f1": 8548
   },
   {
    "id": "b13",
    "scene": "pile",
    "text": "What we do know is what's in the middle of a cold night. Other people. Runa sleeps with Pell against her stomach, and his grandmother, Hesta, against his back.",
-   "start": 278.245,
-   "end": 286.461,
-   "f0": 8347,
-   "f1": 8594
+   "start": 285.61,
+   "end": 294.05,
+   "f0": 8568,
+   "f1": 8822
   },
   {
    "id": "b14",
    "scene": "pile",
    "text": "Three bodies, each giving off about as much heat as an old light bulb. Under one fur, that's a heater that never needs wood.",
-   "start": 286.996,
-   "end": 293.758,
-   "f0": 8610,
-   "f1": 8813
+   "start": 294.585,
+   "end": 301.555,
+   "f0": 8838,
+   "f1": 9047
   },
   {
    "id": "b15",
    "scene": "hib",
    "text": "There's one more idea about the long night, and it's a strange one. In twenty twenty, two scientists asked if some early humans in Spain slept through the winter. Like bears.",
-   "start": 294.443,
-   "end": 304.272,
-   "f0": 8833,
-   "f1": 9128
+   "start": 302.24,
+   "end": 312.362,
+   "f0": 9067,
+   "f1": 9371
   },
   {
    "id": "b16",
    "scene": "hib",
    "text": "The bones they studied, more than four hundred thousand years old, have damage a bit like the damage in animals that hibernate badly. Most experts aren't convinced. A human brain burns too much energy to switch off.",
-   "start": 304.807,
-   "end": 316.77,
-   "f0": 9144,
-   "f1": 9503
+   "start": 312.897,
+   "end": 325.216,
+   "f0": 9387,
+   "f1": 9756
   },
   {
    "id": "b17",
    "scene": "hib",
    "text": "Which is a pity. Because if you can't sleep through winter, you have to eat through it.",
-   "start": 317.38,
-   "end": 321.259,
-   "f0": 9521,
-   "f1": 9638
+   "start": 325.826,
+   "end": 329.824,
+   "f0": 9775,
+   "f1": 9895
   },
   {
    "id": "c01",
    "scene": "store",
    "text": "Line forty-one. The third killer is slow. For weeks, you don't even notice it.",
-   "start": 324.169,
-   "end": 328.277,
-   "f0": 9725,
-   "f1": 9848
+   "start": 332.734,
+   "end": 336.964,
+   "f0": 9982,
+   "f1": 10109
   },
   {
    "id": "c02",
    "scene": "store",
    "text": "Joren, Pell's father, has done well. There's meat. Lots of it, frozen in a pit. Winter is a killer, but it's also a free freezer.",
-   "start": 328.812,
-   "end": 335.975,
-   "f0": 9864,
-   "f1": 10079
+   "start": 337.499,
+   "end": 344.881,
+   "f0": 10125,
+   "f1": 10346
   },
   {
    "id": "c03",
    "scene": "store",
    "text": "So they're safe. Aren't they?",
-   "start": 336.51,
-   "end": 337.86,
-   "f0": 10095,
-   "f1": 10136
+   "start": 345.416,
+   "end": 346.808,
+   "f0": 10362,
+   "f1": 10404
   },
   {
    "id": "c04",
    "scene": "lean",
    "text": "By late winter, the reindeer are starving, too. Their fat is gone. Joren brings home a whole animal, and almost all of it is lean, red meat.",
-   "start": 338.62,
-   "end": 346.601,
-   "f0": 10159,
-   "f1": 10398
+   "start": 347.568,
+   "end": 355.764,
+   "f0": 10427,
+   "f1": 10673
   },
   {
    "id": "c05",
    "scene": "lean",
    "text": "And you can starve to death on that, with a full stomach.",
-   "start": 347.136,
-   "end": 349.547,
-   "f0": 10414,
-   "f1": 10486
+   "start": 356.299,
+   "end": 358.781,
+   "f0": 10689,
+   "f1": 10763
   },
   {
    "id": "c06",
    "scene": "limit",
    "text": "Your body can only handle about three hundred grams of protein in a day. That's roughly twelve hundred calories. Go past it, for long enough, and you get sick, and then weak, and then worse.",
-   "start": 350.232,
-   "end": 360.461,
-   "f0": 10507,
-   "f1": 10814
+   "start": 359.466,
+   "end": 370.001,
+   "f0": 10784,
+   "f1": 11100
   },
   {
    "id": "c07",
    "scene": "limit",
    "text": "Explorers had a name for it. Rabbit starvation. Because a rabbit has almost no fat. The more you eat, the hungrier you get.",
-   "start": 360.996,
-   "end": 368.107,
-   "f0": 10830,
-   "f1": 11043
+   "start": 370.536,
+   "end": 377.838,
+   "f0": 11116,
+   "f1": 11335
   },
   {
    "id": "c08",
    "scene": "test",
    "text": "In nineteen twenty-eight, an Arctic explorer let doctors in New York test it. He'd agreed to eat only meat, for a year. First, they gave him only the lean parts.",
-   "start": 368.717,
-   "end": 377.829,
-   "f0": 11062,
-   "f1": 11335
+   "start": 378.448,
+   "end": 387.819,
+   "f0": 11353,
+   "f1": 11635
   },
   {
    "id": "c09",
    "scene": "test",
    "text": "Within days, he was sick. Then they gave him the fat. And he got better. Quickly.",
-   "start": 378.364,
-   "end": 382.39,
-   "f0": 11351,
-   "f1": 11472
+   "start": 388.354,
+   "end": 392.501,
+   "f0": 11651,
+   "f1": 11775
   },
   {
    "id": "c10",
    "scene": "turn",
    "text": "So now look at Joren's reindeer again. The steak is not the prize. The steak is the wrapping.",
-   "start": 383.075,
-   "end": 387.942,
-   "f0": 11492,
-   "f1": 11638
+   "start": 393.186,
+   "end": 398.187,
+   "f0": 11796,
+   "f1": 11946
   },
   {
    "id": "c11",
    "scene": "marrow",
    "text": "The prize is inside the bones.",
-   "start": 388.477,
-   "end": 389.974,
-   "f0": 11654,
-   "f1": 11699
+   "start": 398.722,
+   "end": 400.265,
+   "f0": 11962,
+   "f1": 12008
   },
   {
    "id": "c12",
    "scene": "factory",
    "text": "And this knowledge isn't even ours. In Germany, at the edge of an old lake, Neanderthals smashed the bones of at least a hundred and seventy-two large animals into tens of thousands of pieces.",
-   "start": 390.584,
-   "end": 401.482,
-   "f0": 11718,
-   "f1": 12044
+   "start": 400.875,
+   "end": 412.096,
+   "f0": 12026,
+   "f1": 12363
   },
   {
    "id": "c13",
    "scene": "factory",
    "text": "Researchers call it a fat factory. It's a hundred and twenty-five thousand years old.",
-   "start": 401.942,
-   "end": 406.228,
-   "f0": 12058,
-   "f1": 12187
+   "start": 412.556,
+   "end": 416.966,
+   "f0": 12377,
+   "f1": 12509
   },
   {
    "id": "c14",
    "scene": "factory",
    "text": "Break the bones small. Heat them in water. The fat floats to the top. That's not a snack. It's the difference between February and April.",
-   "start": 406.838,
-   "end": 414.371,
-   "f0": 12205,
-   "f1": 12431
+   "start": 417.576,
+   "end": 425.32,
+   "f0": 12527,
+   "f1": 12760
   },
   {
    "id": "c15",
    "scene": "wolf",
    "text": "But then you have a new problem. A mountain of lean meat that your body can't use. And outside, in the dark, somebody who can.",
-   "start": 415.056,
-   "end": 421.666,
-   "f0": 12452,
-   "f1": 12650
+   "start": 426.005,
+   "end": 432.818,
+   "f0": 12780,
+   "f1": 12985
   },
   {
    "id": "c16",
    "scene": "wolf",
    "text": "Wolves can live on lean meat for months. In twenty twenty-one, a team did the sums, and suggested this. In the hardest winters, people had meat to spare. They gave it to wolves. And some of those wolves stayed.",
-   "start": 422.276,
-   "end": 433.876,
-   "f0": 12668,
-   "f1": 13016
+   "start": 433.428,
+   "end": 445.365,
+   "f0": 13003,
+   "f1": 13361
   },
   {
    "id": "c17",
    "scene": "wolf",
    "text": "It's only one theory of how we got dogs. But if it's right, your dog is a leftover from the Ice Age. Literally.",
-   "start": 434.486,
-   "end": 440.929,
-   "f0": 13035,
-   "f1": 13228
+   "start": 445.975,
+   "end": 452.602,
+   "f0": 13379,
+   "f1": 13578
   },
   {
    "id": "c18",
    "scene": "teeth",
    "text": "Did it always work? No. Teeth grow in thin layers, like a tree. In France, the teeth of two Neanderthal children still show their bad days. And many of them are in winter.",
-   "start": 441.689,
-   "end": 452.876,
-   "f0": 13251,
-   "f1": 13586
+   "start": 453.362,
+   "end": 463.538,
+   "f0": 13601,
+   "f1": 13906
   },
   {
    "id": "c19",
    "scene": "stick2",
    "text": "Line ninety-six. The pit is half empty. But the clothes are good, the bed is dry, and there's fat for the boy. Three killers down.",
-   "start": 453.486,
-   "end": 461.96,
-   "f0": 13605,
-   "f1": 13859
+   "start": 464.148,
+   "end": 471.572,
+   "f0": 13924,
+   "f1": 14147
   },
   {
    "id": "c20",
    "scene": "stick2",
    "text": "And then Joren doesn't come home.",
-   "start": 462.495,
-   "end": 464.529,
-   "f0": 13875,
-   "f1": 13936
+   "start": 472.107,
+   "end": 473.65,
+   "f0": 14163,
+   "f1": 14209
   },
   {
    "id": "d01",
    "scene": "ice2",
    "text": "The fourth killer has no season. It's bad luck.",
-   "start": 467.589,
-   "end": 470.64,
-   "f0": 14028,
-   "f1": 14119
+   "start": 476.71,
+   "end": 479.238,
+   "f0": 14301,
+   "f1": 14377
   },
   {
    "id": "d02",
    "scene": "ice2",
    "text": "A slip on the ice. A broken leg. In July, that's pain. In February, it's a death sentence. And not only for him. He's the one who fills the pit.",
-   "start": 471.25,
-   "end": 481.42,
-   "f0": 14138,
-   "f1": 14443
+   "start": 479.848,
+   "end": 488.447,
+   "f0": 14395,
+   "f1": 14653
   },
   {
    "id": "d03",
    "scene": "find",
    "text": "They find him before dark. He's alive. But he won't walk until spring.",
-   "start": 482.03,
-   "end": 486.436,
-   "f0": 14461,
-   "f1": 14593
+   "start": 489.057,
+   "end": 492.856,
+   "f0": 14672,
+   "f1": 14786
   },
   {
    "id": "d04",
    "scene": "math",
    "text": "So do the math, the way winter does. One hunter less. Two people who need care. Fifty-four lines to go.",
-   "start": 487.046,
-   "end": 493.826,
-   "f0": 14611,
-   "f1": 14815
+   "start": 493.466,
+   "end": 499.399,
+   "f0": 14804,
+   "f1": 14982
   },
   {
    "id": "d05",
    "scene": "math",
    "text": "No needle helps here. No fire. No fat factory. Everything we've shown you so far is a thing. And this killer doesn't care about things.",
-   "start": 494.361,
-   "end": 502.836,
-   "f0": 14831,
-   "f1": 15085
+   "start": 499.934,
+   "end": 507.756,
+   "f0": 14998,
+   "f1": 15233
   },
   {
    "id": "d06",
    "scene": "care",
    "text": "So what did people do with somebody who couldn't hunt? In a cave in southern Italy, there's an answer.",
-   "start": 503.596,
-   "end": 510.036,
-   "f0": 15108,
-   "f1": 15301
+   "start": 508.516,
+   "end": 513.589,
+   "f0": 15255,
+   "f1": 15408
   },
   {
    "id": "d07",
    "scene": "care",
    "text": "About twelve thousand years ago, a girl was buried here. She was about sixteen. And she was only a hundred and ten centimeters tall. She'd been born with a rare condition. Walking far, or hunting, would've been very hard.",
-   "start": 510.571,
-   "end": 523.792,
-   "f0": 15317,
-   "f1": 15714
+   "start": 514.124,
+   "end": 526.521,
+   "f0": 15424,
+   "f1": 15796
   },
   {
    "id": "d08",
    "scene": "care",
    "text": "Winter should have killed her when she was small. But her bones say she ate as well as everybody else. For sixteen years, somebody shared.",
-   "start": 524.402,
-   "end": 532.876,
-   "f0": 15732,
-   "f1": 15986
+   "start": 527.131,
+   "end": 534.354,
+   "f0": 15814,
+   "f1": 16031
   },
   {
    "id": "d09",
    "scene": "care",
    "text": "In twenty twenty-six, scientists read her DNA, and the DNA of the woman buried with her arms around her. They were close family. Probably mother and daughter.",
-   "start": 533.486,
-   "end": 542.639,
-   "f0": 16005,
-   "f1": 16279
+   "start": 534.964,
+   "end": 544.223,
+   "f0": 16049,
+   "f1": 16327
   },
   {
    "id": "d10",
    "scene": "gran",
    "text": "So nobody leaves Joren. Hesta, who can't hunt, keeps the fire. She can't walk far, but she remembers a winter like this one, forty years ago. She knows which bark you can eat, and what the ice sounds like before it breaks.",
-   "start": 543.549,
-   "end": 557.786,
-   "f0": 16306,
-   "f1": 16734
+   "start": 545.133,
+   "end": 557.655,
+   "f0": 16354,
+   "f1": 16730
   },
   {
    "id": "d11",
    "scene": "gran",
    "text": "That isn't in any bone or stone. It's the best tool in the camp, and it has gray hair.",
-   "start": 558.396,
-   "end": 564.837,
-   "f0": 16752,
-   "f1": 16945
+   "start": 558.265,
+   "end": 562.914,
+   "f0": 16748,
+   "f1": 16887
   },
   {
    "id": "d12",
    "scene": "empty",
    "text": "But memory doesn't fill a pit. Line one hundred and eighteen. The meat is gone. The next camp might have some. But why would strangers feed them?",
-   "start": 565.522,
-   "end": 574.674,
-   "f0": 16966,
-   "f1": 17240
+   "start": 563.599,
+   "end": 571.795,
+   "f0": 16908,
+   "f1": 17154
   },
   {
    "id": "d13",
    "scene": "empty",
    "text": "Pell is holding his shell.",
-   "start": 575.209,
-   "end": 576.904,
-   "f0": 17256,
-   "f1": 17307
+   "start": 572.33,
+   "end": 573.41,
+   "f0": 17170,
+   "f1": 17202
   },
   {
    "id": "e01",
    "scene": "sea",
    "text": "That shell is real. Near this same river, archaeologists found about fifty ornaments made of shell. They're more than forty-one thousand years old.",
-   "start": 579.964,
-   "end": 587.761,
-   "f0": 17399,
-   "f1": 17633
+   "start": 576.47,
+   "end": 584.815,
+   "f0": 17294,
+   "f1": 17544
   },
   {
    "id": "e02",
    "scene": "sea",
    "text": "Most came from the river. But two are sea snails, from the coast of the Black Sea. Hundreds of kilometers to the south.",
-   "start": 588.296,
-   "end": 596.092,
-   "f0": 17649,
-   "f1": 17883
+   "start": 585.35,
+   "end": 591.948,
+   "f0": 17561,
+   "f1": 17758
   },
   {
    "id": "e03",
    "scene": "hands",
    "text": "Nobody had to walk all that way. It could've gone from hand to hand. From friend, to friend, to friend. And a chain of hands is exactly what you need in a bad winter.",
-   "start": 596.702,
-   "end": 608.228,
-   "f0": 17901,
-   "f1": 18247
+   "start": 592.558,
+   "end": 602.257,
+   "f0": 17777,
+   "f1": 18068
   },
   {
    "id": "e04",
    "scene": "beads",
    "text": "We see the same thing in southern Africa. High in the mountains of Lesotho, there are beads made from ostrich egg. Ostriches don't live up there. Some of the beads came from more than three hundred kilometers away. Perhaps as far as a thousand.",
-   "start": 608.913,
-   "end": 623.828,
-   "f0": 18267,
-   "f1": 18715
+   "start": 602.942,
+   "end": 616.564,
+   "f0": 18088,
+   "f1": 18497
   },
   {
    "id": "e05",
    "scene": "beads",
    "text": "And people kept passing them on, for about thirty-three thousand years. Why would you carry an egg bead across half a country, when you could've carried food?",
-   "start": 624.363,
-   "end": 633.516,
-   "f0": 18731,
-   "f1": 19005
+   "start": 617.099,
+   "end": 625.084,
+   "f0": 18513,
+   "f1": 18753
   },
   {
    "id": "e06",
    "scene": "hxaro",
    "text": "In the Kalahari Desert, people could still tell us. The Ju hoansi had a custom of giving gifts to partners, far away. Beads, mostly. In nineteen seventy-four, two thirds of everything they owned had been a gift.",
-   "start": 634.201,
-   "end": 646.743,
-   "f0": 19026,
-   "f1": 19402
+   "start": 625.769,
+   "end": 638.027,
+   "f0": 18773,
+   "f1": 19141
   },
   {
    "id": "e07",
    "scene": "hxaro",
    "text": "The gift was never the point. The point was what it meant. If your land fails, come to mine.",
-   "start": 647.353,
-   "end": 653.794,
-   "f0": 19421,
-   "f1": 19614
+   "start": 638.637,
+   "end": 643.535,
+   "f0": 19159,
+   "f1": 19306
   },
   {
    "id": "e08",
    "scene": "hxaro",
    "text": "And they did. In bad years, families went and lived with their partners, sometimes for months, up to two hundred kilometers from home.",
-   "start": 654.404,
-   "end": 662.2,
-   "f0": 19632,
-   "f1": 19866
+   "start": 644.145,
+   "end": 651.783,
+   "f0": 19324,
+   "f1": 19553
   },
   {
    "id": "e09",
    "scene": "caveat",
    "text": "They're modern people, not Ice Age people. We can't be sure it worked the same way back then. But many researchers read the old beads like this. Not as jewelry. As insurance.",
-   "start": 662.81,
-   "end": 673.658,
-   "f0": 19884,
-   "f1": 20210
+   "start": 652.393,
+   "end": 662.474,
+   "f0": 19572,
+   "f1": 19874
   },
   {
    "id": "e10",
    "scene": "walk",
    "text": "So Runa ties up her hood. She takes Pell's shell, and she walks for two days, to a camp where she knows one name.",
-   "start": 674.493,
-   "end": 682.628,
-   "f0": 20235,
-   "f1": 20479
+   "start": 663.309,
+   "end": 669.111,
+   "f0": 19899,
+   "f1": 20073
   },
   {
    "id": "e11",
    "scene": "walk",
    "text": "She can't speak much of their language. She just holds out her hand.",
-   "start": 683.238,
-   "end": 687.645,
-   "f0": 20497,
-   "f1": 20629
+   "start": 669.721,
+   "end": 673.071,
+   "f0": 20092,
+   "f1": 20192
   },
   {
    "id": "e12",
    "scene": "walk",
    "text": "And an old woman reaches under her own furs, and takes out the same shell.",
-   "start": 688.855,
-   "end": 693.94,
-   "f0": 20666,
-   "f1": 20818
+   "start": 674.281,
+   "end": 677.865,
+   "f0": 20228,
+   "f1": 20336
   },
   {
    "id": "f01",
    "scene": "thaw",
    "text": "Line one hundred and fifty. A sound like thunder, from the river. The ice is moving.",
-   "start": 697.3,
-   "end": 702.723,
-   "f0": 20919,
-   "f1": 21082
+   "start": 681.225,
+   "end": 685.92,
+   "f0": 20437,
+   "f1": 20578
   },
   {
    "id": "f02",
    "scene": "thaw",
    "text": "Joren is on his feet. Badly. But on his feet. And Pell has grown out of his boots.",
-   "start": 703.408,
-   "end": 709.51,
-   "f0": 21102,
-   "f1": 21285
+   "start": 686.605,
+   "end": 691.326,
+   "f0": 20598,
+   "f1": 20740
   },
   {
    "id": "f03",
    "scene": "answer",
    "text": "So how did ancient humans survive winters that should've killed them? They beat the wind with a needle. The night, with grass, bones, and each other's backs. And hunger, with fat.",
-   "start": 710.27,
-   "end": 720.779,
-   "f0": 21308,
-   "f1": 21623
+   "start": 692.086,
+   "end": 701.851,
+   "f0": 20763,
+   "f1": 21056
   },
   {
    "id": "f04",
    "scene": "answer",
    "text": "And bad luck, the one that no tool can beat, they beat by making sure that nobody ever had only one fire to go to.",
-   "start": 721.314,
-   "end": 729.788,
-   "f0": 21639,
-   "f1": 21894
+   "start": 702.386,
+   "end": 708.909,
+   "f0": 21072,
+   "f1": 21267
   },
   {
    "id": "f05",
    "scene": "home",
    "text": "Tonight, you'll walk over to a small box on the wall, and turn it up by two degrees. It feels like you're doing it alone.",
-   "start": 730.548,
-   "end": 739.023,
-   "f0": 21916,
-   "f1": 22171
+   "start": 709.669,
+   "end": 715.87,
+   "f0": 21290,
+   "f1": 21476
   },
   {
    "id": "f06",
    "scene": "home",
    "text": "You're not. Somebody you've never met is keeping that power station running. Somebody drove a truck through the snow, so there's food in your kitchen. It's the same trick. We've just made the chain of hands so long, that we stopped seeing the hands.",
-   "start": 739.558,
-   "end": 754.473,
-   "f0": 22187,
-   "f1": 22634
+   "start": 716.405,
+   "end": 729.047,
+   "f0": 21492,
+   "f1": 21871
   },
   {
    "id": "f07",
    "scene": "last",
    "text": "Winter never stopped being dangerous. We just stopped facing it by ourselves.",
-   "start": 755.233,
-   "end": 759.301,
-   "f0": 22657,
-   "f1": 22779
+   "start": 729.807,
+   "end": 734.044,
+   "f0": 21894,
+   "f1": 22021
   },
   {
    "id": "f08",
    "scene": "last",
    "text": "If your power went out tonight, and stayed out, whose door would you knock on?",
-   "start": 760.286,
-   "end": 765.371,
-   "f0": 22809,
-   "f1": 22961
+   "start": 735.029,
+   "end": 738.554,
+   "f0": 22051,
+   "f1": 22157
   }
  ]
 }

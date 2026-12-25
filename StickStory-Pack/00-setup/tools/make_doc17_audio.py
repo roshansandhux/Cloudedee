@@ -431,11 +431,11 @@ def chain(a, gain=0.055, step=0.9, shift=0, hands=1, end=1e9, n=8):
         t = a + i * step; m = TUNE[i % 8] + shift
         if t > end: break
         w = 5 if hands >= 5 else i % hands
-        if w in (0, 5): piano(m + 12, t, gain, pan=-0.25, dec=3.2)
-        if w in (1, 5): pluck(m, t, gain * 0.9, 900, 0.45, pan=0.3)
-        if w in (2, 5): flute(m + 12, t, step * 0.8, gain * 0.55, pan=0.1)
+        if w in (0, 5): piano(m + (0 if w == 5 else 12), t, gain, pan=-0.25, dec=3.2)
+        if w in (1, 5): pluck(m, t, gain * 0.9, 380, 0.45, pan=0.3)
+        if w in (2, 5): flute(m, t, step * 0.8, gain * 0.7, pan=0.1)
         if w in (3, 5): bell(m + 12, t, gain * 0.7, pan=-0.05)
-        if hands >= 5 and i % 4 == 0: pad([m - 12, m - 5, m, m + 3 if i else m + 7], t, t + step * 4, 0.05, 700)
+        if hands >= 5 and i % 4 == 0: pad([m - 12, m - 5, m, m + 3 if i else m + 7], t, t + step * 4, 0.05, 420)
 def bedto(n, spec, end=None):
     q = [tuple(x.split(':')) for x in spec.split()]
     for k, (i0, bed) in enumerate(q):
@@ -461,7 +461,7 @@ bedto(3, 'c01:drum c02:ice c03:warm c04:tense c06:beat c08:lux c10:hush c11:drum
 bedto(4, 'd01:tense d03:beat d04:dark d06:lux d07:warm d09:hush d10:ice d12:tense d13:tune'); ends(5)
 bedto(5, 'e01:tune e03:pass e04:lux e05:hush e06:plk e07:warm e08:drum e09:luxC e10:wind e11:hush'); ends(6)
 bedto(6, 'f01:drum f02:warm f03:luxC f04:pass f05:lux f06:plk f07:hush', G('f08'))
-chain(pp('e12', 0.7), 0.075, 0.75, 0, 5, CH[6] - 0.8); chain(pp('f07', 0.45), 0.07, 0.8, 0, 5, G('f08')); warm(la('f08'), END - 1.0, 0.055); chain(la('f08') + 0.5, 0.05, 1.0, 0, 4); chain(pp('f08', 1.0) + 1.0, 0.075, 0.8, 0, 5, END - 1.8)
+chain(pp("e12", 0.7), 0.062, 0.75, 0, 5, CH[6] - 0.8); chain(pp('f07', 0.45), 0.07, 0.8, 0, 5, G('f08')); warm(la('f08'), END - 1.0, 0.055); chain(la('f08') + 0.5, 0.05, 1.0, 0, 4); chain(pp('f08', 1.0) + 1.0, 0.062, 0.8, 0, 5, END - 1.8)
 for l, p in (('k05', 0.5), ('k09', 0.9), ('a14', 0.8), ('b01', 0.4), ('d05', 0.4), ('d09', 0.9), ('d13', 0.9), ('e07', 0.5), ('e12', 1.4), ('f01', 0.4), ('f04', 0.6), ('f07', 0.8), ('f08', 0.9)): hole(la(l), p, 0.12, 1.0)
 # ===== sound design
 for l, q in (('k06', 0.05), ('a14', 0.05), ('d01', 0.4), ('d05', 0.62), ('d12', 0.44), ('f01', 0.36), ('b08', 0.0)): sub_boom(pp(l, q), 0.42, f0=42, dec=2.2, buf=sfx)

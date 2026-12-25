@@ -61,7 +61,7 @@ const Chrome: React.FC = () => {
   const w = [...WINS].reverse().find((x) => f >= x.s0);
   const c = w && w.chap > 0 ? TL.chapters.find((cc) => cc.n === w.chap) : undefined;
   const o = inCard ? 0 : 1; const n = dayAt(f);
-  return <><WordmarkFE o={o} />{c ? <ChapterChip n={c.n} title={c.title} o={o} /> : null}{n !== null && <WinHud n={n} beaten={BEAT.filter(([i]) => f >= at(i).f0 + 20).map(([, q]) => q)} o={o} />}</>;
+  return <><WordmarkFE o={o} />{c ? <ChapterChip n={c.n} title={c.title} o={o} /> : null}{n !== null && <WinHud n={n} beaten={BEAT.map(([i]) => ramp(f, at(i).f0 + 10, at(i).f0 + 22))} o={o} />}</>;
 };
 
 
