@@ -1,0 +1,1886 @@
+{
+ "total": 1830.993,
+ "frames": 54930,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Last Light",
+   "f0": 2221,
+   "f1": 2281
+  },
+  {
+   "n": 2,
+   "title": "Into the Twilight Zone",
+   "f0": 5400,
+   "f1": 5460
+  },
+  {
+   "n": 3,
+   "title": "The Midnight Zone",
+   "f0": 10804,
+   "f1": 10864
+  },
+  {
+   "n": 4,
+   "title": "Pressure Beyond Imagination",
+   "f0": 16716,
+   "f1": 16776
+  },
+  {
+   "n": 5,
+   "title": "The Abyss",
+   "f0": 20887,
+   "f1": 20947
+  },
+  {
+   "n": 6,
+   "title": "The Mariana Trench",
+   "f0": 27830,
+   "f1": 27890
+  },
+  {
+   "n": 7,
+   "title": "Why We Fear It",
+   "f0": 32689,
+   "f1": 32749
+  },
+  {
+   "n": 8,
+   "title": "The Explorers",
+   "f0": 37776,
+   "f1": 37836
+  },
+  {
+   "n": 9,
+   "title": "What We Still Don\u2019t Know",
+   "f0": 44432,
+   "f1": 44492
+  },
+  {
+   "n": 10,
+   "title": "The Future of the Deep",
+   "f0": 48803,
+   "f1": 48863
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "lift",
+   "text": "Imagine stepping into an elevator.",
+   "start": 1.2,
+   "end": 2.937,
+   "f0": 36,
+   "f1": 88
+  },
+  {
+   "id": "k02",
+   "scene": "lift",
+   "text": "Every minute, it takes you one kilometer deeper into the ocean.",
+   "start": 3.622,
+   "end": 6.717,
+   "f0": 109,
+   "f1": 202
+  },
+  {
+   "id": "k03",
+   "scene": "drop",
+   "text": "The sunlight disappears.",
+   "start": 7.327,
+   "end": 8.586,
+   "f0": 220,
+   "f1": 258
+  },
+  {
+   "id": "k04",
+   "scene": "drop",
+   "text": "The pressure keeps rising.",
+   "start": 9.196,
+   "end": 10.401,
+   "f0": 276,
+   "f1": 312
+  },
+  {
+   "id": "k05",
+   "scene": "drop",
+   "text": "Strange lights begin to appear in the darkness.",
+   "start": 11.011,
+   "end": 13.229,
+   "f0": 330,
+   "f1": 397
+  },
+  {
+   "id": "k06",
+   "scene": "below",
+   "text": "And below you lies a place so hostile that almost no human has ever seen it with their own eyes.",
+   "start": 13.914,
+   "end": 18.919,
+   "f0": 417,
+   "f1": 568
+  },
+  {
+   "id": "k07",
+   "scene": "below",
+   "text": "This is why the deep ocean is one of the most terrifying places on Earth.",
+   "start": 19.529,
+   "end": 23.469,
+   "f0": 586,
+   "f1": 704
+  },
+  {
+   "id": "k08",
+   "scene": "myth",
+   "text": "You probably think it's the monsters. The teeth. The giant shapes in the dark.",
+   "start": 24.304,
+   "end": 28.437,
+   "f0": 729,
+   "f1": 853
+  },
+  {
+   "id": "k09",
+   "scene": "myth",
+   "text": "But the animals with the scariest teeth are often smaller than your hand. What really frightens you down there is something else, and scientists have measured it, with snakes, rocks, and electric shocks.",
+   "start": 28.972,
+   "end": 39.632,
+   "f0": 869,
+   "f1": 1189
+  },
+  {
+   "id": "k10",
+   "scene": "panel",
+   "text": "So let's take the ride. Eleven floors. One kilometer each. All the way to the bottom.",
+   "start": 40.317,
+   "end": 45.354,
+   "f0": 1210,
+   "f1": 1361
+  },
+  {
+   "id": "k11",
+   "scene": "nell",
+   "text": "And you won't go alone. This is Nell. We made her up, but you may know the feeling. When she was twelve, she was swimming in a lake, and something touched her foot. She never found out what it was.",
+   "start": 45.964,
+   "end": 55.75,
+   "f0": 1379,
+   "f1": 1673
+  },
+  {
+   "id": "k12",
+   "scene": "nell",
+   "text": "She hasn't gone into deep water since. Today, she's going to press the lowest button there is.",
+   "start": 56.36,
+   "end": 61.169,
+   "f0": 1691,
+   "f1": 1835
+  },
+  {
+   "id": "k13",
+   "scene": "bang0",
+   "text": "One warning. In nineteen sixty, two men made this trip for real. Nine kilometers down, in the dark, they heard a bang, and their whole cabin shook. They didn't know what had broken. Remember that sound.",
+   "start": 61.779,
+   "end": 73.132,
+   "f0": 1853,
+   "f1": 2194
+  },
+  {
+   "id": "a01",
+   "scene": "surf",
+   "text": "The doors close, and at first it's beautiful. Warm water. Silver fish. Sunlight moving across the walls like a slow dance.",
+   "start": 76.042,
+   "end": 83.119,
+   "f0": 2281,
+   "f1": 2494
+  },
+  {
+   "id": "a02",
+   "scene": "surf",
+   "text": "This is the ocean you know from holidays. It's also the thinnest part of it. If the whole ocean were a book of one hundred pages, the sunny part would be about the first five.",
+   "start": 83.729,
+   "end": 93.239,
+   "f0": 2512,
+   "f1": 2797
+  },
+  {
+   "id": "a03",
+   "scene": "color",
+   "text": "The first thing the water steals is color. Red goes first. After only a few meters, a red swimsuit starts to look brown. Deeper down, it looks almost black.",
+   "start": 93.849,
+   "end": 103.212,
+   "f0": 2815,
+   "f1": 3096
+  },
+  {
+   "id": "a04",
+   "scene": "color",
+   "text": "If you cut your finger at twenty meters, your blood can look dark green. It's still red. There's just no red light left to show you.",
+   "start": 103.747,
+   "end": 110.717,
+   "f0": 3112,
+   "f1": 3322
+  },
+  {
+   "id": "a05",
+   "scene": "color",
+   "text": "Then orange goes. Then yellow. In the end, the whole world is one color. Blue.",
+   "start": 111.327,
+   "end": 115.813,
+   "f0": 3340,
+   "f1": 3474
+  },
+  {
+   "id": "a06",
+   "scene": "forty",
+   "text": "At forty meters, most holiday divers have to stop. That's the usual limit for recreational diving. In our elevator, we got here in less than three seconds.",
+   "start": 116.423,
+   "end": 125.508,
+   "f0": 3493,
+   "f1": 3765
+  },
+  {
+   "id": "a07",
+   "scene": "forty",
+   "text": "Past this point, the air in a normal diver's tank starts to work against them. The nitrogen can make you feel drunk. Divers have a nice name for it. The rapture of the deep.",
+   "start": 126.118,
+   "end": 135.708,
+   "f0": 3784,
+   "f1": 4071
+  },
+  {
+   "id": "a08",
+   "scene": "record",
+   "text": "The deepest scuba dive in the record books went to three hundred and thirty-two meters. Going down took about a quarter of an hour. Coming back up took more than thirteen.",
+   "start": 136.318,
+   "end": 145.465,
+   "f0": 4090,
+   "f1": 4364
+  },
+  {
+   "id": "a09",
+   "scene": "record",
+   "text": "Thirteen hours, hanging in the dark, because gas that has been pressed into your blood has to leave slowly. Come up too fast, and it bubbles, like a shaken bottle of soda.",
+   "start": 146.0,
+   "end": 155.406,
+   "f0": 4380,
+   "f1": 4662
+  },
+  {
+   "id": "a10",
+   "scene": "twoh",
+   "text": "Two hundred meters. Look up. The Sun is now a faint blue stain. Only about one percent of its light makes it this far.",
+   "start": 156.016,
+   "end": 163.033,
+   "f0": 4680,
+   "f1": 4891
+  },
+  {
+   "id": "a11",
+   "scene": "twoh",
+   "text": "No plant can live below here. There isn't enough light to grow. From now on, everything that's alive has to eat something that fell, or something that swims.",
+   "start": 163.643,
+   "end": 172.088,
+   "f0": 4909,
+   "f1": 5163
+  },
+  {
+   "id": "a12",
+   "scene": "twoh",
+   "text": "Nell looks at the panel. The elevator hasn't even reached the first floor. And the last light on Earth is already going out.",
+   "start": 172.698,
+   "end": 179.077,
+   "f0": 5181,
+   "f1": 5372
+  },
+  {
+   "id": "b01",
+   "scene": "false",
+   "text": "In the Second World War, sailors using sonar found something impossible. The bottom of the ocean was in the wrong place.",
+   "start": 181.987,
+   "end": 188.727,
+   "f0": 5460,
+   "f1": 5662
+  },
+  {
+   "id": "b02",
+   "scene": "false",
+   "text": "The charts said the water was thousands of meters deep. But the echo came back from only a few hundred. As if there were a second sea floor, hanging in the middle.",
+   "start": 189.337,
+   "end": 197.987,
+   "f0": 5680,
+   "f1": 5940
+  },
+  {
+   "id": "b03",
+   "scene": "false",
+   "text": "Stranger still, it moved. Every evening, this floor rose toward the surface. Every morning, it sank again.",
+   "start": 198.597,
+   "end": 204.981,
+   "f0": 5958,
+   "f1": 6149
+  },
+  {
+   "id": "b04",
+   "scene": "layer",
+   "text": "It wasn't rock. It was alive. So many small animals, packed so tightly together, that sound bounced off them like a wall.",
+   "start": 205.666,
+   "end": 212.564,
+   "f0": 6170,
+   "f1": 6377
+  },
+  {
+   "id": "b05",
+   "scene": "layer",
+   "text": "Lanternfish. Shrimp. Jellies. They hide in the dark all day, and when the Sun goes down, they swim up to eat. Scientists at Woods Hole call it the largest animal migration on Earth. And it happens every single day.",
+   "start": 213.174,
+   "end": 226.261,
+   "f0": 6395,
+   "f1": 6788
+  },
+  {
+   "id": "b06",
+   "scene": "layer",
+   "text": "So tonight, while you're asleep, an army of animals will rise out of the deep, and be gone again before you wake up.",
+   "start": 226.946,
+   "end": 233.046,
+   "f0": 6808,
+   "f1": 6991
+  },
+  {
+   "id": "b07",
+   "scene": "whyno",
+   "text": "This is the twilight zone. And from here on, your body doesn't work anymore.",
+   "start": 233.731,
+   "end": 237.649,
+   "f0": 7012,
+   "f1": 7129
+  },
+  {
+   "id": "b08",
+   "scene": "whyno",
+   "text": "Not because of one danger. Because of four, all at once. No air. No light. Water only a few degrees above freezing. And weight. Always more weight.",
+   "start": 238.184,
+   "end": 246.911,
+   "f0": 7146,
+   "f1": 7407
+  },
+  {
+   "id": "b09",
+   "scene": "beebe",
+   "text": "The first people to look out of a window down here did it in nineteen thirty-four. Off Bermuda, William Beebe and Otis Barton folded themselves into a hollow steel ball, less than one and a half meters wide.",
+   "start": 247.521,
+   "end": 258.819,
+   "f0": 7426,
+   "f1": 7765
+  },
+  {
+   "id": "b10",
+   "scene": "beebe",
+   "text": "No engine. No way to steer. They hung from a single cable, under a ship, nine hundred and twenty-three meters down. If the cable broke, nobody could come and get them.",
+   "start": 259.354,
+   "end": 268.959,
+   "f0": 7781,
+   "f1": 8069
+  },
+  {
+   "id": "b11",
+   "scene": "beebe",
+   "text": "Beebe described what he saw through a telephone. Sparks. Flashes. Fish with rows of lights along their sides, like tiny ships at night. Some people thought he was making it up.",
+   "start": 269.569,
+   "end": 279.769,
+   "f0": 8087,
+   "f1": 8393
+  },
+  {
+   "id": "b12",
+   "scene": "siph",
+   "text": "He wasn't. And some things here are stranger than anything he reported. In twenty twenty, a robot off the coast of Western Australia found a glowing white spiral, hanging in the water.",
+   "start": 280.379,
+   "end": 291.31,
+   "f0": 8411,
+   "f1": 8739
+  },
+  {
+   "id": "b13",
+   "scene": "siph",
+   "text": "It was one animal. A siphonophore. Thinner than a broom handle, and its outer ring alone was estimated at around forty-seven meters. Longer than any blue whale ever measured.",
+   "start": 291.845,
+   "end": 302.396,
+   "f0": 8755,
+   "f1": 9072
+  },
+  {
+   "id": "b14",
+   "scene": "siph",
+   "text": "It has no brain. No face. It simply hangs there like a curtain of poison, and waits for something to swim into it.",
+   "start": 303.006,
+   "end": 309.519,
+   "f0": 9090,
+   "f1": 9286
+  },
+  {
+   "id": "b14a",
+   "scene": "barrel",
+   "text": "Then there's the barreleye. Its head is see-through, like the windshield of a small plane. The two green domes inside it are its eyes. They can turn straight up, to watch for shadows passing overhead.",
+   "start": 310.129,
+   "end": 321.301,
+   "f0": 9304,
+   "f1": 9639
+  },
+  {
+   "id": "b14b",
+   "scene": "barrel",
+   "text": "For about fifty years, nobody understood how it worked, because the fish always reached the surface broken. In all that time, one team's robots have met a living one just eleven times.",
+   "start": 321.911,
+   "end": 332.647,
+   "f0": 9657,
+   "f1": 9979
+  },
+  {
+   "id": "b15",
+   "scene": "glow",
+   "text": "Look around, and you'll see why so many animals here carry lights on their bellies. From below, a dark body against the faint blue would be easy to spot. So they glow, just enough to erase their own shadow.",
+   "start": 333.332,
+   "end": 344.769,
+   "f0": 10000,
+   "f1": 10343
+  },
+  {
+   "id": "b16",
+   "scene": "floor1",
+   "text": "Ding. Floor one. One kilometer. The last blue is gone, even for the best eyes in the ocean.",
+   "start": 345.379,
+   "end": 350.837,
+   "f0": 10361,
+   "f1": 10525
+  },
+  {
+   "id": "b17",
+   "scene": "floor1",
+   "text": "Nell puts her hand on the glass. She can't see anything outside. But if everything out there is hiding from everything else, what are they hiding from?",
+   "start": 351.447,
+   "end": 359.226,
+   "f0": 10543,
+   "f1": 10777
+  },
+  {
+   "id": "c01",
+   "scene": "mid",
+   "text": "Welcome to the midnight zone. It has been night here for as long as there has been an ocean.",
+   "start": 362.136,
+   "end": 366.708,
+   "f0": 10864,
+   "f1": 11001
+  },
+  {
+   "id": "c02",
+   "scene": "mid",
+   "text": "No sunrise. No seasons. If you turned off the elevator lights, you could hold your hand in front of your face, and wait for your eyes to get used to it. They never would.",
+   "start": 367.318,
+   "end": 376.302,
+   "f0": 11020,
+   "f1": 11289
+  },
+  {
+   "id": "c03",
+   "scene": "lure",
+   "text": "And then you see a light. Small. Soft. Blue-green. It moves a little, as if it wants you to come closer.",
+   "start": 376.987,
+   "end": 382.815,
+   "f0": 11310,
+   "f1": 11484
+  },
+  {
+   "id": "c04",
+   "scene": "lure",
+   "text": "In a place this dark, a light is like a window with somebody at home. So small animals swim over to look.",
+   "start": 383.425,
+   "end": 389.401,
+   "f0": 11503,
+   "f1": 11682
+  },
+  {
+   "id": "c05",
+   "scene": "lure",
+   "text": "It's the last thing they ever do.",
+   "start": 389.936,
+   "end": 391.306,
+   "f0": 11698,
+   "f1": 11739
+  },
+  {
+   "id": "c06",
+   "scene": "angler",
+   "text": "The anglerfish carries its own fishing rod. The light at the tip is made by living bacteria. Behind it is a mouth so big, and a stomach so stretchy, that some can swallow animals about as large as themselves.",
+   "start": 391.991,
+   "end": 404.501,
+   "f0": 11760,
+   "f1": 12135
+  },
+  {
+   "id": "c07",
+   "scene": "angler",
+   "text": "Now the part that films usually leave out. Many of these monsters would fit in your hand. The deep sea doesn't have enough food to make a monster out of everybody.",
+   "start": 405.111,
+   "end": 413.899,
+   "f0": 12153,
+   "f1": 12417
+  },
+  {
+   "id": "c08",
+   "scene": "male",
+   "text": "In some kinds, the male is tiny. He has one job. Find a female, somewhere in the biggest, darkest room on the planet. When he does, he bites her, and he never lets go.",
+   "start": 414.509,
+   "end": 424.18,
+   "f0": 12435,
+   "f1": 12725
+  },
+  {
+   "id": "c09",
+   "scene": "male",
+   "text": "His skin grows into hers. Their blood flows together. He becomes a small, living part of her body. In a world where you may meet only once, that's one way to stay in touch.",
+   "start": 424.79,
+   "end": 434.629,
+   "f0": 12744,
+   "f1": 13039
+  },
+  {
+   "id": "c10",
+   "scene": "black",
+   "text": "Others hunt by disappearing. In twenty twenty, scientists described sixteen kinds of fish so black that their skin swallows more than ninety-nine and a half percent of the light that hits it.",
+   "start": 435.314,
+   "end": 446.203,
+   "f0": 13059,
+   "f1": 13386
+  },
+  {
+   "id": "c11",
+   "scene": "black",
+   "text": "Point a flashlight at one, and you don't see a black fish. You see a hole in the water, shaped like a fish.",
+   "start": 446.738,
+   "end": 451.975,
+   "f0": 13402,
+   "f1": 13559
+  },
+  {
+   "id": "c12",
+   "scene": "red",
+   "text": "And one hunter has an even better trick. The stoplight loosejaw has a red lamp under each eye. Almost nothing else down here can see red. So it can shine a searchlight straight in your face, and you'd never know.",
+   "start": 452.585,
+   "end": 464.155,
+   "f0": 13578,
+   "f1": 13925
+  },
+  {
+   "id": "c12a",
+   "scene": "squid",
+   "text": "One giant down here is real, though. The giant squid can be about as long as a bus. For centuries, people only knew it from dead ones. The first video of one alive, in its own deep water, was made in twenty twelve.",
+   "start": 464.84,
+   "end": 477.79,
+   "f0": 13945,
+   "f1": 14334
+  },
+  {
+   "id": "c12b",
+   "scene": "squid",
+   "text": "Its eyes are among the biggest on Earth. Wider than your head. Some scientists think they have one main job. To spot the faint glow of tiny creatures, stirred up by a sperm whale that's coming to eat it.",
+   "start": 478.4,
+   "end": 490.039,
+   "f0": 14352,
+   "f1": 14701
+  },
+  {
+   "id": "c12c",
+   "scene": "squid",
+   "text": "So even the monster is staring into the dark, and worrying about what might be in it.",
+   "start": 490.649,
+   "end": 494.811,
+   "f0": 14719,
+   "f1": 14844
+  },
+  {
+   "id": "c13",
+   "scene": "quiet",
+   "text": "People call this place silent. It isn't. In twenty fifteen, scientists lowered a microphone to the very bottom of the deepest trench on Earth, and left it there for more than three weeks.",
+   "start": 495.571,
+   "end": 506.015,
+   "f0": 14867,
+   "f1": 15180
+  },
+  {
+   "id": "c14",
+   "scene": "quiet",
+   "text": "They expected quiet. They heard earthquakes. They heard whales singing. They heard a typhoon, passing over the surface, almost eleven kilometers above. And they heard the propellers of our ships.",
+   "start": 506.55,
+   "end": 517.323,
+   "f0": 15196,
+   "f1": 15520
+  },
+  {
+   "id": "c15",
+   "scene": "whale",
+   "text": "Floor two passes. And just before floor three, something very large goes by the window. Not a monster. A visitor.",
+   "start": 518.008,
+   "end": 524.694,
+   "f0": 15540,
+   "f1": 15741
+  },
+  {
+   "id": "c16",
+   "scene": "whale",
+   "text": "Cuvier's beaked whale breathes air, exactly like you. One of them was tracked down to two thousand nine hundred and ninety-two meters. Another stayed under for three hours and forty-two minutes. On a single breath.",
+   "start": 525.229,
+   "end": 536.84,
+   "f0": 15757,
+   "f1": 16105
+  },
+  {
+   "id": "c17",
+   "scene": "whale",
+   "text": "Its lungs fold flat. Its blood and muscles store the oxygen. It comes down here to eat, and then it simply goes home. For the whale, this isn't a nightmare. It's a kitchen.",
+   "start": 537.45,
+   "end": 547.749,
+   "f0": 16123,
+   "f1": 16432
+  },
+  {
+   "id": "c18",
+   "scene": "creak",
+   "text": "So the darkness can be beaten. But now Nell hears a small sound from the walls. A creak. Because the darkness was never the thing that could kill her.",
+   "start": 548.359,
+   "end": 556.29,
+   "f0": 16451,
+   "f1": 16689
+  },
+  {
+   "id": "d00a",
+   "scene": "pool",
+   "text": "You already know this feeling. You dive to the bottom of a swimming pool, to pick something up. Three meters down, your ears begin to hurt.",
+   "start": 559.2,
+   "end": 566.535,
+   "f0": 16776,
+   "f1": 16996
+  },
+  {
+   "id": "d00b",
+   "scene": "pool",
+   "text": "That's three meters. We're at three thousand.",
+   "start": 567.145,
+   "end": 569.323,
+   "f0": 17014,
+   "f1": 17080
+  },
+  {
+   "id": "d01",
+   "scene": "press",
+   "text": "Put your thumb on the table. Now imagine a grown man, standing on your thumbnail. On one leg. That's the pressure on floor one.",
+   "start": 570.083,
+   "end": 576.908,
+   "f0": 17102,
+   "f1": 17307
+  },
+  {
+   "id": "d02",
+   "scene": "press",
+   "text": "On floor four, it's four men. On the same thumbnail. And on floor eleven, it's a car.",
+   "start": 577.518,
+   "end": 582.245,
+   "f0": 17326,
+   "f1": 17467
+  },
+  {
+   "id": "d03",
+   "scene": "press",
+   "text": "Every ten meters of water adds the weight of one more atmosphere. Not on your shoulders, like a backpack. On every side of you. At the same time. On every spot of skin.",
+   "start": 582.93,
+   "end": 592.38,
+   "f0": 17488,
+   "f1": 17771
+  },
+  {
+   "id": "d04",
+   "scene": "elephant",
+   "text": "If you prefer elephants, take one and stand it on a postage stamp. That's close to what the bottom of the ocean does, to every stamp-sized piece of anything we send there.",
+   "start": 592.99,
+   "end": 602.457,
+   "f0": 17790,
+   "f1": 18074
+  },
+  {
+   "id": "d05",
+   "scene": "cup",
+   "text": "Scientists have a souvenir that shows it. They tie a foam coffee cup to the outside of a submarine, and send it down.",
+   "start": 603.142,
+   "end": 609.643,
+   "f0": 18094,
+   "f1": 18289
+  },
+  {
+   "id": "d06",
+   "scene": "cup",
+   "text": "It comes back the size of a thimble. Same cup. Same shape. All the air has simply been squeezed out of it.",
+   "start": 610.178,
+   "end": 615.988,
+   "f0": 18305,
+   "f1": 18480
+  },
+  {
+   "id": "d07",
+   "scene": "air",
+   "text": "And that's the secret of the whole deep ocean. Water hardly squeezes at all. Air does.",
+   "start": 616.598,
+   "end": 621.312,
+   "f0": 18498,
+   "f1": 18639
+  },
+  {
+   "id": "d08",
+   "scene": "air",
+   "text": "You are mostly water. Your arms and legs would hardly notice. What the ocean wants is the air inside you. Your lungs. Your ears. The small spaces behind your face.",
+   "start": 621.922,
+   "end": 631.942,
+   "f0": 18658,
+   "f1": 18958
+  },
+  {
+   "id": "d09",
+   "scene": "jelly",
+   "text": "That's why a jellyfish, soft as pudding, can drift through a place that would crush a steel submarine. The jellyfish has no air inside. There's nothing to crush.",
+   "start": 632.552,
+   "end": 641.488,
+   "f0": 18977,
+   "f1": 19245
+  },
+  {
+   "id": "d10",
+   "scene": "titanic",
+   "text": "Floor four is coming up. Just above it, at about three thousand eight hundred meters, lies the Titanic.",
+   "start": 642.173,
+   "end": 647.865,
+   "f0": 19265,
+   "f1": 19436
+  },
+  {
+   "id": "d11",
+   "scene": "titan",
+   "text": "In June twenty twenty-three, a small submersible called Titan was on its way there, with five people on board. At around three thousand three hundred meters, contact was lost. The hull had failed. All five of them died.",
+   "start": 648.4,
+   "end": 661.324,
+   "f0": 19452,
+   "f1": 19840
+  },
+  {
+   "id": "d12",
+   "scene": "titan",
+   "text": "The Coast Guard's investigation came to a hard conclusion. It was preventable. There had been warnings, and safety rules that were not followed. The ocean didn't do anything unusual that day. It pressed, as it always does.",
+   "start": 662.084,
+   "end": 674.84,
+   "f0": 19863,
+   "f1": 20245
+  },
+  {
+   "id": "d13",
+   "scene": "margin",
+   "text": "This is what makes the deep different from almost every other danger. A mountain gives you a slope. A storm gives you clouds. Pressure gives you one weak spot, and a fraction of a second.",
+   "start": 675.6,
+   "end": 685.868,
+   "f0": 20268,
+   "f1": 20576
+  },
+  {
+   "id": "d14",
+   "scene": "margin",
+   "text": "So everything that goes further down has to be nearly perfect. Except for the things that already live there. And there are far more of them than anybody expected.",
+   "start": 686.478,
+   "end": 695.316,
+   "f0": 20594,
+   "f1": 20859
+  },
+  {
+   "id": "e01",
+   "scene": "plain",
+   "text": "Floor four. The doors stay shut, but the lights come on outside. And for the first time, Nell sees the ground.",
+   "start": 698.226,
+   "end": 704.203,
+   "f0": 20947,
+   "f1": 21126
+  },
+  {
+   "id": "e02",
+   "scene": "plain",
+   "text": "It's flat. Pale. Endless. This is the abyssal plain. It may be the largest landscape on the planet, and hardly anybody could name a single place on it.",
+   "start": 704.813,
+   "end": 713.879,
+   "f0": 21144,
+   "f1": 21416
+  },
+  {
+   "id": "e03",
+   "scene": "dust",
+   "text": "The ground is made of dust. Dead plankton. Fish scales. Ash from volcanoes. Even grains from space. In most places, it piles up by less than a millimeter in your whole lifetime.",
+   "start": 714.489,
+   "end": 725.768,
+   "f0": 21435,
+   "f1": 21773
+  },
+  {
+   "id": "e04",
+   "scene": "dust",
+   "text": "So a footprint here could outlive the person who made it by a very long time. Remember that. It matters at the end of the ride.",
+   "start": 726.378,
+   "end": 733.13,
+   "f0": 21791,
+   "f1": 21994
+  },
+  {
+   "id": "e05",
+   "scene": "whalefall",
+   "text": "There's almost nothing to eat. And then, once in a while, a miracle falls from above.",
+   "start": 733.815,
+   "end": 738.422,
+   "f0": 22014,
+   "f1": 22153
+  },
+  {
+   "id": "e06",
+   "scene": "whalefall",
+   "text": "A dead whale. Forty tons of food, landing in a desert. Sharks arrive first. Then crabs. Then worms that grow into the bones and eat them from the inside. One whale can feed a small town of animals for decades.",
+   "start": 738.957,
+   "end": 751.749,
+   "f0": 22169,
+   "f1": 22552
+  },
+  {
+   "id": "e06a",
+   "scene": "isopod",
+   "text": "Or you learn to wait. This is a giant isopod. Think of a woodlouse, as long as your forearm. One of them lived in an aquarium in Japan, and its keepers called it Number One.",
+   "start": 752.434,
+   "end": 762.517,
+   "f0": 22573,
+   "f1": 22876
+  },
+  {
+   "id": "e06b",
+   "scene": "isopod",
+   "text": "In January two thousand nine, Number One ate a fish. Then it stopped eating. For a year. For two. For five. Every day, the keepers offered food. Every day, it said no.",
+   "start": 763.052,
+   "end": 773.313,
+   "f0": 22892,
+   "f1": 23199
+  },
+  {
+   "id": "e06c",
+   "scene": "isopod",
+   "text": "It lived for more than five years after that last meal. That's how patient you have to be, to live on a floor where dinner may never come.",
+   "start": 773.998,
+   "end": 780.961,
+   "f0": 23220,
+   "f1": 23429
+  },
+  {
+   "id": "e06d",
+   "scene": "cable",
+   "text": "There is one thing of ours down here that you use every day. Lying on this mud are cables, about as thick as a garden hose. Around ninety-nine percent of the data that travels between continents goes through them.",
+   "start": 781.646,
+   "end": 793.32,
+   "f0": 23449,
+   "f1": 23800
+  },
+  {
+   "id": "e06e",
+   "scene": "cable",
+   "text": "So your messages cross the abyss, in the dark, past the isopods, in less than a tenth of a second. This video may have done it, too.",
+   "start": 793.93,
+   "end": 801.309,
+   "f0": 23818,
+   "f1": 24039
+  },
+  {
+   "id": "e07",
+   "scene": "vent0",
+   "text": "For a long time, that was the rule. All life down here lives on leftovers from the Sun. And then, in nineteen seventy-seven, three people in a little submarine broke the rule.",
+   "start": 801.994,
+   "end": 812.228,
+   "f0": 24060,
+   "f1": 24367
+  },
+  {
+   "id": "e08",
+   "scene": "vent1",
+   "text": "They were looking for hot water, near the Galapagos Islands, two and a half kilometers down. There were geologists on that trip, and chemists. No biologists. Why would you bring one? Nothing lived there.",
+   "start": 812.838,
+   "end": 824.257,
+   "f0": 24385,
+   "f1": 24728
+  },
+  {
+   "id": "e09",
+   "scene": "vent1",
+   "text": "The submarine came over a ridge of black rock. The thermometer jumped. And in the lights, there was a garden.",
+   "start": 824.867,
+   "end": 830.621,
+   "f0": 24746,
+   "f1": 24919
+  },
+  {
+   "id": "e10",
+   "scene": "vent2",
+   "text": "White clams as long as your foot. Crabs. And tall white tubes with bright red tips, later found to grow about as tall as a grown man.",
+   "start": 831.306,
+   "end": 839.191,
+   "f0": 24939,
+   "f1": 25176
+  },
+  {
+   "id": "e11",
+   "scene": "vent2",
+   "text": "These worms had no mouth. No stomach. No gut at all. So how does an animal eat, without a mouth?",
+   "start": 839.801,
+   "end": 845.213,
+   "f0": 25194,
+   "f1": 25356
+  },
+  {
+   "id": "e12",
+   "scene": "chem",
+   "text": "It keeps farmers inside its body. Billions of bacteria, that take poisonous gas from the hot water and turn it into food. No sunlight needed. At any step.",
+   "start": 845.898,
+   "end": 855.279,
+   "f0": 25377,
+   "f1": 25658
+  },
+  {
+   "id": "e13",
+   "scene": "smoker",
+   "text": "Two years later, they found the chimneys. Towers of rock, pouring out black water at around three hundred and fifty degrees Celsius. Hot enough to melt lead. And it doesn't even boil. The pressure won't let it.",
+   "start": 855.889,
+   "end": 867.144,
+   "f0": 25677,
+   "f1": 26014
+  },
+  {
+   "id": "e14",
+   "scene": "smoker",
+   "text": "A few steps away, the water is close to freezing. Between burning and freezing, there's a strip about as wide as your kitchen. And it's crowded.",
+   "start": 867.829,
+   "end": 875.644,
+   "f0": 26035,
+   "f1": 26269
+  },
+  {
+   "id": "e14a",
+   "scene": "brine",
+   "text": "And there are places here that make no sense at all. A lake, for example. A lake, at the bottom of the sea. It has a shore. It even has small waves.",
+   "start": 876.254,
+   "end": 884.611,
+   "f0": 26288,
+   "f1": 26538
+  },
+  {
+   "id": "e14b",
+   "scene": "brine",
+   "text": "It's water so salty, and so heavy, that it doesn't mix with the ocean above it. Around the edge, thousands of mussels are thriving. But inside, there's no oxygen. Explorers who found one in the Gulf of Mexico saw crabs that had crawled in. They were still lying there, pickled.",
+   "start": 885.221,
+   "end": 901.184,
+   "f0": 26557,
+   "f1": 27036
+  },
+  {
+   "id": "e14c",
+   "scene": "brine",
+   "text": "They called it the hot tub of despair.",
+   "start": 901.869,
+   "end": 903.596,
+   "f0": 27056,
+   "f1": 27108
+  },
+  {
+   "id": "e15",
+   "scene": "europa",
+   "text": "It changed the way we look for life everywhere. There are moons, around Jupiter and Saturn, with oceans under their ice. They have never seen sunlight either. Since nineteen seventy-seven, that's no longer a reason to say no.",
+   "start": 904.281,
+   "end": 917.12,
+   "f0": 27128,
+   "f1": 27514
+  },
+  {
+   "id": "e16",
+   "scene": "six",
+   "text": "So the deep isn't dead. It isn't even poor everywhere. Floor five. Floor six. The plain goes on and on. And then, in the lights, the ground simply stops.",
+   "start": 917.805,
+   "end": 926.771,
+   "f0": 27534,
+   "f1": 27803
+  },
+  {
+   "id": "f01",
+   "scene": "edge",
+   "text": "Everything until now was the floor of the ocean. This is a crack in the floor.",
+   "start": 929.681,
+   "end": 933.8,
+   "f0": 27890,
+   "f1": 28014
+  },
+  {
+   "id": "f02",
+   "scene": "edge",
+   "text": "The Mariana Trench is more than two thousand five hundred kilometers long, and shaped like a thin moon. Here, one piece of the Earth's crust is sliding down underneath another one. The sea floor is being swallowed.",
+   "start": 934.41,
+   "end": 946.364,
+   "f0": 28032,
+   "f1": 28391
+  },
+  {
+   "id": "f03",
+   "scene": "everest",
+   "text": "How deep is it? Take Mount Everest. The whole mountain. Put it in the deepest part.",
+   "start": 946.974,
+   "end": 951.303,
+   "f0": 28409,
+   "f1": 28539
+  },
+  {
+   "id": "f04",
+   "scene": "everest",
+   "text": "The climbers on the top would still be under more than two kilometers of water.",
+   "start": 951.838,
+   "end": 955.54,
+   "f0": 28555,
+   "f1": 28666
+  },
+  {
+   "id": "f04a",
+   "scene": "hades",
+   "text": "Scientists needed a name for everything deeper than six thousand meters. They called it the hadal zone. After Hades, the ancient Greek land of the dead.",
+   "start": 956.225,
+   "end": 964.924,
+   "f0": 28687,
+   "f1": 28948
+  },
+  {
+   "id": "f05",
+   "scene": "seven",
+   "text": "Floor seven. Floor eight. You'd expect everything to be dead by now. And there, in the lights, is a fish.",
+   "start": 965.609,
+   "end": 971.532,
+   "f0": 28968,
+   "f1": 29146
+  },
+  {
+   "id": "f06",
+   "scene": "snail",
+   "text": "It's pink. It's soft. You can almost see through it. It has a face like a sleepy puppy. This is the snailfish, and it holds the record. In twenty twenty-two, one was filmed at eight thousand three hundred and thirty-six meters.",
+   "start": 972.142,
+   "end": 984.913,
+   "f0": 29164,
+   "f1": 29547
+  },
+  {
+   "id": "f07",
+   "scene": "snail",
+   "text": "No armor. No fangs. We came looking for a monster, and the deepest fish in the world looks like something you'd want to wrap in a blanket.",
+   "start": 985.523,
+   "end": 992.696,
+   "f0": 29566,
+   "f1": 29781
+  },
+  {
+   "id": "f08",
+   "scene": "tmao",
+   "text": "Its secret is a chemical inside its cells, that keeps its proteins from being bent out of shape. The same chemical that gives old fish its smell. The deeper a fish lives, the more it carries.",
+   "start": 993.381,
+   "end": 1003.994,
+   "f0": 29801,
+   "f1": 30120
+  },
+  {
+   "id": "f09",
+   "scene": "tmao",
+   "text": "But there's a limit. At around eight thousand four hundred meters, a fish would need so much of it that its body would stop working. Below that line, scientists don't expect to find any fish at all.",
+   "start": 1004.529,
+   "end": 1015.456,
+   "f0": 30136,
+   "f1": 30464
+  },
+  {
+   "id": "f10",
+   "scene": "line84",
+   "text": "So here is the border. Eight point four kilometers. Behind you, every fish in the sea. Ahead of you, two and a half kilometers more.",
+   "start": 1016.141,
+   "end": 1023.594,
+   "f0": 30484,
+   "f1": 30708
+  },
+  {
+   "id": "f11",
+   "scene": "nine",
+   "text": "Floor nine. This is where the two men heard the bang.",
+   "start": 1024.279,
+   "end": 1026.792,
+   "f0": 30728,
+   "f1": 30804
+  },
+  {
+   "id": "f12",
+   "scene": "radio",
+   "text": "And here's a problem they had. Down here, nobody can help you, and nobody can even talk to you properly. Radio doesn't travel through seawater. Only sound does.",
+   "start": 1027.627,
+   "end": 1037.056,
+   "f0": 30829,
+   "f1": 31112
+  },
+  {
+   "id": "f13",
+   "scene": "radio",
+   "text": "From the bottom, a word needs about seven seconds to reach the ship. The answer needs seven more. Say, are you there? Then count to fourteen.",
+   "start": 1037.666,
+   "end": 1045.692,
+   "f0": 31130,
+   "f1": 31371
+  },
+  {
+   "id": "f14",
+   "scene": "ten",
+   "text": "Floor ten. Even now, the ground isn't empty. In twenty twenty-five, scientists reported whole fields of tube worms and clams at more than nine and a half kilometers, living on gas that seeps out of the mud.",
+   "start": 1046.452,
+   "end": 1059.0,
+   "f0": 31394,
+   "f1": 31770
+  },
+  {
+   "id": "f14a",
+   "scene": "xeno",
+   "text": "There are creatures as wide as your palm, sitting on the mud like crumpled sponges. Each one is a single cell. One cell, that you could hold in your hand.",
+   "start": 1059.685,
+   "end": 1067.888,
+   "f0": 31791,
+   "f1": 32037
+  },
+  {
+   "id": "f15",
+   "scene": "eleven",
+   "text": "Floor eleven. Ten thousand, nine hundred and thirty-five meters. The Challenger Deep. The lowest place we know of on this planet.",
+   "start": 1068.498,
+   "end": 1075.983,
+   "f0": 32055,
+   "f1": 32279
+  },
+  {
+   "id": "f16",
+   "scene": "eleven",
+   "text": "The elevator stops. Outside is a flat, pale desert, with a few small white shrimps, turning in the light as if we were the strange ones.",
+   "start": 1076.668,
+   "end": 1084.193,
+   "f0": 32300,
+   "f1": 32526
+  },
+  {
+   "id": "f17",
+   "scene": "eleven",
+   "text": "No monster. No giant eye. And still, Nell's heart is racing. Why?",
+   "start": 1084.803,
+   "end": 1088.73,
+   "f0": 32544,
+   "f1": 32662
+  },
+  {
+   "id": "g01",
+   "scene": "snakes",
+   "text": "In twenty sixteen, scientists in London asked forty-five people to play a very unpleasant computer game. You see a rock. You guess if there's a snake under it. If there is, you get a painful electric shock on the hand.",
+   "start": 1091.64,
+   "end": 1104.022,
+   "f0": 32749,
+   "f1": 33121
+  },
+  {
+   "id": "g02",
+   "scene": "snakes",
+   "text": "Sometimes, people knew for sure the shock was coming. Sometimes, they knew it wasn't. And sometimes, it was fifty-fifty. Now guess. When were they the most stressed?",
+   "start": 1104.632,
+   "end": 1113.881,
+   "f0": 33139,
+   "f1": 33416
+  },
+  {
+   "id": "g03",
+   "scene": "fifty",
+   "text": "Not when they knew it would hurt. When they didn't know.",
+   "start": 1114.641,
+   "end": 1116.754,
+   "f0": 33439,
+   "f1": 33503
+  },
+  {
+   "id": "g04",
+   "scene": "fifty",
+   "text": "They sweated more. Their pupils opened wider. A certain shock was easier to bear than a maybe.",
+   "start": 1117.364,
+   "end": 1122.684,
+   "f0": 33521,
+   "f1": 33681
+  },
+  {
+   "id": "g05",
+   "scene": "maybe",
+   "text": "And that's what the deep ocean is. Eleven kilometers of maybe.",
+   "start": 1123.369,
+   "end": 1126.79,
+   "f0": 33701,
+   "f1": 33804
+  },
+  {
+   "id": "g06",
+   "scene": "name",
+   "text": "Some people feel it so strongly that it has a name. Thalassophobia. The fear of deep, open water. Doctors don't list it as an illness of its own. They would call it a specific phobia, in the same family as the fear of heights and storms.",
+   "start": 1127.55,
+   "end": 1141.406,
+   "f0": 33827,
+   "f1": 34242
+  },
+  {
+   "id": "g07",
+   "scene": "name",
+   "text": "You don't need a phobia to feel a little of it. You only need a picture of a tiny swimmer, with too much dark blue underneath.",
+   "start": 1142.016,
+   "end": 1148.302,
+   "f0": 34260,
+   "f1": 34449
+  },
+  {
+   "id": "g08",
+   "scene": "brain1",
+   "text": "Because your brain has a job. It has to guess what's there, before you can see it. In a dark room, it uses walls, corners, sounds. In deep water, there's nothing to hold on to. No floor. No edge. No size.",
+   "start": 1148.912,
+   "end": 1161.196,
+   "f0": 34467,
+   "f1": 34836
+  },
+  {
+   "id": "g09",
+   "scene": "brain2",
+   "text": "And when the brain gets nothing, it doesn't show you nothing. It starts to draw.",
+   "start": 1161.806,
+   "end": 1165.641,
+   "f0": 34854,
+   "f1": 34969
+  },
+  {
+   "id": "g10",
+   "scene": "brain2",
+   "text": "In one small study, people sat in a room that was completely dark and silent. It took only fifteen minutes. Several of them saw things that weren't there. Shapes. Faces. Somebody in the room.",
+   "start": 1166.251,
+   "end": 1177.201,
+   "f0": 34988,
+   "f1": 35316
+  },
+  {
+   "id": "g10a",
+   "scene": "dragon",
+   "text": "We've always done this. On a copper globe from around fifteen ten, near the edge of the known world, somebody engraved three words in Latin. Here are dragons.",
+   "start": 1177.886,
+   "end": 1186.466,
+   "f0": 35337,
+   "f1": 35594
+  },
+  {
+   "id": "g10b",
+   "scene": "dragon",
+   "text": "Nobody had seen a dragon there. Nobody had seen anything there. That was the point. An empty space on a map is hard to leave empty.",
+   "start": 1187.076,
+   "end": 1194.564,
+   "f0": 35612,
+   "f1": 35837
+  },
+  {
+   "id": "g11",
+   "scene": "sense",
+   "text": "Now, this fear isn't stupid. Water really does kill. Around three hundred thousand people drown every year, and almost all of them near the surface. Close to land. On an ordinary day.",
+   "start": 1195.249,
+   "end": 1206.09,
+   "f0": 35857,
+   "f1": 36183
+  },
+  {
+   "id": "g12",
+   "scene": "sense",
+   "text": "Sharks kill about six people a year in the entire world. And the creatures on floors two to eleven? They've never even heard of us. If you met one, it would be the one in trouble.",
+   "start": 1206.7,
+   "end": 1216.545,
+   "f0": 36201,
+   "f1": 36496
+  },
+  {
+   "id": "g13",
+   "scene": "swap",
+   "text": "So your fear is aimed at the wrong thing. You're afraid of the monster at the bottom. But the danger is the water at the top. And the monster is a drawing. You made it yourself.",
+   "start": 1217.23,
+   "end": 1226.709,
+   "f0": 36517,
+   "f1": 36801
+  },
+  {
+   "id": "g14",
+   "scene": "swap",
+   "text": "Nell thinks about the lake. All these years, she's been afraid of something that touched her foot. No. She's been afraid of not knowing what it was.",
+   "start": 1227.394,
+   "end": 1234.949,
+   "f0": 36822,
+   "f1": 37048
+  },
+  {
+   "id": "g14a",
+   "scene": "cure",
+   "text": "And there's good news in that. The best-tested treatment for a phobia isn't being told that everything is fine. It's getting closer. Slowly. One floor at a time. Looking, until your brain has something real to put in the empty space.",
+   "start": 1235.634,
+   "end": 1249.003,
+   "f0": 37069,
+   "f1": 37470
+  },
+  {
+   "id": "g15",
+   "scene": "brave",
+   "text": "That sounds simple in a warm room. It's harder when the cabin shakes, and you're nine kilometers down. So let's go back to that bang. But first, to a rope.",
+   "start": 1249.688,
+   "end": 1258.274,
+   "f0": 37491,
+   "f1": 37748
+  },
+  {
+   "id": "h00a",
+   "scene": "rope",
+   "text": "The first people to find this trench never saw it. In eighteen seventy-five, the British ship Challenger stopped in the Pacific to measure the depth. The way everyone did it then. With a weight, on a very long line.",
+   "start": 1261.184,
+   "end": 1273.086,
+   "f0": 37836,
+   "f1": 38193
+  },
+  {
+   "id": "h00b",
+   "scene": "rope",
+   "text": "The line went down. And down. And down. More than eight kilometers of it. They thought it had to be a mistake, so they did it again. Same answer.",
+   "start": 1273.621,
+   "end": 1281.679,
+   "f0": 38209,
+   "f1": 38450
+  },
+  {
+   "id": "h00c",
+   "scene": "rope",
+   "text": "For the next eighty-five years, that was all we had. A number, and a name. Then somebody decided to go and look.",
+   "start": 1282.289,
+   "end": 1288.403,
+   "f0": 38469,
+   "f1": 38652
+  },
+  {
+   "id": "h01",
+   "scene": "trieste",
+   "text": "The twenty-third of January, nineteen sixty. Two men sit inside a steel ball, under a giant tank full of gasoline. Gasoline is lighter than water. It's the only thing that can bring them home.",
+   "start": 1289.163,
+   "end": 1300.386,
+   "f0": 38675,
+   "f1": 39012
+  },
+  {
+   "id": "h02",
+   "scene": "trieste",
+   "text": "Jacques Piccard is an engineer from Switzerland. Don Walsh is a lieutenant in the US Navy. He's twenty-eight years old. Their machine is called Trieste.",
+   "start": 1300.996,
+   "end": 1309.529,
+   "f0": 39030,
+   "f1": 39286
+  },
+  {
+   "id": "h03",
+   "scene": "trieste2",
+   "text": "Nobody has ever gone this deep. There's no rescue plan. There is nothing on Earth that could come down and get them.",
+   "start": 1310.139,
+   "end": 1316.12,
+   "f0": 39304,
+   "f1": 39484
+  },
+  {
+   "id": "h04",
+   "scene": "bang",
+   "text": "They've been sinking for more than four hours. They pass nine thousand meters. And then, bang.",
+   "start": 1316.73,
+   "end": 1321.63,
+   "f0": 39502,
+   "f1": 39649
+  },
+  {
+   "id": "h05",
+   "scene": "bang",
+   "text": "The ball shakes. They look at each other. They check the instruments. Everything seems normal. Nothing is leaking. But something out there has broken, and they can't see what.",
+   "start": 1322.465,
+   "end": 1331.852,
+   "f0": 39674,
+   "f1": 39956
+  },
+  {
+   "id": "h06",
+   "scene": "bang2",
+   "text": "Think about their choice. Go up, and live. Or keep going down, with a question mark.",
+   "start": 1332.537,
+   "end": 1336.716,
+   "f0": 39976,
+   "f1": 40101
+  },
+  {
+   "id": "h07",
+   "scene": "bang2",
+   "text": "Then they worked it out. If it had been the wall of their cabin, they wouldn't be wondering about it. They'd already be gone. So whatever broke, it wasn't the thing keeping them alive.",
+   "start": 1337.326,
+   "end": 1346.325,
+   "f0": 40120,
+   "f1": 40390
+  },
+  {
+   "id": "h08",
+   "scene": "bang3",
+   "text": "They kept going.",
+   "start": 1347.01,
+   "end": 1347.832,
+   "f0": 40410,
+   "f1": 40435
+  },
+  {
+   "id": "h09",
+   "scene": "bottom",
+   "text": "At the bottom, they had about twenty minutes. The landing threw up so much mud that they could hardly see. They were cold. They shared chocolate bars. And they found what had made the noise.",
+   "start": 1348.667,
+   "end": 1358.512,
+   "f0": 40460,
+   "f1": 40755
+  },
+  {
+   "id": "h10",
+   "scene": "window",
+   "text": "A window had cracked. An outer one, in the entrance tunnel, the tunnel they had climbed in through. It wasn't holding back the pressure. But they needed that tunnel to get out again.",
+   "start": 1359.122,
+   "end": 1368.328,
+   "f0": 40774,
+   "f1": 41050
+  },
+  {
+   "id": "h11",
+   "scene": "window",
+   "text": "It held. Three hours and a quarter later, they were back in the sunshine. That's the answer to the bang. A cracked window, and two people who could live with a maybe.",
+   "start": 1369.013,
+   "end": 1377.571,
+   "f0": 41070,
+   "f1": 41327
+  },
+  {
+   "id": "h12",
+   "scene": "gap",
+   "text": "Then something odd happened. Nobody went back. Not for one year, or ten. For fifty-two years. In that time, twelve people walked on the Moon.",
+   "start": 1378.331,
+   "end": 1386.435,
+   "f0": 41350,
+   "f1": 41593
+  },
+  {
+   "id": "h13",
+   "scene": "robots",
+   "text": "We sent robots instead. A Japanese one, called Kaiko, touched the bottom in nineteen ninety-five. Later, its cable snapped in a storm, and the ocean kept it.",
+   "start": 1387.12,
+   "end": 1396.98,
+   "f0": 41614,
+   "f1": 41909
+  },
+  {
+   "id": "h14",
+   "scene": "robots",
+   "text": "The Americans built Nereus. It reached the bottom in two thousand nine. Five years later, in another trench, at nine thousand nine hundred and ninety meters, it went quiet. Later that day, pieces of it floated up to the surface.",
+   "start": 1397.515,
+   "end": 1410.442,
+   "f0": 41925,
+   "f1": 42313
+  },
+  {
+   "id": "h15",
+   "scene": "cameron",
+   "text": "And then, in twenty twelve, a man went back. Alone. James Cameron, the film director, lay folded inside a ball about a meter wide. He later said the pressure made it more than seven centimeters narrower, with him inside.",
+   "start": 1411.127,
+   "end": 1423.982,
+   "f0": 42334,
+   "f1": 42719
+  },
+  {
+   "id": "h16",
+   "scene": "cameron",
+   "text": "He expected to feel afraid. What he remembered most was something else. He called it a feeling of complete isolation from all of humanity.",
+   "start": 1424.592,
+   "end": 1432.295,
+   "f0": 42738,
+   "f1": 42969
+  },
+  {
+   "id": "h17",
+   "scene": "vescovo",
+   "text": "The person who turned it from a stunt into a trip was Victor Vescovo. In twenty nineteen, his submarine went down to the deepest point. And then it did it again. And again. It was the first one built to make that journey over and over.",
+   "start": 1432.98,
+   "end": 1446.243,
+   "f0": 42989,
+   "f1": 43387
+  },
+  {
+   "id": "h18",
+   "scene": "vescovo",
+   "text": "One of his passengers was Kathy Sullivan. She had already walked in space. After the dive, she got a phone call from the International Space Station.",
+   "start": 1446.778,
+   "end": 1454.971,
+   "f0": 43403,
+   "f1": 43649
+  },
+  {
+   "id": "h19",
+   "scene": "son",
+   "text": "Another one was called Kelly Walsh. Sixty years earlier, his father had heard a bang in the dark, and kept going. Now the son sat at the bottom of the same trench.",
+   "start": 1455.581,
+   "end": 1464.732,
+   "f0": 43667,
+   "f1": 43942
+  },
+  {
+   "id": "h20",
+   "scene": "moon",
+   "text": "You may have heard that more people have walked on the Moon than have been to the bottom of the ocean. That used to be true. Not anymore. But most lists still name fewer than thirty.",
+   "start": 1465.492,
+   "end": 1474.712,
+   "f0": 43965,
+   "f1": 44241
+  },
+  {
+   "id": "h21",
+   "scene": "moon",
+   "text": "Fewer than thirty people, in all of history. So how much of this place have we actually seen?",
+   "start": 1475.322,
+   "end": 1480.156,
+   "f0": 44260,
+   "f1": 44405
+  },
+  {
+   "id": "i01",
+   "scene": "rhode",
+   "text": "Take the smallest state in America. Rhode Island. You can drive across it in about an hour.",
+   "start": 1483.066,
+   "end": 1488.073,
+   "f0": 44492,
+   "f1": 44642
+  },
+  {
+   "id": "i02",
+   "scene": "rhode",
+   "text": "In twenty twenty-five, a team counted almost forty-four thousand deep dives, by submarines and robots, going back to nineteen fifty-eight. Everything we've ever looked at down there would fit in an area about that size.",
+   "start": 1488.608,
+   "end": 1501.16,
+   "f0": 44658,
+   "f1": 45035
+  },
+  {
+   "id": "i03",
+   "scene": "percent",
+   "text": "Less than one thousandth of one percent of the deep sea floor. The other ninety-nine point nine nine nine percent, nobody has ever seen.",
+   "start": 1501.845,
+   "end": 1509.643,
+   "f0": 45055,
+   "f1": 45289
+  },
+  {
+   "id": "i04",
+   "scene": "percent",
+   "text": "Imagine an alien who wants to know the Earth. She lands in Rhode Island, walks around for a bit, and goes home to write a book about the planet. That's us. That's what we know.",
+   "start": 1510.403,
+   "end": 1520.171,
+   "f0": 45312,
+   "f1": 45605
+  },
+  {
+   "id": "i04a",
+   "scene": "moonmap",
+   "text": "And those dives weren't spread around. Most of them were made close to just three countries. The United States, Japan, and New Zealand. For whole oceans, the answer to the question, what's down there, is simply, we haven't been.",
+   "start": 1520.781,
+   "end": 1533.534,
+   "f0": 45623,
+   "f1": 46006
+  },
+  {
+   "id": "i05",
+   "scene": "map",
+   "text": "But we have maps, don't we? Yes. Blurry ones. By twenty twenty-six, less than twenty-nine percent of the sea floor had been mapped with modern sonar. The rest is mostly a guess, made from space.",
+   "start": 1534.144,
+   "end": 1545.63,
+   "f0": 46024,
+   "f1": 46369
+  },
+  {
+   "id": "i06",
+   "scene": "map",
+   "text": "We have better maps of the surface of Mars. Mars doesn't have an ocean in the way.",
+   "start": 1546.24,
+   "end": 1550.684,
+   "f0": 46387,
+   "f1": 46521
+  },
+  {
+   "id": "i07",
+   "scene": "bloop",
+   "text": "And sometimes, the unknown makes a noise. In nineteen ninety-seven, underwater microphones in the Pacific picked up a sound so loud that sensors heard it from more than three thousand kilometers apart. It was called the Bloop.",
+   "start": 1551.369,
+   "end": 1564.379,
+   "f0": 46541,
+   "f1": 46931
+  },
+  {
+   "id": "i08",
+   "scene": "bloop",
+   "text": "It rose, like something alive. But it was louder than any animal we know. For years, the internet had one favorite answer. Something down there is bigger than a whale.",
+   "start": 1565.064,
+   "end": 1574.514,
+   "f0": 46952,
+   "f1": 47235
+  },
+  {
+   "id": "i09",
+   "scene": "ice",
+   "text": "The real answer was ice. A giant iceberg, cracking near Antarctica. The monster was a drawing again. We heard a maybe, and we gave it teeth.",
+   "start": 1575.199,
+   "end": 1583.681,
+   "f0": 47256,
+   "f1": 47510
+  },
+  {
+   "id": "i10",
+   "scene": "new",
+   "text": "The real unknowns are better than that. In a single year, up to the spring of twenty twenty-six, one project counted eleven hundred and twenty-one ocean species that seem to be new to science.",
+   "start": 1584.366,
+   "end": 1595.483,
+   "f0": 47531,
+   "f1": 47864
+  },
+  {
+   "id": "i11",
+   "scene": "new",
+   "text": "In one part of the Pacific, scientists think that around nine out of ten species don't have a name yet. They aren't hiding. Nobody has asked.",
+   "start": 1596.093,
+   "end": 1604.027,
+   "f0": 47883,
+   "f1": 48121
+  },
+  {
+   "id": "i12",
+   "scene": "questions",
+   "text": "How do animals find each other, across all that darkness? How far down does life go, into the rock itself? What did the first living thing on Earth look like, and did it start beside one of those hot chimneys? Nobody knows. Not one of those answers is in.",
+   "start": 1604.637,
+   "end": 1618.786,
+   "f0": 48139,
+   "f1": 48564
+  },
+  {
+   "id": "i13",
+   "scene": "twist9",
+   "text": "And we may not have as much time as you'd think. Because in one of those nameless places, somebody has already left a footprint.",
+   "start": 1619.471,
+   "end": 1625.87,
+   "f0": 48584,
+   "f1": 48776
+  },
+  {
+   "id": "j01",
+   "scene": "up",
+   "text": "Nell presses the top button. The elevator starts to rise. Floor ten. Floor nine. And around floor four, she asks it to stop, because there's something lying on the ground.",
+   "start": 1628.78,
+   "end": 1638.88,
+   "f0": 48863,
+   "f1": 49166
+  },
+  {
+   "id": "j02",
+   "scene": "nodule",
+   "text": "Potatoes. Millions of them. Black, lumpy stones, scattered across the plain. They're called nodules, and they're full of nickel, cobalt, copper and manganese. The metals that go into batteries.",
+   "start": 1639.49,
+   "end": 1651.019,
+   "f0": 49185,
+   "f1": 49531
+  },
+  {
+   "id": "j03",
+   "scene": "nodule",
+   "text": "Each one grew around something tiny. A shark tooth. A piece of shell. They grow a few millimeters in a million years. When this one started, there were no humans.",
+   "start": 1651.629,
+   "end": 1660.64,
+   "f0": 49549,
+   "f1": 49819
+  },
+  {
+   "id": "j04",
+   "scene": "track",
+   "text": "In nineteen seventy-nine, a test machine drove across this plain, to see if the stones could be collected. In twenty twenty-three, scientists went back to look.",
+   "start": 1661.325,
+   "end": 1669.977,
+   "f0": 49840,
+   "f1": 50099
+  },
+  {
+   "id": "j05",
+   "scene": "track",
+   "text": "The tracks were still there. As clear as if it had been last week. Forty-four years. Some small animals had moved back in. Many of the larger ones, that live fixed to the sea floor, had not.",
+   "start": 1670.512,
+   "end": 1681.003,
+   "f0": 50115,
+   "f1": 50430
+  },
+  {
+   "id": "j05a",
+   "scene": "track",
+   "text": "Forty-four years, for a few hundred meters of tracks. The areas that companies are interested in are measured in thousands of square kilometers.",
+   "start": 1681.688,
+   "end": 1689.928,
+   "f0": 50451,
+   "f1": 50698
+  },
+  {
+   "id": "j06",
+   "scene": "debate",
+   "text": "Now companies want to do it for real. They say the world needs these metals, and that mining on land destroys forests and homes. That's a serious argument.",
+   "start": 1690.613,
+   "end": 1699.599,
+   "f0": 50718,
+   "f1": 50988
+  },
+  {
+   "id": "j07",
+   "scene": "debate",
+   "text": "Many scientists answer that you can't protect what you haven't even seen. That's a serious argument, too.",
+   "start": 1700.134,
+   "end": 1705.817,
+   "f0": 51004,
+   "f1": 51175
+  },
+  {
+   "id": "j08",
+   "scene": "law",
+   "text": "And this isn't the far future. In December twenty twenty-six, the United States certified the first application to mine these stones commercially. It isn't a permit yet. The environmental review still has to come. The international rulebook still isn't finished.",
+   "start": 1706.427,
+   "end": 1721.155,
+   "f0": 51193,
+   "f1": 51635
+  },
+  {
+   "id": "j09",
+   "scene": "law",
+   "text": "But the other side has moved as well. In January of the same year, the High Seas Treaty came into force. For the first time, countries have a way to protect parts of the ocean that belong to nobody.",
+   "start": 1721.765,
+   "end": 1733.141,
+   "f0": 51653,
+   "f1": 51994
+  },
+  {
+   "id": "j10",
+   "scene": "bag",
+   "text": "There's one more thing on the way up. Something else from our world has already reached the bottom, without any submarine. Plastic. A bag has been photographed at almost eleven kilometers.",
+   "start": 1733.826,
+   "end": 1744.519,
+   "f0": 52015,
+   "f1": 52336
+  },
+  {
+   "id": "j11",
+   "scene": "bag",
+   "text": "Scientists caught those little shrimps from the deepest trench, and looked inside. Every single one they checked had plastic or other man-made fibers in its gut.",
+   "start": 1745.129,
+   "end": 1753.628,
+   "f0": 52354,
+   "f1": 52609
+  },
+  {
+   "id": "j12",
+   "scene": "turn",
+   "text": "So think about the ride again, from the other side of the glass. A light comes down out of the dark. It's huge. It's loud. Nobody knows what it is, or what it wants.",
+   "start": 1754.388,
+   "end": 1763.658,
+   "f0": 52632,
+   "f1": 52910
+  },
+  {
+   "id": "j13",
+   "scene": "turn",
+   "text": "For the animals on floor eleven, the terrifying thing from the unknown is us.",
+   "start": 1764.268,
+   "end": 1768.444,
+   "f0": 52928,
+   "f1": 53053
+  },
+  {
+   "id": "l01",
+   "scene": "rise",
+   "text": "Floor three. Floor two. Floor one. And then, very faintly, blue.",
+   "start": 1769.279,
+   "end": 1772.985,
+   "f0": 53078,
+   "f1": 53190
+  },
+  {
+   "id": "l02",
+   "scene": "rise",
+   "text": "So why is the deep ocean so terrifying? The cold, the dark and the weight could kill you in a moment. That part is real. But the fear comes from somewhere else. It's the largest place on Earth that we haven't looked at. And your mind fills every empty room with teeth.",
+   "start": 1773.745,
+   "end": 1789.016,
+   "f0": 53212,
+   "f1": 53670
+  },
+  {
+   "id": "l03",
+   "scene": "rise",
+   "text": "We looked behind a few of those doors today. We found a garden without sunlight. A pink fish with a puppy's face. A cracked window. And ice.",
+   "start": 1789.776,
+   "end": 1797.781,
+   "f0": 53693,
+   "f1": 53933
+  },
+  {
+   "id": "l04",
+   "scene": "lake",
+   "text": "The doors open. And it isn't the sea. It's a lake, on a summer morning. Nell walks in, up to her knees. Up to her shoulders. She swims out, to the place where the water turns dark.",
+   "start": 1798.541,
+   "end": 1808.728,
+   "f0": 53956,
+   "f1": 54262
+  },
+  {
+   "id": "l05",
+   "scene": "lake",
+   "text": "Something touches her foot.",
+   "start": 1809.413,
+   "end": 1810.652,
+   "f0": 54282,
+   "f1": 54320
+  },
+  {
+   "id": "l06",
+   "scene": "look",
+   "text": "And this time, she takes a breath, and looks down.",
+   "start": 1811.637,
+   "end": 1813.88,
+   "f0": 54349,
+   "f1": 54416
+  },
+  {
+   "id": "l07",
+   "scene": "look2",
+   "text": "It's a plant. One long, green, harmless leaf, reaching for the light.",
+   "start": 1815.09,
+   "end": 1818.797,
+   "f0": 54453,
+   "f1": 54564
+  },
+  {
+   "id": "l08",
+   "scene": "askq",
+   "text": "If you could press one button in that elevator, which floor would you choose?",
+   "start": 1819.857,
+   "end": 1823.083,
+   "f0": 54596,
+   "f1": 54692
+  }
+ ]
+}

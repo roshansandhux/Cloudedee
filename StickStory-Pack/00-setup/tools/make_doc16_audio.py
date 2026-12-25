@@ -448,9 +448,9 @@ def middle(n, ids, beds):  # hand a list of beds to consecutive line groups
 B = lambda s: [tuple(x.split(':')) for x in s.split()]
 def go(n, spec): q = B(spec); middle(n, [x[0] for x in q], [x[1] for x in q])
 go(2, 'b01:tune b03:lux b05:tense b07:drum b10:beat b12:luxC b14a:plk b15:warm b16:tune')
-go(3, 'c01:tune c03:hush c05:tense c07:plk c08:warm c10:dark c12:tense c13:lux c15:wind c16:luxC c18:beat')
+go(3, 'c01:tune c03:hush c05:tense c07:plk c08:warm c10:dark c12:tense c12a:drum c12b:dark c12c:tune c13:lux c15:wind c16:luxC c18:beat')
 go(4, 'd00a:warm d00b:tune d01:plk d03:lux d04:drum d05:plk d07:dark d08:beat d09:luxC d10:wind d11:hush d13:tense d14:tune')
-go(5, 'e01:tune e03:lux e05:dark e06:luxC e06a:plk e06c:tune e07:lux e08:drum e10:warm e12:plk e13:tense e14:luxC e14a:dark e14c:tune e15:warm e16:beat')
+go(5, 'e01:tune e03:lux e05:dark e06:luxC e06a:plk e06c:tune e06d:plk e07:lux e08:drum e10:warm e12:plk e13:tense e14:luxC e14a:dark e14c:tune e15:warm e16:beat')
 go(6, 'f01:tense f03:drum f04a:tune f05:beat f06:warm f07:luxC f08:lux f10:drum f11:beat f12:hush f13:dark f14:luxC f14a:plk f15:tense f16:hush f17:tune')
 go(7, 'g01:tense g03:hush g04:beat g05:tune g06:lux g07:wind g08:dark g10:beat g10a:luxC g11:drum g12:plk g13:tense g14:tune g14a:warm g15:beat')
 go(8, 'h00a:wind h00c:tune h01:drum h03:beat h04:deep h05:tense h06:hush h07:lux h08:tune h09:luxC h10:dark h11:warm h12:hush h13:lux h15:beat h16:tune h17:drum h18:luxC h19:warm h20:lux h21:tune')

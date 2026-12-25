@@ -1,0 +1,18 @@
+# doc17 – sources and checked facts
+- **Beds:** Border Cave (South Africa) grass bedding on ash, ≈ 200,000 years old; ash may have kept crawling insects away (Wadley et al. 2020, Science) – hypothesis.
+- **Mammoth-bone ring:** Kostenki 11 (Russia), ≈ 25,000 years old, ≈ 12.5 m wide, ≈ 2,982 bones from at least 64 mammoths; wood AND bone burned; less activity than expected for a long-term home, function open (Pryor et al. 2020, Antiquity).
+- **Lean-meat limit:** ≈ 300 g protein a day (≈ 1,200 kcal); more can be dangerous = "rabbit starvation"; the rest must be fat or carbohydrate (Kindler et al. 2025, Science Advances).
+- **Fat factory:** Neumark-Nord (Germany), ≈ 125,000 years ago, Neanderthals, at least 172 large animals, bones smashed into tens of thousands of pieces for grease (same paper).
+- **Eyed needles:** oldest ≈ 40,000 years ago, Siberia/Denisova Cave (Gilligan et al. 2024, Science Advances); the 50,000 figure is a contested older claim → use "about 40,000". Awls pierced hides long before; needles may mean fine sewing, inner layers, decoration.
+- **Shells:** Kostenki 14 (southern Russia), > 41,000 years ago: ≈ 50 shell ornaments, 2 of them sea-snail shells traced to the Black Sea coast; may have been passed from group to group (2026 report). No checked km figure → say "hundreds of kilometers" (map distance Kostenki–Black Sea/Azov today ≈ 480–600 km).
+- **Beads:** ostrich-eggshell beads in highland Lesotho, some from ≥ 325 km, perhaps 1,000 km, over ≈ 33,000 years; authors: risk-spreading networks (Stewart et al. 2020, PNAS).
+- **Hxaro (Ju/'hoansi, Kalahari):** gift partners; in hard times people could live with partners up to ≈ 200 km away for months; 69% of possessions in 1974 were gifts; 93% of long visits were to partners (Wiessner 1981/82/2022). Living people, not Ice Age people – say so.
+- **Dogs:** Lahtinen et al. 2021 (Scientific Reports): surplus lean meat in harsh winters may have fed wolves → dogs. Hypothesis.
+- **Hibernation idea:** Bartsiokas & Arsuaga 2020 (Sima de los Huesos, > 400,000 y): bone damage "like" hibernators; most experts doubt it; Inuit and Sámi don't hibernate.
+- **Lean-meat test:** Stefansson, Bellevue 1928: lean meat only → diarrhea within days; fixed by adding fat; ≈ 80% of calories from fat.
+- **Teeth:** two Neanderthal children, Payre (France) ≈ 250,000 y: tooth growth lines disturbed in winter (Smith et al. 2018, Science Advances).
+- **Shoes:** Tianyuan (China) ≈ 40,000 y: weak little-toe bones on strong legs → habitual shoes (Trinkaus & Shang 2008) – inference.
+- **Clothes:** lice DNA → at least 83,000, possibly 170,000 y (Toups et al. 2011).
+- **Care:** Romito 2 (Italy, ≈ 12,000 y): girl ≈ 16, 110 cm tall, rare growth disorder; as well fed as the others; buried in the arms of a close relative, mother or sister (NEJM, Jan 2026 DNA study).
+- **Body:** naked resting human is in balance at ≈ 28–32 °C.
+- **Night length:** 51.4° N, winter solstice day ≈ 7 h 50 min → night ≈ 16 h (geometry, same tilt within ≈ 1.5°).

@@ -1,0 +1,7 @@
+# doc17 – Deadly winters (≈ 14 min, 94 lines)
+**Viewer expects:** fire, furs, caves. **We beat it:** each "answer" can kill you too (coat → sweat, fire → fuel/smoke, meat → rabbit starvation), and the best winter tool isn't a thing at all: it's other people.
+NEW: 28 °C body limit; underwear needle; 200,000-year-old beds; bone fuel; hibernation idea; 300 g protein limit; dogs as leftovers; Romito girl (DNA study 2026); Black Sea shells at the Don.
+## The 18 tactics
+1 proof first k01–k03 · 2 progress: Runa's 150-line stick (a01, c01, c19, d12, f01) + four killer clocks · 3 opposing force: winter itself · 4 mystery: Pell's shell k10 → d13 → e01–e12 · 5 stakes k09 before anything happens · 6 gap first a05, b03, c03 · 7 real deadline: ice break-up / 54 lines left d04 · 8 ranking: minutes–hours–weeks–any day k07 · 9 new problem in the middle c20 · 10 small → extreme: needle (paper clip) → mammoth ring → 1,000 km network · 11 familiar pain: feeling cold, thermostat f05 · 12 everybody's question: "they had fire" k04 · 13 what could go wrong a12, b07, d02 · 14 counterintuitive openers b02, c01–c05, d01 · 15 skip dull parts: walk in two lines e10 · 16 clarity: line counter + place tags · 17 mood: wind → hush → warm pile → dread d → silence e11 → thaw · 18 lively writing
+Chapter hooks: the sun is going down / then you have to eat through it / Joren doesn't come home / Pell is holding his shell / the same shell
+Checklist: all YES (title confirmed k03–k05, belief k04, contrast k05, plan k06–k07, answer f03–f04, ending returns to the warm room f05–f08).

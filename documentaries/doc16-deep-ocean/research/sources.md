@@ -46,3 +46,6 @@
 | High Seas Treaty in force 17 Jan 2026 | European Commission; WRI |
 | Plastic bag 10,898 m; fibres in 100% of sampled Challenger Deep amphipods | JAMSTEC; Jamieson et al. 2019 R. Soc. Open Sci. |
 Not used (could not confirm): 1977 vodka story, "3D fish biomass" totals, dark oxygen (disputed).
+
+- Giant squid (c12a–c): Kubodera & Mori 2005 / NHK-Discovery-NOAA expedition (filmed alive at depth, July 2012, shown Jan 2013); max length ≈ 12–13 m (Smithsonian Ocean); eyes ≈ 27 cm, idea that they detect glowing plankton disturbed by sperm whales = Nilsson et al., Current Biology 2012 (hypothesis, labelled "some scientists think").
+- Submarine cables (e06d–e): ITU / ICPC – ≈ 99% of intercontinental data; deep-sea cable about garden-hose thick; transatlantic one-way time ≈ 30–40 ms.
