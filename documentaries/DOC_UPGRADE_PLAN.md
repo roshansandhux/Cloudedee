@@ -88,3 +88,6 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
   - Lessons: `Person` brow "worry" looks angry, use "raise"; dark text on light backgrounds must not get a dark outline; `Statement` is unreadable on pale scenes, use a pill (`Tagx`).
 
 - **doc13 Only human species left (18:51, 2026-12-24):** new kit `src/doc/homs.tsx` (six human species as rigs + skulls, savanna, jungle, island shore, cave, flames). Score `tools/make_doc13_audio.py`: a six-note motif, one note per fire, that gets shorter as the fires go out and returns whole at the end. HUD of six fires only appears at turning points.
+
+- **doc15 Humans almost went extinct (13:37, 2026-12-25):** new kit `src/doc/ext.tsx`. `Sh` (in doc15 common) = one shot with its own zoom, 2–4 per line, for the faster pace. `ChapterCard` now speeds up by itself when a card is shorter than 3 s.
+  - Lessons: run `mix_short.sh` for long videos in the background (a 110 s limit cut the mix short) and always compare the mix length with the video length; check that every scene name in lines.py exists in a SCENES map (a missing one shows only its name).

@@ -1,0 +1,983 @@
+{
+ "total": 817.472,
+ "frames": 24524,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Famous Year",
+   "f0": 1355,
+   "f1": 1415
+  },
+  {
+   "n": 2,
+   "title": "Above the Ash",
+   "f0": 3081,
+   "f1": 3141
+  },
+  {
+   "n": 3,
+   "title": "The Copied Book",
+   "f0": 4956,
+   "f1": 5016
+  },
+  {
+   "n": 4,
+   "title": "The Long Walk",
+   "f0": 7226,
+   "f1": 7286
+  },
+  {
+   "n": 5,
+   "title": "The Crash",
+   "f0": 9053,
+   "f1": 9113
+  },
+  {
+   "n": 6,
+   "title": "Zia",
+   "f0": 11351,
+   "f1": 11411
+  },
+  {
+   "n": 7,
+   "title": "Missing Bones",
+   "f0": 13876,
+   "f1": 13936
+  },
+  {
+   "n": 8,
+   "title": "The False Alarm",
+   "f0": 16320,
+   "f1": 16380
+  },
+  {
+   "n": 9,
+   "title": "The Rematch",
+   "f0": 17975,
+   "f1": 18035
+  },
+  {
+   "n": 10,
+   "title": "Footprints",
+   "f0": 19891,
+   "f1": 19951
+  },
+  {
+   "n": 11,
+   "title": "So, What Year?",
+   "f0": 22478,
+   "f1": 22538
+  }
+ ],
+ "lines": [
+  {
+   "id": "k01",
+   "scene": "theater",
+   "text": "Every human alive today may come from a crowd so small, it would fit inside one theater.",
+   "start": 1.2,
+   "end": 5.805,
+   "f0": 36,
+   "f1": 174
+  },
+  {
+   "id": "k02",
+   "scene": "theater",
+   "text": "Twelve hundred and eighty breeding adults. Not in one city. Not in one country. According to one study, that was all of our ancestors, on the whole planet.",
+   "start": 6.415,
+   "end": 15.425,
+   "f0": 192,
+   "f1": 463
+  },
+  {
+   "id": "k03",
+   "scene": "belief",
+   "text": "You may have heard that a giant volcano did this. One terrible year, and humanity was almost gone.",
+   "start": 16.11,
+   "end": 21.592,
+   "f0": 483,
+   "f1": 648
+  },
+  {
+   "id": "k04",
+   "scene": "belief",
+   "text": "But when archaeologists dug right through that volcano's ash, they found people who had simply carried on.",
+   "start": 22.127,
+   "end": 27.396,
+   "f0": 664,
+   "f1": 822
+  },
+  {
+   "id": "k05",
+   "scene": "dates",
+   "text": "So which year was it? There are three suspects. One is a famous mistake. One is real. And one is being fought over right now.",
+   "start": 28.006,
+   "end": 34.568,
+   "f0": 840,
+   "f1": 1037
+  },
+  {
+   "id": "k06",
+   "scene": "beach0",
+   "text": "And there's one clue that doesn't fit. Footprints on a beach in England, left by a small group with children, at about the time our ancestors were supposed to be vanishing.",
+   "start": 35.178,
+   "end": 44.331,
+   "f0": 1055,
+   "f1": 1330
+  },
+  {
+   "id": "a01",
+   "scene": "toba",
+   "text": "Start with the suspect everybody knows. About seventy-four thousand years ago, on the island of Sumatra, the ground opens.",
+   "start": 47.166,
+   "end": 54.032,
+   "f0": 1415,
+   "f1": 1621
+  },
+  {
+   "id": "a02",
+   "scene": "toba",
+   "text": "The volcano is called Toba. It's the biggest eruption of the last two million years.",
+   "start": 54.642,
+   "end": 59.197,
+   "f0": 1639,
+   "f1": 1776
+  },
+  {
+   "id": "a03",
+   "scene": "size",
+   "text": "Mount Saint Helens threw out about one cubic kilometer of rock. Toba threw out something like two thousand eight hundred.",
+   "start": 59.807,
+   "end": 65.875,
+   "f0": 1794,
+   "f1": 1976
+  },
+  {
+   "id": "a04",
+   "scene": "size",
+   "text": "The hole it left behind is now a lake. It's a hundred kilometers long.",
+   "start": 66.485,
+   "end": 70.106,
+   "f0": 1995,
+   "f1": 2103
+  },
+  {
+   "id": "a05",
+   "scene": "idea",
+   "text": "In the nineteen nineties, scientists put two things together. A monster eruption. And human DNA that looked as if it came from very few people.",
+   "start": 70.716,
+   "end": 78.699,
+   "f0": 2121,
+   "f1": 2361
+  },
+  {
+   "id": "a06",
+   "scene": "winter",
+   "text": "The story was simple, and terrifying. Ash blocks the sun. Years of winter. The plants die, then the animals, then us. Only a few thousand people left.",
+   "start": 79.309,
+   "end": 88.133,
+   "f0": 2379,
+   "f1": 2644
+  },
+  {
+   "id": "a07",
+   "scene": "winter",
+   "text": "It went into books and documentaries. Maybe that's where you heard it.",
+   "start": 88.743,
+   "end": 91.942,
+   "f0": 2662,
+   "f1": 2758
+  },
+  {
+   "id": "a08",
+   "scene": "layer",
+   "text": "But a story like that has to leave evidence. If almost everybody died, there should be a thin layer of ash, with people below it, and nobody above. So what's above the ash?",
+   "start": 92.477,
+   "end": 101.865,
+   "f0": 2774,
+   "f1": 3056
+  },
+  {
+   "id": "b01",
+   "scene": "people",
+   "text": "People. Lots of them.",
+   "start": 104.7,
+   "end": 105.894,
+   "f0": 3141,
+   "f1": 3177
+  },
+  {
+   "id": "b02",
+   "scene": "pinnacle",
+   "text": "At Pinnacle Point, on the coast of South Africa, almost nine thousand kilometers from the volcano, researchers found specks of glass too small to see with the naked eye.",
+   "start": 106.504,
+   "end": 116.157,
+   "f0": 3195,
+   "f1": 3485
+  },
+  {
+   "id": "b03",
+   "scene": "pinnacle",
+   "text": "The chemistry matched Toba. And the stone tools and campfires didn't stop there. After the glass, there was more human activity. Not less.",
+   "start": 116.692,
+   "end": 124.34,
+   "f0": 3501,
+   "f1": 3730
+  },
+  {
+   "id": "b04",
+   "scene": "fish",
+   "text": "In Ethiopia, another camp caught the same ash. Here, life was hard. In the dry season, the river shrank into a chain of pools.",
+   "start": 125.025,
+   "end": 132.482,
+   "f0": 3751,
+   "f1": 3974
+  },
+  {
+   "id": "b05",
+   "scene": "fish",
+   "text": "So people went fishing. The bones show almost four times as much fish as before. A shrinking river isn't only a disaster. It's also a trap, with your dinner in it.",
+   "start": 133.017,
+   "end": 142.113,
+   "f0": 3991,
+   "f1": 4263
+  },
+  {
+   "id": "b06",
+   "scene": "fish",
+   "text": "They even left small stone points that may be some of the oldest arrowheads ever found.",
+   "start": 142.723,
+   "end": 146.989,
+   "f0": 4282,
+   "f1": 4410
+  },
+  {
+   "id": "b07",
+   "scene": "cross1",
+   "text": "Scientists still argue about how bad the years after Toba were. But the idea that it nearly ended us has very little support left.",
+   "start": 147.599,
+   "end": 155.014,
+   "f0": 4428,
+   "f1": 4650
+  },
+  {
+   "id": "b08",
+   "scene": "cross1",
+   "text": "First suspect, crossed out. Except, that leaves a problem. The volcano was only the explanation. The thing it was meant to explain is still inside you.",
+   "start": 155.624,
+   "end": 164.378,
+   "f0": 4669,
+   "f1": 4931
+  },
+  {
+   "id": "c01",
+   "scene": "book",
+   "text": "Almost every cell in your body carries a copied book. Three billion letters, copied from your parents, who copied it from theirs.",
+   "start": 167.213,
+   "end": 173.902,
+   "f0": 5016,
+   "f1": 5217
+  },
+  {
+   "id": "c02",
+   "scene": "typos",
+   "text": "Copying makes typos. So compare two people, and count the differences. A few typos apart, and you share a recent ancestor. Many typos, and it's a distant one.",
+   "start": 174.437,
+   "end": 184.023,
+   "f0": 5233,
+   "f1": 5521
+  },
+  {
+   "id": "c03",
+   "scene": "typos",
+   "text": "Now compare yourself with a stranger from the far side of the world. On average, only about one letter in a thousand is different.",
+   "start": 184.633,
+   "end": 191.757,
+   "f0": 5539,
+   "f1": 5753
+  },
+  {
+   "id": "c04",
+   "scene": "chimp",
+   "text": "Is that a lot? Ask a chimpanzee. When geneticists read the same stretch of DNA in both species, the chimps were almost four times as varied as we are.",
+   "start": 192.367,
+   "end": 201.198,
+   "f0": 5771,
+   "f1": 6036
+  },
+  {
+   "id": "c05",
+   "scene": "chimp",
+   "text": "Groups of chimps living in the same part of Africa can be more different from each other than people from different continents.",
+   "start": 201.808,
+   "end": 207.828,
+   "f0": 6054,
+   "f1": 6235
+  },
+  {
+   "id": "c06",
+   "scene": "billions",
+   "text": "There are more than eight billion of us, and only a few hundred thousand chimps. You'd expect us to be the varied ones. Instead, we look like a small family that suddenly got very big.",
+   "start": 208.438,
+   "end": 218.32,
+   "f0": 6253,
+   "f1": 6550
+  },
+  {
+   "id": "c07",
+   "scene": "seal",
+   "text": "We know what does that. By the eighteen nineties, hunters had cut the northern elephant seal down to around twenty animals. Today there are more than two hundred and twenty thousand. And their DNA still carries the scar.",
+   "start": 218.93,
+   "end": 231.03,
+   "f0": 6568,
+   "f1": 6931
+  },
+  {
+   "id": "c08",
+   "scene": "door",
+   "text": "So somewhere in our past, there was a narrow door. Maybe more than one. And behind the first, there's a small group of people, about to take a very long walk.",
+   "start": 231.715,
+   "end": 240.019,
+   "f0": 6951,
+   "f1": 7201
+  },
+  {
+   "id": "d01",
+   "scene": "walk",
+   "text": "Second suspect. Somewhere between fifty and seventy thousand years ago, some people walk out of Africa. They aren't the first to leave. But they're the ones whose families kept going.",
+   "start": 242.854,
+   "end": 252.568,
+   "f0": 7286,
+   "f1": 7577
+  },
+  {
+   "id": "d02",
+   "scene": "walkth",
+   "text": "How many? One common estimate is between one thousand and two and a half thousand breeding adults. Back to our theater. They'd fill it, with a crowd standing at the back.",
+   "start": 253.178,
+   "end": 262.161,
+   "f0": 7595,
+   "f1": 7865
+  },
+  {
+   "id": "d03",
+   "scene": "spread",
+   "text": "From that crowd come most of the ancestors of everybody whose roots are in Europe, Asia, Australia and the Americas.",
+   "start": 262.771,
+   "end": 269.341,
+   "f0": 7883,
+   "f1": 8080
+  },
+  {
+   "id": "d04",
+   "scene": "cups",
+   "text": "You can still see it. In general, the farther from Africa a people settled, the less varied their DNA is. As if each group filled its cup from the last one's cup.",
+   "start": 269.951,
+   "end": 279.062,
+   "f0": 8099,
+   "f1": 8372
+  },
+  {
+   "id": "d05",
+   "scene": "stay",
+   "text": "But this was a small group leaving. It wasn't a species dying. Far more people stayed behind in Africa, and that's where most human variety still lives today.",
+   "start": 279.672,
+   "end": 288.502,
+   "f0": 8390,
+   "f1": 8655
+  },
+  {
+   "id": "d06",
+   "scene": "house",
+   "text": "So the second suspect is real, but it isn't the end of the world. It's one family moving out of a crowded house.",
+   "start": 289.112,
+   "end": 295.006,
+   "f0": 8673,
+   "f1": 8850
+  },
+  {
+   "id": "d07",
+   "scene": "house",
+   "text": "For years, that was the main story. Then, in twenty twenty-three, somebody looked much, much further back.",
+   "start": 295.616,
+   "end": 300.935,
+   "f0": 8868,
+   "f1": 9028
+  },
+  {
+   "id": "e01",
+   "scene": "lab",
+   "text": "A team from China, Italy and the United States took the DNA of three thousand, one hundred and fifty-four living people, and ran it backwards.",
+   "start": 303.77,
+   "end": 311.97,
+   "f0": 9113,
+   "f1": 9359
+  },
+  {
+   "id": "e02",
+   "scene": "funnel",
+   "text": "Picture every family line in the world going back in time, and joining up, one by one. In a big population, the lines wander for ages before they meet. In a tiny one, they bump into each other right away.",
+   "start": 312.58,
+   "end": 324.424,
+   "f0": 9377,
+   "f1": 9733
+  },
+  {
+   "id": "e03",
+   "scene": "funnel",
+   "text": "And about nine hundred and thirty thousand years ago, in the African samples, the lines all seemed to crash together at once.",
+   "start": 325.034,
+   "end": 331.551,
+   "f0": 9751,
+   "f1": 9947
+  },
+  {
+   "id": "e04",
+   "scene": "drop",
+   "text": "The team's estimate? From around a hundred thousand breeding ancestors, down to one thousand, two hundred and eighty.",
+   "start": 332.236,
+   "end": 338.372,
+   "f0": 9967,
+   "f1": 10151
+  },
+  {
+   "id": "e05",
+   "scene": "drop",
+   "text": "Nearly ninety-nine out of every hundred. Gone.",
+   "start": 338.982,
+   "end": 341.443,
+   "f0": 10169,
+   "f1": 10243
+  },
+  {
+   "id": "e06",
+   "scene": "panda",
+   "text": "That number needs care. It leaves out the children and the grandparents, so the real crowd was bigger. But for a feeling of it, there are around nineteen hundred wild pandas left today. And we worry about pandas.",
+   "start": 342.203,
+   "end": 353.716,
+   "f0": 10266,
+   "f1": 10611
+  },
+  {
+   "id": "e07",
+   "scene": "long",
+   "text": "And the number isn't the scariest part. The scariest part is how long it lasted. Not a year. Not a century.",
+   "start": 354.326,
+   "end": 360.265,
+   "f0": 10630,
+   "f1": 10808
+  },
+  {
+   "id": "e08",
+   "scene": "long",
+   "text": "A hundred and seventeen thousand years.",
+   "start": 361.025,
+   "end": 362.828,
+   "f0": 10831,
+   "f1": 10885
+  },
+  {
+   "id": "e09",
+   "scene": "long2",
+   "text": "That's about twenty-five times longer than the time between you and the Great Pyramid.",
+   "start": 363.663,
+   "end": 367.794,
+   "f0": 10910,
+   "f1": 11034
+  },
+  {
+   "id": "e10",
+   "scene": "long2",
+   "text": "So if this study is right, there was no single year that humans almost went extinct. There were a hundred and seventeen thousand of them, in a row. What would it be like to live in one?",
+   "start": 368.404,
+   "end": 377.539,
+   "f0": 11052,
+   "f1": 11326
+  },
+  {
+   "id": "f01",
+   "scene": "zia",
+   "text": "Let's imagine one person. We'll call her Zia. She isn't one of us, not yet. She lives more than half a million years before our species appears.",
+   "start": 380.374,
+   "end": 388.047,
+   "f0": 11411,
+   "f1": 11641
+  },
+  {
+   "id": "f02",
+   "scene": "zia",
+   "text": "She knows her own group. Maybe thirty faces. In her whole life, she might meet two or three other groups. She has no idea that, for her kind, this is nearly everybody.",
+   "start": 388.657,
+   "end": 397.741,
+   "f0": 11660,
+   "f1": 11932
+  },
+  {
+   "id": "f03",
+   "scene": "child",
+   "text": "And Zia has one small child. The child has a fever. If it lives, a line of people can run from that fire all the way to you. If it doesn't, the line stops tonight.",
+   "start": 398.351,
+   "end": 407.528,
+   "f0": 11951,
+   "f1": 12226
+  },
+  {
+   "id": "f04",
+   "scene": "luck",
+   "text": "That's what makes a tiny population so dangerous. The enemy isn't one big monster. It's bad luck. For a million people, a bad winter is just a bad winter. For a thousand, it can be the end.",
+   "start": 408.288,
+   "end": 419.875,
+   "f0": 12249,
+   "f1": 12596
+  },
+  {
+   "id": "f05",
+   "scene": "cousin",
+   "text": "There's a quieter problem too. When there's hardly anybody left, everybody is a cousin. Hidden illnesses start to meet each other, and more babies are born weak.",
+   "start": 420.485,
+   "end": 429.161,
+   "f0": 12615,
+   "f1": 12875
+  },
+  {
+   "id": "f06",
+   "scene": "percent",
+   "text": "Here's how thin the line was. Suppose every generation was just one percent smaller than the one before. You'd never notice. Ten fewer people in every thousand.",
+   "start": 429.771,
+   "end": 438.898,
+   "f0": 12893,
+   "f1": 13167
+  },
+  {
+   "id": "f07",
+   "scene": "percent",
+   "text": "We did the arithmetic. Twelve hundred and eighty people would be down to the last one in about eighteen thousand years.",
+   "start": 439.508,
+   "end": 445.548,
+   "f0": 13185,
+   "f1": 13366
+  },
+  {
+   "id": "f08",
+   "scene": "percent",
+   "text": "They had to hold on for more than six times that long.",
+   "start": 446.233,
+   "end": 448.658,
+   "f0": 13387,
+   "f1": 13460
+  },
+  {
+   "id": "f09",
+   "scene": "dawn",
+   "text": "There was no plan. Nobody knew they had to. Just thousands of mothers in a row, getting one child through one more dry season.",
+   "start": 449.343,
+   "end": 456.249,
+   "f0": 13480,
+   "f1": 13687
+  },
+  {
+   "id": "f10",
+   "scene": "dawn",
+   "text": "In our story, the fever breaks. But is there anything in the ground that says it really happened?",
+   "start": 456.934,
+   "end": 461.693,
+   "f0": 13708,
+   "f1": 13851
+  },
+  {
+   "id": "g01",
+   "scene": "ice",
+   "text": "Start with the weather. Around nine hundred thousand years ago, the whole planet was changing its rhythm.",
+   "start": 464.528,
+   "end": 469.582,
+   "f0": 13936,
+   "f1": 14087
+  },
+  {
+   "id": "g02",
+   "scene": "ice",
+   "text": "Ice ages used to come about every forty thousand years. Now they were growing longer, and deeper. And right around this moment comes the first really big one.",
+   "start": 470.117,
+   "end": 478.994,
+   "f0": 14104,
+   "f1": 14370
+  },
+  {
+   "id": "g03",
+   "scene": "dry",
+   "text": "When that much water is locked up in ice, the rain moves. Large parts of Africa probably dried out.",
+   "start": 479.604,
+   "end": 485.254,
+   "f0": 14388,
+   "f1": 14558
+  },
+  {
+   "id": "g04",
+   "scene": "skull",
+   "text": "Then, the bones. In Africa, human fossils from this time are painfully rare. One of the few is part of a skull from Kenya, from a very small person.",
+   "start": 485.864,
+   "end": 494.683,
+   "f0": 14576,
+   "f1": 14840
+  },
+  {
+   "id": "g05",
+   "scene": "skull",
+   "text": "Is that because there was almost nobody there? Or because we haven't found them yet? A missing bone can't tell you which.",
+   "start": 495.218,
+   "end": 501.168,
+   "f0": 14857,
+   "f1": 15035
+  },
+  {
+   "id": "g06",
+   "scene": "chrom",
+   "text": "And then there's something in every one of your cells. Apes have twenty-four pairs of chromosomes. You have twenty-three. Long ago, two of them joined, end to end.",
+   "start": 501.778,
+   "end": 510.404,
+   "f0": 15053,
+   "f1": 15312
+  },
+  {
+   "id": "g07",
+   "scene": "chrom",
+   "text": "One estimate puts that at about nine hundred thousand years ago, though it could be far off, either way. In a big population, a strange change like that usually gets lost. In a tiny one, it can spread to everybody.",
+   "start": 511.014,
+   "end": 522.853,
+   "f0": 15330,
+   "f1": 15686
+  },
+  {
+   "id": "g08",
+   "scene": "fire",
+   "text": "Then, around eight hundred and thirteen thousand years ago, the numbers climb again. And not long after, by a lake in Israel, we find some of the earliest good evidence of people controlling fire.",
+   "start": 523.538,
+   "end": 534.051,
+   "f0": 15706,
+   "f1": 16022
+  },
+  {
+   "id": "g09",
+   "scene": "news",
+   "text": "Cold. Missing bones. A joined chromosome. It's a good case, and it made headlines all over the world. And then, other scientists tried to break it.",
+   "start": 534.661,
+   "end": 543.18,
+   "f0": 16040,
+   "f1": 16295
+  },
+  {
+   "id": "h01",
+   "scene": "test",
+   "text": "How do you test a machine that looks into the past? You give it a past you already know.",
+   "start": 546.015,
+   "end": 549.911,
+   "f0": 16380,
+   "f1": 16497
+  },
+  {
+   "id": "h02",
+   "scene": "test",
+   "text": "So a team in California built pretend humans inside a computer. They gave them a made-up history, with no crash in it. Then they ran the same method.",
+   "start": 550.521,
+   "end": 559.046,
+   "f0": 16516,
+   "f1": 16771
+  },
+  {
+   "id": "h03",
+   "scene": "test",
+   "text": "It found a crash.",
+   "start": 559.731,
+   "end": 560.574,
+   "f0": 16792,
+   "f1": 16817
+  },
+  {
+   "id": "h04",
+   "scene": "alarm",
+   "text": "It's like a smoke alarm going off in a house with no fire. That doesn't prove there's never a fire. But you stop trusting the alarm.",
+   "start": 561.409,
+   "end": 568.496,
+   "f0": 16842,
+   "f1": 17055
+  },
+  {
+   "id": "h05",
+   "scene": "signal",
+   "text": "A second team pointed at something else. If our ancestors crashed that long ago, everyone alive should carry the mark, because we all share those ancestors. But outside Africa, the signal was weak, or missing.",
+   "start": 569.106,
+   "end": 580.998,
+   "f0": 17073,
+   "f1": 17430
+  },
+  {
+   "id": "h06",
+   "scene": "signal",
+   "text": "And simpler histories, with no disaster in them, fitted the data better.",
+   "start": 581.608,
+   "end": 585.124,
+   "f0": 17448,
+   "f1": 17554
+  },
+  {
+   "id": "h07",
+   "scene": "empty",
+   "text": "By early twenty twenty-five, two papers in a row said nearly the same thing. There's not enough evidence. The crash is probably a mirage.",
+   "start": 585.734,
+   "end": 593.265,
+   "f0": 17572,
+   "f1": 17798
+  },
+  {
+   "id": "h08",
+   "scene": "empty",
+   "text": "And remember the beach? If almost everybody was gone, who was walking around in England?",
+   "start": 593.875,
+   "end": 598.348,
+   "f0": 17816,
+   "f1": 17950
+  },
+  {
+   "id": "i01",
+   "scene": "return",
+   "text": "Most stories would end there. This one came back in the summer of twenty twenty-six.",
+   "start": 601.183,
+   "end": 605.327,
+   "f0": 18035,
+   "f1": 18160
+  },
+  {
+   "id": "i02",
+   "scene": "return",
+   "text": "Some of the original team ran the critics' tests again. Their method, they say, does find the crash, when a crash is really there.",
+   "start": 605.937,
+   "end": 612.637,
+   "f0": 18178,
+   "f1": 18379
+  },
+  {
+   "id": "i03",
+   "scene": "rival",
+   "text": "And the rival tool, the one that saw nothing? They gave it a history with a disaster inside. It missed it.",
+   "start": 613.247,
+   "end": 618.642,
+   "f0": 18397,
+   "f1": 18559
+  },
+  {
+   "id": "i04",
+   "scene": "rival",
+   "text": "So one side says the alarm rings without a fire. The other says your alarm sleeps through one. Both have published. Neither has given up.",
+   "start": 619.327,
+   "end": 626.825,
+   "f0": 18580,
+   "f1": 18805
+  },
+  {
+   "id": "i05",
+   "scene": "two",
+   "text": "And a third group, in Cambridge, has a different picture. What if our ancestors weren't one crowd at all? What if they were two?",
+   "start": 627.435,
+   "end": 633.359,
+   "f0": 18823,
+   "f1": 19001
+  },
+  {
+   "id": "i06",
+   "scene": "two",
+   "text": "In their model, two populations split about one and a half million years ago. They live apart for more than a million years. Then they meet again, and mix. About eighty percent of your ancestry from one, twenty percent from the other.",
+   "start": 633.969,
+   "end": 646.596,
+   "f0": 19019,
+   "f1": 19398
+  },
+  {
+   "id": "i07",
+   "scene": "two2",
+   "text": "And the bigger one goes through a narrow door of its own, just after the split. A different date. A different crowd. But the same strange feeling, that we were once very few.",
+   "start": 647.206,
+   "end": 656.604,
+   "f0": 19416,
+   "f1": 19698
+  },
+  {
+   "id": "i08",
+   "scene": "two2",
+   "text": "So who's right? Nobody knows yet. But those footprints can tell you something the computers can't.",
+   "start": 657.289,
+   "end": 662.202,
+   "f0": 19719,
+   "f1": 19866
+  },
+  {
+   "id": "j01",
+   "scene": "storm",
+   "text": "May, twenty thirteen. Happisburgh, a village on the east coast of England. The sea has torn the sand away, and underneath is old, hard mud, full of hollows.",
+   "start": 665.037,
+   "end": 674.076,
+   "f0": 19951,
+   "f1": 20222
+  },
+  {
+   "id": "j02",
+   "scene": "storm",
+   "text": "Long hollows. With heels. And in one of them, toes.",
+   "start": 674.611,
+   "end": 677.276,
+   "f0": 20238,
+   "f1": 20318
+  },
+  {
+   "id": "j03",
+   "scene": "race",
+   "text": "Now it's a race. Every tide takes a little more. The team photographs everything they can, and within about two weeks, the prints are gone forever.",
+   "start": 677.961,
+   "end": 685.673,
+   "f0": 20339,
+   "f1": 20570
+  },
+  {
+   "id": "j04",
+   "scene": "group",
+   "text": "But they have the pictures. Around fifty hollows. Perhaps five people, walking along the mud of a wide river. The tallest, about one meter seventy. The smallest, ninety-three centimeters.",
+   "start": 686.358,
+   "end": 697.162,
+   "f0": 20591,
+   "f1": 20915
+  },
+  {
+   "id": "j05",
+   "scene": "group",
+   "text": "That's about the size of a three-year-old.",
+   "start": 697.772,
+   "end": 699.49,
+   "f0": 20933,
+   "f1": 20985
+  },
+  {
+   "id": "j06",
+   "scene": "when",
+   "text": "And the date? Either about eight hundred and fifty thousand years ago, or about nine hundred and fifty thousand. In the middle of the time when our ancestors were supposed to be nearly gone, or just before it.",
+   "start": 700.25,
+   "end": 711.422,
+   "f0": 21008,
+   "f1": 21343
+  },
+  {
+   "id": "j07",
+   "scene": "others",
+   "text": "And they weren't the only ones. There are traces of people from around that time in Spain. In Italy. In China.",
+   "start": 712.032,
+   "end": 717.927,
+   "f0": 21361,
+   "f1": 21538
+  },
+  {
+   "id": "j08",
+   "scene": "answer",
+   "text": "So here's what solves the puzzle. The number in the theater was never a count of every human on Earth. It only counts the ones whose children's children, in the end, became us.",
+   "start": 718.537,
+   "end": 728.251,
+   "f0": 21556,
+   "f1": 21848
+  },
+  {
+   "id": "j09",
+   "scene": "answer",
+   "text": "The group on the beach may not be in your family tree at all. They may have been another kind of human, walking home beside the river, while somewhere else, our own line hung by a thread.",
+   "start": 728.936,
+   "end": 738.33,
+   "f0": 21868,
+   "f1": 22150
+  },
+  {
+   "id": "j10",
+   "scene": "lucky",
+   "text": "And most of the people who ever lived back then left nobody behind. We don't come from the strongest, or the wisest. We come from the ones whose child woke up in the morning.",
+   "start": 739.015,
+   "end": 748.438,
+   "f0": 22170,
+   "f1": 22453
+  },
+  {
+   "id": "l01",
+   "scene": "verdict",
+   "text": "So, what year did humans almost go extinct?",
+   "start": 751.273,
+   "end": 753.526,
+   "f0": 22538,
+   "f1": 22606
+  },
+  {
+   "id": "l02",
+   "scene": "verdict",
+   "text": "Seventy-four thousand years ago, the volcano? Very probably not. The long walk out of Africa? A real squeeze, but only for the ones who left. Nine hundred thousand years ago? Maybe. That one is still on trial.",
+   "start": 754.136,
+   "end": 765.945,
+   "f0": 22624,
+   "f1": 22978
+  },
+  {
+   "id": "l03",
+   "scene": "agree",
+   "text": "There's no year you can circle on a calendar. But look at what's left when the arguing stops. More than eight billion people, with less variety in their DNA than our cousins, the chimps.",
+   "start": 766.63,
+   "end": 776.347,
+   "f0": 22999,
+   "f1": 23290
+  },
+  {
+   "id": "l04",
+   "scene": "again",
+   "text": "Could it happen again? One bad winter won't finish us now. But the next time you read that some animal is down to its last thousand, don't think of a sad little number. Think of a full theater.",
+   "start": 776.957,
+   "end": 787.375,
+   "f0": 23309,
+   "f1": 23621
+  },
+  {
+   "id": "l05",
+   "scene": "last",
+   "text": "Let's go back there, one last time. The lights are low. Every seat is taken. And nobody in the room knows how much they matter.",
+   "start": 788.06,
+   "end": 794.746,
+   "f0": 23642,
+   "f1": 23842
+  },
+  {
+   "id": "l06",
+   "scene": "last",
+   "text": "Near the front, there's a mother, with a small child asleep on her lap. They've just come through a bad night.",
+   "start": 795.431,
+   "end": 800.615,
+   "f0": 23863,
+   "f1": 24018
+  },
+  {
+   "id": "l07",
+   "scene": "last2",
+   "text": "If she had given up, that seat would be empty.",
+   "start": 801.3,
+   "end": 803.307,
+   "f0": 24039,
+   "f1": 24099
+  },
+  {
+   "id": "l08",
+   "scene": "last2",
+   "text": "And so would yours.",
+   "start": 804.142,
+   "end": 805.092,
+   "f0": 24124,
+   "f1": 24153
+  },
+  {
+   "id": "l09",
+   "scene": "ask",
+   "text": "If you could ask one person in that theater one question, what would it be?",
+   "start": 806.152,
+   "end": 809.562,
+   "f0": 24185,
+   "f1": 24287
+  }
+ ]
+}

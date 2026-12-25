@@ -13,3 +13,4 @@ __pycache__/
 documentaries/doc*/audio/mix/
 documentaries/short*/audio/
 documentaries/doc*/audio/trim/
+documentaries/doc*/audio/fast/
