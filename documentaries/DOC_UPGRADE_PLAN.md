@@ -47,7 +47,8 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
 - Research: primary sources first, cross-check, year + place on every statistic, mark facts vs estimates vs theories vs hypotheticals; never invent anything.
 
 ## Pacing and composition
-- Meaningful visual change every 4–8 s; longer shots for emotional/suspense moments.
+- **Pace (owner, 2026-12-25): faster video and animation, see "FASTER VIDEO" in CLAUDE.md (voice ×1.08, pauses ×0.75, animations 25–30% shorter).**
+- Meaningful visual change every 3–5 s; longer shots for emotional/suspense moments.
 - Alternate wide / medium / close / extreme close; one focal point per frame; reveals land on the key word.
 - No slideshow feel: text cards only as accents over a living scene.
 
