@@ -178,7 +178,7 @@ export const HBar: React.FC<{x: number; y: number; w: number; frac: number; at: 
 /** chapter title card: "CHAPTER 03" + title over a dim drifting background */
 export const ChapterCard: React.FC<{n: number; title: string; d: number}> = ({n, title, d}) => {
   const f = useCurrentFrame(); const o = ramp(f, 0, 14) * (1 - ramp(f, d - 14, d));
-  const line = ramp(f, 8, 40, easeOut); const tt = ramp(f, 14, 36, easeOut);
+  const q = d < 90 ? 0.45 : 1; const line = ramp(f, 8 * q, 40 * q, easeOut); const tt = ramp(f, 14 * q, 36 * q, easeOut);
   return (
     <AbsoluteFill style={{background: '#04070d', opacity: o}}>
       <DarkBg grid={false} tint="40,70,120" seed={'ch' + n} />
