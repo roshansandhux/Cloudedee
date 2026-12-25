@@ -91,3 +91,7 @@ Hope narrator (ElevenLabs, natural speed). Everything drawn and scored in code. 
 
 - **doc15 Humans almost went extinct (13:37, 2026-12-25):** new kit `src/doc/ext.tsx`. `Sh` (in doc15 common) = one shot with its own zoom, 2–4 per line, for the faster pace. `ChapterCard` now speeds up by itself when a card is shorter than 3 s.
   - Lessons: run `mix_short.sh` for long videos in the background (a 110 s limit cut the mix short) and always compare the mix length with the video length; check that every scene name in lines.py exists in a SCENES map (a missing one shows only its name).
+
+- **doc16 Deep ocean (30:31, 2026-12-25):** new kit `src/doc/deep.tsx` (elevator, depth HUD, zones, submersibles, `Pz`). Score `tools/make_doc16_audio.py`: `go(chapter, "line:bed line:bed …")` gives every few lines their own music bed.
+- **doc17 Ice Age winter (12:26, 2026-12-25):** new kit `src/doc/wint.tsx` (tent, windy steppe, killer cards, counting stick, mammoth-bone ring, shell). Score `tools/make_doc17_audio.py`: a tune that is handed from instrument to instrument.
+  - Lessons: stacked instruments on one note can fail the chirp check through their overtones; lower the octave or the filter, never the check. Animal skulls need a clear animal shape (the first bone ring looked human). Queue the next render behind the running one instead of running both.
