@@ -1,6 +1,6 @@
 # short11 – Why Your Printer Won't Copy Money (YouTube Short, 0:34, 1080×1920)
 
-File: deliverables/short11-printer-money/short11-printer-money.mp4 · Narrator: free Kokoro af_heart · Music −19 dB
+File: deliverables/short11-printer-money/short11-printer-money-real.mp4 (realistic 3D version) · Narrator: free Kokoro af_heart · Music −19 dB
 
 ## Title (use #1; vidIQ scores not available, credits are used up)
 1. Your Printer Knows What Money Looks Like
