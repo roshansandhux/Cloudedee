@@ -136,6 +136,7 @@ Claude is writer, director, animator, editor and sound designer.
 | `rocky` | Rocky – talking iron-ore rock in a yellow hard hat, Aussie ("G'day", "Hooroo") (fin20) | red-brown rock, hard hat, little legs (`Rocky` in fin20 kit, not a rig) | offline Kokoro bm_lewis ×1.02 pitched −12% | `kokoro:bm_lewis` |
 | `trusty` | Trusty – the Social Security trust fund, a talking glass jar of gold coins (fin21) | glass jar, gold coins (level drops over the video), TRUST FUND label, round glasses, little legs (`Trusty` in fin21 kit, not a rig) | offline Kokoro bf_isabella ×1.0 | `kokoro:bf_isabella` |
 | `greenie` | Greenie – a talking one-dollar bill, gets sliced up as the dollar is spent (fin22) | green bill, "1" corners, big eyes, little arms/legs, "XX¢ LEFT" tag (`Greenie` in fin22 kit, not a rig) | offline Kokoro af_nova ×1.06 pitched +6% | `kokoro:af_nova` |
+| `dottie` | Dottie – shop owner from 1920, sharp and dry, never forgets a debt (doc19) | brown skin, dark curls (white bun later), teal headband (`dot(age)` in src/doc/tw.tsx) | offline Kokoro af_bella | `kokoro:af_bella` |
 | `testA` | Test Puppet A *(rig test only, not series cast)* | peach skin, blue top, yellow scarf, tuft | — | — |
 | `testB` | Test Puppet B *(rig test only, not series cast)* | brown skin, pink dress, bob hair, yellow bow | — | — |
 
@@ -585,6 +586,13 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - Draws a whole white apple (`Fruit`), never the bitten company logo. Real leaders only as generic non-speaking figures.
 - Built in StickStory-Pack/00-setup/engine/src/videos/doc18-apple (s0–s4, common = short shot list `scene([[line, frac, top, bottom, draw]…])`, Full.tsx, Thumbs.tsx); kit src/doc/pom.tsx. Score tools/make_doc18_audio.py ("start-up" tune whose last note is missing until the final photo), music −22 dB. Voice: free Kokoro af_heart ×1.05.
 - Thumbnails: dark red "IT'S OVER" cracked apple + falling arrow (recommended), blue "GAME OVER" Tess + dead phone, yellow price tag "$5 TRILLION → $0".
+
+### doc19 – "Could You Become a Billionaire With $20 in 1920?" (10:23, 2D cartoon story, FINN EXPLAINS wordmark, video only)
+- Owner pasted another channel's script and wanted **the same script with small changes** (a first version that moved too far away was rejected). **Rule: when the owner says "same script", keep the same story steps in the same order; change only the wording, jokes and characters.** Never copy word for word (copyright strike).
+- Finn (first person, pajamas, ages 14 → 74) with **voice 4 = Kokoro af_nova pitched as a boy (`4-soft` in audio/voice.py), picked by the owner**. New: **Dottie** the shop owner (24 → 84), the moth again. Running gag: $2.35 for a barrel of pickles; the $20 bill says "Series 2017".
+- 8 chapters: Twenty Dollars → Ice on a Stick → The Puzzle Book → Fish and Sand → The Broom → Thirty Supermarkets → Two Guys Named Steve → The Scale (the IBM scale stands on the counter from chapter 2). HUD top right: year + money.
+- IBM ($1M in 1932 → about $1B in 1980) and Coca-Cola results are our own rough estimates, labelled on screen; sources in documentaries/doc19-twenty-dollars/research/sources.md.
+- Built in StickStory-Pack/00-setup/engine/src/videos/doc19-twenty (s1, s2, common, Full); reusable flat-cartoon kit src/doc/tw.tsx + tw2.tsx (Fig rig that ages, Street eras 1926–2012, shop, bank, beach, supermarket, garage). Score tools/make_doc19_audio.py, music −22 dB.
 
 ### short01 / short02 – standalone vertical Shorts (owner briefs 2026-12-20, Hope narrator, music −19 dB, no channel intro)
 - **short01 "What Happens to Your Debt When You Die?"** (1:05): first frame "YOU DIED. / YOU OWE $100,000.", gravestone → family vs bank → eraser fails → ESTATE box (money/house/car) → creditors first → $100K − $20K bars → $80K dissolves UNPAID → kids shield → co-signer/joint card → community-property map → repo truck → collector call → belongings vs bills. Captions: numbers yellow, debt words red. Tag "U.S. law — exceptions apply · not legal advice". Sources CFPB + FTC.
