@@ -71,7 +71,7 @@ def F():   # seen from inside the scanner, through the glass
         a=ez(u,.0,1.5); z=ez(t,cp('p07',3)-.2,cp('p07',3)+.5); lo=mix((1.9,-2.2,.55),(-.7,-1.1,.9),a); lo=mix(lo,(-.9,-.8,1.35),z); to=mix((-.3,.1,3),c,.35+.65*a); cam(lo,to,46-6*z,-14+10*a,c,1.6)
     return f
 def G():   # laptop refuses to open the picture
-    studio(); r,h=laptop((0,.2,0)); h.rotation_euler=(-.28,0,0); pic(3.14,1.96,tex(TX+'app.png',.3,.95),h,(0,-.06,1.14),(pi/2,0,0),n=1); pu=pic(2.3,1.075,tex(TX+'popup.png',.3,1.05),h,(0,-.09,1.15),(pi/2,0,0),n=1); H=person((-.05,-4.5,-2.3),pi,nohead=True); t0=st('p08')
+    studio(); r,h=laptop((0,.2,0)); h.rotation_euler=(-.28,0,0); pic(3.14,1.96,tex(TX+'app.png',.3,.95),h,(0,-.06,1.14),(pi/2,0,0),n=1); pu=pic(2.3,1.075,tex(TX+'popup.png',.3,1.05),h,(0,-.09,1.15),(pi/2,0,0),n=1); H=person((-.05,-5.0,-2.6),pi,nohead=True); t0=st('p08')
     def f(t):
         u=t-t0; tp=cp('p08',2)-.02; s=pop(t,tp,.3); pu.scale=(max(.001,s),)*3; pu.hide_render=s<=0; pu.location.x=.05*math.sin(max(0,t-tp)*40)*math.exp(-max(0,t-tp)*6)
         H.reset(); k=ez(t,tp+.05,tp+.3); H.look(-.1,.32-.1*k,.08*k,0,.10); 
