@@ -1,0 +1,194 @@
+{
+ "title": "What If You Bought the Moon?",
+ "names": {
+  "N": "Narrator",
+  "you": "You",
+  "gloria": "Gloria",
+  "lawyer": "Lawyer"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "What if you bought the Moon?",
+   "sec": "THE DEAL"
+  },
+  {
+   "who": "N",
+   "text": "It's two in the morning. You can't sleep.",
+   "sec": "THE DEAL"
+  },
+  {
+   "who": "N",
+   "text": "And there it is. One Moon. Slightly used.",
+   "sec": "THE DEAL"
+  },
+  {
+   "who": "you",
+   "text": "Free delivery?!",
+   "sec": "THE DEAL"
+  },
+  {
+   "who": "N",
+   "text": "You click buy.",
+   "sec": "THE DEAL",
+   "gap": 0.7
+  },
+  {
+   "who": "N",
+   "text": "Congratulations. You own thirty-eight million square kilometres of dust.",
+   "sec": "THE DEAL"
+  },
+  {
+   "who": "N",
+   "text": "That's bigger than Africa. With worse parking.",
+   "sec": "THE DEAL"
+  },
+  {
+   "who": "N",
+   "text": "By breakfast, you're charging rent.",
+   "sec": "THE LANDLORD"
+  },
+  {
+   "who": "you",
+   "text": "Moonlight isn't free, Gloria.",
+   "sec": "THE LANDLORD"
+  },
+  {
+   "who": "gloria",
+   "text": "I'll close my curtains.",
+   "sec": "THE LANDLORD"
+  },
+  {
+   "who": "N",
+   "text": "You bill the poets. You bill the wolves.",
+   "sec": "THE LANDLORD"
+  },
+  {
+   "who": "N",
+   "text": "The wolves do not pay.",
+   "sec": "THE LANDLORD"
+  },
+  {
+   "who": "N",
+   "text": "Then someone knocks.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "lawyer",
+   "text": "Are you the owner of the Moon?",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "you",
+   "text": "Who's asking?",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "lawyer",
+   "text": "Everybody.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "N",
+   "text": "In 1967, countries signed the Outer Space Treaty.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "N",
+   "text": "No nation can claim the Moon. Not one.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "you",
+   "text": "But I'm not a nation. I'm a guy in slippers.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "N",
+   "text": "People have tried that. Novelty Moon deeds have been sold for decades.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "N",
+   "text": "No government has to honour a single one.",
+   "sec": "THE CATCH"
+  },
+  {
+   "who": "N",
+   "text": "So you go up there to defend your property.",
+   "sec": "THE VISIT"
+  },
+  {
+   "who": "N",
+   "text": "By day, it's hot enough to boil water. By night, it's colder than Antarctica.",
+   "sec": "THE VISIT"
+  },
+  {
+   "who": "N",
+   "text": "And the Apollo crews left ninety-six bags of human waste.",
+   "sec": "THE VISIT"
+  },
+  {
+   "who": "you",
+   "text": "Is that... a toilet bag?",
+   "sec": "THE VISIT"
+  },
+  {
+   "who": "N",
+   "text": "It is.",
+   "sec": "THE VISIT"
+  },
+  {
+   "who": "N",
+   "text": "Worse, your Moon is leaving. Almost four centimetres further away, every year.",
+   "sec": "THE VISIT"
+  },
+  {
+   "who": "you",
+   "text": "Come back! I have a receipt!",
+   "sec": "THE VISIT",
+   "gap": 1.0
+  },
+  {
+   "who": "N",
+   "text": "Then you turn around.",
+   "sec": "THE VIEW"
+  },
+  {
+   "who": "N",
+   "text": "Everyone you've ever met is on that little blue ball.",
+   "sec": "THE VIEW"
+  },
+  {
+   "who": "N",
+   "text": "And every one of them is looking up at your Moon. For free.",
+   "sec": "THE VIEW",
+   "gap": 0.7
+  },
+  {
+   "who": "N",
+   "text": "You go home. You tear up the deed.",
+   "sec": "THE VIEW"
+  },
+  {
+   "who": "gloria",
+   "text": "So who owns it now?",
+   "sec": "THE VIEW"
+  },
+  {
+   "who": "you",
+   "text": "Everybody.",
+   "sec": "THE VIEW"
+  },
+  {
+   "who": "N",
+   "text": "Then your phone buzzes.",
+   "sec": "THE VIEW"
+  },
+  {
+   "who": "N",
+   "text": "One Sun. Slightly used.",
+   "sec": "THE VIEW"
+  }
+ ]
+}
