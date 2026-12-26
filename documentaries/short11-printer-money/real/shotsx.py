@@ -22,11 +22,11 @@ def C():   # point of view: hand lays the banknote on the glass, lid shuts, scre
     def f(t):
         u=t-t0; H.reset(); H.look(pitch=.6); H.root=Matrix.Translation((-.35,-4.95,-.35))@Matrix.Rotation(pi,4,'Z')
         if u<1.12:
-            q=ez(u,-.15,.38); r=ez(u,.42,.66); w=mix((1.7,-3.3,3.0),(1.05,-1.45,2.42),q); w=mix(w,(2.6,-3.2,2.9),r)
+            q=ez(u,-.15,.38); r=ez(u,.42,.66); w=mix((1.7,-3.2,3.35),(1.05,-1.45,2.72),q)+V((0,0,.30*math.sin(math.pi*min(1,max(0,q)))-.30*ez(u,.24,.42))); w=mix(w,(2.6,-3.2,2.9),r)
             H.arm('R',w,(1,-.3,-.7),(-.62,.72,-.30),(-.35,-.15,-1)); H.fingers('R',**PINCH)
             lid=1.22*(1-ez(u,.5,.90)); P.lid.rotation_euler=(-lid,0,0); e=P.r.matrix_world@P.lid.location+V((0,-3.95*math.cos(lid),3.95*math.sin(lid)+.1))
             H.arm('L',e+V((-1.55,-1.15,.50)),(-1,-.2,-.6),(.25,.95,-.1),(0,.25,-1)); H.fingers('L',**FLAT)
-            H.solve(); c,fd,nn=H.hand('R'); g=mix(c+V((-.45,.32,-.08)),PY,ez(u,.30,.42)); n.location=g if u<.42 else PY; n.rotation_euler=mix((.18,.12,.45),(0,0,.12),ez(u,.25,.42)); n.hide_render=lid<.05; P.say('scan' if u>.95 else 'ready')
+            H.solve(); c,fd,nn=H.hand('R'); g=mix(c+V((-.45,.32,-.02)),PY,ez(u,.24,.42)); g.z=max(g.z,2.12-.32*ez(u,.27,.42)); n.location=g if u<.42 else PY; n.rotation_euler=mix((.05,.03,.40),(0,0,.12),ez(u,.05,.40)); n.hide_render=lid<.05; P.say('scan' if u>.95 else 'ready')
             cam((-.75+u*.35,-5.0+u*.35,7.6-u*.5),(.25,-1.0+u*.2,1.5),50,-7+u*5,(.1,-.6,1.8),2.6)
         else:
             v=u-1.12; H.arm('R',(2.9,-3.6,2.2),(1,-.3,-.7),(-.5,.8,.1),(0,0,-1)); H.arm('L',(-3.2,-3.4,2.2),(-1,-.3,-.7),(.4,.8,.1),(0,0,-1)); P.lid.rotation_euler=(0,0,0); n.hide_render=True; P.say('nope' if v>.06 else 'scan'); z=out(v,.0,.5); cam((.6+.4*z,-7.6+1.4*z+v*.3,3.2-.6*z),(1.25,-2.1,1.15),33,-5+4*z,(1.45,-2.15,1.2),2.4)
@@ -71,12 +71,12 @@ def F():   # seen from inside the scanner, through the glass
         a=ez(u,.0,1.5); z=ez(t,cp('p07',3)-.2,cp('p07',3)+.5); lo=mix((1.9,-2.2,.55),(-.7,-1.1,.9),a); lo=mix(lo,(-.9,-.8,1.35),z); to=mix((-.3,.1,3),c,.35+.65*a); cam(lo,to,46-6*z,-14+10*a,c,1.6)
     return f
 def G():   # laptop refuses to open the picture
-    studio(); r,h=laptop((0,.2,0)); h.rotation_euler=(-.28,0,0); pic(3.14,1.96,tex(TX+'app.png',.3,.95),h,(0,-.06,1.14),(pi/2,0,0),n=1); pu=pic(2.3,1.075,tex(TX+'popup.png',.3,1.05),h,(0,-.09,1.15),(pi/2,0,0),n=1); H=person((-2.15,-4.0,-1.6),pi); t0=st('p08')
+    studio(); r,h=laptop((0,.2,0)); h.rotation_euler=(-.28,0,0); pic(3.14,1.96,tex(TX+'app.png',.3,.95),h,(0,-.06,1.14),(pi/2,0,0),n=1); pu=pic(2.3,1.075,tex(TX+'popup.png',.3,1.05),h,(0,-.09,1.15),(pi/2,0,0),n=1); H=person((-.05,-4.5,-2.3),pi,nohead=True); t0=st('p08')
     def f(t):
         u=t-t0; tp=cp('p08',2)-.02; s=pop(t,tp,.3); pu.scale=(max(.001,s),)*3; pu.hide_render=s<=0; pu.location.x=.05*math.sin(max(0,t-tp)*40)*math.exp(-max(0,t-tp)*6)
         H.reset(); k=ez(t,tp+.05,tp+.3); H.look(-.1,.32-.1*k,.08*k,0,.10); 
-        for q,x in (('R',1),('L',-1)): H.arm(q,(.60*x-.05,-1.95-.1*k,.78+.75*k*(q=='R')),(x,-.2,-.5),(-.25*x,.95,-.12+.6*k*(q=='R')),(0,.1,-1)); H.fingers(q,curl=[.35+.18*math.sin(t*19+i*2+x)*(1-k) for i in range(4)],spread=.05,thumb=(.2,.2,.1))
-        H.apply(); cam((1.5-u*.25,-5.2+u*.35,6.2-u*.3),(.0,.75,1.45),44,4-u*2,(0,1.2,1.4),1.5)
+        for q,x in (('R',1),('L',-1)): H.arm(q,(.88*x-.05,-1.95-.1*k,.78+.75*k*(q=='R')),(x,-.2,-.5),(-.25*x,.95,-.12+.6*k*(q=='R')),(0,.1,-1)); H.fingers(q,curl=[.35+.18*math.sin(t*19+i*2+x)*(1-k) for i in range(4)],spread=.05,thumb=(.2,.2,.1))
+        H.apply(); cam((.55-u*.2,-5.0+u*.35,5.7-u*.3),(.0,.35,1.15),40,3-u*2,(0,1.2,1.4),1.5)
     return f
 def case(loc=(0,0,0),rot=0):
     r=emp(None,loc,(0,0,rot)); m=plastic('#14161a',.36,.25); e=plain('#59626a',.3,.9); box((2.7,2.0,1.35),m,r,(0,0,.70),r=.07); 
