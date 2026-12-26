@@ -605,6 +605,10 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - New reusable 3D kit: documentaries/short11-printer-money/blender/lib.py (**3D Finn** with green shirt + red bow tie, **the Printer** = character with pixel eyes that turn angry or show "NOPE", sheets, text, camera, easing). Every shot = a function in shots.py; how to rebuild in README.md there. The banknote is invented ("Bank of Finn, not real money").
 - Voice: free Kokoro af_heart ×1.05. Score: tools/make_short11_audio.py, music −19 dB. Captions: small bold white, key words yellow (compose.py).
 
+### short12 – "Every Trader vs The Market (Wait for Ruth)" (0:14, vertical cartoon meme, no narration)
+- Owner sent another creator's meme and said "This also". We made our own version of the same kind of joke: **Market** = angry red candlestick in a tie with boxing gloves, **Trader** = Tyler with a red cap and a huge grin, **Ruth** = INDEX FUND since 1994, who gets tea. Punches -20% → -99%, "just a dip", payday, "buy the dip!".
+- Bold black-outline flat style, all SVG: StickStory-Pack/00-setup/engine/src/videos/short12-market/Short.tsx. Sound: tools/make_short12_audio.py. Text: documentaries/short12-market-vs-trader/youtube.md. Made-up numbers.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.

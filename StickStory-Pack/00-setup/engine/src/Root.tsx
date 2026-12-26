@@ -74,6 +74,7 @@ import { Short07Dollar, SHORT07_DUR } from "./videos/short07-dollar/Short";
 import { Short08Visa, SHORT08_DUR } from "./videos/short08-visa/Short";
 import { Short09Buyback, SHORT09_DUR } from "./videos/short09-buyback/Short";
 import { Short10Inflation, SHORT10_DUR } from "./videos/short10-inflation/Short";
+import { Short12Market, SHORT12_DUR } from "./videos/short12-market/Short";
 import { Doc03Short2, DOC03_SHORT2_DUR } from "./videos/doc03-ancient/shorts/Short2";
 import { Doc04Full, DOC04_FULL_DUR } from "./videos/doc04-insurance/Full";
 import { Doc04Thumb1, Doc04Thumb2, Doc04Thumb3 } from "./videos/doc04-insurance/Thumbs";
@@ -279,6 +280,7 @@ export const Root: React.FC = () => <>
       <Composition id="Short08Visa" component={Short08Visa} durationInFrames={SHORT08_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Short09Buyback" component={Short09Buyback} durationInFrames={SHORT09_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Short10Inflation" component={Short10Inflation} durationInFrames={SHORT10_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
+      <Composition id="Short12Market" component={Short12Market} durationInFrames={SHORT12_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Doc03Short2" component={Doc03Short2} durationInFrames={DOC03_SHORT2_DUR} fps={30} width={1080} height={1920} defaultProps={{withAudio: true}} />
       <Composition id="Doc03Full" component={Doc03Full} durationInFrames={DOC03_FULL_DUR} fps={30} width={1920} height={1080} defaultProps={{withAudio: true}} />
       <Composition id="Doc03KitTest" component={Doc03KitTest} width={1920} height={1080} fps={30} durationInFrames={40} />
