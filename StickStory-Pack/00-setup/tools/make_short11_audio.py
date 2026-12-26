@@ -23,7 +23,7 @@ drone(A - 12, s('p11'), s('p14') - .1, .05, 240); groove(s('p12'), s('p14') - .1
 groove(s('p14') - .05, s('p15') - .1, [A]); pad([57, 60, 64, 71], s('p15'), DUR - .6, .07, 700, .3); heart(s('p15') + .35, .22); heart(s('p15') + .95, .16)
 # effects
 for i in range(3): tom(.05 + i * .5, .22, 110 + i * 14); swoop(.30 + i * .5, .035, True, .35)
-swoop(s('p03') + .2, .03, True, .4); thud(s('p03') + .90, .4); [beep(s('p03') + 1.12 + k * .13, 330 - 60 * k, .08, .11) for k in range(2)]; swoop(s('p03') + 1.5, .06, True, .4); thud(s('p03') + 1.38, .25)
+swoop(s('p03') + .2, .03, True, .4); thud(s('p03') + .90, .4); [beep(s('p03') + 1.12 + k * .13, 330 - 60 * k, .08, .11) for k in range(2)]
 for k in range(3): keyclick(s('p04') + .1 + k * .28, .035)
 swoop(s('p05') + .4, .04, False, .9)
 for k in range(6): synapse(s('p06') + .12 + k * .16, 57 + (0, 3, 5, 7, 10, 12)[k], .07, -.3 + k * .12)
