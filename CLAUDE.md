@@ -599,6 +599,12 @@ scripts/beats.py           beat/onset times + frame numbers of any audio  (npm r
 - short04 falling asleep (sleep science), short05 fake memories (memory science), short06 "Why CEOs Can Get Fired From Their Own Company" (Cluck & Co., 20% stake, dual-class 71% votes), short07 "$1 salary" (Banana Co., $0.92 net pay vs $1.29 banana, stock = real pay), short08 Visa (generic NETWORK card, 4 players, ≈234B transactions FY2024, Visa isn't the lender), short09 buybacks (10-slice pizza → 12.5%, S&P 500 2024 ≈ $942.5B), short10 "Why Governments Actually Want Some Inflation" (2% targets Fed/ECB/BoE, deflation spiral, debt, buffer, balance).
 - Code StickStory-Pack/00-setup/engine/src/videos/short04…short10-*, shared helpers src/videos/shortkit/sk.tsx (makeCaptions, Head, Tag, Glow, Motes…); scores tools/make_short04…10_audio.py (on tools/shorts_base.py) + tools/mix_short.sh; audio/script/youtube.md in documentaries/short04…short10-*. Recommended upload order: CEO, $1 salary, fake memories, Visa, asleep, buybacks, inflation (brief suggested the 2 neuroscience Shorts could go on another channel).
 
+### short11 – "Your Printer Knows What Money Looks Like" (0:34, vertical Short, FIRST ONE IN REAL 3D with Blender)
+- Owner sent another creator's Short and asked for an exact copy. Rule we follow: **same topic, pace and kind of animation, but always our own script, shots and characters** (copying word for word risks a copyright strike).
+- Story: printer prints anything → "NOPE" to money → hidden rings → photo apps → secret black box → twist: many color laser printers sign pages with tiny yellow dots → "it might remember you".
+- New reusable 3D kit: documentaries/short11-printer-money/blender/lib.py (**3D Finn** with green shirt + red bow tie, **the Printer** = character with pixel eyes that turn angry or show "NOPE", sheets, text, camera, easing). Every shot = a function in shots.py; how to rebuild in README.md there. The banknote is invented ("Bank of Finn, not real money").
+- Voice: free Kokoro af_heart ×1.05. Score: tools/make_short11_audio.py, music −19 dB. Captions: small bold white, key words yellow (compose.py).
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
