@@ -105,14 +105,14 @@ def J():   # lights out, the printer wakes up
         u=t-t0; P.say('blink' if u<.36 or .80<u<.88 else 'eye'); s.data.energy=16 if u>.36 else 2; cam((-1.6+u*1.7,-7.8+u*2.1,2.6-u*.3),(1.15+.2*u,-2,1.15),34,-6+u*4,(1.45,-2.1,1.2),1.8)
     return f
 def K():   # a page slides out, then the camera dives to the paper: tiny yellow dots
-    studio(.8); P=Printer(); P.say('print'); p=paper('doc',None,w=2.1,bend=.006); ds=dots(p,2.1,.011,1.1); t0=st('p12'); t1=cp('p12',2)
+    studio(.8); P=Printer(); P.say('print'); p=paper('doc',None,w=2.1,bend=.006); ds=dots(p,2.1,.0185,.92,'#ffc400'); t0=st('p12'); t1=cp('p12',2)
     def f(t):
         u=t-t0; y=out(t,t0-.05,.8)*2.55; p.location=(0,-1.0-y,.42); p.rotation_euler=(.03,0,.02*ez(u,.1,.8))
         for k,(o,i,j) in enumerate(ds): s=pop(t,t1+.10+i*.06+j*.012,.22); o.scale=(max(.001,s),)*3; o.hide_render=s<=0
         z=ez(t,t1-.75,t1+.45); lo=mix((-2.6+u*.3,-9.2,5.0),(-.75+.12*u,-6.2,2.35),z); to=mix((.2,-2.9,.7),(-.02,-4.22,.36),z); cam(lo,to,38,-5+7*z,to,2.4)
     return f
-def dots(p,w,r,e=2.2):
-    h=w*4/3; R=random.Random(12); m=glow('#ffd800',e); o=[]
+def dots(p,w,r,e=2.2,cl='#ffd800'):
+    h=w*4/3; R=random.Random(12); m=glow(cl,e); o=[]
     for i in range(15):
         for j in range(8):
             if R.random()<.52 or i in (0,14) and j%2==0: o.append((cyl(r,r,.003,m,p,((-.36+i*.0514)*w,(-.40+j*.036)*h,.012+.0)),i,j))
