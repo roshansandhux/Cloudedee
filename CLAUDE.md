@@ -135,8 +135,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `inkorama/dinos` (9:16, 16:9), same engine as the Moon video. Creatures in `dino.js`, 2D scenes in `flat.js`, cameras in `cams.js`, shots in `s1.js`–`s3.js`.
 - Cast: You, Gloria, Warden Pym (parking, "$60"), Dr. Fossett, Steve (T. rex), Duchess (raptor). Ends on a mammoth in the parking space.
 - Short (59 s, 9:16): `inkorama/dinos-short`. `cut.py` cuts lines from the long video's voice track (no new credits); other files are links into `dinos`.
-- 3D-model test (59 s, 9:16): `inkorama/dinos-3d`, same voices, Sketchfab dinosaurs/cars/trees/town + ink people. `python3 fetch.py` gets the models
-  (not in git), `m3d.js` loads/poses them, `credits.md` = text the description must carry. Skip game rips, re-uploads and AI-made (Tripo) models.
+- Style decision: the owner tried downloaded 3D models and chose the all-cartoon, code-drawn look. Don't use downloaded models.
 - Thumbnails: `python3 brand.py` (bright style from `paint.js`). YouTube text in `youtube.md`. Voices used about 4.6k credits.
 
 ### ep00 – Pipeline test (not published)
@@ -149,6 +148,3 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
   headless Chrome under `/opt/pw-browsers` when present (on the owner's computer Remotion downloads its own).
 - Contact sheets need a system `ffmpeg` (the Remotion one has no `tile` filter); skipped gracefully if missing.
 - ElevenLabs plan: Starter, 80,017 credits/month. ep01 used ≈ 11.4k credits (158 lines); ≈ 54.9k left after ep01 (2026-11-24).
-- Sketchfab: `node scripts/sketchfab.mjs search|info|download` (downloads need the owner's API token, saved as a network secret for
-  `api.sketchfab.com`, header `Authorization: Token …`; never in the repo). Series rule 1 still applies: use models as drawing reference,
-  not in Cloudedee episodes, unless the owner says otherwise. Anything used in a video needs a licence that allows it + credit in the description.

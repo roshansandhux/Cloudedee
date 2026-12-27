@@ -1,1 +1,0 @@
-../dinos/dino.js
