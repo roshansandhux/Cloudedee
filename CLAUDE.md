@@ -135,6 +135,8 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `inkorama/dinos` (9:16, 16:9), same engine as the Moon video. Creatures in `dino.js`, 2D scenes in `flat.js`, cameras in `cams.js`, shots in `s1.js`–`s3.js`.
 - Cast: You, Gloria, Warden Pym (parking, "$60"), Dr. Fossett, Steve (T. rex), Duchess (raptor). Ends on a mammoth in the parking space.
 - Short (59 s, 9:16): `inkorama/dinos-short`. `cut.py` cuts lines from the long video's voice track (no new credits); other files are links into `dinos`.
+- 3D-model test (59 s, 9:16): `inkorama/dinos-3d`, same voices, Sketchfab dinosaurs/cars/trees/town + ink people. `python3 fetch.py` gets the models
+  (not in git), `m3d.js` loads/poses them, `credits.md` = text the description must carry. Skip game rips, re-uploads and AI-made (Tripo) models.
 - Thumbnails: `python3 brand.py` (bright style from `paint.js`). YouTube text in `youtube.md`. Voices used about 4.6k credits.
 
 ### ep00 – Pipeline test (not published)
