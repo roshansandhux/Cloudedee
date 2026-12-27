@@ -147,6 +147,13 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
   Story extras: grandma's sweater is a $4 shop sweater, Finn's tuna sandwich "from last Tuesday", the mayor's false moustache, soup with an eye. Voice about 3,085 credits.
 - Rebuild the short: `toi/lie-city/make.sh` (~4 min). Check one shot: `node strip.js name t1 t2 ...`; all shots: `./sheets.sh 3`. Voice: Michael C. Vincent `uju3wxzG5OhpWcoi3SMy`, about 556 credits.
 
+### Standalone (not Cloudedee canon): "What If Every Lie Made You TALLER?" (18:43)
+- `toi/lie-city-2`: the full remake of the Lie City idea with a new script (`script.md`, lines a01-p16), same cast, city and narrator as `toi/lie-city`.
+- Shots in `p1.js`-`p7.js` (parts a-p, tied to line ids: `sc('m12:3', ...)` = phrase 3 of line m12). Helpers: `base.js` (timing, seated pose), `sets.js` (studio, class, gym), `cast2.js` (extra people, props),
+  `home.js` (Grandma's kitchen, door frame with pencil lines), `draw2.js` (bus to hold, bus inside, dog, goose, cathedral). `cues.py` = sounds and music.
+- Rebuild: `make.sh` (~1 hour; restores `vo.wav` from `vo.mp3`). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`. Voice cost 8,727 credits: never generate it again.
+- Story facts: Grandma knew you hated the duck sweater; her own Sunday lies ("Of course") are on the other side of the door frame. She ends small enough to rest her head on your shoulder. The mayor ends at 92 cm with his hat on his nose. Last joke: a dog really eats the homework.
+
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
