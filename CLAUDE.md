@@ -126,6 +126,11 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Locations used (don't repeat as-is): night apartment w/ TV, day apartment, kitchen/fridge, destroyed city (day/sunset/night/dawn),
   Mega Saver supermarket, back room, rooftop at sunset, Mama Mozza's exterior + interior, secret lab.
 
+### Standalone (not Cloudedee canon): "What If You Bought the Moon?"
+- Made with the `inkorama-animation` skill, not Remotion. Short: `inkorama/moon` (90 s, 9:16). Long: `inkorama/moon-long` (9:34, 16:9).
+- Long version: shots in `s1.js`–`s3.js` keyed to line ids in `script.txt`; helpers in `kit.js`; sets in `sets2.js`; inserts in `art2.js`.
+- Rebuild: `voice/build_vo.py` → skill `render.py … video --fps 30` (~40 min) → `music.py` → skill `sound.py … --music out/score.wav`.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
