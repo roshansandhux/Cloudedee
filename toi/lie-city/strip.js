@@ -1,0 +1,2 @@
+// node strip.js name t1 t2 ... : stills side by side for checking
+const S=require('./story.js'),{createCanvas}=require('./kit.js'),fs=require('fs');const [,,n,...T]=process.argv,cv=createCanvas(1920,1080),c=cv.getContext('2d'),o=createCanvas(640*3,360*Math.ceil(T.length/3)),q=o.getContext('2d');T.forEach((t,i)=>{S.draw(cv,c,Math.round(t*30));q.drawImage(cv,i%3*640,(i/3|0)*360,640,360)});fs.writeFileSync(`out/${n}.jpg`,o.toBuffer('image/jpeg',85));

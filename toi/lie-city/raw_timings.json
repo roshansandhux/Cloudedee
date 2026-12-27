@@ -1,0 +1,263 @@
+{
+ "duration": 55.2,
+ "phrases": [
+  {
+   "id": "p1",
+   "start": 0.02,
+   "end": 0.72,
+   "heard": "In this city"
+  },
+  {
+   "id": "p2",
+   "start": 1.0,
+   "end": 2.6,
+   "heard": "Every lie makes you taller."
+  },
+  {
+   "id": "p3",
+   "start": 3.14,
+   "end": 4.28,
+   "heard": "You're the shortest kid here."
+  },
+  {
+   "id": "p4",
+   "start": 4.66,
+   "end": 5.94,
+   "heard": "so everyone trusts you."
+  },
+  {
+   "id": "p5",
+   "start": 6.36,
+   "end": 7.18,
+   "heard": "Your teacher says,"
+  },
+  {
+   "id": "p6",
+   "start": 7.4,
+   "end": 8.56,
+   "heard": "This test will be easy."
+  },
+  {
+   "id": "p7",
+   "start": 9.02,
+   "end": 10.38,
+   "heard": "Her head goes through the ceiling."
+  },
+  {
+   "id": "p8",
+   "start": 10.8,
+   "end": 12.88,
+   "heard": "The car salesman steps over traffic."
+  },
+  {
+   "id": "p9",
+   "start": 13.22,
+   "end": 13.78,
+   "heard": "and the mayor"
+  },
+  {
+   "id": "p10",
+   "start": 14.16,
+   "end": 15.8,
+   "heard": "Nobody has seen his face in year."
+  },
+  {
+   "id": "p11",
+   "start": 15.98,
+   "end": 16.12,
+   "heard": "[static]"
+  },
+  {
+   "id": "p12",
+   "start": 16.52,
+   "end": 18.32,
+   "heard": "Then your grandma gives you a sweater."
+  },
+  {
+   "id": "p13",
+   "start": 18.7,
+   "end": 19.8,
+   "heard": "I knitted it myself."
+  },
+  {
+   "id": "p14",
+   "start": 20.14,
+   "end": 20.62,
+   "heard": "Do you love it?"
+  },
+  {
+   "id": "p15",
+   "start": 21.06,
+   "end": 21.96,
+   "heard": "I love it."
+  },
+  {
+   "id": "p16",
+   "start": 22.36,
+   "end": 23.32,
+   "heard": "2 centimeters"
+  },
+  {
+   "id": "p17",
+   "start": 23.7,
+   "end": 24.22,
+   "heard": "at school."
+  },
+  {
+   "id": "p18",
+   "start": 24.62,
+   "end": 25.66,
+   "heard": "Did you eat my sandwich?"
+  },
+  {
+   "id": "p19",
+   "start": 26.0,
+   "end": 26.4,
+   "heard": "No?"
+  },
+  {
+   "id": "p20",
+   "start": 26.72,
+   "end": 27.32,
+   "heard": "1 meter"
+  },
+  {
+   "id": "p21",
+   "start": 27.74,
+   "end": 28.7,
+   "heard": "Are you okay up there?"
+  },
+  {
+   "id": "p22",
+   "start": 28.98,
+   "end": 29.74,
+   "heard": "I'm fine."
+  },
+  {
+   "id": "p23",
+   "start": 30.08,
+   "end": 32.06,
+   "heard": "And that's the biggest lie of all."
+  },
+  {
+   "id": "p24",
+   "start": 32.56,
+   "end": 33.22,
+   "heard": "by sunset"
+  },
+  {
+   "id": "p25",
+   "start": 33.52,
+   "end": 34.78,
+   "heard": "your head is above the clouds."
+  },
+  {
+   "id": "p26",
+   "start": 34.96,
+   "end": 35.1,
+   "heard": "[static]"
+  },
+  {
+   "id": "p27",
+   "start": 35.48,
+   "end": 36.28,
+   "heard": "And there he is."
+  },
+  {
+   "id": "p28",
+   "start": 36.66,
+   "end": 37.06,
+   "heard": "the mayor"
+  },
+  {
+   "id": "p29",
+   "start": 37.56,
+   "end": 38.1,
+   "heard": "All alone."
+  },
+  {
+   "id": "p30",
+   "start": 38.68,
+   "end": 39.54,
+   "heard": "How do I get down?"
+  },
+  {
+   "id": "p31",
+   "start": 40.0,
+   "end": 40.78,
+   "heard": "No idea."
+  },
+  {
+   "id": "p32",
+   "start": 40.94,
+   "end": 41.46,
+   "heard": "he says."
+  },
+  {
+   "id": "p33",
+   "start": 41.72,
+   "end": 42.82,
+   "heard": "And he grows again."
+  },
+  {
+   "id": "p34",
+   "start": 43.14,
+   "end": 43.6,
+   "heard": "So"
+  },
+  {
+   "id": "p35",
+   "start": 44.0,
+   "end": 44.62,
+   "heard": "he knows."
+  },
+  {
+   "id": "p36",
+   "start": 45.1,
+   "end": 46.6,
+   "heard": "You bend down to grandma's window."
+  },
+  {
+   "id": "p37",
+   "start": 47.14,
+   "end": 47.56,
+   "heard": "Grandma?"
+  },
+  {
+   "id": "p38",
+   "start": 48.04,
+   "end": 49.0,
+   "heard": "I hate the sweater."
+  },
+  {
+   "id": "p39",
+   "start": 49.4,
+   "end": 50.28,
+   "heard": "And down you go."
+  },
+  {
+   "id": "p40",
+   "start": 50.62,
+   "end": 51.38,
+   "heard": "She smiles."
+  },
+  {
+   "id": "p41",
+   "start": 51.66,
+   "end": 52.2,
+   "heard": "I know."
+  },
+  {
+   "id": "p42",
+   "start": 52.4,
+   "end": 52.92,
+   "heard": "I bought it."
+  },
+  {
+   "id": "p43",
+   "start": 53.32,
+   "end": 55.0,
+   "heard": "And grandma gets a lot shorter."
+  }
+ ]
+}

@@ -138,6 +138,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Style decision: the owner tried downloaded 3D models and chose the all-cartoon, code-drawn look. Don't use downloaded models.
 - Thumbnails: `python3 brand.py` (bright style from `paint.js`). YouTube text in `youtube.md`. Voices used about 4.6k credits.
 
+### Standalone (not Cloudedee canon): "In This City, Every LIE Makes You TALLER"
+- `toi/lie-city` (63 s, 16:9), made with the `toi-style` engine: 2D characters in a 3D city with film cameras. Possible longer version if the owner likes it.
+- `kit.js` = cast, city, clouds, perspective cut-outs; `story.js` = 35 shots timed from `timings.json`; `cues.json` = sound and music; `retime.py` adds pauses to the voice.
+- Cast: Pip (hero, curly hair, duck sweater), Grandma, Teacher, Car salesman, Mayor (top hat with a bird nest), Finn. Growth rule: lies make you taller, truth shrinks you.
+- Rebuild: `toi/lie-city/make.sh` (~4 min). Check one shot: `node strip.js name t1 t2 ...`; all shots: `./sheets.sh 3`. Voice: Michael C. Vincent `uju3wxzG5OhpWcoi3SMy`, about 556 credits.
+
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).

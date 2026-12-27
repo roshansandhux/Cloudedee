@@ -51,9 +51,10 @@ function ik(a, b, l1, l2, bend) { // two-bone solve; returns joint and reachable
 const cap = (c, x0, y0, x1, y1, w, ink, fill) => { c.lineCap = 'round'; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = INK; c.lineWidth = w + ink * 2; c.stroke(); c.strokeStyle = fill; c.lineWidth = w; c.stroke(); };
 
 // hand poses: finger angles (deg from hand direction), finger lengths, thumb angle, thumb length
+let SKIN = null; // set per figure from CAST.x.skin = [light, mid, dark]
 const HANDS = { rest: [[-20, 0, 20], [27, 31, 26], -62, 22], open: [[-34, -3, 28], [42, 47, 41], -84, 38], fist: [[-26, 0, 26], [12, 14, 12], -40, 16], point: [[-8, 14, 30], [50, 12, 10], -50, 18], grip: [[-22, 0, 22], [18, 20, 18], -70, 24], flat: [[-14, 0, 14], [44, 50, 44], -58, 34] };
 function hand(c, x, y, ang, pose, side, ink, sc = 1) {
-  const h = typeof pose === 'string' ? HANDS[pose] : pose, skin = '#f1ebf8'; c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, side * sc); ink /= sc;
+  const h = typeof pose === 'string' ? HANDS[pose] : pose, skin = SKIN ? SKIN[1] : '#f1ebf8'; c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, side * sc); ink /= sc;
   const th = rad(h[2]); cap(c, 6, -8, 8 + Math.cos(th) * h[3], -12 + Math.sin(th) * h[3], 17, ink, skin);
   c.beginPath(); c.ellipse(12, 0, 25, 25, 0, 0, 7); c.fillStyle = skin; c.fill(); c.strokeStyle = INK; c.lineWidth = ink; c.stroke();
   for (const i of [0, 2, 1]) { const a = rad(h[0][i]), b = -13 + i * 13; cap(c, 20, b, 24 + Math.cos(a) * h[1][i], b + Math.sin(a) * h[1][i], 16, ink, skin); }
@@ -79,10 +80,10 @@ function head(c, C, B, P, ink) {
   const curls = C.hair === 'curly'; if (C.before) C.before(c, { r, sp, ink, yaw, pit });
   if (C.hair === 'bun') { const b = sp(Math.PI, 1.05); c.beginPath(); c.arc(b[0] * .5, -r * 1.12, r * .34, 0, 7); c.fillStyle = C.hairC; c.fill(); c.strokeStyle = INK; c.lineWidth = ink; c.stroke(); }
   // skull
-  const g = c.createRadialGradient(-r * .1, -r * .25, r * .1, 0, 0, r * 1.05); g.addColorStop(0, '#ffffff'); g.addColorStop(.55, '#f8f3f8'); g.addColorStop(1, '#e3d6e6');
+  const g = c.createRadialGradient(-r * .1, -r * .25, r * .1, 0, 0, r * 1.05); { const k = C.skin || ['#ffffff', '#f8f3f8', '#e3d6e6']; g.addColorStop(0, k[0]); g.addColorStop(.55, k[1]); g.addColorStop(1, k[2]); }
   c.beginPath(); c.arc(0, 0, r, 0, 7); c.fillStyle = g; c.fill(); c.save(); c.clip();
-  c.beginPath(); c.arc(0, 0, r * 1.02, 0, 7); c.arc(r * .10, r * .045, r * 1.0, 0, 7, true); c.fillStyle = 'rgba(178,158,218,.55)'; c.fill('evenodd');
-  c.strokeStyle = 'rgba(255,255,255,.9)'; c.lineWidth = r * .022; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, r * .955, Math.PI * 1.06, Math.PI * 1.2); c.stroke();
+  c.beginPath(); c.arc(0, 0, r * 1.02, 0, 7); c.arc(r * .10, r * .045, r * 1.0, 0, 7, true); c.fillStyle = C.skin ? rgba(C.skin[2], .75) : 'rgba(178,158,218,.55)'; c.fill('evenodd');
+  c.strokeStyle = `rgba(255,255,255,${C.skin ? .45 : .9})`; c.lineWidth = r * .022; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, r * .955, Math.PI * 1.06, Math.PI * 1.2); c.stroke();
   // face
   const D = '#24025c', eyeLat = -.24;
   if (P.blush) for (const s of [-1, 1]) { const q = sp(s * .62, -.46); if (q[2] > .1) { const bg = c.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * .17); bg.addColorStop(0, `rgba(244,120,140,${.45 * P.blush})`); bg.addColorStop(1, 'rgba(244,120,140,0)'); c.fillStyle = bg; c.beginPath(); c.arc(q[0], q[1], r * .17, 0, 7); c.fill(); } }
@@ -130,7 +131,7 @@ function head(c, C, B, P, ink) {
 
 // ---------- whole figure ----------
 function figure(c, who, P, s) {
-  const C = typeof who === 'string' ? CAST[who] : who, B = BODY[C.body]; let e = P.exp || 'neutral'; P = { ...P, exp: typeof e === 'string' ? EXP[e] : e };
+  const C = typeof who === 'string' ? CAST[who] : who, B = BODY[C.body]; SKIN = C.skin || null; let e = P.exp || 'neutral'; P = { ...P, exp: typeof e === 'string' ? EXP[e] : e };
   const ink = clamp(5.4 * Math.pow(s, .45), 1.1, 10.5) / s, by = P.bodyYaw || 0, sn = Math.sin(by), cs = Math.cos(by), back = cs < -.3, nar = lerp(.80, 1, Math.abs(cs)), bob = P.bob || 0, lean = P.lean || 0, hipX = P.hipX || 0, hip = [hipX, B.hip + bob];
   const up = (x, y) => { const dx = x, dy = y - B.hip, cl = Math.cos(lean), sl = Math.sin(lean); return [hip[0] + dx * cl - dy * sl, hip[1] + dx * sl + dy * cl]; };
   c.lineJoin = 'round';
