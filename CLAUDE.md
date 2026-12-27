@@ -160,6 +160,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `words.json` = word times from ElevenLabs; `join.py` = clips -> `vo.wav`, `timings.json`, `env.json` (pauses, speed, loudness per line); `fx.js` = weather, the mood cloud, bedroom, props; `story.js` = shots; `cues.py` = sound.
 - Shot times: `'a05:0+-.2'` = 0.2 s before the first word; `'a05+.2'` = 0.2 s after the line ENDS. Rebuild: `make.sh` (~5 min).
 
+### Standalone (not Cloudedee canon): "What If Your MOOD Controlled the WEATHER?" FULL FILM (7:28)
+- `toi/mood-weather-long`: the full version of the 1-minute film, same voices and engine. New voices: farmer, ice cream seller, Mia (see `script.txt`). About 3,200 credits; voices are final, never generate them again.
+- `art.js` = new cast, props, the house street, `inHead`; `r.js` = the 20 lines shared with the short; `p1.js` (a-c), `p2.js` (d, e), `p3.js` (f, g), `p4.js` (h), `p5.js` (i, j), `p6.js` (k, l) = shots tied to words (`'h11:3'` = 4th word of line h11); `cues.py` = sound.
+- Rebuild: `make.sh` (~15 min; restores `vo.wav` from `vo.mp3`). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`.
+- Story facts: the mayor bans Grandma because of the toaster; she swims past the guard; "You are not a lamp. You are a sky."; the mayor cries for an hour in a tree; the last storm is a hungry 6-day-old baby next door.
+
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
