@@ -139,10 +139,13 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Thumbnails: `python3 brand.py` (bright style from `paint.js`). YouTube text in `youtube.md`. Voices used about 4.6k credits.
 
 ### Standalone (not Cloudedee canon): "In This City, Every LIE Makes You TALLER"
-- `toi/lie-city` (63 s, 16:9), made with the `toi-style` engine: 2D characters in a 3D city with film cameras. Possible longer version if the owner likes it.
+- `toi/lie-city` (63 s, 16:9), made with the `toi-style` engine: 2D characters in a 3D city with film cameras.
 - `kit.js` = cast, city, clouds, perspective cut-outs; `story.js` = 35 shots timed from `timings.json`; `cues.json` = sound and music; `retime.py` adds pauses to the voice.
 - Cast: Pip (hero, curly hair, duck sweater), Grandma, Teacher, Car salesman, Mayor (top hat with a bird nest), Finn. Growth rule: lies make you taller, truth shrinks you.
-- Rebuild: `toi/lie-city/make.sh` (~4 min). Check one shot: `node strip.js name t1 t2 ...`; all shots: `./sheets.sh 3`. Voice: Michael C. Vincent `uju3wxzG5OhpWcoi3SMy`, about 556 credits.
+- **Full film (7:58):** `toi/lie-city-long`, same cast and engine. `script.txt` (lines a01-f20), `voice/*.mp3` + `retime.py` -> `vo.wav` (not in git; `make.sh` restores it from `vo.mp3`), `base.js` = helpers and new sets
+  (river/bridge/bus, heaven, rooms, props), `a b d e f.js` = shots tied to line ids (`T`, `E`, `PH`), `cues.py` = sounds and music. Rebuild: `make.sh` (~30 min). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`.
+  Story extras: grandma's sweater is a $4 shop sweater, Finn's tuna sandwich "from last Tuesday", the mayor's false moustache, soup with an eye. Voice about 3,085 credits.
+- Rebuild the short: `toi/lie-city/make.sh` (~4 min). Check one shot: `node strip.js name t1 t2 ...`; all shots: `./sheets.sh 3`. Voice: Michael C. Vincent `uju3wxzG5OhpWcoi3SMy`, about 556 credits.
 
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
