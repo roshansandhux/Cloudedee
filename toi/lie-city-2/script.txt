@@ -1,0 +1,274 @@
+a01 What if every lie you told made you taller?
+a02 You are ten minutes old. The nurse lifts you up and shows you to the room.
+a03 "Oh, he's beautiful!" says your uncle.
+a04 His head hits the ceiling light.
+a05 Your father looks at you. You're purple. You look like an angry potato.
+a06 "He has my nose," says Dad.
+a07 He gets two centimetres. He looks quite pleased about it.
+a08 Then Grandma leans in. She studies you for a long time.
+a09 "He looks like a potato," she says.
+a10 She doesn't grow at all.
+a11 You grab her finger. You've just picked your favourite person.
+b01 In this city, it's like that for everyone. One lie, and you grow. On the spot.
+b02 Trousers included. Nobody knows why the trousers grow too. Nobody complains.
+b03 Your dentist says, "This won't hurt a bit."
+b04 He works on his knees.
+b05 The man who sells cars says, "One owner. A little old lady."
+b06 He steps over the traffic to shake your hand.
+b07 The weatherman is four metres tall. On television, you only see his belt.
+b08 "Sunshine all weekend," says the belt.
+b09 Behind it, it's raining.
+b10 And the mayor? You've never seen the mayor's face.
+b11 You've seen his shoes. There's a bus stop between them.
+b12 Nine years ago, he promised to fix the bridge. That was the last day anybody saw his chin.
+b13 Hey, you, behind the screen. Say it out loud: "After this video, I'm going straight to bed."
+b14 There. Mind the lamp.
+c01 At four years old, you have a problem. You say everything you think.
+c02 In the bakery, Mrs. Alder takes off her hat to show you her new haircut. "What do you think?"
+c03 You look at it carefully.
+c04 "I think you should take the hat off."
+c05 "I did."
+c06 Oh.
+c07 On the way home, Grandma doesn't shout. She takes a pie out of the oven, and hands you the oven gloves.
+c08 "The truth is like a hot dish. You don't hide it behind your back."
+c09 "You don't throw it in people's faces."
+c10 She walks you to the table. "You put it down. Gently."
+c11 The next day, you go back to the bakery.
+c12 "Mrs. Alder, I liked your old hair better. But now I can see your eyes."
+c13 Mrs. Alder gives you a bun.
+c14 Then she gives you another one.
+d01 Every Sunday, Grandma stands you against the kitchen door, puts a cookbook on your head, and draws a line with a pencil.
+d02 At six, one hundred and ten centimetres.
+d03 At seven, one hundred and nineteen.
+d04 Your cousin is seven too. He needs a ladder for the pencil.
+d05 He told his class he has a shark.
+d06 And every Sunday evening, with your shoes on, you ask the same thing.
+d07 "Will you be okay on your own, Grandma?"
+d08 "Of course. I've got plenty to do."
+d09 You wave from the gate. She waves from the window.
+d10 You never notice that, each week, she bends down a little more to do it.
+e01 At eight, you're the smallest kid in the city. So everybody trusts you.
+e02 Your neighbour leaves you his keys. Then his whole street leaves you their keys.
+e03 When you run, you sound like Christmas.
+e04 A lady brings you her goldfish for the weekend. "Does he need anything?"
+e05 "He'll say he hasn't eaten. Don't believe him."
+e06 At the football match, the referee stops the game, walks past both captains, and comes up to you, in row twelve, with your ice cream.
+e07 "Was it in?"
+e08 You lick your ice cream. "It was out."
+e09 Eleven grown men go back to their places.
+e10 At school, the teacher hands out a test. "Don't worry. It's very easy."
+e11 Her head goes through the ceiling.
+e12 Up on the roof, there's already a row of little patches. One for each test.
+e13 Your best friend Finn turns over his paper. A hundred questions. On the back, a hundred more.
+e14 Finn is the only one who never asks you if his singing is good. He just sings.
+e15 And every day at lunch, he breaks his sandwich in two, and gives you the big half.
+e16 There's only one thing you can't do. Reach the cookies.
+e17 They're at Grandma's, on the top shelf. You've been looking at that jar for eight years.
+f01 Then comes your ninth birthday.
+f02 Grandma gives you a parcel. It's soft. That's never a good sign.
+f03 It's a sweater. It's pink. It's green. In the middle, there's a duck.
+f04 One eye is looking at you. The other one is looking at the fridge.
+f05 "I knitted it myself," says Grandma.
+f06 Something goes dong. It's the lamp.
+f07 "So? Do you love it?"
+f08 You think about the hot dish. You think about the oven gloves.
+f09 You look for a gentle way to put this duck down.
+f10 And Grandma's eyes are so big, and so happy.
+f11 "I love it."
+f12 Two centimetres.
+f13 Nobody says a word. The duck looks at the fridge.
+f14 But that evening, you stretch out your arm, right up on your toes, and for the first time in your life, your finger touches the cookie jar.
+f15 Huh.
+g01 On Monday, Finn has to run back for his bag. He leaves you his lunchbox. "Look after it for me."
+g02 Well, of course. You look after the whole city.
+g03 When he comes back, he opens it. He turns it upside down. He shakes it.
+g04 "Did you eat my sandwich?"
+g05 There's lettuce on your chin.
+g06 You could say yes. It's only one word.
+g07 But he's looking at you the way everybody looks at you.
+g08 "No."
+g09 Thirty centimetres. Your ankles come out into the light.
+g10 Finn looks at your ankles. Then he looks at the lettuce.
+g11 "Okay," he says.
+g12 That's all. Just okay.
+g13 On Tuesday, he eats his lunch at the other end of the bench.
+h01 And here's what nobody tells you about lying. It works.
+h02 On Tuesday, the basketball coach looks you up and down. "Have you played before?"
+h03 "All my life."
+h04 Now you're looking him up and down.
+h05 You don't jump. You don't run. You put the ball in the basket the way you put a sock in a drawer.
+h06 The whole gym shouts your name. You wait for Finn's voice.
+h07 He's got a cold, probably.
+h08 On Wednesday, your homework isn't done. "The dog ate it."
+h09 You don't have a dog.
+h10 The teacher writes you a note. You sign it through the window. From outside. On the second floor.
+h11 On Thursday, a man asks if you can fly a helicopter. "Sure."
+h12 You don't even know why you said it.
+h13 By four o'clock, you're taller than the school. Pigeons ask you for directions. You wash your face in a cloud.
+h14 A plane goes past, and all the passengers take the same photo.
+h15 In the photo, the duck is looking at the wing.
+h16 It's fantastic. And then you'd like to sit down.
+h17 Crunch.
+h18 You get up. You look behind you. That used to be a car park.
+h19 "Is there anybody in there?"
+h20 Down below, a man holds up his keys. "No. But thank you for asking."
+h21 And you? What was your last lie? Write it in the comments. And check the ceiling first.
+i01 On Friday evening, you go to Grandma's. The door comes up to your ankle.
+i02 You lie down flat, across three gardens, and put one eye to the kitchen window.
+i03 The table's set for two. The soup's going cold.
+i04 You can't go in. You haven't had a hot meal since Tuesday.
+i05 Your feet are in another neighbourhood, and you think it's raining there.
+i06 Behind the glass, Grandma looks at the big wet eye that fills her window.
+i07 "Is everything all right, my darling?"
+i08 You could say it. It's right there.
+i09 "Everything's perfect."
+i10 And the window gets smaller. The house gets smaller. The street. The whole city.
+i11 You go through the first cloud, and then the second, and it goes completely quiet.
+i12 That was the biggest one yet.
+j01 Up here, the sun is still setting. It's the most beautiful thing you've ever seen.
+j02 You turn round to show somebody.
+j03 "Lovely, isn't it?"
+j04 You jump. On the next cloud, there's a hat. Under the hat, there's a man.
+j05 "Mr. Mayor?"
+j06 He's so happy, he shakes your hand with both of his. "A visitor! I'd offer you a chair, but..."
+j07 "Crunch?" "Crunch."
+j08 There's a nest on his hat. "Do you know they're up there?"
+j09 "That's Margaret. I was at her wedding."
+j10 "How did you get so tall?" He counts on his fingers.
+j11 "I said I'd fix the bridge tomorrow. Then I said we'd started. Then I said it was finished."
+j12 He looks at the sunset. "I cut the ribbon. The ribbon was very well made."
+j13 "And you never came back down?"
+j14 "Oh, I know how. You just take it back. You tell the truth."
+j15 "So why don't you?"
+j16 He looks for his shoes. He hasn't seen them for nine years.
+j17 "Because now, when people look up, they think I'm big."
+j18 You want to answer. But far below, something goes crack.
+k01 You part the clouds with two fingers. The bridge has broken in the middle.
+k02 And right on the edge, with its front wheels turning in the air, there's a school bus.
+k03 You know that bus. On Fridays, it takes the choir home.
+k04 You run. In three steps, you cross the city.
+k05 "Sorry about the fountain! Sorry about the other fountain!"
+k06 You put both feet in the river, you hold out your hands, and the bus falls.
+k07 You catch it.
+k08 It's so small. You close your fingers around it like a baby bird.
+k09 In the back window, somebody wipes a circle in the mist. It's Finn.
+k10 He looks at your enormous thumb. He looks at the duck.
+k11 "Did you eat my sandwich?"
+k12 "Finn! Is this really the moment?"
+k13 You'd like to put the bus down on the road. But to do that, you have to bend. And if you bend, you have to move a foot.
+k14 You look behind your left foot. Hospital. You look behind your right foot. Kindergarten.
+k15 And the rest of the bridge is starting to lean.
+k16 "Mr. Mayor! I need two more hands!"
+k17 "I can't! I'm too high up! I can't reach!"
+k18 You look up. Two giant hands feel about in the clouds, miles above the river.
+k19 There's only one way for him to get here. And he knows it.
+k20 You hear him breathe in.
+k21 "The bridge was never finished."
+k22 His hat comes through the clouds.
+k23 "The bridge was never started." Now you can see his chin. The whole city can see his chin.
+k24 "I don't know what a budget is. I nod." His belt goes past.
+k25 "The statue in the square isn't me. It came with the square."
+k26 And then, very quietly: "And this isn't my moustache."
+k27 He sticks it in his pocket, puts his shoulder under the bridge, and pushes. It stops leaning.
+k28 "How do I look?" he asks. You look at him. He's half the size he was.
+k29 "You look like somebody who's holding up a bridge."
+l01 Your turn. But the river bottom is soft. You're sinking.
+l02 The water reaches your knees. It reaches the duck. And the bus is going down with you.
+l03 "I need to be taller! Quick! Finn, ask me something!"
+l04 "What?" "Anything! Something I'll lie about!"
+l05 Finn thinks. Behind him, the whole choir is holding on to the seats.
+l06 And for the first time in his life, he asks. "Do I sing well?"
+l07 "Like an angel!"
+l08 Three metres. The bus comes up out of the spray.
+l09 "Really?" "You're better than the radio!"
+l10 Four more metres.
+l11 Inside the bus, the choir master clears his throat. "And how's my conducting?"
+l12 "Magnificent!" Up you go.
+l13 Your feet touch solid rock. The bus is safe.
+l14 It's just that now, it's as high as the cathedral.
+m01 So now you have to come down. Without bending. Without moving. Straight down, like a lift.
+m02 "Finn! You don't sing well!"
+m03 You drop like a stone. Twenty children scream.
+m04 You stop dead, and a flute flies out of the window.
+m05 Too hard. You threw it.
+m06 And then you smell pie. You're four years old again. You've got oven gloves on, up to your elbows.
+m07 You put it down. Gently.
+m08 You hold the bus a little closer.
+m09 "Finn. When you sing, all the dogs in the street sit down. Not one of them leaves."
+m10 "And you're so happy that I always hope there's another verse. But no. It isn't good."
+m11 You come down. Slowly. So slowly that the water doesn't even make a ring.
+m12 In the window, Finn's smiling. "I know. My mum told me. She used the word goose."
+m13 "Sir, your conducting... they follow Clara. They all follow Clara."
+m14 The choir master nods. He's always followed Clara too.
+m15 "I've never played basketball." The rooftops go by.
+m16 "I don't have a dog." The first floor.
+m17 "I can't fly a helicopter." On the bank, a man slowly closes the door of a helicopter.
+m18 "And everything isn't perfect. I'm cold, I'm hungry, and I miss home."
+m19 The streetlights go past your ears.
+m20 You stop. The bus is just above the road. The wheels don't touch.
+m21 You need thirty centimetres more. You know exactly which thirty centimetres they are.
+m22 "Did you eat my sandwich?" says Finn. This time, he isn't really asking.
+m23 "Yes. You asked me to look after it, and I ate it."
+m24 "And then I was scared you wouldn't sit next to me any more. So I lied. And you didn't sit next to me any more."
+m25 The four wheels touch the road. All together. Without a sound.
+m26 The door opens. Twenty children come out, then the flute player, who'd like to know where his flute is.
+m27 Finn comes last. He sits down next to you on the kerb.
+m28 "That sandwich," he says, "had been in my bag since the holidays."
+m29 You think about it. You think about your stomach.
+m30 "Which holidays?"
+n01 On the bank, nobody says anything. Then your teacher takes a step forward.
+n02 "The test isn't easy. I got nine out of twenty." The ground gets closer.
+n03 "There was no little old lady," says the man who sells cars. "There was no engine either."
+n04 "I just look out of the window," says the belt.
+n05 And all at once, for the first time on television, the weatherman has a face. He's quite good-looking.
+n06 One after another, all over the city, they come down.
+n07 And behind them, there's something nobody had seen for years.
+n08 There's the sky.
+n09 The mayor climbs out of the river. Now that he's finished telling the truth, he comes up to your shoulder. The hat comes down to his nose.
+n10 "Now they'll all see how small I am," he says.
+n11 A lady hands him a hammer. "Sir? It's the first time I can hear what you're saying."
+n12 The next morning, he starts on the bridge. He hits his thumb.
+n13 "I'm fine!" He gets two centimetres.
+n14 "No. No, that really hurt." There. Better.
+o01 On Sunday, Grandma stands you against the kitchen door. The cookbook. The pencil.
+o02 One hundred and thirty-two.
+o03 You were one hundred and thirty. You both look at the line. You both look at the duck.
+o04 You take a breath. You put on your oven gloves. Not the real ones.
+o05 "Grandma. I love that you made me something. I'll keep it all my life."
+o06 "But I don't love it. It frightens me at night."
+o07 Two centimetres. Gone.
+o08 Grandma doesn't move. Then she points at the door frame, at last Sunday's line.
+o09 You come closer. Next to the number, in tiny writing, there's a note.
+o10 "One hundred and thirty-two. He hates the duck."
+o11 "You knew?" "My darling, you hugged me with your arms straight out."
+o12 She takes a little label from her pocket. Four dollars. "And I didn't knit it."
+o13 Dong goes the lamp, on the way down.
+o14 You laugh. She laughs. But when she straightens up, she still has to bend her head under the door.
+o15 She's still much too tall for one sweater. "Grandma... what about the rest?"
+o16 She doesn't answer. So you look at the other side of the door frame. The side you never look at.
+o17 There are lines there too. Dozens of them. They start quite low, and they go up. One centimetre at a time.
+o18 Beside each one, there's a date. They're all Sundays.
+o19 And beside each date, the same words. "Will you be okay on your own?" "Of course."
+o20 You read them all. It takes a while.
+o21 "I didn't want you to go home sad," says Grandma.
+o22 And then she puts it down, gently, right in front of you.
+o23 "It's very quiet here when you close the gate."
+o24 And she comes down. All the Sundays, one after another.
+o25 Until she's just the right size for her head to fit on your shoulder.
+o26 That evening, you don't put your shoes on.
+p01 It's dinner time. Grandma's made soup. It's green. Something in it changes places.
+p02 "So? Is it good?"
+p03 You look at the soup. You look at Grandma. Out in the street, three people stop walking.
+p04 "It's... very warm."
+p05 You wait. She waits. The lamp waits.
+p06 Nothing happens.
+p07 And for dessert, you both look up at the top shelf. The cookie jar. Nobody in this kitchen can reach it any more.
+p08 So she climbs on a chair. You climb on her back.
+p09 And you eat them all, sitting on the floor.
+p10 On Monday morning, you do your homework at the kitchen table. All of it. You're even proud of question nine.
+p11 You turn round to get your bag. The front door opens. A dog comes in.
+p12 You've never seen this dog in your life.
+p13 He looks at you. He eats your homework. He leaves.
+p14 At school, the teacher stops in front of your desk. "So? Where's your homework?"
+p15 You look at the teacher. You look at Finn. You look at the ceiling.
+p16 "You're not going to believe me."
