@@ -1,0 +1,2 @@
+// node big.js name cols t1 t2 ... : larger stills (960 wide) for close checking
+const S=require('./story.js'),{createCanvas}=require('./kit.js'),fs=require('fs');const [,,n,k,...T]=process.argv,K=+k,cv=createCanvas(1920,1080),c=cv.getContext('2d'),o=createCanvas(960*K,540*Math.ceil(T.length/K)),q=o.getContext('2d');T.forEach((t,i)=>{S.draw(cv,c,Math.round(t*30));q.drawImage(cv,i%K*960,(i/K|0)*540,960,540)});fs.writeFileSync(`out/${n}.jpg`,o.toBuffer('image/jpeg',88));

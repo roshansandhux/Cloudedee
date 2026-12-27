@@ -1,0 +1,133 @@
+# A the city
+a01 In this city, every lie makes you taller.
+a02 Not "stand up straight" taller. Actually taller. Right there, on the spot.
+a03 Say "I'm five minutes away" from your bed... and you hit the lamp.
+a04 Say "I've read the terms and conditions"... and you need new trousers.
+a05 So you can spot a liar from very far away.
+a06 The weatherman is four metres tall.
+a07 The car salesman steps over traffic.
+a08 And the mayor? Nobody has seen his face in years.
+a09 But everybody knows he's up there.
+a10 Once, his hat fell off. We lost a whole street.
+a11 And then... there's you.
+a12 One hundred and thirty centimetres. You're the shortest kid in the city.
+a13 Because you have never told a lie. Not one.
+a14 So everyone trusts you.
+a15 You look after their keys. Their money. Their goldfish.
+a16 When two people argue, they come and ask you. "Who started it?"
+a17 "He did." And that's the end of that.
+a18 At school, your teacher says, "This test will be easy."
+a19 Her head goes through the ceiling.
+a20 It had a hundred questions.
+a21 You like being honest. It's simple. You never have to remember anything.
+a22 There's only one problem. You can't reach the cookies.
+# B the sweater
+b01 Then comes your birthday.
+b02 And Grandma gives you a present.
+b03 It's a sweater. It's pink. It's green. It has a duck on it.
+b04 The duck is looking at you.
+b05 "I knitted it myself," says Grandma.
+b06 And she bumps her head on the lamp.
+b07 Strange, you think. She used to fit under that lamp.
+b08 "Do you love it?"
+b09 You look at the duck. You look at Grandma. She's doing the big eyes.
+b10 And you say it. "I love it."
+b11 Two centimetres.
+b12 Your very first lie. And nobody noticed.
+b13 But that night, you reach up to the top shelf... and you touch the cookie jar.
+b14 And you think... huh.
+# C growing
+c01 The next day, at school, your best friend Finn opens his lunchbox.
+c02 It's empty.
+c03 "Did you eat my sandwich?"
+c04 There are crumbs on your chin.
+c05 "No."
+c06 One metre.
+c07 "Are you okay up there?"
+c08 "I'm fine."
+c09 Another metre.
+c10 And here's what nobody tells you about lying. It works.
+c11 You get picked first for basketball. You don't jump. You just put the ball in.
+c12 "Have you played before?" they ask. "All my life," you say.
+c13 Four more metres.
+c14 "Where's your homework?" "The dog ate it."
+c15 You don't have a dog.
+c16 By lunch, you're taller than the gym. By two o'clock, you're taller than the school.
+c17 And it's fun. For about an hour.
+c18 Then you try to sit down.
+c19 Sorry.
+c20 You try to go home. The door comes up to your ankle.
+c21 And from very far below, a tiny voice shouts, "Is everything all right?"
+c22 You can't feel your toes. You haven't had dinner. A pigeon has moved into your hair.
+c23 And you say, "Everything is perfect."
+c24 And that's the biggest lie of all.
+# D the clouds
+d01 By sunset, your head is above the clouds.
+d02 It's quiet up here. It's beautiful. And there's nobody to show it to.
+d03 Well. Almost nobody.
+d04 "Oh!" says a voice. "A visitor!"
+d05 It's the mayor. All alone.
+d06 There's a nest on his hat. The birds in it have grandchildren.
+d07 "How did you get so tall?" you ask.
+d08 "It started small," he says. "I said, I'll fix the bridge tomorrow."
+d09 "Then I said, I'm working on it. Then I said, it's finished."
+d10 "And after that, it was easier to keep growing than to go back down."
+d11 "So how do we get down?"
+d12 He looks at the sunset. "No idea."
+d13 And he grows again.
+d14 So... he knows.
+d15 You look at him. He looks at his hands.
+d16 "You tell the truth," he says, very quietly. "But then they'll all see how small I am."
+d17 And that's when you hear it.
+# E the bridge
+e01 The bridge. The one he never fixed.
+e02 And on the bridge, the school bus. And in the bus... Finn.
+e03 You run. Every step is a whole street long.
+e04 Sorry about the car. Sorry about the other car.
+e05 And you catch the bridge with both hands.
+e06 It's heavy. But you're big. For the first time all day, that's actually useful.
+e07 A little window opens. It's Finn.
+e08 "Did you eat my sandwich?"
+e09 Really? Now?
+e10 Okay. Think. If you lie, you'll grow, and your hands will snap the bridge.
+e11 If you tell the truth, you'll shrink, and you'll drop the bus.
+e12 So you do the hardest thing there is. You say nothing.
+e13 You need help. You need somebody big. "Mayor!"
+e14 But the mayor is too tall. His hands can't even reach the ground.
+e15 There's only one way for him to get down here.
+e16 He takes a deep breath.
+e17 "I never fixed the bridge."
+e18 Down he goes.
+e19 "I don't know what a budget is." Down.
+e20 "I cut the ribbon on a building that wasn't there." Down.
+e21 "And this... is not my real moustache."
+e22 And there he is. Exactly the right size.
+e23 He grabs the other end. You lift together. And the bus rolls across.
+e24 Everybody's safe.
+e25 So you bend down to the little window.
+e26 "Finn. Yes. I ate your sandwich. It was tuna. I don't even like tuna."
+e27 And down you go.
+e28 Finn thinks about it for a while.
+e29 "That sandwich," he says, "was from last Tuesday."
+e30 Suddenly, you don't feel so good.
+# F going down
+f01 And then something strange happens. People start talking.
+f02 "The test was impossible," says your teacher. "I can't do it either."
+f03 "That car has no engine," says the salesman. "It never had one."
+f04 "I just look out of the window," says the weatherman.
+f05 And all over the city, the giants come down, one by one.
+f06 For the first time in years, you can see the whole sky.
+f07 The mayor turns out to be a very small man with a very big hat.
+f08 He gets a hammer, and he starts on the bridge.
+f09 But you're still two centimetres too tall. And you know exactly why.
+f10 "Grandma... I hate the sweater."
+f11 Two centimetres. Gone.
+f12 She looks at you for a long time. And then she smiles.
+f13 "I know," she says. "I bought it."
+f14 And Grandma gets a lot shorter.
+f15 That night, she makes soup. It's green. Something in it moves.
+f16 "Do you like it?" asks Grandma.
+f17 You look at the soup. You look at Grandma. She's doing the big eyes.
+f18 The whole city holds its breath.
+f19 "It's... very warm," you say.
+f20 And nothing happens.

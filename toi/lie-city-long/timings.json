@@ -1,0 +1,1771 @@
+{
+"duration": 478.1333,
+"lines": [
+{
+"id": "a01",
+"start": 0.52,
+"end": 3.2,
+"text": "In this city, every lie makes you taller.",
+"w": [
+0.52,
+1.56
+],
+"we": [
+1.28,
+3.2
+]
+},
+{
+"id": "a02",
+"start": 3.89,
+"end": 8.33,
+"text": "Not \"stand up straight\" taller. Actually taller. Right there, on the spot.",
+"w": [
+3.89,
+5.95,
+7.17,
+7.81
+],
+"we": [
+5.53,
+6.83,
+7.65,
+8.33
+]
+},
+{
+"id": "a03",
+"start": 9.14,
+"end": 12.64,
+"text": "Say \"I'm five minutes away\" from your bed... and you hit the lamp.",
+"w": [
+9.14,
+11.58
+],
+"we": [
+11.4,
+12.64
+]
+},
+{
+"id": "a04",
+"start": 13.56,
+"end": 17.32,
+"text": "Say \"I've read the terms and conditions\"... and you need new trousers.",
+"w": [
+13.56,
+15.84
+],
+"we": [
+15.66,
+17.32
+]
+},
+{
+"id": "a05",
+"start": 18.28,
+"end": 20.72,
+"text": "So you can spot a liar from very far away.",
+"w": [
+18.28
+],
+"we": [
+20.72
+]
+},
+{
+"id": "a06",
+"start": 24.7,
+"end": 26.5,
+"text": "The weatherman is four metres tall.",
+"w": [
+24.7
+],
+"we": [
+26.5
+]
+},
+{
+"id": "a07",
+"start": 27.34,
+"end": 29.2,
+"text": "The car salesman steps over traffic.",
+"w": [
+27.34
+],
+"we": [
+29.2
+]
+},
+{
+"id": "a08",
+"start": 30.36,
+"end": 33.1,
+"text": "And the mayor? Nobody has seen his face in years.",
+"w": [
+30.36,
+31.3
+],
+"we": [
+30.92,
+33.1
+]
+},
+{
+"id": "a09",
+"start": 33.65,
+"end": 35.23,
+"text": "But everybody knows he's up there.",
+"w": [
+33.65
+],
+"we": [
+35.23
+]
+},
+{
+"id": "a10",
+"start": 36.15,
+"end": 39.09,
+"text": "Once, his hat fell off. We lost a whole street.",
+"w": [
+36.15,
+36.67,
+37.83
+],
+"we": [
+36.51,
+37.51,
+39.09
+]
+},
+{
+"id": "a11",
+"start": 40.59,
+"end": 41.97,
+"text": "And then... there's you.",
+"w": [
+40.59,
+41.47
+],
+"we": [
+41.13,
+41.97
+]
+},
+{
+"id": "a12",
+"start": 42.64,
+"end": 46.12,
+"text": "One hundred and thirty centimetres. You're the shortest kid in the city.",
+"w": [
+42.64,
+44.74
+],
+"we": [
+44.46,
+46.12
+]
+},
+{
+"id": "a13",
+"start": 47.0,
+"end": 49.92,
+"text": "Because you have never told a lie. Not one.",
+"w": [
+47.0,
+49.3
+],
+"we": [
+48.9,
+49.92
+]
+},
+{
+"id": "a14",
+"start": 50.9,
+"end": 51.94,
+"text": "So everyone trusts you.",
+"w": [
+50.9
+],
+"we": [
+51.94
+]
+},
+{
+"id": "a15",
+"start": 52.61,
+"end": 55.65,
+"text": "You look after their keys. Their money. Their goldfish.",
+"w": [
+52.61,
+54.87
+],
+"we": [
+54.67,
+55.65
+]
+},
+{
+"id": "a16",
+"start": 56.39,
+"end": 59.33,
+"text": "When two people argue, they come and ask you. \"Who started it?\"",
+"w": [
+56.39,
+58.79
+],
+"we": [
+58.41,
+59.33
+]
+},
+{
+"id": "a17",
+"start": 60.04,
+"end": 61.58,
+"text": "\"He did.\" And that's the end of that.",
+"w": [
+60.04,
+60.72
+],
+"we": [
+60.32,
+61.58
+]
+},
+{
+"id": "a18",
+"start": 62.68,
+"end": 65.48,
+"text": "At school, your teacher says, \"This test will be easy.\"",
+"w": [
+62.68,
+64.38
+],
+"we": [
+64.18,
+65.48
+]
+},
+{
+"id": "a19",
+"start": 66.15,
+"end": 67.65,
+"text": "Her head goes through the ceiling.",
+"w": [
+66.15
+],
+"we": [
+67.65
+]
+},
+{
+"id": "a20",
+"start": 68.95,
+"end": 70.51,
+"text": "It had a hundred questions.",
+"w": [
+68.95
+],
+"we": [
+70.51
+]
+},
+{
+"id": "a21",
+"start": 71.39,
+"end": 75.21,
+"text": "You like being honest. It's simple. You never have to remember anything.",
+"w": [
+71.39,
+72.73,
+73.53
+],
+"we": [
+72.47,
+73.19,
+75.21
+]
+},
+{
+"id": "a22",
+"start": 76.13,
+"end": 79.13,
+"text": "There's only one problem. You can't reach the cookies.",
+"w": [
+76.13,
+77.67
+],
+"we": [
+77.19,
+79.13
+]
+},
+{
+"id": "b01",
+"start": 81.65,
+"end": 83.13,
+"text": "Then comes your birthday.",
+"w": [
+81.65
+],
+"we": [
+83.13
+]
+},
+{
+"id": "b02",
+"start": 83.78,
+"end": 85.2,
+"text": "And Grandma gives you a present.",
+"w": [
+83.78
+],
+"we": [
+85.2
+]
+},
+{
+"id": "b03",
+"start": 86.06,
+"end": 89.8,
+"text": "It's a sweater. It's pink. It's green. It has a duck on it.",
+"w": [
+86.06,
+87.06,
+87.92,
+88.9
+],
+"we": [
+86.7,
+87.6,
+88.56,
+89.8
+]
+},
+{
+"id": "b04",
+"start": 90.59,
+"end": 91.81,
+"text": "The duck is looking at you.",
+"w": [
+90.59
+],
+"we": [
+91.81
+]
+},
+{
+"id": "b05",
+"start": 92.95,
+"end": 94.93,
+"text": "\"I knitted it myself,\" says Grandma.",
+"w": [
+92.95,
+94.25
+],
+"we": [
+94.07,
+94.93
+]
+},
+{
+"id": "b06",
+"start": 95.57,
+"end": 97.11,
+"text": "And she bumps her head on the lamp.",
+"w": [
+95.57
+],
+"we": [
+97.11
+]
+},
+{
+"id": "b07",
+"start": 98.19,
+"end": 101.37,
+"text": "Strange, you think. She used to fit under that lamp.",
+"w": [
+98.19,
+99.85
+],
+"we": [
+99.35,
+101.37
+]
+},
+{
+"id": "b08",
+"start": 102.04,
+"end": 102.64,
+"text": "\"Do you love it?\"",
+"w": [
+102.04
+],
+"we": [
+102.64
+]
+},
+{
+"id": "b09",
+"start": 103.56,
+"end": 107.24,
+"text": "You look at the duck. You look at Grandma. She's doing the big eyes.",
+"w": [
+103.56,
+104.76,
+105.98
+],
+"we": [
+104.36,
+105.54,
+107.24
+]
+},
+{
+"id": "b10",
+"start": 108.26,
+"end": 110.34,
+"text": "And you say it. \"I love it.\"",
+"w": [
+108.26,
+109.32
+],
+"we": [
+108.86,
+110.34
+]
+},
+{
+"id": "b11",
+"start": 111.66,
+"end": 112.76,
+"text": "Two centimetres.",
+"w": [
+111.66
+],
+"we": [
+112.76
+]
+},
+{
+"id": "b12",
+"start": 113.74,
+"end": 116.42,
+"text": "Your very first lie. And nobody noticed.",
+"w": [
+113.74,
+115.46
+],
+"we": [
+114.98,
+116.42
+]
+},
+{
+"id": "b13",
+"start": 117.13,
+"end": 121.01,
+"text": "But that night, you reach up to the top shelf... and you touch the cookie jar.",
+"w": [
+117.13,
+117.99,
+119.79
+],
+"we": [
+117.75,
+119.51,
+121.01
+]
+},
+{
+"id": "b14",
+"start": 122.11,
+"end": 123.37,
+"text": "And you think... huh.",
+"w": [
+122.11,
+123.17
+],
+"we": [
+122.61,
+123.37
+]
+},
+{
+"id": "c01",
+"start": 126.47,
+"end": 130.65,
+"text": "The next day, at school, your best friend Finn opens his lunchbox.",
+"w": [
+126.47,
+128.23
+],
+"we": [
+128.07,
+130.65
+]
+},
+{
+"id": "c02",
+"start": 131.3,
+"end": 131.84,
+"text": "It's empty.",
+"w": [
+131.3
+],
+"we": [
+131.84
+]
+},
+{
+"id": "c03",
+"start": 133.18,
+"end": 134.38,
+"text": "\"Did you eat my sandwich?\"",
+"w": [
+133.18
+],
+"we": [
+134.38
+]
+},
+{
+"id": "c04",
+"start": 135.09,
+"end": 136.27,
+"text": "There are crumbs on your chin.",
+"w": [
+135.09
+],
+"we": [
+136.27
+]
+},
+{
+"id": "c05",
+"start": 137.39,
+"end": 138.13,
+"text": "\"No.\"",
+"w": [
+137.39
+],
+"we": [
+138.13
+]
+},
+{
+"id": "c06",
+"start": 139.81,
+"end": 140.43,
+"text": "One metre.",
+"w": [
+139.81
+],
+"we": [
+140.43
+]
+},
+{
+"id": "c07",
+"start": 141.35,
+"end": 142.33,
+"text": "\"Are you okay up there?\"",
+"w": [
+141.35
+],
+"we": [
+142.33
+]
+},
+{
+"id": "c08",
+"start": 142.96,
+"end": 143.56,
+"text": "\"I'm fine.\"",
+"w": [
+142.96
+],
+"we": [
+143.56
+]
+},
+{
+"id": "c09",
+"start": 145.28,
+"end": 145.96,
+"text": "Another metre.",
+"w": [
+145.28
+],
+"we": [
+145.96
+]
+},
+{
+"id": "c10",
+"start": 147.02,
+"end": 150.36,
+"text": "And here's what nobody tells you about lying. It works.",
+"w": [
+147.02,
+149.64
+],
+"we": [
+149.14,
+150.36
+]
+},
+{
+"id": "c11",
+"start": 151.01,
+"end": 155.27,
+"text": "You get picked first for basketball. You don't jump. You just put the ball in.",
+"w": [
+151.01,
+153.19,
+154.13
+],
+"we": [
+152.71,
+153.93,
+155.27
+]
+},
+{
+"id": "c12",
+"start": 156.87,
+"end": 160.07,
+"text": "\"Have you played before?\" they ask. \"All my life,\" you say.",
+"w": [
+156.87,
+157.93,
+158.79
+],
+"we": [
+157.77,
+158.33,
+160.07
+]
+},
+{
+"id": "c13",
+"start": 161.81,
+"end": 162.97,
+"text": "Four more metres.",
+"w": [
+161.81
+],
+"we": [
+162.97
+]
+},
+{
+"id": "c14",
+"start": 163.75,
+"end": 165.67,
+"text": "\"Where's your homework?\" \"The dog ate it.\"",
+"w": [
+163.75,
+164.95
+],
+"we": [
+164.55,
+165.67
+]
+},
+{
+"id": "c15",
+"start": 167.43,
+"end": 168.33,
+"text": "You don't have a dog.",
+"w": [
+167.43
+],
+"we": [
+168.33
+]
+},
+{
+"id": "c16",
+"start": 169.57,
+"end": 174.01,
+"text": "By lunch, you're taller than the gym. By two o'clock, you're taller than the school.",
+"w": [
+169.57,
+171.97,
+172.91
+],
+"we": [
+171.53,
+172.75,
+174.01
+]
+},
+{
+"id": "c17",
+"start": 175.45,
+"end": 177.49,
+"text": "And it's fun. For about an hour.",
+"w": [
+175.45,
+176.63
+],
+"we": [
+176.13,
+177.49
+]
+},
+{
+"id": "c18",
+"start": 179.51,
+"end": 180.89,
+"text": "Then you try to sit down.",
+"w": [
+179.51
+],
+"we": [
+180.89
+]
+},
+{
+"id": "c19",
+"start": 183.07,
+"end": 183.69,
+"text": "Sorry.",
+"w": [
+183.07
+],
+"we": [
+183.69
+]
+},
+{
+"id": "c20",
+"start": 185.05,
+"end": 187.87,
+"text": "You try to go home. The door comes up to your ankle.",
+"w": [
+185.05,
+186.37
+],
+"we": [
+185.95,
+187.87
+]
+},
+{
+"id": "c21",
+"start": 189.29,
+"end": 193.49,
+"text": "And from very far below, a tiny voice shouts, \"Is everything all right?\"",
+"w": [
+189.29,
+192.61
+],
+"we": [
+192.29,
+193.49
+]
+},
+{
+"id": "c22",
+"start": 194.47,
+"end": 199.29,
+"text": "You can't feel your toes. You haven't had dinner. A pigeon has moved into your hair.",
+"w": [
+194.47,
+196.23,
+197.51
+],
+"we": [
+195.83,
+197.03,
+199.29
+]
+},
+{
+"id": "c23",
+"start": 200.41,
+"end": 202.63,
+"text": "And you say, \"Everything is perfect.\"",
+"w": [
+200.41,
+201.39
+],
+"we": [
+201.09,
+202.63
+]
+},
+{
+"id": "c24",
+"start": 204.11,
+"end": 205.99,
+"text": "And that's the biggest lie of all.",
+"w": [
+204.11
+],
+"we": [
+205.99
+]
+},
+{
+"id": "d01",
+"start": 211.79,
+"end": 214.19,
+"text": "By sunset, your head is above the clouds.",
+"w": [
+211.79,
+212.89
+],
+"we": [
+212.53,
+214.19
+]
+},
+{
+"id": "d02",
+"start": 215.79,
+"end": 220.07,
+"text": "It's quiet up here. It's beautiful. And there's nobody to show it to.",
+"w": [
+215.79,
+217.39,
+218.65
+],
+"we": [
+216.73,
+218.03,
+220.07
+]
+},
+{
+"id": "d03",
+"start": 221.91,
+"end": 223.35,
+"text": "Well. Almost nobody.",
+"w": [
+221.91,
+222.55
+],
+"we": [
+222.09,
+223.35
+]
+},
+{
+"id": "d04",
+"start": 224.33,
+"end": 226.71,
+"text": "\"Oh!\" says a voice. \"A visitor!\"",
+"w": [
+224.33,
+224.97,
+225.95
+],
+"we": [
+224.71,
+225.71,
+226.71
+]
+},
+{
+"id": "d05",
+"start": 227.53,
+"end": 229.25,
+"text": "It's the mayor. All alone.",
+"w": [
+227.53,
+228.65
+],
+"we": [
+228.29,
+229.25
+]
+},
+{
+"id": "d06",
+"start": 229.96,
+"end": 232.96,
+"text": "There's a nest on his hat. The birds in it have grandchildren.",
+"w": [
+229.96,
+231.42
+],
+"we": [
+231.0,
+232.96
+]
+},
+{
+"id": "d07",
+"start": 234.4,
+"end": 236.3,
+"text": "\"How did you get so tall?\" you ask.",
+"w": [
+234.4
+],
+"we": [
+236.3
+]
+},
+{
+"id": "d08",
+"start": 237.14,
+"end": 241.24,
+"text": "\"It started small,\" he says. \"I said, I'll fix the bridge tomorrow.\"",
+"w": [
+237.14,
+238.36,
+239.24,
+239.98
+],
+"we": [
+238.1,
+238.88,
+239.7,
+241.24
+]
+},
+{
+"id": "d09",
+"start": 242.18,
+"end": 245.66,
+"text": "\"Then I said, I'm working on it. Then I said, it's finished.\"",
+"w": [
+242.18,
+243.04,
+244.18,
+245.04
+],
+"we": [
+242.76,
+243.76,
+244.74,
+245.66
+]
+},
+{
+"id": "d10",
+"start": 246.6,
+"end": 249.82,
+"text": "\"And after that, it was easier to keep growing than to go back down.\"",
+"w": [
+246.6,
+247.48
+],
+"we": [
+247.26,
+249.82
+]
+},
+{
+"id": "d11",
+"start": 251.0,
+"end": 252.44,
+"text": "\"So how do we get down?\"",
+"w": [
+251.0
+],
+"we": [
+252.44
+]
+},
+{
+"id": "d12",
+"start": 253.27,
+"end": 255.51,
+"text": "He looks at the sunset. \"No idea.\"",
+"w": [
+253.27,
+254.85
+],
+"we": [
+254.27,
+255.51
+]
+},
+{
+"id": "d13",
+"start": 256.61,
+"end": 257.79,
+"text": "And he grows again.",
+"w": [
+256.61
+],
+"we": [
+257.79
+]
+},
+{
+"id": "d14",
+"start": 259.77,
+"end": 261.01,
+"text": "So... he knows.",
+"w": [
+259.77,
+260.49
+],
+"we": [
+260.11,
+261.01
+]
+},
+{
+"id": "d15",
+"start": 262.13,
+"end": 264.27,
+"text": "You look at him. He looks at his hands.",
+"w": [
+262.13,
+263.23
+],
+"we": [
+262.75,
+264.27
+]
+},
+{
+"id": "d16",
+"start": 265.59,
+"end": 270.73,
+"text": "\"You tell the truth,\" he says, very quietly. \"But then they'll all see how small I am.\"",
+"w": [
+265.59,
+266.91,
+267.63,
+268.83
+],
+"we": [
+266.61,
+267.47,
+268.41,
+270.73
+]
+},
+{
+"id": "d17",
+"start": 272.55,
+"end": 274.11,
+"text": "And that's when you hear it.",
+"w": [
+272.55
+],
+"we": [
+274.11
+]
+},
+{
+"id": "e01",
+"start": 277.18,
+"end": 279.36,
+"text": "The bridge. The one he never fixed.",
+"w": [
+277.18,
+277.96
+],
+"we": [
+277.8,
+279.36
+]
+},
+{
+"id": "e02",
+"start": 280.18,
+"end": 283.5,
+"text": "And on the bridge, the school bus. And in the bus... Finn.",
+"w": [
+280.18,
+281.12,
+283.14
+],
+"we": [
+280.92,
+282.84,
+283.5
+]
+},
+{
+"id": "e03",
+"start": 284.6,
+"end": 287.3,
+"text": "You run. Every step is a whole street long.",
+"w": [
+284.6,
+285.38
+],
+"we": [
+285.18,
+287.3
+]
+},
+{
+"id": "e04",
+"start": 289.92,
+"end": 292.16,
+"text": "Sorry about the car. Sorry about the other car.",
+"w": [
+289.92,
+291.04
+],
+"we": [
+290.82,
+292.16
+]
+},
+{
+"id": "e05",
+"start": 293.48,
+"end": 295.44,
+"text": "And you catch the bridge with both hands.",
+"w": [
+293.48,
+294.7
+],
+"we": [
+294.54,
+295.44
+]
+},
+{
+"id": "e06",
+"start": 297.6,
+"end": 302.2,
+"text": "It's heavy. But you're big. For the first time all day, that's actually useful.",
+"w": [
+297.6,
+298.46,
+299.48
+],
+"we": [
+298.04,
+299.04,
+302.2
+]
+},
+{
+"id": "e07",
+"start": 303.26,
+"end": 305.2,
+"text": "A little window opens. It's Finn.",
+"w": [
+303.26,
+304.76
+],
+"we": [
+304.44,
+305.2
+]
+},
+{
+"id": "e08",
+"start": 306.1,
+"end": 307.26,
+"text": "\"Did you eat my sandwich?\"",
+"w": [
+306.1
+],
+"we": [
+307.26
+]
+},
+{
+"id": "e09",
+"start": 308.32,
+"end": 309.5,
+"text": "Really? Now?",
+"w": [
+308.32,
+309.02
+],
+"we": [
+308.74,
+309.5
+]
+},
+{
+"id": "e10",
+"start": 310.5,
+"end": 314.92,
+"text": "Okay. Think. If you lie, you'll grow, and your hands will snap the bridge.",
+"w": [
+310.5,
+311.08,
+311.8,
+313.32
+],
+"we": [
+310.84,
+311.46,
+313.16,
+314.92
+]
+},
+{
+"id": "e11",
+"start": 315.76,
+"end": 318.58,
+"text": "If you tell the truth, you'll shrink, and you'll drop the bus.",
+"w": [
+315.76,
+316.8,
+317.58
+],
+"we": [
+316.62,
+317.4,
+318.58
+]
+},
+{
+"id": "e12",
+"start": 319.44,
+"end": 322.3,
+"text": "So you do the hardest thing there is. You say nothing.",
+"w": [
+319.44,
+321.6
+],
+"we": [
+321.28,
+322.3
+]
+},
+{
+"id": "e13",
+"start": 325.02,
+"end": 328.04,
+"text": "You need help. You need somebody big. \"Mayor!\"",
+"w": [
+325.02,
+326.0,
+327.5
+],
+"we": [
+325.72,
+327.08,
+328.04
+]
+},
+{
+"id": "e14",
+"start": 329.12,
+"end": 332.5,
+"text": "But the mayor is too tall. His hands can't even reach the ground.",
+"w": [
+329.12,
+330.86
+],
+"we": [
+330.52,
+332.5
+]
+},
+{
+"id": "e15",
+"start": 333.62,
+"end": 335.5,
+"text": "There's only one way for him to get down here.",
+"w": [
+333.62
+],
+"we": [
+335.5
+]
+},
+{
+"id": "e16",
+"start": 336.28,
+"end": 337.2,
+"text": "He takes a deep breath.",
+"w": [
+336.28
+],
+"we": [
+337.2
+]
+},
+{
+"id": "e17",
+"start": 339.02,
+"end": 340.34,
+"text": "\"I never fixed the bridge.\"",
+"w": [
+339.02
+],
+"we": [
+340.34
+]
+},
+{
+"id": "e18",
+"start": 341.34,
+"end": 342.16,
+"text": "Down he goes.",
+"w": [
+341.34
+],
+"we": [
+342.16
+]
+},
+{
+"id": "e19",
+"start": 343.74,
+"end": 345.64,
+"text": "\"I don't know what a budget is.\" Down.",
+"w": [
+343.74,
+345.42
+],
+"we": [
+345.08,
+345.64
+]
+},
+{
+"id": "e20",
+"start": 347.04,
+"end": 349.68,
+"text": "\"I cut the ribbon on a building that wasn't there.\" Down.",
+"w": [
+347.04,
+349.46
+],
+"we": [
+348.98,
+349.68
+]
+},
+{
+"id": "e21",
+"start": 351.34,
+"end": 353.24,
+"text": "\"And this... is not my real moustache.\"",
+"w": [
+351.34,
+352.02,
+352.92
+],
+"we": [
+351.68,
+352.48,
+353.24
+]
+},
+{
+"id": "e22",
+"start": 354.94,
+"end": 357.64,
+"text": "And there he is. Exactly the right size.",
+"w": [
+354.94,
+356.12
+],
+"we": [
+355.9,
+357.64
+]
+},
+{
+"id": "e23",
+"start": 358.84,
+"end": 362.82,
+"text": "He grabs the other end. You lift together. And the bus rolls across.",
+"w": [
+358.84,
+360.14,
+361.3
+],
+"we": [
+359.94,
+361.1,
+362.82
+]
+},
+{
+"id": "e24",
+"start": 365.14,
+"end": 366.14,
+"text": "Everybody's safe.",
+"w": [
+365.14
+],
+"we": [
+366.14
+]
+},
+{
+"id": "e25",
+"start": 367.54,
+"end": 369.16,
+"text": "So you bend down to the little window.",
+"w": [
+367.54
+],
+"we": [
+369.16
+]
+},
+{
+"id": "e26",
+"start": 369.92,
+"end": 374.42,
+"text": "\"Finn. Yes. I ate your sandwich. It was tuna. I don't even like tuna.\"",
+"w": [
+369.92,
+370.6,
+371.26,
+372.62,
+373.56
+],
+"we": [
+370.22,
+371.08,
+372.24,
+373.14,
+374.42
+]
+},
+{
+"id": "e27",
+"start": 375.82,
+"end": 376.64,
+"text": "And down you go.",
+"w": [
+375.82
+],
+"we": [
+376.64
+]
+},
+{
+"id": "e28",
+"start": 378.74,
+"end": 380.08,
+"text": "Finn thinks about it for a while.",
+"w": [
+378.74
+],
+"we": [
+380.08
+]
+},
+{
+"id": "e29",
+"start": 382.04,
+"end": 384.78,
+"text": "\"That sandwich,\" he says, \"was from last Tuesday.\"",
+"w": [
+382.04,
+383.76
+],
+"we": [
+383.52,
+384.78
+]
+},
+{
+"id": "e30",
+"start": 386.3,
+"end": 388.26,
+"text": "Suddenly, you don't feel so good.",
+"w": [
+386.3,
+387.16
+],
+"we": [
+387.0,
+388.26
+]
+},
+{
+"id": "f01",
+"start": 390.6,
+"end": 394.52,
+"text": "And then something strange happens. People start talking.",
+"w": [
+390.6,
+391.36,
+393.44
+],
+"we": [
+391.16,
+392.98,
+394.52
+]
+},
+{
+"id": "f02",
+"start": 395.56,
+"end": 399.28,
+"text": "\"The test was impossible,\" says your teacher. \"I can't do it either.\"",
+"w": [
+395.56,
+397.16,
+398.3
+],
+"we": [
+396.96,
+397.92,
+399.28
+]
+},
+{
+"id": "f03",
+"start": 400.42,
+"end": 403.7,
+"text": "\"That car has no engine,\" says the salesman. \"It never had one.\"",
+"w": [
+400.42,
+402.88
+],
+"we": [
+402.6,
+403.7
+]
+},
+{
+"id": "f04",
+"start": 404.86,
+"end": 407.12,
+"text": "\"I just look out of the window,\" says the weatherman.",
+"w": [
+404.86,
+406.3
+],
+"we": [
+406.08,
+407.12
+]
+},
+{
+"id": "f05",
+"start": 408.24,
+"end": 412.0,
+"text": "And all over the city, the giants come down, one by one.",
+"w": [
+408.24,
+409.66,
+411.14
+],
+"we": [
+409.48,
+410.84,
+412.0
+]
+},
+{
+"id": "f06",
+"start": 414.86,
+"end": 417.9,
+"text": "For the first time in years, you can see the whole sky.",
+"w": [
+414.86
+],
+"we": [
+417.9
+]
+},
+{
+"id": "f07",
+"start": 420.24,
+"end": 423.64,
+"text": "The mayor turns out to be a very small man with a very big hat.",
+"w": [
+420.24
+],
+"we": [
+423.64
+]
+},
+{
+"id": "f08",
+"start": 424.88,
+"end": 427.04,
+"text": "He gets a hammer, and he starts on the bridge.",
+"w": [
+424.88
+],
+"we": [
+427.04
+]
+},
+{
+"id": "f09",
+"start": 428.96,
+"end": 432.9,
+"text": "But you're still two centimetres too tall. And you know exactly why.",
+"w": [
+428.96,
+431.48
+],
+"we": [
+431.08,
+432.9
+]
+},
+{
+"id": "f10",
+"start": 433.96,
+"end": 436.08,
+"text": "\"Grandma... I hate the sweater.\"",
+"w": [
+433.96,
+434.8
+],
+"we": [
+434.6,
+436.08
+]
+},
+{
+"id": "f11",
+"start": 437.3,
+"end": 438.98,
+"text": "Two centimetres. Gone.",
+"w": [
+437.3,
+438.66
+],
+"we": [
+438.26,
+438.98
+]
+},
+{
+"id": "f12",
+"start": 440.06,
+"end": 443.2,
+"text": "She looks at you for a long time. And then she smiles.",
+"w": [
+440.06,
+442.16
+],
+"we": [
+441.76,
+443.2
+]
+},
+{
+"id": "f13",
+"start": 444.52,
+"end": 446.54,
+"text": "\"I know,\" she says. \"I bought it.\"",
+"w": [
+444.52,
+445.2,
+446.06
+],
+"we": [
+445.02,
+445.76,
+446.54
+]
+},
+{
+"id": "f14",
+"start": 447.52,
+"end": 449.1,
+"text": "And Grandma gets a lot shorter.",
+"w": [
+447.52
+],
+"we": [
+449.1
+]
+},
+{
+"id": "f15",
+"start": 451.1,
+"end": 455.0,
+"text": "That night, she makes soup. It's green. Something in it moves.",
+"w": [
+451.1,
+451.7,
+452.82,
+453.78
+],
+"we": [
+451.54,
+452.56,
+453.38,
+455.0
+]
+},
+{
+"id": "f16",
+"start": 456.0,
+"end": 457.46,
+"text": "\"Do you like it?\" asks Grandma.",
+"w": [
+456.0,
+456.74
+],
+"we": [
+456.52,
+457.46
+]
+},
+{
+"id": "f17",
+"start": 458.6,
+"end": 462.1,
+"text": "You look at the soup. You look at Grandma. She's doing the big eyes.",
+"w": [
+458.6,
+459.76,
+460.84
+],
+"we": [
+459.48,
+460.42,
+462.1
+]
+},
+{
+"id": "f18",
+"start": 463.18,
+"end": 464.82,
+"text": "The whole city holds its breath.",
+"w": [
+463.18
+],
+"we": [
+464.82
+]
+},
+{
+"id": "f19",
+"start": 467.26,
+"end": 469.68,
+"text": "\"It's... very warm,\" you say.",
+"w": [
+467.26,
+468.08,
+469.26
+],
+"we": [
+467.8,
+468.98,
+469.68
+]
+},
+{
+"id": "f20",
+"start": 471.88,
+"end": 473.08,
+"text": "And nothing happens.",
+"w": [
+471.88
+],
+"we": [
+473.08
+]
+}
+]
+}

@@ -1,0 +1,239 @@
+{
+ "duration": 50.9,
+ "phrases": [
+  {
+   "id": "p1",
+   "start": 0.14,
+   "end": 0.88,
+   "heard": "by sunset"
+  },
+  {
+   "id": "p2",
+   "start": 1.24,
+   "end": 2.54,
+   "heard": "Your head is above the cloud."
+  },
+  {
+   "id": "p3",
+   "start": 2.7,
+   "end": 2.84,
+   "heard": "[static]"
+  },
+  {
+   "id": "p4",
+   "start": 3.34,
+   "end": 4.28,
+   "heard": "Let's quiet up here."
+  },
+  {
+   "id": "p5",
+   "start": 4.94,
+   "end": 5.58,
+   "heard": "It's beautiful."
+  },
+  {
+   "id": "p6",
+   "start": 6.2,
+   "end": 7.62,
+   "heard": "and there's nobody to show it to."
+  },
+  {
+   "id": "p7",
+   "start": 8.26,
+   "end": 8.44,
+   "heard": "Well."
+  },
+  {
+   "id": "p8",
+   "start": 8.9,
+   "end": 9.7,
+   "heard": "Almost nobody."
+  },
+  {
+   "id": "p9",
+   "start": 10.18,
+   "end": 10.56,
+   "heard": "Oh!"
+  },
+  {
+   "id": "p10",
+   "start": 10.82,
+   "end": 11.56,
+   "heard": "says a voice,"
+  },
+  {
+   "id": "p11",
+   "start": 11.8,
+   "end": 12.56,
+   "heard": "A visitor"
+  },
+  {
+   "id": "p12",
+   "start": 12.98,
+   "end": 13.74,
+   "heard": "It's the mayor."
+  },
+  {
+   "id": "p13",
+   "start": 14.1,
+   "end": 14.7,
+   "heard": "all alone."
+  },
+  {
+   "id": "p14",
+   "start": 15.16,
+   "end": 16.2,
+   "heard": "There's a nest on his hat."
+  },
+  {
+   "id": "p15",
+   "start": 16.62,
+   "end": 18.16,
+   "heard": "The birds in it have grandchildren."
+  },
+  {
+   "id": "p16",
+   "start": 18.6,
+   "end": 20.5,
+   "heard": "How did you get so tall, you ask?"
+  },
+  {
+   "id": "p17",
+   "start": 20.94,
+   "end": 21.9,
+   "heard": "It started small."
+  },
+  {
+   "id": "p18",
+   "start": 22.16,
+   "end": 22.68,
+   "heard": "He says..."
+  },
+  {
+   "id": "p19",
+   "start": 23.04,
+   "end": 23.5,
+   "heard": "I said,"
+  },
+  {
+   "id": "p20",
+   "start": 23.78,
+   "end": 25.04,
+   "heard": "I'll fix the bridge tomorrow."
+  },
+  {
+   "id": "p21",
+   "start": 25.48,
+   "end": 26.06,
+   "heard": "Then I said,"
+  },
+  {
+   "id": "p22",
+   "start": 26.34,
+   "end": 27.06,
+   "heard": "I'm working on it."
+  },
+  {
+   "id": "p23",
+   "start": 27.48,
+   "end": 28.04,
+   "heard": "Then I said,"
+  },
+  {
+   "id": "p24",
+   "start": 28.34,
+   "end": 28.96,
+   "heard": "It's finished!"
+  },
+  {
+   "id": "p25",
+   "start": 29.3,
+   "end": 29.96,
+   "heard": "And after that..."
+  },
+  {
+   "id": "p26",
+   "start": 30.18,
+   "end": 32.52,
+   "heard": "it was easier to keep growing than to go back down."
+  },
+  {
+   "id": "p27",
+   "start": 33.0,
+   "end": 34.44,
+   "heard": "So how do we get down?"
+  },
+  {
+   "id": "p28",
+   "start": 35.02,
+   "end": 36.02,
+   "heard": "He looks at the sunset."
+  },
+  {
+   "id": "p29",
+   "start": 36.6,
+   "end": 37.26,
+   "heard": "No idea."
+  },
+  {
+   "id": "p30",
+   "start": 37.76,
+   "end": 38.94,
+   "heard": "and he grows again."
+  },
+  {
+   "id": "p31",
+   "start": 39.32,
+   "end": 39.66,
+   "heard": "So..."
+  },
+  {
+   "id": "p32",
+   "start": 40.04,
+   "end": 40.56,
+   "heard": "He knows."
+  },
+  {
+   "id": "p33",
+   "start": 40.98,
+   "end": 41.6,
+   "heard": "You look at him."
+  },
+  {
+   "id": "p34",
+   "start": 42.08,
+   "end": 43.12,
+   "heard": "He looks at his hands."
+  },
+  {
+   "id": "p35",
+   "start": 43.54,
+   "end": 44.56,
+   "heard": "You tell the truth."
+  },
+  {
+   "id": "p36",
+   "start": 44.86,
+   "end": 45.42,
+   "heard": "He says,"
+  },
+  {
+   "id": "p37",
+   "start": 45.58,
+   "end": 46.36,
+   "heard": "very quietly."
+  },
+  {
+   "id": "p38",
+   "start": 46.78,
+   "end": 48.68,
+   "heard": "But then they'll all see how small I am."
+  },
+  {
+   "id": "p39",
+   "start": 49.3,
+   "end": 50.86,
+   "heard": "And that's when you hear it."
+  }
+ ]
+}

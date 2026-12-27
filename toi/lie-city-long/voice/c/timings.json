@@ -1,0 +1,239 @@
+{
+ "duration": 60.733333333333334,
+ "phrases": [
+  {
+   "id": "p1",
+   "start": 0.04,
+   "end": 1.64,
+   "heard": "The next day at school"
+  },
+  {
+   "id": "p2",
+   "start": 1.8,
+   "end": 4.22,
+   "heard": "Your best friend Finn opens his lunchbox."
+  },
+  {
+   "id": "p3",
+   "start": 4.62,
+   "end": 5.16,
+   "heard": "It's empty."
+  },
+  {
+   "id": "p4",
+   "start": 5.8,
+   "end": 7.0,
+   "heard": "Did you eat my sandwich?"
+  },
+  {
+   "id": "p5",
+   "start": 7.46,
+   "end": 8.64,
+   "heard": "there are crumbs on your chin."
+  },
+  {
+   "id": "p6",
+   "start": 9.06,
+   "end": 9.8,
+   "heard": "No?"
+  },
+  {
+   "id": "p7",
+   "start": 10.18,
+   "end": 10.8,
+   "heard": "1 meter"
+  },
+  {
+   "id": "p8",
+   "start": 11.32,
+   "end": 12.3,
+   "heard": "Are you okay up there?"
+  },
+  {
+   "id": "p9",
+   "start": 12.68,
+   "end": 13.28,
+   "heard": "I'm fine."
+  },
+  {
+   "id": "p10",
+   "start": 13.7,
+   "end": 14.38,
+   "heard": "Another meter."
+  },
+  {
+   "id": "p11",
+   "start": 14.94,
+   "end": 17.06,
+   "heard": "And here's what nobody tells you about lying."
+  },
+  {
+   "id": "p12",
+   "start": 17.56,
+   "end": 18.28,
+   "heard": "It works."
+  },
+  {
+   "id": "p13",
+   "start": 18.68,
+   "end": 20.38,
+   "heard": "You get picked first for basketball."
+  },
+  {
+   "id": "p14",
+   "start": 20.86,
+   "end": 21.6,
+   "heard": "You don't jump."
+  },
+  {
+   "id": "p15",
+   "start": 21.8,
+   "end": 22.94,
+   "heard": "You just put the ball in."
+  },
+  {
+   "id": "p16",
+   "start": 23.44,
+   "end": 24.34,
+   "heard": "Have you played before?"
+  },
+  {
+   "id": "p17",
+   "start": 24.5,
+   "end": 24.9,
+   "heard": "They ask."
+  },
+  {
+   "id": "p18",
+   "start": 25.36,
+   "end": 26.64,
+   "heard": "\"All my life,\" you say."
+  },
+  {
+   "id": "p19",
+   "start": 27.08,
+   "end": 28.24,
+   "heard": "four more meters."
+  },
+  {
+   "id": "p20",
+   "start": 28.62,
+   "end": 29.42,
+   "heard": "Where's your homework?"
+  },
+  {
+   "id": "p21",
+   "start": 29.82,
+   "end": 30.54,
+   "heard": "The dog ate it."
+  },
+  {
+   "id": "p22",
+   "start": 30.9,
+   "end": 31.8,
+   "heard": "You don't have a dog."
+  },
+  {
+   "id": "p23",
+   "start": 32.34,
+   "end": 34.3,
+   "heard": "By lunch, you're taller than the gym."
+  },
+  {
+   "id": "p24",
+   "start": 34.74,
+   "end": 35.52,
+   "heard": "by two o'clock,"
+  },
+  {
+   "id": "p25",
+   "start": 35.68,
+   "end": 36.78,
+   "heard": "you're taller than the school."
+  },
+  {
+   "id": "p26",
+   "start": 37.22,
+   "end": 37.9,
+   "heard": "And it's fun!"
+  },
+  {
+   "id": "p27",
+   "start": 38.4,
+   "end": 39.26,
+   "heard": "for about an hour."
+  },
+  {
+   "id": "p28",
+   "start": 39.68,
+   "end": 41.06,
+   "heard": "Then you try to sit down."
+  },
+  {
+   "id": "p29",
+   "start": 41.44,
+   "end": 42.06,
+   "heard": "Sorry."
+  },
+  {
+   "id": "p30",
+   "start": 42.52,
+   "end": 43.42,
+   "heard": "You try to go home."
+  },
+  {
+   "id": "p31",
+   "start": 43.84,
+   "end": 45.34,
+   "heard": "The door comes up to your ankle."
+  },
+  {
+   "id": "p32",
+   "start": 45.76,
+   "end": 48.76,
+   "heard": "And from very far below, a tiny voice shouts"
+  },
+  {
+   "id": "p33",
+   "start": 49.08,
+   "end": 49.96,
+   "heard": "Is everything alright?"
+  },
+  {
+   "id": "p34",
+   "start": 50.44,
+   "end": 51.8,
+   "heard": "You can't feel your toes."
+  },
+  {
+   "id": "p35",
+   "start": 52.2,
+   "end": 53.0,
+   "heard": "You haven't had dinner."
+  },
+  {
+   "id": "p36",
+   "start": 53.48,
+   "end": 55.26,
+   "heard": "A pigeon has moved into your hair."
+  },
+  {
+   "id": "p37",
+   "start": 55.68,
+   "end": 56.36,
+   "heard": "And you say,"
+  },
+  {
+   "id": "p38",
+   "start": 56.66,
+   "end": 57.9,
+   "heard": "Everything is perfect."
+  },
+  {
+   "id": "p39",
+   "start": 58.58,
+   "end": 60.46,
+   "heard": "And that's the biggest lie of all."
+  }
+ ]
+}

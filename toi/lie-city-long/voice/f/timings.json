@@ -1,0 +1,257 @@
+{
+ "duration": 62.333333333333336,
+ "phrases": [
+  {
+   "id": "p1",
+   "start": 0.12,
+   "end": 0.68,
+   "heard": "And then"
+  },
+  {
+   "id": "p2",
+   "start": 0.88,
+   "end": 2.5,
+   "heard": "Something strange happens."
+  },
+  {
+   "id": "p3",
+   "start": 2.96,
+   "end": 4.04,
+   "heard": "people start talking."
+  },
+  {
+   "id": "p4",
+   "start": 4.58,
+   "end": 5.98,
+   "heard": "The test was impossible."
+  },
+  {
+   "id": "p5",
+   "start": 6.18,
+   "end": 6.94,
+   "heard": "says your teacher."
+  },
+  {
+   "id": "p6",
+   "start": 7.32,
+   "end": 8.3,
+   "heard": "I can't do it either."
+  },
+  {
+   "id": "p7",
+   "start": 8.74,
+   "end": 10.92,
+   "heard": "\"That car has no engine,\" says the salesman."
+  },
+  {
+   "id": "p8",
+   "start": 11.2,
+   "end": 12.02,
+   "heard": "It never had one."
+  },
+  {
+   "id": "p9",
+   "start": 12.48,
+   "end": 13.7,
+   "heard": "I just look out of the window."
+  },
+  {
+   "id": "p10",
+   "start": 13.92,
+   "end": 14.74,
+   "heard": "Says the weatherman."
+  },
+  {
+   "id": "p11",
+   "start": 15.16,
+   "end": 16.4,
+   "heard": "and all over the city."
+  },
+  {
+   "id": "p12",
+   "start": 16.58,
+   "end": 17.76,
+   "heard": "the giants come down."
+  },
+  {
+   "id": "p13",
+   "start": 18.06,
+   "end": 18.92,
+   "heard": "one by one."
+  },
+  {
+   "id": "p14",
+   "start": 19.38,
+   "end": 22.42,
+   "heard": "For the first time in years, you can see the whole sky."
+  },
+  {
+   "id": "p15",
+   "start": 22.96,
+   "end": 26.36,
+   "heard": "The mayor turns out to be a very small man with a very big hat."
+  },
+  {
+   "id": "p16",
+   "start": 26.8,
+   "end": 28.96,
+   "heard": "He gets a hammer and he starts on the bridge."
+  },
+  {
+   "id": "p17",
+   "start": 29.28,
+   "end": 31.4,
+   "heard": "but you're still 2 centimeters too tall."
+  },
+  {
+   "id": "p18",
+   "start": 31.8,
+   "end": 33.22,
+   "heard": "and you know exactly why."
+  },
+  {
+   "id": "p19",
+   "start": 33.68,
+   "end": 34.32,
+   "heard": "Grandma?"
+  },
+  {
+   "id": "p20",
+   "start": 34.52,
+   "end": 35.8,
+   "heard": "I hate the sweater."
+  },
+  {
+   "id": "p21",
+   "start": 36.22,
+   "end": 37.18,
+   "heard": "2 centimeters"
+  },
+  {
+   "id": "p22",
+   "start": 37.58,
+   "end": 37.9,
+   "heard": "Gone."
+  },
+  {
+   "id": "p23",
+   "start": 38.38,
+   "end": 40.08,
+   "heard": "She looks at you for a long time."
+  },
+  {
+   "id": "p24",
+   "start": 40.48,
+   "end": 41.52,
+   "heard": "and then she smiles."
+  },
+  {
+   "id": "p25",
+   "start": 41.84,
+   "end": 42.34,
+   "heard": "I know."
+  },
+  {
+   "id": "p26",
+   "start": 42.52,
+   "end": 43.08,
+   "heard": "She says..."
+  },
+  {
+   "id": "p27",
+   "start": 43.38,
+   "end": 43.86,
+   "heard": "I bought it."
+  },
+  {
+   "id": "p28",
+   "start": 44.24,
+   "end": 45.82,
+   "heard": "and grandma gets a lot shorter."
+  },
+  {
+   "id": "p29",
+   "start": 46.22,
+   "end": 46.66,
+   "heard": "That night"
+  },
+  {
+   "id": "p30",
+   "start": 46.82,
+   "end": 47.68,
+   "heard": "She makes soup."
+  },
+  {
+   "id": "p31",
+   "start": 47.94,
+   "end": 48.5,
+   "heard": "It's green."
+  },
+  {
+   "id": "p32",
+   "start": 48.9,
+   "end": 50.12,
+   "heard": "Something in it moves."
+  },
+  {
+   "id": "p33",
+   "start": 50.42,
+   "end": 50.94,
+   "heard": "Do you like it?"
+  },
+  {
+   "id": "p34",
+   "start": 51.16,
+   "end": 51.88,
+   "heard": "Ask Grandma"
+  },
+  {
+   "id": "p35",
+   "start": 52.22,
+   "end": 53.1,
+   "heard": "You look at the soup."
+  },
+  {
+   "id": "p36",
+   "start": 53.38,
+   "end": 54.04,
+   "heard": "You look at grandma."
+  },
+  {
+   "id": "p37",
+   "start": 54.46,
+   "end": 55.72,
+   "heard": "she's doing the big eyes."
+  },
+  {
+   "id": "p38",
+   "start": 56.0,
+   "end": 57.64,
+   "heard": "The whole city holds its breath."
+  },
+  {
+   "id": "p39",
+   "start": 58.08,
+   "end": 58.62,
+   "heard": "it's"
+  },
+  {
+   "id": "p40",
+   "start": 58.9,
+   "end": 59.8,
+   "heard": "very warm"
+  },
+  {
+   "id": "p41",
+   "start": 60.08,
+   "end": 60.5,
+   "heard": "you say."
+  },
+  {
+   "id": "p42",
+   "start": 60.9,
+   "end": 62.1,
+   "heard": "and nothing happens."
+  }
+ ]
+}

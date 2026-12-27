@@ -68,11 +68,12 @@ function shoe(c, x, y, rot, dir, C, ink) { // dir -1..1 : 0 front view, ±1 side
 }
 
 // ---------- head ----------
+const nape = l => .36 * Math.sin(clamp((l - 1.6) / 1.54) * Math.PI / 2); // hair ends in a soft curve at the neck, not a flat line
 const HAIRLINE = { // hairline latitude (radians) for |longitude| 0 (front) .. PI (back)
-  short: l => l < .85 ? .60 + .10 * Math.cos(l * 3.4) : l < 1.25 ? lerp(.55, -.12, (l - .85) / .4) : l < 1.7 ? lerp(-.12, .02, (l - 1.25) / .45) : lerp(.02, -.52, clamp((l - 1.7) / .7)),
+  short: l => l < .85 ? .60 + .10 * Math.cos(l * 3.4) : l < 1.25 ? lerp(.55, -.12, (l - .85) / .4) : l < 1.7 ? lerp(-.12, .02, (l - 1.25) / .45) : lerp(.02, -.52, clamp((l - 1.7) / .7)) - nape(l),
   bob: l => l < .75 ? .30 + .05 * Math.cos(l * 9) : lerp(.28, -1.05, clamp((l - .75) / .28)),
   long: l => l < .8 ? .34 + .16 * Math.sin(l * 2) : lerp(.44, -1.15, clamp((l - .8) / .25)),
-  curly: l => l < .95 ? .40 + .05 * Math.cos(l * 14) : lerp(.38, -.45, clamp((l - .95) / .4)), pig: l => l < .8 ? .36 + .05 * Math.cos(l * 12) : lerp(.38, -.62, clamp((l - .8) / .4)), bald: l => l < .85 ? .86 : lerp(.86, -.45, clamp((l - .85) / .35)), fringe: (l, s) => l < .95 ? .17 + .15 * s + .035 * Math.cos(l * 16) : lerp(.17 + .15 * Math.sign(s) * .95, -.62, clamp((l - .95) / .42)), bun: l => l < 1 ? .56 : lerp(.56, -.6, clamp((l - 1) / .35)),
+  curly: l => l < .95 ? .40 + .05 * Math.cos(l * 14) : lerp(.38, -.45, clamp((l - .95) / .4)) - nape(l) + .05 * clamp((l - 1.7) * 3) * Math.cos(l * 15), pig: l => l < .8 ? .36 + .05 * Math.cos(l * 12) : lerp(.38, -.62, clamp((l - .8) / .4)), bald: l => l < .85 ? .86 : lerp(.86, -.45, clamp((l - .85) / .35)), fringe: (l, s) => l < .95 ? .17 + .15 * s + .035 * Math.cos(l * 16) : lerp(.17 + .15 * Math.sign(s) * .95, -.62, clamp((l - .95) / .42)), bun: l => l < 1 ? .56 : lerp(.56, -.5, clamp((l - 1) / .35)) - nape(l),
 };
 function head(c, C, B, P, ink) {
   const r = B.r, yaw = P.yaw || 0, pit = P.pitch || 0, E = P.exp;
@@ -83,7 +84,7 @@ function head(c, C, B, P, ink) {
   const g = c.createRadialGradient(-r * .1, -r * .25, r * .1, 0, 0, r * 1.05); { const k = C.skin || ['#ffffff', '#f8f3f8', '#e3d6e6']; g.addColorStop(0, k[0]); g.addColorStop(.55, k[1]); g.addColorStop(1, k[2]); }
   c.beginPath(); c.arc(0, 0, r, 0, 7); c.fillStyle = g; c.fill(); c.save(); c.clip();
   c.beginPath(); c.arc(0, 0, r * 1.02, 0, 7); c.arc(r * .10, r * .045, r * 1.0, 0, 7, true); c.fillStyle = C.skin ? rgba(C.skin[2], .75) : 'rgba(178,158,218,.55)'; c.fill('evenodd');
-  c.strokeStyle = `rgba(255,255,255,${C.skin ? .45 : .9})`; c.lineWidth = r * .022; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, r * .955, Math.PI * 1.06, Math.PI * 1.2); c.stroke();
+  c.strokeStyle = `rgba(255,255,255,${C.skin ? .1 : .9})`; c.lineWidth = r * .022; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, r * .955, Math.PI * 1.06, Math.PI * 1.2); c.stroke();
   // face
   const D = '#24025c', eyeLat = -.24;
   if (P.blush) for (const s of [-1, 1]) { const q = sp(s * .62, -.46); if (q[2] > .1) { const bg = c.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * .17); bg.addColorStop(0, `rgba(244,120,140,${.45 * P.blush})`); bg.addColorStop(1, 'rgba(244,120,140,0)'); c.fillStyle = bg; c.beginPath(); c.arc(q[0], q[1], r * .17, 0, 7); c.fill(); } }

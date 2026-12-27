@@ -1,0 +1,377 @@
+{
+ "duration": 82.73333333333333,
+ "phrases": [
+  {
+   "id": "p1",
+   "start": 0.06,
+   "end": 0.68,
+   "heard": "The bridge."
+  },
+  {
+   "id": "p2",
+   "start": 0.84,
+   "end": 2.24,
+   "heard": "the one he never fixed."
+  },
+  {
+   "id": "p3",
+   "start": 2.46,
+   "end": 3.2,
+   "heard": "and on the bridge"
+  },
+  {
+   "id": "p4",
+   "start": 3.4,
+   "end": 5.12,
+   "heard": "the school bus and in the bus"
+  },
+  {
+   "id": "p5",
+   "start": 5.42,
+   "end": 5.78,
+   "heard": "Finn"
+  },
+  {
+   "id": "p6",
+   "start": 6.28,
+   "end": 6.86,
+   "heard": "You run."
+  },
+  {
+   "id": "p7",
+   "start": 7.06,
+   "end": 8.98,
+   "heard": "Every step is a whole street long."
+  },
+  {
+   "id": "p8",
+   "start": 9.4,
+   "end": 10.3,
+   "heard": "Sorry about the car."
+  },
+  {
+   "id": "p9",
+   "start": 10.52,
+   "end": 11.64,
+   "heard": "Sorry about the other car."
+  },
+  {
+   "id": "p10",
+   "start": 12.06,
+   "end": 13.12,
+   "heard": "and you catch the bridge with"
+  },
+  {
+   "id": "p11",
+   "start": 13.28,
+   "end": 14.02,
+   "heard": "both hands."
+  },
+  {
+   "id": "p12",
+   "start": 14.28,
+   "end": 14.72,
+   "heard": "It's heavy."
+  },
+  {
+   "id": "p13",
+   "start": 15.14,
+   "end": 15.72,
+   "heard": "but you're big."
+  },
+  {
+   "id": "p14",
+   "start": 16.16,
+   "end": 18.88,
+   "heard": "For the first time all day, that's actually useful."
+  },
+  {
+   "id": "p15",
+   "start": 19.34,
+   "end": 20.52,
+   "heard": "A little window opens."
+  },
+  {
+   "id": "p16",
+   "start": 20.84,
+   "end": 21.28,
+   "heard": "It's Finn."
+  },
+  {
+   "id": "p17",
+   "start": 21.78,
+   "end": 22.94,
+   "heard": "Did you eat my sandwich?"
+  },
+  {
+   "id": "p18",
+   "start": 23.3,
+   "end": 23.72,
+   "heard": "Really?"
+  },
+  {
+   "id": "p19",
+   "start": 24.0,
+   "end": 24.48,
+   "heard": "Now?"
+  },
+  {
+   "id": "p20",
+   "start": 24.88,
+   "end": 25.22,
+   "heard": "Okay."
+  },
+  {
+   "id": "p21",
+   "start": 25.46,
+   "end": 25.84,
+   "heard": "Think."
+  },
+  {
+   "id": "p22",
+   "start": 26.18,
+   "end": 27.54,
+   "heard": "If you lie, you'll grow."
+  },
+  {
+   "id": "p23",
+   "start": 27.7,
+   "end": 29.3,
+   "heard": "and your hands will snap the bridge."
+  },
+  {
+   "id": "p24",
+   "start": 29.64,
+   "end": 30.5,
+   "heard": "If you tell the truth,"
+  },
+  {
+   "id": "p25",
+   "start": 30.68,
+   "end": 31.28,
+   "heard": "you'll shrink."
+  },
+  {
+   "id": "p26",
+   "start": 31.46,
+   "end": 32.46,
+   "heard": "and you'll drop the bus."
+  },
+  {
+   "id": "p27",
+   "start": 32.82,
+   "end": 34.66,
+   "heard": "So you do the hardest thing there is."
+  },
+  {
+   "id": "p28",
+   "start": 34.98,
+   "end": 35.68,
+   "heard": "You say nothing."
+  },
+  {
+   "id": "p29",
+   "start": 36.2,
+   "end": 36.9,
+   "heard": "You need help."
+  },
+  {
+   "id": "p30",
+   "start": 37.18,
+   "end": 38.26,
+   "heard": "You need somebody big."
+  },
+  {
+   "id": "p31",
+   "start": 38.68,
+   "end": 39.22,
+   "heard": "Mayor"
+  },
+  {
+   "id": "p32",
+   "start": 39.6,
+   "end": 41.0,
+   "heard": "but the mayor is too tall."
+  },
+  {
+   "id": "p33",
+   "start": 41.34,
+   "end": 42.98,
+   "heard": "His hands can't even reach the ground."
+  },
+  {
+   "id": "p34",
+   "start": 43.3,
+   "end": 45.18,
+   "heard": "There's only one way for him to get down here."
+  },
+  {
+   "id": "p35",
+   "start": 45.66,
+   "end": 46.58,
+   "heard": "he takes a deep breath."
+  },
+  {
+   "id": "p36",
+   "start": 47.2,
+   "end": 48.52,
+   "heard": "I never fixed the bridge."
+  },
+  {
+   "id": "p37",
+   "start": 48.92,
+   "end": 49.74,
+   "heard": "Down he goes."
+  },
+  {
+   "id": "p38",
+   "start": 50.12,
+   "end": 51.46,
+   "heard": "I don't know what a budget is."
+  },
+  {
+   "id": "p39",
+   "start": 51.8,
+   "end": 52.02,
+   "heard": "down."
+  },
+  {
+   "id": "p40",
+   "start": 52.52,
+   "end": 54.46,
+   "heard": "I cut the ribbon on a building that wasn't there."
+  },
+  {
+   "id": "p41",
+   "start": 54.94,
+   "end": 55.16,
+   "heard": "down."
+  },
+  {
+   "id": "p42",
+   "start": 55.82,
+   "end": 56.16,
+   "heard": "this."
+  },
+  {
+   "id": "p43",
+   "start": 56.5,
+   "end": 56.96,
+   "heard": "is not my"
+  },
+  {
+   "id": "p44",
+   "start": 57.4,
+   "end": 57.72,
+   "heard": "Must have."
+  },
+  {
+   "id": "p45",
+   "start": 58.42,
+   "end": 59.38,
+   "heard": "And there he is."
+  },
+  {
+   "id": "p46",
+   "start": 59.6,
+   "end": 61.12,
+   "heard": "exactly the right size."
+  },
+  {
+   "id": "p47",
+   "start": 61.42,
+   "end": 62.52,
+   "heard": "He grabs the other end."
+  },
+  {
+   "id": "p48",
+   "start": 62.72,
+   "end": 63.68,
+   "heard": "You lift together."
+  },
+  {
+   "id": "p49",
+   "start": 63.88,
+   "end": 65.4,
+   "heard": "and the bus rolls across."
+  },
+  {
+   "id": "p50",
+   "start": 65.72,
+   "end": 66.72,
+   "heard": "Everybody's safe."
+  },
+  {
+   "id": "p51",
+   "start": 67.12,
+   "end": 68.74,
+   "heard": "so you bend down to the little window."
+  },
+  {
+   "id": "p52",
+   "start": 69.2,
+   "end": 69.5,
+   "heard": "Finn"
+  },
+  {
+   "id": "p53",
+   "start": 69.88,
+   "end": 70.36,
+   "heard": "Yes."
+  },
+  {
+   "id": "p54",
+   "start": 70.54,
+   "end": 71.52,
+   "heard": "I ate your sandwich."
+  },
+  {
+   "id": "p55",
+   "start": 71.9,
+   "end": 72.42,
+   "heard": "It was tuna."
+  },
+  {
+   "id": "p56",
+   "start": 72.84,
+   "end": 73.7,
+   "heard": "I don't even like tuna."
+  },
+  {
+   "id": "p57",
+   "start": 74.2,
+   "end": 75.02,
+   "heard": "and down you go."
+  },
+  {
+   "id": "p58",
+   "start": 75.52,
+   "end": 76.86,
+   "heard": "Finn thinks about it for a while."
+  },
+  {
+   "id": "p59",
+   "start": 77.22,
+   "end": 78.7,
+   "heard": "\"That's sandwich,\" he says."
+  },
+  {
+   "id": "p60",
+   "start": 78.94,
+   "end": 79.96,
+   "heard": "was from last Tuesday."
+  },
+  {
+   "id": "p61",
+   "start": 80.48,
+   "end": 81.18,
+   "heard": "suddenly suddenly"
+  },
+  {
+   "id": "p62",
+   "start": 81.34,
+   "end": 82.44,
+   "heard": "You don't feel so good."
+  }
+ ]
+}

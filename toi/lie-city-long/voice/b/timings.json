@@ -1,0 +1,161 @@
+{
+ "duration": 35.6,
+ "phrases": [
+  {
+   "id": "p1",
+   "start": 0.02,
+   "end": 1.5,
+   "heard": "Then comes your birthday."
+  },
+  {
+   "id": "p2",
+   "start": 1.9,
+   "end": 3.32,
+   "heard": "and grandma gives you a present."
+  },
+  {
+   "id": "p3",
+   "start": 3.68,
+   "end": 4.32,
+   "heard": "It's a sweater."
+  },
+  {
+   "id": "p4",
+   "start": 4.68,
+   "end": 5.22,
+   "heard": "It's pink."
+  },
+  {
+   "id": "p5",
+   "start": 5.54,
+   "end": 6.18,
+   "heard": "It's green."
+  },
+  {
+   "id": "p6",
+   "start": 6.52,
+   "end": 7.42,
+   "heard": "It has a duck on it."
+  },
+  {
+   "id": "p7",
+   "start": 7.96,
+   "end": 9.18,
+   "heard": "The duck is looking at you."
+  },
+  {
+   "id": "p8",
+   "start": 9.62,
+   "end": 10.74,
+   "heard": "I knitted it myself."
+  },
+  {
+   "id": "p9",
+   "start": 10.92,
+   "end": 11.6,
+   "heard": "says grandma."
+  },
+  {
+   "id": "p10",
+   "start": 11.94,
+   "end": 13.48,
+   "heard": "and she bumps her head on the lamp."
+  },
+  {
+   "id": "p11",
+   "start": 13.86,
+   "end": 15.02,
+   "heard": "Strange, you think?"
+  },
+  {
+   "id": "p12",
+   "start": 15.52,
+   "end": 17.04,
+   "heard": "She used to fit under that lamp."
+  },
+  {
+   "id": "p13",
+   "start": 17.46,
+   "end": 18.06,
+   "heard": "Do you love it?"
+  },
+  {
+   "id": "p14",
+   "start": 18.48,
+   "end": 19.28,
+   "heard": "You look at the duck."
+  },
+  {
+   "id": "p15",
+   "start": 19.68,
+   "end": 20.46,
+   "heard": "You look at grandma."
+  },
+  {
+   "id": "p16",
+   "start": 20.9,
+   "end": 22.16,
+   "heard": "she's doing the big eyes."
+  },
+  {
+   "id": "p17",
+   "start": 22.48,
+   "end": 23.08,
+   "heard": "and you say it."
+  },
+  {
+   "id": "p18",
+   "start": 23.54,
+   "end": 24.56,
+   "heard": "I love it."
+  },
+  {
+   "id": "p19",
+   "start": 24.98,
+   "end": 26.08,
+   "heard": "2 centimeters."
+  },
+  {
+   "id": "p20",
+   "start": 26.46,
+   "end": 27.7,
+   "heard": "your very first lie."
+  },
+  {
+   "id": "p21",
+   "start": 28.18,
+   "end": 29.14,
+   "heard": "and nobody noticed."
+  },
+  {
+   "id": "p22",
+   "start": 29.6,
+   "end": 30.22,
+   "heard": "But that night"
+  },
+  {
+   "id": "p23",
+   "start": 30.46,
+   "end": 31.98,
+   "heard": "You reach up to the top shelf."
+  },
+  {
+   "id": "p24",
+   "start": 32.26,
+   "end": 33.48,
+   "heard": "and you touch the cookie jar."
+  },
+  {
+   "id": "p25",
+   "start": 33.98,
+   "end": 34.48,
+   "heard": "And you think..."
+  },
+  {
+   "id": "p26",
+   "start": 35.04,
+   "end": 35.24,
+   "heard": "Hmm"
+  }
+ ]
+}
