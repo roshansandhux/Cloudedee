@@ -147,3 +147,6 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
   headless Chrome under `/opt/pw-browsers` when present (on the owner's computer Remotion downloads its own).
 - Contact sheets need a system `ffmpeg` (the Remotion one has no `tile` filter); skipped gracefully if missing.
 - ElevenLabs plan: Starter, 80,017 credits/month. ep01 used ≈ 11.4k credits (158 lines); ≈ 54.9k left after ep01 (2026-11-24).
+- Sketchfab: `node scripts/sketchfab.mjs search|info|download` (downloads need the owner's API token, saved as a network secret for
+  `api.sketchfab.com`, header `Authorization: Token …`; never in the repo). Series rule 1 still applies: use models as drawing reference,
+  not in Cloudedee episodes, unless the owner says otherwise. Anything used in a video needs a licence that allows it + credit in the description.
