@@ -1,0 +1,120 @@
+# "What If Your MOOD Controlled the WEATHER?" - the full film. id speaker|text with [emotion]. "=a01" = take from the short film
+a01 N|=a01
+a02 N|=a02
+a03 N|[excited, fast] You laugh... and the clouds run away! You yawn... and fog rolls down the street.
+a04 N|[playful] You stub your toe on the bed... [shouting] THUNDER!
+a05 N|[sly, low voice] Today, this gift makes you the most loved kid in the city. By Friday... it will drown the city.
+a06 N|[amused] And it all starts... with one cookie.
+b01 N|[warm] It's Sunday. Grandma's kitchen. One cookie left in the jar. You saved it... all week.
+b02 N|=a03
+b03 gran|=a04
+b04 pip|[hurt] The cookie in your mouth, Grandma!
+b05 gran|[innocent, mouth full] Oh, this? This is... a vitamin.
+b06 N|=a05
+b07 pip|=a06
+b08 N|=a07
+b09 wman|=a08
+b10 gran|[stern] Young man. Breathe. [gentle] In... and out.
+b11 N|[amazed, whispering] You breathe out. And the cloud... shrinks. Like a balloon.
+b12 gran|[warm] There. It's only weather. It always passes.
+b13 N|[thoughtful] Remember that sentence. You will need it.
+c01 N|[excited] So now you know. And of course... you TEST it!
+c02 N|[playful] Happy? Sunshine! Bored? [flat, bored] Nothing. Not even wind.
+c03 N|[laughing] You watch one scary film... and fog covers you. And the street. And the airport. Sorry, airport!
+c04 N|[tense, building] Then you sneeze... [shouting] HAIL!
+c05 finn|[amazed, laughing] Do it again! Do it AGAIN!
+c06 N|[sly, teasing] And when you think about Rosa from class... the clouds turn pink. And a little bit... heart-shaped.
+c07 pip|[panicking] Don't look up! Nobody look up!
+c08 finn|[teasing] Everybody is looking up.
+d01 N|=a09
+d02 teach|=a10
+d03 N|=a11
+d04 N|[amazed] Snow on the swings! Snow on the ice cream van! A penguin... checks his map.
+d05 finn|=a12
+d06 N|[cheerful] You're a hero! Your teacher gives you a hot chocolate. And you say...
+d07 pip|[happily] Thanks, Mom!
+d08 N|[gasps, horrified] Oh no. Oh no no no. The whole class... HEARD it.
+d09 N|[panicking, fast] Your cheeks go red. So does the sky! Forty degrees! The snow is soup! The snowman... [sad] he had a family.
+d10 teach|[tired, sighing] Okay... everybody go swimming.
+e01 N|[suspicious] But somebody is watching. The weatherman... has been wrong for eleven days.
+e02 wman|[obsessed, whispering] It's not the wind. It's not the sea. It's... a kid in an orange sweater!
+e03 N|[amused] So he points his camera at your window. Live!
+e04 wman|[excited, loud] Kid! Quick question! How do you feel about... Thursday?
+e05 pip|[confused] Um... fine?
+e06 wman|[shouting, ecstatic] SUNNY ON THURSDAY! I've never been RIGHT before!
+e07 N|[dramatic] And by lunch... the whole city is at your front door.
+e08 farmer|[gruff, pleading] My carrots are thirsty, mate. Please... think about something sad.
+e09 seller|[bright, pushy] No no no! I sell ice cream! Think about PUPPIES!
+e10 N|[overwhelmed, fast] Kite people want wind. Ski people want snow. One man wants a very small rain... just on his neighbour.
+e11 farmer|[sad, dramatic] I once had a dog. His name... was Potato.
+e12 pip|[voice breaking] What happened to Potato?
+e13 farmer|[cheerful] Nothing! He's in the car.
+e14 N|[laughing] Too late. You already cried. Good news for the carrots!
+f01 N|[grand, dramatic] Then a long black car stops. Out comes a hat. Under the hat... the mayor.
+f02 mayor|[charming, smooth] My dear child! The city parade is on Friday. I have ordered... one sunshine.
+f03 N|[amused] So the mayor gives you a Happiness Team. Eleven clowns. One trampoline. And a man whose only job... is to say "wow".
+f04 mayor|[proud, strict] And rules! No sad films. No onions. No Mondays!
+f05 mayor|[cold, quiet] And... no Grandma.
+f06 pip|[shocked] What? WHY?
+f07 mayor|[whispering, serious] The cookie, my child. We lost a toaster.
+f08 N|[sad, soft] So they put a guard at your door. And Grandma... can't come in.
+f09 gran|[calling out, brave] I'll see you on Sunday, sweetheart!
+f10 N|[quiet, sad] She doesn't see you on Sunday.
+g01 N|[forced cheerful] But you smile! You have to! The parade. The carrots. The ice cream. Everybody is counting on you.
+g02 mayor|[anxious] Bigger. A little bigger. Show me the teeth!
+g03 N|[suspicious] And the sun comes out. But look closely... it's a strange sun. Bright... and cold.
+g04 N|[low, tense] Because the rain is not gone. You're only... holding it.
+g05 N|[tense, building] A drop on Monday. A puddle on Tuesday. By Thursday, behind your smile... there is an OCEAN.
+g06 finn|[worried] Um... your ear is leaking.
+g07 pip|[too cheerful, shaky] I'm fine! I'm SO fine!
+g08 N|=a15
+h01 N|[thrilled, loud] FRIDAY! The parade! Drums! Flags! A rubber duck as big as a bus!
+h02 mayor|[shouting, proud] And here is our little sunshine! SMILE, everybody!
+h03 N|[tense] Ten thousand people look at you. You smile. Your cheeks shake.
+h04 N|[soft] And then... a very small girl pulls your sleeve.
+h05 mia|[soft, curious] Why does your smile look so tired?
+h06 N|[whispering] Nobody asked you that before. Not once.
+h07 pip|[small, voice breaking] I... miss my grandma.
+h08 N|[quiet, tense] One drop. On the mayor's hat.
+h09 mayor|=a14
+h10 N|[shouting, epic] And the sky... BREAKS!
+h11 N|[breathless, fast] Rain! Wind! Snow! Hail! Everything, all at once! The duck breaks free... and takes the mayor with it!
+h12 mayor|[screaming, far away] I can see my HOUSE!
+i01 N|=a17
+i02 N|[low, sad] One day. Two days. Three days. You lock the door. You pull the blanket over your head.
+i03 N|[sad] Outside, people shout your name.
+i04 seller|[shouting, impatient] Just be happy! It's EASY!
+i05 farmer|[shouting] That's enough for the carrots, mate!
+i06 N|[heavy, slow] And you try. You really try. But the harder you try to stop... the harder it rains.
+i07 wman|[exhausted] Tomorrow... rain. After tomorrow... fish.
+i08 pip|[whispering, crying] I'm sorry. I'm sorry. I can't turn it off.
+j01 N|=a18
+j02 N|[amazed, soft] She walked past the guard. Well... she SWAM past the guard.
+j03 pip|[crying] Did they send you... to make it stop?
+j04 gran|=a19
+j05 pip|[sobbing] But I broke everything! Everybody's angry.
+j06 gran|[gentle, loving] You are not a lamp, my love. You are a sky. And a sky is allowed to rain.
+j07 N|[soft, moved] She doesn't tell you to smile. She doesn't tell you to stop. She just sits down... and gets wet with you.
+j08 N|[emotional] So you cry. All of it. The test. The ocean. The Sunday she didn't come.
+j09 N|[whispering] And then... it gets quiet.
+j10 gran|[soft, smiling] It's only weather. Remember?
+j11 pip|[sniffing, small smile] It always passes.
+j12 N|=a20
+k01 N|[warm, happy] The water goes down. The duck comes down. And the mayor... comes down. In a tree.
+k02 mayor|[ashamed, quiet] I'm sorry. I asked you for sunshine. I never asked... how you were.
+k03 pip|[kind] And how are YOU, mister mayor?
+k04 mayor|[voice cracking] Nobody ever asks me that! [sobbing loudly]
+k05 N|[laughing gently] It takes an hour.
+k06 N|[bright, joyful] And the parade happens anyway! In the rain! With umbrellas! It's the best one ever.
+k07 wman|[cheerful] Good morning! Today: a little grumpy... with a chance of cookies!
+k08 N|[warm] Some days it's sunny. Some days it's not. But now, when it rains, nobody shouts. They knock. And they ask...
+k09 mia|[warm, sweet] How are you today?
+l01 N|[cosy, warm] And on Sunday, Grandma comes back. With a cookie. Just for you.
+l02 pip|=a21
+l03 gran|=a22
+l04 N|[tense] The sky goes black! [shouting] THUNDER!
+l05 gran|[scared, guilty] It's only half a cookie!
+l06 pip|[confused] Grandma... that's not me.
+l07 N|[suspicious, whispering] Then... who? Next door, somebody new just moved in. She is six days old.
+l08 N|[scared, building] And she is... HUNGRY!
+l09 gran|[shouting, panicking] Hide the TOASTER!
