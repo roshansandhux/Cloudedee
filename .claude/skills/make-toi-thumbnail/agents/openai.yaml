@@ -1,0 +1,13 @@
+interface:
+  display_name: TOI Thumbnail Maker
+  short_description: Turn a What If topic into a YouTube thumbnail
+  default_prompt: Use $make-toi-thumbnail to create a thumbnail for my story idea.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

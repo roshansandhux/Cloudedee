@@ -1,0 +1,75 @@
+{
+ "duration": 20.0,
+ "phrases": [
+  {
+   "id": "a1",
+   "ro": "Poore school ko lagta hai, tu ajeeb hai.",
+   "hi": "पूरे स्कूल को लगता है, तू अजीब है।",
+   "start": 0.12,
+   "end": 2.42
+  },
+  {
+   "id": "b1",
+   "ro": "Par tujhe, sabke mann ki awaaz sunaai deti hai.",
+   "hi": "पर तुझे, सबके मन की आवाज़ सुनाई देती है।",
+   "start": 2.72,
+   "end": 5.6
+  },
+  {
+   "id": "c1",
+   "ro": "Ye Kabir hai.",
+   "hi": "ये कबीर है।",
+   "start": 5.96,
+   "end": 6.9
+  },
+  {
+   "id": "c2",
+   "ro": "Football captain.",
+   "hi": "फुटबॉल कैप्टन।",
+   "start": 7.04,
+   "end": 8.12
+  },
+  {
+   "id": "c3",
+   "ro": "Sab isse darte hain.",
+   "hi": "सब इससे डरते हैं।",
+   "start": 8.28,
+   "end": 9.64
+  },
+  {
+   "id": "d1",
+   "ro": "Wo tera raasta rokta hai.",
+   "hi": "वो तेरा रास्ता रोकता है।",
+   "start": 9.96,
+   "end": 11.78
+  },
+  {
+   "id": "d2",
+   "ro": "Aur tabhi...",
+   "hi": "और तभी...",
+   "start": 12.0,
+   "end": 12.82
+  },
+  {
+   "id": "e1",
+   "ro": "Please... koi mere saath lunch kar le.",
+   "hi": "प्लीज़... कोई मेरे साथ लंच कर ले।",
+   "start": 13.37,
+   "end": 15.61
+  },
+  {
+   "id": "f1",
+   "ro": "Tu bas itna kehta hai,",
+   "hi": "तू बस इतना कहता है,",
+   "start": 16.03,
+   "end": 17.59
+  },
+  {
+   "id": "f2",
+   "ro": "\"Chal, saath khaate hain.\"",
+   "hi": "चल, साथ खाते हैं।",
+   "start": 17.75,
+   "end": 19.13
+  }
+ ]
+}

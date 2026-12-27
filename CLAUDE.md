@@ -138,6 +138,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Style decision: the owner tried downloaded 3D models and chose the all-cartoon, code-drawn look. Don't use downloaded models.
 - Thumbnails: `python3 brand.py` (bright style from `paint.js`). YouTube text in `youtube.md`. Voices used about 4.6k credits.
 
+### Installed skills (`.claude/skills/`)
+- `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
+  if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
+- Its default hero looks like the TOI channel's own mascot. Use our own original hero unless the owner decides otherwise.
+- `voice-cleanup`: trims pauses and sets loudness of a recorded voice. `make-toi-thumbnail`: needs an image generator; here we use its layout advice and draw in code.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.

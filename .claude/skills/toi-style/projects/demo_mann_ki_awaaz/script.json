@@ -1,0 +1,90 @@
+{
+ "title": "Mann ki awaaz",
+ "tail": 1.5,
+ "lead": 0.12,
+ "phrases": [
+  {
+   "id": "a1",
+   "shot": "walk",
+   "hi": "पूरे स्कूल को लगता है, तू अजीब है।",
+   "ro": "Poore school ko lagta hai, tu ajeeb hai.",
+   "voice": "hm_psi",
+   "speed": 1.1,
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "hi": "पर तुझे, सबके मन की आवाज़ सुनाई देती है।",
+   "ro": "Par tujhe, sabke mann ki awaaz sunaai deti hai.",
+   "voice": "hm_psi",
+   "speed": 1.06,
+   "gap": 0.36
+  },
+  {
+   "id": "c1",
+   "hi": "ये कबीर है।",
+   "ro": "Ye Kabir hai.",
+   "voice": "hm_psi",
+   "speed": 1.05,
+   "gap": 0.14
+  },
+  {
+   "id": "c2",
+   "hi": "फुटबॉल कैप्टन।",
+   "ro": "Football captain.",
+   "voice": "hm_psi",
+   "speed": 1.06,
+   "gap": 0.16
+  },
+  {
+   "id": "c3",
+   "hi": "सब इससे डरते हैं।",
+   "ro": "Sab isse darte hain.",
+   "voice": "hm_psi",
+   "speed": 1.08,
+   "gap": 0.32
+  },
+  {
+   "id": "d1",
+   "hi": "वो तेरा रास्ता रोकता है।",
+   "ro": "Wo tera raasta rokta hai.",
+   "voice": "hm_psi",
+   "speed": 1.1,
+   "gap": 0.22
+  },
+  {
+   "id": "d2",
+   "hi": "और तभी...",
+   "ro": "Aur tabhi...",
+   "voice": "hm_psi",
+   "speed": 0.98,
+   "gap": 0.55
+  },
+  {
+   "id": "e1",
+   "hi": "प्लीज़... कोई मेरे साथ लंच कर ले।",
+   "ro": "Please... koi mere saath lunch kar le.",
+   "voice": "hm_omega",
+   "speed": 0.97,
+   "fx": "thought",
+   "gap": 0.42
+  },
+  {
+   "id": "f1",
+   "hi": "तू बस इतना कहता है,",
+   "ro": "Tu bas itna kehta hai,",
+   "voice": "hm_psi",
+   "speed": 1.1,
+   "gap": 0.16
+  },
+  {
+   "id": "f2",
+   "hi": "चल, साथ खाते हैं।",
+   "ro": "\"Chal, saath khaate hain.\"",
+   "voice": "hm_psi",
+   "speed": 0.98,
+   "gap": 0
+  }
+ ],
+ "duration": 20.0
+}
