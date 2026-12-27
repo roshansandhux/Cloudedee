@@ -154,6 +154,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Rebuild: `make.sh` (~1 hour; restores `vo.wav` from `vo.mp3`). Fix single shots: `python3 patch.py t1 t2 ...` (re-renders only those shots), then `merge.py`. Scan for jumps: `python3 pops.py out/picture.mp4 1122.6`. Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`. Voice cost 8,727 credits: never generate it again.
 - Story facts: Grandma knew you hated the duck sweater; her own Sunday lies ("Of course") are on the other side of the door frame. She ends small enough to rest her head on your shoulder. The mayor ends at 92 cm with his hat on his nose. Last joke: a dog really eats the homework.
 
+### Standalone (not Cloudedee canon): "What If Your MOOD Controlled the WEATHER?" (1:12)
+- `toi/mood-weather`, same engine and cast as `toi/lie-city`. New idea: the narrator tells it with emotion and the characters speak their own lines (23 lines, `script.txt`).
+- Voices: narrator Hugo - Punchy French Creator `3Tp5mYhT9wrfnry9pzvV`; Pip `loY1uopAz31XyhAEhNSa`; Grandma `vFLqXa8bgbofGarf6fZh`; Weatherman `9ZbFvrGBxO3uSmsw6wdI`; Teacher `NoOVOzCQFLOvtsMoNcdT`; Finn `ujcXHLWtGPYXnqBoMBgg`; Mayor `NXaTw4ifg0LAguvKuIwZ`. Cost about 654 credits.
+- `words.json` = word times from ElevenLabs; `join.py` = clips -> `vo.wav`, `timings.json`, `env.json` (pauses, speed, loudness per line); `fx.js` = weather, the mood cloud, bedroom, props; `story.js` = shots; `cues.py` = sound.
+- Shot times: `'a05:0+-.2'` = 0.2 s before the first word; `'a05+.2'` = 0.2 s after the line ENDS. Rebuild: `make.sh` (~5 min).
+
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).

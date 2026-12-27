@@ -1,0 +1,23 @@
+a01 narrator Igu4IzeW33PGu3rwz5mq|You wake up happy... so the whole city gets sunshine!
+a02 narrator HujTnCfhpj1fNMZG84yr|That's not luck. That's YOU. Your mood... IS the weather.
+a03 narrator ruJCrDKHHmFu3vPyqoKd|Then Grandma eats... the last cookie.
+a04 gran 7HTOhTK8sAXO2TJKOtG2|What cookie?
+a05 narrator QSF1teZL50pEV4B9qkFE|One tiny cloud... INDOORS!
+a06 pip bCeveZkHG9XzWRUNUgzb|That was MY cookie!
+a07 narrator mEhKbi5k4ZanShUV6m7y|BOOM! Goodbye, toaster!
+a08 weatherman Tf8lPBebFGKHsJix8Ugr|It's sunny! No, storm! No... TOAST?!
+a09 narrator uLeNriKOLk16rqcyO1n7|At school, your teacher says two terrible words.
+a10 teacher umCfvf6PRczybAkOYyCg|Surprise test!
+a11 narrator f6gc1WQoJsTx0j5ejbYo|You freeze. So everything freezes! It's JULY!
+a12 finn 4niE9xGMivdFqZk1LDmX|No school! You're my best friend!
+a13 narrator 1bhesU5z7jR5c7mzf3UA|Now the whole city needs you happy. Even the mayor!
+a14 mayor m58O7o2sNAlcrjUfFXtn|Cake! Balloons! Please, don't be sad! My parade is at four!
+a15 narrator 48IlyLFx6wpd8mjGjVdp|But nobody asks how you feel. They only ask... if it will rain.
+a16 narrator D6lZprqujzjetnnxHoCM|So you smile all day. And at night... you stop.
+a17 narrator kcRcamVWdr0pODnn1cDb|It rains until the streets are rivers.
+a18 narrator FQFOrvwcWjIWGRVTlXO8|Then... a knock. It's Grandma. Soaking wet.
+a19 gran jUq4x8WF5nDvrlzS6zle|I don't care about the weather. I came to see YOU.
+a20 narrator 6YE2Md74kBF3RP28eM8n|And for the first time... it rains and shines, together.
+a21 pip aswGEs7QTlW9lxN81nSb|Grandma... this is HALF a cookie.
+a22 gran iJky2KddnMR4qcGPL6Gx|It was a very long walk.
+a23 narrator AYcVSQFmMHC284KJpLrW|Oh no... RUN!
