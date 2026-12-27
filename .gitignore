@@ -8,3 +8,6 @@ public/sfx/
 public/music/
 deliverables/
 inkorama/*/vo.wav
+
+# Python cache
+__pycache__/
