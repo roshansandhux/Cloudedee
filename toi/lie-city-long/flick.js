@@ -1,0 +1,2 @@
+// node flick.js t0 t1 : mean ground colour (bottom strip) per frame, to see flicker
+const S=require('./story.js'),K=require('../lie-city/kit.js'),[,,a,b]=process.argv,cv=K.createCanvas(1920,1080),c=cv.getContext('2d');let o='';for(let i=Math.round(a*30);i<b*30;i++){S.draw(cv,c,i);const d=c.getImageData(0,960,1920,100).data;let s=0;for(let j=0;j<d.length;j+=400)s+=d[j];o+=Math.round(s/(d.length/400))+' '}console.log(a,o);
