@@ -37,3 +37,9 @@ The asteroid – Morgan et al. 2022: https://doi.org/10.1038/s43017-022-00283-y
 Dust and darkness – Smithsonian: https://www.smithsonianmag.com/smart-news/dust-may-have-triggered-the-global-winter-that-killed-the-dinosaurs-180983165/
 
 #dinosaurs #whatif #trex
+
+---
+# Short
+Title: A T. Rex Parked On My Car 🦖 #shorts
+Description: Tomorrow at 7:00 AM, the dinosaurs come back. And one of them is in your parking space. Full video on the channel. #dinosaurs #trex #whatif
+(In YouTube Studio, set the long video as this Short's "Related video".)

@@ -12,7 +12,7 @@ const tube=(P)=>g=>{const n=P.length,S=[];for(let i=0;i<n-1;i++)for(let k=0;k<8;
   [...L,...R].forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath();const e=S[S.length-1],s=S[0];g.moveTo(e[0]+e[2],e[1]);g.arc(e[0],e[1],e[2],0,TAU,true);g.moveTo(s[0]+s[2],s[1]);g.arc(s[0],s[1],s[2],0,TAU,true);};
 const at=(g,x,y,r,f,s=1)=>{g.save();g.translate(x,y);g.rotate(r);g.scale(s,s);f(g);g.restore();};
 const gloss=(g,x,y,r,w=14,a=.3)=>{g.beginPath();g.arc(x,y,r,-2.3,-1.35);g.globalAlpha*=a;stroke(g,w,'#fff');g.globalAlpha/=a;};
-const spots=(g,n,seed,x,y,w,h,s,c,a=.5)=>{const q=rng(seed);g.globalAlpha=a;g.fillStyle=c;for(let i=0;i<n;i++){g.beginPath();g.ellipse(x+q()*w,y+q()*h,s*(.5+q()*.7),s*(.4+q()*.4),q()*3,0,TAU);g.fill();}g.globalAlpha=1;};
+const spots=(g,n,seed,x,y,w,h,s,c,a=.5)=>{const q=rng(seed),b=g.globalAlpha;g.globalAlpha=a*b;g.fillStyle=c;for(let i=0;i<n;i++){g.beginPath();g.ellipse(x+q()*w,y+q()*h,s*(.5+q()*.7),s*(.4+q()*.4),q()*3,0,TAU);g.fill();}g.globalAlpha=b;};
 const blinkNow=(t,s=0)=>{const q=(t+s*1.7)%3.7;return q<.13;};
 // one cartoon eye. kind: wide lid closed arc sad angry
 export function eye(g,x,y,r,kind,look=[0,0],t=0,seed=0,white='#fffdf4'){const k=blinkNow(t,seed)&&kind!=='arc'?'closed':kind;g.save();g.translate(x,y);
