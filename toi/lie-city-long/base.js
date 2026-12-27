@@ -1,6 +1,6 @@
 // base.js - timing by script line, a table of shots, and the extra sets and props of the long film
 const K = require('../lie-city/kit.js'), LB = require('../lie-city/lib.js'), { W, H, INK, clamp, lerp, ease, ramp, kf, kick, hash, noise, mix, rgba, poly, seg, clip3, trace, vgrad, layer, Camera, CAST, S, F, C, bb, puff, city, sky, building, tree, car, PIT, DAY, DUSK, duck, hand, look, L3, blink, blend, walkFront, walkSide, box, onWall, text, ol } = K;
-const TM = require('./timings.json'), ENV = require('./env.json'), DUR = TM.duration, T = {}, E = {}, PH = {};
+const DIR = global.LIE_DIR || __dirname, TM = require(DIR + '/timings.json'), ENV = require(DIR + '/env.json'), DUR = TM.duration, T = {}, E = {}, PH = {};
 for (const q of TM.lines) { T[q.id] = q.start - .07; E[q.id] = q.end; PH[q.id] = q.w.map(x => x - .07); }
 const talk = (ex, t, k = .75) => { const x = typeof ex === 'string' ? C.EXP[ex] : ex; return { ...x, mo: Math.max(x.mo * .3, (ENV[Math.round(t * 30)] || 0) * k) }; };
 const SHOTS = [], shot = (t0, fn, g) => SHOTS.push([typeof t0 === 'string' ? T[t0] : t0, fn, g]);

@@ -1,0 +1,2 @@
+// node one.js name cols t... : big check frames at exact times
+const S=require('./story.js'),K=require('../lie-city/kit.js'),fs=require('fs'),[,,n,k,...T]=process.argv,C=+k,cv=K.createCanvas(1920,1080),c=cv.getContext('2d'),o=K.createCanvas(960*C,540*Math.ceil(T.length/C)),q=o.getContext('2d');T.forEach((t,i)=>{S.draw(cv,c,Math.round(t*30));q.drawImage(cv,i%C*960,(i/C|0)*540,960,540)});fs.writeFileSync(`out/${n}.jpg`,o.toBuffer('image/jpeg',85));
