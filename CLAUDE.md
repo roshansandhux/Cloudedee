@@ -151,7 +151,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `toi/lie-city-2`: the full remake of the Lie City idea with a new script (`script.md`, lines a01-p16), same cast, city and narrator as `toi/lie-city`.
 - Shots in `p1.js`-`p7.js` (parts a-p, tied to line ids: `sc('m12:3', ...)` = phrase 3 of line m12). Helpers: `base.js` (timing, seated pose), `sets.js` (studio, class, gym), `cast2.js` (extra people, props),
   `home.js` (Grandma's kitchen, door frame with pencil lines), `draw2.js` (bus to hold, bus inside, dog, goose, cathedral). `cues.py` = sounds and music.
-- Rebuild: `make.sh` (~1 hour; restores `vo.wav` from `vo.mp3`). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`. Voice cost 8,727 credits: never generate it again.
+- Rebuild: `make.sh` (~1 hour; restores `vo.wav` from `vo.mp3`). Fix single shots: `python3 patch.py t1 t2 ...` (re-renders only those shots), then `merge.py`. Scan for jumps: `python3 pops.py out/picture.mp4 1122.6`. Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`. Voice cost 8,727 credits: never generate it again.
 - Story facts: Grandma knew you hated the duck sweater; her own Sunday lies ("Of course") are on the other side of the door frame. She ends small enough to rest her head on your shoulder. The mayor ends at 92 cm with his hat on his nose. Last joke: a dog really eats the homework.
 
 ### Installed skills (`.claude/skills/`)
