@@ -1,176 +1,176 @@
-a1 0.05 2.39 narrator: This is you. You own the Moon.
-a2 2.63 5.803 narrator: And right now, the entire planet is suing you.
-a3 6.043 8.838 you: In my defence... it was on sale.
-a4 9.338 10.308 narrator: Let's rewind.
-a5 10.658 16.002 narrator: It's two in the morning. You can't sleep. So you do what everybody does.
-a6 16.242 16.945 narrator: You shop.
-a7 17.245 20.192 narrator: Socks? No. A canoe? Tempting.
-a8 20.432 24.742 narrator: And then, between a toaster and a second toaster, there it is.
-a9 24.982 29.258 narrator: The Moon. Pre-owned. Four and a half billion years old.
-a10 29.498 30.678 you: One careful owner?
-a11 30.918 33.125 narrator: Nineteen dollars, ninety-nine.
-a12 33.365 36.802 narrator: You have made worse decisions at two in the morning.
-a13 37.042 38.312 narrator: You own the canoe.
-a14 38.712 39.232 narrator: Click.
-a15 39.732 43.822 narrator: Congratulations. You are now the proud owner of one Moon.
-b1 44.522 46.852 narrator: So, what did you actually buy?
-b2 47.092 51.542 narrator: Thirty-eight million square kilometres of land. That's bigger than Africa.
-b3 51.782 54.512 narrator: No trees. No shops. No air.
-b4 54.752 55.617 you: Does it have parking?
-b5 55.857 57.277 narrator: It is all parking.
-b6 57.577 62.112 narrator: It's also a bit of a commute. Three hundred and eighty-four thousand kilometres.
-b7 62.352 67.692 narrator: If you could drive there at highway speed, without stopping once, it would take more than five months.
-b8 67.932 69.222 you: Are we there yet?
-b9 69.462 70.112 narrator: No.
-b10 70.512 74.087 narrator: And like any used property, it comes with other people's stuff.
-b11 74.327 77.882 narrator: Two golf balls. An astronaut hit them there in 1971.
-b12 78.122 82.837 narrator: Ninety-six bags of astronaut waste. And yes. That kind of waste.
-b13 83.137 87.437 narrator: And one dead Soviet Moon rover, which already belongs to somebody else.
-b14 87.677 93.632 narrator: A video game maker bought it at an auction in 1993. For sixty-eight thousand, five hundred dollars.
-b15 93.872 96.857 you: So what you're saying is... I have a tenant.
-b16 97.097 99.532 narrator: And tenants, you realise, pay rent.
-c1 100.132 103.942 narrator: By breakfast, you're in business. And you start with the neighbour.
-c2 104.182 107.192 you: Morning, Gloria! That's nine dollars for last night's moonlight.
-c3 107.432 108.512 gloria: I was asleep.
-c4 108.752 109.947 you: You left your curtains open.
-c5 110.297 115.957 narrator: Next, the poets. They've been using your Moon for thousands of years, and nobody has paid a cent.
-c6 116.197 118.062 narrator: The poets offer to pay in poems.
-c7 118.302 119.377 you: Absolutely not.
-c8 119.617 122.427 narrator: You bill the wolves. The wolves do not pay.
-c9 122.827 125.662 narrator: And then you find the big money. The sea.
-c10 125.902 130.087 narrator: The Moon's gravity pulls on the oceans. That's what makes most of our tides.
-c11 130.327 136.081 narrator: Every single day, your property drags the whole sea up the beach, and back down again. For free.
-c12 136.321 139.811 you: Every surfer. Every sailor. Every crab.
-c13 140.051 142.491 narrator: So you send out eight billion invoices.
-c14 142.731 145.091 narrator: By lunchtime, everybody on Earth has one.
-c15 145.331 147.681 narrator: By dinner, everybody on Earth has a lawyer.
-d1 148.081 149.992 narrator: And one of them is at your door.
-d2 150.892 153.582 lawyer: Good evening. Are you the owner of the Moon?
-d3 153.822 155.562 you: Depends. Are you here to pay?
-d4 155.802 157.551 lawyer: I'm from the Space Law Office.
-d5 157.791 159.036 you: That's a real place?
-d6 159.276 160.871 lawyer: It's a small office.
-d7 161.371 163.761 narrator: And then he tells you about 1967.
-d8 164.001 168.666 narrator: Two years before anybody walked on the Moon, countries signed the Outer Space Treaty.
-d9 168.906 175.136 narrator: It says no nation can own the Moon. Not with a flag. Not with a base. Not by any means at all.
-d10 175.376 178.056 you: But I'm not a nation. I'm a guy in slippers.
-d11 178.296 182.056 lawyer: Countries answer for their citizens. Even the ones in slippers.
-d12 182.296 189.001 narrator: And you're not the first to try. Novelty Moon deeds have been sold for decades. No government has to honour a single one.
-d13 189.241 190.811 you: So my receipt is...
-d14 191.051 192.561 lawyer: A lovely bookmark.
-d15 193.061 195.121 narrator: But there is one tiny loophole.
-d16 195.361 200.851 narrator: Since 2015, American law says that if a company digs something up in space, it can keep it.
-d17 201.091 204.176 narrator: So you can't own the ground. But you might own the bucket.
-d18 204.416 205.416 you: I have a bucket!
-d19 205.656 210.011 lawyer: The trial is in one month. Until then, please, do nothing.
-d20 210.411 212.171 narrator: You do not do nothing.
-e1 212.671 216.811 narrator: Every landlord knows the rule. If you want to keep the place, move in.
-e2 217.051 220.651 narrator: You pack the essentials. Slippers. Bucket. Canoe.
-e3 220.891 222.776 narrator: It takes about three days to get there.
-e4 223.076 226.851 narrator: Day one. This is the greatest adventure of your life.
-e5 227.091 229.706 narrator: Day two. Your socks have started to float.
-e6 229.946 233.266 narrator: Day three. You and the socks are no longer speaking.
-e7 233.666 235.106 narrator: And then you look out of the window.
-e8 235.906 237.946 you: It's... bigger than the photo.
-e9 238.446 241.891 narrator: You climb down the ladder. You take one small step.
-e10 242.131 243.951 narrator: And you don't come down for quite a while.
-e11 244.191 250.796 narrator: Gravity here is one sixth of Earth's. If you weigh ninety kilos at home, up here the scale says fifteen.
-e12 251.036 252.541 you: Best diet ever!
-e13 252.781 255.261 narrator: You put up your sign. You put on your slippers.
-e14 255.501 257.901 narrator: And for one moment, it is perfect.
-f1 258.701 260.626 narrator: Then you notice a few faults.
-f2 260.866 265.436 narrator: Fault number one. There's no air. And with no air, there's no sound.
-f3 265.676 268.066 narrator: Out here, nobody can hear you complain.
-f4 270.266 272.416 narrator: Fault number two. The dust.
-f5 272.656 280.306 narrator: On Earth, wind and water rub sand smooth. Up here, nothing does. Every grain is a tiny broken knife.
-f6 280.546 284.511 narrator: It sticks to everything. And the astronauts said it smells like gunpowder.
-f7 284.751 288.956 narrator: One of them even got hay fever from it. Hay fever. On the Moon.
-f8 289.196 291.176 you: Ah... ah... achoo!
-f9 291.876 293.351 narrator: Never sneeze in a helmet.
-f10 293.751 295.676 narrator: Fault number three. The weather.
-f11 295.916 301.136 narrator: One day here lasts about a month. That's two weeks of sunshine, and then two weeks of night.
-f12 301.376 306.331 narrator: By day, it's a hundred and twenty degrees. By night, it's minus a hundred and seventy.
-f13 306.571 308.491 narrator: You packed one pair of pyjamas.
-f14 308.891 312.576 narrator: And fault number four. Sometimes, the whole place shakes.
-f15 312.816 318.611 narrator: Moonquakes. The strong ones can go on for more than ten minutes, because the dry rock rings like a bell.
-f16 318.851 320.366 you: Nobody put that in the listing!
-f17 320.606 323.476 narrator: You check the listing. It says, full of character.
-f18 323.876 325.676 you: Hello? I'd like to return a Moon.
-f19 325.916 328.376 narrator: You may return it. In the original packaging.
-g1 328.976 332.961 narrator: New plan. If you can't send it back, you'll sell it by the bucket.
-g2 333.201 338.631 narrator: And there really is a market. In 2020, NASA agreed to buy Moon dust from a private company.
-g3 338.871 339.956 narrator: For one dollar.
-g4 340.196 341.976 narrator: The first payment was ten cents.
-g5 342.216 343.696 you: Ten... cents.
-g6 344.096 350.826 narrator: But a few tiny Moon rocks, brought home by a Soviet probe, once sold for more than four hundred thousand dollars.
-g7 351.066 352.231 you: Now we're talking.
-g8 352.531 353.946 narrator: So you open a gift shop.
-g9 354.186 360.306 narrator: You sell rocks. You sell dust. You sell jars of nothing. Genuine Moon nothing.
-g10 360.546 362.946 narrator: And at last, your very first customer.
-g11 363.186 365.126 gloria: I've come to complain about the light.
-g12 365.366 366.866 you: Would you like to buy something, Gloria?
-g13 367.106 368.261 gloria: I'll take one nothing.
-g14 368.761 371.321 narrator: Total sales for the month. Four dollars.
-g15 371.561 375.496 narrator: And that's when a very shiny rocket parks across three spaces.
-h1 375.996 380.951 max: Max Profitt. Two T's. Nine zeros.
-h2 381.191 382.876 max: Love the rock. I'll take it.
-h3 383.116 384.816 you: The Moon is not for sale.
-h4 385.056 386.511 max: Ten million dollars.
-h5 386.751 388.796 you: The Moon is a little bit for sale.
-h6 389.196 390.591 narrator: Max has plans.
-h7 390.831 393.041 max: Phase one. We put my face on it.
-h8 393.281 395.856 max: Phase two. Moonlight becomes a subscription.
-h9 396.096 397.371 you: That was my idea.
-h10 397.611 401.016 max: And phase three. We tow it away, and park it over my house.
-h11 401.256 402.951 gloria: You can't just take the Moon!
-h12 403.191 404.941 max: Why not? What does it even do?
-i1 405.641 411.136 narrator: So, imagine it. Max gets his way. And one night, the Moon is gone.
-i2 411.636 417.056 narrator: The sea notices first. With only the Sun left to pull it, the tides shrink to about a third.
-i3 417.296 423.171 narrator: And everything that lives between the tides, the crabs, the mussels, the birds, loses its home.
-i4 423.411 430.981 narrator: Then, the reefs. Many corals wait for the nights just after a full Moon. And then, all together, they release their young.
-i5 431.221 432.521 narrator: Now, they just wait.
-i6 433.021 437.631 narrator: Then, the dark. Every bright night you ever walked home in. Gone.
-i7 437.871 441.621 narrator: And very, very slowly, the whole planet starts to tip.
-i8 441.861 449.251 narrator: The Moon helps to hold the Earth steady. Without it, over millions of years, our tilt could swing past forty-five degrees.
-i9 449.491 454.471 narrator: Seasons would go wild. Ice where there were forests. Sun where there was ice.
-i10 454.871 458.016 narrator: It was never just a rock. It was holding things together.
-i11 458.256 462.216 narrator: Quietly. Every night. And it never once sent you an invoice.
-i12 462.916 463.301 you: Oh.
-i13 463.801 465.081 you: The deal's off, Max.
-i14 465.321 468.966 max: You said, a little bit for sale. I'll take that to court.
-j1 469.566 473.46 narrator: Which brings us back to here. Everybody, versus you.
-j2 473.7 475.74 judge: Order! Who owns the Moon?
-j3 475.98 477.965 max: I do, Your Honour. I bought it from him.
-j4 478.205 479.458 judge: And did he own it?
-j5 480.058 483.031 narrator: And that's when you see it. The way out.
-j6 483.271 488.115 narrator: If the Moon is yours, then you can sell it. And Max gets to keep it.
-j7 488.355 491.761 narrator: The only way to save the Moon... is to lose it.
-j8 492.261 494.671 you: Your Honour, I'd like to argue against myself.
-j9 494.911 495.806 lawyer: Finally.
-j10 496.046 498.441 you: Exhibit A. My deed. It's a bookmark.
-j11 498.681 501.621 you: Exhibit B. The treaty. Nobody gets to claim it.
-j12 501.861 504.676 you: Exhibit C. I couldn't even run a gift shop.
-j13 504.916 505.691 gloria: That's true.
-j14 506.091 509.051 you: I sent a bill to the sea. I sent a bill to a wolf.
-j15 509.291 514.471 you: But then I stood up there, and I looked back. And I could hide the whole world behind my thumb.
-j16 514.971 519.841 you: Everyone I've ever met was down there. And every one of them has looked up at that same Moon.
-j17 520.081 522.811 you: It was never mine. It was always everybody's.
-j18 523.811 526.098 judge: So you admit that you own nothing?
-j19 526.338 528.533 you: Nothing. Genuine Moon nothing.
-j20 528.773 532.096 judge: Then you had nothing to sell. Case dismissed!
-j21 532.596 534.271 max: What about my ten million dollars?
-j22 534.511 535.601 lawyer: Would you like a bookmark?
-k1 536.301 540.231 narrator: So you go home. No Moon. No money. One canoe.
-k2 540.631 543.955 narrator: And that night, Gloria leaves her curtains open.
-k3 544.195 545.265 gloria: How much do I owe you?
-k4 545.505 546.74 you: This one's on the house.
-k5 547.34 554.186 narrator: It's still leaving, you know. Your Moon drifts almost four centimetres further away, every year.
-k6 554.426 557.43 narrator: So slowly that nobody alive will ever notice.
-k7 557.67 560.593 narrator: But tonight, it's right where you left it.
-k8 561.093 566.423 narrator: The poets rhyme. The wolves sing. The sea goes out, and comes back in.
-k9 566.663 568.316 narrator: And nobody pays a thing.
-k10 569.716 572.84 narrator: Then your phone buzzes. How was your Moon?
-k11 573.08 574.533 narrator: You give it one star.
-k12 574.773 577.368 gloria: It's not a star, dear. It's a Moon.
-k13 577.968 582.295 narrator: And your phone buzzes again. You may also like. The Sun.
-k14 582.695 584.62 you: Now that is one star.
+a1 0.05 2.31 narrator: This is you. You own the Moon.
+a2 2.55 5.745 narrator: And right now, the entire planet is suing you.
+a3 5.985 8.78 you: In my defence... it was on sale.
+a4 9.28 10.055 narrator: Let's rewind.
+a5 10.405 14.475 narrator: It's two in the morning. You can't sleep. So you do what everybody does.
+a6 14.715 15.37 narrator: You shop.
+a7 15.67 18.645 narrator: Socks? No. A canoe? Tempting.
+a8 18.885 22.64 narrator: And then, between a toaster and a second toaster, there it is.
+a9 22.88 26.57 narrator: The Moon. Pre-owned. Four and a half billion years old.
+a10 26.81 27.99 you: One careful owner?
+a11 28.23 29.845 narrator: Nineteen dollars, ninety-nine.
+a12 30.085 32.255 narrator: You have made worse decisions at two in the morning.
+a13 32.495 33.49 narrator: You own the canoe.
+a14 33.89 34.29 narrator: Click.
+a15 34.79 38.345 narrator: Congratulations. You are now the proud owner of one Moon.
+b1 39.045 41.375 narrator: So, what did you actually buy?
+b2 41.615 46.065 narrator: Thirty-eight million square kilometres of land. That's bigger than Africa.
+b3 46.305 49.035 narrator: No trees. No shops. No air.
+b4 49.275 50.14 you: Does it have parking?
+b5 50.38 51.8 narrator: It is all parking.
+b6 52.1 56.635 narrator: It's also a bit of a commute. Three hundred and eighty-four thousand kilometres.
+b7 56.875 62.215 narrator: If you could drive there at highway speed, without stopping once, it would take more than five months.
+b8 62.455 63.745 you: Are we there yet?
+b9 63.985 64.635 narrator: No.
+b10 65.035 68.61 narrator: And like any used property, it comes with other people's stuff.
+b11 68.85 72.405 narrator: Two golf balls. An astronaut hit them there in 1971.
+b12 72.645 77.36 narrator: Ninety-six bags of astronaut waste. And yes. That kind of waste.
+b13 77.66 81.96 narrator: And one dead Soviet Moon rover, which already belongs to somebody else.
+b14 82.2 88.155 narrator: A video game maker bought it at an auction in 1993. For sixty-eight thousand, five hundred dollars.
+b15 88.395 91.38 you: So what you're saying is... I have a tenant.
+b16 91.62 94.055 narrator: And tenants, you realise, pay rent.
+c1 94.655 98.465 narrator: By breakfast, you're in business. And you start with the neighbour.
+c2 98.705 101.715 you: Morning, Gloria! That's nine dollars for last night's moonlight.
+c3 101.955 103.035 gloria: I was asleep.
+c4 103.275 104.47 you: You left your curtains open.
+c5 104.82 110.48 narrator: Next, the poets. They've been using your Moon for thousands of years, and nobody has paid a cent.
+c6 110.72 112.585 narrator: The poets offer to pay in poems.
+c7 112.825 113.9 you: Absolutely not.
+c8 114.14 116.95 narrator: You bill the wolves. The wolves do not pay.
+c9 117.35 120.185 narrator: And then you find the big money. The sea.
+c10 120.425 124.61 narrator: The Moon's gravity pulls on the oceans. That's what makes most of our tides.
+c11 124.85 130.605 narrator: Every single day, your property drags the whole sea up the beach, and back down again. For free.
+c12 130.845 134.335 you: Every surfer. Every sailor. Every crab.
+c13 134.575 137.015 narrator: So you send out eight billion invoices.
+c14 137.255 139.615 narrator: By lunchtime, everybody on Earth has one.
+c15 139.855 142.205 narrator: By dinner, everybody on Earth has a lawyer.
+d1 142.605 144.515 narrator: And one of them is at your door.
+d2 145.415 148.105 lawyer: Good evening. Are you the owner of the Moon?
+d3 148.345 150.085 you: Depends. Are you here to pay?
+d4 150.325 152.075 lawyer: I'm from the Space Law Office.
+d5 152.315 153.56 you: That's a real place?
+d6 153.8 155.395 lawyer: It's a small office.
+d7 155.895 158.285 narrator: And then he tells you about 1967.
+d8 158.525 163.19 narrator: Two years before anybody walked on the Moon, countries signed the Outer Space Treaty.
+d9 163.43 169.66 narrator: It says no nation can own the Moon. Not with a flag. Not with a base. Not by any means at all.
+d10 169.9 172.58 you: But I'm not a nation. I'm a guy in slippers.
+d11 172.82 176.58 lawyer: Countries answer for their citizens. Even the ones in slippers.
+d12 176.82 183.525 narrator: And you're not the first to try. Novelty Moon deeds have been sold for decades. No government has to honour a single one.
+d13 183.765 185.335 you: So my receipt is...
+d14 185.575 187.085 lawyer: A lovely bookmark.
+d15 187.585 189.645 narrator: But there is one tiny loophole.
+d16 189.885 195.375 narrator: Since 2015, American law says that if a company digs something up in space, it can keep it.
+d17 195.615 198.7 narrator: So you can't own the ground. But you might own the bucket.
+d18 198.94 199.94 you: I have a bucket!
+d19 200.18 204.535 lawyer: The trial is in one month. Until then, please, do nothing.
+d20 204.935 206.695 narrator: You do not do nothing.
+e1 207.195 211.335 narrator: Every landlord knows the rule. If you want to keep the place, move in.
+e2 211.575 215.175 narrator: You pack the essentials. Slippers. Bucket. Canoe.
+e3 215.415 217.3 narrator: It takes about three days to get there.
+e4 217.6 221.375 narrator: Day one. This is the greatest adventure of your life.
+e5 221.615 224.229 narrator: Day two. Your socks have started to float.
+e6 224.469 227.789 narrator: Day three. You and the socks are no longer speaking.
+e7 228.189 229.629 narrator: And then you look out of the window.
+e8 230.429 232.469 you: It's... bigger than the photo.
+e9 232.969 236.414 narrator: You climb down the ladder. You take one small step.
+e10 236.654 238.474 narrator: And you don't come down for quite a while.
+e11 238.714 245.319 narrator: Gravity here is one sixth of Earth's. If you weigh ninety kilos at home, up here the scale says fifteen.
+e12 245.559 247.065 you: Best diet ever!
+e13 247.305 249.785 narrator: You put up your sign. You put on your slippers.
+e14 250.025 252.425 narrator: And for one moment, it is perfect.
+f1 253.225 255.15 narrator: Then you notice a few faults.
+f2 255.39 259.96 narrator: Fault number one. There's no air. And with no air, there's no sound.
+f3 260.2 262.59 narrator: Out here, nobody can hear you complain.
+f4 264.79 266.94 narrator: Fault number two. The dust.
+f5 267.18 274.83 narrator: On Earth, wind and water rub sand smooth. Up here, nothing does. Every grain is a tiny broken knife.
+f6 275.07 279.035 narrator: It sticks to everything. And the astronauts said it smells like gunpowder.
+f7 279.275 283.48 narrator: One of them even got hay fever from it. Hay fever. On the Moon.
+f8 283.72 285.7 you: Ah... ah... achoo!
+f9 286.4 287.875 narrator: Never sneeze in a helmet.
+f10 288.275 290.2 narrator: Fault number three. The weather.
+f11 290.44 295.66 narrator: One day here lasts about a month. That's two weeks of sunshine, and then two weeks of night.
+f12 295.9 300.855 narrator: By day, it's a hundred and twenty degrees. By night, it's minus a hundred and seventy.
+f13 301.095 303.015 narrator: You packed one pair of pyjamas.
+f14 303.415 307.1 narrator: And fault number four. Sometimes, the whole place shakes.
+f15 307.34 313.135 narrator: Moonquakes. The strong ones can go on for more than ten minutes, because the dry rock rings like a bell.
+f16 313.375 314.89 you: Nobody put that in the listing!
+f17 315.13 318.0 narrator: You check the listing. It says, full of character.
+f18 318.4 320.2 you: Hello? I'd like to return a Moon.
+f19 320.44 322.9 narrator: You may return it. In the original packaging.
+g1 323.5 327.485 narrator: New plan. If you can't send it back, you'll sell it by the bucket.
+g2 327.725 333.155 narrator: And there really is a market. In 2020, NASA agreed to buy Moon dust from a private company.
+g3 333.395 334.48 narrator: For one dollar.
+g4 334.72 336.5 narrator: The first payment was ten cents.
+g5 336.74 338.22 you: Ten... cents.
+g6 338.62 345.35 narrator: But a few tiny Moon rocks, brought home by a Soviet probe, once sold for more than four hundred thousand dollars.
+g7 345.59 346.755 you: Now we're talking.
+g8 347.055 348.47 narrator: So you open a gift shop.
+g9 348.71 354.83 narrator: You sell rocks. You sell dust. You sell jars of nothing. Genuine Moon nothing.
+g10 355.07 357.47 narrator: And at last, your very first customer.
+g11 357.71 359.65 gloria: I've come to complain about the light.
+g12 359.89 361.39 you: Would you like to buy something, Gloria?
+g13 361.63 362.785 gloria: I'll take one nothing.
+g14 363.285 365.845 narrator: Total sales for the month. Four dollars.
+g15 366.085 370.02 narrator: And that's when a very shiny rocket parks across three spaces.
+h1 370.52 373.835 max: Max Profitt. Two T's. Nine zeros.
+h2 374.075 375.76 max: Love the rock. I'll take it.
+h3 376.0 377.7 you: The Moon is not for sale.
+h4 377.94 379.395 max: Ten million dollars.
+h5 379.635 381.68 you: The Moon is a little bit for sale.
+h6 382.08 383.475 narrator: Max has plans.
+h7 383.715 385.925 max: Phase one. We put my face on it.
+h8 386.165 388.74 max: Phase two. Moonlight becomes a subscription.
+h9 388.98 390.255 you: That was my idea.
+h10 390.495 393.894 max: And phase three. We tow it away, and park it over my house.
+h11 394.134 395.829 gloria: You can't just take the Moon!
+h12 396.069 397.819 max: Why not? What does it even do?
+i1 398.519 404.014 narrator: So, imagine it. Max gets his way. And one night, the Moon is gone.
+i2 404.514 409.934 narrator: The sea notices first. With only the Sun left to pull it, the tides shrink to about a third.
+i3 410.174 416.049 narrator: And everything that lives between the tides, the crabs, the mussels, the birds, loses its home.
+i4 416.289 423.859 narrator: Then, the reefs. Many corals wait for the nights just after a full Moon. And then, all together, they release their young.
+i5 424.099 425.399 narrator: Now, they just wait.
+i6 425.899 430.509 narrator: Then, the dark. Every bright night you ever walked home in. Gone.
+i7 430.749 434.499 narrator: And very, very slowly, the whole planet starts to tip.
+i8 434.739 442.13 narrator: The Moon helps to hold the Earth steady. Without it, over millions of years, our tilt could swing past forty-five degrees.
+i9 442.37 447.35 narrator: Seasons would go wild. Ice where there were forests. Sun where there was ice.
+i10 447.75 450.895 narrator: It was never just a rock. It was holding things together.
+i11 451.135 455.095 narrator: Quietly. Every night. And it never once sent you an invoice.
+i12 455.795 456.18 you: Oh.
+i13 456.68 457.96 you: The deal's off, Max.
+i14 458.2 461.845 max: You said, a little bit for sale. I'll take that to court.
+j1 462.445 466.465 narrator: Which brings us back to here. Everybody, versus you.
+j2 466.705 469.149 judge: Order! Who owns the Moon?
+j3 469.389 471.374 max: I do, Your Honour. I bought it from him.
+j4 471.614 473.029 judge: And did he own it?
+j5 473.629 476.204 narrator: And that's when you see it. The way out.
+j6 476.444 480.389 narrator: If the Moon is yours, then you can sell it. And Max gets to keep it.
+j7 480.629 483.429 narrator: The only way to save the Moon... is to lose it.
+j8 483.929 486.339 you: Your Honour, I'd like to argue against myself.
+j9 486.579 487.474 lawyer: Finally.
+j10 487.714 490.109 you: Exhibit A. My deed. It's a bookmark.
+j11 490.349 493.289 you: Exhibit B. The treaty. Nobody gets to claim it.
+j12 493.529 496.344 you: Exhibit C. I couldn't even run a gift shop.
+j13 496.584 497.359 gloria: That's true.
+j14 497.759 500.719 you: I sent a bill to the sea. I sent a bill to a wolf.
+j15 500.959 506.139 you: But then I stood up there, and I looked back. And I could hide the whole world behind my thumb.
+j16 506.639 511.509 you: Everyone I've ever met was down there. And every one of them has looked up at that same Moon.
+j17 511.749 514.479 you: It was never mine. It was always everybody's.
+j18 515.479 517.489 judge: So you admit that you own nothing?
+j19 517.729 519.924 you: Nothing. Genuine Moon nothing.
+j20 520.164 522.934 judge: Then you had nothing to sell. Case dismissed!
+j21 523.434 525.109 max: What about my ten million dollars?
+j22 525.349 526.439 lawyer: Would you like a bookmark?
+k1 527.139 531.344 narrator: So you go home. No Moon. No money. One canoe.
+k2 531.744 534.524 narrator: And that night, Gloria leaves her curtains open.
+k3 534.764 535.834 gloria: How much do I owe you?
+k4 536.074 537.309 you: This one's on the house.
+k5 537.909 543.529 narrator: It's still leaving, you know. Your Moon drifts almost four centimetres further away, every year.
+k6 543.769 546.889 narrator: So slowly that nobody alive will ever notice.
+k7 547.129 549.344 narrator: But tonight, it's right where you left it.
+k8 549.844 554.654 narrator: The poets rhyme. The wolves sing. The sea goes out, and comes back in.
+k9 554.894 556.379 narrator: And nobody pays a thing.
+k10 557.779 560.169 narrator: Then your phone buzzes. How was your Moon?
+k11 560.409 561.639 narrator: You give it one star.
+k12 561.879 564.474 gloria: It's not a star, dear. It's a Moon.
+k13 565.074 568.769 narrator: And your phone buzzes again. You may also like. The Sun.
+k14 569.169 571.094 you: Now that is one star.
