@@ -1,0 +1,187 @@
+# THE DEAL
+a1 N This is you. You own the Moon.
+a2 N And right now, the entire planet is suing you.
+a3 Y In my defence... it was on sale. ~.5
+a4 N Let's rewind. ~.35
+a5 N It's two in the morning. You can't sleep. So you do what everybody does.
+a6 N You shop. ~.3
+a7 N Socks? No. A canoe? Tempting.
+a8 N And then, between a toaster and a second toaster, there it is.
+a9 N The Moon. Pre-owned. Four and a half billion years old.
+a10 Y One careful owner?
+a11 N Nineteen dollars, ninety-nine.
+a12 N You have made worse decisions at two in the morning.
+a13 N You own the canoe. ~.4
+a14 N Click. ~.5
+a15 N Congratulations. You are now the proud owner of one Moon. ~.7
+# WHAT YOU ACTUALLY BOUGHT
+b1 N So, what did you actually buy?
+b2 N Thirty-eight million square kilometres of land. That's bigger than Africa.
+b3 N No trees. No shops. No air.
+b4 Y Does it have parking?
+b5 N It is all parking. ~.3
+b6 N It's also a bit of a commute. Three hundred and eighty-four thousand kilometres.
+b7 N If you could drive there at highway speed, without stopping once, it would take more than five months.
+b8 Y Are we there yet?
+b9 N No. ~.4
+b10 N And like any used property, it comes with other people's stuff.
+b11 N Two golf balls. An astronaut hit them there in 1971.
+b12 N Ninety-six bags of astronaut waste. And yes. That kind of waste. ~.3
+b13 N And one dead Soviet Moon rover, which already belongs to somebody else.
+b14 N A video game maker bought it at an auction in 1993. For sixty-eight thousand, five hundred dollars.
+b15 Y So what you're saying is... I have a tenant.
+b16 N And tenants, you realise, pay rent. ~.6
+# THE LANDLORD
+c1 N By breakfast, you're in business. And you start with the neighbour.
+c2 Y Morning, Gloria! That's nine dollars for last night's moonlight.
+c3 G I was asleep.
+c4 Y You left your curtains open. ~.35
+c5 N Next, the poets. They've been using your Moon for thousands of years, and nobody has paid a cent.
+c6 N The poets offer to pay in poems.
+c7 Y Absolutely not.
+c8 N You bill the wolves. The wolves do not pay. ~.4
+c9 N And then you find the big money. The sea.
+c10 N The Moon's gravity pulls on the oceans. That's what makes most of our tides.
+c11 N Every single day, your property drags the whole sea up the beach, and back down again. For free.
+c12 Y Every surfer. Every sailor. Every crab.
+c13 N So you send out eight billion invoices.
+c14 N By lunchtime, everybody on Earth has one.
+c15 N By dinner, everybody on Earth has a lawyer. ~.4
+# THE SMALL PRINT
+d1 N And one of them is at your door. ~.9
+d2 L Good evening. Are you the owner of the Moon?
+d3 Y Depends. Are you here to pay?
+d4 L I'm from the Space Law Office.
+d5 Y That's a real place?
+d6 L It's a small office. ~.5
+d7 N And then he tells you about 1967.
+d8 N Two years before anybody walked on the Moon, countries signed the Outer Space Treaty.
+d9 N It says no nation can own the Moon. Not with a flag. Not with a base. Not by any means at all.
+d10 Y But I'm not a nation. I'm a guy in slippers.
+d11 L Countries answer for their citizens. Even the ones in slippers.
+d12 N And you're not the first to try. Novelty Moon deeds have been sold for decades. No government has to honour a single one.
+d13 Y So my receipt is...
+d14 L A lovely bookmark. ~.5
+d15 N But there is one tiny loophole.
+d16 N Since 2015, American law says that if a company digs something up in space, it can keep it.
+d17 N So you can't own the ground. But you might own the bucket.
+d18 Y I have a bucket!
+d19 L The trial is in one month. Until then, please, do nothing. ~.4
+d20 N You do not do nothing. ~.5
+# THE TRIP
+e1 N Every landlord knows the rule. If you want to keep the place, move in.
+e2 N You pack the essentials. Slippers. Bucket. Canoe.
+e3 N It takes about three days to get there. ~.3
+e4 N Day one. This is the greatest adventure of your life.
+e5 N Day two. Your socks have started to float.
+e6 N Day three. You and the socks are no longer speaking. ~.4
+e7 N And then you look out of the window. ~.8
+e8 Y It's... bigger than the photo. ~.5
+e9 N You climb down the ladder. You take one small step.
+e10 N And you don't come down for quite a while.
+e11 N Gravity here is one sixth of Earth's. If you weigh ninety kilos at home, up here the scale says fifteen.
+e12 Y Best diet ever!
+e13 N You put up your sign. You put on your slippers.
+e14 N And for one moment, it is perfect. ~.8
+# THE FAULTS
+f1 N Then you notice a few faults.
+f2 N Fault number one. There's no air. And with no air, there's no sound.
+f3 N Out here, nobody can hear you complain. ~2.2
+f4 N Fault number two. The dust.
+f5 N On Earth, wind and water rub sand smooth. Up here, nothing does. Every grain is a tiny broken knife.
+f6 N It sticks to everything. And the astronauts said it smells like gunpowder.
+f7 N One of them even got hay fever from it. Hay fever. On the Moon.
+f8 Y Ah... ah... achoo! ~.7
+f9 N Never sneeze in a helmet. ~.4
+f10 N Fault number three. The weather.
+f11 N One day here lasts about a month. That's two weeks of sunshine, and then two weeks of night.
+f12 N By day, it's a hundred and twenty degrees. By night, it's minus a hundred and seventy.
+f13 N You packed one pair of pyjamas. ~.4
+f14 N And fault number four. Sometimes, the whole place shakes.
+f15 N Moonquakes. The strong ones can go on for more than ten minutes, because the dry rock rings like a bell.
+f16 Y Nobody put that in the listing!
+f17 N You check the listing. It says, full of character. ~.4
+f18 Y Hello? I'd like to return a Moon.
+f19 N You may return it. In the original packaging. ~.6
+# THE GIFT SHOP
+g1 N New plan. If you can't send it back, you'll sell it by the bucket.
+g2 N And there really is a market. In 2020, NASA agreed to buy Moon dust from a private company.
+g3 N For one dollar.
+g4 N The first payment was ten cents.
+g5 Y Ten... cents. ~.4
+g6 N But a few tiny Moon rocks, brought home by a Soviet probe, once sold for more than four hundred thousand dollars.
+g7 Y Now we're talking. ~.3
+g8 N So you open a gift shop.
+g9 N You sell rocks. You sell dust. You sell jars of nothing. Genuine Moon nothing.
+g10 N And at last, your very first customer.
+g11 G I've come to complain about the light.
+g12 Y Would you like to buy something, Gloria?
+g13 G I'll take one nothing. ~.5
+g14 N Total sales for the month. Four dollars.
+g15 N And that's when a very shiny rocket parks across three spaces. ~.5
+# THE OFFER
+h1 M Max Profitt. Two T's. Nine zeros.
+h2 M Love the rock. I'll take it.
+h3 Y The Moon is not for sale.
+h4 M Ten million dollars.
+h5 Y The Moon is a little bit for sale. ~.4
+h6 N Max has plans.
+h7 M Phase one. We put my face on it.
+h8 M Phase two. Moonlight becomes a subscription.
+h9 Y That was my idea.
+h10 M And phase three. We tow it away, and park it over my house.
+h11 G You can't just take the Moon!
+h12 M Why not? What does it even do? ~.7
+# WITHOUT IT
+i1 N So, imagine it. Max gets his way. And one night, the Moon is gone. ~.5
+i2 N The sea notices first. With only the Sun left to pull it, the tides shrink to about a third.
+i3 N And everything that lives between the tides, the crabs, the mussels, the birds, loses its home.
+i4 N Then, the reefs. Many corals wait for the nights just after a full Moon. And then, all together, they release their young.
+i5 N Now, they just wait. ~.5
+i6 N Then, the dark. Every bright night you ever walked home in. Gone.
+i7 N And very, very slowly, the whole planet starts to tip.
+i8 N The Moon helps to hold the Earth steady. Without it, over millions of years, our tilt could swing past forty-five degrees.
+i9 N Seasons would go wild. Ice where there were forests. Sun where there was ice. ~.4
+i10 N It was never just a rock. It was holding things together.
+i11 N Quietly. Every night. And it never once sent you an invoice. ~.7
+i12 Y Oh. ~.5
+i13 Y The deal's off, Max.
+i14 M You said, a little bit for sale. I'll take that to court. ~.6
+# THE TRIAL
+j1 N Which brings us back to here. Everybody, versus you.
+j2 J Order! Who owns the Moon?
+j3 M I do, Your Honour. I bought it from him.
+j4 J And did he own it? ~.6
+j5 N And that's when you see it. The way out.
+j6 N If the Moon is yours, then you can sell it. And Max gets to keep it.
+j7 N The only way to save the Moon... is to lose it. ~.5
+j8 Y Your Honour, I'd like to argue against myself.
+j9 L Finally.
+j10 Y Exhibit A. My deed. It's a bookmark.
+j11 Y Exhibit B. The treaty. Nobody gets to claim it.
+j12 Y Exhibit C. I couldn't even run a gift shop.
+j13 G That's true. ~.4
+j14 Y I sent a bill to the sea. I sent a bill to a wolf.
+j15 Y But then I stood up there, and I looked back. And I could hide the whole world behind my thumb. ~.5
+j16 Y Everyone I've ever met was down there. And every one of them has looked up at that same Moon.
+j17 Y It was never mine. It was always everybody's. ~1.0
+j18 J So you admit that you own nothing?
+j19 Y Nothing. Genuine Moon nothing.
+j20 J Then you had nothing to sell. Case dismissed! ~.5
+j21 M What about my ten million dollars?
+j22 L Would you like a bookmark? ~.7
+# THE VIEW
+k1 N So you go home. No Moon. No money. One canoe. ~.4
+k2 N And that night, Gloria leaves her curtains open.
+k3 G How much do I owe you?
+k4 Y This one's on the house. ~.6
+k5 N It's still leaving, you know. Your Moon drifts almost four centimetres further away, every year.
+k6 N So slowly that nobody alive will ever notice.
+k7 N But tonight, it's right where you left it. ~.5
+k8 N The poets rhyme. The wolves sing. The sea goes out, and comes back in.
+k9 N And nobody pays a thing. ~1.4
+k10 N Then your phone buzzes. How was your Moon?
+k11 N You give it one star.
+k12 G It's not a star, dear. It's a Moon. ~.6
+k13 N And your phone buzzes again. You may also like. The Sun. ~.4
+k14 Y Now that is one star.

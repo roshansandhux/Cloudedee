@@ -1,0 +1,1237 @@
+{
+"title": "What If You Bought the Moon?",
+"lines": [
+{
+"id": "a1",
+"who": "narrator",
+"text": "This is you. You own the Moon.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a2",
+"who": "narrator",
+"text": "And right now, the entire planet is suing you.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a3",
+"who": "you",
+"text": "In my defence... it was on sale.",
+"gap": 0.5,
+"sec": "THE DEAL"
+},
+{
+"id": "a4",
+"who": "narrator",
+"text": "Let's rewind.",
+"gap": 0.35,
+"sec": "THE DEAL"
+},
+{
+"id": "a5",
+"who": "narrator",
+"text": "It's two in the morning. You can't sleep. So you do what everybody does.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a6",
+"who": "narrator",
+"text": "You shop.",
+"gap": 0.3,
+"sec": "THE DEAL"
+},
+{
+"id": "a7",
+"who": "narrator",
+"text": "Socks? No. A canoe? Tempting.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a8",
+"who": "narrator",
+"text": "And then, between a toaster and a second toaster, there it is.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a9",
+"who": "narrator",
+"text": "The Moon. Pre-owned. Four and a half billion years old.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a10",
+"who": "you",
+"text": "One careful owner?",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a11",
+"who": "narrator",
+"text": "Nineteen dollars, ninety-nine.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a12",
+"who": "narrator",
+"text": "You have made worse decisions at two in the morning.",
+"gap": 0.24,
+"sec": "THE DEAL"
+},
+{
+"id": "a13",
+"who": "narrator",
+"text": "You own the canoe.",
+"gap": 0.4,
+"sec": "THE DEAL"
+},
+{
+"id": "a14",
+"who": "narrator",
+"text": "Click.",
+"gap": 0.5,
+"sec": "THE DEAL"
+},
+{
+"id": "a15",
+"who": "narrator",
+"text": "Congratulations. You are now the proud owner of one Moon.",
+"gap": 0.7,
+"sec": "THE DEAL"
+},
+{
+"id": "b1",
+"who": "narrator",
+"text": "So, what did you actually buy?",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b2",
+"who": "narrator",
+"text": "Thirty-eight million square kilometres of land. That's bigger than Africa.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b3",
+"who": "narrator",
+"text": "No trees. No shops. No air.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b4",
+"who": "you",
+"text": "Does it have parking?",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b5",
+"who": "narrator",
+"text": "It is all parking.",
+"gap": 0.3,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b6",
+"who": "narrator",
+"text": "It's also a bit of a commute. Three hundred and eighty-four thousand kilometres.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b7",
+"who": "narrator",
+"text": "If you could drive there at highway speed, without stopping once, it would take more than five months.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b8",
+"who": "you",
+"text": "Are we there yet?",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b9",
+"who": "narrator",
+"text": "No.",
+"gap": 0.4,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b10",
+"who": "narrator",
+"text": "And like any used property, it comes with other people's stuff.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b11",
+"who": "narrator",
+"text": "Two golf balls. An astronaut hit them there in 1971.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b12",
+"who": "narrator",
+"text": "Ninety-six bags of astronaut waste. And yes. That kind of waste.",
+"gap": 0.3,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b13",
+"who": "narrator",
+"text": "And one dead Soviet Moon rover, which already belongs to somebody else.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b14",
+"who": "narrator",
+"text": "A video game maker bought it at an auction in 1993. For sixty-eight thousand, five hundred dollars.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b15",
+"who": "you",
+"text": "So what you're saying is... I have a tenant.",
+"gap": 0.24,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "b16",
+"who": "narrator",
+"text": "And tenants, you realise, pay rent.",
+"gap": 0.6,
+"sec": "WHAT YOU ACTUALLY BOUGHT"
+},
+{
+"id": "c1",
+"who": "narrator",
+"text": "By breakfast, you're in business. And you start with the neighbour.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c2",
+"who": "you",
+"text": "Morning, Gloria! That's nine dollars for last night's moonlight.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c3",
+"who": "gloria",
+"text": "I was asleep.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c4",
+"who": "you",
+"text": "You left your curtains open.",
+"gap": 0.35,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c5",
+"who": "narrator",
+"text": "Next, the poets. They've been using your Moon for thousands of years, and nobody has paid a cent.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c6",
+"who": "narrator",
+"text": "The poets offer to pay in poems.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c7",
+"who": "you",
+"text": "Absolutely not.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c8",
+"who": "narrator",
+"text": "You bill the wolves. The wolves do not pay.",
+"gap": 0.4,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c9",
+"who": "narrator",
+"text": "And then you find the big money. The sea.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c10",
+"who": "narrator",
+"text": "The Moon's gravity pulls on the oceans. That's what makes most of our tides.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c11",
+"who": "narrator",
+"text": "Every single day, your property drags the whole sea up the beach, and back down again. For free.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c12",
+"who": "you",
+"text": "Every surfer. Every sailor. Every crab.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c13",
+"who": "narrator",
+"text": "So you send out eight billion invoices.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c14",
+"who": "narrator",
+"text": "By lunchtime, everybody on Earth has one.",
+"gap": 0.24,
+"sec": "THE LANDLORD"
+},
+{
+"id": "c15",
+"who": "narrator",
+"text": "By dinner, everybody on Earth has a lawyer.",
+"gap": 0.4,
+"sec": "THE LANDLORD"
+},
+{
+"id": "d1",
+"who": "narrator",
+"text": "And one of them is at your door.",
+"gap": 0.9,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d2",
+"who": "lawyer",
+"text": "Good evening. Are you the owner of the Moon?",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d3",
+"who": "you",
+"text": "Depends. Are you here to pay?",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d4",
+"who": "lawyer",
+"text": "I'm from the Space Law Office.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d5",
+"who": "you",
+"text": "That's a real place?",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d6",
+"who": "lawyer",
+"text": "It's a small office.",
+"gap": 0.5,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d7",
+"who": "narrator",
+"text": "And then he tells you about 1967.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d8",
+"who": "narrator",
+"text": "Two years before anybody walked on the Moon, countries signed the Outer Space Treaty.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d9",
+"who": "narrator",
+"text": "It says no nation can own the Moon. Not with a flag. Not with a base. Not by any means at all.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d10",
+"who": "you",
+"text": "But I'm not a nation. I'm a guy in slippers.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d11",
+"who": "lawyer",
+"text": "Countries answer for their citizens. Even the ones in slippers.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d12",
+"who": "narrator",
+"text": "And you're not the first to try. Novelty Moon deeds have been sold for decades. No government has to honour a single one.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d13",
+"who": "you",
+"text": "So my receipt is...",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d14",
+"who": "lawyer",
+"text": "A lovely bookmark.",
+"gap": 0.5,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d15",
+"who": "narrator",
+"text": "But there is one tiny loophole.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d16",
+"who": "narrator",
+"text": "Since 2015, American law says that if a company digs something up in space, it can keep it.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d17",
+"who": "narrator",
+"text": "So you can't own the ground. But you might own the bucket.",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d18",
+"who": "you",
+"text": "I have a bucket!",
+"gap": 0.24,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d19",
+"who": "lawyer",
+"text": "The trial is in one month. Until then, please, do nothing.",
+"gap": 0.4,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "d20",
+"who": "narrator",
+"text": "You do not do nothing.",
+"gap": 0.5,
+"sec": "THE SMALL PRINT"
+},
+{
+"id": "e1",
+"who": "narrator",
+"text": "Every landlord knows the rule. If you want to keep the place, move in.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e2",
+"who": "narrator",
+"text": "You pack the essentials. Slippers. Bucket. Canoe.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e3",
+"who": "narrator",
+"text": "It takes about three days to get there.",
+"gap": 0.3,
+"sec": "THE TRIP"
+},
+{
+"id": "e4",
+"who": "narrator",
+"text": "Day one. This is the greatest adventure of your life.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e5",
+"who": "narrator",
+"text": "Day two. Your socks have started to float.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e6",
+"who": "narrator",
+"text": "Day three. You and the socks are no longer speaking.",
+"gap": 0.4,
+"sec": "THE TRIP"
+},
+{
+"id": "e7",
+"who": "narrator",
+"text": "And then you look out of the window.",
+"gap": 0.8,
+"sec": "THE TRIP"
+},
+{
+"id": "e8",
+"who": "you",
+"text": "It's... bigger than the photo.",
+"gap": 0.5,
+"sec": "THE TRIP"
+},
+{
+"id": "e9",
+"who": "narrator",
+"text": "You climb down the ladder. You take one small step.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e10",
+"who": "narrator",
+"text": "And you don't come down for quite a while.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e11",
+"who": "narrator",
+"text": "Gravity here is one sixth of Earth's. If you weigh ninety kilos at home, up here the scale says fifteen.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e12",
+"who": "you",
+"text": "Best diet ever!",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e13",
+"who": "narrator",
+"text": "You put up your sign. You put on your slippers.",
+"gap": 0.24,
+"sec": "THE TRIP"
+},
+{
+"id": "e14",
+"who": "narrator",
+"text": "And for one moment, it is perfect.",
+"gap": 0.8,
+"sec": "THE TRIP"
+},
+{
+"id": "f1",
+"who": "narrator",
+"text": "Then you notice a few faults.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f2",
+"who": "narrator",
+"text": "Fault number one. There's no air. And with no air, there's no sound.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f3",
+"who": "narrator",
+"text": "Out here, nobody can hear you complain.",
+"gap": 2.2,
+"sec": "THE FAULTS"
+},
+{
+"id": "f4",
+"who": "narrator",
+"text": "Fault number two. The dust.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f5",
+"who": "narrator",
+"text": "On Earth, wind and water rub sand smooth. Up here, nothing does. Every grain is a tiny broken knife.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f6",
+"who": "narrator",
+"text": "It sticks to everything. And the astronauts said it smells like gunpowder.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f7",
+"who": "narrator",
+"text": "One of them even got hay fever from it. Hay fever. On the Moon.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f8",
+"who": "you",
+"text": "Ah... ah... achoo!",
+"gap": 0.7,
+"sec": "THE FAULTS"
+},
+{
+"id": "f9",
+"who": "narrator",
+"text": "Never sneeze in a helmet.",
+"gap": 0.4,
+"sec": "THE FAULTS"
+},
+{
+"id": "f10",
+"who": "narrator",
+"text": "Fault number three. The weather.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f11",
+"who": "narrator",
+"text": "One day here lasts about a month. That's two weeks of sunshine, and then two weeks of night.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f12",
+"who": "narrator",
+"text": "By day, it's a hundred and twenty degrees. By night, it's minus a hundred and seventy.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f13",
+"who": "narrator",
+"text": "You packed one pair of pyjamas.",
+"gap": 0.4,
+"sec": "THE FAULTS"
+},
+{
+"id": "f14",
+"who": "narrator",
+"text": "And fault number four. Sometimes, the whole place shakes.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f15",
+"who": "narrator",
+"text": "Moonquakes. The strong ones can go on for more than ten minutes, because the dry rock rings like a bell.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f16",
+"who": "you",
+"text": "Nobody put that in the listing!",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f17",
+"who": "narrator",
+"text": "You check the listing. It says, full of character.",
+"gap": 0.4,
+"sec": "THE FAULTS"
+},
+{
+"id": "f18",
+"who": "you",
+"text": "Hello? I'd like to return a Moon.",
+"gap": 0.24,
+"sec": "THE FAULTS"
+},
+{
+"id": "f19",
+"who": "narrator",
+"text": "You may return it. In the original packaging.",
+"gap": 0.6,
+"sec": "THE FAULTS"
+},
+{
+"id": "g1",
+"who": "narrator",
+"text": "New plan. If you can't send it back, you'll sell it by the bucket.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g2",
+"who": "narrator",
+"text": "And there really is a market. In 2020, NASA agreed to buy Moon dust from a private company.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g3",
+"who": "narrator",
+"text": "For one dollar.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g4",
+"who": "narrator",
+"text": "The first payment was ten cents.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g5",
+"who": "you",
+"text": "Ten... cents.",
+"gap": 0.4,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g6",
+"who": "narrator",
+"text": "But a few tiny Moon rocks, brought home by a Soviet probe, once sold for more than four hundred thousand dollars.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g7",
+"who": "you",
+"text": "Now we're talking.",
+"gap": 0.3,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g8",
+"who": "narrator",
+"text": "So you open a gift shop.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g9",
+"who": "narrator",
+"text": "You sell rocks. You sell dust. You sell jars of nothing. Genuine Moon nothing.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g10",
+"who": "narrator",
+"text": "And at last, your very first customer.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g11",
+"who": "gloria",
+"text": "I've come to complain about the light.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g12",
+"who": "you",
+"text": "Would you like to buy something, Gloria?",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g13",
+"who": "gloria",
+"text": "I'll take one nothing.",
+"gap": 0.5,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g14",
+"who": "narrator",
+"text": "Total sales for the month. Four dollars.",
+"gap": 0.24,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "g15",
+"who": "narrator",
+"text": "And that's when a very shiny rocket parks across three spaces.",
+"gap": 0.5,
+"sec": "THE GIFT SHOP"
+},
+{
+"id": "h1",
+"who": "max",
+"text": "Max Profitt. Two T's. Nine zeros.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h2",
+"who": "max",
+"text": "Love the rock. I'll take it.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h3",
+"who": "you",
+"text": "The Moon is not for sale.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h4",
+"who": "max",
+"text": "Ten million dollars.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h5",
+"who": "you",
+"text": "The Moon is a little bit for sale.",
+"gap": 0.4,
+"sec": "THE OFFER"
+},
+{
+"id": "h6",
+"who": "narrator",
+"text": "Max has plans.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h7",
+"who": "max",
+"text": "Phase one. We put my face on it.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h8",
+"who": "max",
+"text": "Phase two. Moonlight becomes a subscription.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h9",
+"who": "you",
+"text": "That was my idea.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h10",
+"who": "max",
+"text": "And phase three. We tow it away, and park it over my house.",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h11",
+"who": "gloria",
+"text": "You can't just take the Moon!",
+"gap": 0.24,
+"sec": "THE OFFER"
+},
+{
+"id": "h12",
+"who": "max",
+"text": "Why not? What does it even do?",
+"gap": 0.7,
+"sec": "THE OFFER"
+},
+{
+"id": "i1",
+"who": "narrator",
+"text": "So, imagine it. Max gets his way. And one night, the Moon is gone.",
+"gap": 0.5,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i2",
+"who": "narrator",
+"text": "The sea notices first. With only the Sun left to pull it, the tides shrink to about a third.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i3",
+"who": "narrator",
+"text": "And everything that lives between the tides, the crabs, the mussels, the birds, loses its home.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i4",
+"who": "narrator",
+"text": "Then, the reefs. Many corals wait for the nights just after a full Moon. And then, all together, they release their young.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i5",
+"who": "narrator",
+"text": "Now, they just wait.",
+"gap": 0.5,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i6",
+"who": "narrator",
+"text": "Then, the dark. Every bright night you ever walked home in. Gone.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i7",
+"who": "narrator",
+"text": "And very, very slowly, the whole planet starts to tip.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i8",
+"who": "narrator",
+"text": "The Moon helps to hold the Earth steady. Without it, over millions of years, our tilt could swing past forty-five degrees.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i9",
+"who": "narrator",
+"text": "Seasons would go wild. Ice where there were forests. Sun where there was ice.",
+"gap": 0.4,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i10",
+"who": "narrator",
+"text": "It was never just a rock. It was holding things together.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i11",
+"who": "narrator",
+"text": "Quietly. Every night. And it never once sent you an invoice.",
+"gap": 0.7,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i12",
+"who": "you",
+"text": "Oh.",
+"gap": 0.5,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i13",
+"who": "you",
+"text": "The deal's off, Max.",
+"gap": 0.24,
+"sec": "WITHOUT IT"
+},
+{
+"id": "i14",
+"who": "max",
+"text": "You said, a little bit for sale. I'll take that to court.",
+"gap": 0.6,
+"sec": "WITHOUT IT"
+},
+{
+"id": "j1",
+"who": "narrator",
+"text": "Which brings us back to here. Everybody, versus you.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j2",
+"who": "judge",
+"text": "Order! Who owns the Moon?",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j3",
+"who": "max",
+"text": "I do, Your Honour. I bought it from him.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j4",
+"who": "judge",
+"text": "And did he own it?",
+"gap": 0.6,
+"sec": "THE TRIAL"
+},
+{
+"id": "j5",
+"who": "narrator",
+"text": "And that's when you see it. The way out.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j6",
+"who": "narrator",
+"text": "If the Moon is yours, then you can sell it. And Max gets to keep it.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j7",
+"who": "narrator",
+"text": "The only way to save the Moon... is to lose it.",
+"gap": 0.5,
+"sec": "THE TRIAL"
+},
+{
+"id": "j8",
+"who": "you",
+"text": "Your Honour, I'd like to argue against myself.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j9",
+"who": "lawyer",
+"text": "Finally.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j10",
+"who": "you",
+"text": "Exhibit A. My deed. It's a bookmark.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j11",
+"who": "you",
+"text": "Exhibit B. The treaty. Nobody gets to claim it.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j12",
+"who": "you",
+"text": "Exhibit C. I couldn't even run a gift shop.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j13",
+"who": "gloria",
+"text": "That's true.",
+"gap": 0.4,
+"sec": "THE TRIAL"
+},
+{
+"id": "j14",
+"who": "you",
+"text": "I sent a bill to the sea. I sent a bill to a wolf.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j15",
+"who": "you",
+"text": "But then I stood up there, and I looked back. And I could hide the whole world behind my thumb.",
+"gap": 0.5,
+"sec": "THE TRIAL"
+},
+{
+"id": "j16",
+"who": "you",
+"text": "Everyone I've ever met was down there. And every one of them has looked up at that same Moon.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j17",
+"who": "you",
+"text": "It was never mine. It was always everybody's.",
+"gap": 1.0,
+"sec": "THE TRIAL"
+},
+{
+"id": "j18",
+"who": "judge",
+"text": "So you admit that you own nothing?",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j19",
+"who": "you",
+"text": "Nothing. Genuine Moon nothing.",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j20",
+"who": "judge",
+"text": "Then you had nothing to sell. Case dismissed!",
+"gap": 0.5,
+"sec": "THE TRIAL"
+},
+{
+"id": "j21",
+"who": "max",
+"text": "What about my ten million dollars?",
+"gap": 0.24,
+"sec": "THE TRIAL"
+},
+{
+"id": "j22",
+"who": "lawyer",
+"text": "Would you like a bookmark?",
+"gap": 0.7,
+"sec": "THE TRIAL"
+},
+{
+"id": "k1",
+"who": "narrator",
+"text": "So you go home. No Moon. No money. One canoe.",
+"gap": 0.4,
+"sec": "THE VIEW"
+},
+{
+"id": "k2",
+"who": "narrator",
+"text": "And that night, Gloria leaves her curtains open.",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k3",
+"who": "gloria",
+"text": "How much do I owe you?",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k4",
+"who": "you",
+"text": "This one's on the house.",
+"gap": 0.6,
+"sec": "THE VIEW"
+},
+{
+"id": "k5",
+"who": "narrator",
+"text": "It's still leaving, you know. Your Moon drifts almost four centimetres further away, every year.",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k6",
+"who": "narrator",
+"text": "So slowly that nobody alive will ever notice.",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k7",
+"who": "narrator",
+"text": "But tonight, it's right where you left it.",
+"gap": 0.5,
+"sec": "THE VIEW"
+},
+{
+"id": "k8",
+"who": "narrator",
+"text": "The poets rhyme. The wolves sing. The sea goes out, and comes back in.",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k9",
+"who": "narrator",
+"text": "And nobody pays a thing.",
+"gap": 1.4,
+"sec": "THE VIEW"
+},
+{
+"id": "k10",
+"who": "narrator",
+"text": "Then your phone buzzes. How was your Moon?",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k11",
+"who": "narrator",
+"text": "You give it one star.",
+"gap": 0.24,
+"sec": "THE VIEW"
+},
+{
+"id": "k12",
+"who": "gloria",
+"text": "It's not a star, dear. It's a Moon.",
+"gap": 0.6,
+"sec": "THE VIEW"
+},
+{
+"id": "k13",
+"who": "narrator",
+"text": "And your phone buzzes again. You may also like. The Sun.",
+"gap": 0.4,
+"sec": "THE VIEW"
+},
+{
+"id": "k14",
+"who": "you",
+"text": "Now that is one star.",
+"gap": 0.24,
+"sec": "THE VIEW"
+}
+]
+}
