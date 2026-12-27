@@ -131,6 +131,11 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Long version: shots in `s1.js`–`s3.js` keyed to line ids in `script.txt`; helpers in `kit.js`; sets in `sets2.js`; inserts in `art2.js`.
 - Rebuild: `voice/build_vo.py` → skill `render.py … video --fps 30` (~40 min) → `music.py` → skill `sound.py … --music out/score.wav`.
 
+### Standalone (not Cloudedee canon): "What If Dinosaurs Came Back Tomorrow?"
+- `inkorama/dinos` (9:16, 16:9), same engine as the Moon video. Creatures in `dino.js`, 2D scenes in `flat.js`, cameras in `cams.js`, shots in `s1.js`–`s3.js`.
+- Cast: You, Gloria, Warden Pym (parking, "$60"), Dr. Fossett, Steve (T. rex), Duchess (raptor). Ends on a mammoth in the parking space.
+- Thumbnails: `python3 brand.py` (bright style from `paint.js`). YouTube text in `youtube.md`. Voices used about 4.6k credits.
+
 ### ep00 – Pipeline test (not published)
 - Test only. Proves narrator voice, caption fallback for unvoiced lines, sfx, music ducking, rig, camera, Shorts.
 - Nothing here is canon.
