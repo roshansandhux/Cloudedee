@@ -1,0 +1,154 @@
+# HERE IS YOUR PARKING SPACE
+a1 N Tomorrow morning, at seven o'clock, the dinosaurs come back.
+a2 N All of them. No warning. No explanation. No refunds.
+a3 N And one of them is in your parking space.
+a4 Y Is that... a T. rex?
+a5 N That is a T. rex. Twelve metres long. Eight tonnes. And he is sitting on your car.
+a6 Y I just washed that car.
+a7 N You also have a dentist appointment at five. It's the only one until March.
+a8 N So today, you have one job. Get a T. rex to move.
+a9 N There is one small problem. He's looking right at you.
+# DON'T MOVE
+b1 Y It's fine. If I stand still, he can't see me.
+b2 N You heard that somewhere. It's wrong.
+b3 N A T. rex had eyes that faced forwards, like a hawk's. One study says it could judge distance even better than a hawk.
+b4 N Standing still doesn't hide you. It just makes you a snack that waits.
+b5 Y Then I'll run.
+b6 N Good news. A T. rex probably couldn't run. It was so heavy that running might have broken its own legs.
+b7 N Bad news. It could walk about as fast as you can sprint.
+b8 N And you are wearing slippers.
+b9 N He opens his mouth. You close your eyes. Here it comes. The famous roar.
+b10 Y Did he just... coo?
+b11 N Nobody knows what a T. rex sounded like. But birds and crocodiles are its living relatives, and many of them boom with their mouths shut.
+b12 N So the king of the dinosaurs may have sounded like a very, very large pigeon.
+b13 Y Hello. I'm going to call you Steve.
+b14 N You should not have named him. Now he's yours.
+# THE WHOLE TOWN
+c1 N Eight o'clock. The whole town is awake, and nobody has gone to work.
+c2 N One study says that about twenty thousand grown-up T. rexes were alive at any one time.
+c3 N So that's twenty thousand Steves. And they are only one kind.
+c4 N There's a Triceratops in the car wash. He's been through it four times.
+c5 N There's a Stegosaurus at the school crossing. It's the safest that road has ever been.
+c6 N And coming down the high street is Patagotitan. Up to thirty-seven metres, nose to tail. That's three buses.
+c7 N The head has reached the bank. The tail is still at the bakery.
+c8 W Excuse me! Is this your dinosaur?
+c9 N That is Warden Pym. Parking warden. Twenty-two years. No mercy.
+c10 Y He's not mine!
+c11 W Does he have a name?
+c12 Y Steve.
+c13 W Then he's yours. That's sixty dollars.
+c14 Y Sixty dollars?
+c15 W Per hour.
+# GLORIA'S TURKEY
+d1 N You need help. So you go next door, to Gloria. And you find feathers.
+d2 Y Gloria, don't move. That's a Velociraptor!
+d3 G Don't be silly, dear. It's a turkey.
+d4 N She's closer than you think. The real Velociraptor was about the size of a turkey. It had feathers. And a temper.
+d5 G I call her Duchess.
+d6 N On each foot is one long, curved claw. It was probably for pinning down dinner.
+d7 N Right now, it's pinning down a cushion.
+d8 G She sits. She stays. She ate the postman's hat.
+d9 Y Just the hat?
+d10 G So far.
+d11 N And no, she can't open the door. Her hands couldn't turn palm down, like yours. A round door knob would have beaten her.
+d12 N So Gloria leaves it open.
+# THE EXPERT
+e1 N Ten o'clock. You call an expert.
+e2 D Doctor Fossett! Dinosaurs! I have waited my whole life for this!
+e3 N Doctor Fossett has spent thirty years brushing sand off one toe.
+e4 Y Can you make him move?
+e5 D Move him? I want to move in with him!
+e6 N But first, she explains three things. Number one. They don't know each other.
+e7 N Stegosaurus had been gone for about eighty million years before the first T. rex was born.
+e8 D Steve lived closer in time to you than to a Stegosaurus!
+e9 N So this isn't a family reunion. It's a party where nobody knows anybody.
+e10 D Number two. That one on the lamp post? Not a dinosaur.
+e11 N It's a pterosaur. A flying cousin. It has just been told. It's not taking it well.
+e12 D And number three. Never mention his arms.
+e13 N His arms were only about a metre long. But they were strong. By some estimates, each one could lift a grown man.
+e14 Y Can he clap?
+e15 N There is a long silence. Steve looks at his hands.
+# LUNCH
+f1 N Twelve o'clock. And now there's a bigger problem. Lunch.
+f2 N The biggest plant eaters may have needed hundreds of kilos of leaves. Every single day.
+f3 N By half past twelve, the park is gone. By one o'clock, the golf course.
+f4 N By two, the garden centre has closed. Forever.
+f5 N And a lot of it is the wrong food. They grew up on ferns and pine trees. Big fields of grass came much, much later.
+f6 N Imagine waking up, and every restaurant on Earth only sells carpet.
+f7 N And of course, what goes in, must come out.
+f8 N The biggest fossil dropping from a meat eater is sixty-seven centimetres long. It probably came from a T. rex.
+f9 D I've seen it! It's beautiful!
+f10 N Steve has just broken the record. On your lawn. It is not beautiful.
+f11 W That's littering.
+f12 N So, what do you feed a T. rex? You try a sandwich.
+f13 N He eats the sandwich. He eats the plate. He eats the table.
+f14 Y At least he's not eating people!
+f15 N He could. A T. rex had one of the strongest bites of any land animal, ever. It crushed bones like crackers.
+f16 N He just really, really likes cheese.
+# MOVING STEVE
+g1 N Three o'clock. Two hours until the dentist. It's time to move Steve.
+g2 N Plan A. You push him.
+g3 N Steve weighs as much as a hundred of you. Nothing moves. Except something in your back.
+g4 N Plan B. You throw him a ball. It's a good throw.
+g5 N Steve brings back a tree.
+g6 N Plan C. The tow truck.
+g7 N Steve thinks the tow truck is a present. He shakes it until it stops beeping.
+g8 W That's another sixty.
+g9 N Plan D. Gloria sends in Duchess.
+g10 N One very small dinosaur. One very large dinosaur. They look at each other.
+g11 N And Steve gets up, and hides behind your house.
+g12 Y He moved! Quick! The car!
+g13 N You look at the car. It is now twelve centimetres tall.
+# SOMETHING IS WRONG
+h1 N Five o'clock. You've missed the dentist.
+h2 N And all over town, the big ones are lying down.
+h3 D The fun part is over. They're not well.
+h4 N The plants are wrong. The germs are new. Their bodies have never met a single one of ours.
+h5 N And it's cold. Steve's world was much warmer than this one. There were forests near the poles, and hardly any ice.
+h6 N They didn't come back to the wrong town. They came back to the wrong planet.
+h7 N And then, Steve makes that sound again. He lifts up his head. And he waits.
+h8 Y What's he doing?
+h9 D He's calling. He's waiting for somebody to call back.
+h10 N Nobody does.
+h11 Y What happened to them?
+# THE LAST DAY
+i1 N Sixty-six million years ago, it was an ordinary day.
+i2 N Somebody was eating. Somebody was sleeping. Somebody was probably parked in the wrong place.
+i3 N And then, a rock about ten kilometres wide came down, many times faster than a bullet.
+i4 N It hit the sea, near what is now Mexico. Dust and soot filled the sky. And the sunlight went out. For years.
+i5 N The plants died. Then, the ones who ate the plants. Then, the ones who ate the ones who ate the plants.
+i6 N Three out of every four kinds of living thing were gone.
+i7 N The dinosaurs hadn't done anything wrong. They'd been here for more than a hundred and sixty million years.
+i8 N We've been here for about three hundred thousand.
+i9 Y And I was angry about a car.
+# STEVE'S LAST NIGHT
+j1 N Eleven o'clock at night. You bring Steve a blanket. It covers one toe.
+j2 N Gloria brings soup. Duchess brings the postman's other hat.
+j3 G What do you think he'd like, dear?
+j4 Y I think he'd like somebody to answer.
+j5 N So you climb up on what's left of your car. And you try.
+j6 Y Coo?
+j7 N It is a terrible T. rex impression. You do it again.
+j8 G Coo.
+j9 N Then Doctor Fossett. Then the whole street. Even Warden Pym.
+j10 W Coo. That's still sixty dollars.
+j11 N And Steve puts his enormous head down, right next to you. And he closes his eyes.
+j12 N At midnight, as quietly as they came, they go.
+j13 N The car wash. The crossing. The park. All empty.
+j14 Y Goodnight, Steve.
+# THE ONES WHO STAYED
+k1 N Seven in the morning. One flat car. One very big footprint.
+k2 D They didn't all go, you know. The first time.
+k3 N Because after the asteroid, a few small ones made it through. They had feathers. They had beaks. They could live on seeds.
+k4 N And today, there are more than ten thousand kinds of them.
+k5 D A pigeon isn't like a dinosaur. A pigeon is a dinosaur.
+k6 N The robin? Dinosaur. The penguin? Dinosaur. The chicken? You've had a dinosaur with fries.
+k7 N And then, on top of your flat little car, lands one small, grey, ordinary pigeon.
+k8 N It looks right at you. And it says...
+k9 Y Steve?
+k10 N And then it does something on your car.
+k11 W Sixty dollars.
+k12 N Your phone rings. It's the dentist. They can fit you in tomorrow morning, at seven o'clock.
+k13 N And honestly. What could possibly happen, tomorrow morning, at seven o'clock?
+k14 Y Is that... a mammoth?
+k15 W You can't park that there.

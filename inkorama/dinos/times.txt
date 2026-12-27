@@ -1,0 +1,143 @@
+a1 0.05 3.775 narrator: Tomorrow morning, at seven o'clock, the dinosaurs come back.
+a2 4.015 8.22 narrator: All of them. No warning. No explanation. No refunds.
+a3 8.46 10.7 narrator: And one of them is in your parking space.
+a4 11.3 13.36 you: Is that... a T. rex?
+a5 13.66 19.855 narrator: That is a T. rex. Twelve metres long. Eight tonnes. And he is sitting on your car.
+a6 20.095 21.78 you: I just washed that car.
+a7 22.02 25.86 narrator: You also have a dentist appointment at five. It's the only one until March.
+a8 26.1 29.66 narrator: So today, you have one job. Get a T. rex to move.
+a9 30.01 33.37 narrator: There is one small problem. He's looking right at you.
+b1 33.97 36.815 you: It's fine. If I stand still, he can't see me.
+b2 37.055 39.44 narrator: You heard that somewhere. It's wrong.
+b3 39.68 46.315 narrator: A T. rex had eyes that faced forwards, like a hawk's. One study says it could judge distance even better than a hawk.
+b4 46.555 50.68 narrator: Standing still doesn't hide you. It just makes you a snack that waits.
+b5 50.98 51.645 you: Then I'll run.
+b6 51.945 57.72 narrator: Good news. A T. rex probably couldn't run. It was so heavy that running might have broken its own legs.
+b7 57.96 61.19 narrator: Bad news. It could walk about as fast as you can sprint.
+b8 61.43 63.445 narrator: And you are wearing slippers.
+b9 63.945 69.07 narrator: He opens his mouth. You close your eyes. Here it comes. The famous roar.
+b10 71.77 73.21 you: Did he just... coo?
+b11 73.61 80.565 narrator: Nobody knows what a T. rex sounded like. But birds and crocodiles are its living relatives, and many of them boom with their mouths shut.
+b12 80.805 84.905 narrator: So the king of the dinosaurs may have sounded like a very, very large pigeon.
+b13 85.145 87.475 you: Hello. I'm going to call you Steve.
+b14 87.715 90.21 narrator: You should not have named him. Now he's yours.
+c1 90.81 95.155 narrator: Eight o'clock. The whole town is awake, and nobody has gone to work.
+c2 95.395 100.425 narrator: One study says that about twenty thousand grown-up T. rexes were alive at any one time.
+c3 100.665 104.685 narrator: So that's twenty thousand Steves. And they are only one kind.
+c4 104.925 108.855 narrator: There's a Triceratops in the car wash. He's been through it four times.
+c5 109.095 113.545 narrator: There's a Stegosaurus at the school crossing. It's the safest that road has ever been.
+c6 113.785 120.5 narrator: And coming down the high street is Patagotitan. Up to thirty-seven metres, nose to tail. That's three buses.
+c7 120.74 123.72 narrator: The head has reached the bank. The tail is still at the bakery.
+c8 123.96 126.355 pym: Excuse me! Is this your dinosaur?
+c9 126.595 131.91 narrator: That is Warden Pym. Parking warden. Twenty-two years. No mercy.
+c10 132.15 133.26 you: He's not mine!
+c11 133.5 134.635 pym: Does he have a name?
+c12 134.985 135.85 you: Steve.
+c13 136.45 138.845 pym: Then he's yours. That's sixty dollars.
+c14 139.195 140.565 you: Sixty dollars?
+c15 140.965 141.715 pym: Per hour.
+d1 142.315 147.47 narrator: You need help. So you go next door, to Gloria. And you find feathers.
+d2 147.71 150.115 you: Gloria, don't move. That's a Velociraptor!
+d3 150.355 152.915 gloria: Don't be silly, dear. It's a turkey.
+d4 153.155 160.065 narrator: She's closer than you think. The real Velociraptor was about the size of a turkey. It had feathers. And a temper.
+d5 160.305 161.85 gloria: I call her Duchess.
+d6 162.09 167.045 narrator: On each foot is one long, curved claw. It was probably for pinning down dinner.
+d7 167.285 169.33 narrator: Right now, it's pinning down a cushion.
+d8 169.57 172.88 gloria: She sits. She stays. She ate the postman's hat.
+d9 173.12 173.885 you: Just the hat?
+d10 174.235 175.11 gloria: So far.
+d11 175.35 182.04 narrator: And no, she can't open the door. Her hands couldn't turn palm down, like yours. A round door knob would have beaten her.
+d12 182.28 183.875 narrator: So Gloria leaves it open.
+e1 184.475 186.685 narrator: Ten o'clock. You call an expert.
+e2 186.925 191.705 fossett: Doctor Fossett! Dinosaurs! I have waited my whole life for this!
+e3 191.945 195.945 narrator: Doctor Fossett has spent thirty years brushing sand off one toe.
+e4 196.185 197.05 you: Can you make him move?
+e5 197.29 199.78 fossett: Move him? I want to move in with him!
+e6 200.02 204.68 narrator: But first, she explains three things. Number one. They don't know each other.
+e7 204.92 209.825 narrator: Stegosaurus had been gone for about eighty million years before the first T. rex was born.
+e8 210.065 213.67 fossett: Steve lived closer in time to you than to a Stegosaurus!
+e9 213.91 218.255 narrator: So this isn't a family reunion. It's a party where nobody knows anybody.
+e10 218.495 221.955 fossett: Number two. That one on the lamp post? Not a dinosaur.
+e11 222.195 227.55 narrator: It's a pterosaur. A flying cousin. It has just been told. It's not taking it well.
+e12 227.79 230.595 fossett: And number three. Never mention his arms.
+e13 230.835 237.36 narrator: His arms were only about a metre long. But they were strong. By some estimates, each one could lift a grown man.
+e14 237.76 238.415 you: Can he clap?
+e15 239.115 243.425 narrator: There is a long silence. Steve looks at his hands.
+f1 244.325 248.61 narrator: Twelve o'clock. And now there's a bigger problem. Lunch.
+f2 248.85 254.065 narrator: The biggest plant eaters may have needed hundreds of kilos of leaves. Every single day.
+f3 254.305 258.655 narrator: By half past twelve, the park is gone. By one o'clock, the golf course.
+f4 258.895 261.905 narrator: By two, the garden centre has closed. Forever.
+f5 262.145 269.19 narrator: And a lot of it is the wrong food. They grew up on ferns and pine trees. Big fields of grass came much, much later.
+f6 269.43 273.38 narrator: Imagine waking up, and every restaurant on Earth only sells carpet.
+f7 273.62 276.1 narrator: And of course, what goes in, must come out.
+f8 276.34 282.56 narrator: The biggest fossil dropping from a meat eater is sixty-seven centimetres long. It probably came from a T. rex.
+f9 282.8 285.38 fossett: I've seen it! It's beautiful!
+f10 285.73 290.255 narrator: Steve has just broken the record. On your lawn. It is not beautiful.
+f11 290.605 291.495 pym: That's littering.
+f12 291.735 294.945 narrator: So, what do you feed a T. rex? You try a sandwich.
+f13 295.185 298.785 narrator: He eats the sandwich. He eats the plate. He eats the table.
+f14 299.025 300.665 you: At least he's not eating people!
+f15 300.905 307.665 narrator: He could. A T. rex had one of the strongest bites of any land animal, ever. It crushed bones like crackers.
+f16 307.965 310.41 narrator: He just really, really likes cheese.
+g1 311.01 315.745 narrator: Three o'clock. Two hours until the dentist. It's time to move Steve.
+g2 315.985 317.665 narrator: Plan A. You push him.
+g3 317.905 323.27 narrator: Steve weighs as much as a hundred of you. Nothing moves. Except something in your back.
+g4 323.51 326.585 narrator: Plan B. You throw him a ball. It's a good throw.
+g5 326.825 328.38 narrator: Steve brings back a tree.
+g6 328.98 330.815 narrator: Plan C. The tow truck.
+g7 331.055 335.07 narrator: Steve thinks the tow truck is a present. He shakes it until it stops beeping.
+g8 335.47 336.62 pym: That's another sixty.
+g9 336.86 339.69 narrator: Plan D. Gloria sends in Duchess.
+g10 339.93 345.52 narrator: One very small dinosaur. One very large dinosaur. They look at each other.
+g11 346.52 349.13 narrator: And Steve gets up, and hides behind your house.
+g12 349.53 351.205 you: He moved! Quick! The car!
+g13 351.905 355.065 narrator: You look at the car. It is now twelve centimetres tall.
+h1 355.665 358.235 narrator: Five o'clock. You've missed the dentist.
+h2 358.475 361.305 narrator: And all over town, the big ones are lying down.
+h3 361.545 363.955 fossett: The fun part is over. They're not well.
+h4 364.195 369.545 narrator: The plants are wrong. The germs are new. Their bodies have never met a single one of ours.
+h5 369.785 376.67 narrator: And it's cold. Steve's world was much warmer than this one. There were forests near the poles, and hardly any ice.
+h6 376.91 380.62 narrator: They didn't come back to the wrong town. They came back to the wrong planet.
+h7 381.12 385.68 narrator: And then, Steve makes that sound again. He lifts up his head. And he waits.
+h8 388.18 389.04 you: What's he doing?
+h9 389.44 392.31 fossett: He's calling. He's waiting for somebody to call back.
+h10 393.31 395.09 narrator: Nobody does.
+h11 395.79 396.8 you: What happened to them?
+i1 397.7 401.195 narrator: Sixty-six million years ago, it was an ordinary day.
+i2 401.435 406.875 narrator: Somebody was eating. Somebody was sleeping. Somebody was probably parked in the wrong place.
+i3 407.275 412.775 narrator: And then, a rock about ten kilometres wide came down, many times faster than a bullet.
+i4 413.015 420.85 narrator: It hit the sea, near what is now Mexico. Dust and soot filled the sky. And the sunlight went out. For years.
+i5 421.25 427.395 narrator: The plants died. Then, the ones who ate the plants. Then, the ones who ate the ones who ate the plants.
+i6 427.635 430.895 narrator: Three out of every four kinds of living thing were gone.
+i7 431.495 436.81 narrator: The dinosaurs hadn't done anything wrong. They'd been here for more than a hundred and sixty million years.
+i8 437.05 439.375 narrator: We've been here for about three hundred thousand.
+i9 439.975 441.805 you: And I was angry about a car.
+j1 443.005 447.785 narrator: Eleven o'clock at night. You bring Steve a blanket. It covers one toe.
+j2 448.025 451.575 narrator: Gloria brings soup. Duchess brings the postman's other hat.
+j3 451.815 453.39 gloria: What do you think he'd like, dear?
+j4 453.63 455.455 you: I think he'd like somebody to answer.
+j5 455.855 459.16 narrator: So you climb up on what's left of your car. And you try.
+j6 459.56 460.065 you: Coo?
+j7 460.665 464.275 narrator: It is a terrible T. rex impression. You do it again.
+j8 464.775 465.56 gloria: Coo.
+j9 465.96 469.895 narrator: Then Doctor Fossett. Then the whole street. Even Warden Pym.
+j10 470.245 473.025 pym: Coo. That's still sixty dollars.
+j11 474.625 479.38 narrator: And Steve puts his enormous head down, right next to you. And he closes his eyes.
+j12 480.78 483.81 narrator: At midnight, as quietly as they came, they go.
+j13 484.31 487.87 narrator: The car wash. The crossing. The park. All empty.
+j14 488.47 490.055 you: Goodnight, Steve.
+k1 491.455 496.43 narrator: Seven in the morning. One flat car. One very big footprint.
+k2 496.67 499.435 fossett: They didn't all go, you know. The first time.
+k3 499.675 506.645 narrator: Because after the asteroid, a few small ones made it through. They had feathers. They had beaks. They could live on seeds.
+k4 506.885 510.185 narrator: And today, there are more than ten thousand kinds of them.
+k5 510.425 514.8 fossett: A pigeon isn't like a dinosaur. A pigeon is a dinosaur.
+k6 515.2 521.09 narrator: The robin? Dinosaur. The penguin? Dinosaur. The chicken? You've had a dinosaur with fries.
+k7 521.33 527.405 narrator: And then, on top of your flat little car, lands one small, grey, ordinary pigeon.
+k8 527.905 530.055 narrator: It looks right at you. And it says...
+k9 531.755 532.275 you: Steve?
+k10 533.375 535.295 narrator: And then it does something on your car.
+k11 536.195 537.25 pym: Sixty dollars.
+k12 537.75 542.435 narrator: Your phone rings. It's the dentist. They can fit you in tomorrow morning, at seven o'clock.
+k13 542.675 546.95 narrator: And honestly. What could possibly happen, tomorrow morning, at seven o'clock?
+k14 549.15 550.78 you: Is that... a mammoth?
+k15 551.48 553.035 pym: You can't park that there.

@@ -1,0 +1,1006 @@
+{
+"title": "What If Dinosaurs Came Back Tomorrow?",
+"lines": [
+{
+"id": "a1",
+"who": "narrator",
+"text": "Tomorrow morning, at seven o'clock, the dinosaurs come back.",
+"gap": 0.24,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a2",
+"who": "narrator",
+"text": "All of them. No warning. No explanation. No refunds.",
+"gap": 0.24,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a3",
+"who": "narrator",
+"text": "And one of them is in your parking space.",
+"gap": 0.6,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a4",
+"who": "you",
+"text": "Is that... a T. rex?",
+"gap": 0.3,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a5",
+"who": "narrator",
+"text": "That is a T. rex. Twelve metres long. Eight tonnes. And he is sitting on your car.",
+"gap": 0.24,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a6",
+"who": "you",
+"text": "I just washed that car.",
+"gap": 0.24,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a7",
+"who": "narrator",
+"text": "You also have a dentist appointment at five. It's the only one until March.",
+"gap": 0.24,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a8",
+"who": "narrator",
+"text": "So today, you have one job. Get a T. rex to move.",
+"gap": 0.35,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "a9",
+"who": "narrator",
+"text": "There is one small problem. He's looking right at you.",
+"gap": 0.6,
+"sec": "HERE IS YOUR PARKING SPACE"
+},
+{
+"id": "b1",
+"who": "you",
+"text": "It's fine. If I stand still, he can't see me.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b2",
+"who": "narrator",
+"text": "You heard that somewhere. It's wrong.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b3",
+"who": "narrator",
+"text": "A T. rex had eyes that faced forwards, like a hawk's. One study says it could judge distance even better than a hawk.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b4",
+"who": "narrator",
+"text": "Standing still doesn't hide you. It just makes you a snack that waits.",
+"gap": 0.3,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b5",
+"who": "you",
+"text": "Then I'll run.",
+"gap": 0.3,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b6",
+"who": "narrator",
+"text": "Good news. A T. rex probably couldn't run. It was so heavy that running might have broken its own legs.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b7",
+"who": "narrator",
+"text": "Bad news. It could walk about as fast as you can sprint.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b8",
+"who": "narrator",
+"text": "And you are wearing slippers.",
+"gap": 0.5,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b9",
+"who": "narrator",
+"text": "He opens his mouth. You close your eyes. Here it comes. The famous roar.",
+"gap": 2.7,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b10",
+"who": "you",
+"text": "Did he just... coo?",
+"gap": 0.4,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b11",
+"who": "narrator",
+"text": "Nobody knows what a T. rex sounded like. But birds and crocodiles are its living relatives, and many of them boom with their mouths shut.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b12",
+"who": "narrator",
+"text": "So the king of the dinosaurs may have sounded like a very, very large pigeon.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b13",
+"who": "you",
+"text": "Hello. I'm going to call you Steve.",
+"gap": 0.24,
+"sec": "DON'T MOVE"
+},
+{
+"id": "b14",
+"who": "narrator",
+"text": "You should not have named him. Now he's yours.",
+"gap": 0.6,
+"sec": "DON'T MOVE"
+},
+{
+"id": "c1",
+"who": "narrator",
+"text": "Eight o'clock. The whole town is awake, and nobody has gone to work.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c2",
+"who": "narrator",
+"text": "One study says that about twenty thousand grown-up T. rexes were alive at any one time.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c3",
+"who": "narrator",
+"text": "So that's twenty thousand Steves. And they are only one kind.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c4",
+"who": "narrator",
+"text": "There's a Triceratops in the car wash. He's been through it four times.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c5",
+"who": "narrator",
+"text": "There's a Stegosaurus at the school crossing. It's the safest that road has ever been.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c6",
+"who": "narrator",
+"text": "And coming down the high street is Patagotitan. Up to thirty-seven metres, nose to tail. That's three buses.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c7",
+"who": "narrator",
+"text": "The head has reached the bank. The tail is still at the bakery.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c8",
+"who": "pym",
+"text": "Excuse me! Is this your dinosaur?",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c9",
+"who": "narrator",
+"text": "That is Warden Pym. Parking warden. Twenty-two years. No mercy.",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c10",
+"who": "you",
+"text": "He's not mine!",
+"gap": 0.24,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c11",
+"who": "pym",
+"text": "Does he have a name?",
+"gap": 0.35,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c12",
+"who": "you",
+"text": "Steve.",
+"gap": 0.6,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c13",
+"who": "pym",
+"text": "Then he's yours. That's sixty dollars.",
+"gap": 0.35,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c14",
+"who": "you",
+"text": "Sixty dollars?",
+"gap": 0.4,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "c15",
+"who": "pym",
+"text": "Per hour.",
+"gap": 0.6,
+"sec": "THE WHOLE TOWN"
+},
+{
+"id": "d1",
+"who": "narrator",
+"text": "You need help. So you go next door, to Gloria. And you find feathers.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d2",
+"who": "you",
+"text": "Gloria, don't move. That's a Velociraptor!",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d3",
+"who": "gloria",
+"text": "Don't be silly, dear. It's a turkey.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d4",
+"who": "narrator",
+"text": "She's closer than you think. The real Velociraptor was about the size of a turkey. It had feathers. And a temper.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d5",
+"who": "gloria",
+"text": "I call her Duchess.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d6",
+"who": "narrator",
+"text": "On each foot is one long, curved claw. It was probably for pinning down dinner.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d7",
+"who": "narrator",
+"text": "Right now, it's pinning down a cushion.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d8",
+"who": "gloria",
+"text": "She sits. She stays. She ate the postman's hat.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d9",
+"who": "you",
+"text": "Just the hat?",
+"gap": 0.35,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d10",
+"who": "gloria",
+"text": "So far.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d11",
+"who": "narrator",
+"text": "And no, she can't open the door. Her hands couldn't turn palm down, like yours. A round door knob would have beaten her.",
+"gap": 0.24,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "d12",
+"who": "narrator",
+"text": "So Gloria leaves it open.",
+"gap": 0.6,
+"sec": "GLORIA'S TURKEY"
+},
+{
+"id": "e1",
+"who": "narrator",
+"text": "Ten o'clock. You call an expert.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e2",
+"who": "fossett",
+"text": "Doctor Fossett! Dinosaurs! I have waited my whole life for this!",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e3",
+"who": "narrator",
+"text": "Doctor Fossett has spent thirty years brushing sand off one toe.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e4",
+"who": "you",
+"text": "Can you make him move?",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e5",
+"who": "fossett",
+"text": "Move him? I want to move in with him!",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e6",
+"who": "narrator",
+"text": "But first, she explains three things. Number one. They don't know each other.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e7",
+"who": "narrator",
+"text": "Stegosaurus had been gone for about eighty million years before the first T. rex was born.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e8",
+"who": "fossett",
+"text": "Steve lived closer in time to you than to a Stegosaurus!",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e9",
+"who": "narrator",
+"text": "So this isn't a family reunion. It's a party where nobody knows anybody.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e10",
+"who": "fossett",
+"text": "Number two. That one on the lamp post? Not a dinosaur.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e11",
+"who": "narrator",
+"text": "It's a pterosaur. A flying cousin. It has just been told. It's not taking it well.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e12",
+"who": "fossett",
+"text": "And number three. Never mention his arms.",
+"gap": 0.24,
+"sec": "THE EXPERT"
+},
+{
+"id": "e13",
+"who": "narrator",
+"text": "His arms were only about a metre long. But they were strong. By some estimates, each one could lift a grown man.",
+"gap": 0.4,
+"sec": "THE EXPERT"
+},
+{
+"id": "e14",
+"who": "you",
+"text": "Can he clap?",
+"gap": 0.7,
+"sec": "THE EXPERT"
+},
+{
+"id": "e15",
+"who": "narrator",
+"text": "There is a long silence. Steve looks at his hands.",
+"gap": 0.9,
+"sec": "THE EXPERT"
+},
+{
+"id": "f1",
+"who": "narrator",
+"text": "Twelve o'clock. And now there's a bigger problem. Lunch.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f2",
+"who": "narrator",
+"text": "The biggest plant eaters may have needed hundreds of kilos of leaves. Every single day.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f3",
+"who": "narrator",
+"text": "By half past twelve, the park is gone. By one o'clock, the golf course.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f4",
+"who": "narrator",
+"text": "By two, the garden centre has closed. Forever.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f5",
+"who": "narrator",
+"text": "And a lot of it is the wrong food. They grew up on ferns and pine trees. Big fields of grass came much, much later.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f6",
+"who": "narrator",
+"text": "Imagine waking up, and every restaurant on Earth only sells carpet.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f7",
+"who": "narrator",
+"text": "And of course, what goes in, must come out.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f8",
+"who": "narrator",
+"text": "The biggest fossil dropping from a meat eater is sixty-seven centimetres long. It probably came from a T. rex.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f9",
+"who": "fossett",
+"text": "I've seen it! It's beautiful!",
+"gap": 0.35,
+"sec": "LUNCH"
+},
+{
+"id": "f10",
+"who": "narrator",
+"text": "Steve has just broken the record. On your lawn. It is not beautiful.",
+"gap": 0.35,
+"sec": "LUNCH"
+},
+{
+"id": "f11",
+"who": "pym",
+"text": "That's littering.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f12",
+"who": "narrator",
+"text": "So, what do you feed a T. rex? You try a sandwich.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f13",
+"who": "narrator",
+"text": "He eats the sandwich. He eats the plate. He eats the table.",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f14",
+"who": "you",
+"text": "At least he's not eating people!",
+"gap": 0.24,
+"sec": "LUNCH"
+},
+{
+"id": "f15",
+"who": "narrator",
+"text": "He could. A T. rex had one of the strongest bites of any land animal, ever. It crushed bones like crackers.",
+"gap": 0.3,
+"sec": "LUNCH"
+},
+{
+"id": "f16",
+"who": "narrator",
+"text": "He just really, really likes cheese.",
+"gap": 0.6,
+"sec": "LUNCH"
+},
+{
+"id": "g1",
+"who": "narrator",
+"text": "Three o'clock. Two hours until the dentist. It's time to move Steve.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g2",
+"who": "narrator",
+"text": "Plan A. You push him.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g3",
+"who": "narrator",
+"text": "Steve weighs as much as a hundred of you. Nothing moves. Except something in your back.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g4",
+"who": "narrator",
+"text": "Plan B. You throw him a ball. It's a good throw.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g5",
+"who": "narrator",
+"text": "Steve brings back a tree.",
+"gap": 0.6,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g6",
+"who": "narrator",
+"text": "Plan C. The tow truck.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g7",
+"who": "narrator",
+"text": "Steve thinks the tow truck is a present. He shakes it until it stops beeping.",
+"gap": 0.4,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g8",
+"who": "pym",
+"text": "That's another sixty.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g9",
+"who": "narrator",
+"text": "Plan D. Gloria sends in Duchess.",
+"gap": 0.24,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g10",
+"who": "narrator",
+"text": "One very small dinosaur. One very large dinosaur. They look at each other.",
+"gap": 1.0,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g11",
+"who": "narrator",
+"text": "And Steve gets up, and hides behind your house.",
+"gap": 0.4,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g12",
+"who": "you",
+"text": "He moved! Quick! The car!",
+"gap": 0.7,
+"sec": "MOVING STEVE"
+},
+{
+"id": "g13",
+"who": "narrator",
+"text": "You look at the car. It is now twelve centimetres tall.",
+"gap": 0.6,
+"sec": "MOVING STEVE"
+},
+{
+"id": "h1",
+"who": "narrator",
+"text": "Five o'clock. You've missed the dentist.",
+"gap": 0.24,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h2",
+"who": "narrator",
+"text": "And all over town, the big ones are lying down.",
+"gap": 0.24,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h3",
+"who": "fossett",
+"text": "The fun part is over. They're not well.",
+"gap": 0.24,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h4",
+"who": "narrator",
+"text": "The plants are wrong. The germs are new. Their bodies have never met a single one of ours.",
+"gap": 0.24,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h5",
+"who": "narrator",
+"text": "And it's cold. Steve's world was much warmer than this one. There were forests near the poles, and hardly any ice.",
+"gap": 0.24,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h6",
+"who": "narrator",
+"text": "They didn't come back to the wrong town. They came back to the wrong planet.",
+"gap": 0.5,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h7",
+"who": "narrator",
+"text": "And then, Steve makes that sound again. He lifts up his head. And he waits.",
+"gap": 2.5,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h8",
+"who": "you",
+"text": "What's he doing?",
+"gap": 0.4,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h9",
+"who": "fossett",
+"text": "He's calling. He's waiting for somebody to call back.",
+"gap": 1.0,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h10",
+"who": "narrator",
+"text": "Nobody does.",
+"gap": 0.7,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "h11",
+"who": "you",
+"text": "What happened to them?",
+"gap": 0.9,
+"sec": "SOMETHING IS WRONG"
+},
+{
+"id": "i1",
+"who": "narrator",
+"text": "Sixty-six million years ago, it was an ordinary day.",
+"gap": 0.24,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i2",
+"who": "narrator",
+"text": "Somebody was eating. Somebody was sleeping. Somebody was probably parked in the wrong place.",
+"gap": 0.4,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i3",
+"who": "narrator",
+"text": "And then, a rock about ten kilometres wide came down, many times faster than a bullet.",
+"gap": 0.24,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i4",
+"who": "narrator",
+"text": "It hit the sea, near what is now Mexico. Dust and soot filled the sky. And the sunlight went out. For years.",
+"gap": 0.4,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i5",
+"who": "narrator",
+"text": "The plants died. Then, the ones who ate the plants. Then, the ones who ate the ones who ate the plants.",
+"gap": 0.24,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i6",
+"who": "narrator",
+"text": "Three out of every four kinds of living thing were gone.",
+"gap": 0.6,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i7",
+"who": "narrator",
+"text": "The dinosaurs hadn't done anything wrong. They'd been here for more than a hundred and sixty million years.",
+"gap": 0.24,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i8",
+"who": "narrator",
+"text": "We've been here for about three hundred thousand.",
+"gap": 0.6,
+"sec": "THE LAST DAY"
+},
+{
+"id": "i9",
+"who": "you",
+"text": "And I was angry about a car.",
+"gap": 1.2,
+"sec": "THE LAST DAY"
+},
+{
+"id": "j1",
+"who": "narrator",
+"text": "Eleven o'clock at night. You bring Steve a blanket. It covers one toe.",
+"gap": 0.24,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j2",
+"who": "narrator",
+"text": "Gloria brings soup. Duchess brings the postman's other hat.",
+"gap": 0.24,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j3",
+"who": "gloria",
+"text": "What do you think he'd like, dear?",
+"gap": 0.24,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j4",
+"who": "you",
+"text": "I think he'd like somebody to answer.",
+"gap": 0.4,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j5",
+"who": "narrator",
+"text": "So you climb up on what's left of your car. And you try.",
+"gap": 0.4,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j6",
+"who": "you",
+"text": "Coo?",
+"gap": 0.6,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j7",
+"who": "narrator",
+"text": "It is a terrible T. rex impression. You do it again.",
+"gap": 0.5,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j8",
+"who": "gloria",
+"text": "Coo.",
+"gap": 0.4,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j9",
+"who": "narrator",
+"text": "Then Doctor Fossett. Then the whole street. Even Warden Pym.",
+"gap": 0.35,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j10",
+"who": "pym",
+"text": "Coo. That's still sixty dollars.",
+"gap": 1.6,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j11",
+"who": "narrator",
+"text": "And Steve puts his enormous head down, right next to you. And he closes his eyes.",
+"gap": 1.4,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j12",
+"who": "narrator",
+"text": "At midnight, as quietly as they came, they go.",
+"gap": 0.5,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j13",
+"who": "narrator",
+"text": "The car wash. The crossing. The park. All empty.",
+"gap": 0.6,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "j14",
+"who": "you",
+"text": "Goodnight, Steve.",
+"gap": 1.4,
+"sec": "STEVE'S LAST NIGHT"
+},
+{
+"id": "k1",
+"who": "narrator",
+"text": "Seven in the morning. One flat car. One very big footprint.",
+"gap": 0.24,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k2",
+"who": "fossett",
+"text": "They didn't all go, you know. The first time.",
+"gap": 0.24,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k3",
+"who": "narrator",
+"text": "Because after the asteroid, a few small ones made it through. They had feathers. They had beaks. They could live on seeds.",
+"gap": 0.24,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k4",
+"who": "narrator",
+"text": "And today, there are more than ten thousand kinds of them.",
+"gap": 0.24,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k5",
+"who": "fossett",
+"text": "A pigeon isn't like a dinosaur. A pigeon is a dinosaur.",
+"gap": 0.4,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k6",
+"who": "narrator",
+"text": "The robin? Dinosaur. The penguin? Dinosaur. The chicken? You've had a dinosaur with fries.",
+"gap": 0.24,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k7",
+"who": "narrator",
+"text": "And then, on top of your flat little car, lands one small, grey, ordinary pigeon.",
+"gap": 0.5,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k8",
+"who": "narrator",
+"text": "It looks right at you. And it says...",
+"gap": 1.7,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k9",
+"who": "you",
+"text": "Steve?",
+"gap": 1.1,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k10",
+"who": "narrator",
+"text": "And then it does something on your car.",
+"gap": 0.9,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k11",
+"who": "pym",
+"text": "Sixty dollars.",
+"gap": 0.5,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k12",
+"who": "narrator",
+"text": "Your phone rings. It's the dentist. They can fit you in tomorrow morning, at seven o'clock.",
+"gap": 0.24,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k13",
+"who": "narrator",
+"text": "And honestly. What could possibly happen, tomorrow morning, at seven o'clock?",
+"gap": 2.2,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k14",
+"who": "you",
+"text": "Is that... a mammoth?",
+"gap": 0.7,
+"sec": "THE ONES WHO STAYED"
+},
+{
+"id": "k15",
+"who": "pym",
+"text": "You can't park that there.",
+"gap": 0.3,
+"sec": "THE ONES WHO STAYED"
+}
+]
+}
