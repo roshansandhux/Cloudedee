@@ -3,16 +3,16 @@ import {drawChar} from '/studio/rig.js';
 import {night,moon as filmMoon,T,stamp} from '/project/art.js';
 import {helmet} from '/project/look.js';
 import {H} from '/project/kit.js';
-const cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d')];};
+export const cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d')];};
 // feet at x,y ; s = pixels per puppet unit
-const who=(g,id,x,y,s,k,o={})=>{const p=window.st.pose({act:[{t:0,...k}]},1,.5),[c,q]=cv(g.canvas.width,g.canvas.height);q.translate(x,y);q.rotate(o.rot||0);q.scale(s,s);drawChar(q,window.story.cast[id],p,.5);
+export const who=(g,id,x,y,s,k,o={})=>{const p=window.st.pose({act:[{t:0,...k}]},1,.5),[c,q]=cv(g.canvas.width,g.canvas.height);q.translate(x,y);q.rotate(o.rot||0);q.scale(s,s);drawChar(q,window.story.cast[id],p,.5);
   if(o.line){const[d,e]=cv(c.width,c.height);for(let i=0;i<40;i++){const a=i*Math.PI/20;e.drawImage(c,Math.cos(a)*o.line,Math.sin(a)*o.line);}e.globalCompositeOperation='source-in';e.fillStyle='#fff';e.fillRect(0,0,c.width,c.height);g.save();g.shadowColor='rgba(15,5,60,.55)';g.shadowBlur=40;g.shadowOffsetY=14;g.drawImage(d,0,0);g.restore();}
   g.drawImage(c,0,0);};
 // the film's Moon without its shadow, plus a smooth crescent
-const moon=(g,x,y,r,rot)=>{const[c,q]=cv(g.canvas.width,g.canvas.height),f=q.fill.bind(q);q.fill=(...a)=>{if(q.fillStyle!=='rgba(60, 30, 130, 0.24)')f(...a);};filmMoon(q,x,y,r,rot);g.drawImage(c,0,0);
+export const moon=(g,x,y,r,rot)=>{const[c,q]=cv(g.canvas.width,g.canvas.height),f=q.fill.bind(q);q.fill=(...a)=>{if(q.fillStyle!=='rgba(60, 30, 130, 0.24)')f(...a);};filmMoon(q,x,y,r,rot);g.drawImage(c,0,0);
   const[d,e]=cv(c.width,c.height);e.fillStyle='rgba(60,30,130,.24)';e.beginPath();e.arc(x,y,r,0,7);e.fill();e.globalCompositeOperation='destination-out';e.fillStyle='#000';e.beginPath();e.arc(x-r*.2,y-r*.17,r*1.02,0,7);e.fill();g.drawImage(d,0,0);};
 const big=(g,s,x,y,px,c,rot=0,al='center')=>{g.save();g.translate(x,y);g.rotate(rot);g.font=`800 ${px}px Poppins`;g.textAlign=al;g.textBaseline='middle';g.lineJoin='round';g.strokeStyle='#160a45';g.lineWidth=px*.26;g.strokeText(s,0,px*.05);g.fillStyle=c;g.fillText(s,0,0);g.restore();};
-const glow=(g,x,y,r,c)=>{const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,c);l.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=l;g.fillRect(0,0,g.canvas.width,g.canvas.height);};
+export const glow=(g,x,y,r,c)=>{const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,c);l.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=l;g.fillRect(0,0,g.canvas.width,g.canvas.height);};
 const rays=(g,x,y,c)=>{g.fillStyle=c;for(let i=0;i<18;i+=1){const a=i*Math.PI/9;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(a)*3000,y+Math.sin(a)*3000);g.lineTo(x+Math.cos(a+.17)*3000,y+Math.sin(a+.17)*3000);g.fill();}};
 const tag=(g,s,x,y,px,rot)=>{g.save();g.translate(x,y);g.rotate(rot);g.font=`800 ${px}px Poppins`;const w=g.measureText(s).width+px*1.3;g.beginPath();g.moveTo(-w/2,0);g.lineTo(-w/2+px*.55,-px*.8);g.lineTo(w/2,-px*.8);g.lineTo(w/2,px*.8);g.lineTo(-w/2+px*.55,px*.8);g.closePath();g.lineJoin='round';g.strokeStyle='#160a45';g.lineWidth=px*.2;g.stroke();g.fillStyle='#ffd23f';g.fill();g.beginPath();g.arc(-w/2+px*.45,0,px*.13,0,7);g.fillStyle='#160a45';g.fill();T(g,s,px*.25,px*.04,px,'#c8321e');g.restore();};
 const HERO={pose:'hips',face:'happy'},CH={you:HERO,astronaut:{pose:'cheer',face:'happy',prop:helmet},gloria:{pose:'crossed',face:'flat'},lawyer:{pose:'pointUp',face:'smug'},max:{pose:'hips',face:'smug',hR:[27,-48],gR:'fist',prop:H.cash},judge:{pose:'idle',face:'angry',hR:[27,-50],gR:'fist',prop:H.gavel}};
