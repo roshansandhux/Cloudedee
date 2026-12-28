@@ -222,6 +222,7 @@ Make a short test and show it to the owner before the full film; tell them how m
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
 - Its default hero looks like the TOI channel's own mascot. The owner has since chosen a white round-headed hero in a blue hoodie; always give him his backwards yellow cap (`what-if-3d`, cast name `hero`).
+- `sculta` (github.com/wrong-nebula/sculta, MIT, installed for the owner 2026-12-28): 3D props from short text -> `.glb`, opens in Blender. Program is not in git; on a new machine: `SCULTA_VERSION=v0.6.0 SCULTA_INSTALL_DIR=/opt/tools/sculta sh scripts/install.sh` from its repository, then `/opt/tools/sculta/sculta`. Not connected as an MCP server.
 - `voice-cleanup`: trims pauses and sets loudness of a recorded voice. `make-toi-thumbnail`: needs an image generator; here we use its layout advice and draw in code.
 
 ### ep00 – Pipeline test (not published)
