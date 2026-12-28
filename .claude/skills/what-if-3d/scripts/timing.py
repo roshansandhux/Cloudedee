@@ -6,7 +6,9 @@ import sys, os, re, json, subprocess, difflib, numpy as np, soundfile as sf
 P = sys.argv[1].rstrip('/'); SR = 48000; L = []
 for r in open(P + '/script.md', encoding='utf-8'):
     m = re.match(r'^(\w+)\s*\|\s*(.+)$', r.strip())
-    if m: L.append(dict(id=m[1], text=re.sub(r'\[[^\]]*\]\s*', '', m[2]).strip()))
+    if m and re.match(r'^\w+\s*\|', m[2]): who, m2 = re.split(r'\s*\|\s*', m[2], maxsplit=1)   # "a01 | nana | text": somebody else than the narrator speaks
+    elif m: who, m2 = 'N', m[2]
+    if m: L.append(dict(id=m[1], who=who, text=re.sub(r'\[[^\]]*\]\s*', '', m2).strip()))
 if not L: sys.exit('no lines found: write script.md as "a01 | text", one line per row')
 if len({l['id'] for l in L}) < len(L): sys.exit('two lines share an id')
 if sys.argv[2] == '--silent':

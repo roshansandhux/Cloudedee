@@ -1,0 +1,7 @@
+// node scripts/hero.js out.png : model sheet of the main character
+const C = require('../engine/canvas.js'), R = require('../engine/character.js'), fs = require('fs'), c0 = C.createCanvas(1920, 1080), c = c0.getContext('2d'), H = R.hero; c.fillStyle = '#ffe2b8'; c.fillRect(0, 0, 1920, 1080);
+const put = (x, y, s, z) => { c.save(); c.translate(x, y); c.scale(s, s); R.draw(c, 'hero', z, { x: 1 }); c.restore(); }, pk = { L: { hand: [-56, 108], h: 'pocket', bend: 1 }, R: { hand: [56, 108], h: 'pocket', bend: -1 }, front: [-1, 1] };
+put(230, 1010, 1.55, { exp: 'smug', yaw: -.22, tilt: -.07, ...pk, footL: [-62, 0], footR: [66, 14] });
+[[{ exp: 'calm', yaw: .2 }], [{ exp: 'happy', L: { hand: [-160, -60], h: 'open' } }], [{ exp: 'shock', L: { hand: [-165, 10], h: 'open' }, R: { hand: [165, 10], h: 'open' } }], [{ exp: 'sad', yaw: -.3, look: [0, 1] }], [{ ...R.walkSide(H, .15), exp: 'calm' }], [{ back: 1 }]].forEach(([z], i) => put(560 + i * 235, 500, .84, z));
+[[{ exp: 'worry', yaw: .3 }], [{ exp: 'doubt', yaw: -.4, R: { hand: [40, -120], h: 'open' }, front: [1] }], [{ exp: 'angry' }], [{ squat: .95, exp: 'worry', headY: 20, L: { hand: [-118, -120], h: 'open' }, R: { hand: [118, -120], h: 'open' } }], [{ ...R.walkSide(H, .5, -1), exp: 'happy' }], [{ exp: 'smug', yaw: .3, R: { hand: [150, -26], h: 'thumb', ang: -.5 } }]].forEach(([z], i) => put(560 + i * 235, 1030, .84, z));
+fs.writeFileSync(process.argv[2] || 'hero.png', c0.toBuffer('image/png'));
