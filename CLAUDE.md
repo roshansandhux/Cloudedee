@@ -172,7 +172,8 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `blender-test/walk.py`: Pip as a real 3D character walks down a street (5 s, 24 fps, 1280x720), modelled, animated and rendered in code; no downloaded models.
 - Blender 5.3.1 has no window here: `python3 -m venv /opt/tools/blender && /opt/tools/blender/bin/pip install bpy==5.3.1` (each new cloud machine needs this again; the owner wants to be asked before installs).
 - `walk.py still 0 60` = test pictures; `walk.py video 0 120` = frames in `out/frames` (finished ones are kept); `walk.py blend` = project file for Blender. No graphics card: about 15-20 s per picture.
-- FilmCraft (video editor, alpha) can be controlled with `filmcraft-cli` from the release tarball of `storytold/filmcraft`.
+- PhotoCraft 0.24.6, EffectCraft 0.27.0 and FilmCraft 0.21.1 (free alpha apps by `storytold`): only `bin/<name>-cli` from the official `<name>-<ver>-linux-x86_64.tar.gz` release goes to `/opt/tools/<name>/` (check SHA256SUMS.txt). Tested here: photo edit + text, animated star + text to MP4, two clips + dissolve + title to MP4.
+- Pictures from `walk.py` are 1286x723: crop to 1280x720 when joining with ffmpeg.
 
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
