@@ -204,6 +204,11 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - **Owner's choice (2026-12-28): Version A** = drawn 2D characters in detailed 3D places, no fully 3D characters. `style-3d.md` = guide for movement, light, air and lenses; its skin, thread and fur notes do not apply.
 - Names: Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo, Mr. Wilson = the regular Mr. Pickett; new: Lily (5, later 7), Biscuit the dog with a thinking voice, squirrel, Mum, David (Dad), teacher. Use drone and film camera moves, `premium`, and the look upgrades below.
 
+### Short: "What If Every Time You Slept, You Got a New Superpower?" (1:04, 9:16)
+- `.claude/skills/what-if-3d/projects/sleep-short`: upright trailer of the superpower film, 60 fps, big captions, ends with "More full videos are coming soon. Subscribe now!" (new Hugo line `voice/cta.mp3`, 53 credits, final).
+- `cut.py` cuts the lines from `../sleep-powers/vo.wav` (make that one first with its `level.py`). `story.js` borrows `kit.js` and `fast.js` of the long film; `plates.js` = upright cameras; `youtube.md` = text.
+- **Upright video:** put `TALL=1` before every command (`film.js`, `plates.py`, `fly.py`) = 1080x1920.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).

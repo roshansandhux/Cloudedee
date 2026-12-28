@@ -9,6 +9,7 @@ sys.argv = _av; import mathutils
 X.raster.argtypes = [FP('f4'), ctypes.c_long, FP('f8'), ctypes.c_double, ctypes.c_int, ctypes.c_int, FP('f4')]; X.slope.argtypes = [FP('f4'), ctypes.c_int, ctypes.c_int, FP('f4')]
 X.mark.argtypes = X.slope.argtypes; X.warp.argtypes = [FP('f4'), ctypes.c_int, ctypes.c_int, ctypes.c_int, FP('f8'), ctypes.c_int, FP('f8'), FP('f4'), FP('f4'), ctypes.c_void_p, ctypes.c_int, ctypes.c_int, FP('f8'), ctypes.c_void_p, ctypes.c_int]
 FW, FH = (640, 360) if draft else (1920, 1080); MAXK = 6; KW, KH = (640, 360) if draft else (1600, 900)
+if os.environ.get('TALL'): FW, FH, KW, KH = FH, FW, KH, KW
 def path(q, N):
     C = q['cams']; n = len(C); get = lambda i, k: np.array(C[max(0, min(n - 1, i))][k] if k != 'lens' else [C[max(0, min(n - 1, i))].get('lens', 35)], float); r = []; E = q.get('ease', 1)
     d = [0]; [d.append(d[-1] + max(.05, np.linalg.norm(get(i + 1, 'pos') - get(i, 'pos')) + .5 * np.linalg.norm(get(i + 1, 'look') - get(i, 'look')))) for i in range(n - 1)]; d = [x / d[-1] for x in d]   # even speed between the points
