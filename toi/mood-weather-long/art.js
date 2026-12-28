@@ -24,7 +24,7 @@ Object.assign(CAST, {
   cl2: { ...CAST.f1, ...c2('#ff7fae'), body: 'kid', skin: ['#ffffff', '#fdeee6', '#e8cfc8'], hair: 'curly', hairC: '#4fae6a', hairL: '#8fe06a', pants: '#8a63c9', shoe: '#ffd43b', face: clownF, deco: ruff('#ffffff'), after: cone('#6fc3f0') },
   pipP: { ...CAST.pip, ...c2('#8fc3f0'), pants: '#8fc3f0', stripe: '#fff', deco: (c, o) => { for (let i = 0; i < 12; i++) el(c, -120 + 80 * (i % 4), o.y0 + 60 + 110 * Math.floor(i / 4) + 40 * (i % 2), 11, 11, '#fff3b0', 0); } },
 });
-CAST.wman2 = { ...CAST.wman, hair: 'curly', deco: CAST.wman.deco }; CAST.guardW = { ...CAST.guard, after: (c, o) => { policeHat(c, o); CAST.granW.after(c, o); } };
+CAST.wman2 = CAST.wman; CAST.guardW = { ...CAST.guard, after: (c, o) => { policeHat(c, o); CAST.granW.after(c, o); } };
 // a figure drawn straight on the picture (feet at x,y)
 const fig = (c, w, x, y, s, p = {}, L) => { c.save(); c.translate(x, y); c.rotate(p.rot || 0); c.scale(s * (p.fx || 1), s); K.figure(c, w, { bob: 0, ...p }, s); c.restore(); };
 const tint = (c, col, op = 'multiply') => { c.save(); c.globalCompositeOperation = op; c.fillStyle = col; c.fillRect(0, 0, W, H); c.restore(); };
