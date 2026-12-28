@@ -57,7 +57,12 @@ buzz = lambda d=.5: fade(flt(np.sign(np.sin(2 * np.pi * 100 * T(d))) + .4 * nz(d
 switch = lambda: join(.7, (0, flt(nz(.04), 'band', [1200, 5200]) * ex(.04, 90)), (.0, sweep(.12, 160, 70) * ex(.12, 26)), (.02, fade(np.sin(2 * np.pi * 100 * T(.6)) * .16 + np.sin(2 * np.pi * 200 * T(.6)) * .1, .05, .4)))
 crickets = lambda d=2.4: fade(sum(np.sin(2 * np.pi * f * T(d)) * (np.sin(2 * np.pi * 34 * T(d)) > 0) * (np.sin(2 * np.pi * r * T(d) + f) > .35) for f, r in ((4300, 1.7), (4750, 1.3))) * .5, .2, .4)
 creak = lambda d=.6: fade(flt(np.sign(np.sin(2 * np.pi * np.cumsum(38 + 46 * np.sin(np.pi * T(d) / d)) / SR)), 'band', [500, 2400]), .02, .15)
-FX = dict(bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
+def bark(d=.2): t = T(d); f = 430 * (1 + .5 * np.sin(np.pi * np.clip(t / d, 0, 1))) * np.exp(-t * 2.4); ph = 2 * np.pi * np.cumsum(f) / SR; return fade(flt(sum(np.sin(k * ph) / k for k in range(1, 7)) + .5 * nz(d), 'band', [350, 2600]) * np.exp(-t * 13), .004, .04)
+def giggle(d=1.5):   # a baby: short bright notes that hop up and down
+    o = np.zeros(int(d * SR)); n = int(d / .17)
+    for i in range(n): q = .12; t = T(q); f = (560 + 90 * (i * 3 % 4)) * (1 + .22 * np.sin(np.pi * t / q)); ph = 2 * np.pi * np.cumsum(f) / SR; x = flt(sum(np.sin(k * ph) / k ** .8 for k in range(1, 6)) + .25 * nz(q), 'band', [500, 3600]) * np.sin(np.pi * t / q) ** 1.2 * (1 - .5 * i / n); a = int(i * .17 * SR); x = x[:len(o) - a]; o[a:a + len(x)] += x
+    return o
+FX = dict(bark=bark, giggle=giggle, bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
 def put(bus, t, x, g=1, pan=0):
     i = int(round(t * SR)); 
     if i < 0: x = x[-i:]; i = 0
@@ -69,6 +74,7 @@ for c in Q['fx']:
     x = FX[c['fx']](*c.get('a', [])); put(fx, c['t'], x / np.abs(x).max(), c.get('g', .5), c.get('pan', 0))
 # music: chords per mood (bass note, chord), plucked pattern in eighths, gentle shaker
 MOOD = dict(playful=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, 2, 1, 2, 0, 2, 1, 2], 1), mystery=([(45, [57, 60, 63]), (44, [56, 60, 63]), (45, [57, 60, 63]), (40, [56, 59, 64])], [0, None, 1, None, 2, None, 1, None], .5), tension=([(45, [57, 60, 63]), (46, [58, 61, 64])], [0, 0, 1, 0, 2, 0, 1, 0], .8), warm=([(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])], [0, 1, 2, 1, 0, 1, 2, 1], .6), silence=([(45, [57])], [None] * 8, 0))
+MOOD.update(sunny=([(48, [60, 64, 67]), (43, [59, 62, 67]), (45, [60, 64, 69]), (41, [60, 65, 69])], [0, 1, 2, 1, 2, 1, 0, 2], 1), sad=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, None, None, 1, None, None, 2, None], 0))
 mu = np.zeros((N, 2)); S = Q.get('music', [])
 for i, s in enumerate(S):
     a, b = s['t'], S[i + 1]['t'] if i + 1 < len(S) else D; ch, pat, sh = MOOD[s['mood']]; e8 = 30 / s.get('bpm', 116); n = int(np.ceil((b - a) / e8 - .02)); tmp = np.zeros((N, 2))
