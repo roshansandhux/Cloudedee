@@ -26,7 +26,8 @@ module.exports = g => { const PL = require('./plates.js'), WALL = { pbed: 3.2, k
   const shots = [
     // hook: asleep, flying, a dinosaur, a potato
     ...go('vN_n', K => { pip(K, 6, [1.12, 1.95, .5], { exp: 'sleepy', blink: 1, still: 1, bob: 3 * Math.sin(K.T * 3), tilt: .1, squat: .9 }, H1); zzz(K, [1.3, 1.9, 1.45]); }, [['a01-.3', [1.12, 1.9, 1.0], 1.15, 'in'], ['a01@you#1-.05', [1.12, 1.9, 1.05], 2.0, 'crash']]),
-    ...go('fV', K => { thing(K, flyer(X6, K.T, { exp: 'laugh' }), 7.1 + .35 * Math.sin(K.T * 2), lerp(-15, 10, clamp(K.t / 1.6)), lerp(6.6, 5.2, clamp(K.t / 1.4)) + .3 * Math.sin(K.T * 3), { s: 1.6, rim: 1 }); }, [['a01@you#2-.1']]),
+    ...go('fV', K => { const T = K.T, u = clamp(K.t / 1.6), D = lerp(10, 3.6, ease(clamp(K.t / .9))), y = 60 - K.pr([7, 60, 5])[2] + D, a = K.pr([7, y, 5]), b = K.pr([8, y, 6]), x = 7 + (K.W * (.5 + .1 * Math.sin(T * 3.2)) - a[0]) / (b[0] - a[0]), z = 5 + (K.H * (.46 - .05 * Math.sin(T * 4)) - a[1]) / (b[1] - a[1]); // always a little ahead of the flying camera
+      thing(K, flyer(X6, T, { exp: 'laugh' }), x, y, z, { s: 1.6, rim: 1 }); }, [['a01@you#2-.1']]),
     ...go('vY', K => { thing(K, trex(K.T, { hat: 1, roar: .8, angry: 1 }), -.7, 2.2, 0, { s: 2.4, rim: 1 }); }, [['a01@superpower-.08', [-.7, 2.2, 1.9], 1.15, 'crash', { shake: ['a01@superpower+.1'] }]]),
     ...go('vN_n', K => { const c = on(K, 'a01@choose-.1'); sitB(K, 6, { exp: c ? 'doubt' : 'worry', look: [0, .5], ...(c ? { R: A(96, -10, 'fist', { item: mov(4, -10, X.potato(.3)) }), front: [1] } : {}) }); }, [['a01@and', [1.12, 1.8, 1.0], 1.25, 'in'], ['a01@you#3-.05', [1.12, 1.8, 1.05], 1.7, 'punch'], ['a01@which', [1.12, 1.8, 1.1], 2.2, 'crash']]),
     // the ceiling
