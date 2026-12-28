@@ -1,0 +1,2 @@
+// "What if your grandma had been secretly making you immortal since birth?" (18:05). Shots in g1..g6.js, helpers + cast + props in kit.js, places in sets.py + plates.js
+module.exports = g => { const fs = require('fs'), k = require('./kit.js')(g), shots = [1, 2, 3, 4, 5, 6].filter(i => fs.existsSync(`${__dirname}/g${i}.js`)).flatMap(i => require(`./g${i}.js`)(k)); return { duration: 1089.4, fps: 60, crf: 17, plates: require('./plates.js'), shots, sound: fs.existsSync(__dirname + '/audio.js') ? require('./audio.js')(k, shots) : {} }; };

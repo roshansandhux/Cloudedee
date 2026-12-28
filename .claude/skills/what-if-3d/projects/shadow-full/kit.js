@@ -1,6 +1,6 @@
 // helpers of the shadow film. Actions are lists of [time, pose, seconds]; the shadow plays the same list ONE SECOND EARLIER (lead)
-module.exports = ({ w, R, C }) => {
-  const H = R.CAST.hero, { ease, lerp, clamp, blend, shape, line, dot, P, mixc, walkSide, walkFront } = R, PL = require('./plates.js'), INK = '#1a0b2e';
+module.exports = ({ w, R, C, PL = require('./plates.js') }) => {
+  const H = R.CAST.hero, { ease, lerp, clamp, blend, shape, line, dot, P, mixc, walkSide, walkFront } = R, INK = '#1a0b2e';
   Object.assign(R.EXP, { laugh: [-14, -.1, .95, 1, .95, 1.35, 1], soft: [-12, -.45, .1, .7, 0, .95, 1], cry: [-12, -.8, .95, .9, .8, 1.2, 1] });
   Object.assign(R.CAST, { pick: R.CAST.pickett, teach: { skin: '#a9663f', head: 'egg', hw: 84, hh: 116, hair: 'bun', hairC: '#2f2230', top: 'suit', topC: P.teal, legC: '#5e3a4a', shoe: P.coral, torso: 172, tw: 80, leg: 130 },
     man: { skin: '#f3c5a0', head: 'slab', hw: 88, hh: 122, hair: 'side', hairC: '#2f2230', top: 'suit', topC: '#f0599a', legC: '#c93c80', shoe: P.ink, torso: 190, tw: 82, leg: 160 }, cop: { skin: '#e9a878', head: 'pear', hw: 112, hh: 106, hair: 'side', hairC: '#c9c3cf', top: 'suit', topC: '#3f5fa8', legC: '#2f3f78', shoe: P.ink, torso: 190, tw: 112, leg: 110, tache: 1 } });
