@@ -39,7 +39,25 @@ def mar(m, d=.55): t = T(d); f = hz(m); return (np.sin(2 * np.pi * f * t) * np.e
 def bass(m, d=.42): t = T(d); f = hz(m); return fade(np.tanh(1.5 * (np.sin(2 * np.pi * f * t) + .35 * np.sin(4 * np.pi * f * t) * np.exp(-t * 9))) * np.exp(-t * 3.6))
 def strings(ms, d): t = T(d); o = sum(np.sin(2 * np.pi * hz(m + e) * k * t + k + e) / k ** 1.7 for m in ms for e in (-.05, .06) for k in range(1, 6)); return flt(o, 'low', 1700) * np.minimum(1, t / .3) * np.minimum(1, (d - t) / .3) * .16
 def sting(low=0): return join(1.6, (0, strings([57 - low, 60 - low, 63 - low, 66 - low], 1.5)[::1] * 2.4 * np.exp(-T(1.5) * 1.5)), (0, sweep(1.1, 92, 36) * ex(1.1, 4) * 1.1), (0, sum(mar(m, 1.2) for m in (69 - low, 72 - low, 75 - low, 78 - low)) * .5))
-FX = dict(step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
+bonk = lambda: join(.6, (0, thud() * .8), (0, sum(a * np.sin(2 * np.pi * f * T(.5)) * np.exp(-T(.5) * k) for f, a, k in ((430, 1, 13), (1010, .5, 18), (1730, .3, 26)))), (.03, boing(.45) * .22))   # head against something hollow
+def splash(k=1.): return join(.9, (0, air(.5, 900, 2600, .12) * 1.2), (0, sweep(.16, 240, 90) * ex(.16, 20) * .7), *[(.12 + .055 * i, sweep(.07, 500 + 130 * (i * 5 % 7), 1150 + 90 * (i * 3 % 5)) * ex(.07, 50) * .2 * k) for i in range(9)])
+def rain(d=2.): return fade(flt(nz(d), 'band', [1700, 9000]) * (.8 + .2 * np.sin(2 * np.pi * .7 * T(d))) + .5 * flt(nz(d), 'low', 500), .15, .4)
+click = lambda: join(.22, (0, flt(nz(.03), 'band', [2200, 7500]) * ex(.03, 110)), (.07, flt(nz(.05), 'band', [1500, 5200]) * ex(.05, 80) * .8))   # camera
+def motor(d=1.6): t = T(d); f = 52 + 16 * np.sin(np.pi * t / d); ph = 2 * np.pi * np.cumsum(f) / SR; return fade(flt(np.sign(np.sin(ph)) * .5 + np.sin(2 * ph) * .5 + .25 * nz(d), 'low', 520), .3, .5)
+def cheer(d=1.8):   # a small crowd: many short voices with moving vowels
+    t = T(d); o = np.zeros(len(t))
+    for i in range(26): f = R.uniform(210, 620); v = f * (1 + .18 * np.sin(np.pi * np.clip(t / d * R.uniform(.8, 1.5), 0, 1))) * (1 + .012 * np.sin(2 * np.pi * R.uniform(4, 7) * t + i)); ph = 2 * np.pi * np.cumsum(v) / SR; o += (np.sin(ph) + .5 * np.sin(2 * ph) + .3 * np.sin(3 * ph)) * np.exp(-((t / d - R.uniform(.25, .6)) / R.uniform(.18, .4)) ** 2)
+    return fade(flt(o, 'band', [350, 3200]) + 2.2 * flt(nz(d), 'band', [900, 4200]) * np.sin(np.pi * t / d), .08, .35)
+def deflate(d=2.2): t = T(d); f = 205 * np.exp(-t * .5) * (1 + .1 * np.sin(2 * np.pi * 9 * t)); ph = 2 * np.pi * np.cumsum(f) / SR; return fade((np.tanh(3 * np.sin(ph)) * (.55 + .45 * (np.sin(2 * np.pi * (24 - 5 * t) * t) > -.2)) * .5 + flt(nz(d), 'band', [1200, 5200]) * .5) * (1 - t / d) ** .6, .02, .2)
+squeak = lambda: fade((sweep(.16, 1500, 2350) + .3 * sweep(.16, 3000, 4700)) * np.sin(np.pi * T(.16) / .16))
+def meow(d=.75): t = T(d); u = t / d; f = 520 + 330 * np.sin(np.pi * u ** .7); ph = 2 * np.pi * np.cumsum(f) / SR; return flt(sum(np.sin(k * ph) / k for k in range(1, 7)), 'band', [500, 700 + 1700]) * np.sin(np.pi * u) ** .8
+def growl(d=1.1): t = T(d); f = 74 + 12 * np.sin(np.pi * t / d); ph = 2 * np.pi * np.cumsum(f) / SR; return fade(flt(np.tanh(2 * np.sin(ph) + nz(d) * .5) * (.6 + .4 * np.sin(2 * np.pi * 27 * t)), 'band', [70, 900]), .12, .35)
+def school(d=1.3): t = T(d); return fade(sum(np.sin(2 * np.pi * f * t) * a for f, a in ((1420, 1), (2130, .6), (3390, .4), (4610, .2))) * (.35 + .65 * (np.sin(2 * np.pi * 21 * t) > 0)), .005, .12)
+buzz = lambda d=.5: fade(flt(np.sign(np.sin(2 * np.pi * 100 * T(d))) + .4 * nz(d), 'band', [200, 2600]) * (R.random(int(d * SR) // 1200 + 1).repeat(1200)[:int(d * SR)] > .35), .003, .05)
+switch = lambda: join(.7, (0, flt(nz(.04), 'band', [1200, 5200]) * ex(.04, 90)), (.0, sweep(.12, 160, 70) * ex(.12, 26)), (.02, fade(np.sin(2 * np.pi * 100 * T(.6)) * .16 + np.sin(2 * np.pi * 200 * T(.6)) * .1, .05, .4)))
+crickets = lambda d=2.4: fade(sum(np.sin(2 * np.pi * f * T(d)) * (np.sin(2 * np.pi * 34 * T(d)) > 0) * (np.sin(2 * np.pi * r * T(d) + f) > .35) for f, r in ((4300, 1.7), (4750, 1.3))) * .5, .2, .4)
+creak = lambda d=.6: fade(flt(np.sign(np.sin(2 * np.pi * np.cumsum(38 + 46 * np.sin(np.pi * T(d) / d)) / SR)), 'band', [500, 2400]), .02, .15)
+FX = dict(bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
 def put(bus, t, x, g=1, pan=0):
     i = int(round(t * SR)); 
     if i < 0: x = x[-i:]; i = 0

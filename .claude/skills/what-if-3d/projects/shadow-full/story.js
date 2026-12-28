@@ -1,0 +1,3 @@
+// "What if your shadow moved one second before you did?" - the full film (9:43). Shots live in p1..p6.js, helpers in kit.js, places in sets.py + plates.js
+module.exports = g => { const fs = require('fs'), k = require('./kit.js')(g), parts = [1, 2, 3, 4, 5, 6].filter(i => fs.existsSync(`${__dirname}/p${i}.js`)), shots = parts.flatMap(i => require(`./p${i}.js`)(k)); shots.forEach(s => { if (s.view === null) delete s.view; });
+  return { duration: 583.3, fps: 60, crf: 16, plates: require('./plates.js'), shots, sound: fs.existsSync(__dirname + '/audio.js') ? require('./audio.js')(k, shots) : {} }; };
