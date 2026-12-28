@@ -203,6 +203,11 @@ Use each one where the scene needs it, not in every shot. Build and test them in
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
 3. Planar reflections (wet streets, polished floors, water, mirrors; the drawn characters must be reflected too). 4. Emissive bloom (lamps, windows, screens, neon).
 5. Volumetric fog (night, morning, forest, light beams). 6. Color grading per scene mood + rain (drops, splashes, ripples, wet ground).
+Second list from the owner (same day), to build together with the six above:
+7. Procedural noise (every tile, brick and board gets its own shade). 8. Softbox key light (large soft lamp, real soft shadows). 9. Bump mapping (stone, brick, bark with relief).
+10. Instance scattering (thousands of moss clumps, grass, leaves, pebbles as instances, to save memory). 11. Roughness variation (oily here, dull there). 12. Water refraction (ponds, glasses, puddles).
+13. Practical lights (windows and lamps really light the scene). 14. Volumetric steam (kettle, food, street drains). 15. Depth of field (miniature look in wide and drone shots). 16. Bloom + color grade (extends 4 and 6).
+Blender (Cycles) can do all of these for the sets; steam, rain and reflections of the drawn characters must also work in `engine/film.js` and with the `fly` camera moves.
 Make a short test and show it to the owner before the full film; tell them how much longer the render gets.
 
 ### Installed skills (`.claude/skills/`)
