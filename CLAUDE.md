@@ -198,6 +198,13 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Always Hugo - Punchy French Creator, `3Tp5mYhT9wrfnry9pzvV`, speaking English with emotion. Other characters keep their own voices. (Cloudedee episodes keep their own narrator, see section 2.)
 - Files sent to the owner in chat must be under 400 MiB.
 
+### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
+Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
+1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
+3. Planar reflections (wet streets, polished floors, water, mirrors; the drawn characters must be reflected too). 4. Emissive bloom (lamps, windows, screens, neon).
+5. Volumetric fog (night, morning, forest, light beams). 6. Color grading per scene mood + rain (drops, splashes, ripples, wet ground).
+Make a short test and show it to the owner before the full film; tell them how much longer the render gets.
+
 ### Installed skills (`.claude/skills/`)
 - `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Main character (chosen by the owner): `hero`, white round head, backwards yellow snapback, blue hoodie. Others: Juno, Nana Bo, Mr. Pickett; with real sun shadows inside 3D sets rendered by Blender;
   coral/teal/mustard/plum palette; sounds and music from maths. Read its `SKILL.md`; style notes of the owner's screenshots in `references/style-study.md`; example `projects/sample-shadow` (10 s, narrator Hugo, 101 credits, voice is final).
