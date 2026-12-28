@@ -1,6 +1,6 @@
 // film.js PROJECT plates | still T.. | sheet T.. | strip FROM TO N | video   (PROJECT/story.js holds the film)
 const fs = require('fs'), path = require('path'), { spawn, spawnSync } = require('child_process'), C = require('./canvas.js'), R = require('./character.js'), { clamp, ease, lerp } = R;
-const PR = path.resolve(process.argv[2]), MODE = process.argv[3], A = process.argv.slice(4), OUT = PR + '/out', W = 1920, H = 1080, PW = 2304, PH = 1296; let FPS = 30; fs.mkdirSync(OUT, { recursive: true });
+const PR = path.resolve(process.argv[2]), MODE = process.argv[3], A = process.argv.slice(4), OUT = PR + '/out', TALL = !!process.env.TALL, W = TALL ? 1080 : 1920, H = TALL ? 1920 : 1080, PW = TALL ? 1296 : 2304, PH = TALL ? 2304 : 1296; let FPS = 30; fs.mkdirSync(OUT, { recursive: true });
 for (const d of [path.join(__dirname, '../assets/fonts')]) if (fs.existsSync(d)) fs.readdirSync(d).filter(f => /ttf|otf|woff2/.test(f)).forEach(f => C.GlobalFonts.registerFromPath(d + '/' + f, 'Sign'));
 const TJ = JSON.parse(fs.readFileSync(PR + '/timings.json')), LN = Object.fromEntries(TJ.lines.map(l => [l.id, l]));
 const plain = v => v.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -44,7 +44,7 @@ async function frame(T, c) {
   gl.clearRect(0, 0, 480, 270); gl.filter = 'brightness(1.05) contrast(2.4) blur(7px)'; gl.drawImage(c.canvas, 0, 0, 480, 270); gl.filter = 'none'; c.save(); c.globalCompositeOperation = 'screen'; c.globalAlpha = s.glow === undefined ? mood ? F.MOOD[mood][8] * (pl.look ? .4 : 1) : .13 : s.glow; c.drawImage(glC, 0, 0, W, H); c.restore();
   let g = c.createRadialGradient(W / 2, H / 2, H * .2, W / 2, H / 2, H * 1.15); g.addColorStop(0, 'rgba(59,21,38,0)'); g.addColorStop(.45, 'rgba(59,21,38,.03)'); g.addColorStop(.75, 'rgba(59,21,38,.13)'); g.addColorStop(1, 'rgba(59,21,38,.36)'); c.fillStyle = g; c.fillRect(0, 0, W, H); if (mood) F.grade(c, mood, W, H, pl.look ? .5 : 1); if (s.over) { c.save(); s.over(K); c.restore(); }
   c.save(); c.filter = pl.look ? 'saturate(1.1) contrast(1.06) brightness(1.03)' : mood ? 'saturate(1.2) contrast(1.1) brightness(1.06)' : 'saturate(1.14) contrast(1.06)'; c.drawImage(c.canvas, 0, 0); c.restore();
-  c.fillStyle = '#000'; c.fillRect(0, 0, W, 40); c.fillRect(0, H - 40, W, 40);
+  if (!TALL) { c.fillStyle = '#000'; c.fillRect(0, 0, W, 40); c.fillRect(0, H - 40, W, 40); }
 }
 (async () => {
   if (MODE === 'video') { const N = Math.round(DUR * FPS), n = Math.max(1, Math.min(4, require('os').cpus().length));
@@ -54,5 +54,5 @@ async function frame(T, c) {
   if (process.env.SKIP) ts = ts.filter(t => { const q = SH.findLast(s => t >= s.t0 - 1e-6), f = `${OUT}/plates/${q.plate}`; if (!fs.existsSync(f + '.json')) return 0; const m = M(q.plate), n = Math.min(m.cams.length - 1, Math.round((t - q.t0 + (q.from || 0)) * 60)); return !m.fly || fs.existsSync(`${f}/${String(n).padStart(5, '0')}.jpg`); });
   if (MODE === 'fit') { for (const x of SH) if (x.t0 >= (A[0] || 0) && x.t0 < (A[1] || 1e9)) await fit(x); process.exit(0); }   // FITLOG=1: tells which close-ups have no face in the middle
   if (MODE === 'still') for (const t of ts) { await frame(t, fr); fs.writeFileSync(`${OUT}/still_${t.toFixed(2)}.png`, frC.toBuffer('image/png')); }
-  else { const n = ts.length, col = n <= 4 ? 2 : n <= 9 ? 3 : 4, tw = 640, th = 360, [a, b] = layer(col * tw, Math.ceil(n / col) * th); for (let i = 0; i < n; i++) { await frame(ts[i], fr); b.drawImage(frC, i % col * tw, Math.floor(i / col) * th, tw, th); b.fillStyle = '#fff'; b.font = '20px sans-serif'; b.fillText(ts[i].toFixed(2), i % col * tw + 8, Math.floor(i / col) * th + 16); } fs.writeFileSync(OUT + '/' + (process.env.SHEET || 'sheet') + '.jpg', a.toBuffer('image/jpeg', 88)); console.log(OUT + '/sheet.jpg'); }
+  else { const n = ts.length, col = TALL ? 8 : n <= 4 ? 2 : n <= 9 ? 3 : 4, tw = TALL ? 270 : 640, th = TALL ? 480 : 360, [a, b] = layer(col * tw, Math.ceil(n / col) * th); for (let i = 0; i < n; i++) { await frame(ts[i], fr); b.drawImage(frC, i % col * tw, Math.floor(i / col) * th, tw, th); b.fillStyle = '#fff'; b.font = '20px sans-serif'; b.fillText(ts[i].toFixed(2), i % col * tw + 8, Math.floor(i / col) * th + 16); } fs.writeFileSync(OUT + '/' + (process.env.SHEET || 'sheet') + '.jpg', a.toBuffer('image/jpeg', 88)); console.log(OUT + '/sheet.jpg'); }
 })().catch(e => { console.error(e); process.exit(1); });

@@ -4,7 +4,7 @@ live = the camera really travels: one picture per film frame, NAME/0000.png ..."
 import sys, os, json, math, hashlib, importlib.util
 P = os.path.abspath(sys.argv[1]); draft = '--draft' in sys.argv; want = [a for a in sys.argv[2:] if not a.startswith('--')]; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 import bpy, numpy as np; from mathutils import Vector as V; import sets as S, look as LK
-W, HH = 2304, 1296; src = open(H + '/sets.py').read() + open(H + '/plates.py').read()
+W, HH = (1296, 2304) if os.environ.get('TALL') else (2304, 1296); src = open(H + '/sets.py').read() + open(H + '/plates.py').read()
 if os.path.exists(P + '/sets.py'): q = importlib.util.spec_from_file_location('own', P + '/sets.py'); own = importlib.util.module_from_spec(q); q.loader.exec_module(own); S.SETS.update(own.SETS); S.INDOOR |= getattr(own, 'INDOOR', set()); src += open(P + '/sets.py').read()
 def srcof(p):   # only the code this plate uses, so a change to one set does not redo the pictures of the others
     f = P + '/sets.py'; base = open(H + '/sets.py').read() + open(H + '/plates.py').read() + (open(H + '/look.py').read() if p.get('look') else '')
@@ -37,7 +37,7 @@ def setup(p):
 def aim(c, k):
     c.location = k['pos']; c.data.lens = k.get('lens', 35); c.rotation_euler = (V(k['look']) - V(k['pos'])).to_track_quat('-Z', 'Y').to_euler(); f = k.get('focus')
     if f: c.data.dof.use_dof = True; c.data.dof.focus_distance = f; c.data.dof.aperture_fstop = k.get('fstop', 1.4)
-    bpy.context.view_layer.update(); m = c.matrix_world.inverted(); g = c.data.lens / 36 * W; return dict(m=[list(map(float, r)) for r in m][:3], f=g)
+    c.data.sensor_fit = 'HORIZONTAL'; bpy.context.view_layer.update(); m = c.matrix_world.inverted(); g = c.data.lens / 36 * W; return dict(m=[list(map(float, r)) for r in m][:3], f=g)
 H0 = H; import ctypes, subprocess, tempfile
 so = os.path.join(tempfile.gettempdir(), 'whatif_fly_' + hashlib.md5(open(H0 + '/fly.c').read().encode()).hexdigest()[:10] + '.so')
 if not os.path.exists(so): t = f'{so}.{os.getpid()}'; subprocess.run(['gcc', '-O3', '-ffast-math', '-march=native', '-fopenmp', '-shared', '-fPIC', '-o', t, H0 + '/fly.c', '-lm'], check=True); os.replace(t, so)
