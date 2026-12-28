@@ -10,7 +10,7 @@ module.exports = ({ w, R, C }) => {
   const wave = t => Math.sin(t * 17);
   const SUN1 = { az: 136, el: 10 }, DAWN = { az: -138, el: 17, power: 8, color: '#ffb866' };
   const plates = {
-    walk: { set: 'avenue', opts: { clear: [-6, 9] }, sun: { az: -10, el: 23, power: 5.5 }, exposure: .75, samples: 14, live: { from: { pos: [3.1, -4.6, .75], look: [3.6, 6, 1.5], lens: 24 }, to: { pos: [3.35, -4.1, 1.05], look: [3.75, 6, 1.35], lens: 27 }, ease: 0 } },
+    walk: { set: 'avenue', opts: { clear: [-6, 9] }, sun: { az: -10, el: 23, power: 5.5 }, exposure: .75, samples: 7, live: { from: { pos: [3.1, -4.6, .75], look: [3.6, 6, 1.5], lens: 24 }, to: { pos: [3.35, -4.1, 1.05], look: [3.75, 6, 1.35], lens: 27 }, ease: 0 } },
     wall: { set: 'alley', sun: SUN1, cam: { pos: [.5, -6.7, 1.0], look: [.1, 0, 1.42], lens: 33 } },
     close: { set: 'alley', sun: SUN1, cam: { pos: [-1.3, -4.6, 1.15], look: [.6, 0, 1.45], lens: 36, focus: 2.6, fstop: 1.2 } },
     thumb: { set: 'alley', sun: SUN1, cam: { pos: [1.3, -4.7, .85], look: [-.05, 0, 1.3], lens: 34, focus: 2.9, fstop: 2.2 } },

@@ -110,7 +110,7 @@ def alley(K, o):
     for x, z in ((-4.6, 1.2), (-4.3, 1.42), (4.4, 1.9), (4.75, 1.68), (.4, 2.95), (-1.0, .6), (2.2, .7), (-3.2, 1.8), (5.3, .8)):   # bare bricks
         for i, (a, b) in enumerate(((0, 0), (.36, 0), (.18, .17))): s.box(x + a, -.005, z + b, .33, .03, .14, ['brick', '#c9694c', '#a94b37'][i], .015)
     for x in (-2.55, 2.6): s.window(x, 0, 2.6, 1.0, 1.35, box='brick'); [s.box(x + a, -.05, 2.55, .32, .06, 1.45, 'teal', .02) for a in (-.78, .78)]
-    frame(s, 2.2, 0, 1.25, .62, .86, 'cream', 'mustard'); s.ball(2.2, -.08, 1.72, (.17, .012, .17), 'coral'); s.box(2.2, -.09, 1.36, .36, .012, .05, 'plum', 0); s.facade(-9.6, 0, 6.0, 2, '#a8c9b4', 1); s.facade(9.6, 0, 6.0, 2, '#d9877a', 2); s.lamp(3.3, -.42, 2.9); s.cone(-5.55, -.55, .32, .36, .44, .64, 'brick'); s.bush(-5.55, -.55, .7)
+    frame(s, 2.2, 0, 1.25, .62, .86, 'cream', 'mustard'); s.poly([(2.02, 1.5), (2.38, 1.5), (2.2, 1.92)], 'teal', .02, at=-.085); s.box(2.2, -.09, 1.36, .36, .012, .05, 'plum', 0); s.facade(-9.6, 0, 6.0, 2, '#a8c9b4', 1); s.facade(9.6, 0, 6.0, 2, '#d9877a', 2); s.lamp(3.3, -.42, 2.9); s.cone(-5.55, -.55, .32, .36, .44, .64, 'brick'); s.bush(-5.55, -.55, .7)
     for i in range(7): s.ball(-5.55 + .3 * math.cos(i * 2.4), -.6 + .3 * math.sin(i * 2.4), .98 + .07 * (i % 3), .08, ['coral', 'mustard', 'cream'][i % 3])
 def avenue(K, o):
     """Looking down a street: road and pavements run along y. Right pavement x 2.4..5.6 at z=0 (walk here), houses on both sides."""
