@@ -187,6 +187,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Restore `vo.wav`: `python3 level.py`. Rebuild with `scripts/build.sh PROJECT plates`, then `picture`, then `sound` (separate steps, about 4 hours in all without a graphics card).
 - Story facts: the golden pin is a return ticket, one per birthday; Nana gave her own "live forever" pin to Pip on the day he was born; Pip chooses an ordinary life at 18; Arthur comes to fetch Nana at 11:59 through the mailbox; 47 years later Nana is George's boss and Pip has a granddaughter.
 
+### Narrator for every new "What if..." film (owner's standing choice)
+- Always Hugo - Punchy French Creator, `3Tp5mYhT9wrfnry9pzvV`, speaking English with emotion. Other characters keep their own voices. (Cloudedee episodes keep their own narrator, see section 2.)
+- Files sent to the owner in chat must be under 400 MiB.
+
 ### Installed skills (`.claude/skills/`)
 - `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Main character (chosen by the owner): `hero`, white round head, backwards yellow snapback, blue hoodie. Others: Juno, Nana Bo, Mr. Pickett; with real sun shadows inside 3D sets rendered by Blender;
   coral/teal/mustard/plum palette; sounds and music from maths. Read its `SKILL.md`; style notes of the owner's screenshots in `references/style-study.md`; example `projects/sample-shadow` (10 s, narrator Hugo, 101 credits, voice is final).
