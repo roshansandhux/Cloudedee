@@ -1,0 +1,2 @@
+// "What if your grandma could see your future but refused to tell you?" Shots in s1..s5.js, helpers + props in kit.js, places in sets.py + plates.js
+module.exports = g => { const fs = require('fs'), k = require('./kit.js')(g), shots = [1, 2, 3, 4, 5].filter(i => fs.existsSync(`${__dirname}/s${i}.js`)).flatMap(i => require(`./s${i}.js`)(k)); return { duration: 808.6, fps: 60, crf: 17, premium: k.mood, plates: require('./plates.js'), shots, sound: fs.existsSync(__dirname + '/audio.js') ? require('./audio.js')(k, shots) : {} }; };

@@ -6,6 +6,16 @@ P = os.path.abspath(sys.argv[1]); draft = '--draft' in sys.argv; want = [a for a
 import bpy, numpy as np; from mathutils import Vector as V; import sets as S
 W, HH = 2304, 1296; src = open(H + '/sets.py').read() + open(H + '/plates.py').read()
 if os.path.exists(P + '/sets.py'): q = importlib.util.spec_from_file_location('own', P + '/sets.py'); own = importlib.util.module_from_spec(q); q.loader.exec_module(own); S.SETS.update(own.SETS); S.INDOOR |= getattr(own, 'INDOOR', set()); src += open(P + '/sets.py').read()
+def srcof(p):   # only the code this plate uses, so a change to one set does not redo the pictures of the others
+    f = P + '/sets.py'; base = open(H + '/sets.py').read() + open(H + '/plates.py').read()
+    if not os.path.exists(f): return base
+    import re; T = open(f).read(); T = T[:T.index('\nSETS =')] if '\nSETS =' in T else T; B = re.split(r'\n(?=def )', T); N = {re.match(r'def (\w+)', b)[1]: b for b in B[1:]}; seen, todo = {}, [p['set']]
+    if p['set'] not in N: return base + T
+    while todo:
+        n = todo.pop()
+        if n in seen: continue
+        seen[n] = N[n]; todo += [m for m in set(re.findall(r'\w+', N[n])) if m in N and m not in seen]
+    return base + B[0] + ''.join(seen[k] for k in sorted(seen))
 D = P + '/out/plates'; os.makedirs(D, exist_ok=True); L = json.load(open(P + '/out/plates.json'))
 def setup(p):
     bpy.ops.wm.read_factory_settings(use_empty=True); s = bpy.context.scene; K = S.Kit(p.get('seed', 3)); S.SETS[p['set']](K, p.get('opts', {})); ind = p['set'] in S.INDOOR
@@ -23,17 +33,30 @@ def aim(c, k):
     c.location = k['pos']; c.data.lens = k.get('lens', 35); c.rotation_euler = (V(k['look']) - V(k['pos'])).to_track_quat('-Z', 'Y').to_euler(); f = k.get('focus')
     if f: c.data.dof.use_dof = True; c.data.dof.focus_distance = f; c.data.dof.aperture_fstop = k.get('fstop', 1.4)
     bpy.context.view_layer.update(); m = c.matrix_world.inverted(); g = c.data.lens / 36 * W; return dict(m=[list(map(float, r)) for r in m][:3], f=g)
-def depth(s, c, path):   # distance of the set behind every 4th pixel: hides characters behind furniture
-    w, h = W // 3, HH // 3; dg = bpy.context.evaluated_depsgraph_get(); o = c.matrix_world.translation; R = c.matrix_world.to_3x3(); g = c.data.lens / 36 * w; fw = R @ V((0, 0, -1)); a = np.full((h, w), 1e4, np.float32)
-    for j in range(h):
-        for i in range(w):
-            v = (R @ V((i + .5 - w / 2, h / 2 - j - .5, -g))).normalized(); hit, loc, *_ = s.ray_cast(dg, o, v)
-            if hit: a[j, i] = (loc - o).dot(fw)
-    a.tofile(path)
+H0 = H; import ctypes, subprocess, tempfile
+so = os.path.join(tempfile.gettempdir(), 'whatif_fly_' + hashlib.md5(open(H0 + '/fly.c').read().encode()).hexdigest()[:10] + '.so')
+if not os.path.exists(so): t = f'{so}.{os.getpid()}'; subprocess.run(['gcc', '-O3', '-ffast-math', '-march=native', '-fopenmp', '-shared', '-fPIC', '-o', t, H0 + '/fly.c', '-lm'], check=True); os.replace(t, so)
+os.environ.setdefault('OMP_NUM_THREADS', os.environ.get('THREADS', '2')); X = ctypes.CDLL(so); X.warp.restype = ctypes.c_double; FP = np.ctypeslib.ndpointer
+X.raster.argtypes = [FP('f4'), ctypes.c_long, FP('f8'), ctypes.c_double, ctypes.c_int, ctypes.c_int, FP('f4')]
+def tris():
+    dg = bpy.context.evaluated_depsgraph_get(); out = []; seen = {}
+    for i in dg.object_instances:
+        o = i.object
+        if o.type not in ('MESH', 'CURVE', 'FONT', 'SURFACE'): continue
+        k = o.data.name if o.type == 'MESH' and not o.modifiers else None
+        if k and k in seen: v = seen[k]
+        else:
+            me = o.to_mesh(); me.calc_loop_triangles(); co = np.empty(len(me.vertices) * 3, 'f4'); me.vertices.foreach_get('co', co); ix = np.empty(len(me.loop_triangles) * 3, 'i4'); me.loop_triangles.foreach_get('vertices', ix); v = co.reshape(-1, 3)[ix]; o.to_mesh_clear()
+            if k: seen[k] = v
+        M = np.array(i.matrix_world, 'f4'); out.append(v @ M[:3, :3].T + M[:3, 3])
+    return np.ascontiguousarray(np.concatenate(out).reshape(-1, 9), 'f4')
+def depth(s, c, path):   # distance of the set behind every 3rd pixel: hides characters behind furniture
+    w, h = W // 3, HH // 3; T = tris(); m = c.matrix_world.inverted(); M = np.ascontiguousarray(np.array([list(r) for r in m][:3], 'f8').ravel()); d = np.empty((h, w), 'f4'); X.raster(T, len(T), M, c.data.lens / 36 * w, w, h, d)
+    np.where(d > 0, 1 / np.maximum(d, 1e-6), 1e4).astype('f4').tofile(path)
 mix = lambda a, b, e: {k: ([x + (y - x) * e for x, y in zip(a[k], b[k])] if isinstance(a[k], list) else a[k] + (b[k] - a[k]) * e) for k in a}
 for n, p in L.items():
     if want and n not in want or p.get('fly'): continue   # fly plates: see fly.py
-    h = hashlib.md5((json.dumps(p, sort_keys=True) + src + str(draft)).encode()).hexdigest(); J = f'{D}/{n}.json'
+    h = hashlib.md5((json.dumps(p, sort_keys=True) + srcof(p) + str(draft)).encode()).hexdigest(); J = f'{D}/{n}.json'
     full = all(os.path.exists(f'{D}/{n}/{i:04d}.png') for i in range(p['live']['frames'])) if p.get('live') else os.path.exists(f'{D}/{n}.png')   # a live shot counts only when every picture is there
     if full and os.path.exists(J) and json.load(open(J)).get('hash') == h: print(n, 'kept'); continue
     s, c, sun = setup(p); cams = []
