@@ -88,7 +88,7 @@ if np.abs(mu).max() > 0:
 fx *= Q.get('fx_level', .3); mix = vo[:, None] * np.array([1, 1]) + fx + mu; end = np.ones(N); m = int(.04 * SR); end[-m:] = np.linspace(1, 0, m); mix *= end[:, None]
 pk = lambda x: np.abs(sg.resample_poly(x, 4, 1, axis=0)).max()
 def lufs(f): q = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', f, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; q = q[q.rindex('Summary'):]; return float(re.search(r'I:\s+(-?[\d.]+)', q)[1]), float(re.search(r'Peak:\s+(-?[\d.]+)', q)[1])
-def limit(x, c=.80): # look-ahead limiter: only touches the loudest moments
+def limit(x, c=.77): # look-ahead limiter: only touches the loudest moments
     from scipy.ndimage import minimum_filter1d, uniform_filter1d
     g = np.minimum(1, c / np.maximum(np.abs(x).max(1), 1e-9)); g = uniform_filter1d(minimum_filter1d(g, int(.006 * SR)), int(.006 * SR)); return x * g[:, None]
 g = 1.

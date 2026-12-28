@@ -175,12 +175,18 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - PhotoCraft 0.24.6, EffectCraft 0.27.0 and FilmCraft 0.21.1 (free alpha apps by `storytold`): only `bin/<name>-cli` from the official `<name>-<ver>-linux-x86_64.tar.gz` release goes to `/opt/tools/<name>/` (check SHA256SUMS.txt). Tested here: photo edit + text, animated star + text to MP4, two clips + dissolve + title to MP4.
 - Pictures from `walk.py` are 1286x723: crop to 1280x720 when joining with ffmpeg.
 
+### Standalone (not Cloudedee canon): "What if your shadow moved one second before you did?" (9:43)
+- `.claude/skills/what-if-3d/projects/shadow-full`: main character `hero`, narrator Hugo. 102 places, 283 shots, 60 fps. Voice about 4,500 credits, final: never generate it again.
+- Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`. Rebuild: `bash scripts/build.sh projects/shadow-full` (about 2.5 hours without a graphics card).
+- Story facts: his shadow is one second early and only wants to help; he bonks the broken lamp with his head to bring it back; on Saturday he saves Nana from the balloon chicken and the shadow is late for once; Nana's shadow is TWO seconds early, so the falling flower pot and the chicken were her doing.
+- Channel logo, banner, name and description ("Iffy Town"): `brand/`.
+
 ### Installed skills (`.claude/skills/`)
-- `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Drawn original cast (Juno, Nana Bo, Mr. Pickett) with real sun shadows inside 3D sets rendered by Blender;
+- `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Main character (chosen by the owner): `hero`, white round head, backwards yellow snapback, blue hoodie. Others: Juno, Nana Bo, Mr. Pickett; with real sun shadows inside 3D sets rendered by Blender;
   coral/teal/mustard/plum palette; sounds and music from maths. Read its `SKILL.md`; style notes of the owner's screenshots in `references/style-study.md`; example `projects/sample-shadow` (10 s, narrator Hugo, 101 credits, voice is final).
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
-- Its default hero looks like the TOI channel's own mascot. Use our own original hero unless the owner decides otherwise.
+- Its default hero looks like the TOI channel's own mascot. The owner has since chosen a white round-headed hero in a blue hoodie; always give him his backwards yellow cap (`what-if-3d`, cast name `hero`).
 - `voice-cleanup`: trims pauses and sets loudness of a recorded voice. `make-toi-thumbnail`: needs an image generator; here we use its layout advice and draw in code.
 
 ### ep00 – Pipeline test (not published)
