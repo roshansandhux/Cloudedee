@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""sound.py PROJECT : voice + effects + music -> out/final.mp4 (-14 LUFS, peak below -1 dB). Every sound is made here from maths, nothing is downloaded.
+Reads out/cues.json (written by film.js from story.js): fx [{t, fx, g, pan, a:[...]}], music [{t, mood, bpm}], hits. The voice is never moved."""
+import sys, json, os, re, subprocess, numpy as np, soundfile as sf
+from scipy import signal as sg
+P = sys.argv[1].rstrip('/'); O = P + '/out/'; Q = json.load(open(O + 'cues.json')); SR = 48000; D = Q['duration']; N = int(round(D * SR)); R = np.random.default_rng(5)
+vo, r = sf.read(P + '/vo.wav'); vo = vo if vo.ndim == 1 else vo.mean(1); vo = vo if r == SR else sg.resample_poly(vo, SR, r); vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
+T = lambda d: np.arange(int(d * SR)) / SR; nz = lambda d: R.standard_normal(int(d * SR)); flt = lambda x, k, f: sg.sosfilt(sg.butter(2, np.array(f) / (SR / 2), k, output='sos'), x); sweep = lambda d, a, b: np.sin(2 * np.pi * np.cumsum(a * (b / a) ** (T(d) / d)) / SR)
+def ex(d, k, a=.003): t = T(d); return np.minimum(1, t / a) * np.exp(-t * k)
+def fade(x, a=.004, b=.02): n = min(int(a * SR), len(x) // 2); m = min(int(b * SR), len(x) // 2); x = x.copy(); x[:n] *= np.linspace(0, 1, n); x[-m:] *= np.linspace(1, 0, m); return x
+def air(d, f0, f1, pk=.5): # moving air: noise through a filter that slides
+    x = nz(d); o = np.zeros(len(x)); n = 1024; w = np.hanning(2 * n)
+    for i in range(0, len(x) - 2 * n, n): f = f0 * (f1 / f0) ** (i / len(x)); o[i:i + 2 * n] += flt(x[i:i + 2 * n], 'band', [f * .65, min(f * 1.45, 20000)]) * w
+    u = T(d) / d; return o * np.where(u < pk, (u / pk) ** 2, ((1 - u) / (1 - pk)) ** 1.5)
+def join(d, *parts):
+    o = np.zeros(int(d * SR))
+    for t, x in parts: i = int(t * SR); x = x[:max(0, len(o) - i)]; o[i:i + len(x)] += x
+    return o
+bell = lambda f, d=1.2, b=1: sum(a * np.sin(2 * np.pi * f * m * T(d)) * np.exp(-T(d) * k) for m, a, k in ((1, 1, 4), (2.76, .4 * b, 7), (5.4, .18 * b, 12))) * np.minimum(1, T(d) / .002)
+step = lambda: join(.16, (0, flt(nz(.12), 'low', 1300) * ex(.12, 45) * .9), (0, sweep(.1, 170, 62) * ex(.1, 34) * .7), (.012, flt(nz(.05), 'band', [2400, 6000]) * ex(.05, 90) * .15))
+whoosh = lambda d=.36, a=380, b=2600, pk=.55: air(d, a, b, pk)
+pop = lambda p=1.: sweep(.1, 340 * p, 1050 * p) * ex(.1, 30)
+slide = lambda d=.24, a=1150, b=300: fade((sweep(d, a, b) + .22 * sweep(d, 2 * a, 2 * b)) * np.minimum(1, T(d) / .012) * (1 - T(d) / d) ** .4)
+thud = lambda: join(.4, (0, sweep(.4, 118, 42) * ex(.4, 13)), (0, flt(nz(.14), 'low', 700) * ex(.14, 32) * .8))
+def boing(d=.5): t = T(d); f = 190 * (1 + .55 * np.exp(-t * 5)) * (1 + .11 * np.sin(2 * np.pi * 15 * t)); ph = 2 * np.pi * np.cumsum(f) / SR; return fade((np.sin(ph) + .4 * np.sin(2 * ph) + .2 * np.sin(3 * ph)) * np.exp(-t * 6))
+ding = lambda f=1175: join(1.2, (0, bell(f, 1.0) * .8), (.07, bell(f * 1.5, 1.0) * .6))
+latch = lambda: join(.3, *[(q, flt(nz(.05), 'band', [1700, 6200]) * ex(.05, 85) + bell(2350 + 500 * i, .12, .6)[:int(.05 * SR)] * .3) for i, q in enumerate((0, .085))], (.0, sweep(.12, 190, 80) * ex(.12, 28) * .8))
+cloth = lambda d=.26: flt(nz(d), 'band', [900, 4300]) * np.sin(np.pi * T(d) / d) ** 2 * (.7 + .3 * np.sin(T(d) * 150))
+def birds(d=1.6):
+    o = np.zeros(int(d * SR))
+    for k in range(int(d * 4)): f = 2900 + 1500 * R.random(); x = sweep(.07, f, f * (1.25 if k % 2 else .8)) * np.sin(np.pi * T(.07) / .07); i = int((k * .22 + .05 * R.random()) * SR); x = x[:max(0, len(o) - i)]; o[i:i + len(x)] += x
+    return o
+def street(d=2.): t = T(d); return fade(flt(nz(d), 'low', 420) * (.7 + .3 * np.sin(2 * np.pi * .4 * t)) + .25 * flt(nz(d), 'band', [500, 1500]), .25, .3)
+def snore(d=.75): t = T(d); return flt(nz(d), 'band', [150, 950]) * (.45 + .55 * (np.sin(2 * np.pi * 26 * t) > 0)) * np.sin(np.pi * t / d) ** .8
+def gasp(d=.34): u = T(d) / d; return (flt(nz(d), 'band', [800, 1700]) + .7 * flt(nz(d), 'band', [2300, 3800])) * u ** 1.4 * np.minimum(1, (1 - u) / .1)
+riser = lambda d=.8: (air(d, 250, 5200, .96) + .22 * sweep(d, 130, 520) * (T(d) / d) ** 2)
+hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+def mar(m, d=.55): t = T(d); f = hz(m); return (np.sin(2 * np.pi * f * t) * np.exp(-t * 8) + .32 * np.sin(2 * np.pi * f * 3.93 * t) * np.exp(-t * 26) + .1 * np.sin(2 * np.pi * f * 9.6 * t) * np.exp(-t * 50)) * np.minimum(1, t / .002)
+def bass(m, d=.42): t = T(d); f = hz(m); return fade(np.tanh(1.5 * (np.sin(2 * np.pi * f * t) + .35 * np.sin(4 * np.pi * f * t) * np.exp(-t * 9))) * np.exp(-t * 3.6))
+def strings(ms, d): t = T(d); o = sum(np.sin(2 * np.pi * hz(m + e) * k * t + k + e) / k ** 1.7 for m in ms for e in (-.05, .06) for k in range(1, 6)); return flt(o, 'low', 1700) * np.minimum(1, t / .3) * np.minimum(1, (d - t) / .3) * .16
+def sting(low=0): return join(1.6, (0, strings([57 - low, 60 - low, 63 - low, 66 - low], 1.5)[::1] * 2.4 * np.exp(-T(1.5) * 1.5)), (0, sweep(1.1, 92, 36) * ex(1.1, 4) * 1.1), (0, sum(mar(m, 1.2) for m in (69 - low, 72 - low, 75 - low, 78 - low)) * .5))
+FX = dict(step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
+def put(bus, t, x, g=1, pan=0):
+    i = int(round(t * SR)); 
+    if i < 0: x = x[-i:]; i = 0
+    e = min(len(bus), i + len(x)); a = (pan + 1) * np.pi / 4
+    if e > i: bus[i:e, 0] += x[:e - i] * g * np.cos(a) * 1.414; bus[i:e, 1] += x[:e - i] * g * np.sin(a) * 1.414
+fx = np.zeros((N, 2))
+for c in Q['fx']: 
+    if c['fx'] not in FX: sys.exit('no effect called ' + c['fx'] + '; there are: ' + ', '.join(FX))
+    x = FX[c['fx']](*c.get('a', [])); put(fx, c['t'], x / np.abs(x).max(), c.get('g', .5), c.get('pan', 0))
+# music: chords per mood (bass note, chord), plucked pattern in eighths, gentle shaker
+MOOD = dict(playful=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, 2, 1, 2, 0, 2, 1, 2], 1), mystery=([(45, [57, 60, 63]), (44, [56, 60, 63]), (45, [57, 60, 63]), (40, [56, 59, 64])], [0, None, 1, None, 2, None, 1, None], .5), tension=([(45, [57, 60, 63]), (46, [58, 61, 64])], [0, 0, 1, 0, 2, 0, 1, 0], .8), warm=([(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])], [0, 1, 2, 1, 0, 1, 2, 1], .6), silence=([(45, [57])], [None] * 8, 0))
+mu = np.zeros((N, 2)); S = Q.get('music', [])
+for i, s in enumerate(S):
+    a, b = s['t'], S[i + 1]['t'] if i + 1 < len(S) else D; ch, pat, sh = MOOD[s['mood']]; e8 = 30 / s.get('bpm', 116); n = int(np.ceil((b - a) / e8 - .02)); tmp = np.zeros((N, 2))
+    if s['mood'] == 'silence': continue
+    for k in range(n):
+        t = a + k * e8 + (e8 * .12 if k % 2 else 0); c = ch[(k // 8) % len(ch)]; q = pat[k % 8]
+        if q is not None: put(tmp, t, mar(c[1][q] + 12), .34 if k % 4 else .46, -.25 + .25 * q)
+        if k % 8 in (0, 3, 4, 6) and (sh > .5 or k % 8 in (0, 4)): put(tmp, t, bass(c[0] - 12 + (7 if k % 8 == 6 else 0)), .55)
+        if k % 8 == 0: put(tmp, t, strings(c[1], e8 * 8.3), .5 if s['mood'] != 'playful' else .2)
+        if sh: put(tmp, t, flt(nz(.05), 'high', 6500) * ex(.05, 80), .05 * sh * (1.5 if k % 2 else 1), .3)
+        if sh > .7 and k % 4 == 2: put(tmp, t, flt(nz(.12), 'band', [1200, 4200]) * ex(.12, 38), .12, .1)
+    g = np.clip((b - np.arange(N) / SR) / .06, 0, 1); g[:max(0, int(a * SR))] = 0; mu += tmp * g[:, None]
+rms = lambda x: np.sqrt((x ** 2).mean() + 1e-12); talk = np.abs(vo) > .02; vr = rms(vo[talk]) if talk.any() else .1; vo = vo * (.12 / vr) if talk.any() else vo
+if np.abs(mu).max() > 0:
+    mu *= .12 * Q.get('music_level', .34) / rms(mu[np.abs(mu).max(1) > 1e-4]); e = sg.lfilter([1 - np.exp(-1 / (.12 * SR))], [1, -np.exp(-1 / (.12 * SR))], np.abs(vo)); e = np.clip(e / .05, 0, 1); e = sg.sosfiltfilt(sg.butter(1, 3 / (SR / 2), output='sos'), e); mu *= (1 - .42 * np.clip(e, 0, 1))[:, None]
+    fi, fo = Q.get('fade_in', .15), Q.get('fade_out', .5); t = np.arange(N) / SR; mu *= (np.clip(t / fi, 0, 1) * np.clip((D - t) / fo, 0, 1))[:, None]
+fx *= Q.get('fx_level', .3); mix = vo[:, None] * np.array([1, 1]) + fx + mu; end = np.ones(N); m = int(.04 * SR); end[-m:] = np.linspace(1, 0, m); mix *= end[:, None]
+pk = lambda x: np.abs(sg.resample_poly(x, 4, 1, axis=0)).max()
+def lufs(f): q = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', f, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; q = q[q.rindex('Summary'):]; return float(re.search(r'I:\s+(-?[\d.]+)', q)[1]), float(re.search(r'Peak:\s+(-?[\d.]+)', q)[1])
+def limit(x, c=.80): # look-ahead limiter: only touches the loudest moments
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    g = np.minimum(1, c / np.maximum(np.abs(x).max(1), 1e-9)); g = uniform_filter1d(minimum_filter1d(g, int(.006 * SR)), int(.006 * SR)); return x * g[:, None]
+g = 1.
+for _ in range(4): y = limit(mix * g); sf.write(O + 'mix.wav', y, SR, subtype='PCM_24'); L, K = lufs(O + 'mix.wav'); g *= 10 ** ((-14 - L) / 20)
+if os.path.exists(O + 'picture.mp4'): subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', O + 'picture.mp4', '-i', O + 'mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', O + 'final.mp4'], check=True)
+    # check: the voice must still start where it was recorded
+f = O + ('final.mp4' if os.path.exists(O + 'final.mp4') else 'mix.wav'); L, K = lufs(f); z = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); n = min(len(z), N); c = sg.correlate(z[:n], vo[:n], 'full', method='fft'); off = (int(np.argmax(np.abs(c))) - (n - 1)) / SR * 1000 if talk.any() else 0
+if f.endswith('mp4'): i = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-count_frames', '-show_entries', 'stream=codec_name,width,height,nb_read_frames,r_frame_rate', '-of', 'json', f], capture_output=True, text=True).stdout)['streams'][0]; print(i['width'], 'x', i['height'], i['r_frame_rate'], i['nb_read_frames'], 'frames, expected', round(D * 30))
+print(f'{f}: {L:.1f} LUFS, peak {K:.1f} dB, voice offset {off:.1f} ms, {len(Q["fx"])} effects'); ok = abs(L + 14) < 1 and K < -1 and abs(off) < 12; print('ready' if ok else 'CHECK THIS'); sys.exit(0 if ok else 1)
