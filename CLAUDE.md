@@ -198,6 +198,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Always Hugo - Punchy French Creator, `3Tp5mYhT9wrfnry9pzvV`, speaking English with emotion. Other characters keep their own voices. (Cloudedee episodes keep their own narrator, see section 2.)
 - Files sent to the owner in chat must be under 400 MiB.
 
+### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (script received 2026-12-28, not started)
+- Owner's text: `.claude/skills/what-if-3d/projects/sleep-powers/script-original.md` (3,517 words, 20,657 characters without voice tags, about 18-20 minutes at Hugo's pace, not 10-12).
+- Cast plan (regular channel names): Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo; new: Lily (5, later 7), Biscuit the dog with a thinking voice, Mum, Dad, Mr. Wilson. Use drone and film camera moves, `premium`, and the look upgrades below.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
