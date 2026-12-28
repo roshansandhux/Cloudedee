@@ -23,7 +23,7 @@ def lufs(*src):
 if a.gain is None: a.gain=round(-14-lufs('-f','concat','-safe',0,'-i',lst('.a.txt','mix.wav'))[0],2)
 au=['-af',f'volume={a.gain}dB,alimiter=limit=0.78:level=0:attack=3:release=60','-c:a','aac','-b:a','320k','-ar','48000','-movflags','+faststart']
 if a.sound_only: run('ffmpeg','-y','-v','error','-i',out,'-f','concat','-safe',0,'-i',lst('.a.txt','mix.wav'),'-map','0:v','-map','1:a','-c:v','copy',*au,tmp)
-else: run('ffmpeg','-y','-v','error','-f','concat','-safe',0,'-i',lst('.v.txt','picture.mp4'),'-f','concat','-safe',0,'-i',lst('.a.txt','mix.wav'),'-map','0:v','-map','1:a','-c:v','libx264','-preset','faster','-crf',a.crf,'-maxrate','12M','-bufsize','20M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-r','30',*au,tmp)
+else: run('ffmpeg','-y','-v','error','-f','concat','-safe',0,'-i',lst('.v.txt','picture.mp4'),'-f','concat','-safe',0,'-i',lst('.a.txt','mix.wav'),'-map','0:v','-map','1:a','-c:v','libx264','-preset','faster','-crf',a.crf,'-maxrate','12M','-bufsize','20M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-r',FP,*au,tmp)
 # ---------- checks ----------
 bad=[]; n=frames(tmp); print('frames',n,'expected',sum(F)); bad+=['frame count'] if n!=sum(F) else []
 if a.sound_only: ok=md5(tmp)==md5(out); print('picture identical to the last version:',ok); bad+=[] if ok else ['picture changed']
