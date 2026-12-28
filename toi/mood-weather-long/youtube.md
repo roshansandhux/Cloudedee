@@ -11,6 +11,7 @@
 - Title 1 + thumbnail A ("1% MAD")
 - Title 2 + thumbnail B ("1 TEAR")
 - Title 4 + thumbnail C ("MY COOKIE!")
+- Title 1 or 5 + thumbnail D ("DAY 1 / DAY 5")
 
 ## Description
 What if your mood controlled the weather? You smile: sunshine. You sneeze: hail. Grandma eats your last cookie... and the sky explodes.
