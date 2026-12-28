@@ -60,7 +60,7 @@ d09 | nana | [calm, amused] He's very popular, my grandson.
 d10 | N | [happy] At nine, you get a puppy. Biscuit. He has three hobbies. Eating. Sleeping. And stealing Nana's slippers. [laughing] He even puts one in the mailbox.
 d11 | george | [breathless, shouting] Come back here! That is an international postal offence!
 d12 | hero | [suspicious] Nana? Is George a vampire?
-d13 | nana | [choking, laughing] No, dear. He just loves his job.
+d13 | nana | [laughing] No, dear. He just loves his job.
 d14 | N | [soft] At ten, you draw your family tree. And one branch is empty.
 d15 | hero | [curious, soft] Where's Grandpa?
 d16 | nana | [quiet] He went away, dear. Very far.
@@ -80,7 +80,7 @@ e09 | finn | [stunned] I think we should play at my house.
 e10 | N | [mysterious, quiet] But at thirteen, you go back down. You, Finn, and one torch. You open the big drawer. You push the socks away. And the letters fall out like snow.
 e11 | finn | [reading, worried] Eleven minutes old. Cancelled. Age three. Cancelled. Age seven... Pip, what IS this?
 e12 | N | [slow, tense] And at the very bottom, there's a black one. It has never been opened. Final delivery. Eighteenth birthday.
-e13 | george | [calm, behind you] Well. Your grandmother is going to be furious.
+e13 | george | [calm, dry] Well. Your grandmother is going to be furious.
 e14 | hero | [scared] With us?
 e15 | george | [worried] No. With me.
 # 6 the kitchen table
@@ -180,7 +180,7 @@ j01 | N | [quiet] The next morning is your eighteenth birthday. And you don't wa
 j02 | N | [warm] But downstairs, there's cake. Nana is wearing a terrible pink hat. And George is blowing up a balloon.
 j03 | hero | [amused] With your mouth? You're Death.
 j04 | george | [out of breath] And?
-j05 | nana | [bright, clapping] Right! We have a whole day. What shall we do?
+j05 | nana | [bright] Right! We have a whole day. What shall we do?
 j06 | N | [excited, fast] So you take her to the funfair. You put her on the big roller coaster. You scream! And Nana has both hands in the air.
 j07 | nana | [shouting, thrilled] FASTER!
 j08 | N | [laughing] You go bowling. She beats you. You race little cars. She wins, turns round, and comes back to wait for you.
@@ -203,7 +203,7 @@ k08 | N | [slow, warm] You sign. And the golden pin gets lighter... and lighter.
 k09 | nana | [tender] Happy birthday, dear.
 k10 | hero | [emotional, whispering] Thank you for giving me one.
 k11 | N | [tense, quiet] Eleven fifty-nine. The mailbox opens. [surprised] But George doesn't move.
-k12 | arthur | [warm, cheerful, elderly] Excuse me. I have a delivery for Bo Bennett.
+k12 | arthur | [warm, cheerful] Excuse me. I have a delivery for Bo Bennett.
 k13 | N | [amazed, soft] A brown jacket. A leather bag. And a smile that you know from a hundred photos.
 k14 | nana | [breathless] Arthur?
 k15 | arthur | [tender] Hello, Bo.
@@ -228,9 +228,9 @@ k27 | hero | [quiet] Will I see her again?
 k28 | george | [very gentle] One day. But you have a lot to do first.
 # 12 forty-seven years later
 l01 | N | [bright, warm] Forty-seven years later, you're sixty-five. You have seen twenty-three countries. You fell in love. You raised two children. And in your garden stands a giant statue of Finn. With muscles. And a sword.
-l02 | oldfinn | [grumpy, elderly] The arms are too small.
+l02 | oldfinn | [grumpy] The arms are too small.
 l03 | N | [soft] And this afternoon, your daughter puts somebody in your arms. Your first granddaughter. She's three days old.
-l04 | old | [tender, elderly] Hello, little one.
+l04 | old | [tender] Hello, little one.
 l05 | N | [curious] And outside, the mailbox goes click. [amused] The same suit. The same face. The same tie.
 l06 | george | [formal] Special delivery.
 l07 | N | [warm] A tiny pink jumper. And a letter. You know that handwriting.
@@ -240,7 +240,7 @@ l10 | old | [suspicious, slow] George. Where is my grandmother?
 l11 | george | [exhausted sigh] She has been promoted.
 l12 | old | [puzzled] To what?
 l13 | george | [defeated] My boss.
-l14 | nana | [shouting from inside a mailbox, bossy] GEORGE! Did you take the cookies?
+l14 | nana | [shouting, bossy] GEORGE! Did you take the cookies?
 l15 | N | [slow, amused] George looks at you. You look at George. There is chocolate on his tie.
 l16 | nana | [shouting, furious] GEORGE!
 l17 | N | [laughing] And he's gone. And the baby laughs, for the very first time.

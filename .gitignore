@@ -19,3 +19,6 @@ toi/lie-city-2/voice/*/
 
 # rebuilt from voice.mp3
 .claude/skills/what-if-3d/projects/shadow-full/vo.wav
+.claude/skills/what-if-3d/projects/grandma-immortal/vo.wav
+.claude/skills/what-if-3d/projects/grandma-immortal/voice/packs/
+.claude/skills/what-if-3d/projects/grandma-immortal/packs.json
