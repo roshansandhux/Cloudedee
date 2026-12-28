@@ -201,6 +201,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (about 18:00; voices recorded, pictures not started)
 - `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16). Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
 - Restore `vo.wav`: `python3 level.py`. `join.py` = pauses, speed and loudness per line. `align.py` = word times for a recording that came without them (used for one pack, lines l01-l12 and m01).
+- **Owner's choice (2026-12-28): Version A** = drawn 2D characters in detailed 3D places, no fully 3D characters. `style-3d.md` = guide for movement, light, air and lenses; its skin, thread and fur notes do not apply.
 - Names: Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo, Mr. Wilson = the regular Mr. Pickett; new: Lily (5, later 7), Biscuit the dog with a thinking voice, squirrel, Mum, David (Dad), teacher. Use drone and film camera moves, `premium`, and the look upgrades below.
 
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
