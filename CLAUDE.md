@@ -198,9 +198,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Always Hugo - Punchy French Creator, `3Tp5mYhT9wrfnry9pzvV`, speaking English with emotion. Other characters keep their own voices. (Cloudedee episodes keep their own narrator, see section 2.)
 - Files sent to the owner in chat must be under 400 MiB.
 
-### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (script received 2026-12-28, not started)
-- Owner's text: `.claude/skills/what-if-3d/projects/sleep-powers/script-original.md` (3,517 words, 20,657 characters without voice tags, about 18-20 minutes at Hugo's pace, not 10-12).
-- Cast plan (regular channel names): Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo; new: Lily (5, later 7), Biscuit the dog with a thinking voice, Mum, Dad, Mr. Wilson. Use drone and film camera moves, `premium`, and the look upgrades below.
+### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (about 18:00; voices recorded, pictures not started)
+- `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16). Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
+- Restore `vo.wav`: `python3 level.py`. `join.py` = pauses, speed and loudness per line. `align.py` = word times for a recording that came without them (used for one pack, lines l01-l12 and m01).
+- Names: Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo, Mr. Wilson = the regular Mr. Pickett; new: Lily (5, later 7), Biscuit the dog with a thinking voice, squirrel, Mum, David (Dad), teacher. Use drone and film camera moves, `premium`, and the look upgrades below.
 
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
