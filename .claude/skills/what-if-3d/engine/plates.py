@@ -32,7 +32,7 @@ def depth(s, c, path):   # distance of the set behind every 4th pixel: hides cha
     a.tofile(path)
 mix = lambda a, b, e: {k: ([x + (y - x) * e for x, y in zip(a[k], b[k])] if isinstance(a[k], list) else a[k] + (b[k] - a[k]) * e) for k in a}
 for n, p in L.items():
-    if want and n not in want: continue
+    if want and n not in want or p.get('fly'): continue   # fly plates: see fly.py
     h = hashlib.md5((json.dumps(p, sort_keys=True) + src + str(draft)).encode()).hexdigest(); J = f'{D}/{n}.json'
     full = all(os.path.exists(f'{D}/{n}/{i:04d}.png') for i in range(p['live']['frames'])) if p.get('live') else os.path.exists(f'{D}/{n}.png')   # a live shot counts only when every picture is there
     if full and os.path.exists(J) and json.load(open(J)).get('hash') == h: print(n, 'kept'); continue
