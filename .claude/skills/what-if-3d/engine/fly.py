@@ -7,7 +7,7 @@ _n = [a for a in sys.argv[2:] if not a.startswith('--')]; H0 = os.path.dirname(o
 exec(compile(open(H0 + '/plates.py').read(), H0 + '/plates.py', 'exec'))   # same sets, light and colours as the still plates
 sys.argv = _av; import mathutils
 X.raster.argtypes = [FP('f4'), ctypes.c_long, FP('f8'), ctypes.c_double, ctypes.c_int, ctypes.c_int, FP('f4')]; X.slope.argtypes = [FP('f4'), ctypes.c_int, ctypes.c_int, FP('f4')]
-X.warp.argtypes = [FP('f4'), ctypes.c_int, ctypes.c_int, ctypes.c_int, FP('f8'), ctypes.c_int, FP('f8'), FP('f4'), FP('f4'), ctypes.c_void_p, ctypes.c_int, ctypes.c_int, FP('f8'), ctypes.c_void_p, ctypes.c_int]
+X.mark.argtypes = X.slope.argtypes; X.warp.argtypes = [FP('f4'), ctypes.c_int, ctypes.c_int, ctypes.c_int, FP('f8'), ctypes.c_int, FP('f8'), FP('f4'), FP('f4'), ctypes.c_void_p, ctypes.c_int, ctypes.c_int, FP('f8'), ctypes.c_void_p, ctypes.c_int]
 FW, FH = (640, 360) if draft else (1920, 1080); MAXK = 6; KW, KH = (640, 360) if draft else (1600, 900)
 def path(q, N):
     C = q['cams']; n = len(C); get = lambda i, k: np.array(C[max(0, min(n - 1, i))][k] if k != 'lens' else [C[max(0, min(n - 1, i))].get('lens', 35)], float); r = []; E = q.get('ease', 1)
@@ -22,9 +22,9 @@ def matrix(c, k): c.data.dof.use_dof = False; a = aim(c, k); return np.array(a['
 flat = lambda m, f, w: np.append(m.ravel(), f * w / W)
 src2 = open(H0 + '/fly.py').read() + open(H0 + '/fly.c').read()
 def make(n, p):
-    q = p['fly']; N = q['frames']; h = hashlib.md5((json.dumps(p, sort_keys=True) + srcof(p) + src2 + str(draft)).encode()).hexdigest(); J = f'{D}/{n}.json'; F = f'{D}/{n}'; t0 = time.time()
-    if os.path.exists(J) and json.load(open(J)).get('hash') == h and os.path.exists(f'{F}/{N-1:05d}.jpg'): print(n, 'kept', flush=True); return
-    s, c, sun = setup(p); s.cycles.samples = 8 if draft else 11; T = tris(); P_ = path(q, N); C = [matrix(c, k) for k in P_]; w4, h4 = FW // 3, FH // 3; os.makedirs(F, exist_ok=True); [os.remove(f'{F}/{x}') for x in os.listdir(F) if x[0] != 'k']
+    q = p['fly']; N = q['frames']; h = hashlib.md5((json.dumps(p, sort_keys=True) + srcof(p) + src2 + str(draft)).encode()).hexdigest(); J = f'{D}/{n}.json'; F = f'{D}/{n}'; t0 = time.time(); TO = os.environ.get('TESTOUT')
+    if not TO and os.path.exists(J) and json.load(open(J)).get('hash') == h and os.path.exists(f'{F}/{N-1:05d}.jpg'): print(n, 'kept', flush=True); return
+    s, c, sun = setup(p); s.cycles.samples = 8 if draft else 11; T = tris(); P_ = path(q, N); C = [matrix(c, k) for k in P_]; w4, h4 = FW // 3, FH // 3; os.makedirs(F, exist_ok=True); TO or [os.remove(f'{F}/{x}') for x in os.listdir(F) if x[0] != 'k']
     def ras(i, w, hh): d = np.empty((hh, w), 'f4'); X.raster(T, len(T), np.ascontiguousarray(C[i][0].ravel()), C[i][1] * w / W, w, hh, d); return d
     def sl(d): g = np.empty_like(d); X.slope(d, d.shape[1], d.shape[0], g); return g
     # choose the keys: start with both ends, add the worst covered moment until nearly everything is covered
@@ -38,12 +38,12 @@ def make(n, p):
         f = f'{F}/k{sig}_' + hashlib.md5(json.dumps([[round(x, 4) for x in P_[k][a]] for a in ('pos', 'look')] + [round(P_[k]['lens'], 3)]).encode()).hexdigest()[:10] + '.png'
         if not os.path.exists(f): matrix(c, P_[k]); s.render.filepath = f; bpy.ops.render.render(write_still=True)
         im = bpy.data.images.load(f); a = np.empty(KW * KH * 4, 'f4'); im.colorspace_settings.name = 'Non-Color'; im.pixels.foreach_get(a); pics.append((a.reshape(KH, KW, 4)[::-1, :, :3] * 255 + .5).astype('u1')); bpy.data.images.remove(im)
-    t1 = time.time(); kp = np.ascontiguousarray(np.stack(pics)); kd = np.stack([ras(k, KW, KH) for k in keys]); kg = np.stack([sl(d) for d in kd]); kc = np.concatenate([flat(*C[k], KW) for k in keys]); out = np.empty((FH, FW, 3), 'u1'); worst = 0; SS = 1 if draft else 2
-    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{FW}x{FH}', '-r', '60', '-i', '-', '-c:v', 'mjpeg', '-q:v', '2', '-pix_fmt', 'yuvj444p', '-start_number', '0', f'{F}/%05d.jpg'], stdin=subprocess.PIPE)
-    for i in range(N):
+    t1 = time.time(); kp = np.ascontiguousarray(np.stack(pics)); kd = np.stack([ras(k, KW, KH) for k in keys]); kg = np.stack([sl(d) for d in kd]); [X.mark(kd[j], KW, KH, kg[j]) for j in range(len(keys))]; kc = np.concatenate([flat(*C[k], KW) for k in keys]); out = np.empty((FH, FW, 3), 'u1'); worst = 0; SS = 1 if draft else 2
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{FW}x{FH}', '-r', '60', '-i', '-', '-c:v', 'mjpeg', '-q:v', '2', '-pix_fmt', 'yuvj444p', '-start_number', '0', f'{TO}/{n}_%03d.jpg' if TO else f'{F}/%05d.jpg'], stdin=subprocess.PIPE)
+    for i in (map(int, os.environ['ONLY'].split(',')) if os.environ.get('ONLY') else range(N)):
         d = ras(i, FW * SS, FH * SS); g = [k for k in keys if k <= i]; b = [k for k in keys if k >= i]; pri = np.full(len(keys), 2e-4)   # far keys only fill holes
         a_, b_ = keys.index(g[-1]), keys.index(b[0]); u = 0 if a_ == b_ else (i - keys[a_]) / (keys[b_] - keys[a_]); u = u * u * (3 - 2 * u); pri[a_] = max(1 - u, .002); pri[b_] = max(u, .002) if a_ != b_ else 1
         worst = max(worst, X.warp(d, FW, FH, SS, flat(*C[i], FW), len(keys), kc, kd, kg, kp.ctypes.data, KW, KH, pri, out.ctypes.data, 1)); ff.stdin.write(out.tobytes())
-        if p.get('occlude'): e = d[SS::3 * SS, SS::3 * SS]; np.where(e > 0, np.minimum(65000, 100 / np.maximum(e, 1e-4)), 65535).astype('u2').tofile(f'{F}/{i:05d}.dep')
-    ff.stdin.close(); ff.wait(); json.dump(dict(hash=h, sun=sun, w=W, h=HH, cams=[dict(m=C[i][0].tolist(), f=C[i][1]) for i in range(N)], fly=True, keys=keys), open(J, 'w')); print(n, 'done', f'{N} frames, {len(keys)} keys {keys}, holes {worst*100:.2f}%, {len(T)//1000}k triangles, keys {t1-t0:.0f} s, frames {time.time()-t1:.0f} s', flush=True)
+        if p.get('occlude') and not TO: e = d[SS::3 * SS, SS::3 * SS]; np.where(e > 0, np.minimum(65000, 100 / np.maximum(e, 1e-4)), 65535).astype('u2').tofile(f'{F}/{i:05d}.dep')
+    ff.stdin.close(); ff.wait(); TO or json.dump(dict(hash=h, sun=sun, w=W, h=HH, cams=[dict(m=C[i][0].tolist(), f=C[i][1]) for i in range(N)], fly=True, keys=keys), open(J, 'w')); print(n, 'done', f'{N} frames, {len(keys)} keys {keys}, holes {worst*100:.2f}%, {len(T)//1000}k triangles, keys {t1-t0:.0f} s, frames {time.time()-t1:.0f} s', flush=True)
 for n in _n: make(n, L[n])
