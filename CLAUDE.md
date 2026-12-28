@@ -163,7 +163,9 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### Standalone (not Cloudedee canon): "What If Your MOOD Controlled the WEATHER?" FULL FILM (7:28)
 - `toi/mood-weather-long`: the full version of the 1-minute film, same voices and engine. New voices: farmer, ice cream seller, Mia (see `script.txt`). About 3,200 credits; voices are final, never generate them again.
 - `art.js` = new cast, props, the house street, `inHead`; `r.js` = the 20 lines shared with the short; `p1.js` (a-c), `p2.js` (d, e), `p3.js` (f, g), `p4.js` (h), `p5.js` (i, j), `p6.js` (k, l) = shots tied to words (`'h11:3'` = 4th word of line h11); `cues.py` = sound.
-- Rebuild: `make.sh` (~15 min; restores `vo.wav` from `vo.mp3`). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`.
+- **Smooth movement:** `life.js` wraps the engine's `figure()` so every character breathes, shifts weight, nods and gestures with the voice; `story.js` asks for 60 fps (`FPS`). Reuse both in new films. A pose with `still: 1` is left alone.
+- **Thumbnail style the owner wants:** one huge face + one crazy event + one very short text ("1% MAD"). `node thumbs.js` (detailed Pip/Grandma and helpers; scenes in `thumb_scenes.js`) -> `thumbnails/`. YouTube text in `youtube.md`.
+- Rebuild: `make.sh` (~1 hour; restores `vo.wav` from `vo.mp3`). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`.
 - Story facts: the mayor bans Grandma because of the toaster; she swims past the guard; "You are not a lamp. You are a sky."; the mayor cries for an hour in a tree; the last storm is a hungry 6-day-old baby next door.
 
 ### Installed skills (`.claude/skills/`)

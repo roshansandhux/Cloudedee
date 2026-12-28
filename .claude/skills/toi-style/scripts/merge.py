@@ -7,13 +7,15 @@ a=argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('parts',nargs
 H=os.path.dirname(os.path.abspath(__file__)); P=[p.rstrip('/') for p in a.parts]; out=os.path.abspath(a.out); os.makedirs(os.path.dirname(out),exist_ok=True); tmp=out[:-4]+'.new.mp4'; L=len(P)
 def run(*c): sp.run([str(x) for x in c],check=True)
 def frames(f): return int(sp.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
+def fps(f): a,b=rate(f).split('/'); return round(int(a)/int(b))
+def rate(f): return sp.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=r_frame_rate','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip().strip(',')
 def md5(f): return sp.run(['ffmpeg','-v','error','-i',f,'-map','0:v','-c','copy','-f','md5','-'],capture_output=True,text=True).stdout.strip()
 if a.sound_only and not os.path.exists(out): sys.exit('--sound-only needs the existing film at '+out)
 for k,p in enumerate(P):
     if not a.no_mix: print(p,end=': ',flush=True); run(sys.executable,H+'/mix.py',p,'--fade-in',5 if k==0 else 0,'--fade-out',5 if k==L-1 else 0)
-F=[frames(p+'/out/picture.mp4') for p in P]; S=[sf.info(p+'/out/mix.wav').frames for p in P]
+F=[frames(p+'/out/picture.mp4') for p in P]; FP=fps(P[0]+'/out/picture.mp4'); S=[sf.info(p+'/out/mix.wav').frames for p in P]
 for p,f,s in zip(P,F,S):
-    if abs(f/30-s/48000)>.017: sys.exit(f'{p}: picture is {f/30:.3f} s but sound is {s/48000:.3f} s. Make DUR and the cues duration equal, a whole number of frames, then rebuild')
+    if abs(f/FP-s/48000)>.017: sys.exit(f'{p}: picture is {f/FP:.3f} s but sound is {s/48000:.3f} s. Make DUR and the cues duration equal, a whole number of frames, then rebuild')
 def lst(n,f):
     q=os.path.join(os.path.dirname(out),n); open(q,'w').write(''.join("file '%s'\n"%os.path.abspath(p+'/out/'+f).replace("'","'\\''") for p in P)); return q
 def lufs(*src):
@@ -28,11 +30,11 @@ if a.sound_only: ok=md5(tmp)==md5(out); print('picture identical to the last ver
 I,pk=lufs('-i',tmp); print('loudness',I,'LUFS, peak',pk,'dBFS'); bad+=['loudness (aim for -14, set --gain)'] if abs(I+14)>1 or pk>-1 else []
 w=tmp+'.wav'; run('ffmpeg','-y','-v','error','-i',tmp,'-vn','-ac',1,'-ar',16000,w); f,_=sf.read(w,dtype='float32'); os.remove(w); from scipy import signal
 for k,p in enumerate(P): # the voice must sit exactly where the creator recorded it
-    v,_=sf.read(p+'/vo.wav',dtype='float32'); v=signal.resample_poly(v,1,3); o=sum(F[:k])/30; r=[]
+    v,_=sf.read(p+'/vo.wav',dtype='float32'); v=signal.resample_poly(v,1,3); o=sum(F[:k])/FP; r=[]
     for s in sorted({0,max(0,len(v)//32000-2),max(0,len(v)//16000-5)}):
         x=v[s*16000:(s+4)*16000]
         if np.abs(x).max()<.02: continue
         i=int((s+o)*16000)-1600; y=f[max(0,i):i+len(x)+3200]; r.append(float((np.correlate(y,x,'valid').argmax()-(1600+min(0,i)))/16))
     print(p,'starts %d:%04.1f'%(o//60,o%60),'voice offset ms',r); bad+=[p+' voice timing'] if any(abs(q)>10 for q in r) else []
 if bad: sys.exit('NOT replaced, fix first: '+', '.join(bad)+'  (new file kept at '+tmp+')')
-os.replace(tmp,out); print('ready',out,'%d:%04.1f'%(n/30//60,n/30%60),'%.0f MB'%(os.path.getsize(out)/1e6))
+os.replace(tmp,out); print('ready',out,'%d:%04.1f'%(n/FP//60,n/FP%60),'%.0f MB'%(os.path.getsize(out)/1e6))
