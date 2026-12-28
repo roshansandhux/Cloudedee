@@ -20,8 +20,8 @@ module.exports = ({ w, R, C }) => {
   };
   const SUNP = [[-2.3, 2.98, 0], [.6, 2.98, 0], [.6, 2.98, 2.4], [-2.3, 2.98, 2.4]], WAL = { wallY: 3, a: .62, blur: 1.6, z: 0 };
   const shots = [
-    { plate: 'walk', draw(K) { const ph = K.T * 1.9; // hero comes towards us, neighbours behind
-        K.actor('pickett', { x: 5.0, y: 3.4 - K.t * .3 }, { ...walkFront(R.CAST.pickett, ph * .8 + .5), exp: 'doubt', yaw: -.35 }); K.actor('nana', { x: 2.85, y: 4.3 - K.t * .4 }, { ...walkFront(R.CAST.nana, ph + .3), exp: 'happy', yaw: .3 });
+    { plate: 'walk', draw(K) { const ph = K.T * 1.9; // hero comes towards us, Nana Bo behind
+        K.actor('nana', { x: 2.85, y: 4.3 - K.t * .4 }, { ...walkFront(R.CAST.nana, ph + .3), exp: 'happy', yaw: .3 });
         K.actor('juno', { x: 3.95, y: .5 - K.t * .85, shadow: { a: .55 } }, { ...walkFront(J, ph), exp: blend('calm', 'doubt', K.at('a01:3') / .3), yaw: -.15, look: [-.1, K.k('a01:3', .2) * .9] }); } },
     { plate: 'wall', at: 'a01:4-.06', view: (t, p) => ({ x: .52, y: .52, zoom: 1.1 + .05 * p }), draw(K) { // the shadow waves first, one second later so does he
         const f = k => ({ yaw: .2, R: { hand: mv(rest, [196, -84], k), h: k > .35 ? 'open' : 'rest', bend: 1 } }), a = K.k('a01:4', .22), sw = .07 * wave(K.t) * a, z = f(a); z.R.hand[0] += 30 * wave(K.t) * a; z.tilt = sw;

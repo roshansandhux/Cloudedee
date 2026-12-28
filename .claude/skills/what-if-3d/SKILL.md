@@ -34,7 +34,10 @@ Blender as a Python module (`/opt/tools/blender/bin/python`, or set `BLENDER_PY`
 Changing only sound: edit `sound` in story.js, then `node engine/film.js projects/NAME plates` and `bash scripts/build.sh projects/NAME sound`.
 
 ## Time to plan with (4 cores, no graphics card)
-@@TIMES@@
+Measured on the 10 s sample. Tell the user before a long render.
+- One still plate: about 35 s. One picture of a `live` shot: about 17 s (so 1 second of real camera travel = about 9 minutes).
+- Characters, shadows and joining: about 3 s per second of film. Sound: a few seconds per minute.
+- A 10-minute film with about 200 different plates and 10 s of live shots: roughly 2 h of plates, 1.5 h of live shots, 35 min of picture. Reusing a plate for several shots (other `view`, other actors) saves the most time.
 
 ## story.js
 ```js
