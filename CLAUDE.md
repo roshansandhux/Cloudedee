@@ -181,6 +181,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Story facts: his shadow is one second early and only wants to help; he bonks the broken lamp with his head to bring it back; on Saturday he saves Nana from the balloon chicken and the shadow is late for once; Nana's shadow is TWO seconds early, so the falling flower pot and the chicken were her doing.
 - Thumbnails: `node thumbs.js`. YouTube text: `youtube.md`. Channel logo, banner, name and description ("Iffy Town"): `brand/`.
 
+### Standalone (not Cloudedee canon): "What If Your GRANDMA Had Been Secretly Making You IMMORTAL Since Birth?" (18:09)
+- `.claude/skills/what-if-3d/projects/grandma-immortal`: `hero` is Pip Bennett (baby to 65), Nana Bo Bennett, Mr. Pickett and Finn are the regular cast. New: George (Death, a tired clerk who lives in the mailbox), Grandpa Arthur (postman), Biscuit (dog), Mum, Dad. Narrator Hugo, every character has an own voice. Voice about 8,000 credits, final: never generate it again.
+- `script.md` = text (lines a01-l18 and m01-m33), `g1.js`-`g5.js` = 490 shots tied to words, `kit.js` = ages, props, photos, `cast.js` = new people, `sets.py` + `plates.js` = 100 places, `audio.js` = sounds and music.
+- Restore `vo.wav`: `python3 level.py`. Rebuild with `scripts/build.sh PROJECT plates`, then `picture`, then `sound` (separate steps, about 4 hours in all without a graphics card).
+- Story facts: the golden pin is a return ticket, one per birthday; Nana gave her own "live forever" pin to Pip on the day he was born; Pip chooses an ordinary life at 18; Arthur comes to fetch Nana at 11:59 through the mailbox; 47 years later Nana is George's boss and Pip has a granddaughter.
+
 ### Installed skills (`.claude/skills/`)
 - `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Main character (chosen by the owner): `hero`, white round head, backwards yellow snapback, blue hoodie. Others: Juno, Nana Bo, Mr. Pickett; with real sun shadows inside 3D sets rendered by Blender;
   coral/teal/mustard/plum palette; sounds and music from maths. Read its `SKILL.md`; style notes of the owner's screenshots in `references/style-study.md`; example `projects/sample-shadow` (10 s, narrator Hugo, 101 credits, voice is final).
