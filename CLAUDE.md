@@ -168,6 +168,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Rebuild: `make.sh` (~1 hour; restores `vo.wav` from `vo.mp3`). Check frames: `node sheet.js name cols n from to`, `node one.js name cols t...`.
 - Story facts: the mayor bans Grandma because of the toaster; she swims past the guard; "You are not a lamp. You are a sky."; the mayor cries for an hour in a tree; the last storm is a hungry 6-day-old baby next door.
 
+### 3D test in Blender (not Cloudedee canon)
+- `blender-test/walk.py`: Pip as a real 3D character walks down a street (5 s, 24 fps, 1280x720), modelled, animated and rendered in code; no downloaded models.
+- Blender 5.3.1 has no window here: `python3 -m venv /opt/tools/blender && /opt/tools/blender/bin/pip install bpy==5.3.1` (each new cloud machine needs this again; the owner wants to be asked before installs).
+- `walk.py still 0 60` = test pictures; `walk.py video 0 120` = frames in `out/frames` (finished ones are kept); `walk.py blend` = project file for Blender. No graphics card: about 15-20 s per picture.
+- FilmCraft (video editor, alpha) can be controlled with `filmcraft-cli` from the release tarball of `storytold/filmcraft`.
+
 ### Installed skills (`.claude/skills/`)
 - `toi-style`: code-drawn 2D characters in perspective sets, real 3D camera. New machine: `bash scripts/setup.sh novoice` inside its folder;
   if pip fails on `docopt`, install `docopt-ng`, then `num2words` with `--no-deps`. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
