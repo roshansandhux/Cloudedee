@@ -50,7 +50,11 @@ class Kit:
         for i in range(6): s.ball(x + (i / 5 - .5) * w, y + s.R.uniform(-.1, .1), .22 + .1 * (i % 2), .3 + .06 * (i % 3), cols[i % 2])
     def lamp(s, x, y, h=3.4): 
         i = s.mat('plum', .4); s.cone(x, y, .12, .13, .09, .24, i); s.cone(x, y, h / 2, .045, .035, h, i); s.box(x, y, h, .3, .3, .06, i); s.box(x, y, h + .06, .22, .22, .32, s.mat('#ffe9b0', .3, 1.0), .03); s.cone(x, y, h + .47, .22, .03, .2, i)
-    def car(s, x, y, c, rot=0, L=3.3):   # rounded little car; rot 0 = nose towards -y
+    def car(s, x, y, c, rot=0, L=3.3, z=-.14):   # z = height of the road (street and avenue: -.14)
+        old = set(s.sc.collection.objects); s._car(x, y, c, rot, L)
+        for o in s.sc.collection.objects:
+            if o not in old: o.location.z += z
+    def _car(s, x, y, c, rot, L):   # rounded little car; rot 0 = nose towards -y
         co, si = math.cos(rot), math.sin(rot); P = lambda a, b: (x + a * co - b * si, y + a * si + b * co); p = s.mat(c, .28, coat=1); g = s.mat('#4b3a55', .1, coat=1); r = (0, 0, rot)
         s.box(*P(0, 0), .27, 1.6, L, .56, p, .22, r, True); s.box(*P(0, .2), .76, 1.36, L * .52, .62, p, .26, r, True); s.box(*P(0, .2), .9, 1.39, L * .4, .32, g, .05, r); s.box(*P(0, .2), .9, 1.1, L * .53, .32, g, .05, r); s.box(*P(0, -L / 2 + .02), .3, 1.4, .12, .14, 'cream', .05, r); s.box(*P(0, L / 2 - .02), .3, 1.4, .12, .14, 'cream', .05, r)
         for a in (-.74, .74):
