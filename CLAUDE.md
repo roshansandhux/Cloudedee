@@ -187,6 +187,13 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Restore `vo.wav`: `python3 level.py`. Rebuild with `scripts/build.sh PROJECT plates`, then `picture`, then `sound` (separate steps, about 4 hours in all without a graphics card).
 - Story facts: the golden pin is a return ticket, one per birthday; Nana gave her own "live forever" pin to Pip on the day he was born; Pip chooses an ordinary life at 18; Arthur comes to fetch Nana at 11:59 through the mailbox; 47 years later Nana is George's boss and Pip has a granddaughter.
 
+### Standalone (not Cloudedee canon): "What If Your GRANDMA Could See Your Future but Refused to Tell You?" (13:29)
+- `.claude/skills/what-if-3d/projects/grandma-future`: Pip (4 to 25), Nana Bo, Finn, Mr. Pickett. Narrator Hugo. Voice about 6,400 credits, final: never generate it again. Restore `vo.wav`: `python3 level.py`.
+- The owner asked for drone views, film-like camera moves and a "more premium look" (light beams, dust, rim light, blurred backgrounds). Both are now in the engine (`fly`, `premium`, see `SKILL.md`): use them in every new "What if..." film.
+- `script.md` = text (a01-l08), `s1.js`-`s5.js` = 309 shots tied to words, `plates.js` = 92 places (40 camera moves), `sets.py`, `cast.js`, `kit.js`, `audio.js` = sounds and music.
+- Rebuild: `JOBS=4 THREADS=1 bash scripts/build.sh PROJECT plates`, then `picture`, then `sound`.
+- Story facts: Nana's old camera photographs the future (dial: 1 day, 1 month, 1 year, 10 years, and on the back NOW); the photo of Pip handcuffed between two policemen and a duck with a bow tie is his 25th birthday in an escape room; last joke: the squirrel.
+
 ### Narrator for every new "What if..." film (owner's standing choice)
 - Always Hugo - Punchy French Creator, `3Tp5mYhT9wrfnry9pzvV`, speaking English with emotion. Other characters keep their own voices. (Cloudedee episodes keep their own narrator, see section 2.)
 - Files sent to the owner in chat must be under 400 MiB.
