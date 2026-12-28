@@ -179,7 +179,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `.claude/skills/what-if-3d/projects/shadow-full`: main character `hero`, narrator Hugo. 102 places, 283 shots, 60 fps. Voice about 4,500 credits, final: never generate it again.
 - Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`. Rebuild: `bash scripts/build.sh projects/shadow-full` (about 2.5 hours without a graphics card).
 - Story facts: his shadow is one second early and only wants to help; he bonks the broken lamp with his head to bring it back; on Saturday he saves Nana from the balloon chicken and the shadow is late for once; Nana's shadow is TWO seconds early, so the falling flower pot and the chicken were her doing.
-- Channel logo, banner, name and description ("Iffy Town"): `brand/`.
+- Thumbnails: `node thumbs.js`. YouTube text: `youtube.md`. Channel logo, banner, name and description ("Iffy Town"): `brand/`.
 
 ### Installed skills (`.claude/skills/`)
 - `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Main character (chosen by the owner): `hero`, white round head, backwards yellow snapback, blue hoodie. Others: Juno, Nana Bo, Mr. Pickett; with real sun shadows inside 3D sets rendered by Blender;
