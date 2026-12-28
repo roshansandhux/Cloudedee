@@ -2,7 +2,7 @@
 const K = require('../lie-city/kit.js'), LB = require('../lie-city/lib.js'), { W, H, INK, clamp, lerp, ease, ramp, kf, kick, hash, noise, mix, rgba, poly, seg, clip3, trace, vgrad, layer, Camera, CAST, S, F, C, bb, puff, city, sky, building, tree, car, PIT, DAY, DUSK, duck, hand, look, L3, blink, blend, walkFront, walkSide, box, onWall, text, ol } = K;
 const DIR = global.LIE_DIR || __dirname, TM = require(DIR + '/timings.json'), ENV = require(DIR + '/env.json'), DUR = TM.duration, T = {}, E = {}, PH = {};
 for (const q of TM.lines) { T[q.id] = q.start - .07; E[q.id] = q.end; PH[q.id] = q.w.map(x => x - .07); }
-const talk = (ex, t, k = .75) => { const x = typeof ex === 'string' ? C.EXP[ex] : ex; return { ...x, mo: Math.max(x.mo * .3, (ENV[Math.round(t * 30)] || 0) * k) }; };
+const talk = (ex, t, k = .75) => { const x = typeof ex === 'string' ? C.EXP[ex] : ex; return { ...x, mo: Math.max(x.mo * .3, (global.TALK_ENV ? global.TALK_ENV(t, 1.15) : ENV[Math.round(t * 30)] || 0) * k) }; };
 const SHOTS = [], shot = (t0, fn, g) => SHOTS.push([typeof t0 === 'string' ? T[t0] : t0, fn, g]);
 const dusk = { tone: 'rgba(150,60,90,.28)', bloom: .16 }, night = { tone: 'rgba(70,80,170,.14)', bloom: .12 };
 // a person with breathing and blinking built in
@@ -92,5 +92,5 @@ const giant = (c, cm, t, w, x, z, h, dy, pose, bias = 0) => ({ x, z, bias: -bias
 const crumbs = (c, o) => { c.fillStyle = '#c98a45'; for (const [a, b, r] of [[-.24, -.62, .03], [-.3, -.74, .022], [.2, -.8, .03], [.27, -.66, .02], [.05, -.86, .024], [-.12, -.84, .018]]) { const q = o.sp(a, b); if (q[2] < .1) continue; c.beginPath(); c.arc(q[0], q[1], o.r * r * 1.4, 0, 7); c.fill(); } };
 CAST.mayor0 = { ...CAST.mayor, face: undefined }; CAST.mayorS = { ...CAST.mayor };
 CAST.wman = { ...CAST.f6, body: 'tall', skin: CAST.gran.skin, hair: 'short', hairC: '#3a2320', hairL: '#7a4c3c', col: '#3f8ed0', dk: '#2c659c', lt: '#8bc0ee', deco: CAST.f0.deco, face: undefined };
-function draw(cv, c, f) { const t = f / 30; let i = 0; while (i < SHOTS.length - 1 && t >= SHOTS[i + 1][0] - 1e-6) i++; const s = SHOTS[i], end = i < SHOTS.length - 1 ? SHOTS[i + 1][0] : DUR; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.filter = 'none'; c.clearRect(0, 0, W, H); s[1](c, t - s[0], t, end - s[0]); F.grade(cv, c, f, { vig: .26, ...(s[2] || {}) }); }
+function draw(cv, c, f) { const t = f / 30; let i = 0; while (i < SHOTS.length - 1 && t >= SHOTS[i + 1][0] - 1e-6) i++; const s = SHOTS[i], end = i < SHOTS.length - 1 ? SHOTS[i + 1][0] : DUR; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.filter = 'none'; c.clearRect(0, 0, W, H); s[1](c, t - s[0], t, end - s[0]); F.grade(cv, c, Math.floor(f), { vig: .26, ...(s[2] || {}) }); }
 module.exports = { ...K, ...LB, K, T, E, PH, DUR, ENV, talk, shot, SHOTS, dusk, night, who, IT, flat, hands, UP, wash, O, rr, shake, room, window_, picture, P_, drum, hat3, river, bridge, bus, Bp, grip, rings, busWin, DL, heaven, nest, giant, crumbs, draw, DK, HB, PV, BW, text2 };
