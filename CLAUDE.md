@@ -198,6 +198,11 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Always Hugo - Punchy French Creator, `3Tp5mYhT9wrfnry9pzvV`, speaking English with emotion. Other characters keep their own voices. (Cloudedee episodes keep their own narrator, see section 2.)
 - Files sent to the owner in chat must be under 400 MiB.
 
+### Format for every new "What if..." film (owner approved it on 2026-12-29 after the first minute of the superpower film: "use same format")
+- Same as `sleep-powers`: drawn 2D characters (regular cast, Hugo narrates) in detailed 3D places, 1920x1080, 60 fps, a new shot about every 1.4 s, drone and film camera moves, `premium` look, quick teaser of the best moments first, then the story from childhood.
+- Send the first minute in final quality before the rest is finished, so the owner can ask for changes early.
+- Fast flights through a city need 11 to 14 key pictures (`fly(..., 14)`); with 6 the houses smear. Look at every place whose log says more than 5% holes.
+
 ### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (about 18:00; voices recorded, pictures not started)
 - `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16). Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
 - Restore `vo.wav`: `python3 level.py`. `join.py` = pauses, speed and loudness per line. `align.py` = word times for a recording that came without them (used for one pack, lines l01-l12 and m01).
