@@ -78,7 +78,7 @@ CUTS = [
  cut('p01@eightyseven-.1', 'p_num', cam=[[0, .05, 0, -.10, 1.06], [1.6, 0, .16, 0, 1.06]], bump=['p01@eightyseven'], n=dict(step=[[0, 0]])),
  cut('p01@manager-.15', 'p_wide', cam=[[0, .30, .45, .05, 1.25, .66, .5], [3.0, .28, .60, .05, 1.25, .66, .5]], n=dict(step=[[0, 0]]), g=dict(pose=[[0, 'panic'], ['p01@starts', 'pull']], face=[[0, 'shock'], ['p01@starts', 'worry']], shake=1.5), l=dict(pose=[[0, 'hands']], face=[[0, 'happy']]), m=dict(pose=[[0, 'hands']], face=[[0, 'smug']]), j=dict(pose=[[0, 'shrug']], face=[[0, 'happy']])),
  cut('p02-.2', 'p_juno', cam=Z6([.04, 0, 0], [0, .20, 0]), j=dict(pose=[[0, 'palms']], face=[[0, 'worry'], ['p02@ill', 'happy']], yaw=[[0, 26]])),
- cut('p03-.2', 'p_tap', cam=[[0, .03, 0, 0, 1.06], [2.2, 0, .16, 0, 1.06]]),
+ cut('p03-.2', 'p_tap', cam=[[0, .03, 0, 0, 1.06], [2.2, 0, .16, 0, 1.06]], j=dict(pose=[[0, 'point1'], [.9, 'tap']])),
  cut('p03@five-.15', 'p_num', cam=[[0, 0, .05, 0, 1.06], [4.6, 0, .34, 0, 1.12]], bump=['p03@five', 'p03@five#2', 'p03@five#3'], n=dict(step=[[0, 0], ['p03@five-.02', 0], ['p03@five', 1 / 3], ['p03@five#2-.02', 1 / 3], ['p03@five#2', 2 / 3], ['p03@five#3-.02', 2 / 3], ['p03@five#3', 1]])),
  cut('p04-.2', 'p_wide', cam=[[0, -.15, .30, .05, 1.2, .38, .5], [1.6, -.10, .42, .05, 1.2, .38, .5]], bump=['p04'], n=dict(step=[[0, 1]]), g=dict(pose=[[0, 'panic']], face=[[0, 'shock']]), l=dict(pose=[[0, 'panic']], face=[[0, 'happy']]), m=dict(pose=[[0, 'hands']], face=[[0, 'happy']]), j=dict(pose=[[0, 'pockets']], face=[[0, 'smug']])),
  cut('p05-.2', 'p_mum', cam=Z6([.04, 0, 0], [0, .16, 0]), m=dict(pose=[[0, 'hips']], face=[[0, 'happy']], yaw=[[0, -26]])),

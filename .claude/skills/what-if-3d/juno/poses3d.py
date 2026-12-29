@@ -35,3 +35,4 @@ from juno import FACES
 FACES['blow'] = {**{k: v for k, v in FACES['calm'].items() if k not in ('mouth', 'tick')}, 'open': [(-.016, -.120), (0, -.110), (.016, -.120), (.014, -.138), (0, -.146), (-.014, -.138)], 'teeth': 0}
 POSES['floorsit'] = dict(arm=[(S_, (-.215, -.050, .480), (-.170, -.190, .400))] * 2, hand=['rest', 'rest'], leg=[((-.03, -.16), (-.05, -.30, .200, 0)), ((.03, -.16), (.05, -.30, .200, 0))])
 POSES['panicsit'] = dict(POSES['panic'], leg=POSES['floorsit']['leg'])
+POSES['tap'] = dict(arm=[REST, (S_, (-.165, -.170, .640), (-.090, -.350, .790))], hand=['rest', 'open'])   # hand up on the red cushion of the arcade machine
