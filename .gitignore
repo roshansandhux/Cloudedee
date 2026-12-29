@@ -28,3 +28,7 @@ share/*.zip
 .claude/skills/what-if-3d/projects/juno-strength/packs.json
 .claude/skills/what-if-3d/projects/juno-strength/voice/packs/
 .claude/skills/what-if-3d/projects/juno-strength/layers/
+.claude/skills/what-if-3d/projects/heartbeat-money/vo.wav
+.claude/skills/what-if-3d/projects/heartbeat-money/packs.json
+.claude/skills/what-if-3d/projects/heartbeat-money/voice/packs/
+.claude/skills/what-if-3d/projects/heartbeat-short/vo.wav
