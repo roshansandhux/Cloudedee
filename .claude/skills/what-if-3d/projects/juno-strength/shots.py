@@ -1,6 +1,6 @@
 """The cuts of the film, tied to the words. See film3d.py."""
 from film3d import cut
-STOP = 'b01-.35'
+import os as _o; STOP = _o.environ.get('STOP', 'b01-.35')   # where the film stops for now: STOP=p14 for more
 CUTS = [
  cut(0, 'a_wide', cam=[[0, -.25, 0, .10, 1.06], [3.0, .10, .75, 0, 1.06]], j=dict(pose=[[0, 'stroll*12']], path=[[0, -2.0, .10, 0], [3.4, -.72, .24, 0]], face=[[0, 'calm']]), l=dict(pose=[[0, 'stroll*12']], path=[[0, -2.75, .02, 0], [3.4, -1.45, .14, 0]], face=[[0, 'happy']], pace=1.15)),
  cut('a01@turn-.12', 'a_lock', cam=[[0, 0, 0, 0, 1.08], [3.2, .04, .22, 0, 1.08]], whip=1, dust=.5, k=dict(step=[[0, 0], ['a01@key-.05', 0], ['a01@key+.35', .33], ['a01@other', .35], ['a01@other+.35', .70]])),
@@ -31,3 +31,5 @@ CUTS = [
  cut('a14@without-.1', 'a_kid', cam=[[0, .12, 0, 0, 1.06], [3.0, -.05, .30, 0, 1.06]], k=dict(face=[[0, 'worry']], shake=1.6)),
  cut('a14@and-.1', 'a_mum', cam=[[0, .10, 0, 0, 1.06], [3.6, -.04, .28, 0, 1.06]], m=dict(pose=[[0, 'hips'], ['a14@mother', 'hips>eat:8']], face=[[0, 'smug'], ['a14@excellent', 'happy']])),
 ]
+import os, glob, importlib
+for f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/shots[0-9].py')): CUTS += importlib.import_module(os.path.basename(f)[:-3]).CUTS

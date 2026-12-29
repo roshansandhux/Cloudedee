@@ -13,3 +13,7 @@ POSES.update({
  'think':  dict(arm=[POCK, (S_, (-.180, -.070, .480), (-.075, -.180, .575))], hand=[None, 'rest']),
  'hold2':  dict(arm=[(S_, (-.180, -.060, .470), (-.085, -.215, .440))] * 2, hand=['rest', 'rest']),
  'grab':   dict(arm=[(S_, (-.215, -.060, .640), (-.185, -.150, .770))] * 2, hand=['open', 'open'])})
+POSES.update({
+ 'wide':   dict(arm=[(S_, (-.235, -.020, .500), (-.285, -.130, .545))] * 2, hand=['open', 'open']),
+ 'thumb':  dict(arm=[REST, (S_, (-.215, -.050, .480), (-.215, -.170, .600))], hand=['rest', 'rest']),
+ 'drop':   dict(arm=[(S_, (-.205, -.060, .470), (-.180, -.200, .400))] * 2, hand=['open', 'open'])})

@@ -106,7 +106,7 @@ def timeline(CUTS):
     return CUTS
 def text_over(im, C, t): return im
 if __name__ == '__main__':
-    import shots; CUTS = timeline(shots.CUTS); END_ = min(END, w(shots.STOP)) if getattr(shots, 'STOP', None) else END; CUTS[-1]['t1'] = END_; cmd = sys.argv[2]
+    import shots; CUTS = timeline(shots.CUTS); END_ = min(END, w(shots.STOP)) if getattr(shots, 'STOP', None) else END; CUTS = [c for c in CUTS if c['t0'] < END_ - .02]; CUTS[-1]['t1'] = END_; cmd = sys.argv[2]
     if cmd == 'list': [print(f"{c['t0']:7.2f} {c['t1'] - c['t0']:5.2f}  {c['s']:6} {c['at']}") for c in CUTS]; print(len(CUTS), 'cuts, mean', round(END_ / len(CUTS), 2))
     elif cmd == 'still':
         ts = [c['t0'] + (c['t1'] - c['t0']) * .6 for c in CUTS] if sys.argv[4] == 'all' else [w(x) if x[0].isalpha() else float(x) for x in sys.argv[4].split(',')]; I = []

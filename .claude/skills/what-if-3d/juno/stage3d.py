@@ -7,7 +7,7 @@ import sys, os, json, math, importlib; H_ = os.path.dirname(os.path.abspath(__fi
 import lite, sets3d, props3d, poses3d; from lite import *; import juno; from juno import build
 from cast3d import PEOPLE
 from juno import FACES, POSES, head, LOOK, HZ
-DRAFT = 'draft' in sys.argv; W = 640 if DRAFT else 1920; H = W * 9 // 16; SPB, SPP = (10, 6) if DRAFT else (32, 14)
+DRAFT = 'draft' in sys.argv; W = 640 if DRAFT else 1920; H = W * 9 // 16; SPB, SPP = (10, 6) if DRAFT else (12, 8)
 [bpy.data.fonts.load(p) for p in ['/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf'] if os.path.exists(p)]
 MO = [None, (.030, .011, 0), (.042, .021, 1), (.046, .034, 1)]
 def face_of(e, m):
@@ -45,8 +45,11 @@ def kids(o): return [o] + [x for c in o.children for x in kids(c)]
 def hands_of(r):   # centre of each hand in the person's own space, left of the picture first
     bpy.context.view_layer.update(); inv = r.matrix_world.inverted(); C = [sum((inv @ o.matrix_world @ v.co for v in o.data.vertices), Vector()) / len(o.data.vertices) for o in kids(r) if o.name.startswith('hand')]; return sorted(C, key=lambda c: c.x)
 def dress(r, A, U):
+    if A.get('gloves'):   # worn garden gloves: only the colour of the hands changes
+        for o in kids(r):
+            if o.name.startswith('hand'): o.data.materials.clear(); o.data.materials.append(cloth('wornglove', '#f3c21a', kind='twill', scale=1.2, bump=.6))
     for h in A.get('hold', []):
-        fn, side, off = (list(h) + [(0, 0, 0)])[:3]; g = link(bpy.data.objects.new('hold', None)); g.parent = r; C = hands_of(r); c = Vector((0, 0, U)) if side is None else C[0 if side == 'L' else -1]; g.location = c + Vector(off); getattr(props3d, fn)(g, 0)
+        fn, side, off = (list(h) + [(0, 0, 0)])[:3]; g = link(bpy.data.objects.new('hold', None)); g.parent = r; C = hands_of(r); c = Vector((0, 0, U)) if side is None else C[0 if side == 'L' else -1]; g.location = c + Vector(off); (fn if callable(fn) else getattr(props3d, fn))(g, 0)
 def build_setup(sid, Q):
     D = f'{P_}/layers/{"d_" if DRAFT else ""}{sid}'; os.makedirs(D, exist_ok=True); tm = {}; todo = lambda n: not os.path.exists(f'{D}/{n}.npz'); note = lambda k, t: tm.__setitem__(k, round(tm.get(k, 0) + t, 1))
     if os.path.exists(D + '/ok') : print(sid, 'kept', flush=True); return
@@ -99,7 +102,7 @@ def build_setup(sid, Q):
         on(False)
     crop(None); S.render.film_transparent = False; open(D + '/ok', 'w').write('ok'); print(sid, 'done', tm, flush=True)
 if __name__ == '__main__':
-    import setups
+    import glob; ALL = {}; [ALL.update(importlib.import_module(os.path.basename(f)[:-3]).SETUPS) for f in sorted(glob.glob(P_ + '/setups*.py'))]
     for sid in sys.argv[2].split(','):
-        try: build_setup(sid, setups.SETUPS[sid])
+        try: build_setup(sid, ALL[sid])
         except Exception: import traceback; print('ERROR', sid, traceback.format_exc()[-900:], flush=True)
