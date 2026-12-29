@@ -179,6 +179,6 @@ def bigphone(g, k=0):   # messages to Mum
     L = [(('CAN YOU PICK UP', 'THE REFRIGERATOR?'), 'DONE.'), (('DID YOU DELIVER', 'THE SOFA?'), 'YEAH.'), (('ARE YOU COMING', 'HOME FOR DINNER?'), 'BUSY.')]
     for i in range(3):
         if i > n: break
-        z = .20 - .215 * i; box((-.012, y - .005, z), (.320, .006, .100), solid('bubm', '#cfe3dc', .7), g, .015); [text(s, (-.012, y - .011, z + .021 - .042 * j), .029, solid('ptm', '#22222a', .6), g) for j, s in enumerate(L[i][0])]
+        z = .20 - .215 * i; box((-.012, y - .005, z), (.320, .006, .100), solid('bubm', '#2f7d6a', .7), g, .015); [text(s, (-.012, y - .011, z + .021 - .042 * j), .029, solid('signtext#fbf3e0', '#fbf3e0', .5), g) for j, s in enumerate(L[i][0])]
         if i < n or n == 3 or True: box((.100, y - .005, z - .095), (.130, .006, .060), solid('bubj', '#5b8fd8', .7), g, .015); text(L[i][1], (.100, y - .011, z - .097), .032, solid('signtext#fbf3e0', '#fbf3e0', .5), g)
 def cartonw(g, k=0): h = link(bpy.data.objects.new('cw', None)); h.parent = g; h.location = (.04, 0, -.03); h.scale = (1.38, 1.12, 1.12); carton(h)   # wide enough for two people
