@@ -203,6 +203,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Send the first minute in final quality before the rest is finished, so the owner can ask for changes early.
 - Fast flights through a city need 11 to 14 key pictures (`fly(..., 14)`); with 6 the houses smear. Look at every place whose log says more than 5% holes.
 
+### Music in every "What if..." film (owner's request, 2026-12-29)
+- Same style and same volume as before, but it must play **without a break** from start to end. `scripts/sound.py` does this by itself (`flow()`): one clock, moods change on the next bar, a `silence` cue only takes the drums away. Old way: `music_flow: false` in `audio.js`.
+- `MUSIC=file.wav` in front of `sound.py` also saves the music alone, to check for stops.
+
 ### Main character from the NEXT film on: JUNO in 3D (owner's master sheet, 2026-12-29)
 - `.claude/skills/what-if-3d/juno`: `reference.png` = the owner's sheet, `juno.py` = the 3D model in Blender, all code (`build(pose, face, leg, turn, loc, headrot)`). **Never redesign him**: only pose, expression, outfit and place may change. `leg=.085` = the "little taller" version the owner asked for. Show him big in the picture.
 - Faces: calm smug happy doubt worry shock angry, plus `blink` and `look`. Poses: pockets, onehand (one hand out), hands (both out), talk, wave, walk, lift; a pose is only a list of joint positions, so new ones are easy.
@@ -214,8 +218,8 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - The owner said "don't ask questions, just make" (2026-12-29): choose sensibly and go on; still ask before installs, buying anything, and never approve in the studio for them.
 
 ### NEXT film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
-- `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices not recorded.
-- `script.md` = the owner's choice (2026-12-29): shortened to 18 minutes (197 lines, a01-p14, 2,686 words, about 8,600 credits). Wait for the owner's OK on the text and for credits before recording. The full text would be 29 minutes.
+- `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices recorded 2026-12-29 (about 8,500 credits, 197 lines, 16:49): final, never generate them again.
+- `script.md` = the owner's choice (2026-12-29): shortened to 18 minutes (197 lines, a01-p14, 2,686 words, about 8,600 credits). Approved by the owner. `align2.py` = word times from a robot voice for recordings that came without them (better than `align.py`). Restore `vo.wav`: `python3 level.py`. The full text would be 29 minutes.
 
 ### Standalone (not Cloudedee canon): "What If Every Time You Slept, You Gained a New Superpower?" (17:56)
 - `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16), `youtube.md` = titles, description, chapters. Narrator Hugo. Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).

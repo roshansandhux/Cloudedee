@@ -76,7 +76,35 @@ for c in Q['fx']:
 MOOD = dict(playful=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, 2, 1, 2, 0, 2, 1, 2], 1), mystery=([(45, [57, 60, 63]), (44, [56, 60, 63]), (45, [57, 60, 63]), (40, [56, 59, 64])], [0, None, 1, None, 2, None, 1, None], .5), tension=([(45, [57, 60, 63]), (46, [58, 61, 64])], [0, 0, 1, 0, 2, 0, 1, 0], .8), warm=([(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])], [0, 1, 2, 1, 0, 1, 2, 1], .6), silence=([(45, [57])], [None] * 8, 0))
 MOOD.update(sunny=([(48, [60, 64, 67]), (43, [59, 62, 67]), (45, [60, 64, 69]), (41, [60, 65, 69])], [0, 1, 2, 1, 2, 1, 0, 2], 1), sad=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, None, None, 1, None, None, 2, None], 0))
 mu = np.zeros((N, 2), np.float32); S = Q.get('music', [])
-for i, s in enumerate(S):
+def flow():   # one tune from the first to the last second: one clock, the tempo glides, a new mood starts on the next bar, 'silence' only takes the drums away
+    from functools import lru_cache
+    M = lru_cache(None)(lambda m: mar(m, 1.1)); B = lru_cache(None)(lambda m: bass(m, .6)); pads, dry = np.zeros((N, 2), np.float32), np.zeros((N, 2), np.float32)
+    first = next((s for s in S if s['mood'] != 'silence'), dict(mood='playful', bpm=110)); real = [s for s in S if s['mood'] != 'silence' and s['t'] > 0]
+    def at(t):   # mood now; parts shorter than 2 bars are skipped, so the tune is never cut into pieces
+        m = first
+        for i, s in enumerate(real):
+            if s['t'] <= t and (real[i + 1]['t'] if i + 1 < len(real) else D) - s['t'] > 4: m = s
+        return m
+    quiet = lambda t: ([s for s in S if s['t'] <= t] or [first])[-1]['mood'] == 'silence'
+    pull = lambda s: 104 + (s.get('bpm', 112) - 104) * .45; bpm = pull(at(0)); t = 0.; bar = 0; last = None; shg = 0.
+    while t < D:
+        m = at(t + .25); bpm += np.clip(pull(m) - bpm, -3, 3); e8 = 30 / bpm; ch, pat, sh = MOOD[m['mood']]; c = ch[bar % len(ch)]; L = 8 * e8; pl = m['mood'] == 'playful'
+        d = L + .9; x = strings(c[1], d) * np.minimum(1, T(d) / .7) * np.minimum(1, (d - T(d)) / .9); g = .26 if pl else .5; put(pads, t - .1, x, g, -.25); put(pads, t - .088, x, g * .8, .3)   # the chords overlap: no hole between bars
+        for k in range(8):
+            u = t + k * e8 + (e8 * .12 if k % 2 else 0); q = pat[k]; shg += ((0 if quiet(u) else sh) - shg) * .3; h = 1 + .06 * np.sin(bar * 1.7 + k * 2.1)
+            if q is None and k == 4: q = 1
+            if q is not None: put(dry, u, M(c[1][q] + 12), (.34 if k % 4 else .46) * h, -.25 + .25 * q)
+            if bar % 4 == 3 and k in (5, 7): put(dry, u, M(c[1][(k // 2) % 3] + 24), .13, .35)   # a small answer at the end of every fourth bar
+            if k in (0, 3, 4, 6) and (sh > .5 or k in (0, 4)): put(dry, u, B(c[0] - 12 + (7 if k == 6 else 0)), .55 * (1 if sh or k == 0 else .7))
+            if shg > .04: put(dry, u, flt(nz(.05), 'high', 6500) * ex(.05, 80), .05 * shg * (1.5 if k % 2 else 1), .3)
+            if shg > .5 and k % 4 == 2: put(dry, u, flt(nz(.12), 'band', [1200, 4200]) * ex(.12, 38), .12 * shg, .1)
+        t += L; bar += 1
+    n = int(1.6 * SR); dry += pads; del pads
+    for c in (0, 1): ir = flt(nz(1.6), 'band', [250, 5200]) * np.exp(-T(1.6) * 4.2); ir /= np.sqrt((ir ** 2).sum()); dry[:, c] += .2 * sg.oaconvolve(dry[:, c], ir)[:N].astype(np.float32)   # a small warm room
+    return dry
+FLOW = Q.get('music_flow', True)
+if FLOW and S: mu = flow()
+for i, s in enumerate([] if FLOW else S):
     a, b = s['t'], S[i + 1]['t'] if i + 1 < len(S) else D; ch, pat, sh = MOOD[s['mood']]; e8 = 30 / s.get('bpm', 116); n = int(np.ceil((b - a) / e8 - .02)); i0 = int(a * SR); ln = max(1, min(N, int(np.ceil(b * SR))) - i0); tmp = np.zeros((ln, 2), np.float32)   # only this part of the film: long films would not fit in memory
     if s['mood'] == 'silence': continue
     for k in range(n):
@@ -89,8 +117,9 @@ for i, s in enumerate(S):
     g = np.clip((b - (i0 + np.arange(ln)) / SR) / .06, 0, 1).astype(np.float32); mu[i0:i0 + ln] += tmp * g[:, None]
 rms = lambda x: np.sqrt((x ** 2).mean() + 1e-12); talk = np.abs(vo) > .02; vr = rms(vo[talk]) if talk.any() else .1; vo = vo * (.12 / vr) if talk.any() else vo
 if np.abs(mu).max() > 0:
-    mu *= .12 * Q.get('music_level', .34) / rms(mu[np.abs(mu).max(1) > 1e-4]); e = sg.lfilter([1 - np.exp(-1 / (.12 * SR))], [1, -np.exp(-1 / (.12 * SR))], np.abs(vo)); e = np.clip(e / .05, 0, 1); e = sg.sosfiltfilt(sg.butter(1, 3 / (SR / 2), output='sos'), e); mu *= (1 - .42 * np.clip(e, 0, 1))[:, None].astype(np.float32); del e
+    mu *= .12 * Q.get('music_level', .34) / rms(mu[np.abs(mu).max(1) > 1e-4]); e = sg.lfilter([1 - np.exp(-1 / (.12 * SR))], [1, -np.exp(-1 / (.12 * SR))], np.abs(vo)); e = np.clip(e / .05, 0, 1); e = sg.sosfiltfilt(sg.butter(1, (.45 if FLOW else 3) / (SR / 2), output='sos'), e); mu *= (1 - .42 * np.clip(e, 0, 1))[:, None].astype(np.float32); del e
     fi, fo = Q.get('fade_in', .15), Q.get('fade_out', .5); t = np.arange(N) / SR; mu *= (np.clip(t / fi, 0, 1) * np.clip((D - t) / fo, 0, 1))[:, None].astype(np.float32); del t
+if os.environ.get('MUSIC'): sf.write(os.environ['MUSIC'], mu, SR, subtype='PCM_16')
 fx *= Q.get('fx_level', .3); fx += mu; del mu; fx += vo[:, None].astype(np.float32); mix = fx; end = np.ones(N); m = int(.04 * SR); end[-m:] = np.linspace(1, 0, m); mix *= end[:, None].astype(np.float32); del end
 pk = lambda x: np.abs(sg.resample_poly(x, 4, 1, axis=0)).max()
 def lufs(f): q = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', f, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; q = q[q.rindex('Summary'):]; return float(re.search(r'I:\s+(-?[\d.]+)', q)[1]), float(re.search(r'Peak:\s+(-?[\d.]+)', q)[1])
