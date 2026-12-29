@@ -26,3 +26,10 @@ POSES.update({
  'two':    dict(arm=[(S_, (-.272, -.010, .690), (-.238, -.030, .860)), (S_, (-.225, -.070, .560), (-.185, -.160, .690))], hand=['open', 'open'], leg=[((-.03, -.03), (-.05, -.02, 0, 0)), ((.03, -.03), (.05, -.02, 0, 0))]),
  'point1': dict(arm=[REST, (S_, (-.190, -.090, .520), (-.165, -.260, .590))], hand=['rest', 'open']),
  'call':   dict(arm=[REST, (S_, (-.265, -.030, .640), (-.200, -.050, .790))], hand=['rest', 'rest'])})
+_sit = POSES['sit']['leg']
+POSES.update({
+ 'phonesit': dict(arm=POSES['phone']['arm'], hand=['rest', 'rest'], leg=_sit), 'callsit': dict(arm=[REST, (S_, (-.265, -.030, .640), (-.200, -.050, .790))], hand=['rest', 'rest'], leg=_sit), 'hands_sit': dict(arm=[(S_, (-.185, -.020, .470), (-.120, -.170, .400))] * 2, hand=['rest', 'rest'], leg=_sit),
+ 'behind': dict(arm=[(S_, (-.205, .090, .490), (-.110, .175, .400))] * 2, hand=['rest', 'rest']),
+ 'cane':   dict(arm=[REST, (S_, (-.195, -.060, .490), (-.205, -.200, .465))], hand=['rest', 'rest'])})
+from juno import FACES
+FACES['blow'] = {**{k: v for k, v in FACES['calm'].items() if k not in ('mouth', 'tick')}, 'open': [(-.016, -.120), (0, -.110), (.016, -.120), (.014, -.138), (0, -.146), (-.014, -.138)], 'teeth': 0}

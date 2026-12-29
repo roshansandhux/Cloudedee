@@ -155,3 +155,29 @@ def tractor(g, k=0):
     for x, r in ((-.45, .34), (.55, .20)):
         for s in (-1, 1): tube('tw', np.stack([x + (r - .07) * np.cos(a), 0 * a + s * .33, r + (r - .07) * np.sin(a)], 1), .09, rb, g, 12, True); ball('th', (x, s * .36, r), V(r * .42, .05, r * .42), ye, g, seg_=20)
     box((.30, 0, .52), (.95, .40, .34), gn, g, .06); box((-.42, 0, .80), (.56, .50, .10), gn, g, .04); [tube('tp', [(-.66 + .5 * i, s * .22, .82), (-.66 + .5 * i, s * .22, 1.1), (-.66 + .5 * i, s * .22, 1.36)], .018, gn, g) for i in range(2) for s in (-1, 1)]; box((-.42, 0, 1.38), (.66, .56, .06), ye, g, .02); tube('tex', [(.48, .10, .68), (.48, .10, .85), (.48, .10, 1.05)], .025, solid('blk', '#22222a', .5), g)
+def planep(g, k=0):
+    from sets3d import plane
+    p = plane(); p.parent = g
+def bigwheel(g, k=0):   # wheel of the airplane, turns with k
+    a = np.linspace(0, 2 * np.pi, 48, endpoint=False); h = link_(g, (0, 0, .42), 1); h.rotation_euler = (0, k * math.pi * 2 / 5, 0); st = steel(); [(tube('bwt', np.stack([.30 * np.cos(a), 0 * a + y, .30 * np.sin(a)], 1), .12, solid('tyre', '#1d1d24', .8), h, 14, True), ball('bwh', (0, y - .06, 0), V(.20, .05, .20), st, h, seg_=32), [ball('bwb', (.12 * math.cos(b), y - .115, .12 * math.sin(b)), .022, solid('blk', '#22222a', .5), h, seg_=12) for b in np.arange(0, 6.2, 1.2567)]) for y in (0, .34)]; tube('strut', [(0, .17, .42), (.02, .17, 1.0), (.04, .17, 2.0)], .065, st, g, 20)
+METERS = ['1', '10', '50', '90', '95', '100']
+def meters(g, k=0): box((0, .03, .62), (1.05, .10, .52), solid('blk', '#22222a', .5), g, .03); seven(METERS[int(round(k * 5))], (-.10, -.03, .64), .28, glow('num', '#ff5a3c', 5), g); text('M', (.38, -.03, .60), .20, solid('signtext#fbf3e0', '#fbf3e0', .5), g); [tube('pl', [(s * .35, .03, 0), (s * .35, .03, .2), (s * .35, .03, .4)], .025, steel(), g) for s in (-1, 1)]
+def confetti(g, k=0):   # falls from k 0 to 1
+    rg = np.random.default_rng(9); C = ['#e2574c', '#f3b10e', '#2f8d8f', '#fbf3e0', '#7a4fa0', '#e58aa0']
+    for i in range(130): z = (rg.uniform(0, 2.6) - k * 1.5) % 2.6; o = box((rg.uniform(-1.9, 1.9) + .05 * math.sin(z * 5 + i), rg.uniform(-.5, .9), z), (.045, .004, .030), solid('cf' + str(i % 6), C[i % 6], .5), g, 0); o.rotation_euler = (rg.uniform(0, 6) + k * 9, rg.uniform(0, 6) + k * 6, rg.uniform(0, 6))
+S2 = ['87', '500', '501', '502']
+def score2(g, k=0): seven(S2[int(round(k * 3))], (0, 0, 0), .28, glow('num', '#ff5a3c', 5), g)
+def cushion(g, k=0): ball('cushion', (0, 0, 0), V(.17, .13, .22), cloth('cush', '#e23a30', kind='plain', bump=.3, rough=.5), g, seg_=48); a = np.linspace(0, 2 * np.pi, 40); tube('cushband', np.stack([.172 * np.cos(a), .132 * np.sin(a), 0 * a], 1)[:-1], .010, solid('machw', '#f5ecd8', .4), g, 10, True)
+def hole(g, k=0):   # a hole straight through machine and wall, daylight behind
+    a = np.linspace(0, 2 * np.pi, 22, endpoint=False); rg = np.random.default_rng(2); r = 1 + rg.uniform(-.16, .16, 22); P = np.stack([.26 * r * np.cos(a), 0 * a, .30 * r * np.sin(a)], 1); obj('holeo', np.concatenate([P, [[0, 0, 0]]]), [(i, (i + 1) % 22, 22) for i in range(22)], solid('blk', '#22222a', .5), smooth=False, parent=g); Q = P * .80 + V(0, -.004, 0); obj('holed', np.concatenate([Q, [[0, -.004, 0]]]), [(i, (i + 1) % 22, 22) for i in range(22)], glow('dayh', '#bfe2ff', 1.4), smooth=False, parent=g); [tube('crk', [tuple(P[i]), tuple(P[i] * 1.25 + V(.01, 0, .02)), tuple(P[i] * 1.5)], .006, solid('blk', '#22222a', .5), g, 6) for i in range(0, 22, 4)]
+def cane(g, k=0): tube('cane', [(0, 0, .02), (0, 0, -.18), (0, 0, -.44)], .014, pbr('dark', 'wood', '#5a3423', '#7d4e33', 1, .4, .5), g, 10); tube('caneh', curve([(0, 0, .02), (0, -.01, .07), (0, -.06, .07), (0, -.07, .03)], 14), .014, pbr('dark', 'wood', '#5a3423', '#7d4e33', 1, .4, .5), g, 10)
+def paper_w(g, k=0): pass
+def smithcar(g, k=0): carprop(g, 0, '#2f8d8f')
+def tape(g, k=0): box((.0, -.02, .02), (.055, .010, .075), solid('tape', '#e6cf9a', .3, coat=.4), g, .003)
+def bigphone(g, k=0):   # messages to Mum
+    box((0, 0, 0), (.40, .035, .76), solid('phb', '#22222a', .3, coat=.6), g, .05); y = -.020; box((0, y, 0), (.36, .006, .70), glow('scrm', '#f2ede2', .9), g, .03); text('MUM', (0, y - .006, .29), .045, solid('ptm', '#22222a', .6), g); n = int(round(k * 3))
+    L = [(('CAN YOU PICK UP', 'THE REFRIGERATOR?'), 'DONE.'), (('DID YOU DELIVER', 'THE SOFA?'), 'YEAH.'), (('ARE YOU COMING HOME', 'FOR DINNER?'), 'BUSY.')]
+    for i in range(3):
+        if i > n: break
+        z = .20 - .19 * i; box((-.035, y - .005, z), (.255, .006, .075), solid('bubm', '#cfe3dc', .7), g, .015); [text(s, (-.035, y - .011, z + .015 - .030 * j), .021, solid('ptm', '#22222a', .6), g) for j, s in enumerate(L[i][0])]
+        if i < n or n == 3 or True: box((.105, y - .005, z - .085), (.105, .006, .045), solid('bubj', '#5b8fd8', .7), g, .015); text(L[i][1], (.105, y - .011, z - .087), .024, solid('signtext#fbf3e0', '#fbf3e0', .5), g)

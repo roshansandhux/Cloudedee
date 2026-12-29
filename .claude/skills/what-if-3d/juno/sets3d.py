@@ -87,9 +87,10 @@ def plane(parent=None):
     a = np.linspace(0, 2 * np.pi, 28, endpoint=False)
     for x, y in ((-2.9, 0), (.4, -.75), (.4, .75)): tube('leg', [(x, y, .2), (x, y, .7), (x, y, 1.2)], .045, st, g); [tube('pwh', V(x, y + s * .11, .19) + np.stack([np.cos(a), 0 * a, np.sin(a)], 1) * .125, .065, solid('tyre', '#1d1d24', .8), g, 12, True) for s in (-1, 1)]
     return g
-def runway():
+def runway(fly=True):   # fly=False: without the airplane
     box((0, 0, -.05), (120, 9.5, .1), pbr('road', 'asphalt', '#3e3e47', '#5b5a62', 1, .8, .7), bev=0); box((0, 40, -.09), (200, 90, .1), pbr('grassy', 'plaster', '#64803c', '#8fa04e', 3, .8, .95), bev=0); [box((x, -.9, .003), (1.5, .14, .006), solid('paintline', '#e9e2d2', .8), bev=0) for x in np.arange(-14, 14, 2.6)]; box((0, 4.4, .003), (120, .12, .006), solid('paintline', '#e9e2d2', .8), bev=0)
-    p = plane(); p.location = (1.35, 1.5, 0); gl = glow('rl', '#8fd0ff', 6); [ball('rl', (x, 4.65, .08), .055, gl, seg_=12) for x in np.arange(-14, 15, 1.4)]
+    if fly: p = plane(); p.location = (1.35, 1.5, 0)
+    gl = glow('rl', '#8fd0ff', 6); [ball('rl', (x, 4.65, .08), .055, gl, seg_=12) for x in np.arange(-14, 15, 1.4)]
     st = pbr('stonew', 'plaster', '#d8cbb4', '#e8ddc8', 2, .3, .7); box((-9.5, 22, 1.3), (14, 3, 2.6), st, bev=.05); box((-9.5, 20.45, 1.4), (13, .1, 1.1), solid('glass', '#6e8a96', .08, coat=1), bev=0); tube('tower', [(-17, 21, 0), (-17, 21, 2.6), (-17, 21, 5.4)], [.7, .6, .75], st, None, 32); tube('cab', [(-17, 21, 5.4), (-17, 21, 6.0), (-17, 21, 6.6)], [1.0, 1.2, 1.25], solid('glass', '#6e8a96', .08, coat=1), None, 32); ball('troof', (-17, 21, 6.7), V(1.4, 1.4, .25), solid('troof', '#c8342c', .5)); r_ = np.random.default_rng(3); [ball('hill', (x, 60 + r_.uniform(-6, 10), -2), V(12, 8, r_.uniform(5, 9)), pbr('hillm', 'plaster', '#7d9a6a', '#93ab7e', .3, .2, .95)) for x in np.arange(-60, 61, 13)]
     sun((-.62, -.80, .42), 4.6, (1, .76, .52)); sky('#b7bfd8', .85); return (-1.1, -7.6, .85), (-.2, .6, 1.62), 30
 
