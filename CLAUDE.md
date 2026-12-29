@@ -211,7 +211,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 
 ### NEXT film after the superpower film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
 - `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices not recorded.
-- At our reading speed the full text is about 29 minutes and about 15,000 credits; 18 minutes is about 2,700 words and 9,000 credits.
+- `script.md` = the owner's choice (2026-12-29): shortened to 18 minutes (197 lines, a01-p14, 2,686 words, about 8,600 credits). Wait for the owner's OK on the text and for credits before recording. The full text would be 29 minutes.
 
 ### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (about 18:00; voices recorded, pictures not started)
 - `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16). Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
