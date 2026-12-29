@@ -117,3 +117,41 @@ def pack_plates(g, k=0):   # the little compartment is open: metal plates with s
 def note(g, k=0): box((0, 0, 0), (.62, .008, .42), solid('notep', '#f7e9a8', .8), g, .004); [text(s, (0, -.008, z), .062, solid('inkb', '#2b3a8a', .7), g) for s, z in (('ADD ANOTHER PLATE', .08), ('AFTER THE HOLIDAYS', -.02))]; text('MUM  X', (.17, -.008, -.13), .055, solid('inkb', '#2b3a8a', .7), g)
 def plate(g, k=0): box((0, 0, 0), (.36, .05, .24), solid('ironb', '#3a3d4a', .32, .85), g, .012); text('15 YEARS', (0, -.030, 0), .05, solid('stk', '#f7e27a', .6), g)
 def extinguisher(g, k=0): r = solid('extr', '#d8362f', .25, coat=.9); tube('ex', [(0, 0, -.12), (0, 0, .0), (0, 0, .12)], .055, r, g, 24); ball('ext', (0, 0, .12), V(.055, .055, .045), r, g, seg_=24); tube('exn', [(0, 0, .15), (0, -.02, .19), (0, -.09, .19)], .014, solid('blk', '#22222a', .5), g, 10); box((0, -.056, 0), (.06, .004, .07), solid('exl', '#fbf3e0', .6), g, 0)
+def table_gloves(g, k=0): h = link(bpy.data.objects.new('tg', None)); h.parent = g; h.location = (-.14, -.02, .03); h.rotation_euler = (-1.45, 0, .2); h.scale = (1.3,) * 3; gloves(h); q = link(bpy.data.objects.new('tp', None)); q.parent = g; q.location = (.20, 0, .03); q.rotation_euler = (-1.40, 0, -.15); q.scale = (.85,) * 3; (plate(q) if k > .5 else None)
+def pot(g, k=0): st = steel(); box((0, 0, -.05), (1.1, .5, .06), solid('stv', '#33333c', .4), g, .01); a = np.linspace(0, 2 * np.pi, 40, endpoint=False); tube('pot', [(0, 0, 0), (0, 0, .09), (0, 0, .18)], .15, solid('potr', '#e2574c', .3, coat=.6), g, 32); ball('soup', (0, 0, .18), V(.135, .135, .012), solid('soup', '#f0a03a', .3, coat=.5), g, seg_=32); tube('spn', [(.02, 0, .18), (.09, -.03, .32), (.16, -.06, .46)], .012, pbr('ply', 'wood', '#b58a58', '#d9b07a', 1, .3, .6), g, 8)
+def tinypack(g, k=0):   # green backpack with a dinosaur
+    backpack(g, 0, '#6fa043'); d = solid('dino', '#f3b10e', .5); ball('dino', (0, -.185, .20), V(.065, .018, .045), d, g, seg_=20); ball('dh', (.055, -.190, .245), V(.034, .018, .028), d, g, seg_=16); ball('de', (.066, -.208, .252), .006, solid('blk', '#22222a', .5), g, seg_=8); [box((-.03 + .04 * i, -.190, .155), (.018, .012, .035), d, g, .004) for i in range(2)]
+def carprop(g, k=0, col='#d8362f'):
+    from sets3d import car
+    h = car(col, g); h.rotation_euler = (0, 0, math.pi / 2)
+def van_up(g, k=0):
+    from places_film import truck
+    t = truck('FAST PARCELS', col='#8e6bb0'); t.parent = g; t.scale = (.62,) * 3; t.rotation_euler = (0, 0, .0)
+def dozer(g, k=0):   # yellow bulldozer from its side
+    y, dk, st = solid('dozy', '#f0b01e', .4, coat=.4), solid('dozd', '#33333c', .7), steel()
+    for s in (-1, 1): box((0, s * .48, .22), (1.75, .28, .40), dk, g, .18); [ball('dw', (-.62 + .31 * i, s * .63, .22), V(.12, .03, .12), y, g, seg_=20) for i in range(5)]
+    box((.25, 0, .62), (1.05, .72, .46), y, g, .06); box((-.42, 0, .92), (.62, .74, .95), y, g, .05); box((-.42, -.375, 1.08), (.46, .02, .46), solid('glass', '#6e8a96', .08, coat=1), g, .01); box((-.42, 0, 1.43), (.72, .84, .07), dk, g, .02); tube('dex', [(.45, .15, .84), (.45, .15, 1.05), (.45, .15, 1.25)], .035, dk, g)
+    box((1.18, 0, .36), (.10, 1.45, .66), st, g, .03); [tube('da', [(.2, s * .52, .30), (.7, s * .52, .34), (1.14, s * .52, .34)], .045, y, g) for s in (-1, 1)]; text('28 T', (.28, -.372, .64), .20, solid('blk', '#22222a', .5), g)
+def sofa_p(g, k=0): sf = cloth('sofap', '#e2574c', bump=.6); box((0, 0, .22), (1.70, .58, .26), sf, g, .08); box((0, .22, .52), (1.70, .20, .56), sf, g, .09); [box((s * .86, 0, .36), (.20, .62, .44), sf, g, .08) for s in (-1, 1)]; [ball('sfst', (-.5 + i * .5, -.30, .22), V(.05, .008, .05), solid('stick', '#e2342c', .4, coat=.5), g, seg_=20) for i in ()]
+def rope(g, k=0): x = np.linspace(-3.2, 3.2, 60); tube('rope', np.stack([x, 0 * x, .012 * np.sin(x * 2)], 1), .026, cloth('rope', '#d9b98a', kind='twill', scale=.6, bump=1), g, 12); ball('knot', (0, 0, 0), V(.05, .045, .05), solid('stick', '#e2342c', .4, coat=.5), g, seg_=20)
+def mic(g, k=0): tube('micb', [(0, 0, -.06), (0, 0, .0), (0, -.01, .07)], .016, solid('blk', '#22222a', .5), g); ball('mich', (0, -.012, .10), .034, solid('micg', '#8a8a96', .4, .6), g, seg_=20); box((0, -.012, .055), (.055, .055, .035), solid('stick', '#e2342c', .4, coat=.5), g, .006)
+def butterfly(g, k=0):   # k 0..1: wings up and down
+    a = .25 + 1.0 * abs(math.sin(k * math.pi)); og = solid('bfo', '#f08a24', .5); b = solid('blk', '#22222a', .5); tube('bb', [(0, -.02, .0), (0, 0, .004), (0, .02, .008)], .005, b, g, 8)
+    for s in (-1, 1):
+        h = link(bpy.data.objects.new('bw', None)); h.parent = g; h.rotation_euler = (0, -s * a, 0); ball('w1', (s * .040, .010, 0), V(.036, .026, .002), og, h, seg_=20); ball('w2', (s * .030, -.020, 0), V(.025, .020, .002), solid('bfy', '#f3c22e', .5), h, seg_=20); ball('w3', (s * .062, .014, .001), V(.010, .008, .002), solid('mat', '#fbf3e0', .7), h, seg_=10)
+def tyre(g, k=0): a = np.linspace(0, 2 * np.pi, 32, endpoint=False); tube('wh', np.stack([.13 * np.cos(a), .13 * np.sin(a), 0 * a + .058], 1), .058, solid('tyre', '#1d1d24', .8), g, 12, True)
+def flower(g, k=0): tube('stm', [(0, 0, -.10), (0, 0, 0), (.01, 0, .10)], .006, solid('green', '#557f35', .7), g, 8); [ball('pt', (.01 + .026 * math.cos(b), -.004, .11 + .026 * math.sin(b)), V(.017, .008, .017), solid('fl2', '#e58aa0', .6), g, seg_=12) for b in np.arange(0, 6.2, 1.05)]; ball('pc', (.01, -.010, .11), .014, solid('fl1', '#f3b10e', .6), g, seg_=12)
+def handbag(g, k=0): box((0, 0, 0), (.20, .09, .15), solid('hbag', '#7a3d62', .45, coat=.3), g, .03); a = np.linspace(0, np.pi, 20); tube('hbh', np.stack([.06 * np.cos(a), 0 * a, .075 + .07 * np.sin(a)], 1), .008, solid('hbag', '#7a3d62', .45, coat=.3), g, 8); ball('hbc', (0, -.048, .03), .012, brass(), g, seg_=12)
+def pinkgloves(g, k=0): [glove(link_(g, (s * .055, 0, 0), .55), s, '#f07aa8') for s in (-1, 1)]
+def link_(g, loc, sc): h = link(bpy.data.objects.new('lk', None)); h.parent = g; h.location = loc; h.scale = (sc,) * 3; return h
+def carton_s(g, k=0): carton(g)
+def phone_s(g, k=0): box((0, -.01, .0), (.055, .018, .115), solid('phb', '#22222a', .3, coat=.6), g, .008)
+def tower(g, k=0):   # a whole apartment in one trip
+    wd = pbr('ply', 'wood', '#b58a58', '#d9b07a', 1, .3, .6); box((0, 0, .03), (1.7, .7, .05), wd, g, .01); h = link_(g, (0, 0, .05), .9); sofa_p(h); q = link_(g, (-.48, .0, .72), .75); bigfridge(q); t = link_(g, (.40, -.05, .74), .9); telly(t); c = link_(g, (.35, 0, 1.36), 1.1); carton(c); c = link_(g, (.05, .02, .74), .8); carton(c); l = link_(g, (.62, .05, 1.36), 1); tube('lmp', [(0, 0, 0), (0, 0, .25), (0, 0, .5)], .015, steel(), l); ball('lsh', (0, 0, .55), V(.14, .14, .11), solid('lshp', '#f3b10e', .6), l)
+def desks(g, k=0):
+    for i in range(16): bench(link_(g, (-.62 + .42 * (i % 4), .02, .02 + .50 * (i // 4)), .62))
+def tractor(g, k=0):
+    gn, rb, ye = solid('trg', '#3f9a4b', .35, coat=.6), solid('tyre', '#1d1d24', .8), solid('try', '#f3c22e', .4); a = np.linspace(0, 2 * np.pi, 36, endpoint=False)
+    for x, r in ((-.45, .34), (.55, .20)):
+        for s in (-1, 1): tube('tw', np.stack([x + (r - .07) * np.cos(a), 0 * a + s * .33, r + (r - .07) * np.sin(a)], 1), .09, rb, g, 12, True); ball('th', (x, s * .36, r), V(r * .42, .05, r * .42), ye, g, seg_=20)
+    box((.30, 0, .52), (.95, .40, .34), gn, g, .06); box((-.42, 0, .80), (.56, .50, .10), gn, g, .04); [tube('tp', [(-.66 + .5 * i, s * .22, .82), (-.66 + .5 * i, s * .22, 1.1), (-.66 + .5 * i, s * .22, 1.36)], .018, gn, g) for i in range(2) for s in (-1, 1)]; box((-.42, 0, 1.38), (.66, .56, .06), ye, g, .02); tube('tex', [(.48, .10, .68), (.48, .10, .85), (.48, .10, 1.05)], .025, solid('blk', '#22222a', .5), g)

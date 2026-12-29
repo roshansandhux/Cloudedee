@@ -19,6 +19,7 @@ def env(who, t):   # loudness of a speaker's voice now, 0..1
 class Layers:
     def __init__(s, sid):
         s.D = f'{P}/layers/{"d_" if DRAFT else ""}{sid}'; s.J = json.load(open(s.D + '/setup.json')); z = np.load(s.D + '/bg.npz'); s.bg = z['c'].astype('f4'); iz = 1 / z['z'].astype('f4'); W_ = iz.shape[1]; q = max(1, W_ // 480); m = cv2.resize(iz, (iz.shape[1] // q, iz.shape[0] // q), interpolation=cv2.INTER_AREA); m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (23, 23))); s.z = 1 / cv2.resize(cv2.GaussianBlur(m, (0, 0), 17), (W_, iz.shape[0]), interpolation=cv2.INTER_LINEAR); s.L = {}; s.R = np.array(s.J['rot'], 'f8'); s.C = np.array(s.J['pos'], 'f8'); s.names = set(os.listdir(s.D))
+        raw = z['z'].astype('f4'); hh, ww = raw.shape; yy, xx = np.mgrid[0:hh, 0:ww].astype('f4'); f_ = s.J['f']; r = np.array(s.J['rot'], 'f4')[2]; hi = s.J['pos'][2] + raw * (r[0] * (xx - ww / 2) / f_ - r[1] * (yy - hh / 2) / f_ - r[2]); s.ground = cv2.GaussianBlur((hi < .06).astype('f4'), (0, 0), max(.6, ww / 1600))
     def has(s, n): return n + '.npz' in s.names
     def __call__(s, n):
         if n not in s.L: z = np.load(f'{s.D}/{n}.npz'); s.L[n] = {k: z[k].astype('f4') for k in z.files}
@@ -63,7 +64,11 @@ def frame(C, t):   # t = film time
             if '*' in ps: b, n = ps.split('*'); n = int(n); ps = f'{b}+{int((T - t0) * n * q.get("pace", 1.1)) % n}'
         acts.append((e1[2], i, A, q, ps, e0, e1))
         if G.has(f'shadow_{i}_{ps}'):   # shadows lie in the place, so they move with it
-            s = soft(G(f'shadow_{i}_{ps}'), H); e2 = G.eye(p1); k = e0[2] / e2[2]; sh = proj(e2) - proj(e0) * k; put(bg, s['c'], np.array([[2 * k, 0, s['at'][0] * k + sh[0]], [0, 2 * k, s['at'][1] * k + sh[1]]]))
+            s = soft(G(f'shadow_{i}_{ps}'), H); e2 = G.eye(p1); k = e0[2] / e2[2]; sh = proj(e2) - proj(e0) * k; M_ = np.array([[2 * k, 0, s['at'][0] * k + sh[0]], [0, 2 * k, s['at'][1] * k + sh[1]]])
+            if q.get('path') and A['who'] and hasattr(G, 'ground'):   # somebody who walks: his shadow stays on the ground, it never climbs along on things he has passed
+                if 'g' not in s: h_, w2 = s['c'].shape[:2]; gx, gy = (np.arange(w2) * 2 + int(s['at'][0])).clip(0, W - 1), (np.arange(h_) * 2 + int(s['at'][1])).clip(0, H - 1); g = G.ground[np.ix_(gy, gx)]; a = s['c'] * g[..., None]; n = cv2.GaussianBlur(cv2.erode(g, np.ones((max(3, W // 200),) * 2)), (0, 0), W / 55); s['g'] = (a * np.clip((n - .50) / .45, 0, 1)[..., None]).astype('f4')
+                keep = bg.copy(); put(bg, s['g'], M_); bg[:] = keep + (bg - keep) * G.ground[..., None]
+            else: put(bg, s['c'], M_)
     # the camera really moves: every point of the place slides by its own depth
     if 'gx' not in frame.__dict__ or frame.gx.shape != (H, W): frame.gx, frame.gy = np.meshgrid(np.arange(W, dtype='f4'), np.arange(H, dtype='f4'))
     if abs(d).max() > 1e-5:
@@ -104,7 +109,11 @@ def timeline(CUTS):
     for i, c in enumerate(CUTS): c['t0'] = w(c['at']) if i else 0.
     for a, b in zip(CUTS, CUTS[1:] + [None]): a['t1'] = b['t0'] if b else END; assert a['t1'] > a['t0'], ('order', a['at'])
     return CUTS
-def text_over(im, C, t): return im
+def text_over(im, C, t):   # old=1: a home video from years ago
+    if not C.get('old'): return im
+    H, W = im.shape[:2]; a = im.astype('f4'); l = a @ np.array([.3, .59, .11], 'f4'); a = a * .62 + l[..., None] * .38; a = a * np.array([1.05, .99, .84], 'f4') + np.array([10, 7, 2], 'f4'); y = int((t * .23 % 1.3) * H); a[max(0, y):max(0, y + H // 40)] *= 1.05; a[::max(2, H // 270)] *= .965; a[:, :, 0] = np.roll(a[:, :, 0], max(1, W // 960), 1)
+    b = round(H * 34 / 1080); a[:b] = 0; a[-b:] = 0; im = np.clip(a, 0, 255).astype('u1').copy(); k = H / 1080; cv2.circle(im, (int(110 * k), int(120 * k)), int(17 * k), (235, 60, 45), -1, cv2.LINE_AA) if t % 1 < .6 else 0; cv2.putText(im, 'PLAY', (int(145 * k), int(137 * k)), cv2.FONT_HERSHEY_DUPLEX, 1.5 * k, (250, 245, 230), max(1, round(3 * k)), cv2.LINE_AA)
+    return im
 if __name__ == '__main__':
     import shots; CUTS = timeline(shots.CUTS); END_ = min(END, w(shots.STOP)) if getattr(shots, 'STOP', None) else END; CUTS = [c for c in CUTS if c['t0'] < END_ - .02]; CUTS[-1]['t1'] = END_; cmd = sys.argv[2]
     if cmd == 'list': [print(f"{c['t0']:7.2f} {c['t1'] - c['t0']:5.2f}  {c['s']:6} {c['at']}") for c in CUTS]; print(len(CUTS), 'cuts, mean', round(END_ / len(CUTS), 2))
@@ -112,7 +121,7 @@ if __name__ == '__main__':
         ts = [c['t0'] + (c['t1'] - c['t0']) * .6 for c in CUTS] if sys.argv[4] == 'all' else [w(x) if x[0].isalpha() else float(x) for x in sys.argv[4].split(',')]; I = []
         for t in ts:
             c = [c for c in CUTS if c['t0'] <= t][-1]
-            try: im = grade(frame(c, t), 1); im = cv2.resize(im, (640, 360), interpolation=cv2.INTER_AREA) if len(ts) > 1 else im
+            try: im = text_over(grade(frame(c, t), 1), c, t); im = cv2.resize(im, (640, 360), interpolation=cv2.INTER_AREA) if len(ts) > 1 else im
             except (FileNotFoundError, ValueError, StopIteration) as e: im = np.zeros((360, 640, 3), 'u1'); print('missing', c['s'], str(e)[-60:])
             im = im.copy(); len(ts) > 1 and cv2.putText(im, f"{c['s']} {t:.2f}", (8, 30), 0, .6, (255, 255, 0), 2); I.append(im)
         n = min(4, len(I)); I += [np.zeros_like(I[0])] * (-len(I) % n); cv2.imwrite(sys.argv[3], np.concatenate([np.concatenate(I[k:k + n], 1) for k in range(0, len(I), n)])[..., ::-1], [1, 88])
@@ -122,5 +131,5 @@ if __name__ == '__main__':
             c = CUTS[j]; f0, f1 = round(c['t0'] * FPS), round(c['t1'] * FPS); fn = f'{O}/{j:04d}.mp4'
             if os.path.exists(fn): continue
             G = layers(c['s']); H, W = G.bg.shape[:2]; ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'veryfast' if DRAFT else 'fast', '-threads', '1', '-pix_fmt', 'yuv420p', '-f', 'mp4', fn + '.tmp'], stdin=subprocess.PIPE)
-            for i in range(f0, f1): ff.stdin.write(grade(frame(c, i / FPS), i).tobytes())
+            for i in range(f0, f1): ff.stdin.write(text_over(grade(frame(c, i / FPS), i), c, i / FPS).tobytes())
             ff.stdin.close(); assert ff.wait() == 0; os.rename(fn + '.tmp', fn); print(j, c['s'], f1 - f0, flush=True)

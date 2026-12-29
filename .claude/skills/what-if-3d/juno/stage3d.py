@@ -73,7 +73,7 @@ def build_setup(sid, Q):
     def shadow(n, al):
         for o in al: o.visible_camera = False
         only_people(place, True); b = box_of(al, .06)
-        if b[1] - b[0] > .004 and b[3] - b[2] > .004: crop(b); S.render.resolution_x, S.render.resolution_y = W // 2, H // 2; fg, t = shoot(tmp); note('shadow', t)
+        if b[1] - b[0] > .004 and b[3] - b[2] > .004: crop(b); S.render.resolution_x, S.render.resolution_y = W // 2, H // 2; S.cycles.samples = 5; fg, t = shoot(tmp); S.cycles.samples = SPP; note('shadow', t)
         else: fg = np.zeros((2, 2, 4), 'f4')
         S.render.resolution_x, S.render.resolution_y = W, H; [setattr(o, 'is_shadow_catcher', False) for o in place]; np.savez(f'{D}/{n}.npz', c=fg.astype('f2'), at=(round(b[0] * W), H - round(b[3] * H)))
     for A in Q['actors']:
