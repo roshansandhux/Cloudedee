@@ -203,6 +203,13 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Send the first minute in final quality before the rest is finished, so the owner can ask for changes early.
 - Fast flights through a city need 11 to 14 key pictures (`fly(..., 14)`); with 6 the houses smear. Look at every place whose log says more than 5% holes.
 
+### Speed of the NEXT "What if..." film (owner's request, 2026-12-29)
+- Owner's words: "Increase the speed of video next time make like older superpowers video by sleep but make character big and make video and scripts fast every second there must be something happening on screen next time".
+- Pace like `sleep-powers`: a new shot about every 1.4 s (the Juno strength film has 2.9 s: too slow). Never more than 1 second without something new: a cut, movement, change of face, prop, joke, sound or camera move. Check the shot list for this before drawing.
+- Fast script: short sentences, a joke or surprise in almost every line, no slow explaining, short pauses between lines, brisk voice.
+- Characters big: head and shoulders or waist-up in most shots; wide shots only short.
+- The way of making it is also like `sleep-powers` (drawn characters move all the time there; the 3D layers of the Juno film limit movement). Juno stays the main character and must look like his master sheet. Show the first minute early.
+
 ### Single tracking shots in the NEXT "What if..." film (owner's request, 2026-12-29)
 - The owner wants to try "single track type of camera movement": one long shot without a cut, where the camera travels along with the character (beside, behind or in front, through doors and from place to place). Use it for some key scenes, mixed with the usual fast cuts.
 - Not for the Juno strength film: its shots were already planned. `film3d.py` only slides and zooms a little from one drawn position, so real tracking needs a place drawn from several positions along the path. Make a short test first and measure the drawing time.
