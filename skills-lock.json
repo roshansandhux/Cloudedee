@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "openchatcut": {
+      "commit": "f992924ed294a2488b8f558b9ce2fa90c7329c13",
+      "computedHash": "82e01ff2cf05fbcccbb0697cd4d650bfdcdcef16034e245b51d0e18e20f2a760",
+      "skillPath": "skills/openchatcut/SKILL.md",
+      "source": "0xsline/OpenChatCut",
+      "sourceType": "github"
+    },
+    "openfilm": {
+      "commit": "f9d834cfca7bb93f994acdc6a1d111c9804945ea",
+      "computedHash": "70eecf8311f639b7413f08392093bf7ca026056e5807f4f72b6fa398fddb6aac",
+      "skillPath": "skills/openfilm/SKILL.md",
+      "source": "openfilm/openfilm",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
