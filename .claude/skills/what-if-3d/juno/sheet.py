@@ -11,6 +11,12 @@ cam = bpy.data.cameras.new('c'); c = link(bpy.data.objects.new('c', cam)); S.cam
 if mode == 'views':
     for i, a in enumerate((0, 40, 90, 180)): build('pockets', 'smug', LEG, math.radians(a), (-1.02 + .68 * i, 0, 0))
     W, HH, cam.ortho_scale, z = 1680, 800, 2.75, H / 2 - .0
+elif mode == 'cast':
+    from cast3d import person
+    who = (os.environ.get('WHO') or 'kid:hands:happy,leo:onehand:smug,juno:pockets:smug,mum:hands:happy,dad:talk:happy,grandma:hands:calm,champ:hands:smug,smith:onehand:doubt').split(','); x = 0; X = []
+    for q in who: n, p_, e_ = q.split(':'); g_ = {'champ': .40, 'kid': .20, 'baby': .16}.get(n, .28); x += g_; X.append(x); x += g_
+    for q, a in zip(who, X): n, p_, e_ = q.split(':'); person(n, p_, e_, math.radians(float(os.environ.get('TURN', 6)) * (1 if a < x / 2 else -1)), (a - x / 2, 0, 0))
+    W, HH, cam.ortho_scale, z = int(1000 * x / 1.62), 1000, x if x > 1.62 else 1.62, .76
 elif mode == 'poses':
     for i, (n, e, a) in enumerate((('onehand', 'smug', 12), ('hands', 'calm', -20), ('talk', 'happy', 15), ('wave', 'happy', -10), ('walk', 'smug', 50), ('lift', 'worry', 0))): build(n, e, LEG, math.radians(a), (-1.75 + .70 * i, 0, 0))
     W, HH, cam.ortho_scale, z = 1680, 560, 4.25, H / 2 + .02

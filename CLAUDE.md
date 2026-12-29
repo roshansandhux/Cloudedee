@@ -208,6 +208,8 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Faces: calm smug happy doubt worry shock angry, plus `blink` and `look`. Poses: pockets, onehand (one hand out), hands (both out), talk, wave, walk, lift; a pose is only a list of joint positions, so new ones are easy.
 - `sheet.py OUT.png views|faces|poses|POSE` = check pictures, `save_blend.py juno.blend` = editable Blender file (55 MB, not in git), `movie.py` + `grade.py` = the film look the owner asked for: erosion noise, PBR materials, wave shader, haze, volumetric clouds, motion blur, colour grade.
 - The superpower film keeps the old drawn hero.
+- `cast3d.py` = the other people in the same style: `person(name, pose, face, turn, loc)` with juno, kid (6), baby, leo, mum, dad, grandma, champ (strongest man), smith (locksmith). `places.py` = materials (brick, tiles, plaster, asphalt, wood), shops, trees, lamps, bicycles and the rack; `scene01.py` = first picture of the film (Juno carries twelve bicycles).
+- The owner said "don't ask questions, just make" (2026-12-29): choose sensibly and go on; still ask before installs, buying anything, and never approve in the studio for them.
 
 ### NEXT film after the superpower film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
 - `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices not recorded.
