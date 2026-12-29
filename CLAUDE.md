@@ -213,15 +213,17 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - **Light 3D method (use this for the Juno film):** `puppet.py SPEC.json OUTDIR` (Blender python) draws the place once, then per person one shadow and body per gesture step, and heads per face x mouth x blink; `play.py OUTDIR TIMELINE.json OUT.mp4 [fps]` (normal python3) joins them with breathing, nods, blinks, mouth (from `talk` times or a 60 per second loudness list `env`), camera and film colours. Examples: `example/talk-*.json`. Measured on one busy core at 1280x720: body 9 s, shadow 14 s, head 3 s, so a 5 s talking shot took about 9 minutes instead of about 2 hours. The camera only zooms and slides in 2D within a shot; walking and real camera flights still need more pictures.
 - The owner said "don't ask questions, just make" (2026-12-29): choose sensibly and go on; still ask before installs, buying anything, and never approve in the studio for them.
 
-### NEXT film after the superpower film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
+### NEXT film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
 - `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices not recorded.
 - `script.md` = the owner's choice (2026-12-29): shortened to 18 minutes (197 lines, a01-p14, 2,686 words, about 8,600 credits). Wait for the owner's OK on the text and for credits before recording. The full text would be 29 minutes.
 
-### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (about 18:00; voices recorded, pictures not started)
-- `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16). Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
-- Restore `vo.wav`: `python3 level.py`. `join.py` = pauses, speed and loudness per line. `align.py` = word times for a recording that came without them (used for one pack, lines l01-l12 and m01).
-- **Owner's choice (2026-12-28): Version A** = drawn 2D characters in detailed 3D places, no fully 3D characters. `style-3d.md` = guide for movement, light, air and lenses; its skin, thread and fur notes do not apply.
-- Names: Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo, Mr. Wilson = the regular Mr. Pickett; new: Lily (5, later 7), Biscuit the dog with a thinking voice, squirrel, Mum, David (Dad), teacher. Use drone and film camera moves, `premium`, and the look upgrades below.
+### Standalone (not Cloudedee canon): "What If Every Time You Slept, You Gained a New Superpower?" (17:56)
+- `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16), `youtube.md` = titles, description, chapters. Narrator Hugo. Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
+- Owner's choice "Version A": drawn 2D characters in detailed 3D places, 60 fps. `p1.js`-`p6.js` = shots tied to words, `plates.js`, `sets.py`, `cast.js`, `kit.js`, `fast.js`, `audio.js`.
+- Restore `vo.wav`: `python3 level.py`. `join.py` = pauses, speed and loudness per line. `align.py` = word times for a recording that came without them (lines l01-l12 and m01). Rebuild: `JOBS=4 THREADS=1 bash scripts/build.sh PROJECT plates`, then `picture` (about 5 hours), then `sound`.
+- Names: Finn = `hero` Pip, Leo = Finn, Grandma Rose = Nana Bo, Mr. Wilson = the regular Mr. Pickett; new: Lily (5, later 7), Biscuit the dog with a thinking voice, squirrel, Mum, David (Dad), teacher.
+- Story facts: whatever a family member draws becomes the next power; Nana drew for Dad and Pip, now Lily draws; the drawer has to believe in it; Grandpa gave his healing power to newborn Dad; Pip gives one away to Lily; last joke: Biscuit becomes a dinosaur.
+- Signs drawn in a shot must be hidden before a close zoom, or they are cut off at the edge.
 
 ### Short: "What If Every Time You Slept, You Got a New Superpower?" (1:04, 9:16)
 - `.claude/skills/what-if-3d/projects/sleep-short`: upright trailer of the superpower film, 60 fps, big captions, ends with "More full videos are coming soon. Subscribe now!" (new Hugo line `voice/cta.mp3`, 53 credits, final).
