@@ -1,0 +1,3 @@
+{"set":"keyshop","W":1280,"spp":16,"people":[
+{"id":"s","name":"smith","loc":[0.95,0.15,0],"turn":-28,"poses":["hands","hands>talk:6","talk"],"faces":["shock","worry"]},
+{"id":"j","name":"juno","loc":[-0.25,-0.55,0],"turn":28,"poses":["pockets","pockets>onehand:5","onehand"],"faces":["smug","happy"]}]}
