@@ -203,6 +203,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Send the first minute in final quality before the rest is finished, so the owner can ask for changes early.
 - Fast flights through a city need 11 to 14 key pictures (`fly(..., 14)`); with 6 the houses smear. Look at every place whose log says more than 5% holes.
 
+### Single tracking shots in the NEXT "What if..." film (owner's request, 2026-12-29)
+- The owner wants to try "single track type of camera movement": one long shot without a cut, where the camera travels along with the character (beside, behind or in front, through doors and from place to place). Use it for some key scenes, mixed with the usual fast cuts.
+- Not for the Juno strength film: its shots were already planned. `film3d.py` only slides and zooms a little from one drawn position, so real tracking needs a place drawn from several positions along the path. Make a short test first and measure the drawing time.
+
 ### Music in every "What if..." film (owner's request, 2026-12-29)
 - Same style and same volume as before, but it must play **without a break** from start to end. `scripts/sound.py` does this by itself (`flow()`): one clock, moods change on the next bar, a `silence` cue only takes the drums away. Old way: `music_flow: false` in `audio.js`.
 - `MUSIC=file.wav` in front of `sound.py` also saves the music alone, to check for stops.
