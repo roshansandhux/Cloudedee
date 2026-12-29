@@ -221,6 +221,14 @@ Second list from the owner (same day), to build together with the six above:
 Blender (Cycles) can do all of these for the sets; steam, rain and reflections of the drawn characters must also work in `engine/film.js` and with the `fly` camera moves.
 Make a short test and show it to the owner before the full film; tell them how much longer the render gets.
 
+### What If Studio: preview and approval system for 3D films (owner's standing rule, 2026-12-29)
+- Lives only on the owner's PC: project folder `claude/whatif-studio` (start: `Start What If Studio.cmd`, page http://localhost:4173/). Use it for every fully 3D Blender film; do not build a second one. Saved pictures: `~/whatif-studio-cache`.
+- Order: scene scripts -> .blend per scene -> storyboard -> 640x360 preview at 15 fps, 4 samples, with voice, music and sounds -> the owner approves -> final 1920x1080 at 30 fps.
+- **Never approve scenes or start the final render for the owner**, not even with a script on a copy: only they press those buttons.
+- New film: `node studio.mjs new NAME`, one `scenes/*.py` per scene with `build(ctx)` (copy `template/scene.py`), length, narration and sounds in `project.json`; `kit/street.py` = Pip and the street. `node studio.mjs status|requests|preview|resolve|wait NAME [scene]`.
+- "Do my scene requests" = read `studio.mjs requests NAME`, change only those scenes, `preview` them, then `resolve`.
+- Tested 2026-12-29 on a practice copy: approval lock, one-scene updates, and checks catch floating, missing material, collision, loose arm, bad framing, too long narration. The final render has not been run yet.
+
 ### Installed skills (`.claude/skills/`)
 - `what-if-3d` (ours): full "What if..." videos from a script and a voiceover, 1920x1080 MP4. Main character (chosen by the owner): `hero`, white round head, backwards yellow snapback, blue hoodie. Others: Juno, Nana Bo, Mr. Pickett; with real sun shadows inside 3D sets rendered by Blender;
   coral/teal/mustard/plum palette; sounds and music from maths. Read its `SKILL.md`; style notes of the owner's screenshots in `references/style-study.md`; example `projects/sample-shadow` (10 s, narrator Hugo, 101 credits, voice is final).
