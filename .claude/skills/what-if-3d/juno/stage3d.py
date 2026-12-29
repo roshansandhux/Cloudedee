@@ -45,14 +45,16 @@ def kids(o): return [o] + [x for c in o.children for x in kids(c)]
 def hands_of(r):   # centre of each hand in the person's own space, left of the picture first
     bpy.context.view_layer.update(); inv = r.matrix_world.inverted(); C = [sum((inv @ o.matrix_world @ v.co for v in o.data.vertices), Vector()) / len(o.data.vertices) for o in kids(r) if o.name.startswith('hand')]; return sorted(C, key=lambda c: c.x)
 def dress(r, A, U):
-    if A.get('gloves'):   # worn garden gloves: only the colour of the hands changes
+    if A.get('gloves'):   # worn garden gloves: only the colour of the hands changes (1 = yellow, or a colour)
+        gc = A['gloves'] if isinstance(A['gloves'], str) else '#f3c21a'
         for o in kids(r):
-            if o.name.startswith('hand'): o.data.materials.clear(); o.data.materials.append(cloth('wornglove', '#f3c21a', kind='twill', scale=1.2, bump=.6))
+            if o.name.startswith('hand'): o.data.materials.clear(); o.data.materials.append(cloth('wornglove' + gc, gc, kind='twill', scale=1.2, bump=.6))
     for h in A.get('hold', []):
         fn, side, off = (list(h) + [(0, 0, 0)])[:3]; g = link(bpy.data.objects.new('hold', None)); g.parent = r; C = hands_of(r); c = Vector((0, 0, U)) if side is None else C[0 if side == 'L' else -1]; g.location = c + Vector(off); (fn if callable(fn) else getattr(props3d, fn))(g, 0)
+NEED = json.load(open(P_ + '/layers/need.json')) if os.path.exists(P_ + '/layers/need.json') else {}
 def build_setup(sid, Q):
-    D = f'{P_}/layers/{"d_" if DRAFT else ""}{sid}'; os.makedirs(D, exist_ok=True); tm = {}; todo = lambda n: not os.path.exists(f'{D}/{n}.npz'); note = lambda k, t: tm.__setitem__(k, round(tm.get(k, 0) + t, 1))
-    if os.path.exists(D + '/ok') : print(sid, 'kept', flush=True); return
+    D = f'{P_}/layers/{"d_" if DRAFT else ""}{sid}'; os.makedirs(D, exist_ok=True); tm = {}; NQ = NEED.get(sid); todo = lambda n: (NQ is None or n in NQ) and not os.path.exists(f'{D}/{n}.npz'); note = lambda k, t: tm.__setitem__(k, round(tm.get(k, 0) + t, 1))
+    if (NQ is not None and os.path.exists(D + '/bg.npz') and not any(todo(n) for n in NQ)) or (NQ is None and os.path.exists(D + '/ok')): print(sid, 'kept', flush=True); return
     fn = Q['set']; raw = getattr(sets3d, fn) if isinstance(fn, str) else fn; res = {}
     def make():
         r = raw(**Q.get('args', {})); Q.get('dress') and Q['dress'](); res['c'] = Q.get('cam') or r; return res['c']
@@ -98,11 +100,18 @@ def build_setup(sid, Q):
                     if (m or bl) and yaw not in full: continue
                     n = f'head_{pid}_{e}_{yaw}_{"b" if bl else m}'
                     if not todo(n): continue
-                    root = link(bpy.data.objects.new('r', None)); root.rotation_euler = (0, 0, tr); root.location = loc; root.scale = (lk['size'],) * 3; g = link(bpy.data.objects.new('head', None)); g.parent = root; g.location = (0, 0, HZ + U0); g.rotation_euler = (math.radians(A.get('pitch', 0)), 0, math.radians(yaw)); head(g, face_of(e, m), lk, blink=bl); al = kids(root); b = box_of(al, .008); crop(b); fg, t = shoot(tmp); note('head', t); save(n, fg, b); [bpy.data.objects.remove(o) for o in al]
+                    root = link(bpy.data.objects.new('r', None)); root.rotation_euler = (0, 0, tr); root.location = loc; root.scale = (lk['size'],) * 3; g = link(bpy.data.objects.new('head', None)); g.parent = root; g.location = (0, 0, HZ + U0); g.rotation_euler = (math.radians(A.get('pitch', 0)), 0, math.radians(yaw)); head(g, face_of(e, m), lk, blink=bl); al = kids(root); b = box_of(al, .008); base = f'{D}/head_{pid}_{e}_{yaw}_0.npz'
+                    if (m or bl) and os.path.exists(base):   # only the mouth or the eyes change: draw that part and put it into the quiet face
+                        bpy.context.view_layer.update(); X, Z = ((-.165, .165), (-.100, .100)) if bl else ((-.100, .100), (-.205, -.055)); pr = [wcv(S, S.camera, g.matrix_world @ Vector((x, -math.sqrt(max(1e-4, .172 ** 2 - x * x * .9 - z * z * .9)) if abs(x) < .16 else -.02, z))) for x in np.linspace(*X, 9) for z in np.linspace(*Z, 7)]; b2 = (max(b[0], min(p.x for p in pr)), min(b[1], max(p.x for p in pr)), max(b[2], min(p.y for p in pr)), min(b[3], max(p.y for p in pr))); crop(b2); fg, t = shoot(tmp); note('part', t)
+                        q0 = np.load(base); c = q0['c'].astype('f4'); ax, ay = q0['at']; x0, y0 = round(b2[0] * W) - ax, max(0, min(H - fg.shape[0], H - round(b2[3] * H))) - ay; h_, w_ = fg.shape[:2]; u0, v0, u1, v1 = max(0, x0), max(0, y0), min(c.shape[1], x0 + w_), min(c.shape[0], y0 + h_); k = max(2, W // 240)
+                        yy, xx = np.mgrid[0:h_, 0:w_]; mk = np.clip(np.minimum(np.minimum(xx, w_ - 1 - xx), np.minimum(yy, h_ - 1 - yy)) / k, 0, 1)[..., None]; part = np.s_[v0 - y0:v1 - y0, u0 - x0:u1 - x0]; c[v0:v1, u0:u1] = c[v0:v1, u0:u1] * (1 - mk[part]) + fg[part] * mk[part]; np.savez(f'{D}/{n}.tmp.npz', c=c.astype('f2'), at=q0['at']); os.rename(f'{D}/{n}.tmp.npz', f'{D}/{n}.npz'); [bpy.data.objects.remove(o) for o in al]; continue
+                    crop(b); fg, t = shoot(tmp); note('head', t); save(n, fg, b); [bpy.data.objects.remove(o) for o in al]
         on(False)
     crop(None); S.render.film_transparent = False; open(D + '/ok', 'w').write('ok'); print(sid, 'done', tm, flush=True)
 if __name__ == '__main__':
     import glob; ALL = {}; [ALL.update(importlib.import_module(os.path.basename(f)[:-3]).SETUPS) for f in sorted(glob.glob(P_ + '/setups*.py'))]
+    if sys.argv[2] == 'list':
+        json.dump({k: [dict({x: a[x] for x in ('id', 'name', 'prop', 'steps', 'faces', 'yaws', 'full_yaws', 'noshadow') if x in a}, frames=[n for p in a.get('poses', []) for n, *_ in poses(p)]) for a in q['actors']] for k, q in ALL.items()}, open(P_ + '/layers/setups.json', 'w')); sys.exit()
     for sid in sys.argv[2].split(','):
         try: build_setup(sid, ALL[sid])
         except Exception: import traceback; print('ERROR', sid, traceback.format_exc()[-900:], flush=True)
