@@ -4,6 +4,7 @@ setup: set='keyshop' | function, args={}, cam=(pos, look, lens) or None, dress=f
 actor (person): id, name, loc, turn (degrees), poses=['hands','hands>talk:6','walk:12'], faces, yaws=[0], hold=[(prop, 'L'|'R'|None, offset)], free=1 (not hidden by the place: for people who move), scale
 actor (prop):   id, prop='key', loc, steps=n (prop function gets k = 0..1), free"""
 import sys, os, json, math, importlib; H_ = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H_); P_ = os.path.abspath(sys.argv[1]); sys.path.insert(0, P_)
+import squeeze
 import lite, sets3d, props3d, poses3d; from lite import *; import juno; from juno import build
 from cast3d import PEOPLE
 from juno import FACES, POSES, head, LOOK, HZ
@@ -64,9 +65,9 @@ def build_setup(sid, Q):
     tmp = D + '/t.exr'
     if not os.path.exists(D + '/bg.npz'):
         a, t = shoot(tmp); note('place', t); cam.dof.use_dof = False; m = bpy.data.materials.new('depth'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); cd, em, ou = nt.nodes.new('ShaderNodeCameraData'), nt.nodes.new('ShaderNodeEmission'), nt.nodes.new('ShaderNodeOutputMaterial'); nt.links.new(cd.outputs['View Z Depth'], em.inputs['Strength']); nt.links.new(em.outputs[0], ou.inputs[0]); vl = bpy.context.view_layer; vl.material_override = m; S.cycles.use_denoising = False; sp = S.cycles.samples; S.cycles.samples = 1; S.render.film_transparent = True; z, t = shoot(tmp); note('depth', t); vl.material_override = None; S.cycles.use_denoising = True; S.cycles.samples = sp; cam.dof.use_dof = True; S.render.film_transparent = False
-        d = np.where(z[..., 3] > .5, z[..., 0], 60.); np.savez(D + '/bg.tmp.npz', c=a[..., :3].astype('f2'), z=np.clip(d, .05, 60).astype('f2')); os.rename(D + '/bg.tmp.npz', D + '/bg.npz')
+        d = np.where(z[..., 3] > .5, z[..., 0], 60.); squeeze.save(D + '/bg.tmp.npz', c=a[..., :3].astype('f2'), z=np.clip(d, .05, 60).astype('f2')); os.rename(D + '/bg.tmp.npz', D + '/bg.npz')
     S.cycles.samples = SPP
-    def save(n, fg, b, **kw): a = fg[..., 3]; ys, xs = np.where(a > .003); x0, y0 = round(b[0] * W), max(0, min(H - fg.shape[0], H - round(b[3] * H))); y1, y2, x1, x2 = (ys.min(), ys.max() + 1, xs.min(), xs.max() + 1) if len(ys) else (0, 1, 0, 1); np.savez(f'{D}/{n}.tmp.npz', c=fg[y1:y2, x1:x2].astype('f2'), at=(x0 + x1, y0 + y1), **kw); os.rename(f'{D}/{n}.tmp.npz', f'{D}/{n}.npz')
+    def save(n, fg, b, **kw): a = fg[..., 3]; ys, xs = np.where(a > .003); x0, y0 = round(b[0] * W), max(0, min(H - fg.shape[0], H - round(b[3] * H))); y1, y2, x1, x2 = (ys.min(), ys.max() + 1, xs.min(), xs.max() + 1) if len(ys) else (0, 1, 0, 1); squeeze.save(f'{D}/{n}.tmp.npz', c=fg[y1:y2, x1:x2].astype('f2'), at=(x0 + x1, y0 + y1), **kw); os.rename(f'{D}/{n}.tmp.npz', f'{D}/{n}.npz')
     def hold(on): [setattr(o, 'is_holdout', on) for o in place]
     def hide(on): [setattr(o, 'visible_camera', not on) for o in place]
     px = lambda v: (lambda q: (q.x * W, (1 - q.y) * H))(wcv(S, S.camera, Vector(v)))
@@ -75,7 +76,7 @@ def build_setup(sid, Q):
         only_people(place, True); b = box_of(al, .06)
         if b[1] - b[0] > .004 and b[3] - b[2] > .004: crop(b); S.render.resolution_x, S.render.resolution_y = W // 2, H // 2; S.cycles.samples = 5; fg, t = shoot(tmp); S.cycles.samples = SPP; note('shadow', t)
         else: fg = np.zeros((2, 2, 4), 'f4')
-        S.render.resolution_x, S.render.resolution_y = W, H; [setattr(o, 'is_shadow_catcher', False) for o in place]; np.savez(f'{D}/{n}.npz', c=fg.astype('f2'), at=(round(b[0] * W), H - round(b[3] * H)))
+        S.render.resolution_x, S.render.resolution_y = W, H; [setattr(o, 'is_shadow_catcher', False) for o in place]; squeeze.save(f'{D}/{n}.npz', c=fg.astype('f2'), at=(round(b[0] * W), H - round(b[3] * H)))
     for A in Q['actors']:
         pid, loc, free = A['id'], A['loc'], A.get('free'); S.render.film_transparent = True; on = hide if free else hold; ns = A.get('noshadow')
         if A.get('prop'):
@@ -104,7 +105,7 @@ def build_setup(sid, Q):
                     if (m or bl) and os.path.exists(base):   # only the mouth or the eyes change: draw that part and put it into the quiet face
                         bpy.context.view_layer.update(); X, Z = ((-.165, .165), (-.100, .100)) if bl else ((-.100, .100), (-.205, -.055)); pr = [wcv(S, S.camera, g.matrix_world @ Vector((x, -math.sqrt(max(1e-4, .172 ** 2 - x * x * .9 - z * z * .9)) if abs(x) < .16 else -.02, z))) for x in np.linspace(*X, 9) for z in np.linspace(*Z, 7)]; b2 = (max(b[0], min(p.x for p in pr)), min(b[1], max(p.x for p in pr)), max(b[2], min(p.y for p in pr)), min(b[3], max(p.y for p in pr))); crop(b2); fg, t = shoot(tmp); note('part', t)
                         q0 = np.load(base); c = q0['c'].astype('f4'); ax, ay = q0['at']; x0, y0 = round(b2[0] * W) - ax, max(0, min(H - fg.shape[0], H - round(b2[3] * H))) - ay; h_, w_ = fg.shape[:2]; u0, v0, u1, v1 = max(0, x0), max(0, y0), min(c.shape[1], x0 + w_), min(c.shape[0], y0 + h_); k = max(2, W // 240)
-                        yy, xx = np.mgrid[0:h_, 0:w_]; mk = np.clip(np.minimum(np.minimum(xx, w_ - 1 - xx), np.minimum(yy, h_ - 1 - yy)) / k, 0, 1)[..., None]; part = np.s_[v0 - y0:v1 - y0, u0 - x0:u1 - x0]; c[v0:v1, u0:u1] = c[v0:v1, u0:u1] * (1 - mk[part]) + fg[part] * mk[part]; np.savez(f'{D}/{n}.tmp.npz', c=c.astype('f2'), at=q0['at']); os.rename(f'{D}/{n}.tmp.npz', f'{D}/{n}.npz'); [bpy.data.objects.remove(o) for o in al]; continue
+                        yy, xx = np.mgrid[0:h_, 0:w_]; mk = np.clip(np.minimum(np.minimum(xx, w_ - 1 - xx), np.minimum(yy, h_ - 1 - yy)) / k, 0, 1)[..., None]; part = np.s_[v0 - y0:v1 - y0, u0 - x0:u1 - x0]; c[v0:v1, u0:u1] = c[v0:v1, u0:u1] * (1 - mk[part]) + fg[part] * mk[part]; squeeze.save(f'{D}/{n}.tmp.npz', c=c.astype('f2'), at=q0['at']); os.rename(f'{D}/{n}.tmp.npz', f'{D}/{n}.npz'); [bpy.data.objects.remove(o) for o in al]; continue
                     crop(b); fg, t = shoot(tmp); note('head', t); save(n, fg, b); [bpy.data.objects.remove(o) for o in al]
         on(False)
     crop(None); S.render.film_transparent = False; open(D + '/ok', 'w').write('ok'); print(sid, 'done', tm, flush=True)
