@@ -68,30 +68,30 @@ def put(bus, t, x, g=1, pan=0):
     if i < 0: x = x[-i:]; i = 0
     e = min(len(bus), i + len(x)); a = (pan + 1) * np.pi / 4
     if e > i: bus[i:e, 0] += x[:e - i] * g * np.cos(a) * 1.414; bus[i:e, 1] += x[:e - i] * g * np.sin(a) * 1.414
-fx = np.zeros((N, 2))
+fx = np.zeros((N, 2), np.float32)
 for c in Q['fx']: 
     if c['fx'] not in FX: sys.exit('no effect called ' + c['fx'] + '; there are: ' + ', '.join(FX))
     x = FX[c['fx']](*c.get('a', [])); put(fx, c['t'], x / np.abs(x).max(), c.get('g', .5), c.get('pan', 0))
 # music: chords per mood (bass note, chord), plucked pattern in eighths, gentle shaker
 MOOD = dict(playful=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, 2, 1, 2, 0, 2, 1, 2], 1), mystery=([(45, [57, 60, 63]), (44, [56, 60, 63]), (45, [57, 60, 63]), (40, [56, 59, 64])], [0, None, 1, None, 2, None, 1, None], .5), tension=([(45, [57, 60, 63]), (46, [58, 61, 64])], [0, 0, 1, 0, 2, 0, 1, 0], .8), warm=([(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])], [0, 1, 2, 1, 0, 1, 2, 1], .6), silence=([(45, [57])], [None] * 8, 0))
 MOOD.update(sunny=([(48, [60, 64, 67]), (43, [59, 62, 67]), (45, [60, 64, 69]), (41, [60, 65, 69])], [0, 1, 2, 1, 2, 1, 0, 2], 1), sad=([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])], [0, None, None, 1, None, None, 2, None], 0))
-mu = np.zeros((N, 2)); S = Q.get('music', [])
+mu = np.zeros((N, 2), np.float32); S = Q.get('music', [])
 for i, s in enumerate(S):
-    a, b = s['t'], S[i + 1]['t'] if i + 1 < len(S) else D; ch, pat, sh = MOOD[s['mood']]; e8 = 30 / s.get('bpm', 116); n = int(np.ceil((b - a) / e8 - .02)); tmp = np.zeros((N, 2))
+    a, b = s['t'], S[i + 1]['t'] if i + 1 < len(S) else D; ch, pat, sh = MOOD[s['mood']]; e8 = 30 / s.get('bpm', 116); n = int(np.ceil((b - a) / e8 - .02)); i0 = int(a * SR); ln = max(1, min(N, int(np.ceil(b * SR))) - i0); tmp = np.zeros((ln, 2), np.float32)   # only this part of the film: long films would not fit in memory
     if s['mood'] == 'silence': continue
     for k in range(n):
-        t = a + k * e8 + (e8 * .12 if k % 2 else 0); c = ch[(k // 8) % len(ch)]; q = pat[k % 8]
+        t = a - i0 / SR + k * e8 + (e8 * .12 if k % 2 else 0); c = ch[(k // 8) % len(ch)]; q = pat[k % 8]
         if q is not None: put(tmp, t, mar(c[1][q] + 12), .34 if k % 4 else .46, -.25 + .25 * q)
         if k % 8 in (0, 3, 4, 6) and (sh > .5 or k % 8 in (0, 4)): put(tmp, t, bass(c[0] - 12 + (7 if k % 8 == 6 else 0)), .55)
         if k % 8 == 0: put(tmp, t, strings(c[1], e8 * 8.3), .5 if s['mood'] != 'playful' else .2)
         if sh: put(tmp, t, flt(nz(.05), 'high', 6500) * ex(.05, 80), .05 * sh * (1.5 if k % 2 else 1), .3)
         if sh > .7 and k % 4 == 2: put(tmp, t, flt(nz(.12), 'band', [1200, 4200]) * ex(.12, 38), .12, .1)
-    g = np.clip((b - np.arange(N) / SR) / .06, 0, 1); g[:max(0, int(a * SR))] = 0; mu += tmp * g[:, None]
+    g = np.clip((b - (i0 + np.arange(ln)) / SR) / .06, 0, 1).astype(np.float32); mu[i0:i0 + ln] += tmp * g[:, None]
 rms = lambda x: np.sqrt((x ** 2).mean() + 1e-12); talk = np.abs(vo) > .02; vr = rms(vo[talk]) if talk.any() else .1; vo = vo * (.12 / vr) if talk.any() else vo
 if np.abs(mu).max() > 0:
-    mu *= .12 * Q.get('music_level', .34) / rms(mu[np.abs(mu).max(1) > 1e-4]); e = sg.lfilter([1 - np.exp(-1 / (.12 * SR))], [1, -np.exp(-1 / (.12 * SR))], np.abs(vo)); e = np.clip(e / .05, 0, 1); e = sg.sosfiltfilt(sg.butter(1, 3 / (SR / 2), output='sos'), e); mu *= (1 - .42 * np.clip(e, 0, 1))[:, None]
-    fi, fo = Q.get('fade_in', .15), Q.get('fade_out', .5); t = np.arange(N) / SR; mu *= (np.clip(t / fi, 0, 1) * np.clip((D - t) / fo, 0, 1))[:, None]
-fx *= Q.get('fx_level', .3); mix = vo[:, None] * np.array([1, 1]) + fx + mu; end = np.ones(N); m = int(.04 * SR); end[-m:] = np.linspace(1, 0, m); mix *= end[:, None]
+    mu *= .12 * Q.get('music_level', .34) / rms(mu[np.abs(mu).max(1) > 1e-4]); e = sg.lfilter([1 - np.exp(-1 / (.12 * SR))], [1, -np.exp(-1 / (.12 * SR))], np.abs(vo)); e = np.clip(e / .05, 0, 1); e = sg.sosfiltfilt(sg.butter(1, 3 / (SR / 2), output='sos'), e); mu *= (1 - .42 * np.clip(e, 0, 1))[:, None].astype(np.float32); del e
+    fi, fo = Q.get('fade_in', .15), Q.get('fade_out', .5); t = np.arange(N) / SR; mu *= (np.clip(t / fi, 0, 1) * np.clip((D - t) / fo, 0, 1))[:, None].astype(np.float32); del t
+fx *= Q.get('fx_level', .3); fx += mu; del mu; fx += vo[:, None].astype(np.float32); mix = fx; end = np.ones(N); m = int(.04 * SR); end[-m:] = np.linspace(1, 0, m); mix *= end[:, None].astype(np.float32); del end
 pk = lambda x: np.abs(sg.resample_poly(x, 4, 1, axis=0)).max()
 def lufs(f): q = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', f, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; q = q[q.rindex('Summary'):]; return float(re.search(r'I:\s+(-?[\d.]+)', q)[1]), float(re.search(r'Peak:\s+(-?[\d.]+)', q)[1])
 def limit(x, c=.72): # look-ahead limiter: only touches the loudest moments
@@ -101,6 +101,6 @@ g = 1.
 for _ in range(4): y = limit(mix * g); sf.write(O + 'mix.wav', y, SR, subtype='PCM_24'); L, K = lufs(O + 'mix.wav'); g *= 10 ** ((-14 - L) / 20)
 if os.path.exists(O + 'picture.mp4'): subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', O + 'picture.mp4', '-i', O + 'mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', O + 'final.mp4'], check=True)
     # check: the voice must still start where it was recorded
-f = O + ('final.mp4' if os.path.exists(O + 'final.mp4') else 'mix.wav'); L, K = lufs(f); z = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); n = min(len(z), N); c = sg.correlate(z[:n], vo[:n], 'full', method='fft'); off = (int(np.argmax(np.abs(c))) - (n - 1)) / SR * 1000 if talk.any() else 0
+f = O + ('final.mp4' if os.path.exists(O + 'final.mp4') else 'mix.wav'); L, K = lufs(f); z = np.frombuffer(subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); n = min(len(z), N, 240 * SR); c = sg.correlate(z[:n], vo[:n], 'full', method='fft'); off = (int(np.argmax(np.abs(c))) - (n - 1)) / SR * 1000 if talk.any() else 0
 if f.endswith('mp4'): i = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-count_frames', '-show_entries', 'stream=codec_name,width,height,nb_read_frames,r_frame_rate', '-of', 'json', f], capture_output=True, text=True).stdout)['streams'][0]; print(i['width'], 'x', i['height'], i['r_frame_rate'], i['nb_read_frames'], 'frames, expected', round(D * Q.get('fps', 30)))
 print(f'{f}: {L:.1f} LUFS, peak {K:.1f} dB, voice offset {off:.1f} ms, {len(Q["fx"])} effects'); ok = abs(L + 14) < 1 and K < -1 and abs(off) < 12; print('ready' if ok else 'CHECK THIS'); sys.exit(0 if ok else 1)
