@@ -16,7 +16,7 @@ def join(d, *parts):
     o = np.zeros(int(d * SR))
     for t, x in parts: i = int(t * SR); x = x[:max(0, len(o) - i)]; o[i:i + len(x)] += x
     return o
-bell = lambda f, d=1.2, b=1: sum(a * np.sin(2 * np.pi * f * m * T(d)) * np.exp(-T(d) * k) for m, a, k in ((1, 1, 4), (2.76, .4 * b, 7), (5.4, .18 * b, 12))) * np.minimum(1, T(d) / .002)
+bell = lambda f=1500, d=1.2, b=1: sum(a * np.sin(2 * np.pi * f * m * T(d)) * np.exp(-T(d) * k) for m, a, k in ((1, 1, 4), (2.76, .4 * b, 7), (5.4, .18 * b, 12))) * np.minimum(1, T(d) / .002)
 step = lambda: join(.16, (0, flt(nz(.12), 'low', 1300) * ex(.12, 45) * .9), (0, sweep(.1, 170, 62) * ex(.1, 34) * .7), (.012, flt(nz(.05), 'band', [2400, 6000]) * ex(.05, 90) * .15))
 whoosh = lambda d=.36, a=380, b=2600, pk=.55: air(d, a, b, pk)
 pop = lambda p=1.: sweep(.1, 340 * p, 1050 * p) * ex(.1, 30)
