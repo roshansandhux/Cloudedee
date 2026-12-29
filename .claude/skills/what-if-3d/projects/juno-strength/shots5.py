@@ -3,7 +3,7 @@ from film3d import cut
 Z6 = lambda a, b: [[0] + a + [1.06], [3.2] + b + [1.06]]
 wk = lambda x0, x1, y, z, t: [[0, x0, y, z], [t, x1, y, z]]
 WH = [[0, 0], [8, 1]]; HID = lambda *a: {x: dict(hide=1) for x in a}
-def pair(s, at, cam, x0, x1, t, jf='happy', mf='happy', z=.42, k='j', kp='carrym*12', **q):   # two people walk with the box between them
+def pair(s, at, cam, x0, x1, t, jf='happy', mf='happy', z=.33, k='j', kp='carrym*12', **q):   # two people walk with the box between them
     return cut(at, s, cam=cam, lin=1, **{k: dict(pose=[[0, kp]], face=[[0, jf]], path=wk(x0, x1, .42, 0, t), **q.pop('kq', {})), 'm': dict(pose=[[0, 'carrym*12']], face=[[0, mf]], path=wk(x0 + 1.16, x1 + 1.16, .48, 0, t)), 'x': dict(path=wk(x0 + .56, x1 + .56, .36, z, t))}, **q)
 CUTS = [
  # 13
@@ -67,7 +67,7 @@ CUTS = [
  cut('o05-.2', 'o_carry', cam=Z6([-.08, 0, .05], [0, .10, 0]), j=dict(pose=[[0, 'carrym']], face=[[0, 'happy']]), m=dict(pose=[[0, 'carrym']], face=[[0, 'happy']])),
  cut('o06-.2', 'o_carry', cam=[[0, .16, .20, .03, 1.25, .62, .42], [1.5, .14, .32, .03, 1.25, .62, .42]], j=dict(pose=[[0, 'carrym']], face=[[0, 'calm']]), m=dict(pose=[[0, 'carrym']], face=[[0, 'worry']])),
  cut('o07-.2', 'o_carry', cam=[[0, -.16, .24, .0, 1.25, .38, .44], [1.0, -.14, .30, .0, 1.25, .38, .44]], j=dict(pose=[[0, 'carrym']], face=[[0, 'happy']]), m=dict(pose=[[0, 'carrym']], face=[[0, 'calm' if 0 else 'smug']])),
- cut('o08-.2', 'o_carry', cam=[[0, 0, .05, 0, 1.06], [3.0, .20, .12, 0, 1.06]], j=dict(pose=[[0, 'carrym'], ['o08@three', 'carrym*12']], face=[[0, 'happy']], path=[[0, -1.68, .40, 0], ['o08@three', -1.68, .40, 0], ['o09', -1.2, .42, 0]]), m=dict(pose=[[0, 'carrym'], ['o08@three', 'carrym*12']], face=[[0, 'happy']], path=[[0, -.52, .46, 0], ['o08@three', -.52, .46, 0], ['o09', -.04, .48, 0]]), x=dict(path=[[0, -1.12, .34, .42], ['o08@three', -1.12, .34, .42], ['o09', -.64, .36, .42]])),
+ cut('o08-.2', 'o_carry', cam=[[0, 0, .05, 0, 1.06], [3.0, .20, .12, 0, 1.06]], j=dict(pose=[[0, 'carrym'], ['o08@three', 'carrym*12']], face=[[0, 'happy']], path=[[0, -1.68, .40, 0], ['o08@three', -1.68, .40, 0], ['o09', -1.2, .42, 0]]), m=dict(pose=[[0, 'carrym'], ['o08@three', 'carrym*12']], face=[[0, 'happy']], path=[[0, -.52, .46, 0], ['o08@three', -.52, .46, 0], ['o09', -.04, .48, 0]]), x=dict(path=[[0, -1.12, .34, .33], ['o08@three', -1.12, .34, .33], ['o09', -.64, .36, .33]])),
  pair('o_past', 'o09-.2', [[0, -.15, 0, .05, 1.06], [4.4, .10, .15, 0, 1.06]], -1.9, -.35, 4.4, mf='happy'),
  pair('o_past', 'o10-.2', [[0, .15, .20, .03, 1.2, .62, .45], [2.0, .15, .28, .03, 1.2, .62, .45]], -.5, -.2, 2.0, jf='smug', mf='happy'),
  pair('o_past', 'o11-.2', [[0, -.15, .24, .03, 1.2, .42, .45], [4.2, -.08, .36, .03, 1.2, .46, .45]], -.6, 0, 4.2, jf='smug', mf='smug'),
