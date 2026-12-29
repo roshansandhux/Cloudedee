@@ -81,6 +81,20 @@ def cardigan(root, lk, U, wx, wy, at):
     v, f = mesh_of(fn, (-.26, -.24, .10), (.26, .24, .42 + U), .005); obj('skirt', relax(v, f), f, cloth('skirt', '#7a3d62', bump=.6), parent=root); m = solid('button', '#f5efe6', .3, coat=.6)
     for i in range(4): c = at(0, .600 - .062 * i, .004); ball('knopf', c, V(.011, .006, .011), m, root, seg_=18)
     P = [at(math.cos(a) * .060, .628 + .022 * math.sin(a) - .010, .010) for a in np.linspace(math.pi, 2 * math.pi, 15)]; [ball('bead', q, .0085, solid('pearl', '#f5efe6', .2, coat=1), root, seg_=14) for q in P]
+def cap_hair(g, lk, col, badge=False):   # flat cap (old man) or peaked cap (guard)
+    ears_nose(g, lk, .024); m = strands(lk['haircol']); shell(g, 'hair', m, lambda x, z, y: np.minimum(.075 - z, np.where(y < -.03, -1, z + .10)), .015, wave=(.003, 24)); f = cloth('cap' + col, col, kind='twill', bump=.6)
+    def fn(p): q = p - V(0, .0, .118); d = ell(q, V(0, .006, .02), V(.235, .235, .085 if not badge else .10)); d = np.maximum(d, -(q[..., 2] + .012)); return smin(d, ell(p, V(0, -.215, .108), V(.135, .085, .013)), .012)
+    v, k = mesh_of(fn, (-.27, -.33, .06), (.27, .27, .27), .005); obj('cap', relax(v, k), k, f, parent=g)
+    if badge: ball('badge', (0, -.232, .172), V(.030, .010, .034), solid('gold', '#e0a83a', .25, 1), g, seg_=24)
+def hair_old(g, lk): cap_hair(g, lk, '#7a6a52'); m = strands(lk['haircol']); moustache(g, m, .080, .034, -.098, .020)
+def hair_guard(g, lk): cap_hair(g, lk, '#2b3350', True)
+def hair_bob(g, lk):   # round bob with a fringe
+    ears_nose(g, lk, .017); m = strands(lk['haircol']); shell(g, 'hair', m, lambda x, z, y: np.where(y < -.045, z - np.where(np.abs(x) > .155, -.17, .096 + .010 * np.cos(x * 30)), z + .17), .034, hi=(.26, .30, .27), wave=(.0022, 30))
+def hair_host(g, lk):   # very big, very neat television hair
+    ears_nose(g, lk, .022); m = strands(lk['haircol'])
+    def big(p, d): return smin(d, ell(p, V(.03, -.070, .205), V(.155, .120, .070)), .03)
+    shell(g, 'hair', m, lambda x, z, y: np.where(y < -.02, z - (.112 + .3 * x), z + .05), .026, big, hi=(.27, .30, .33), wave=(.0022, 36))
+def tie(root, lk, U, wx, wy, at): m = cloth('tie', '#d8362f', kind='plain', bump=.3); P = np.array([[at(x * w, z, .012) for x in np.linspace(-1, 1, 7)] for z, w in ((.628, .012), (.612, .017), (.600, .012), (.52, .022), (.45, .026), (.425, .003))]); o = obj('tie', P.reshape(-1, 3), grid(P, 6, 7), m, parent=root); q = o.modifiers.new('t', 'SOLIDIFY'); q.thickness = .010; q.offset = 0
 PEOPLE = {
  'juno':  {},
  'kid':   dict(size=.66, leg=-.02),
@@ -90,6 +104,12 @@ PEOPLE = {
  'dad':   dict(skin='#e3a57c', blush='#d07a5c', haircol='#3a2519', brow='#2d1c13', hair=hair_dad, top='polo', col='#2f8d8f', rib='#1f6e72', legs='#6d5a45', legrib='#574736', shoes=('#d9c7a8', '#5a4030', '#8a6142'), wx=1.12, wy=1.12, arm=1.02, leg=.20, extra=uniform),
  'grandma': dict(skin='#efc3a0', blush='#e08f74', haircol='#c9c6cf', brow='#9a97a2', lash=1, hair=hair_gran, top='polo', col='#e58aa0', rib='#c96f88', legs='#8d6f7c', legrib='#77596a', shoes=('#f3e6da', '#7a3d62', '#c96f88'), wx=1.02, wy=1.05, arm=.88, leg=.03, extra=cardigan),
  'champ': dict(skin='#c98a5e', blush='#b5674a', haircol='#2a1a14', brow='#20130e', hair=hair_champ, top='tank', col='#d8362f', rib='#a8261f', legs='#26262e', legrib='#1b1b22', shoes=('#e9e6e0', '#26262e', '#d8362f'), wx=1.75, wy=1.40, arm=1.75, leg=.30, extra=belt, size=1.12),
+ 'oldman': dict(skin='#efc4a2', blush='#dc8c70', haircol='#d5d2d0', brow='#a9a5a3', hair=hair_old, top='polo', col='#9a7b4f', rib='#7d623c', legs='#5a5f52', legrib='#484c42', shoes=('#8a6142', '#4a3223', '#6b4a30'), wx=.95, wy=1.0, arm=.86, leg=.06),
+ 'cashier': dict(skin='#b97a52', blush='#a35a42', haircol='#241a1c', brow='#1c1416', lash=1, hair=hair_bob, top='tee', col='#e2574c', rib='#b8413a', legs='#33415c', legrib='#28344b', shoes=('#f2ede2', '#33415c', '#e2574c'), wx=.92, wy=.92, arm=.84, leg=.12, extra=apron),
+ 'guard': dict(skin='#d9a077', blush='#c07458', haircol='#4a3a30', brow='#35281f', hair=hair_guard, top='polo', col='#4a5f8f', rib='#2b3350', legs='#2b3350', legrib='#20273f', shoes=('#3a3a44', '#1f1f28', '#2b2b35'), wx=1.25, wy=1.35, arm=1.0, leg=.18, extra=belt),
+ 'lady': dict(skin='#f2c9aa', blush='#e08f74', haircol='#d9a94e', brow='#9a7430', lash=1, hair=hair_bob, top='polo', col='#8e6bb0', rib='#6f4f90', legs='#f2ede2', legrib='#d8d0c0', shoes=('#f2ede2', '#6f4f90', '#8e6bb0'), wx=.88, wy=.9, arm=.80, leg=.12),
+ 'granny96': dict(skin='#ecc2a4', blush='#dc8c70', haircol='#f1eff2', brow='#b9b6bd', lash=1, hair=hair_gran, top='polo', col='#5f8f7a', rib='#47705e', legs='#8d6f7c', legrib='#77596a', shoes=('#f3e6da', '#47705e', '#5f8f7a'), wx=.92, wy=.96, arm=.82, leg=-.04, size=.88, extra=cardigan),
+ 'host': dict(skin='#e8ae84', blush='#d07a5c', haircol='#4a2a1c', brow='#331c12', hair=hair_host, top='polo', col='#5b2f7a', rib='#43205c', legs='#43205c', legrib='#351849', shoes=('#26262e', '#1b1b22', '#26262e'), wx=1.05, wy=1.0, arm=.94, leg=.22, extra=tie),
  'smith': dict(skin='#eebd98', blush='#dc8c70', haircol='#8f8a86', brow='#6f6a66', hair=hair_smith, top='tee', col='#d9b25c', rib='#b8913f', legs='#4b5567', legrib='#3b4454', shoes=('#8a6142', '#4a3223', '#6b4a30'), wx=1.22, wy=1.30, arm=1.0, leg=.12, extra=apron)}
 def person(name, pose='hands', expr='happy', turn=0, loc=(0, 0, 0), headrot=(0, 0, 0), **kw):
     q = dict(PEOPLE[name]); leg = q.pop('leg', .085); return build(pose, expr, leg, turn, loc, headrot, look=q, **kw)
