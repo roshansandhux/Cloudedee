@@ -20,5 +20,5 @@ SETUPS = {
  'a_hands': dict(set=keyfront, cam=((-.12, -1.62, 1.12), (.0, -.10, .80), 44), actors=[P('j', 'juno', (0, -.10, 0), -4, ['hands>palms:8', 'palms'], ['shock', 'worry'], pitch=16)]),
  'a_pack': dict(set=keyfront, cam=((-.62, -1.45, .56), (-.45, .15, .31), 42), actors=[dict(id='b', prop='pack_gloves', loc=(-.45, .15, .0), turn=8, scale=1.35)]),
  'a_kid': dict(set='livingroom', cam=((.0, -1.50, .56), (.05, .20, .48), 42), actors=[P('k', 'kid', (.05, .15, 0), 6, ['hold2'], ['worry', 'doubt'], hold=[('biscuits', None, (0, -.300, .425))])]),
- 'a_mum': dict(set='livingroom', cam=((-.35, -1.45, 1.05), (-.50, .3, .95), 44), actors=[P('m', 'mum', (-.50, .20, 0), 6, ['hips', 'hips>eat:8', 'eat'], ['smug', 'happy'], hold=[('gloves', 'R', (0, -.02, .05))])]),
+ 'a_mum': dict(set='livingroom', cam=((-.42, -1.80, .98), (-.56, .3, .80), 40), actors=[P('m', 'mum', (-.50, .20, 0), 6, ['hips', 'hips>onehand:8', 'onehand'], ['smug', 'happy'], hold=[('gloves', 'R', (0, -.02, .05))])]),
 }

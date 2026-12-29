@@ -10,7 +10,7 @@ CUTS = [
  cut('a01>+.12', 'a_two', cam=[[0, 0, .10, 0, 1.06], [2.4, .05, .30, 0, 1.06]], l=dict(pose=[[0, 'eat']], face=[[0, 'shock']], yaw=[[0, 0], ['a02@congratulations', 28]]), j=dict(pose=[[0, 'pockets'], ['a02', 'pockets>onehand:6']], face=[[0, 'calm'], ['a02@congratulations', 'smug']], yaw=[[0, 0], [.3, -28]])),
  cut('a03-.12', 'a_leo', cam=[[0, 0, 0, 0, 1.06], [2.2, .08, .20, 0, 1.06]], whip=-1, l=dict(pose=[[0, 'shrug'], ['a03@theres', 'shrug>pointr:6']], face=[[0, 'shock'], ['a03@theres', 'happy']])),
  cut('a04-.25', 'a_juno', cam=[[0, .06, .05, -.05, 1.06], [1.5, -.05, .12, 0, 1.06]], j=dict(face=[[0, 'doubt']], yaw=[[0, 0], [.4, 32]])),
- cut('a04@you#2-.15', 'a_rack', cam=[[0, -.25, 0, .05, 1.06], [2.1, .55, .30, -.05, 1.06]]),
+ cut('a04@you#2-.15', 'a_rack', cam=[[0, -.03, 0, 0, 1.05], [2.1, .03, .08, 0, 1.18]]),
  cut('a04@all-.12', 'a_juno', cam=[[0, 0, .16, 0, 1.06], [.9, 0, .30, -.02, 1.08]], j=dict(pose=[[0, 'pockets'], [.1, 'pockets>hips:7']], face=[[0, 'smug']], yaw=[[0, 0]])),
  cut('a04@two-.1', 'a_smith', cam=[[0, .10, 0, 0, 1.06], [2.6, -.06, .16, 0, 1.06]], whip=1, s=dict(pose=[[0, 'eat']], face=[[0, 'calm']], nod=1.0)),
  cut('a04@when-.1', 'a_door', cam=[[0, 0, 0, 0, 1.06], [4.0, -.18, .14, 0, 1.06]], lin=1, r=dict(path=[[0, 1.40, -.35, 1.10], ['a04@third', -.15, -.35, 1.10]]), j=dict(pose=[[0, 'lift*12']], face=[[0, 'smug']], path=[[0, 1.40, -.35, 0], ['a04@third', -.15, -.35, 0]]), d=dict(top=1)),
@@ -29,7 +29,7 @@ CUTS = [
  cut('a13-.05', 'a_leos', cam=[[0, 0, .05, 0, 1.06], [.25, 0, .34, 0, 1.12], [1.8, 0, .40, 0, 1.14]], bump=['a13', 'a13@oh'], l=dict(pose=[[0, 'think>panic:6']], face=[[0, 'angry']], shake=2)),
  cut('a14-.3', 'a_hands', cam=[[0, .10, .10, 0, 1.06], [2.8, -.10, .28, 0, 1.06]], j=dict(pose=[[0, 'palms']], face=[[0, 'worry']])),
  cut('a14@without-.1', 'a_kid', cam=[[0, .12, 0, 0, 1.06], [3.0, -.05, .30, 0, 1.06]], k=dict(face=[[0, 'worry']], shake=1.6)),
- cut('a14@and-.1', 'a_mum', cam=[[0, .10, 0, 0, 1.06], [3.6, -.04, .28, 0, 1.06]], m=dict(pose=[[0, 'hips'], ['a14@mother', 'hips>eat:8']], face=[[0, 'smug'], ['a14@excellent', 'happy']])),
+ cut('a14@and-.1', 'a_mum', cam=[[0, .10, 0, 0, 1.06], [3.6, -.04, .28, 0, 1.06]], m=dict(pose=[[0, 'hips'], ['a14@mother', 'hips>onehand:8']], face=[[0, 'smug'], ['a14@excellent', 'happy']])),
 ]
 import os, glob, importlib
 for f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/shots[0-9].py')): CUTS += importlib.import_module(os.path.basename(f)[:-3]).CUTS
