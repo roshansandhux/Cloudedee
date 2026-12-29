@@ -203,6 +203,16 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Send the first minute in final quality before the rest is finished, so the owner can ask for changes early.
 - Fast flights through a city need 11 to 14 key pictures (`fly(..., 14)`); with 6 the houses smear. Look at every place whose log says more than 5% holes.
 
+### Main character from the NEXT film on: JUNO in 3D (owner's master sheet, 2026-12-29)
+- `.claude/skills/what-if-3d/juno`: `reference.png` = the owner's sheet, `juno.py` = the 3D model in Blender, all code (`build(pose, face, leg, turn, loc, headrot)`). **Never redesign him**: only pose, expression, outfit and place may change. `leg=.085` = the "little taller" version the owner asked for. Show him big in the picture.
+- Faces: calm smug happy doubt worry shock angry, plus `blink` and `look`. Poses: pockets, onehand (one hand out), hands (both out), talk, wave, walk, lift; a pose is only a list of joint positions, so new ones are easy.
+- `sheet.py OUT.png views|faces|poses|POSE` = check pictures, `save_blend.py juno.blend` = editable Blender file (55 MB, not in git), `movie.py` + `grade.py` = the film look the owner asked for: erosion noise, PBR materials, wave shader, haze, volumetric clouds, motion blur, colour grade.
+- The superpower film keeps the old drawn hero.
+
+### NEXT film after the superpower film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
+- `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices not recorded.
+- At our reading speed the full text is about 29 minutes and about 15,000 credits; 18 minutes is about 2,700 words and 9,000 credits.
+
 ### NEXT film: "What If Every Time You Slept, You Gained a New Superpower?" (about 18:00; voices recorded, pictures not started)
 - `.claude/skills/what-if-3d/projects/sleep-powers`: `script-original.md` = owner's text, `script.md` = final script (235 lines, a01-q16). Voices about 8,900 credits, final: never generate them again (about 300 credits left until 17 Jan 2027).
 - Restore `vo.wav`: `python3 level.py`. `join.py` = pauses, speed and loudness per line. `align.py` = word times for a recording that came without them (used for one pack, lines l01-l12 and m01).
