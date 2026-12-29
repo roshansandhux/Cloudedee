@@ -62,7 +62,9 @@ def giggle(d=1.5):   # a baby: short bright notes that hop up and down
     o = np.zeros(int(d * SR)); n = int(d / .17)
     for i in range(n): q = .12; t = T(q); f = (560 + 90 * (i * 3 % 4)) * (1 + .22 * np.sin(np.pi * t / q)); ph = 2 * np.pi * np.cumsum(f) / SR; x = flt(sum(np.sin(k * ph) / k ** .8 for k in range(1, 6)) + .25 * nz(q), 'band', [500, 3600]) * np.sin(np.pi * t / q) ** 1.2 * (1 - .5 * i / n); a = int(i * .17 * SR); x = x[:len(o) - a]; o[a:a + len(x)] += x
     return o
-FX = dict(bark=bark, giggle=giggle, bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
+heart = lambda: join(.5, (0, sweep(.16, 92, 44) * ex(.16, 17)), (0, flt(nz(.05), 'low', 420) * ex(.05, 60) * .5), (.17, sweep(.16, 78, 40) * ex(.16, 20) * .7))   # one heartbeat
+coin = lambda k=0: join(.7, (0, bell(1318 * 2 ** (k / 12), .5, .5) * .6), (.07, bell(1760 * 2 ** (k / 12), .6, .5)))   # one dollar more
+FX = dict(bark=bark, heart=heart, coin=coin, giggle=giggle, bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
 def put(bus, t, x, g=1, pan=0):
     i = int(round(t * SR)); 
     if i < 0: x = x[-i:]; i = 0
