@@ -1,0 +1,15 @@
+"""More poses for the Juno film (same body, only other joint positions). Arm = shoulder, elbow, wrist; written for the left of the picture, the right one is mirrored."""
+from juno import POSES, POCK
+S_ = (-.128, .008, .588); REST = (S_, (-.188, .030, .468), (-.192, -.020, .352))
+POSES.update({
+ 'eat':    dict(arm=[REST, (S_, (-.195, -.060, .485), (-.085, -.205, .565))], hand=['rest', 'rest']),
+ 'point':  dict(arm=[(S_, (-.245, -.040, .600), (-.365, -.120, .650)), REST], hand=['open', 'rest']),
+ 'pointr': dict(arm=[REST, (S_, (-.245, -.040, .600), (-.365, -.120, .650))], hand=['rest', 'open']),
+ 'palms':  dict(arm=[(S_, (-.185, -.050, .475), (-.115, -.200, .505))] * 2, hand=['open', 'open']),
+ 'hips':   dict(arm=[(S_, (-.250, .050, .480), (-.165, -.030, .385))] * 2, hand=['rest', 'rest']),
+ 'reach':  dict(arm=[REST, (S_, (-.175, -.090, .500), (-.110, -.250, .450))], hand=['rest', 'rest']),
+ 'shrug':  dict(arm=[(S_, (-.215, .000, .490), (-.300, -.100, .555))] * 2, hand=['open', 'open']),
+ 'panic':  dict(arm=[(S_, (-.285, -.020, .650), (-.245, -.050, .790))] * 2, hand=['open', 'open']),
+ 'think':  dict(arm=[POCK, (S_, (-.180, -.070, .480), (-.075, -.180, .575))], hand=[None, 'rest']),
+ 'hold2':  dict(arm=[(S_, (-.180, -.060, .470), (-.085, -.215, .440))] * 2, hand=['rest', 'rest']),
+ 'grab':   dict(arm=[(S_, (-.215, -.060, .640), (-.185, -.150, .770))] * 2, hand=['open', 'open'])})
