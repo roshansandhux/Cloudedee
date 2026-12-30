@@ -249,6 +249,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `cut.py` cuts the lines from `../sleep-powers/vo.wav` (make that one first with its `level.py`). `story.js` borrows `kit.js` and `fast.js` of the long film; `plates.js` = upright cameras; `youtube.md` = text.
 - **Upright video:** put `TALL=1` before every command (`film.js`, `plates.py`, `fly.py`) = 1080x1920.
 
+### Heartbeat videos and Juno Short (standalone, not Cloudedee canon, 2026-12-30)
+- `heartbeat-short` (55 s, 9:16) and `heartbeat-money` (10:19, 16:9): "What If You Earned $1 Every Time Your Heart Beat?". `hb.js` = beating heart, $ counter, cars, houses, signs, `go()`/`full()` pages; both use `../sleep-powers/kit.js` and `fast.js`.
+- `juno-short` (59 s, 9:16): "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?" told in the fast drawn style (white-headed hero called Juno). New: `sets.py` locksmith and scrapyard; `story.js` bicycle rack, backpack, family car, refrigerator, gloves (`glove: colour` on a look colours the hands).
+- All voices are final (Juno Short about 640 credits): never generate them again. `vo.wav`: `python3 join.py` (heartbeat Short: `python3 join.py short` in `heartbeat-money`).
+- Put `TALL=1` before every command of a Short, also for check sheets. Word ids search from the start of the line: `s10@it` finds "packing IT" first, so write `s10@it#2` for the second one.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
@@ -257,7 +263,7 @@ Use each one where the scene needs it, not in every shot. Build and test them in
 Second list from the owner (same day), to build together with the six above:
 7. Procedural noise (every tile, brick and board gets its own shade). 8. Softbox key light (large soft lamp, real soft shadows). 9. Bump mapping (stone, brick, bark with relief).
 10. Instance scattering (thousands of moss clumps, grass, leaves, pebbles as instances, to save memory). 11. Roughness variation (oily here, dull there). 12. Water refraction (ponds, glasses, puddles).
-13. Practical lights (windows and lamps really light the scene). 14. Volumetric steam (kettle, food, street drains). 15. Depth of field (miniature look in wide and drone shots). 16. Bloom + color grade (extends 4 and 6).
+13. Practical lights (windows and lamps really light the scene). 14. Volumetric steam (kettle, food, street drains). 15. (Depth of field: dropped, the owner wants no blur.) 16. Bloom + color grade (extends 4 and 6).
 Blender (Cycles) can do all of these for the sets; steam, rain and reflections of the drawn characters must also work in `engine/film.js` and with the `fly` camera moves.
 Make a short test and show it to the owner before the full film; tell them how much longer the render gets.
 

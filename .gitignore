@@ -32,3 +32,6 @@ share/*.zip
 .claude/skills/what-if-3d/projects/heartbeat-money/packs.json
 .claude/skills/what-if-3d/projects/heartbeat-money/voice/packs/
 .claude/skills/what-if-3d/projects/heartbeat-short/vo.wav
+.claude/skills/what-if-3d/projects/juno-short/vo.wav
+.claude/skills/what-if-3d/projects/juno-short/packs.json
+.claude/skills/what-if-3d/projects/juno-short/voice/packs/

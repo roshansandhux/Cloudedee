@@ -1,0 +1,50 @@
+[
+ {
+  "who": "N",
+  "voice": "3Tp5mYhT9wrfnry9pzvV",
+  "ids": [
+   "s01",
+   "s02",
+   "s04",
+   "s06",
+   "s08",
+   "s10",
+   "s12"
+  ],
+  "prompt": "[excited] You break your bicycle key outside the supermarket. So you take your bicycle to the locksmith. [sly] There's just one problem. [amazed] You've also brought the eleven other bicycles attached to the same metal rack!\n\n[fast] Your best friend Leo freezes.\n\nSince you were three, your mom told you those yellow gloves gave you super strength. [sad] Without them, you were supposedly weak. [excited] So Leo takes you to a scrapyard to weigh your school backpack. [shouting] TWO THOUSAND FOUR HUNDRED KILOGRAMS!\n\n[fast] You rush home.\n\nShe shows you an old video. [amazed] You're two years old, holding up the family car while Dad changes a tire.\n\n[suspicious] Wait. If your backpack weighs two thousand four hundred kilograms... [mysterious] who's been packing it every morning? [building] You turn around. [amazed] Your mom is lifting the refrigerator with one finger, cleaning underneath it!\n\nGrandma walks in, carrying pink gardening gloves."
+ },
+ {
+  "who": "leo",
+  "voice": "ujcXHLWtGPYXnqBoMBgg",
+  "ids": [
+   "s03",
+   "s05"
+  ],
+  "prompt": "[shouting] JUNO! You're not wearing your magic gloves!\n\n[shocked, shouting] BRO! You've been carrying MORE THAN MY MOM'S CAR to school!"
+ },
+ {
+  "who": "juno",
+  "voice": "wSqOdjeNqDrHcoK0zorF",
+  "ids": [
+   "s07",
+   "s11"
+  ],
+  "prompt": "[shouting] MOM! WHAT'S GOING ON?\n\n[shocked, shouting] MOM?!"
+ },
+ {
+  "who": "mum",
+  "voice": "4qGY1svUBZLI7l8Ei9WW",
+  "ids": [
+   "s09"
+  ],
+  "prompt": "[warm, soft] The gloves were ordinary, sweetheart. I needed you to learn how to be gentle."
+ },
+ {
+  "who": "grandma",
+  "voice": "vFLqXa8bgbofGarf6fZh",
+  "ids": [
+   "s13"
+  ],
+  "prompt": "[sweet, sly] Oh dear. You've finally figured it out."
+ }
+]
