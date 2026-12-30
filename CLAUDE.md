@@ -262,6 +262,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - `grandpa-short` (56 s, 9:16) and `grandpa-printer` (12:27, 16:9): "What If Your GRANDPA Gave You a Printer That Prints UNLIMITED MONEY?". White-headed hero called Juno, Leo, Grandpa, narrator Hugo. Voices about 8,000 credits, final: never generate them again.
 - `p1.js`-`p5.js` = shots tied to words (a01-l13), `pr.js` = cast and the printer, `bits.js` = small things (phone, TV, homework, old video frame), `plates.js`/`sets.py` = places, `audio.js` = sounds and music, `youtube.md` = text. Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`.
 - `node engine/film.js PROJECT video FROM TO N` counts in FRAMES (seconds x 60), `sheet` counts in seconds. People behind a table need `{ hide: 1 }` as 4th argument, or they are drawn in front of it.
+- **Finished 2026-12-30.** Tracking shot without a cut (owner's wish): plate `fTn`, camera walks beside Juno and Leo past the closed shops, 5.5 s, `fly` with 11 key pictures, 24 minutes of drawing, looks good: use it again. Whole picture: 12 pieces of 3,440 frames, 4 at a time, about 2 h 45 min.
 - Story facts: the printer is from 1972 and unlocks a reward at $100,000,000; dinner is every evening at six; young Grandpa's star sunglasses are Grandma's star glasses; he needed 27 years to press the golden button; Juno goes back to the birthday morning; the new printer prints solved maths homework; Leo has to pay one chocolate doughnut.
 
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
