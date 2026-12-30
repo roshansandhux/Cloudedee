@@ -203,6 +203,10 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Send the first minute in final quality before the rest is finished, so the owner can ask for changes early.
 - Fast flights through a city need 11 to 14 key pictures (`fly(..., 14)`); with 6 the houses smear. Look at every place whose log says more than 5% holes.
 
+### No blur in any video (owner's request, 2026-12-30: "Dont add blur in videos")
+- No blurred backgrounds, no miniature look, no motion blur, no smeared scene changes: hard cuts, everything sharp. This replaces the "blurred backgrounds" and "depth of field" wishes further up and down.
+- The `what-if-3d` engine now does this by itself (`story.blur: true` would bring it back; do not use it). `engine/sharp.py` makes crisp double-size backgrounds for close-ups; `juno/stage3d.py` draws places without camera blur.
+
 ### Speed of the NEXT "What if..." film (owner's request, 2026-12-29)
 - Owner's words: "Increase the speed of video next time make like older superpowers video by sleep but make character big and make video and scripts fast every second there must be something happening on screen next time".
 - Pace like `sleep-powers`: a new shot about every 1.4 s (the Juno strength film has 2.9 s: too slow). Never more than 1 second without something new: a cut, movement, change of face, prop, joke, sound or camera move. Check the shot list for this before drawing.
