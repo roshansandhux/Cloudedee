@@ -234,6 +234,9 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 
 ### NEXT film: "What If Your MOM Had Been Hiding Your REAL STRENGTH Since Birth?"
 - `.claude/skills/what-if-3d/projects/juno-strength/script-original.md` = the owner's full text and storytelling rules (start inside the action, funny friend as narrator, running jokes, hidden clues, warm ending, last twist). Characters: Juno, Leo, Mum, Dad, Grandma, locksmith, the strongest man in the world. Voices recorded 2026-12-29 (about 8,500 credits, 197 lines, 16:49): final, never generate them again.
+- **Finished 2026-12-30** (16:47, 347 shots, 141 camera places). `setups*.py` = places with people, `shots*.py` = shots tied to words, `cues.py` = sounds, `youtube.md` = text. Rebuild: `python3 level.py`, `bash ../../juno/draw.sh .` (many hours; finished places are kept), then `STOP='p14>' bash ../../juno/finish.sh . OUT.mp4` (about 1.5 hours; finished shots in `out/cuts` are kept, delete one to redraw it).
+- Big crowd places (`k_team`, `k_wide`, `k_dad`) need too much memory together: `JOBS=1`. `whip=1` in a shot only plays a whoosh, the picture is a hard cut (no blur).
+- Story facts: at 8 to 15 Juno gets one more metal plate a year in his backpack (scale: 2,463 kg); the yellow gloves are ordinary garden gloves, Mum lied to teach him to be gentle; 87 on the arcade machine; he beats 100 people on a rope and pulls an airplane; Mum blows the cushion through the wall, Grandma brings her tiny pink gloves, and a 96-year-old lady is stronger still.
 - `script.md` = the owner's choice (2026-12-29): shortened to 18 minutes (197 lines, a01-p14, 2,686 words, about 8,600 credits). Approved by the owner. `align2.py` = word times from a robot voice for recordings that came without them (better than `align.py`). Restore `vo.wav`: `python3 level.py`. The full text would be 29 minutes.
 
 ### Standalone (not Cloudedee canon): "What If Every Time You Slept, You Gained a New Superpower?" (17:56)

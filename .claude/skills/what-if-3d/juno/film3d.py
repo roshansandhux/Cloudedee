@@ -94,11 +94,9 @@ def frame(C, t):   # t = film time
     sh = C.get('bump'); bx = by = 0
     if sh:
         for s_ in sh: a = t - w(s_); 0 <= a < .5 and (by := by + .010 * math.exp(-a * 9) * math.sin(a * 60))
-    w_, h_ = W / zm, H / zm; x0, y0 = np.clip(cx * W - w_ / 2 + bx * W, 0, W - w_), np.clip(cy * H - h_ / 2 + by * H, 0, H - h_); wh = C.get('whip', 0); a = T / .13; M = np.array([[zm, 0, -x0 * zm], [0, zm, -y0 * zm]], 'f8')
-    if wh and a < 1: M[0, 2] += wh * W * .16 * (1 - a) ** 2
+    w_, h_ = W / zm, H / zm; x0, y0 = np.clip(cx * W - w_ / 2 + bx * W, 0, W - w_), np.clip(cy * H - h_ / 2 + by * H, 0, H - h_); M = np.array([[zm, 0, -x0 * zm], [0, zm, -y0 * zm]], 'f8')
     o = cv2.warpAffine(o, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
-    if wh and a < 1: b = int(W * .10 * (1 - a) ** 1.3) | 1; o = cv2.blur(o, (b, 1)) if b > 2 else o
-    return o * C.get('light', 1.)
+    return o * C.get('light', 1.)   # whip=1 in a shot only plays the whoosh sound: hard cuts, no blur (owner's rule)
 _g = {}
 def grade(a, i):
     H, W = a.shape[:2]
