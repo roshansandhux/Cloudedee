@@ -29,5 +29,5 @@ def scrap(K, o):   # scrapyard: towers of flat cars, yellow crane, tyres; free p
     for i in range(90): x, y = R.uniform(-6, 6), R.uniform(-3, 8); s.ball(x, y, .0, R.uniform(.02, .07), ['#8a6a4c', '#d2a878', '#a9b3b8'][i % 3])
     for i in range(24): x, y = R.choice((-1, 1)) * R.uniform(2.0, 5), R.uniform(-1.5, 2.4); [s.cone(x + a, y, .12, .012, .004, .26, 'olive', (a * 4, a * 3, 0)) for a in (-.05, 0, .05)]
     s.hills(60); s.clouds()
-SETS = dict(locks=locks, scrap=scrap, market=SF.SETS['shop'], yards=SP.yards, kitch=SP.kitch, living2=SP.living2)
-INDOOR = {'locks', 'kitch', 'living2'}
+SETS = dict(locks=locks, scrap=scrap, market=SF.SETS['shop'], yards=SP.yards, kitch=SP.kitch, living2=SP.living2, pbed=SP.pbed)
+INDOOR = {'locks', 'kitch', 'living2', 'pbed'}
