@@ -1,0 +1,4 @@
+// upright cameras (9:16). TALL=1 for every command. Places marked reuse come from the older Shorts (bash link.sh)
+const L = require('../grandpa-printer/plates.js'), H = require('../heartbeat-short/plates.js'), cam = (pos, look, lens) => ({ pos, look, lens }), re = (n, ...c) => { const o = { ...L[n], cam: cam(...c), samples: 14 }; delete o.fly; delete o.reuse; return o; }, old = names => Object.fromEntries(names.split(' ').map(n => [n, { ...H[n], reuse: 'heartbeat-short' }]));
+module.exports = { ...old('vM vL vA vC mC mP mF'),
+  uB: re('bW', [.55, -2.2, 1.25], [-.95, 2.4, 1.0], 40), u2: re('m2W', [.35, -2.3, 1.3], [.1, 2.2, 1.0], 38), u2D: re('m2D', [.55, -2.2, 1.25], [-.95, 2.4, 1.0], 40), uK: re('brW', [.25, -2.6, 1.3], [-.1, 2.6, 1.25], 40), uC: re('tcW', [-4.9, -3.6, 1.45], [-5.2, 3, 1.75], 38), uE: re('esW', [.25, -2.6, 1.3], [0, 3, 1.15], 40) };

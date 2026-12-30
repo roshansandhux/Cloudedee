@@ -258,6 +258,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - All voices are final (Juno Short about 640 credits): never generate them again. `vo.wav`: `python3 join.py` (heartbeat Short: `python3 join.py short` in `heartbeat-money`).
 - Put `TALL=1` before every command of a Short, also for check sheets. Word ids search from the start of the line: `s10@it` finds "packing IT" first, so write `s10@it#2` for the second one.
 
+### Money printer film and Short (standalone, not Cloudedee canon, 2026-12-30)
+- `grandpa-short` (56 s, 9:16) and `grandpa-printer` (12:27, 16:9): "What If Your GRANDPA Gave You a Printer That Prints UNLIMITED MONEY?". White-headed hero called Juno, Leo, Grandpa, narrator Hugo. Voices about 8,000 credits, final: never generate them again.
+- `p1.js`-`p5.js` = shots tied to words (a01-l13), `pr.js` = cast and the printer, `bits.js` = small things (phone, TV, homework, old video frame), `plates.js`/`sets.py` = places, `audio.js` = sounds and music, `youtube.md` = text. Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`.
+- `node engine/film.js PROJECT video FROM TO N` counts in FRAMES (seconds x 60), `sheet` counts in seconds. People behind a table need `{ hide: 1 }` as 4th argument, or they are drawn in front of it.
+- Story facts: the printer is from 1972 and unlocks a reward at $100,000,000; dinner is every evening at six; young Grandpa's star sunglasses are Grandma's star glasses; he needed 27 years to press the golden button; Juno goes back to the birthday morning; the new printer prints solved maths homework; Leo has to pay one chocolate doughnut.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
