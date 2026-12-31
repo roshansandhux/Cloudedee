@@ -265,6 +265,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - **Finished 2026-12-30.** Tracking shot without a cut (owner's wish): plate `fTn`, camera walks beside Juno and Leo past the closed shops, 5.5 s, `fly` with 11 key pictures, 24 minutes of drawing, looks good: use it again. Whole picture: 12 pieces of 3,440 frames, 4 at a time, about 2 h 45 min.
 - Story facts: the printer is from 1972 and unlocks a reward at $100,000,000; dinner is every evening at six; young Grandpa's star sunglasses are Grandma's star glasses; he needed 27 years to press the golden button; Juno goes back to the birthday morning; the new printer prints solved maths homework; Leo has to pay one chocolate doughnut.
 
+### Handshake film (standalone, not Cloudedee canon, 2026-12-31)
+- `handshake` (13:46, 16:9): "What If You Could Copy Anyone's Skills With a Handshake?". White-headed hero called Juno, Leo, Grandma, Grandpa, Mum, Dad, narrator Hugo. 191 lines (a01-l24), 888 shots (a new one about every second), 1,440 sounds. Voices are final: never generate them again. Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`.
+- `p1.js`-`p6.js` = shots (parts a-l), `hs.js` = handshake close-ups, skill badges, props, `sets.py`/`plates.js` = places (run `bash link.sh` first: it links finished places of older films), `audio.js` = sounds and music, `youtube.md` = text.
+- New sounds in `scripts/sound.py`: `pfft` (armpit), `yodel`, `snare`, `cymbal`, `pluck` (guitar).
+- Story facts: 217 skills; Grandma's 100th skill is a perfect memory; Leo's friendship cannot be copied, Juno misses four Friday rehearsals; Juno switches the skills off and learns the drums; Leo throws a sock when he plays too fast; second place, a nine-year-old with an accordion on a unicycle wins; Grandma can copy too, Grandpa takes skills away ("Borrow").
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
