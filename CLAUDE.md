@@ -268,6 +268,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### Handshake film (standalone, not Cloudedee canon, 2026-12-31)
 - `handshake` (13:46, 16:9): "What If You Could Copy Anyone's Skills With a Handshake?". White-headed hero called Juno, Leo, Grandma, Grandpa, Mum, Dad, narrator Hugo. 191 lines (a01-l24), 888 shots (a new one about every second), 1,440 sounds. Voices are final: never generate them again. Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`.
 - `p1.js`-`p6.js` = shots (parts a-l), `hs.js` = handshake close-ups, skill badges, props, `sets.py`/`plates.js` = places (run `bash link.sh` first: it links finished places of older films), `audio.js` = sounds and music, `youtube.md` = text.
+- **Finished 2026-12-31.** Picture: 3 + 12 pieces, 4 at a time, about 2 h 15 min; sending copy = two-pass x264 at 3500k (under 400 MiB). Tracking shot without a cut: plate `fTo` (3.4 s, 12 key pictures).
 - New sounds in `scripts/sound.py`: `pfft` (armpit), `yodel`, `snare`, `cymbal`, `pluck` (guitar).
 - Story facts: 217 skills; Grandma's 100th skill is a perfect memory; Leo's friendship cannot be copied, Juno misses four Friday rehearsals; Juno switches the skills off and learns the drums; Leo throws a sock when he plays too fast; second place, a nine-year-old with an accordion on a unicycle wins; Grandma can copy too, Grandpa takes skills away ("Borrow").
 
