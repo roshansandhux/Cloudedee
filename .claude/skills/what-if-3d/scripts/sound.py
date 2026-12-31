@@ -64,7 +64,12 @@ def giggle(d=1.5):   # a baby: short bright notes that hop up and down
     return o
 heart = lambda: join(.5, (0, sweep(.16, 92, 44) * ex(.16, 17)), (0, flt(nz(.05), 'low', 420) * ex(.05, 60) * .5), (.17, sweep(.16, 78, 40) * ex(.16, 20) * .7))   # one heartbeat
 coin = lambda k=0: join(.7, (0, bell(1318 * 2 ** (k / 12), .5, .5) * .6), (.07, bell(1760 * 2 ** (k / 12), .6, .5)))   # one dollar more
-FX = dict(bark=bark, heart=heart, coin=coin, giggle=giggle, bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
+def pfft(d=.55): t = T(d); f = 118 * np.exp(-t * .9) * (1 + .16 * np.sin(2 * np.pi * 13 * t)); ph = 2 * np.pi * np.cumsum(f) / SR; return fade((flt(np.sign(np.sin(ph)) * (.5 + .5 * (np.sin(ph * .5) > -.3)), 'band', [90, 1500]) + .3 * flt(nz(d), 'band', [500, 2600]) * (np.sin(ph) > 0)) * (1 - t / d) ** .35, .012, .08)   # the armpit
+def yodel(f=392, d=.24): t = T(d); v = f * (1 + .012 * np.sin(2 * np.pi * 6 * t) + .06 * np.exp(-t * 60)); ph = 2 * np.pi * np.cumsum(v) / SR; return fade(flt(sum(np.sin(k * ph) / k ** 1.1 for k in range(1, 9)), 'band', [350, 2600]) + .7 * flt(sum(np.sin(k * ph) / k for k in range(1, 9)), 'band', [650, 1150]), .02, .06)
+snare = lambda: join(.3, (0, flt(nz(.22), 'band', [1100, 7000]) * ex(.22, 20)), (0, sweep(.12, 230, 160) * ex(.12, 26) * .7))
+cymbal = lambda d=1.2: fade(flt(nz(d), 'high', 5200) * np.exp(-T(d) * 4), .002, .2)
+def pluck(f=440, d=.7): t = T(d); return fade(sum(np.sin(2 * np.pi * f * k * t) * np.exp(-t * (3.5 + 2.2 * k)) / k for k in range(1, 7)), .002, .06)   # one guitar string
+FX = dict(pfft=pfft, yodel=yodel, snare=snare, cymbal=cymbal, pluck=pluck, bark=bark, heart=heart, coin=coin, giggle=giggle, bonk=bonk, splash=splash, rain=rain, click=click, motor=motor, cheer=cheer, deflate=deflate, squeak=squeak, meow=meow, growl=growl, school=school, buzz=buzz, switch=switch, crickets=crickets, creak=creak, step=step, whoosh=whoosh, pop=pop, slide=slide, thud=thud, boing=boing, ding=ding, latch=latch, cloth=cloth, birds=birds, street=street, snore=snore, gasp=gasp, riser=riser, sting=sting, bell=bell)
 def put(bus, t, x, g=1, pan=0):
     i = int(round(t * SR)); 
     if i < 0: x = x[-i:]; i = 0
