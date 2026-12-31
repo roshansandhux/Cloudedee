@@ -272,6 +272,9 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - New sounds in `scripts/sound.py`: `pfft` (armpit), `yodel`, `snare`, `cymbal`, `pluck` (guitar).
 - Story facts: 217 skills; Grandma's 100th skill is a perfect memory; Leo's friendship cannot be copied, Juno misses four Friday rehearsals; Juno switches the skills off and learns the drums; Leo throws a sock when he plays too fast; second place, a nine-year-old with an accordion on a unicycle wins; Grandma can copy too, Grandpa takes skills away ("Borrow").
 
+### Handshake Short (58 s, 9:16, 2026-12-31)
+- `handshake-short`: lines cut from the long film's voice (`cut.py`, no new credits; last line from `../sleep-short/voice/cta.mp3`), 71 shots, big captions, ends on Grandpa's "Would you like to find out?" and "Subscribe now!". `TALL=1` before every command; `python3 cut.py` and `bash link.sh` first.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).

@@ -1,0 +1,4 @@
+// upright cameras (9:16). TALL=1 for every command. Places marked reuse come from the older Shorts (bash link.sh)
+const L = require('../handshake/plates.js'), H = require('../grandpa-short/plates.js'), cam = (pos, look, lens) => ({ pos, look, lens }), re = (n, ...c) => { const o = { ...L[n], cam: cam(...c), samples: 14 }; delete o.fly; delete o.reuse; return o; }, old = names => Object.fromEntries(names.split(' ').map(n => [n, { ...H[n], reuse: 'grandpa-short' }]));
+module.exports = { ...old('vC vL uK'),
+  qP: re('piC', [-.6, -2.8, .95], [.2, 6, 1.5], 36), qB: re('baW', [.5, -2.9, 1.4], [0, 2.4, 1.2], 38), qU: re('unW', [-1.2, -5.2, 1.5], [.2, 6, 2.6], 34), qG: re('gyC', [.6, -2.6, 1.4], [-.1, 6, 1.9], 36), qA: re('arW', [-.4, -4.0, 1.6], [0, 6, 2.9], 32), qL: re('leW', [.5, -2.6, 1.35], [-.3, 2.4, 1.0], 38) };
