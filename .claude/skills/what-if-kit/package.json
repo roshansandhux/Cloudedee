@@ -1,0 +1,29 @@
+{
+  "name": "what-if-kit",
+  "version": "1.0.0",
+  "description": "Make your own What If scene with Claude Code. Characters, world and all the numbers included.",
+  "license": "MIT",
+  "author": "rogygt",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "picture": "node world/studio/make.mjs picture",
+    "sheet": "node world/studio/make.mjs sheet",
+    "video": "node world/studio/make.mjs video",
+    "cast": "node world/studio/make.mjs cast",
+    "check": "node world/studio/make.mjs check"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.532",
+    "@remotion/renderer": "4.0.532",
+    "@types/react": "19.2.7",
+    "@types/three": "0.170.0",
+    "@types/web": "0.0.166",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.532",
+    "three": "0.170.0",
+    "typescript": "5.9.3"
+  }
+}

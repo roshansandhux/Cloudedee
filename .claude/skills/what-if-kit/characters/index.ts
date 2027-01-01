@@ -1,0 +1,11 @@
+export { FACES, FRIEND, RIVAL, RUNNER, type Face, type HairStyle, type Look } from "./look";
+export { HEAD, figure, type Drawable, type Pose } from "./figure";
+export { ANGRY_RUN, BALANCE, CROUCH, FILMING, FILMING_RUN, HANG_SIDE, JUMP, RUN, SIT, STAND, STRIDE, mix3 } from "./poses";
+export { CHEER_FRONT, HANG_FRONT, LEAP_FRONT, LOW_FRONT, ROPE_HANDS, ROPE_SLOPES, RUN_FRONT, STAND_FRONT, TUCK_FRONT, mix } from "./poses";
+export type { Arm3, FrontPose, HandKind, Leg3, Pose3, RunStyle } from "./poses";
+export { armTo } from "./skeleton";
+export { ROPE, type Held } from "./hands";
+export { creature, step, strideOf, Sketch, type Step } from "./creature";
+export { CAT_STRIDE, GINGER, cat, type CatLook, type CatPose } from "./cat";
+export { ROBOT_STRIDE, TIN, robot, type RobotLook, type RobotPose } from "./robot";
+export { INK, tone } from "./pen";

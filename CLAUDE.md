@@ -284,7 +284,14 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### Drawing film and Short (standalone, not Cloudedee canon, 2027-01-01)
 - `drawing-real` (12:15, 16:9) and `drawing-short` (60 s, 9:16): "What If Everything You Drew Became REAL?". White-headed hero called Juno, Leo, Mum, Dad, teacher, Lily, Toast (tiny dragon), Biscuit (dog), narrator Hugo. Voices are final: never generate them again. Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`; Short: `python3 cut.py`, `bash link.sh`, and `TALL=1` before every command.
 - `p1.js`-`p6.js` = 693 shots (parts a-l), `dr.js` = pencil, notebook, drawn things that become real, `cls.js` = classroom, `audio.js` = sounds and music, `youtube.md` = text. New sounds: `pencil`, `rubout`, `fire`, `purr`, `siren`.
+- **Finished 2027-01-01** (44,105 pictures at 60 fps; chat copy = two-pass x264 at 3500k).
 - Story facts: erase the drawing and the thing is gone; the copies draw more copies (84); Biscuit eats the drawing of the giant eraser; the last copy gets his own world behind a drawn door; Mum drew Juno sixteen years ago, and he is fifteen.
+
+### Sneeze video (standalone, not Cloudedee canon, 1:12, 16:9, 2027-01-01)
+- `sneeze`: "What If Every SNEEZE Was 10 Times STRONGER Than the Last One?". White-headed hero, cat, neighbour in his bath, the town, Grandma; narrator Hugo. 93 shots (a new one every 0.8 s), characters bigger than before (owner's wish). Voices 1,395 credits, final: never generate them again.
+- `python3 join.py` = voices -> `vo.wav` and `timings.json`; `bash link.sh` = links places of older films; then plates, `sharp.py`, picture, sound. `sz.js` = helpers (growing red nose, sneeze, cat, lake in the sky), `story.js` = shots, `audio.js` = sounds, `youtube.md` = text.
+- Ideas taken from `what-if-kit`, use them again: a wind-up before every action, a shake on every hit, a face reaction just after it, one quiet moment before the biggest thing, a dry last picture.
+- Story facts: hat, cat, leaves, roof, lake, town, himself, Moon; at the end Grandma sneezes the Earth away and only the cat is left, in a fish bowl.
 
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
@@ -318,6 +325,7 @@ Make a short test and show it to the owner before the full film; tell them how m
 - HyperFrames (HeyGen, Claude Code plugin, not in git): `claude plugin marketplace add heygen-com/hyperframes`, then `claude plugin install hyperframes@hyperframes`. Here set `HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium` and `HYPERFRAMES_NO_TELEMETRY=1`; put `gsap.min.js` (from npm) in the project, because its web address is blocked. `npx hyperframes preview` / `npx hyperframes render`.
 - The series rules still hold with these tools: no stock or AI-generated video, pictures or sounds.
 - `story-animation-studio` (the owner's file, 2027-01-01): "What if..." videos with a round-headed cast in red clothes in a painted 3D village. It asks for a password before it starts, and the password stands inside its files, so it is NOT in git (this repository is public): it lives in `~/.claude/skills` and has to be uploaded again on a new machine. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
+- `what-if-kit` (github.com/rogygt/what-if-kit, MIT, installed for the owner 2027-01-01): three.js and Remotion scenes. The owner wants our own older style (`what-if-3d`), so use the kit only for ideas. New machine: `npm install --ignore-scripts` inside its folder; `world/studio/make.mjs` was changed to use the installed browser.
 - `voice-cleanup`: trims pauses and sets loudness of a recorded voice. `make-toi-thumbnail`: needs an image generator; here we use its layout advice and draw in code.
 
 ### ep00 – Pipeline test (not published)
