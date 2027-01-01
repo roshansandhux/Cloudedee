@@ -293,6 +293,12 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 - Ideas taken from `what-if-kit`, use them again: a wind-up before every action, a shake on every hit, a face reaction just after it, one quiet moment before the biggest thing, a dry last picture.
 - Story facts: hat, cat, leaves, roof, lake, town, himself, Moon; at the end Grandma sneezes the Earth away and only the cat is left, in a fish bowl.
 
+### Outdoor places from the NEXT video on (owner's request, 2027-01-01: "Old type is ok and for outside of home like building trees make them properly not few")
+- Keep the older drawn style (`what-if-3d`, as in `sneeze` and `drawing-real`), characters big.
+- Every outdoor place must look like a full, real neighbourhood: rows of different houses or buildings on both sides and behind, many trees of different sizes and kinds, bushes, hedges, fences, lamps, parked cars, mailboxes, benches. Never one house and a few trees in front of an empty horizon.
+- Fill three depths: near (bushes, fence), middle (houses, trees), far (roofs, tree line, town). Use instances to save memory, and check the far background in every test picture. Empty only when the story needs it (the Moon, a town blown away).
+- The sneeze video stays as it is.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
