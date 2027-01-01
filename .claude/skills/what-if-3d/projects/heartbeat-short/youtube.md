@@ -8,7 +8,7 @@
 **Description**
 What if you earned $1 every time your heart beat? $100,800 a day, a pillow that earns more than Dad... and one golden button: CLAIM PREVIOUS HEARTBEATS. Wait until Grandma takes out her phone.
 
-The full 10-minute story is coming soon. Subscribe so you don't miss it!
+Watch the full 10-minute story on the channel! Subscribe so you never miss a new one!
 
 #whatif #shorts #animation #cartoon #funny
 

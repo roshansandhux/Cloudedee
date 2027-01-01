@@ -8,7 +8,7 @@
 **Description**
 You carry twelve bicycles into a shop and don't notice. Your school backpack weighs 2,400 kilograms. And your mom told you it was all because of your yellow gloves... So who has been packing that backpack every morning? Wait for Grandma!
 
-The full story is coming soon. Subscribe so you don't miss it!
+Watch the full 17-minute story on the channel! Subscribe so you never miss a new one!
 
 #whatif #shorts #animation #cartoon #funny
 
