@@ -261,6 +261,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### Dubs of the heartbeat film (owner's request, 2027-01-01)
 - Wanted: `heartbeat-money` in Arabic, Filipino, French, German, Hindi, Indonesian, Italian, Korean, Portuguese (Brazil), Romanian, Spanish, Thai, Turkish, Vietnamese. About 10,000 credits per language. Same voices as in English (`plan.py`).
 - Done: first 53 s (lines a01-b06) in es, hi, fr (`dub/packs`, final: never generate again) and all titles/descriptions (`dub/titles.py`). Other lines wait for credits and the owner's OK.
+- Owner (2027-01-01): later, leave it for now; then deliver only synced audio files, no videos. Do not start or spend credits until they ask.
 - `dub/sessions.tsv` = recordings per language, `dub/fetch.py` = downloads, `dub/dub.py LANG [LAST]` = puts every sentence at the English start time. Keep the same number of sentences per line and short texts (more than 1.2x speed is reported). Then `scripts/sound.py` with a copy of `out/cues.json`.
 
 ### Money printer film and Short (standalone, not Cloudedee canon, 2026-12-30)
