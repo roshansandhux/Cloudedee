@@ -275,6 +275,11 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### Handshake Short (58 s, 9:16, 2026-12-31)
 - `handshake-short`: lines cut from the long film's voice (`cut.py`, no new credits; last line from `../sleep-short/voice/cta.mp3`), 71 shots, big captions, ends on Grandpa's "Would you like to find out?" and "Subscribe now!". `TALL=1` before every command; `python3 cut.py` and `bash link.sh` first.
 
+### Drawing film and Short (standalone, not Cloudedee canon, 2027-01-01)
+- `drawing-real` (12:15, 16:9) and `drawing-short` (60 s, 9:16): "What If Everything You Drew Became REAL?". White-headed hero called Juno, Leo, Mum, Dad, teacher, Lily, Toast (tiny dragon), Biscuit (dog), narrator Hugo. Voices are final: never generate them again. Restore `vo.wav`: `ffmpeg -i voice.mp3 -ac 1 -ar 48000 vo.wav`; Short: `python3 cut.py`, `bash link.sh`, and `TALL=1` before every command.
+- `p1.js`-`p6.js` = 693 shots (parts a-l), `dr.js` = pencil, notebook, drawn things that become real, `cls.js` = classroom, `audio.js` = sounds and music, `youtube.md` = text. New sounds: `pencil`, `rubout`, `fire`, `purr`, `siren`.
+- Story facts: erase the drawing and the thing is gone; the copies draw more copies (84); Biscuit eats the drawing of the giant eraser; the last copy gets his own world behind a drawn door; Mum drew Juno sixteen years ago, and he is fifteen.
+
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
 Use each one where the scene needs it, not in every shot. Build and test them in the `what-if-3d` engine before making the new plates:
 1. Detailed geometry (rounded edges, trims, handles, clutter, plants). 2. PBR textures made in code (wood, brick, fabric, metal, wet asphalt; no downloads).
@@ -306,6 +311,7 @@ Make a short test and show it to the owner before the full film; tell them how m
 - `openfilm` (github.com/openfilm/openfilm): films made as web pages; the skill fetches its program with `npx openfilm@latest` when used.
 - HyperFrames (HeyGen, Claude Code plugin, not in git): `claude plugin marketplace add heygen-com/hyperframes`, then `claude plugin install hyperframes@hyperframes`. Here set `HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium` and `HYPERFRAMES_NO_TELEMETRY=1`; put `gsap.min.js` (from npm) in the project, because its web address is blocked. `npx hyperframes preview` / `npx hyperframes render`.
 - The series rules still hold with these tools: no stock or AI-generated video, pictures or sounds.
+- `story-animation-studio` (the owner's file, 2027-01-01): "What if..." videos with a round-headed cast in red clothes in a painted 3D village. It asks for a password before it starts, and the password stands inside its files, so it is NOT in git (this repository is public): it lives in `~/.claude/skills` and has to be uploaded again on a new machine. Its sounds are CC0 recordings: never use them in Cloudedee episodes (rule 4).
 - `voice-cleanup`: trims pauses and sets loudness of a recorded voice. `make-toi-thumbnail`: needs an image generator; here we use its layout advice and draw in code.
 
 ### ep00 – Pipeline test (not published)
