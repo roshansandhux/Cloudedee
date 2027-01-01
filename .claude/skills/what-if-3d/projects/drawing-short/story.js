@@ -48,7 +48,7 @@ module.exports = g => { const fs = require('fs'), PL = require('./plates.js'), W
     // eighty-four Junos
     ...G('vL', K => { for (let i = 0; i < 6; i++) cn(K, i + 1, [-.72 + (i % 3) * .66 + (i > 2 ? .2 : 0), i > 2 ? -.15 : .55, 0, 0], { exp: ['happy', 'smug', 'calm'][i % 3], look: [.6 * Math.sin(i * 5), 0], ...(i % 3 === 0 ? { R: A(100, -60, 'fist', { item: sc(.34, pencil()) }) } : L1()) }); }, 's17-.1|0,.3,1.1|1.1|in'),
     ...PG('#8fa0ff', '#3a3aa0', (c, K) => { crowd(c, K, 17, 1.4, 60, 260, 4); word(c, K, '17 JUNOS', 0, -720, 200, '#fff', 's17@seventeen-.1', -.02); }, 's17@seventeen-.1|1.0|punch; s17@house-.1|1.12|in'),
-    ...PG('#ff9a6a', '#a83a5a', (c, K) => { crowd(c, K, 55, 1.05, -260, 130, 5); word(c, K, '84 JUNOS!', 0, -720, 200, '#ffe24a', 's17@eightyfour-.1', .02); }, 's17@by#2-.1|1.0|out; s17@eightyfour-.05|1.1|crash!'),
+    ...PG('#ff9a6a', '#a83a5a', (c, K) => { crowd(c, K, 55, 1.05, -260, 130, 5); word(c, K, '84 JUNOS!', 0, -600, 185, '#ffe24a', 's17@eightyfour-.1', .02); }, 's17@by#2-.1|1.0|out; s17@eightyfour-.05|1.04|punch!'),
     ...PG('#ff8a5a', '#a8303a', (c, K) => lf(K, c, 0, 1100, 2.7, { exp: 'angry', look: [0, 0], L: A(-150, -60, 'open'), R: A(150, -60, 'open') }), 's18-.08|1.0|crash!; s18@which-.05|1.15|in'),
     ...G('rM', K => { thing(K, volcano(K.T), 4, 44, lerp(-22, -1, ease(u01(K, 's18@drew-.15', .6))), { s: 24, hide: 1, id: 'vol' }); [[2, -1.9, 4.2], [5, .3, 3.4], [7, 1.9, 5.0]].forEach(([i, x, y]) => k.kidn(i)(K, [x, y, 0, 0], { exp: 'shock', yaw: i % 2 ? -.5 : .5, ...hi(K.T + i) })); }, 's18@drew-.1|0,14,7|1.0|up~; s18@volcano-.05|2,30,13|1.35|punch!'),
     // the eraser
