@@ -24,7 +24,7 @@ module.exports = { ...old('sleep-powers', 'bK'),
   hvB: { ...HV, opts: { balc: 1, dock: 0 }, cam: cam([0, -36.2, 15.6], [0, -10, 13.2], 24) }, hvK: { ...HV, opts: { dock: 1 }, cam: cam([-13.5, -13.5, 2.1], [-7.5, 12, 2.2], 24) }, hvT: { ...HV, cam: cam([-20, 9.2, 1.5], [-15, 19, 2.3], 25) } ,
   // ---- rooms under the house ----
   liW: { ...INS, set: 'liftin', cam: cam([0, -2.3, 1.3], [0, 2, 1.25], 26) }, liB: { ...INS, set: 'liftin', cam: cam([.35, .75, 1.3], [.52, 2.1, 1.28], 30) },
-  ofW: { ...OFF, cam: cam([1.2, -2.4, 1.5], [-.2, 5, 1.45], 23) }, ofC: { ...OFF, opts: { open: 1 }, cam: cam([1.2, 3.9, 1.75], [10.5, 2.3, .55], 24) }, ofM: { ...OFF, cam: cam([.3, .1, 1.3], [-.1, 5, 1.45], 30) },
+  ofW: { ...OFF, cam: cam([1.2, -2.4, 1.5], [-.2, 5, 1.45], 23) }, ofC: { ...INS, set: 'cars', fill: 40, cam: cam([1.4, -4.4, 1.9], [-.2, 5, .9], 23) }, ofM: { ...OFF, cam: cam([.3, .1, 1.3], [-.1, 5, 1.45], 30) },
   zoW: { ...D, set: 'zoo', bare: 1, exposure: .45, ambient: .8, sky: ['#cfe4f6', '#a9cdf0', '#7cb4e8'], sun: { az: 215, el: 44, power: 4.6, soft: 2, color: '#ffe2b0' }, cam: cam([.8, -5.6, 1.5], [0, 8, 2.3], 24) },
   f4W: { ...INS, set: 'floor40', exposure: .9, fill: 12, cam: cam([.4, -2.4, 1.45], [-.1, 20, 1.3], 24) }, coW: { ...INS, set: 'control', fill: 14, cam: cam([.5, -2.9, 1.5], [0, 5, 1.95], 22) }, coM: { ...INS, set: 'control', fill: 14, opts: { free: 1 }, cam: cam([-.3, .4, 1.4], [.1, 5, 1.95], 27) },
   tuN: { ...INS, set: 'tunnel', fill: 10, cam: cam([.5, -3.2, 1.5], [0, 20, 1.4], 24) }, tuO: { ...INS, set: 'tunnel', fill: 10, opts: { old: 1 }, cam: cam([.6, -3.0, 1.4], [-.1, 8, 1.5], 25) }, tuP: { ...INS, set: 'tunnel', fill: 10, opts: { old: 2 }, cam: cam([.6, -3.0, 1.4], [-.1, 8, 1.5], 25) },

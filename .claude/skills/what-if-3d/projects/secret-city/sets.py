@@ -264,7 +264,7 @@ def liftin(K, o):   # inside the lift: steel walls, sixty buttons on the back wa
     s.box(.52, 2.13, .55, 1.02, .05, 1.62, s.mat('#2f3a5a', .3, coat=1), .03); s.box(.52, 2.1, 1.98, .8, .02, .13, s.mat('#101428', .2), .01)
     for i in range(60): x, z = .13 + (i % 6) * .156, 1.84 - (i // 6) * .103; s.cone(x, 2.095, z, .036, .036, .03, s.mat('#fff3d0', .3, 1.1 if i != 59 else 4), (pi / 2, 0, 0)); s.cone(x, 2.1, z, .046, .046, .02, '#8f9ab8', (pi / 2, 0, 0))
     s.cone(.52, 2.09, .7, .085, .085, .05, s.mat('#e0352a', .25, .5, coat=1), (pi / 2, 0, 0)); s.cone(.52, 2.1, .7, .12, .12, .03, 'mustard', (pi / 2, 0, 0)); s.light(0, .7, 2.3, 42, '#e6f4ff', .5)
-def dadoff(K, o):   # Dad's office: desk (0, 2.0), window wall with the city behind y 5, map screens left. o.open: the right wall is open, sports cars stand there
+def dadoff(K, o):   # Dad's office: desk (0, 2.0), window wall with the city behind y 5, map screens left. o.open: the (the car room is its own place: cars)
     s = K; R = s.R; WD = s.tex('wood', '#8a4f30', w=2, h=.2); FL = s.tex('wood', '#b9773f', w=1.8, h=.18); G = s.tex('metal', '#e2b04a'); WL = s.tex('plaster', '#3f6f78'); s.box(0, 1.5, -.1, 9, 8, .1, FL, 0); s.box(0, 1.5, 3.4, 9, 8, .1, 'cream', 0); s.box(0, 1.8, .0, 4.6, 3.2, .02, s.tex('fabric', '#b8453f'), .005); s.box(0, 1.8, .01, 4.2, 2.8, .015, s.tex('fabric', '#d8644f'), .005)
     s.box(-4.5, 1.5, 0, .14, 8, 3.4, WL, 0); s.box(-4.4, 1.5, 0, .05, 8, 1.0, WD, 0)
     for x in (-4.1, -1.4, 1.4, 4.1): s.box(x, 5.0, 0, .22, .25, 3.4, WD, .02)
@@ -274,13 +274,14 @@ def dadoff(K, o):   # Dad's office: desk (0, 2.0), window wall with the city beh
     # desk, lamp, chair, plants, shelf
     s.box(0, 2.0, .72, 2.5, 1.0, .07, WD, .02); [s.box(a * .95, 2.0, 0, .5, .85, .72, WD, .02) for a in (-1, 1)]; s.box(0, 1.56, .12, 1.5, .05, .6, WD, .01); s.box(0, 1.53, .3, .5, .02, .22, G, .01); s.cone(-.95, 2.15, .83, .12, .12, .03, G); s.cone(-.95, 2.15, 1.02, .015, .015, .36, G); s.box(-.95, 2.12, 1.18, .36, .16, .1, '#3a9a70', .04); s.box(.75, 2.1, .79, .42, .3, .05, 'coral', .01); s.box(.77, 2.1, .84, .38, .28, .05, 'teal', .01); s.light(-.95, 2.0, 1.1, 8, '#ffcf8c', .05)
     s.box(.62, 2.05, .89, .2, .14, .1, 'mustard', .03); s.ball(.62, 2.05, 1.02, (.1, .1, .06), 'mustard')
-    SP.plant(s, -3.7, 4.2, 0, 1.5, 'mustard'); SP.plant(s, 3.5 if not o.get('open') else -2.2, 4.3, 0, 1.3, 'coral')
+    SP.plant(s, -3.7, 4.2, 0, 1.5, 'mustard'); SP.plant(s, 3.5, 4.3, 0, 1.3, 'coral')
     for i, (y, z, w, h) in enumerate(((.3, 1.4, 1.6, 1.0), (2.2, 1.4, 1.6, 1.0), (3.9, 1.5, 1.0, .8))): s.box(-4.36, y, z, .05, w, h, s.mat('#1c1a2c', .3, coat=1), .02); s.box(-4.33, y, z + .05, .02, w - .1, h - .1, s.mat('#1f5a78', .3, 1.2), 0); [s.box(-4.31, y + (j % 5 - 2) * w * .17, z + .15 + (j // 5) * .26, .012, w * .12, .05 + .03 * (j % 3), s.mat(['#8ff0c8', '#ffd884', '#ff8a6a'][j % 3], .3, 2), 0) for j in range(15 if i < 2 else 10)]
-    if o.get('open'):
-        s.box(4.5, -.6, 0, .14, 3.2, 3.4, WL, 0); s.box(9, 2.6, -.1, 9, 7, .1, s.tex('tile', '#e9ecf4', '#d3d9e8', w=1, h=1, rough=.06), 0); s.box(13.4, 2.6, 0, .1, 7, 3.4, '#39425f', 0); s.box(9, 6.0, 0, 9, .1, 3.4, '#39425f', 0); s.box(9, 2.6, 3.4, 9, 7, .1, '#2c3350', 0)
-        for i in range(6): sport(s, 6.2 + (i % 3) * 2.45, 4.3 - 2.9 * (i // 3) + .3, ['#f2c12e', '#e0352a', '#4fbf4a', '#f07a2a', '#3f8fe0', '#8a5ac0'][i]); s.box(6.2 + (i % 3) * 2.45, 4.0 - 2.9 * (i // 3), 3.36, 1.8, .12, .03, s.mat('#ffffff', .3, 14), 0); s.light(6.2 + (i % 3) * 2.45, 3.4 - 2.9 * (i // 3), 3.1, 60, '#ffffff', .3)
-    else: s.box(4.5, 1.5, 0, .14, 8, 3.4, WL, 0); s.box(4.4, 1.5, 0, .05, 8, 1.0, WD, 0); [(s.box(4.36, .2 + i * 1.7, 1.4, .05, 1.1, .85, G, .02), s.box(4.33, .2 + i * 1.7, 1.47, .03, .96, .71, ['#f6d79a', '#a9d3c4', '#f0a8b8'][i], 0), s.box(4.31, .2 + i * 1.7, 1.47, .02, .5, .4, C6[i], 0)) for i in range(3)]
+    if 1: s.box(4.5, 1.5, 0, .14, 8, 3.4, WL, 0); s.box(4.4, 1.5, 0, .05, 8, 1.0, WD, 0); [(s.box(4.36, .2 + i * 1.7, 1.4, .05, 1.1, .85, G, .02), s.box(4.33, .2 + i * 1.7, 1.47, .03, .96, .71, ['#f6d79a', '#a9d3c4', '#f0a8b8'][i], 0), s.box(4.31, .2 + i * 1.7, 1.47, .02, .5, .4, C6[i], 0)) for i in range(3)]
     s.light(0, 1.2, 3.1, 160, '#ffe2b0', .6); s.cone(0, 1.8, 3.1, .45, .35, .12, G); s.cone(0, 1.8, 3.02, .4, .4, .06, s.mat('#fff2d0', .3, 7))
+def cars(K, o):   # the secret car room behind Dad's office: twelve sports cars in two rows, noses to us
+    s = K; W2 = '#39425f'; s.box(0, 5, -.1, 20, 16, .1, s.tex('tile', '#e9ecf4', '#d3d9e8', w=1, h=1, rough=.07), 0); s.box(0, 11.5, 0, 20, .2, 4.2, W2, 0); [s.box(a * 9, 5, 0, .2, 16, 4.2, W2, 0) for a in (-1, 1)]; s.box(0, 5, 4.2, 20, 16, .1, '#2c3350', 0); s.box(0, 11.36, 1.2, 15, .05, .08, s.mat('#ffcf5a', .3, 8), 0); s.box(0, 11.36, 3.0, 15, .05, .08, s.mat('#ffcf5a', .3, 8), 0)
+    for i in range(12): x, y = -6.5 + (i % 6) * 2.6, 3.4 + 5.0 * (i // 6); s.box(x, y, 0, 2.2, 4.3, .12 + .35 * (i // 6), s.tex('metal', '#8a93b0'), .05); sport(s, x, y, ['#f2c12e', '#e0352a', '#4fbf4a', '#f07a2a', '#3f8fe0', '#f4f4fa', '#8a5ac0', '#2fb8a8', '#f0629a', '#3a3f5c', '#ffd23f', '#d8362e'][i], .12 + .35 * (i // 6)); s.box(x, y, 4.1, 1.6, .2, .04, s.mat('#ffffff', .3, 12), 0)
+    for x in (-6, -2, 2, 6): [s.light(x, y, 3.9, 130, '#fff6ea', .5) for y in (1.4, 6.4)]
 def sport(s, x, y, c, z=0):   # a flat sports car, nose to -y
     p = s.mat(c, .16, coat=1); g = s.mat('#232038', .06, coat=1); s.box(x, y, z + .2, 1.8, 3.9, .38, p, .16, soft=True); s.box(x, y - 1.2, z + .42, 1.5, 1.3, .16, p, .07, (-.1, 0, 0), True); s.box(x, y + .35, z + .5, 1.45, 1.9, .46, g, .2, soft=True); s.box(x, y + .45, z + .88, 1.15, 1.0, .1, p, .04, soft=True); s.box(x, y + 1.85, z + .78, 1.75, .3, .05, p, .02); [s.box(x + a * .7, y + 1.85, z + .55, .05, .2, .25, p, .01) for a in (-1, 1)]
     for a in (-.86, .86):
@@ -370,5 +371,5 @@ def quake(K, o):   # the street of Juno's house in the evening with a big hole i
     s.car(X + .9, Y + .2, '#f2b13a', .5, z=-2.3); q = [c for c in s.sc.collection.objects][-28:]
 def hole_cut(s, q, X, Y):
     c = s.cone(X, Y, -1, 3.0, 3.0, 8, 'ink'); c.scale = (1, .75, 1); m = q.modifiers.new('hole', 'BOOLEAN'); m.operation = 'DIFFERENCE'; m.object = c; c.hide_render = True; c['nodepth'] = 1; c.display_type = 'WIRE'
-SETS = {**DR.SETS, 'home': home, 'homex': home, 'cellar': cellar, 'haven': haven, 'liftin': liftin, 'dadoff': dadoff, 'zoo': zoo, 'floor40': floor40, 'control': control, 'tunnel': tunnel, 'station': station, 'wagon': wagon, 'genroom': genroom, 'quake': quake}
-INDOOR = set(DR.INDOOR) | {'cellar', 'liftin', 'floor40', 'control', 'tunnel', 'station', 'wagon', 'genroom'}
+SETS = {**DR.SETS, 'home': home, 'homex': home, 'cellar': cellar, 'haven': haven, 'liftin': liftin, 'dadoff': dadoff, 'zoo': zoo, 'cars': cars, 'floor40': floor40, 'control': control, 'tunnel': tunnel, 'station': station, 'wagon': wagon, 'genroom': genroom, 'quake': quake}
+INDOOR = set(DR.INDOOR) | {'cellar', 'cars', 'liftin', 'floor40', 'control', 'tunnel', 'station', 'wagon', 'genroom'}
