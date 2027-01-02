@@ -74,3 +74,12 @@ module.exports = ({ w, R, C, TJ }) => ({
 - [ ] Feet on the floor, hands on what they hold, no face hidden, shadows on the side away from the sun.
 - [ ] Every cut and action lands on its word.
 - [ ] Told the user: length, credits used, and that the sound was measured but not heard.
+
+## Living pictures (2027-01-02, first used in `projects/secret-city`)
+Put `acting: 1` in the object that `story.js` returns. Older films without it look exactly as before.
+- **Faces** (`engine/character.js`): every expression brings its own details: lively eyebrows, blush, sweat, tears, gritted teeth, pale forehead, anger sign. Add or remove per person: `feel: { tear, sweat, flush, blush, pale, grit, vein }` (0 to 2), `feel: 0` = none. New expressions: `cry`, `soft`, `laugh`.
+- **Bodies** (`engine/film.js`): hair, cap, hoodie strings and sleeves swing after the movement by themselves; who lands from a jump (height > 0, then 0) is squashed and raises dust. `swing: 0` turns it off for one person.
+- **Streets** (`engine/life.js`): `life: plate => [...]` in the story or `life: [...]` in a shot: `{ k: 'walk', from, to, n, v, seed }`, `{ k: 'car', ... }`, `{ k: 'birds', at, n }`, `{ k: 'smoke', at, h, w }`, `{ k: 'leaf', at, w, d, n }` (metres of the place; umbrellas come with rain).
+- **Weather**: `weather: 'rain' | 'storm' | 'fog' | 'snow'` in a shot. Use a plate with option `wet` and `night` for shiny streets and glowing windows, and `fog` for mist.
+- **Long shot without a cut**: fly plate `fHT` walks from the street through the garden, front door and hall to the basement stairs (6.7 s, 16 key pictures). Camera points through a door must stay in the middle of the opening; do not put a person between the camera and the door frame.
+- People behind a table: `{ hide: 1 }`; close-ups of Juno standing: aim at z about 1.1, sitting about 1.25.
