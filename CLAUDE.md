@@ -302,6 +302,7 @@ scripts/render-episode.mjs final MP4  (npm run render -- <id>)
 ### Secret city film (standalone, not Cloudedee canon, started 2027-01-02)
 - `secret-city`: "What If Your DAD Built a SECRET CITY Under Your House?" (10 to 12 min planned; full text in `script-original.md`). Only the **first minute** exists (57.6 s, lines a01-a11, 65 shots, 1,079 credits, voices final: never generate them again). The rest waits for voice credits (about 9,000; the plan refills on 17 January 2027).
 - Voices: `packs.tsv` and `plan.py`; `python3 join.py` = `vo.wav` + `timings.json`. `s1.js` = shots, `sc.js` = props and Dad's outfits, `sets.py` = one real house (street, garden, hall, kitchen, basement with the secret lift) in a full neighbourhood, `plates.js` = cameras, `audio.js` = sounds. Run `bash link.sh` first.
+- **First minute finished and sent 2027-01-02.** Measured: a still place about 10 to 15 minutes on one core (4 at a time), the long shot `fHT` about 35 minutes, 1,000 pictures about 3 minutes with 4 jobs (not slower than before). Flights through a door need extra key pictures there: `also: [frame, ...]` in `fly`.
 - First film with the five "living pictures" improvements the owner asked for ("Do all of pictures"): acting faces, swinging clothes, living streets, weather, long shot without a cut. See the end of the `what-if-3d` `SKILL.md`; use them (`acting: 1`) in every new "What if..." film.
 
 ### Look upgrades for the NEXT "What if..." film (owner's request, 2026-12-28; not built yet)
