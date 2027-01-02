@@ -34,6 +34,7 @@ def make(n, p):
         kc = np.concatenate([flat(*C[k], w4) for k in keys]); kd = np.stack([dq[k] for k in keys]); kg = np.stack([gq[k] for k in keys]); b = [(X.warp(dq[i], w4, h4, 1, flat(*C[i], w4), len(keys), kc, kd, kg, None, w4, h4, np.ones(len(keys)), None, 2), i) for i in probe if i not in keys]; m = max(b) if b else (0, 0)
         if m[0] < lim and len(keys) >= 2 and not (sum(x for x, _ in b) / len(b) > lim * .6): break
         keys = sorted(keys + [m[1]])
+    keys = sorted(set(keys + [min(N - 1, int(k)) for k in q.get('also', [])]))   # extra key pictures by hand (frame numbers), for example while the camera passes a door
     s.render.resolution_x, s.render.resolution_y, s.render.resolution_percentage = KW, KH, 100; pics = []; sig = hashlib.md5((json.dumps({k: v for k, v in p.items() if k not in ('fly', 'occlude')}, sort_keys=True) + srcof(p) + str(draft)).encode()).hexdigest()[:8]
     for k in keys:
         f = f'{F}/k{sig}_' + hashlib.md5(json.dumps([[round(x, 4) for x in P_[k][a]] for a in ('pos', 'look')] + [round(P_[k]['lens'], 3)]).encode()).hexdigest()[:10] + '.png'
