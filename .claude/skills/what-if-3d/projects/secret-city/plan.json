@@ -1,0 +1,48 @@
+[
+ {
+  "who": "N",
+  "voice": "3Tp5mYhT9wrfnry9pzvV",
+  "ids": [
+   "a01",
+   "a04",
+   "a06",
+   "a11"
+  ],
+  "prompt": "[amused] Your father has been trying to fix the same washing machine for eleven years. Every evening, he disappears into the basement with a toolbox. Sometimes he comes back covered in cement. Sometimes, he's carrying electrical cables. [sly] Last Tuesday, he came upstairs wearing a construction helmet.\n\nFunny. Because your mother bought a new washing machine six years ago. [curious] And this morning, while you're pouring milk into your cereal...\n\nYou stop pouring. The milk doesn't. The television is off. Your phone is silent. [tense] Then the kitchen floor starts shaking. Your spoon slides across the table. And something huge races right under your feet!\n\nHe finishes his coffee, grabs his toolbox and disappears downstairs. [whispering] This time, you follow him."
+ },
+ {
+  "who": "mum",
+  "voice": "4qGY1svUBZLI7l8Ei9WW",
+  "ids": [
+   "a02"
+  ],
+  "prompt": "[suspicious] How's the washing machine?"
+ },
+ {
+  "who": "dad",
+  "voice": "VjgsT5aF5XmdS15rVG4F",
+  "ids": [
+   "a03",
+   "a08",
+   "a10"
+  ],
+  "prompt": "[proud] Almost finished!\n\n[calm] Probably the washing machine.\n\nThese new models are incredible."
+ },
+ {
+  "who": "station",
+  "voice": "u2wkVgwUc370otuP3Znh",
+  "ids": [
+   "a05"
+  ],
+  "prompt": "Attention, passengers! The next train will arrive on platform number three."
+ },
+ {
+  "who": "juno",
+  "voice": "wSqOdjeNqDrHcoK0zorF",
+  "ids": [
+   "a07",
+   "a09"
+  ],
+  "prompt": "[shocked] Dad? Why is there a train under our kitchen?\n\nDad, it just announced the next station!"
+ }
+]

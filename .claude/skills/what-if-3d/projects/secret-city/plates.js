@@ -1,0 +1,19 @@
+// places: one real house (street, garden, hall, kitchen, basement stairs) at four times of day, and the basement
+const cam = (pos, look, lens, x) => ({ pos, look, lens, ...x }), fly = (cams, keys = 5, x) => ({ cams: cams.map(c => cam(...c)), ease: 1, keys, ...x }), D = { look: 1, occlude: true };
+const old = (film, names) => { const L = require(`../${film}/plates.js`), o = {}; for (const n of names.split(' ')) { if (!L[n]) throw Error('no old plate ' + film + ' ' + n); o[n] = { ...L[n], reuse: film }; } return o; };
+const EVE = { ...D, set: 'homex', exposure: .55, ambient: .55, sky: ['#ffb066', '#f58a7a', '#6a6ab8'], sun: { az: 232, el: 13, power: 4.6, soft: 1.5, color: '#ffae62' } };
+const DAY = { ...D, set: 'homex', exposure: .7, sun: { az: 205, el: 40, power: 5.4, soft: 1.5, color: '#ffe0ac' } };
+const RAIN = { ...D, set: 'homex', exposure: .75, ambient: .32, sky: ['#3a4478', '#2a3468', '#1a2150'], sun: { az: 210, el: 38, power: .5, soft: 6, color: '#9fb4ff' }, opts: { night: 1, wet: 1 } };
+const FOG = { ...D, set: 'homex', exposure: .8, ambient: .7, sky: ['#dfe3f2', '#c6d0ea', '#9fb2dc'], sun: { az: 150, el: 16, power: 2.4, soft: 6, color: '#ffe3c0' }, fog: { dens: .022, c: '#e6e9f6' } };
+const MOR = { ...D, set: 'home', exposure: .6, ambient: .75, sun: { az: 24, el: 30, power: 6, soft: 2, color: '#ffe0a8' }, box: [{ pos: [2.6, 2.3, 2.5], to: [1.3, 6.4, .8], e: 75, size: [2.2, 1.2] }] };
+const NIG = { ...D, set: 'home', exposure: .25, ambient: .3, sky: ['#3a4478', '#2a3468', '#1a2150'], sun: { az: 210, el: 38, power: .3, soft: 6, color: '#9fb4ff' }, opts: { night: 1 }, box: [{ pos: [-2.75, 2.0, 2.5], to: [-2.75, 7, .9], e: 26, size: [1.4, .8] }, { pos: [2.6, 2.3, 2.5], to: [1.3, 6.4, .8], e: 40, size: [2.2, 1.2] }] };
+const CEL = { ...D, set: 'cellar', exposure: .55, ambient: .12, fill: 34, sun: { az: 200, el: 60, power: 0 } };
+module.exports = { ...old('sleep-powers', 'bK'),
+  fHT: { ...EVE, opts: { night: 1, door: 1, cellar: 1, lights: 1, near: 0 }, fly: fly([[[2.6, -10.6, 2.5], [-3.4, -2.2, 1.5], 25], [[-.9, -7.4, 1.75], [-2.9, 0, 1.3], 25], [[-2.45, -3.0, 1.5], [-2.8, 4.0, 1.2], 24], [[-2.7, 1.1, 1.42], [-2.72, 7.5, 1.1], 23], [[-2.68, 4.0, 1.4], [-2.75, 8.6, .95], 23]], 17, { ease: 0 }) },
+  hoR: { ...RAIN, cam: cam([-1.6, -11.2, 1.25], [-.9, 2, 2.5], 25) }, hoF: { ...FOG, cam: cam([3.8, -10.6, 1.5], [-1.9, 2, 2.3], 27) },
+  hoD: { ...DAY, opts: { near: 1 }, cam: cam([-13.5, -16.5, 6.2], [2.5, 3, 2.2], 25) }, hoW: { ...DAY, opts: { park: 1 }, cam: cam([13.5, -12.2, 3.0], [-9, 2.5, 2.4], 25) }, hoP: { ...DAY, cam: cam([-.6, -4.7, 1.45], [-2.3, 2, 1.55], 29) },
+  haN: { ...NIG, opts: { night: 1, cellar: 1 }, cam: cam([-2.35, 2.1, 1.35], [-2.8, 8, 1.15], 25) }, haC: { ...NIG, opts: { night: 1, cellar: 1 }, cam: cam([-2.2, 4.0, 1.4], [-2.85, 8, 1.3], 30) },
+  haD: { ...MOR, exposure: .35, opts: { lights: 1, cellar: 1 }, cam: cam([-2.35, 2.1, 1.35], [-2.8, 8, 1.15], 25) }, haS: { ...MOR, exposure: .4, opts: { lights: 1 }, cam: cam([-2.2, 3.0, 1.1], [-2.8, 8, 1.1], 28) },
+  kiW: { ...MOR, cam: cam([2.7, 1.85, 1.35], [1.55, 7, .95], 25) }, kiC: { ...MOR, cam: cam([1.8, 3.45, 1.2], [1.5, 6.3, 1.0], 30) }, kiL: { ...MOR, cam: cam([3.6, 3.2, 1.25], [-.6, 6.6, 1.0], 28) }, kiR: { ...MOR, cam: cam([-.2, 2.6, 1.2], [3.2, 7, 1.05], 28) }, kiT: { ...MOR, cam: cam([1.2, 5.05, 1.62], [1.25, 5.62, .72], 30) }, kiF: { ...MOR, cam: cam([2.4, 2.4, .25], [1.1, 6.4, .55], 26) },
+  knW: { ...NIG, cam: cam([2.4, 2.1, 1.35], [1.3, 7, 1.0], 27) },
+  ceW: { ...CEL, cam: cam([.7, -2.5, 1.35], [-.1, 3, 1.05], 25) }, ceM: { ...CEL, cam: cam([-.2, .1, 1.2], [-.85, 3.1, .98], 28) }, ceO: { ...CEL, opts: { open: 1 }, cam: cam([.7, -2.5, 1.35], [-.1, 3, 1.05], 25) }, ceH: { ...CEL, opts: { open: .5 }, cam: cam([.7, -2.5, 1.35], [-.1, 3, 1.05], 25) }, ceP: { ...CEL, opts: { open: 1 }, cam: cam([2.2, 1.5, 1.1], [-2.6, .9, 1.55], 29) } };
